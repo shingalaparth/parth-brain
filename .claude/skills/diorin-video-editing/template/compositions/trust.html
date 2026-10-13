@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Trust pill — on screen from frame 0</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "Inter";
+          src: url("../assets/fonts/Inter_24pt-Medium.ttf") format("truetype");
+          font-weight: 500;
+        }
+        @font-face {
+          font-family: "Inter";
+          src: url("../assets/fonts/Inter_18pt-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        #root {
+          position: absolute;
+          inset: 0;
+          font-family: "Inter", sans-serif;
+        }
+        /* y 1360: under the card (card ends ≈1320 in the first shot), hook text sits above it */
+        .trust-row {
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 1360px;
+          display: flex;
+          justify-content: center;
+        }
+        .trust-pill {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+          padding: 18px 34px 18px 26px;
+          border-radius: 999px;
+          background: var(--brand, #8e4f68);
+          box-shadow: 0 10px 34px rgba(43, 18, 30, 0.35);
+          color: var(--ink, #fcf8f1);
+          font-weight: 500;
+          font-size: 40px;
+          letter-spacing: -0.01em;
+          white-space: nowrap;
+        }
+        .trust-pill img {
+          display: block;
+          height: 38px;
+          width: auto;
+        }
+        .trust-pill b {
+          font-weight: 700;
+        }
+      </style>
+
+      <div id="root" data-composition-id="trust" data-width="1080" data-height="1920">
+        <div class="trust-row">
+          <div class="trust-pill" id="trust-pill" data-layout-allow-overflow="">
+            <img src="../assets/diorin-icon-white.png" alt="Diorin">
+            <span>Trusted by <b>2 Lakh+</b> customers</span>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        // fully visible at frame 0 (thumbnail); one breath at 1.2s; clears at the 2.9s cut
+        tl.fromTo("#trust-pill", { scale: 1 }, { scale: 1.05, duration: 0.22, ease: "power2.out", yoyo: true, repeat: 1 }, 1.2);
+        tl.to("#trust-pill", { opacity: 0, y: -20, duration: 0.18, ease: "power2.in" }, 2.72);
+        window.__timelines["trust"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

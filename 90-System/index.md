@@ -17,3 +17,4 @@ Up: [[index|index]]
 - Templates: `90-System/templates/` (task, project, goal, daily, weekly-review, mentor-session, learning, decision, source)
 - Imports: [[90-System/imports/import-manifest|import manifest]] · [[90-System/imports/unresolved-identity|unresolved identity register]]
 - Tools: `90-System/tools/brain.py` — `check` (read-only validation)
+- AI skills: `.claude/skills/` (6 skills copied from Mehul's vault; list in `.claude/skills/README.md`)

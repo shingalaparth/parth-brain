@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>CTA — Diwali price. Shop now.</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "Inter";
+          src: url("../assets/fonts/Inter_18pt-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        #root {
+          position: absolute;
+          inset: 0;
+          font-family: "Inter", sans-serif;
+          color: var(--ink, #fcf8f1);
+        }
+        /* below the pendant (≈1160–1200 in this shot) and above the Reels bottom UI (≈1536) */
+        .cta {
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 1235px;
+          height: 300px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        .cta-inner {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 18px;
+          text-shadow: 0 4px 26px rgba(43, 18, 30, 0.55);
+        }
+        /* brand anchored top-left on wall/hair: the face rises into top-centre in this shot */
+        .cta-brand {
+          position: absolute;
+          left: 72px;
+          top: 210px;
+        }
+        .cta-logo {
+          display: block;
+          width: 190px;
+          height: auto;
+          filter: drop-shadow(0 4px 18px rgba(43, 18, 30, 0.45));
+        }
+        .cta-trust {
+          font-weight: 700;
+          font-size: calc(var(--captionScale, 1) * 40px);
+          letter-spacing: -0.015em;
+          white-space: nowrap;
+          margin-bottom: -10px;
+        }
+        .cta-lead {
+          font-weight: 700;
+          font-size: calc(var(--captionScale, 1) * 68px);
+          letter-spacing: -0.035em;
+          white-space: nowrap;
+        }
+        .cta-lead span {
+          display: inline-block;
+        }
+        .cta-btn {
+          display: flex;
+          align-items: center;
+          gap: 22px;
+          padding: 22px 56px;
+          border-radius: 999px;
+          background: var(--ink, #fcf8f1);
+          color: var(--brand, #8e4f68);
+          font-weight: 700;
+          font-size: calc(var(--captionScale, 1) * 60px);
+          letter-spacing: -0.03em;
+          text-shadow: none;
+          box-shadow: 0 14px 40px rgba(43, 18, 30, 0.45);
+          white-space: nowrap;
+        }
+      </style>
+
+      <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+        <div class="cta-brand">
+          
+        </div>
+        <div class="cta">
+          <div class="cta-inner">
+            <div class="cta-trust" id="cta-trust">Trusted by 2 Lakh+ customers across India</div>
+            <div class="cta-lead" id="cta-lead"><span>Diwali</span> <span>price.</span></div>
+            <div class="cta-btn" id="cta-btn" data-layout-allow-overflow=""><span>Shop now</span><span>→</span></div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#cta-trust", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.05);
+                tl.fromTo(
+          "#cta-lead span",
+          { opacity: 0, y: 26 },
+          { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", stagger: 0.08 },
+          0.2,
+        );
+        tl.fromTo("#cta-btn", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.34, ease: "back.out(2.2)" }, 0.45);
+        tl.to("#cta-btn", { scale: 1.06, duration: 0.24, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.1);
+        window.__timelines["cta"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

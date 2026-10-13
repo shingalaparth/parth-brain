@@ -12,7 +12,7 @@ from pathlib import Path
 import yaml
 
 VAULT = Path(__file__).resolve().parents[2]
-SKIP_DIRS = {'.git', '.obsidian', '.trash', '99-Archive'}
+SKIP_DIRS = {'.git', '.obsidian', '.trash', '99-Archive', '.claude'}
 TEMPLATE_DIR = '90-System/templates'
 ROOT_OK = {'AGENTS.md', 'CLAUDE.md', 'README.md', 'index.md', 'hot.md'}
 RAW_FILE = VAULT / '90-System' / 'raw-imports.txt'

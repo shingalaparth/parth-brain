@@ -1,0 +1,4 @@
+#!/bin/sh
+# HyperFrames CLI via the installed plugin (never npx hyperframes). Picks the newest installed plugin version.
+V=$(ls -d "$HOME"/.claude/plugins/cache/hyperframes/hyperframes/*/ | sort -V | tail -1)
+exec node "${V}skills/hyperframes/scripts/plugin-cli.mjs" "$@"

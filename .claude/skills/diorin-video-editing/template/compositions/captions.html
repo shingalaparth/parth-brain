@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Captions — each message sits in the empty band of its shot, never on the mangalsutra</title>
+  </head>
+  <body>
+    <template>
+      <style>
+        @font-face {
+          font-family: "Inter";
+          src: url("../assets/fonts/Inter_24pt-Medium.ttf") format("truetype");
+          font-weight: 500;
+        }
+        @font-face {
+          font-family: "Inter";
+          src: url("../assets/fonts/Inter_18pt-Bold.ttf") format("truetype");
+          font-weight: 700;
+        }
+        #root {
+          position: absolute;
+          inset: 0;
+          font-family: "Inter", sans-serif;
+          color: var(--ink, #fcf8f1);
+        }
+        .msg {
+          position: absolute;
+          left: 60px;
+          right: 60px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          text-align: center;
+          text-shadow:
+            0 4px 26px rgba(43, 18, 30, 0.6),
+            0 1px 3px rgba(43, 18, 30, 0.65);
+        }
+        /* product map (1080×1920): card 600–1455 · model-side pendant ≈1375 · neck close-up ≈1080 · neck+hand ≈1230 */
+        #msg-hook {
+          top: 330px;
+          height: 270px;
+        }
+        #msg-q {
+          top: 1420px;
+          height: 100px;
+        }
+        #msg-offer {
+          top: 1215px;
+          height: 310px;
+        }
+        #msg-proof {
+          top: 250px;
+          height: 330px;
+          justify-content: flex-start;
+        }
+
+        .small {
+          font-weight: 500;
+          font-size: calc(var(--captionScale, 1) * 46px);
+          letter-spacing: -0.015em;
+          line-height: 1.15;
+          white-space: nowrap;
+        }
+        .big {
+          font-weight: 700;
+          font-size: calc(var(--captionScale, 1) * 92px);
+          letter-spacing: -0.04em;
+          line-height: 1.02;
+          white-space: nowrap;
+        }
+        .q {
+          font-weight: 700;
+          font-size: calc(var(--captionScale, 1) * 62px);
+          letter-spacing: -0.03em;
+          white-space: nowrap;
+        }
+        .hi {
+          position: relative;
+          color: var(--accent, #f6c9d8);
+        }
+        /* blush underline sweeps under each outfit word while the line holds */
+        .hi .bar {
+          position: absolute;
+          left: 0;
+          right: 0;
+          bottom: -4px;
+          height: 7px;
+          border-radius: 4px;
+          background: var(--accent, #f6c9d8);
+          transform-origin: 0 50%;
+        }
+        .any2 {
+          font-weight: 700;
+          font-size: calc(var(--captionScale, 1) * 64px);
+          letter-spacing: -0.03em;
+          white-space: nowrap;
+        }
+        .price {
+          font-weight: 700;
+          font-size: calc(var(--captionScale, 1) * 210px);
+          letter-spacing: -0.05em;
+          line-height: 0.95;
+          color: var(--accent, #f6c9d8);
+          white-space: nowrap;
+        }
+
+        /* proof: compact ivory rows above the card / on the neck, build up and stay */
+        .rows {
+          display: flex;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 14px;
+          text-shadow: none;
+        }
+        .row {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+          padding: 16px 36px;
+          border-radius: 24px;
+          background: rgba(252, 248, 241, 0.95);
+          color: var(--brand, #8e4f68);
+          box-shadow: 0 10px 30px rgba(43, 18, 30, 0.3);
+          font-weight: 700;
+          font-size: calc(var(--captionScale, 1) * 48px);
+          letter-spacing: -0.02em;
+          white-space: nowrap;
+        }
+        /* no emoji (owner rule): a mauve dot marks each row */
+        .row .ico {
+          flex: none;
+          width: 18px;
+          height: 18px;
+          border-radius: 50%;
+          background: var(--brand, #8e4f68);
+        }
+        .row .sub {
+          font-weight: 500;
+          opacity: 0.85;
+        }
+      </style>
+
+      <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+        <!-- 1 · HOOK (card in hand, 0–2.9): top band, card fully visible below -->
+        <div id="msg-hook" class="clip msg" data-start="0" data-duration="2.9">
+          <div class="small" id="hook-lead">The mangalsutra that goes with</div>
+          <div class="big" id="hook-l1">every <span class="hi">saree<i class="bar"></i></span>,</div>
+          <div class="big" id="hook-l2"><span class="hi">suit<i class="bar"></i></span> &amp; <span class="hi">kurti<i class="bar"></i></span></div>
+        </div>
+
+        <!-- 2a · QUESTION (model side, 2.9–4.27): one line under the pendant -->
+        <div id="msg-q" class="clip msg" data-start="2.9" data-duration="1.37">
+          <div class="q" id="q-line">And the best part?</div>
+        </div>
+
+        <!-- 2b · OFFER (neck close-up, 4.27–5.83): below the pendant -->
+        <div id="msg-offer" class="clip msg" data-start="4.27" data-duration="1.56">
+          <div class="any2" id="offer-any2">Any 2 for</div>
+          <div class="price" id="offer-price">₹699</div>
+        </div>
+
+        <!-- 3 · PROOF (neck+hand, then card, 5.83–9.33): top band, builds row by row, then holds -->
+        <div id="msg-proof" class="clip msg" data-start="5.83" data-duration="3.5">
+          <div class="rows">
+            <div class="row" id="row-1"><span class="ico"></span><span>18K gold plated <span class="sub">· daily wear</span></span></div>
+            <div class="row" id="row-2"><span class="ico"></span><span>Free delivery <span class="sub">· COD</span></span></div>
+            <div class="row" id="row-3"><span class="ico"></span><span>5-day exchange</span></div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        document.fonts.ready.then(() => {
+          // keep every line inside the frame, whatever text or caption size is set
+          const MAX_W = 940;
+          document.querySelectorAll(".msg .big, .msg .small, .msg .q, .msg .price, .msg .any2, .msg .row").forEach((el) => {
+            let fs = parseFloat(getComputedStyle(el).fontSize);
+            while (el.offsetWidth > MAX_W && fs > 30) {
+              fs -= 3;
+              el.style.fontSize = fs + "px";
+            }
+          });
+
+          const tl = gsap.timeline({ paused: true });
+          const at = (id) => parseFloat(document.getElementById(id).dataset.start);
+          const end = (id) => at(id) + parseFloat(document.getElementById(id).dataset.duration);
+          // one calm entrance for every line: rise + fade, no flicker
+          const rise = (sel, t, y = 26) =>
+            tl.fromTo(sel, { opacity: 0, y }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, t);
+          const out = (id) =>
+            tl.to(`#${id} > *`, { opacity: 0, y: -14, duration: 0.22, ease: "power2.in", stagger: 0.03 }, end(id) - 0.25);
+
+          // HOOK: whole sentence readable by 0.7s, then the outfit words get underlined one by one
+          const H = at("msg-hook");
+          rise("#hook-lead", H);
+          rise("#hook-l1", H + 0.15, 34);
+          rise("#hook-l2", H + 0.3, 34);
+          tl.fromTo("#msg-hook .bar", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.inOut", stagger: 0.35 }, H + 0.9);
+          out("msg-hook");
+
+          // QUESTION, then the price lands on the cut to the close-up
+          rise("#q-line", at("msg-q"));
+          out("msg-q");
+          const O = at("msg-offer");
+          rise("#offer-any2", O);
+          tl.fromTo("#offer-price", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.7)" }, O + 0.12);
+          tl.to("#offer-price", { scale: 1.06, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1 }, O + 0.75);
+          out("msg-offer");
+
+          // PROOF: one reason every 0.7s; all three hold together for 2s
+          const P = at("msg-proof");
+          ["#row-1", "#row-2", "#row-3"].forEach((r, i) =>
+            tl.fromTo(r, { opacity: 0, y: -22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, P + 0.05 + i * 0.7),
+          );
+          tl.to("#msg-proof .rows", { opacity: 0, y: -14, duration: 0.22, ease: "power2.in" }, end("msg-proof") - 0.25);
+
+          window.__timelines["captions"] = tl;
+        });
+      </script>
+    </template>
+  </body>
+</html>
