@@ -47,7 +47,7 @@ def check():
     ids, inbound = {}, {rel(p): 0 for p in all_files if p.suffix == '.md'}
 
     def resolve(target, src):
-        t = target.strip().replace('\\', '/')
+        t = target.strip().rstrip('\\').replace('\\', '/')   # rstrip: the '\|' escape Obsidian needs inside tables
         cands = [t, t + '.md'] if not t.lower().endswith(('.md', '.base', '.csv', '.png', '.jpg', '.pdf')) else [t]
         for c in cands:  # vault-path
             if c.lower() in by_rel: return by_rel[c.lower()]
