@@ -28,3 +28,4 @@ The only editable task system. Views: [[00-Home/Home|Home]].
 - [[02-Planning/tasks/2026-10-25-karwa-chauth-copy-stop|Pause Karwa Chauth ads (READY-25 #01)]] — todo
 - [[02-Planning/tasks/2026-11-05-bhai-dooj-copy-stop|Pause Bhai Dooj ads (BATCH-2 HOOK-08)]] — todo
 - [[02-Planning/tasks/2026-10-13-rerender-after-price-rise|Re-render price cards after Diorin raises sub-₹700 prices]] — blocked
+- [[02-Planning/tasks/2026-10-13-ready-25-premium|Rebuild READY-25 as premium]]

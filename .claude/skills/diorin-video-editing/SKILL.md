@@ -1,6 +1,6 @@
 ---
 name: diorin-video-editing
-description: Edit raw Diorin jewellery footage into scroll-stopping 9:16 Meta ad videos WITHOUT HyperFrames — Pillow text cards + ffmpeg, live diorin.com prices, hook + double hook in the first 3 s, text that never covers the product, frame-checked, logged in the video registry. The method used for the first 54 Diorin videos (READY-25, BATCH-2, MOTION-01). Use whenever Parth asks to "edit these videos", "make ads from these clips", "make the next batch", "category videos", "hook videos", "vox pop edit", "motion video", or hands over footage plus hooks.
+description: Edit raw Diorin jewellery footage into scroll-stopping 9:16 Meta ad videos — default Pillow text cards + ffmpeg; "premium" = Mehul's skill look built with HyperFrames (see "Premium look"), live diorin.com prices, hook + double hook in the first 3 s, text that never covers the product, frame-checked, logged in the video registry. The method used for the first 54 Diorin videos (READY-25, BATCH-2, MOTION-01). Use whenever Parth asks to "edit these videos", "make ads from these clips", "make the next batch", "category videos", "hook videos", "vox pop edit", "motion video", or hands over footage plus hooks.
 ---
 
 # Diorin video editing (Pillow + ffmpeg method)
@@ -30,7 +30,7 @@ Tools: ffmpeg/ffprobe (winget), Python 3.12 + Pillow + numpy. Run Python with `P
 
 **R3 · Offer and prices only from the live website.** Read `https://diorin.com/products/<handle>.js` on render day (`prices` command). % OFF = (compare − price) / compare **rounded down** (same as the site badges). Collection videos: "<Category> from ₹<lowest available price>". Never invent an offer (e.g. "50% off" did not match the real strikes). Variant must be `available` in the colour shown.
 
-**R4 · Claims.** Allowed: 18K gold plated (gold pieces only) · daily wear · Free delivery · COD · 5-day exchange · Trusted by 2 Lakh+ customers · live price/strike/% OFF. Never: warranty, anti-tarnish, waterproof, "lasts"/"never take off", other lakh numbers, competitor or luxury-brand names, "best/#1/most-ordered" unless proven. Check burned-in creator captions too (one said "the kind of gift she never takes off" → clip rejected).
+**R4 · Claims (Parth 2026-10-13).** Allowed: Free delivery · COD · 5-day exchange · Trusted by 2 Lakh+ customers · live price/strike/% OFF · product features **only when that product's own diorin.com page states them**: Anti-tarnish, Waterproof, Lightweight, Everyday wear, Adjustable (plus plain design facts like "Double layer", "Pearl detailing"). "18K gold plated" only where the page says it (1 of 57 checked pages does). **Never**: Stainless steel, Hypoallergenic, warranty, "lasts"/"never take off", other lakh numbers, competitor or luxury-brand names, "best/#1/most-ordered" unless proven. (Mehul's relaunch plan bans anti-tarnish/waterproof — Parth chose the website wording for now.) Check burned-in creator captions too (one said "the kind of gift she never takes off" → clip rejected).
 
 **R5 · Cut the footage for the ad.** 10–20 s total (+3 s end card). Move the best moment first, drop dead time, split-screen/collage/blur transitions, burned prices, third-party logos, meme/film clips. Keep a creator's real voice (music low under it); otherwise replace every film/pop song.
 
@@ -69,6 +69,14 @@ Naming: `CAT-<RING|EAR|NECK|BRAC|SET>-<A WhichOne|B GuessPrice|C GoldOrSilver>`,
 8. **Verify files:** ffprobe 1080×1920, 30 fps, AAC; loudness ≈ −14 to −18 LUFS mean.
 9. **Log:** `REPORT.md` in the batch folder, `python registry_build.py` (registry), EDIT-LOG rows; in the brain: an execution note in `03-Work/diorin/execution/`, a done task with evidence in `02-Planning/tasks/`, update `03-Work/diorin/hot.md`; run `python 90-System/tools/brain.py check`; commit.
 10. **Report to Parth:** how many made, where, what to check before spending, how many more fully-different videos remain.
+
+## Premium look — Mehul's skill style (READY-25-PREMIUM, 2026-10-13)
+When Parth asks for "premium" / "Mehul's skill": captions straight on the footage (ivory Inter + soft plum shade only behind the text), blush money word, cream proof pills, ivory **Shop now →** button, optional mauve trust pill, no logo on footage, Diorin end card with white flash + whoosh. Built with **HyperFrames** (`npx --yes hyperframes@0.8.151`, skills in `~/.claude/skills/hyperframes*`), driven by our scripts:
+1. **Shot maps** (parallel agents, read-only): `_edits\_hf\ANALYST-BRIEF.md` → `_edits\_hf\analysis\R25-NN.json` (clean segments without flashes/collages/leaks, per-shot product y-range, `product_parts`, face-free `free_bands`, creator-text windows, end-card still).
+2. **Copy + placement:** `_tools\hf_plan.py` (hook / product / rows per video in `COPY`) → `_edits\_hf\specs\R25-NN.json`. Order: hook on frame 0 → price by 1 s (held ≥ 3 s) → worth-it rows → COD · Free delivery · 5-day exchange + Shop now. Each block goes in a band free in every shot it spans (face-free bands first); it may move at a cut (max 2 positions); Mehul's safe zone y 250–1536.
+3. **Build + render:** `_tools\hf_build.py all R25-NN` → HyperFrames project `_edits\_hf\R25-NN\` (captions + trust sub-compositions), `hyperframes check` must pass with 0 warnings and WCAG AA contrast, render, music + whoosh mix, 4-fps sheet. Report: `_tools\premium_report.py`.
+4. **QA:** look at every 4-fps sheet (or 2 reviewer agents): nothing on the jewellery, no text on eyes, no overlapping blocks, caption price = end-card price.
+Lessons: 8 GB RAM → **one render at a time** (~2.5 min); C: nearly full → HyperFrames temp + frame cache on E: (`_edits\_hf\_render-tmp`, set in `hf_build.py`); reserve each block's real height (price block ≈ 300 px, compact one-row price 140 px) or it overlaps the hook/faces; selfie shots rarely have room — end the cut on a close-up for the CTA.
 
 ## Working with Parth
 - Ask all questions **before** starting; then work unattended (he leaves). No mid-run questions.
