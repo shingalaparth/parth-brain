@@ -9,7 +9,7 @@ visibility: private
 state: todo
 owner: Parth Shingala
 project: "[[02-Planning/projects/diorin-meta-ads-creative|Diorin creative]]"
-area: work
+area: diorin
 completion: Wave 1 ads live in Meta (ad IDs recorded)
 evidence: ""
 verification: none

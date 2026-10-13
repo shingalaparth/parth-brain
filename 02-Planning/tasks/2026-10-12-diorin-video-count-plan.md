@@ -9,9 +9,9 @@ visibility: private
 state: done
 owner: Parth Shingala
 project: "[[02-Planning/projects/diorin-meta-ads-creative|Diorin creative]]"
-area: work
+area: diorin
 completion: 03 plan file with counts and per-video hooks
-evidence: "[[03-Work/engagements/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan]]"
+evidence: "[[03-Work/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan]]"
 verification: verified
 due: 2026-10-12
 ---

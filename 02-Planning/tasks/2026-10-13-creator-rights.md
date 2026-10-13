@@ -9,7 +9,7 @@ visibility: private
 state: blocked
 owner: Mehul (Diorin owner)
 project: "[[02-Planning/projects/diorin-meta-ads-creative|Diorin creative]]"
-area: work
+area: diorin
 completion: Written OK per creator / release
 evidence: ""
 verification: none

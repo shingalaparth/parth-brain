@@ -7,7 +7,7 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[03-Work/engagements/diorin/evidence/index|index]]
+Up: [[03-Work/diorin/evidence/index|index]]
 
 Which source clip shows which diorin.com product. Every row was matched by comparing video frames with the website photo (Oct 2026), except where marked "collection".
 

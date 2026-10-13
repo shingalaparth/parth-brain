@@ -7,11 +7,11 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[03-Work/engagements/diorin/strategy/index|index]]
+Up: [[03-Work/diorin/strategy/index|index]]
 
 # Meta relaunch — campaigns, ad sets, ads (summary)
 
-Summary of the owner's relaunch build sheet (`02-campaigns-adsets-ads.md`, v1 2026-10-11). Full copy: [[03-Work/engagements/diorin/evidence/sources/2026-10-11-02-campaigns-adsets-ads|snapshot]]. Count + hook plan: [[03-Work/engagements/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan]].
+Summary of the owner's relaunch build sheet (`02-campaigns-adsets-ads.md`, v1 2026-10-11). Full copy: [[03-Work/diorin/evidence/sources/2026-10-11-02-campaigns-adsets-ads|snapshot]]. Count + hook plan: [[03-Work/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan]].
 
 
 - Account `25809647898640333` (INR) · Pixel Diorin 3.0 `1101141849025942` · Page `877808652087680` (per 02).

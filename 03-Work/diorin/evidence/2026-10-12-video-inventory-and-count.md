@@ -7,11 +7,11 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[03-Work/engagements/diorin/evidence/index|index]]
+Up: [[03-Work/diorin/evidence/index|index]]
 
 # Video inventory & count
 
-What footage Diorin has and how many ads it can make. Full detail: [[03-Work/engagements/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan snapshot]].
+What footage Diorin has and how many ads it can make. Full detail: [[03-Work/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan snapshot]].
 
 
 ## Source

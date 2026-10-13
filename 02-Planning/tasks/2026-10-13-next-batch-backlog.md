@@ -9,7 +9,7 @@ visibility: private
 state: todo
 owner: Parth Shingala
 project: "[[02-Planning/projects/diorin-meta-ads-creative|Diorin creative]]"
-area: work
+area: diorin
 completion: New videos rendered, frame-checked, added to the registry
 evidence: ""
 verification: none

@@ -16,7 +16,7 @@ visibility: private
 | `00-Shared` | Reviewed reusable methods | [[00-Shared/index|Shared]] |
 | `01-Parth` | Identity, values, life areas, working style, history | [[01-Parth/index|Parth]] |
 | `02-Planning` | Goals, projects, tasks, daily/weekly reviews (owns planning status) | [[02-Planning/index|Planning]] |
-| `03-Work` | Engagements (Diorin), own businesses, clients | [[03-Work/index|Work]] |
+| `03-Work` | One folder per company/brand/client (Diorin…) | [[03-Work/index|Work]] |
 | `04-Learning` | Topics, mentor sessions, applied lessons | [[04-Learning/index|Learning]] |
 | `90-System` | Rules, schema, templates, imports, tools | [[90-System/index|System]] |
 | `99-Archive` | Superseded records | — |

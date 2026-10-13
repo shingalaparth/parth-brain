@@ -9,7 +9,7 @@ visibility: private
 state: todo
 owner: Parth Shingala
 project: "[[02-Planning/projects/diorin-meta-ads-creative|Diorin creative]]"
-area: work
+area: diorin
 completion: Message sent / titles fixed on site
 evidence: ""
 verification: none

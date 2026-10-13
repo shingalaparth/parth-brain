@@ -11,7 +11,7 @@ captured: 2026-10-13
 classification: artifact
 review: 2026-10-13
 ---
-Up: [[03-Work/engagements/diorin/evidence/index|index]]
+Up: [[03-Work/diorin/evidence/index|index]]
 
 > Source copy (unchanged content). Origin: `E:/Z temps/Diorin Creative`. Captured 2026-10-13. Links inside point to the original working folder.
 
@@ -20,7 +20,7 @@ Up: [[03-Work/engagements/diorin/evidence/index|index]]
 **Done: 28 of 28.** All in this folder, music versions only (as asked). 1080×1920 (9:16), 30 fps, 11–23 s.
 Every video has a different music track (28 new free Mixkit tracks, none reused from READY-25). Prices and % OFF are read live from diorin.com on render day (the % is rounded down, the way the site does it).
 
-**Full list of all 53 videos (READY-25 + BATCH-2):** [[03-Work/engagements/diorin/evidence/video-registry-snapshot-2026-10-13.csv|`_edits/VIDEO-REGISTRY.csv`]], with products, prices, hooks, landing links, source clips and music. Check it before making new videos so nothing repeats.
+**Full list of all 53 videos (READY-25 + BATCH-2):** [[03-Work/diorin/evidence/video-registry-snapshot-2026-10-13.csv|`_edits/VIDEO-REGISTRY.csv`]], with products, prices, hooks, landing links, source clips and music. Check it before making new videos so nothing repeats.
 
 ## How to read the file names
 `CAT-<category>-<format>` = category video with 3 **different** products · `HOOK-<nn>-<hook style>` = single-idea video with its own hook style.

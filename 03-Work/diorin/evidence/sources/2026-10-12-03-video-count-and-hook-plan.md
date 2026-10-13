@@ -11,14 +11,14 @@ captured: 2026-10-13
 classification: artifact
 review: 2026-10-13
 ---
-Up: [[03-Work/engagements/diorin/evidence/index|index]]
+Up: [[03-Work/diorin/evidence/index|index]]
 
 > Source copy (unchanged content). Origin: `E:/Z temps/Diorin Creative`. Captured 2026-10-13. Links inside point to the original working folder.
 
 # 03 — How many videos & Meta ads, hook + double hook plan
 
 **Date:** 2026-10-12
-**Inputs used:** [[03-Work/engagements/diorin/evidence/sources/2026-10-11-02-campaigns-adsets-ads|02 build sheet]] · [[03-Work/engagements/diorin/evidence/sources/2026-10-11-edit-plan|EDIT-PLAN]] · EDIT-LOG (`E:\Z temps\Diorin Creative\_edits\EDIT-LOG.md`) · [INDEX](INDEX.md) + the 215 reports in [_analysis](_analysis/).
+**Inputs used:** [[03-Work/diorin/evidence/sources/2026-10-11-02-campaigns-adsets-ads|02 build sheet]] · [[03-Work/diorin/evidence/sources/2026-10-11-edit-plan|EDIT-PLAN]] · EDIT-LOG (`E:\Z temps\Diorin Creative\_edits\EDIT-LOG.md`) · [INDEX](INDEX.md) + the 215 reports in [_analysis](_analysis/).
 **Important:** the video facts on this page come from the Gemini reports, not from checking frames. Every "confirm" item still needs a quick frame-vs-PDP check before cutting.
 
 Prices on this page are the ones 02 or EDIT-PLAN state for that exact product (read 2026-10-10/11). Re-read the live PDP on edit day. Any other price is written `₹[PRICE]`. Every discount is written `[OFFER]` until you confirm it (see 3c).

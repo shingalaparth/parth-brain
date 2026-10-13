@@ -23,4 +23,5 @@ Common: `id, title, type, status, created, updated, visibility`.
 | source | `origin, captured, classification, review` |
 | content | `content_state (draft|ready|published), url, proof` |
 | mentor-session | `mentor, date` |
+| work index (`03-Work/<company>/index.md`) | `relationship` (work-for / own / client), `business_owner` |
 | index / hot / dashboard / profile / history / context / evidence / strategy / execution / method / rules / schema / registry | common only |

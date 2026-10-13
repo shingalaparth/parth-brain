@@ -9,7 +9,7 @@ visibility: private
 state: todo
 owner: Parth Shingala
 project: "[[02-Planning/projects/diorin-meta-ads-creative|Diorin creative]]"
-area: work
+area: diorin
 completion: Brief covering mangalsutra, H Charm, Elegant Crystal Drop on-body, new arrivals
 evidence: ""
 verification: none

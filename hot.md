@@ -12,7 +12,7 @@ visibility: private
 **Owner:** Parth Shingala · **Mentor:** [[04-Learning/mentors/mehul/index|Mehul]]
 
 ## Active work
-- **Diorin Meta-ads creative production** ([[02-Planning/projects/diorin-meta-ads-creative|project]]) — 54 ad videos made by 2026-10-13; next batch from the backlog; motion promos. Live state: [[03-Work/engagements/diorin/hot|Diorin hot]].
+- **Diorin Meta-ads creative production** ([[02-Planning/projects/diorin-meta-ads-creative|project]]) — 54 ad videos made by 2026-10-13; next batch from the backlog; motion promos. Live state: [[03-Work/diorin/hot|Diorin hot]].
 
 ## Waiting on others
 - Diorin owner decisions (offer text, festive ad set, budget, creator rights, passer-by release) → see the Waiting view in [[00-Home/Home|Home]].

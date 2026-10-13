@@ -7,7 +7,7 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[03-Work/engagements/diorin/strategy/index|index]]
+Up: [[03-Work/diorin/strategy/index|index]]
 
 # What can still be made
 

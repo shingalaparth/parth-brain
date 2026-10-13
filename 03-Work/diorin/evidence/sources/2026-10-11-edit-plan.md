@@ -11,7 +11,7 @@ captured: 2026-10-13
 classification: artifact
 review: 2026-10-13
 ---
-Up: [[03-Work/engagements/diorin/evidence/index|index]]
+Up: [[03-Work/diorin/evidence/index|index]]
 
 > Source copy (unchanged content). Origin: `E:/Z temps/Diorin Creative`. Captured 2026-10-13. Links inside point to the original working folder.
 

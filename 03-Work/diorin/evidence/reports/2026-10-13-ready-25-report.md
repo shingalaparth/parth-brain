@@ -11,7 +11,7 @@ captured: 2026-10-13
 classification: artifact
 review: 2026-10-13
 ---
-Up: [[03-Work/engagements/diorin/evidence/index|index]]
+Up: [[03-Work/diorin/evidence/index|index]]
 
 > Source copy (unchanged content). Origin: `E:/Z temps/Diorin Creative`. Captured 2026-10-13. Links inside point to the original working folder.
 
@@ -77,7 +77,7 @@ Up: [[03-Work/engagements/diorin/evidence/index|index]]
 | More at maximum (incl. stitched combos and clips waiting for restock) | **152 more** (177 total − 25 done) |
 | Meta ads from these 25 | 25 ads now (1 per video). A 2nd hook version per video later = up to 50, but swap in new videos first. |
 
-Source of the counts: [[03-Work/engagements/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03-video-count-and-hook-plan.md]]. Mangalsutra, H Charm, Elegant Crystal Drop and new arrivals still have **no footage**.
+Source of the counts: [[03-Work/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03-video-count-and-hook-plan.md]]. Mangalsutra, H Charm, Elegant Crystal Drop and new arrivals still have **no footage**.
 
 ## Next batch I suggest
 - The 3 Wave 1 "confirm" products: Starlight (T7/20), Shimmer Ball Duo (T7/36), Royal Willow (T7/53) — 2-minute frame check each, then same template.

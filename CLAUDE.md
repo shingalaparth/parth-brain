@@ -6,10 +6,10 @@ This vault holds Parth's personal life, learning, work, projects and future busi
 
 ## Read before any task
 1. This file → `90-System/operating-rules.md` (full rules) → root `hot.md` (what is live) → the relevant `index.md`.
-2. Work on Diorin videos? Also read `03-Work/engagements/diorin/hot.md` and the live registry `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv`.
+2. Work on Diorin videos? Also read `03-Work/diorin/hot.md` and the live registry `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv`.
 
 ## The save transaction (every AI, every time)
-1. Resolve whose information and authority this is (Parth? Mehul's business? a client?).
+1. Resolve whose information and authority this is (Parth? which company in `03-Work/<company>/`? whose business is it — see its `relationship`?).
 2. Search existing notes before creating anything; update instead of duplicating.
 3. Label claims: owner-confirmed · measured/artifact-verified · reported · interpretation · hypothesis.
 4. New notes: copy a template from `90-System/templates/`, give a new UUID `id`, link from the folder `index.md` (no orphans).

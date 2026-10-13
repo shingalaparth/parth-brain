@@ -15,10 +15,10 @@ Up: [[90-System/index|index]]
 |---|---|---|---|
 | Parth (identity) | `01-Parth/` | active | 2026-10-13 |
 | Planning | `02-Planning/` | active | 2026-10-13 |
-| Diorin engagement | `03-Work/engagements/diorin/` | active | 2026-10-13 |
+| Diorin (work-for) | `03-Work/diorin/` | active | 2026-10-13 |
 | Mentor Mehul | `04-Learning/mentors/mehul/` | active | 2026-10-13 |
 | Shared methods | `00-Shared/` | active | 2026-10-13 |
 | Automation | `05-Automation/` | not created (no jobs yet) | — |
-| mlabs Growth / HiveBundles engagement | — | not imported yet | — |
+| mlabs Growth / HiveBundles | `03-Work/<name>/` when added | not imported yet | — |
 
 A paused module contributes no active tasks or jobs.

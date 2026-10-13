@@ -14,7 +14,7 @@ Up: [[90-System/index|index]]
 Chain for every topic: **context → evidence → interpretation → decision → execution → learning.**
 
 ## Ownership
-- `01-Parth` = facts about Parth only. `02-Planning` owns all task/project/goal status. `03-Work/engagements` = work for others (Diorin…); own businesses get separate folders. Mentor input = `04-Learning/mentors/`.
+- `01-Parth` = facts about Parth only. `02-Planning` owns all task/project/goal status. `03-Work/<company>/` = one folder per company/brand/client; the folder's `index.md` says `relationship` (work-for | own | client) and `business_owner`. Mentor input = `04-Learning/mentors/`.
 - Every active folder has an `index.md`. Large business modules also get `hot.md` + context/evidence/strategy/execution.
 - No empty placeholder folders; create a module when it has content and register it in the module registry.
 
