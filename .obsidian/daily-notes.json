@@ -1,0 +1,6 @@
+{
+  "folder": "02-Planning/daily",
+  "format": "YYYY-MM-DD",
+  "template": "90-System/templates/daily",
+  "autorun": false
+}

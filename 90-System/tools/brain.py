@@ -1,0 +1,118 @@
+"""Parth's Brain maintenance tool.
+
+  python 90-System/tools/brain.py check     read-only validation; exit 1 on errors, 0 if clean (warnings allowed)
+
+Checks: YAML frontmatter parses (safe_load) · required properties per type · unique UUID ids · valid status/state/visibility ·
+done tasks have evidence + verification · every wikilink / markdown link resolves (vault-path, spaces, Unicode, Windows separators,
+ambiguous bare names) · orphans (notes nobody links to) · no writes outside the vault (this tool never writes).
+Requires: Python 3.12, PyYAML 6.x.
+"""
+import os, re, sys, uuid
+from pathlib import Path
+import yaml
+
+VAULT = Path(__file__).resolve().parents[2]
+SKIP_DIRS = {'.git', '.obsidian', '.trash', '99-Archive'}
+TEMPLATE_DIR = '90-System/templates'
+ROOT_OK = {'AGENTS.md', 'CLAUDE.md', 'README.md', 'index.md', 'hot.md'}
+COMMON = ['id', 'title', 'type', 'status', 'created', 'updated', 'visibility']
+BY_TYPE = {'task': ['state', 'owner', 'project', 'completion', 'verification'], 'project': ['state', 'owner', 'completion'],
+           'goal': ['outcome', 'measure'], 'decision': ['reason', 'approved_by', 'effective'], 'learning': ['source', 'interpretation'],
+           'source': ['origin', 'captured', 'classification']}
+STATUS = {'active', 'stale', 'archived'}; VIS = {'private', 'shareable'}
+STATES = {'todo', 'doing', 'blocked', 'verify', 'done', 'canceled'}; VERIF = {'reported', 'verified', 'none'}
+WIKI = re.compile(r'(!?)\[\[([^\]|#^]+)(?:[#^][^\]|]*)?(?:\|[^\]]*)?\]\]')
+MDLINK = re.compile(r'\[[^\]]*\]\(([^)\s]+?)\)')
+
+def rel(p): return p.relative_to(VAULT).as_posix()
+
+def files():
+    for root, dirs, fs in os.walk(VAULT):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+        for f in fs: yield Path(root) / f
+
+def frontmatter(text):
+    if not text.startswith('---'): return None, text
+    end = text.find('\n---', 3)
+    if end < 0: return None, text
+    return yaml.safe_load(text[3:end]) or {}, text[end + 4:]
+
+def check():
+    errs, warns = [], []
+    all_files = list(files())
+    by_rel = {rel(p).lower(): p for p in all_files}
+    by_stem = {}
+    for p in all_files:
+        by_stem.setdefault(p.stem.lower(), []).append(p); by_stem.setdefault(p.name.lower(), []).append(p)
+    ids, inbound = {}, {rel(p): 0 for p in all_files if p.suffix == '.md'}
+
+    def resolve(target, src):
+        t = target.strip().replace('\\', '/')
+        cands = [t, t + '.md'] if not t.lower().endswith(('.md', '.base', '.csv', '.png', '.jpg', '.pdf')) else [t]
+        for c in cands:  # vault-path
+            if c.lower() in by_rel: return by_rel[c.lower()]
+        for c in cands:  # relative to the note
+            q = (src.parent / c).resolve()
+            if q.exists() and VAULT in q.parents: return q
+        hits = by_stem.get(Path(t).name.lower(), []) or by_stem.get(t.lower(), [])
+        if len(hits) == 1: return hits[0]
+        if len(hits) > 1: return 'AMBIGUOUS'
+        return None
+
+    for p in all_files:
+        if p.suffix != '.md': continue
+        r = rel(p)
+        text = p.read_text(encoding='utf-8')
+        try: meta, body = frontmatter(text)
+        except yaml.YAMLError as e: errs.append(f'{r}: YAML error {e}'); continue
+        is_tpl = r.startswith(TEMPLATE_DIR)
+        if not is_tpl and r not in ROOT_OK - {'index.md', 'hot.md'}:
+            if meta is None: errs.append(f'{r}: no frontmatter'); meta = {}
+            else:
+                for k in COMMON:
+                    if k not in meta or meta[k] in (None, ''): errs.append(f'{r}: missing {k}')
+                for k in BY_TYPE.get(meta.get('type'), []):
+                    if k not in meta or meta[k] is None: errs.append(f'{r}: {meta.get("type")} missing {k}')
+                i = str(meta.get('id', ''))
+                try: uuid.UUID(i)
+                except ValueError: errs.append(f'{r}: id is not a UUID')
+                if i in ids: errs.append(f'{r}: duplicate id with {ids[i]}')
+                ids[i] = r
+                if meta.get('status') not in STATUS: errs.append(f'{r}: bad status {meta.get("status")}')
+                if meta.get('visibility') not in VIS: errs.append(f'{r}: bad visibility')
+                if meta.get('type') == 'task':
+                    if meta.get('state') not in STATES: errs.append(f'{r}: bad task state {meta.get("state")}')
+                    if meta.get('verification') not in VERIF: errs.append(f'{r}: bad verification')
+                    if meta.get('state') == 'done' and not meta.get('evidence'): errs.append(f'{r}: done without evidence')
+                    if meta.get('state') == 'blocked' and not meta.get('waiting_on'): warns.append(f'{r}: blocked without waiting_on')
+                if 'Up:' not in body and r not in ROOT_OK: warns.append(f'{r}: no Up: link')
+        scan = '' if is_tpl else re.sub(r'`[^`\n]*`', '', text)   # ignore links shown as code
+        is_source = (meta or {}).get('type') == 'source'           # source copies stay unchanged: their old links only warn
+        report = warns if is_source else errs
+        for m in WIKI.finditer(scan):
+            hit = resolve(m.group(2), p)
+            if hit == 'AMBIGUOUS': report.append(f'{r}: ambiguous link [[{m.group(2)}]] — use the vault path')
+            elif hit is None: report.append(f'{r}: broken link [[{m.group(2)}]]')
+            else:
+                k = rel(hit)
+                if k in inbound and k != r: inbound[k] += 1
+        for m in MDLINK.finditer(scan):
+            t = m.group(1)
+            if re.match(r'^[a-z]+:', t, re.I) or t.startswith('#'): continue
+            hit = resolve(t.split('#')[0].replace('%20', ' '), p)
+            if hit in (None, 'AMBIGUOUS'): report.append(f'{r}: broken markdown link ({t})')
+            else:
+                k = rel(hit)
+                if k in inbound and k != r: inbound[k] += 1
+    for k, n in inbound.items():
+        if n == 0 and k not in ROOT_OK and not k.startswith(TEMPLATE_DIR) and not k.startswith('02-Planning/daily/'):
+            warns.append(f'{k}: orphan (no note links to it)')
+    for w in warns: print('WARN ', w)
+    for e in errs: print('ERROR', e)
+    print(f'checked {sum(1 for p in all_files if p.suffix == ".md")} notes · {len(errs)} errors · {len(warns)} warnings')
+    return 1 if errs else 0
+
+if __name__ == '__main__':
+    if len(sys.argv) < 2 or sys.argv[1] != 'check':
+        print(__doc__); sys.exit(2)
+    sys.exit(check())

@@ -1,0 +1,19 @@
+filters:
+  and:
+    - file.inFolder("02-Planning/tasks")
+    - 'type == "task"'
+    - or:
+        - 'state == "doing"'
+        - and:
+            - 'state == "todo"'
+            - 'due <= today()'
+views:
+  - type: table
+    name: Today
+    order:
+      - file.name
+      - state
+      - due
+      - owner
+      - project
+      - verification

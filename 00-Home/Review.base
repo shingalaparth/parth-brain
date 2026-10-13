@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.inFolder("02-Planning/tasks")
+    - 'type == "task"'
+    - 'state == "verify"'
+views:
+  - type: table
+    name: Review
+    order:
+      - file.name
+      - state
+      - due
+      - owner
+      - project
+      - verification

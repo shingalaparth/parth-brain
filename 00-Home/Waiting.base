@@ -1,0 +1,14 @@
+filters:
+  and:
+    - file.inFolder("02-Planning/tasks")
+    - 'type == "task"'
+    - 'state == "blocked"'
+views:
+  - type: table
+    name: Waiting
+    order:
+      - file.name
+      - waiting_on
+      - owner
+      - project
+      - due
