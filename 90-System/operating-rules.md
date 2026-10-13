@@ -36,5 +36,5 @@ owner-confirmed · measured / artifact-verified · reported · interpretation ·
 
 ## Maintenance
 - `python 90-System/tools/brain.py check` must pass after every change (read-only; nonzero exit on errors).
-- Git commits after meaningful changes. Off-device backup is **not configured yet** — local Git is not protection against drive failure.
+- Git commits after meaningful changes — **local only. Never push to GitHub or any remote, never add a remote, never create repos or PRs (Parth 2026-10-13).** Off-device backup is **not configured yet** — local Git is not protection against drive failure.
 - Archive superseded notes to `99-Archive/` keeping their `id`.
