@@ -38,3 +38,5 @@ Specs (cuts, hooks, card positions, music, product handles) live in `ready25_spe
 - QA: 8–9 frames per output into `_check-frames\`; check hook readable, product not covered, price = live PDP, no banned words.
 - Product matching: download website images, put frame crops next to catalog photos, compare by eye; only use exact matches with the colour in stock.
 - Music source: Mixkit (free stock music license, commercial use). Tracks in `_edits\_music\` (38).
+
+- AI skill for this method: `.claude/skills/diorin-video-editing/SKILL.md` (Pillow + ffmpeg; HyperFrames version archived).
