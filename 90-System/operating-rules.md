@@ -24,6 +24,8 @@ Chain for every topic: **context → evidence → interpretation → decision �
 - Task states: todo · doing · blocked · verify · done · canceled. Backlog may be undated; committed tasks have real dates; recurring work = one task per occurrence.
 - `done` needs `evidence` that proves `completion`; `verification`: reported | verified | none.
 
+- Unchanged copies of outside sources (e.g. Mehul's brain) go in a dated folder under the company's `evidence/sources/` and are listed in `90-System/raw-imports.txt` + the import manifest. Never edit them; re-import into a new dated folder.
+
 ## Claims
 owner-confirmed · measured / artifact-verified · reported · interpretation · hypothesis — label which.
 

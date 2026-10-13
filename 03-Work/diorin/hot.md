@@ -18,6 +18,12 @@ Up: [[03-Work/diorin/index|index]]
 - **Footage left:** ≈30 fully-different videos ([[03-Work/diorin/strategy/remaining-footage-backlog|backlog]]). No footage: mangalsutra, H Charm, Elegant Crystal Drop (worn), new arrivals.
 - **Waiting on owner:** see Waiting view in [[00-Home/Home|Home]].
 
+## From Mehul's brain (read 2026-10-13)
+- Relaunch runs in **INR account `25809647898640333`, pixel 2.0**; budget **₹6,000/day**; **Reels ON** for video; Gift ad set all genders to 10 Nov → [[03-Work/diorin/strategy/meta-relaunch-campaign-plan|plan]].
+- **Mangalsutra campaigns live since 13 Oct** (Campaign 0 + 25-video test + Collection Motion).
+- **Owner will raise sub-₹700 prices before launch** → re-render affected price cards ([[02-Planning/tasks/2026-10-13-rerender-after-price-rise|task]]).
+- Business context for creative: [[03-Work/diorin/context/diorin-business-context|audience, position, quality bar]] · full import: [[03-Work/diorin/evidence/mehul-brain-import|Mehul brain import]].
+
 ## Lessons (don't repeat)
 - Burned-in creator captions can carry banned claims ("the kind of gift she never takes off").
 - Many clips open with split-screen/collage/blur — QA frame 0.

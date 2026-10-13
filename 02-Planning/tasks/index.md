@@ -21,9 +21,10 @@ The only editable task system. Views: [[00-Home/Home|Home]].
 - [[02-Planning/tasks/2026-10-13-next-batch-backlog|Make next batch from the remaining-footage backlog]] — todo
 - [[02-Planning/tasks/2026-10-13-shoot-brief|Write a shoot brief for products with no footage]] — todo
 - [[02-Planning/tasks/2026-10-13-decision-offer-text|Diorin owner: approve "% OFF" ad text + genuine compare-at prices]] — blocked
-- [[02-Planning/tasks/2026-10-13-decision-festive-adset|Diorin owner: festive ad set + audience; budget ₹600 or ₹480]] — blocked
+- [[02-Planning/tasks/2026-10-13-decision-festive-adset|Diorin owner: festive/gift ad set + budget]] — done
 - [[02-Planning/tasks/2026-10-13-creator-rights|Confirm creator usage rights + vox-pop passer-by release]] — blocked
 - [[02-Planning/tasks/2026-10-13-ready25-holds|Resolve READY-25 holds (#21 gold sold out, #11 "307 orders" truth, look-alike designs)]] — blocked
 - [[02-Planning/tasks/2026-10-13-site-typos|Report diorin.com title typos ("Snack" → "Snake") to the site owner]] — todo
 - [[02-Planning/tasks/2026-10-25-karwa-chauth-copy-stop|Pause Karwa Chauth ads (READY-25 #01)]] — todo
 - [[02-Planning/tasks/2026-11-05-bhai-dooj-copy-stop|Pause Bhai Dooj ads (BATCH-2 HOOK-08)]] — todo
+- [[02-Planning/tasks/2026-10-13-rerender-after-price-rise|Re-render price cards after Diorin raises sub-₹700 prices]] — blocked

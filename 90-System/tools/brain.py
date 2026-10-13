@@ -15,6 +15,9 @@ VAULT = Path(__file__).resolve().parents[2]
 SKIP_DIRS = {'.git', '.obsidian', '.trash', '99-Archive'}
 TEMPLATE_DIR = '90-System/templates'
 ROOT_OK = {'AGENTS.md', 'CLAUDE.md', 'README.md', 'index.md', 'hot.md'}
+RAW_FILE = VAULT / '90-System' / 'raw-imports.txt'
+RAW = [l.strip().rstrip('/') + '/' for l in (RAW_FILE.read_text(encoding='utf-8').splitlines() if RAW_FILE.exists() else []) if l.strip() and not l.startswith('#')]
+def is_raw(r): return any(r.startswith(x) for x in RAW)
 COMMON = ['id', 'title', 'type', 'status', 'created', 'updated', 'visibility']
 BY_TYPE = {'task': ['state', 'owner', 'project', 'completion', 'verification'], 'project': ['state', 'owner', 'completion'],
            'goal': ['outcome', 'measure'], 'decision': ['reason', 'approved_by', 'effective'], 'learning': ['source', 'interpretation'],
@@ -64,9 +67,12 @@ def check():
         r = rel(p)
         text = p.read_text(encoding='utf-8')
         try: meta, body = frontmatter(text)
-        except yaml.YAMLError as e: errs.append(f'{r}: YAML error {e}'); continue
+        except yaml.YAMLError as e:
+            if is_raw(r): continue
+            errs.append(f'{r}: YAML error {e}'); continue
         is_tpl = r.startswith(TEMPLATE_DIR)
-        if not is_tpl and r not in ROOT_OK - {'index.md', 'hot.md'}:
+        raw_copy = is_raw(r)
+        if not is_tpl and not raw_copy and r not in ROOT_OK - {'index.md', 'hot.md'}:
             if meta is None: errs.append(f'{r}: no frontmatter'); meta = {}
             else:
                 for k in COMMON:
@@ -88,7 +94,8 @@ def check():
                 if 'Up:' not in body and r not in ROOT_OK: warns.append(f'{r}: no Up: link')
         scan = '' if is_tpl else re.sub(r'`[^`\n]*`', '', text)   # ignore links shown as code
         is_source = (meta or {}).get('type') == 'source'           # source copies stay unchanged: their old links only warn
-        report = warns if is_source else errs
+        report = warns if (is_source or raw_copy) else errs
+        if raw_copy: scan = ''   # raw copies keep the source vault's links; not validated here
         for m in WIKI.finditer(scan):
             hit = resolve(m.group(2), p)
             if hit == 'AMBIGUOUS': report.append(f'{r}: ambiguous link [[{m.group(2)}]] — use the vault path')
@@ -105,7 +112,7 @@ def check():
                 k = rel(hit)
                 if k in inbound and k != r: inbound[k] += 1
     for k, n in inbound.items():
-        if n == 0 and k not in ROOT_OK and not k.startswith(TEMPLATE_DIR) and not k.startswith('02-Planning/daily/'):
+        if n == 0 and k not in ROOT_OK and not is_raw(k) and not k.startswith(TEMPLATE_DIR) and not k.startswith('02-Planning/daily/'):
             warns.append(f'{k}: orphan (no note links to it)')
     for w in warns: print('WARN ', w)
     for e in errs: print('ERROR', e)

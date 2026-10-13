@@ -1,0 +1,3 @@
+week_start,revenue_inr,ad_spend_inr,blended_roas,orders,aov_inr,cvr_pct,atc_to_purchase_pct,rto_pct,ig_followers,gsc_clicks_per_day,notes
+TARGET,ramp 175000 now -> 280000 by Jan27 (=12L/mo checkpoint),100000-200000,>=2.0,>=175,>=1100,>=1.2,>=20,<=15,+700/wk,>=35,thresholds from economics.md & kill-criteria.md; revenue target rises ~4%/wk
+2026-07-06,,,,,,,,,,,first cycle - fill from walkthrough
