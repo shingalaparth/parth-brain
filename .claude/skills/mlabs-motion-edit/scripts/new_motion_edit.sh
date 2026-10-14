@@ -4,7 +4,7 @@
 #   - creates  D:\Exported video from capcut\Mehul_labs\Ai edits\<New Folder Name>\
 #   - copies the template code (this skill) + fonts/three.js/gsap (from the last approved project)
 #   - saves the voiceover in source/, makes analysis/vo48.wav, word timings, and the tightened voice.wav
-# After this: write the scenes (index.html text + scene3d.mjs props) from analysis/words.json.
+# After this: write the scenes (index.html text + scene3d.mjs props) from the printed speech chunks + analysis/words-check.json.
 set -euo pipefail
 SKILL="$(cd "$(dirname "$0")" && pwd)"
 EDITS="${MLABS_EDITS:-D:/Exported video from capcut/Mehul_labs/Ai edits}"
@@ -30,4 +30,7 @@ DUR=$(python -c "print(round($VOICE_S + 0.2 + 1.9, 1))")   # voice starts at 0.2
 python "$P/analysis/make_music.py" "$DUR"
 echo
 echo "Ready: $P   (video length ~${DUR}s -> root data-duration; run build_audio.py $DUR after editing its events)"
-echo "Next: compare words-orig vs words-check (every word must survive), then time the scenes from words-check.json (+0.2 s voice offset)."
+echo
+python "$SKILL/speech_chunks.py" "$P/public/audio/voice.wav" 0.2
+echo
+echo "Next: anchor the scenes to the speech chunk starts above (exact, video time). Use words-check.json only for the order of words inside a chunk (Whisper drifts up to 0.3 s)."
