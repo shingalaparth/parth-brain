@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Motion Edit of MLabs 1 — D2C infrastructure</title>
+    <script src="public/vendor/gsap.min.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./public/vendor/three/three.module.js",
+          "three/addons/": "./public/vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      @font-face { font-family: Montserrat; src: url('public/fonts/Montserrat-Medium.ttf') format('truetype'); font-weight: 500; font-display: block; }
+      @font-face { font-family: Montserrat; src: url('public/fonts/Montserrat-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: block; }
+      @font-face { font-family: Montserrat; src: url('public/fonts/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; font-display: block; }
+      @font-face { font-family: Montserrat; src: url('public/fonts/Montserrat-ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: block; }
+      @font-face { font-family: Manrope; src: url('public/fonts/manrope.woff2') format('woff2'); font-weight: 200 800; font-display: block; }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #f4f1e8; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: Montserrat, sans-serif; color: #131313; }
+      .layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; }
+
+      /* ---------- background ---------- */
+      #bg-base { position: absolute; inset: 0; background: radial-gradient(ellipse 85% 65% at 50% 46%, #fdfbf6 0%, #f6f2e8 48%, #e6dfcf 82%, #d3cab5 100%); }
+      #bg-beam { position: absolute; left: -300px; top: 520px; width: 1700px; height: 360px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.55) 45%, rgba(255,255,255,0) 100%); filter: blur(30px); opacity: 0.7; }
+      #grid { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; -webkit-mask-image: radial-gradient(ellipse 360px 520px at 540px 860px, #000 35%, transparent 100%); mask-image: radial-gradient(ellipse 360px 520px at 540px 860px, #000 35%, transparent 100%); }
+      #hex-tl { position: absolute; left: -70px; top: -60px; width: 420px; height: 420px; filter: drop-shadow(14px 22px 16px rgba(40,30,0,0.28)); }
+      #hex-br { position: absolute; left: 760px; top: 1560px; width: 420px; height: 420px; filter: blur(9px); opacity: 0.2; }
+      #logo-row { position: absolute; left: 0; top: 66px; width: 1080px; display: flex; justify-content: center; }
+      #logo { font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 12px 32px 14px; border-radius: 999px; box-shadow: 0 12px 28px rgba(19,19,19,0.22); }
+      #logo .y { color: #facc15; }
+
+      /* ---------- text ---------- */
+      .scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .t { position: absolute; white-space: nowrap; line-height: 1.05; }
+      .center { left: 0; width: 1080px; text-align: center; }
+      .small { font-weight: 500; font-size: 48px; color: #3a3a3a; letter-spacing: -0.01em; }
+      .mid { font-weight: 700; font-size: 76px; letter-spacing: -0.02em; }
+      .big { font-weight: 800; letter-spacing: -0.04em; }
+      .ink { color: #131313; text-shadow: 0 10px 26px rgba(19,19,19,0.12); }
+      .grad { background: linear-gradient(180deg, #2a2a2a 10%, #5f5f5f 70%, #777 100%); -webkit-background-clip: text; background-clip: text; color: transparent; padding: 0 0.04em 0.06em; }
+      .w { display: inline-block; }
+      .hl { position: relative; display: inline-block; isolation: isolate; }
+      .hl-bar { position: absolute; left: -0.06em; right: -0.06em; bottom: 0.06em; height: 0.46em; background: #facc15; border-radius: 0.1em; transform-origin: 0% 50%; z-index: -1; }
+      .strike { position: absolute; left: -3%; width: 106%; top: 46%; height: 20px; background: #facc15; border: 4px solid #131313; border-radius: 10px; transform-origin: 0% 50%; }
+
+      .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; align-items: center; gap: 26px; }
+      .row .word { font-weight: 800; font-size: 104px; letter-spacing: -0.04em; color: #131313; line-height: 1.05; text-shadow: 0 10px 26px rgba(19,19,19,0.12); }
+      .tick { width: 76px; height: 76px; border-radius: 50%; background: #facc15; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(19,19,19,0.18); flex: none; }
+      .tick svg { width: 44px; height: 44px; }
+
+      .chip-row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+      .chip { display: flex; align-items: center; gap: 22px; max-width: 920px; padding: 18px 36px 18px 18px; background: #131313; color: #ffffff; border-radius: 20px; font-weight: 600; font-size: 38px; line-height: 1.2; letter-spacing: -0.01em; box-shadow: 0 18px 36px rgba(19,19,19,0.28); }
+      .chip .num { width: 56px; height: 56px; border-radius: 50%; background: #facc15; color: #131313; font-weight: 800; font-size: 32px; display: flex; align-items: center; justify-content: center; flex: none; }
+      .chip .txt { white-space: normal; }
+
+      .mlabs { font-family: Manrope, sans-serif; font-weight: 800; letter-spacing: -0.03em; }
+
+      #gl-out { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+
+      /* ---------- outro ---------- */
+      #outro-bg { position: absolute; inset: 0; background: radial-gradient(circle 900px at 540px 760px, #232019 0%, #131313 55%, #0b0b0b 100%); }
+      .ring { position: absolute; left: 140px; top: 360px; width: 800px; height: 800px; border-radius: 50%; border: 3px solid rgba(250,204,21,0.55); }
+      #o-hex { position: absolute; left: 470px; top: 470px; width: 140px; height: 140px; }
+      #o-logo { position: absolute; left: 0; top: 630px; width: 1080px; display: flex; justify-content: center; font-family: Manrope, sans-serif; font-weight: 800; font-size: 118px; letter-spacing: -0.03em; overflow: hidden; padding: 10px 0 18px; }
+      #o-logo .l { display: inline-block; color: #ffffff; }
+      #o-logo .l.y { color: #facc15; }
+      #o-cta-row { position: absolute; left: 0; top: 840px; width: 1080px; display: flex; justify-content: center; }
+      #o-cta { position: relative; overflow: hidden; background: #facc15; color: #131313; font-weight: 700; font-size: 44px; padding: 28px 56px; border-radius: 999px; box-shadow: 0 18px 50px rgba(250,204,21,0.25); }
+      #o-cta-shine { position: absolute; top: -20px; left: 0; width: 120px; height: 160px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.75) 50%, rgba(255,255,255,0) 100%); }
+      #o-l1 { position: absolute; left: 0; top: 1030px; width: 1080px; text-align: center; font-weight: 700; font-size: 56px; color: #ffffff; letter-spacing: -0.02em; }
+      #o-l2 { position: absolute; left: 0; top: 1110px; width: 1080px; text-align: center; font-weight: 500; font-size: 44px; color: #d6d2c8; }
+      #o-url { position: absolute; left: 0; top: 1700px; width: 1080px; text-align: center; font-weight: 600; font-size: 40px; color: #bdb8ad; letter-spacing: 0.01em; }
+      #o-black { position: absolute; inset: 0; background: #000; opacity: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="motion-edit-of-mlabs-1" data-start="0" data-duration="34.6" data-fps="30" data-width="1080" data-height="1920">
+      <!-- background: cream wall, grid, honeycomb corners -->
+      <div id="bg" class="layer clip" data-start="0" data-duration="29.1" data-track-index="0">
+        <div id="bg-base"></div>
+        <div id="bg-beam"></div>
+        <svg id="grid" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="cell" width="110" height="110" patternUnits="userSpaceOnUse" x="35" y="40">
+              <path d="M110 0 L0 0 0 110" fill="none" stroke="rgba(19,19,19,0.13)" stroke-width="2" stroke-dasharray="7 9" />
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="1080" height="1920" fill="url(#cell)" />
+        </svg>
+        <svg id="hex-tl" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="170,40 262,93 262,199 170,252 78,199 78,93" fill="#131313" />
+          <polygon points="318,130 372,161 372,223 318,254 264,223 264,161" fill="#facc15" />
+          <polygon points="226,262 270,287 270,337 226,362 182,337 182,287" fill="#131313" />
+          <polygon points="80,250 108,266 108,298 80,314 52,298 52,266" fill="#facc15" opacity="0.9" />
+        </svg>
+        <svg id="hex-br" data-layout-allow-overflow viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="250,60 342,113 342,219 250,272 158,219 158,113" fill="#131313" />
+          <polygon points="140,230 194,261 194,323 140,354 86,323 86,261" fill="#131313" />
+          <polygon points="330,280 374,305 374,355 330,380 286,355 286,305" fill="#131313" />
+        </svg>
+      </div>
+
+      <!-- text scenes -->
+      <div id="text" data-layout-allow-occlusion class="layer clip" data-start="0" data-duration="29.1" data-track-index="1">
+        <!-- Product hai. Inventory hai. Shopify store bhi hai. -->
+        <section class="scene" id="s1">
+          <div class="row" style="top: 400px"><span class="word" id="s1-w1">Product</span><span class="tick" id="s1-t1"><svg viewBox="0 0 44 44"><path d="M9 23 L18 32 L36 12" fill="none" stroke="#131313" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></svg></span></div>
+          <div class="row" style="top: 545px"><span class="word" id="s1-w2">Inventory</span><span class="tick" id="s1-t2"><svg viewBox="0 0 44 44"><path d="M9 23 L18 32 L36 12" fill="none" stroke="#131313" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></svg></span></div>
+          <div class="row" style="top: 690px"><span class="word" id="s1-w3">Shopify store</span><span class="tick" id="s1-t3"><svg viewBox="0 0 44 44"><path d="M9 23 L18 32 L36 12" fill="none" stroke="#131313" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></svg></span></div>
+        </section>
+
+        <!-- But sales nahi aa rahi? -->
+        <section class="scene" id="s2">
+          <div class="t small center" id="s2-a" style="top: 520px">But</div>
+          <div class="t big center grad" id="s2-b" style="top: 560px; font-size: 240px">Sales</div>
+          <div class="t mid center ink" id="s2-c" style="top: 820px; font-size: 84px">nahi aa rahi?</div>
+        </section>
+
+        <!-- Ya problem ye hai ki -->
+        <section class="scene" id="s3">
+          <div class="t mid center" id="s3-line" style="top: 880px; font-size: 66px">
+            <span class="w">Ya</span> <span class="w">problem</span> <span class="w">ye</span> <span class="w">hai</span> <span class="w">ki…</span>
+          </div>
+        </section>
+
+        <!-- Meta Ads kaise run karein, budget kitna rakhein, aur orders ... pata hi nahi? -->
+        <section class="scene" id="s4" data-layout-allow-overflow>
+          <div class="chip-row" style="top: 400px"><div class="chip" id="chip1"><span class="num">1</span><span class="txt">Meta Ads kaise run karein?</span></div></div>
+          <div class="chip-row" style="top: 530px"><div class="chip" id="chip2"><span class="num">2</span><span class="txt">Budget kitna rakhein?</span></div></div>
+          <div class="chip-row" style="top: 660px"><div class="chip" id="chip3"><span class="num">3</span><span class="txt">Orders aane ke baad business kaise manage karein?</span></div></div>
+          <div class="t big center ink" id="s4-q" style="top: 860px; font-size: 118px">Pata hi nahi?</div>
+        </section>
+
+        <!-- Then you don't have a product problem. -->
+        <section class="scene" id="s5" data-layout-allow-overflow>
+          <div class="t small center" id="s5-a" style="top: 560px">Then you don't have a</div>
+          <div class="t center" id="s5-row" style="top: 615px">
+            <span class="hl big ink" id="s5-pp" style="font-size: 96px"><span class="w" id="s5-w1">Product</span> <span class="w" id="s5-w2">problem</span><span class="strike" id="s5-strike"></span></span>
+          </div>
+        </section>
+
+        <!-- You have a D2C infrastructure problem. -->
+        <section class="scene" id="s6">
+          <div class="t small center" id="s6-a" style="top: 460px">You have a</div>
+          <div class="t big center grad" id="s6-b" style="top: 500px; font-size: 250px">D2C</div>
+          <div class="t big center ink" id="s6-c" style="top: 770px; font-size: 112px"><span class="hl" id="s6-hl"><span class="hl-bar"></span>infrastructure</span></div>
+          <div class="t small center" id="s6-d" style="top: 905px">problem.</div>
+        </section>
+
+        <!-- Ads. Tracking. Automation. Fulfilment. Customer data. Retention. -->
+        <section class="scene" id="s7">
+          <div class="t big center ink" id="l1" style="top: 560px; font-size: 210px">Ads</div>
+          <div class="t big center ink" id="l2" style="top: 590px; font-size: 168px">Tracking</div>
+          <div class="t big center ink" id="l3" style="top: 600px; font-size: 150px">Automation</div>
+          <div class="t big center ink" id="l4" style="top: 600px; font-size: 150px">Fulfilment</div>
+          <div class="t big center ink" id="l5" style="top: 610px; font-size: 118px">Customer data</div>
+          <div class="t big center ink" id="l6" style="top: 590px; font-size: 168px">Retention</div>
+        </section>
+
+        <!-- In sab ka proper system nahi hoga, -->
+        <section class="scene" id="s8">
+          <div class="t small center" id="s8-a" style="top: 520px">In sab ka</div>
+          <div class="t big center ink" id="s8-b" style="top: 575px; font-size: 124px">proper system</div>
+          <div class="t mid center grad" id="s8-c" style="top: 725px; font-size: 88px">nahi hoga,</div>
+        </section>
+
+        <!-- toh product kitna bhi achha ho, growth difficult hogi. -->
+        <section class="scene" id="s9">
+          <div class="t mid center ink" id="s9-a" style="top: 470px; font-size: 78px">Product kitna bhi</div>
+          <div class="t mid center ink" id="s9-b" style="top: 565px; font-size: 78px">achha ho,</div>
+          <div class="t big center grad" id="s9-c" style="top: 540px; font-size: 230px">Growth</div>
+          <div class="t mid center ink" id="s9-d" style="top: 790px; font-size: 84px">difficult hogi.</div>
+        </section>
+
+        <!-- MLabs Growth helps you build the system behind your D2C brand. -->
+        <section class="scene" id="s10">
+          <div class="t center mlabs" id="s10-a" style="top: 440px; font-size: 140px"><span class="hl"><span class="hl-bar" id="s10-mbar"></span>Mlabs</span>Growth</div>
+          <div class="t small center" id="s10-b" style="top: 630px">helps you build</div>
+          <div class="t mid center ink" id="s10-c" style="top: 690px; font-size: 74px">the system behind</div>
+          <div class="t big center ink" id="s10-d" style="top: 780px; font-size: 100px"><span class="w">your</span> <span class="hl" id="s10-hl"><span class="hl-bar"></span>D2C brand</span></div>
+        </section>
+      </div>
+
+      <!-- 3D props (Three.js, rendered per frame from HyperFrames time) -->
+      <div id="gl" class="layer clip" data-start="0" data-duration="29.1" data-track-index="2">
+        <canvas id="gl-out" data-layout-allow-occlusion width="1080" height="1920"></canvas>
+      </div>
+
+      <!-- wordmark: opening only -->
+      <div id="top" class="layer clip" data-start="0" data-duration="3.5" data-track-index="3">
+        <div id="logo-row"><div id="logo"><span class="y">Mlabs</span>Growth</div></div>
+      </div>
+
+      <!-- end screen -->
+      <div id="outro" class="layer clip" data-start="28.75" data-duration="5.85" data-track-index="4">
+        <div id="outro-bg"></div>
+        <div class="ring" id="ring1"></div>
+        <div class="ring" id="ring2"></div>
+        <div class="ring" id="ring3"></div>
+        <div class="ring" id="ring4"></div>
+        <svg id="o-hex" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+          <polygon id="o-hex-line" points="70,8 124,39 124,101 70,132 16,101 16,39" fill="none" stroke="#facc15" stroke-width="8" stroke-linejoin="round" />
+          <polygon id="o-hex-core" points="70,44 93,57 93,83 70,96 47,83 47,57" fill="#facc15" />
+        </svg>
+        <div id="o-logo"><span class="l y">M</span><span class="l y">l</span><span class="l y">a</span><span class="l y">b</span><span class="l y">s</span><span class="l">G</span><span class="l">r</span><span class="l">o</span><span class="l">w</span><span class="l">t</span><span class="l">h</span></div>
+        <div id="o-cta-row"><div id="o-cta" data-layout-allow-overflow>Free 30-minute audit book karo →<span id="o-cta-shine"></span></div></div>
+        <div id="o-l1">Bring us your problem.</div>
+        <div id="o-l2">We'll tell you what to fix first.</div>
+        <div id="o-url">www.mlabsgrowth.com</div>
+        <div id="o-black"></div>
+      </div>
+
+      <audio id="voice" src="public/audio/voice.wav" data-start="0.2" data-duration="33.17" data-track-index="5" data-volume="1" preload="auto"></audio>
+      <audio id="music" src="public/audio/music.wav" data-start="0" data-duration="34.6" data-track-index="6" data-volume="1" preload="auto"></audio>
+      <audio id="sfx" src="public/audio/sfx.wav" data-start="0" data-duration="34.6" data-track-index="7" data-volume="1" preload="auto"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene } from './public/motion/scene3d.mjs';
+
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      let resolveBuild;
+      window.__hf.buildReady['mlabs-edit1-scene3d'] = new Promise((r) => (resolveBuild = r));
+
+      await Promise.all([
+        document.fonts.load('500 48px Montserrat'),
+        document.fonts.load('600 48px Montserrat'),
+        document.fonts.load('700 48px Montserrat'),
+        document.fonts.load('800 48px Montserrat'),
+        document.fonts.load('800 48px Manrope'),
+      ]);
+
+      const { renderAt } = await createScene({ out: document.getElementById('gl-out') });
+      window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
+
+      // ---------- text timeline (voiceover starts at 0.2 s) ----------
+      const tl = gsap.timeline({ paused: true });
+      const IN = { opacity: 0, y: 30, filter: 'blur(14px)' };
+      const ON = { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.45, ease: 'power3.out' };
+      const word = (sel, at, extra = {}) => tl.fromTo(sel, { ...IN, ...(extra.from || {}) }, { ...ON, ...(extra.to || {}) }, at);
+      const bigIn = (sel, at, d = 0.55) => word(sel, at, { from: { scale: 0.9, y: 40, filter: 'blur(22px)' }, to: { scale: 1, duration: d, ease: 'expo.out' } });
+      const pop = (sel, at) => tl.fromTo(sel, { scale: 0, rotation: -40 }, { scale: 1, rotation: 0, duration: 0.45, ease: 'back.out(2.4)' }, at);
+      const out = (sel, at, d = 0.28) => tl.to(sel, { opacity: 0, filter: 'blur(20px)', scale: 1.04, duration: d, ease: 'power2.in' }, at);
+      const swap = (sel, at, d = 0.14) => tl.to(sel, { opacity: 0, filter: 'blur(16px)', scale: 1.06, duration: d, ease: 'power2.in' }, at);
+
+      // opening wordmark, first 3.3 s only
+      tl.fromTo('#logo-row', { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power3.out' }, 0.05);
+      tl.to('#logo-row', { opacity: 0, y: -20, filter: 'blur(10px)', duration: 0.3, ease: 'power2.in' }, 3.05);
+
+      // S1
+      bigIn('#s1-w1', 0.2);
+      pop('#s1-t1', 0.48);
+      bigIn('#s1-w2', 1.08);
+      pop('#s1-t2', 1.36);
+      bigIn('#s1-w3', 2.02);
+      pop('#s1-t3', 2.42);
+      out('#s1', 3.08);
+      // S2
+      word('#s2-a', 3.28);
+      bigIn('#s2-b', 3.44);
+      word('#s2-c', 3.9);
+      out('#s2', 4.38, 0.24);
+      // S3
+      const s3w = document.querySelectorAll('#s3-line .w');
+      [4.58, 4.68, 5.06, 5.34, 5.64].forEach((at, i) => word(s3w[i], at, { to: { duration: 0.32 } }));
+      tl.to('#s3-line', { opacity: 0, y: -40, filter: 'blur(16px)', duration: 0.22, ease: 'power2.in' }, 5.76);
+      // S4
+      const chipIn = (sel, at) => tl.fromTo(sel, { opacity: 0, y: 46, scale: 0.88, filter: 'blur(10px)' }, { opacity: 1, y: 0, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.8)' }, at);
+      chipIn('#chip1', 5.86);
+      chipIn('#chip2', 7.68);
+      chipIn('#chip3', 8.92);
+      bigIn('#s4-q', 11.36, 0.45);
+      tl.to('#chip1, #chip2, #chip3, #s4-q', { y: -320, opacity: 0, filter: 'blur(18px)', duration: 0.26, ease: 'power2.in', stagger: 0.025 }, 11.84);
+      // S5
+      word('#s5-a', 11.98);
+      bigIn('#s5-w1', 12.82, 0.45);
+      bigIn('#s5-w2', 13.12, 0.4);
+      tl.fromTo('#s5-strike', { scaleX: 0 }, { scaleX: 1, duration: 0.24, ease: 'power2.out' }, 13.3);
+      tl.to('#s5-pp', { color: '#8c8c8c', duration: 0.25 }, 13.32);
+      out('#s5', 13.62, 0.24);
+      // S6
+      word('#s6-a', 13.86);
+      bigIn('#s6-b', 14.28);
+      bigIn('#s6-c', 14.84, 0.45);
+      tl.fromTo('#s6-hl .hl-bar', { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: 'power2.out' }, 15.02);
+      word('#s6-d', 15.28);
+      out('#s6', 15.95, 0.22);
+      // S7 — one word per beat
+      const LIST = [16.16, 16.84, 17.5, 18.3, 19.1, 20.1];
+      LIST.forEach((at, i) => {
+        bigIn(`#l${i + 1}`, at, 0.4);
+        swap(`#l${i + 1}`, i < 5 ? LIST[i + 1] - 0.12 : 20.62);
+      });
+      // S8
+      word('#s8-a', 20.82);
+      bigIn('#s8-b', 21.36);
+      word('#s8-c', 21.98);
+      tl.to('#s8-b', { rotation: -4, y: 18, duration: 0.4, ease: 'power2.out' }, 22.0);
+      out('#s8', 22.58, 0.24);
+      // S9
+      word('#s9-a', 22.92);
+      word('#s9-b', 23.9);
+      tl.to('#s9-a, #s9-b', { opacity: 0, y: -40, filter: 'blur(14px)', duration: 0.2, ease: 'power2.in' }, 24.38);
+      bigIn('#s9-c', 24.6);
+      word('#s9-d', 24.78);
+      out('#s9', 25.52, 0.24);
+      // S10
+      bigIn('#s10-a', 25.8);
+      tl.fromTo('#s10-mbar', { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: 'power2.out' }, 26.0);
+      word('#s10-b', 26.44);
+      word('#s10-c', 27.32);
+      bigIn('#s10-d', 28.24, 0.4);
+      tl.fromTo('#s10-hl .hl-bar', { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: 'power2.out' }, 28.4);
+      out('#s10', 28.76, 0.22);
+
+      // background life
+      tl.fromTo('#hex-tl', { rotation: -3, y: 0 }, { rotation: 3, y: 14, duration: 29, ease: 'sine.inOut' }, 0);
+      tl.fromTo('#bg-beam', { x: -60, rotation: -24 }, { x: 60, rotation: -20, duration: 29, ease: 'none' }, 0);
+
+      // ---------- end screen ----------
+      tl.fromTo('#outro-bg', { opacity: 0 }, { opacity: 1, duration: 0.3, ease: 'power1.inOut' }, 28.75);
+      ['#ring1', '#ring2', '#ring3', '#ring4'].forEach((r, i) => {
+        tl.fromTo(r, { scale: 0.18, opacity: 0.6 }, { scale: 2.4, opacity: 0, duration: 3.0, ease: 'power1.out' }, 28.95 + i * 0.8);
+      });
+      tl.fromTo('#o-hex-line', { strokeDasharray: 380, strokeDashoffset: 380 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 28.92);
+      tl.fromTo('#o-hex-core', { scale: 0, transformOrigin: '50% 50%' }, { scale: 1, duration: 0.45, ease: 'back.out(2.2)' }, 29.25);
+      tl.fromTo('#o-logo .l', { yPercent: 115, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.5, ease: 'expo.out', stagger: 0.03 }, 29.0);
+      tl.fromTo('#o-cta', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.9)' }, 29.6);
+      tl.fromTo('#o-cta-shine', { x: -160, skewX: -20 }, { x: 860, skewX: -20, duration: 0.85, ease: 'power2.inOut' }, 30.3);
+      word('#o-l1', 30.74);
+      word('#o-l2', 31.7);
+      word('#o-url', 32.1);
+      tl.fromTo('#o-cta-shine', { x: -160, skewX: -20 }, { x: 860, skewX: -20, duration: 0.85, ease: 'power2.inOut', immediateRender: false }, 33.0);
+      tl.fromTo('#o-black', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power1.in' }, 34.15);
+
+      renderAt(0);
+      window.__timelines['motion-edit-of-mlabs-1'] = tl;
+      resolveBuild();
+    </script>
+  </body>
+</html>

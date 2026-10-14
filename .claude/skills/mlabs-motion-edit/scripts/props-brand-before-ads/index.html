@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1080, height=1920">
+    <title>MlabsGrowth — Brand before ads</title>
+    <script src="public/vendor/gsap.min.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./public/vendor/three/three.module.js",
+          "three/addons/": "./public/vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      @font-face { font-family: Montserrat; src: url('public/fonts/Montserrat-Medium.ttf') format('truetype'); font-weight: 500; font-display: block; }
+      @font-face { font-family: Montserrat; src: url('public/fonts/Montserrat-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: block; }
+      @font-face { font-family: Montserrat; src: url('public/fonts/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; font-display: block; }
+      @font-face { font-family: Montserrat; src: url('public/fonts/Montserrat-ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: block; }
+      @font-face { font-family: Manrope; src: url('public/fonts/manrope.woff2') format('woff2'); font-weight: 200 800; font-display: block; }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #f4f1e8; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: Montserrat, sans-serif; color: #131313; }
+      .layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; }
+
+      /* ---------- background ---------- */
+      #bg-base { position: absolute; inset: 0; background: radial-gradient(ellipse 85% 65% at 50% 46%, #fdfbf6 0%, #f6f2e8 48%, #e6dfcf 82%, #d3cab5 100%); }
+      #bg-beam { position: absolute; left: -300px; top: 520px; width: 1700px; height: 360px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.55) 45%, rgba(255,255,255,0) 100%); transform-origin: 50% 50%; filter: blur(30px); opacity: 0.7; }
+      #grid { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; -webkit-mask-image: radial-gradient(ellipse 360px 520px at 540px 860px, #000 35%, transparent 100%); mask-image: radial-gradient(ellipse 360px 520px at 540px 860px, #000 35%, transparent 100%); }
+      #bulb-glow { position: absolute; inset: 0; background: radial-gradient(circle 760px at 540px 1180px, rgba(250,204,21,0.55) 0%, rgba(250,204,21,0.18) 45%, rgba(250,204,21,0) 75%); opacity: 0; }
+      #hex-tl { position: absolute; left: -70px; top: -60px; width: 420px; height: 420px; filter: drop-shadow(14px 22px 16px rgba(40,30,0,0.28)); }
+      #hex-br { position: absolute; left: 760px; top: 1560px; width: 420px; height: 420px; filter: blur(9px); opacity: 0.2; }
+      #logo-row { position: absolute; left: 0; top: 66px; width: 1080px; display: flex; justify-content: center; }
+      #logo { font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 12px 32px 14px; border-radius: 999px; box-shadow: 0 12px 28px rgba(19,19,19,0.22); }
+      #logo .y { color: #facc15; }
+
+      /* ---------- text ---------- */
+      .scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .t { position: absolute; white-space: nowrap; line-height: 1.05; }
+      .center { left: 0; width: 1080px; text-align: center; }
+      .small { font-weight: 500; font-size: 48px; color: #3a3a3a; letter-spacing: -0.01em; }
+      .mid { font-weight: 700; font-size: 74px; letter-spacing: -0.02em; }
+      .big { font-weight: 800; letter-spacing: -0.04em; }
+      .ink { color: #131313; text-shadow: 0 10px 26px rgba(19,19,19,0.12); }
+      .grad { background: linear-gradient(180deg, #2a2a2a 10%, #5f5f5f 70%, #777 100%); -webkit-background-clip: text; background-clip: text; color: transparent; padding: 0 0.04em 0.06em; }
+      .w { display: inline-block; }
+      .hl { position: relative; display: inline-block; isolation: isolate; }
+      .hl-bar { position: absolute; left: -0.06em; right: -0.06em; bottom: 0.06em; height: 0.46em; background: #facc15; border-radius: 0.1em; transform-origin: 0% 50%; z-index: -1; }
+      .strike { position: absolute; left: -5%; width: 110%; top: 46%; height: 20px; background: #facc15; border: 4px solid #131313; border-radius: 10px; transform-origin: 0% 50%; }
+
+      .chip-row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+      .chip { display: flex; align-items: center; gap: 22px; padding: 18px 36px 18px 18px; background: #131313; color: #ffffff; border-radius: 20px; font-weight: 600; font-size: 38px; letter-spacing: -0.01em; box-shadow: 0 18px 36px rgba(19,19,19,0.28); }
+      .chip .num { width: 56px; height: 56px; border-radius: 50%; background: #facc15; color: #131313; font-weight: 800; font-size: 32px; display: flex; align-items: center; justify-content: center; }
+
+      #lens { position: absolute; inset: 0; width: 100%; height: 100%; display: none; background: radial-gradient(circle at 50% 45%, #fffdf3 0%, #fbf3d2 100%); }
+      #lens-inner { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+      #gl-out { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+
+      /* ---------- outro ---------- */
+      #outro-bg { position: absolute; inset: 0; background: radial-gradient(circle 900px at 540px 860px, #232019 0%, #131313 55%, #0b0b0b 100%); }
+      .ring { position: absolute; left: 140px; top: 460px; width: 800px; height: 800px; border-radius: 50%; border: 3px solid rgba(250,204,21,0.55); }
+      #o-hex { position: absolute; left: 470px; top: 600px; width: 140px; height: 140px; }
+      #o-logo { position: absolute; left: 0; top: 770px; width: 1080px; display: flex; justify-content: center; font-family: Manrope, sans-serif; font-weight: 800; font-size: 118px; letter-spacing: -0.03em; overflow: hidden; padding: 10px 0 18px; }
+      #o-logo .l { display: inline-block; color: #ffffff; }
+      #o-logo .l.y { color: #facc15; }
+      #o-tag { position: absolute; left: 0; top: 935px; width: 1080px; text-align: center; font-weight: 500; font-size: 42px; color: #d6d2c8; }
+      #o-cta-row { position: absolute; left: 0; top: 1110px; width: 1080px; display: flex; justify-content: center; }
+      #o-cta { position: relative; overflow: hidden; background: #facc15; color: #131313; font-weight: 700; font-size: 46px; padding: 30px 60px; border-radius: 999px; box-shadow: 0 18px 50px rgba(250,204,21,0.25); }
+      #o-cta-shine { position: absolute; top: -20px; left: 0; width: 120px; height: 160px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.75) 50%, rgba(255,255,255,0) 100%); }
+      #o-url { position: absolute; left: 0; top: 1700px; width: 1080px; text-align: center; font-weight: 600; font-size: 40px; color: #bdb8ad; letter-spacing: 0.01em; }
+      #o-black { position: absolute; inset: 0; background: #000; opacity: 0; }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-tsdx" id="root" data-composition-id="mlabs-motion-clarity" data-start="0" data-duration="34.6" data-fps="30" data-width="1080" data-height="1920">
+      <!-- background: cream wall, grid, honeycomb corners, wordmark -->
+      <div data-hf-id="hf-ybtq" id="bg" class="layer clip" data-start="0" data-duration="30.7" data-track-index="0">
+        <div data-hf-id="hf-fms6" id="bg-base"></div>
+        <div data-hf-id="hf-jim8" id="bg-beam"></div>
+        <svg data-hf-id="hf-2omy" id="grid" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs data-hf-id="hf-mh0t">
+            <pattern data-hf-id="hf-xma5" id="cell" width="110" height="110" patternUnits="userSpaceOnUse" x="35" y="40">
+              <path data-hf-id="hf-etmq" d="M110 0 L0 0 0 110" fill="none" stroke="rgba(19,19,19,0.13)" stroke-width="2" stroke-dasharray="7 9" />
+            </pattern>
+          </defs>
+          <rect data-hf-id="hf-djkw" x="0" y="0" width="1080" height="1920" fill="url(#cell)" />
+        </svg>
+        <div data-hf-id="hf-d8zm" id="bulb-glow"></div>
+        <svg data-hf-id="hf-t4ap" id="hex-tl" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <polygon data-hf-id="hf-kkfo" points="170,40 262,93 262,199 170,252 78,199 78,93" fill="#131313" />
+          <polygon data-hf-id="hf-cxdn" points="318,130 372,161 372,223 318,254 264,223 264,161" fill="#facc15" />
+          <polygon data-hf-id="hf-j71a" points="226,262 270,287 270,337 226,362 182,337 182,287" fill="#131313" />
+          <polygon data-hf-id="hf-65d2" points="80,250 108,266 108,298 80,314 52,298 52,266" fill="#facc15" opacity="0.9" />
+        </svg>
+        <svg data-hf-id="hf-zv3y" id="hex-br" data-layout-allow-overflow="" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <polygon data-hf-id="hf-bqq8" points="250,60 342,113 342,219 250,272 158,219 158,113" fill="#131313" />
+          <polygon data-hf-id="hf-2f4k" points="140,230 194,261 194,323 140,354 86,323 86,261" fill="#131313" />
+          <polygon data-hf-id="hf-zfse" points="330,280 374,305 374,355 330,380 286,355 286,305" fill="#131313" />
+        </svg>
+      </div>
+
+      <!-- text scenes -->
+      <div data-hf-id="hf-bjbp" id="text" data-layout-allow-occlusion="" class="layer clip" data-start="0" data-duration="30.7" data-track-index="1">
+        <section data-hf-id="hf-mcnq" class="scene" id="s1">
+          <div data-hf-id="hf-mj9i" class="t small" id="s1-a" style="left: 205px; top: 548px">We don't</div>
+          <div data-hf-id="hf-flo2" class="t small" id="s1-b" style="left: 640px; top: 548px">start with</div>
+          <div data-hf-id="hf-0hur" class="t big center grad" id="s1-c" style="top: 590px; font-size: 250px">Ads</div>
+        </section>
+
+        <section data-hf-id="hf-iejp" class="scene" id="s2">
+          <div data-hf-id="hf-7l2i" class="t small" id="s2-a" style="left: 140px; top: 600px">We</div>
+          <div data-hf-id="hf-d70m" class="t mid ink" id="s2-b" style="left: 140px; top: 662px">start with</div>
+          <div data-hf-id="hf-1x79" class="t big ink" id="s2-c" style="left: 140px; top: 748px; font-size: 128px">Your Brand</div>
+        </section>
+
+        <section data-hf-id="hf-hmvw" class="scene" id="s3">
+          <div data-hf-id="hf-5yxy" class="t small" id="s3-a" style="left: 118px; top: 470px">Most brands</div>
+          <div data-hf-id="hf-aojn" class="t mid ink" id="s3-b" style="left: 118px; top: 536px; font-size: 90px">start their</div>
+          <div data-hf-id="hf-m9jt" class="t big grad" id="s3-c" style="left: 110px; top: 628px; font-size: 150px">marketing</div>
+          <div data-hf-id="hf-sm6w" class="t small" id="s3-d" style="left: 122px; top: 800px">here.</div>
+        </section>
+
+        <section data-hf-id="hf-54df" class="scene" id="s4">
+          <div data-hf-id="hf-c8rk" class="t big center ink" id="s4-a" style="top: 560px; font-size: 180px">Budget</div>
+        </section>
+
+        <section data-hf-id="hf-yynm" class="scene" id="s5">
+          <div data-hf-id="hf-ikvi" class="t big center ink" id="s5-a" style="top: 530px; font-size: 150px">Platforms</div>
+        </section>
+
+        <section data-hf-id="hf-v0jl" class="scene" id="s6">
+          <div data-hf-id="hf-y535" class="t big center ink" id="s6-a" style="top: 470px; font-size: 156px">Content</div>
+          <div data-hf-id="hf-flhm" class="t mid center grad" id="s6-b" style="top: 650px; font-size: 100px">ideas</div>
+        </section>
+
+        <section data-hf-id="hf-dif9" class="scene" id="s7" data-layout-allow-overflow="">
+          <div data-hf-id="hf-o451" class="t mid center" id="s7-line" style="top: 880px; font-size: 62px">
+            <span data-hf-id="hf-jgsv" class="w">But</span> <span data-hf-id="hf-a3sz" class="w">before</span> <span data-hf-id="hf-952a" class="w">any</span> <span data-hf-id="hf-ner1" class="w">ad</span> <span data-hf-id="hf-2mla" class="w">goes</span> <span data-hf-id="hf-m76c" class="w">live…</span>
+          </div>
+          <div data-hf-id="hf-lcpw" class="t big center ink" id="s7-head" style="top: 420px; font-size: 160px">3 things</div>
+          <div data-hf-id="hf-gdn7" class="t small center" id="s7-sub" style="top: 600px">need to be clear</div>
+          <div data-hf-id="hf-zyyv" class="chip-row" style="top: 720px"><div data-hf-id="hf-s007" class="chip" id="chip1"><span data-hf-id="hf-kud6" class="num">1</span>Who exactly is your customer?</div></div>
+          <div data-hf-id="hf-9qmj" class="chip-row" style="top: 852px"><div data-hf-id="hf-ylwl" class="chip" id="chip2"><span data-hf-id="hf-l8o7" class="num">2</span>Why should they choose your brand?</div></div>
+          <div data-hf-id="hf-g1f3" class="chip-row" style="top: 984px"><div data-hf-id="hf-dv6f" class="chip" id="chip3"><span data-hf-id="hf-lmz8" class="num">3</span>What happens after they click?</div></div>
+        </section>
+
+        <section data-hf-id="hf-vk8c" class="scene" id="s8a">
+          <div data-hf-id="hf-ps1p" class="t small center" id="s8a-a" style="top: 520px">Without those</div>
+          <div data-hf-id="hf-z6co" class="t big center grad" id="s8a-b" style="top: 575px; font-size: 186px">Answers</div>
+        </section>
+
+        <section data-hf-id="hf-10d0" class="scene" id="s8b" data-layout-allow-overflow="">
+          <div data-hf-id="hf-95hx" class="t big center grad" id="s8b-a" style="top: 440px; font-size: 240px">Ads</div>
+          <div data-hf-id="hf-028q" class="t small center" id="s8b-b" style="top: 735px">don't build</div>
+          <div data-hf-id="hf-qp9a" class="t center" id="s8b-c-row" style="top: 790px">
+            <span data-hf-id="hf-in2x" class="hl big ink" id="s8b-c" style="font-size: 165px">Brands<span data-hf-id="hf-z9ah" class="strike" id="s8b-strike"></span></span>
+          </div>
+        </section>
+
+        <section data-hf-id="hf-ux26" class="scene" id="s9">
+          <div data-hf-id="hf-ri5y" class="t small center" id="s9-a" style="top: 560px">They just</div>
+          <div data-hf-id="hf-u4sc" class="t big center ink" id="s9-b" style="top: 620px; font-size: 140px"><span data-hf-id="hf-u2up" class="w" id="s9-burn">burn</span> <span data-hf-id="hf-gw4t" class="w" id="s9-budget">budget</span></div>
+        </section>
+
+        <section data-hf-id="hf-g5gy" class="scene" id="s10">
+          <div data-hf-id="hf-8qrb" class="t big center grad" id="s10-a" style="top: 410px; font-size: 200px">Clarity</div>
+          <div data-hf-id="hf-0rw1" class="t small center" id="s10-b" style="top: 640px; font-size: 52px; font-weight: 600">turns small budgets</div>
+          <div data-hf-id="hf-827z" class="t big center ink" id="s10-c" style="top: 712px; font-size: 104px"><span data-hf-id="hf-eozm" class="w">into</span> <span data-hf-id="hf-dpre" class="hl" id="s10-hl"><span data-hf-id="hf-fo49" class="hl-bar"></span>big brands</span></div>
+        </section>
+
+        <div data-hf-id="hf-un31" id="lens"><div data-hf-id="hf-qn0i" id="lens-inner"></div></div>
+      </div>
+
+      <!-- 3D props (Three.js, rendered per frame from HyperFrames time) -->
+      <div data-hf-id="hf-yen8" id="gl" class="layer clip" data-start="0" data-duration="30.7" data-track-index="2">
+        <canvas data-hf-id="hf-r1fy" id="gl-out" data-layout-allow-occlusion="" width="1080" height="1920"></canvas>
+      </div>
+
+      <!-- wordmark stays above the props -->
+      <div data-hf-id="hf-kp6p" id="top" class="layer clip" data-start="0" data-duration="30.7" data-track-index="3">
+        <div data-hf-id="hf-x5pz" id="logo-row"><div data-hf-id="hf-nfmf" id="logo"><span data-hf-id="hf-8zlt" class="y">Mlabs</span>Growth</div></div>
+      </div>
+
+      <!-- outro -->
+      <div data-hf-id="hf-er4i" id="outro" class="layer clip" data-start="30.15" data-duration="4.45" data-track-index="4">
+        <div data-hf-id="hf-hkmy" id="outro-bg"></div>
+        <div data-hf-id="hf-diuv" class="ring" id="ring1"></div>
+        <div data-hf-id="hf-2nd8" class="ring" id="ring2"></div>
+        <div data-hf-id="hf-5mmt" class="ring" id="ring3"></div>
+        <div data-hf-id="hf-m6qq" class="ring" id="ring4"></div>
+        <svg data-hf-id="hf-zwns" id="o-hex" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+          <polygon data-hf-id="hf-leg7" id="o-hex-line" points="70,8 124,39 124,101 70,132 16,101 16,39" fill="none" stroke="#facc15" stroke-width="8" stroke-linejoin="round" />
+          <polygon data-hf-id="hf-2vtu" id="o-hex-core" points="70,44 93,57 93,83 70,96 47,83 47,57" fill="#facc15" />
+        </svg>
+        <div data-hf-id="hf-hf1c" id="o-logo"><span data-hf-id="hf-6ydh" class="l y">M</span><span data-hf-id="hf-qkwi" class="l y">l</span><span data-hf-id="hf-oldd" class="l y">a</span><span data-hf-id="hf-psag" class="l y">b</span><span data-hf-id="hf-j12z" class="l y">s</span><span data-hf-id="hf-eh6c" class="l">G</span><span data-hf-id="hf-2srv" class="l">r</span><span data-hf-id="hf-yfek" class="l">o</span><span data-hf-id="hf-1lus" class="l">w</span><span data-hf-id="hf-0exp" class="l">t</span><span data-hf-id="hf-ytpl" class="l">h</span></div>
+        <div data-hf-id="hf-xikv" id="o-tag">Human-led. Brand-focused.</div>
+        <div data-hf-id="hf-ykki" id="o-cta-row"><div data-hf-id="hf-xmaz" id="o-cta" data-layout-allow-overflow="">Book your free audit call →<span data-hf-id="hf-40d2" id="o-cta-shine"></span></div></div>
+        <div data-hf-id="hf-1hpa" id="o-url">www.mlabsgrowth.com</div>
+        <div data-hf-id="hf-74hm" id="o-black"></div>
+      </div>
+
+      <audio data-hf-id="hf-xajw" id="voice" src="public/audio/voice.wav" data-start="0" data-duration="34.6" data-track-index="5" data-volume="1" preload="auto"></audio>
+      <audio data-hf-id="hf-j8c5" id="music" src="public/audio/music.wav" data-start="0" data-duration="34.6" data-track-index="6" data-volume="1" preload="auto"></audio>
+      <audio data-hf-id="hf-rkbi" id="sfx" src="public/audio/sfx.wav" data-start="0" data-duration="34.6" data-track-index="7" data-volume="1" preload="auto"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene } from './public/motion/scene3d.mjs';
+
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      let resolveBuild;
+      window.__hf.buildReady['mlabs-scene3d'] = new Promise((r) => (resolveBuild = r));
+
+      await Promise.all([
+        document.fonts.load('500 48px Montserrat'),
+        document.fonts.load('600 48px Montserrat'),
+        document.fonts.load('700 48px Montserrat'),
+        document.fonts.load('800 48px Montserrat'),
+        document.fonts.load('800 48px Manrope'),
+      ]);
+
+      // magnified copy of scene 2 for the lens, with a yellow highlight on "Your Brand"
+      const lensInner = document.getElementById('lens-inner');
+      const s2copy = document.getElementById('s2').cloneNode(true);
+      s2copy.removeAttribute('id');
+      s2copy.querySelectorAll('[id]').forEach((el) => {
+        el.classList.add(el.id);
+        el.removeAttribute('id');
+      });
+      const yb = s2copy.querySelector('.s2-c');
+      yb.innerHTML = '<span class="hl"><span class="hl-bar"></span>Your Brand</span>';
+      lensInner.appendChild(s2copy);
+
+      const { renderAt } = await createScene({
+        out: document.getElementById('gl-out'),
+        lens: document.getElementById('lens'),
+        lensInner,
+        bulbGlow: document.getElementById('bulb-glow'),
+      });
+      window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
+
+      // ---------- text timeline ----------
+      const tl = gsap.timeline({ paused: true });
+      const IN = { opacity: 0, y: 30, filter: 'blur(14px)' };
+      const ON = { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.45, ease: 'power3.out' };
+      const word = (sel, at, extra = {}) => tl.fromTo(sel, { ...IN, ...(extra.from || {}) }, { ...ON, ...(extra.to || {}) }, at);
+      const bigIn = (sel, at) => word(sel, at, { from: { scale: 0.9, y: 40, filter: 'blur(22px)' }, to: { scale: 1, duration: 0.55, ease: 'expo.out' } });
+      const out = (sel, at, d = 0.3) => tl.to(sel, { opacity: 0, filter: 'blur(20px)', scale: 1.04, duration: d, ease: 'power2.in' }, at);
+
+      // S1 — We don't start with ads.
+      word('#s1-a', 0.35);
+      word('#s1-b', 0.73);
+      bigIn('#s1-c', 1.12);
+      out('#s1', 1.92);
+      // S2 — We start with your brand.  (lens copy shares the classes)
+      word('#s2-a, .s2-a', 2.15);
+      word('#s2-b, .s2-b', 2.31);
+      bigIn('#s2-c, .s2-c', 2.9);
+      tl.fromTo('#lens .hl-bar', { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: 'power2.out' }, 3.1);
+      out('#s2', 3.98);
+      // S3 — Most brands start their marketing here.
+      word('#s3-a', 4.3);
+      word('#s3-b', 5.08);
+      bigIn('#s3-c', 5.6);
+      word('#s3-d', 6.0);
+      out('#s3', 6.64);
+      // S4 — Budget.
+      bigIn('#s4-a', 6.92);
+      out('#s4', 7.82, 0.25);
+      // S5 — Platforms.
+      bigIn('#s5-a', 8.02);
+      out('#s5', 9.06, 0.26);
+      // S6 — Content ideas.
+      bigIn('#s6-a', 9.28);
+      word('#s6-b', 9.66);
+      out('#s6', 10.86, 0.26);
+      // S7 — But before any ad goes live, three things need to be clear.
+      const s7w = document.querySelectorAll('#s7-line .w');
+      [11.15, 11.27, 11.55, 11.85, 12.13, 12.37].forEach((at, i) => word(s7w[i], at, { to: { duration: 0.35 } }));
+      tl.to('#s7-line', { opacity: 0, y: -40, filter: 'blur(16px)', duration: 0.3, ease: 'power2.in' }, 12.85);
+      bigIn('#s7-head', 13.13);
+      word('#s7-sub', 13.6);
+      const chipIn = (sel, at) => tl.fromTo(sel, { opacity: 0, y: 46, scale: 0.88, filter: 'blur(10px)' }, { opacity: 1, y: 0, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.8)' }, at);
+      tl.fromTo('#s7', { scale: 1 }, { scale: 1.05, duration: 8.3, ease: 'none' }, 13.1);
+      chipIn('#chip1', 14.93);
+      chipIn('#chip2', 17.18);
+      chipIn('#chip3', 19.28);
+      tl.to('#s7-head, #s7-sub, #chip1, #chip2, #chip3', { y: -320, opacity: 0, filter: 'blur(18px)', duration: 0.32, ease: 'power2.in', stagger: 0.03 }, 21.45);
+      // S8a — Without those answers,
+      word('#s8a-a', 21.85);
+      bigIn('#s8a-b', 22.35);
+      out('#s8a', 23.02, 0.26);
+      // S8b — ads don't build brands.
+      bigIn('#s8b-a', 23.17);
+      word('#s8b-b', 23.4);
+      bigIn('#s8b-c-row', 23.72);
+      tl.fromTo('#s8b-strike', { scaleX: 0 }, { scaleX: 1, duration: 0.28, ease: 'power2.out' }, 23.95);
+      tl.to('#s8b-c', { color: '#8c8c8c', duration: 0.3 }, 23.98);
+      out('#s8b', 24.78, 0.26);
+      // S9 — They just burn budget.
+      word('#s9-a', 24.95);
+      bigIn('#s9-burn', 25.37);
+      bigIn('#s9-budget', 25.7);
+      out('#s9', 26.6, 0.26);
+      // S10 — Clarity turns small budgets into big brands.
+      bigIn('#s10-a', 26.85);
+      word('#s10-b', 27.2);
+      bigIn('#s10-c', 28.32);
+      tl.fromTo('#s10-hl .hl-bar', { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: 'power2.out' }, 28.62);
+      out('#s10', 30.15, 0.3);
+
+      // background life
+      tl.fromTo('#hex-tl', { rotation: -3, y: 0 }, { rotation: 3, y: 14, duration: 30.5, ease: 'sine.inOut' }, 0);
+      tl.fromTo('#bg-beam', { x: -60, rotation: -24 }, { x: 60, rotation: -20, duration: 30.5, ease: 'none' }, 0);
+
+      // ---------- outro ----------
+      tl.fromTo('#outro-bg', { opacity: 0 }, { opacity: 1, duration: 0.35, ease: 'power1.inOut' }, 30.15);
+      ['#ring1', '#ring2', '#ring3', '#ring4'].forEach((r, i) => {
+        tl.fromTo(r, { scale: 0.18, opacity: 0.6 }, { scale: 2.4, opacity: 0, duration: 3.0, ease: 'power1.out' }, 30.4 + i * 0.75);
+      });
+      tl.fromTo('#o-hex-line', { strokeDasharray: 380, strokeDashoffset: 380 }, { strokeDashoffset: 0, duration: 0.7, ease: 'power2.inOut' }, 30.45);
+      tl.fromTo('#o-hex-core', { scale: 0, transformOrigin: '50% 50%' }, { scale: 1, duration: 0.45, ease: 'back.out(2.2)' }, 30.85);
+      tl.fromTo('#o-logo .l', { yPercent: 115, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.5, ease: 'expo.out', stagger: 0.035 }, 30.6);
+      word('#o-tag', 31.0);
+      tl.fromTo('#o-cta', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.55, ease: 'back.out(1.9)' }, 31.28);
+      tl.fromTo('#o-cta-shine', { x: -160, skewX: -20 }, { x: 760, skewX: -20, duration: 0.85, ease: 'power2.inOut' }, 32.1);
+      word('#o-url', 31.7);
+      tl.fromTo('#o-black', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power1.in' }, 34.15);
+
+      renderAt(0);
+      window.__timelines['mlabs-motion-clarity'] = tl;
+      resolveBuild();
+    </script>
+  </body>
+</html>

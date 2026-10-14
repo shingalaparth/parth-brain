@@ -10,5 +10,6 @@ Claude Code loads these automatically when working in this vault. Copied 2026-10
 | `meta-research` | Writing creative briefs from account winners + competitor ads |
 | `meta-audit` | Read-only scale / hold / stop read of ads |
 | `verification-before-shipping` | Fact-check numbers and claims before delivering |
+| `mlabs-motion-edit` | MLabs Growth 9:16 motion-graphics reels in the approved yellow 3D style: script review, ElevenLabs/Kokoro voice with silences cut, HyperFrames + Three.js props, wordmark only at the start and end, CRF-12 render + no-music copy. Written for Parth 2026-10-14 from his two approved edits (not from Mehul's vault). Template code is in `scripts/`. |
 
 Not copied (Mehul's own or account-changing): project-orientation, decision-rules, mehul-voice-and-style, failure-archaeology, hardest-open-problem, d2c-ads-plan, d2c-ads-launch, meta-launch, meta-cycle, meta-ads-stairway, meta-scaling-optimizer, ecom-brand-audit, ecom-profit-engine, mlabs-analytics, running-* (AI app, trend scan, weekly cycle).
