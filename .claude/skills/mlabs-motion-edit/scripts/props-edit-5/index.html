@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Motion Edit of MLabs 5 — AI assistant in your pocket</title>
+    <script src="public/vendor/gsap.min.js"></script>
+    <script src="public/kit/kit.js"></script>
+    <link rel="stylesheet" href="public/kit/kit.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./public/vendor/three/three.module.js",
+          "three/addons/": "./public/vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      #pocket { position: absolute; left: 170px; top: 1405px; width: 740px; height: 560px; filter: drop-shadow(0 -10px 26px rgba(30,40,70,0.28)); }
+      .qtext { position: absolute; left: 60px; width: 960px; text-align: center; white-space: normal; font-weight: 800; font-size: 66px; line-height: 1.08; letter-spacing: -0.03em; color: #131313; }
+      #links line { stroke: #131313; stroke-width: 5; stroke-dasharray: 4 16; stroke-linecap: round; }
+      .rowtxt { position: absolute; left: 350px; width: 680px; white-space: normal; font-weight: 800; font-size: 60px; line-height: 1.08; letter-spacing: -0.03em; color: #131313; }
+      .rowtxt .no { color: #ff5a4e; }
+      .xm { position: absolute; width: 80px; height: 80px; margin: -40px 0 0 -40px; border-radius: 50%; background: #ff5a4e; border: 5px solid #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(0,0,0,0.25); opacity: 0; }
+      .xm svg { width: 36px; height: 36px; }
+      #end-bg { position: absolute; inset: 0; background: radial-gradient(circle 760px at 540px 1080px, #fff6cf 0%, #f8f1df 40%, #efe7d4 75%, #e2d8c2 100%); }
+      #end-comb { position: absolute; inset: 0; opacity: 0.5; }
+      #end-glow { position: absolute; left: 140px; top: 700px; width: 800px; height: 800px; border-radius: 50%; background: radial-gradient(circle, rgba(250,204,21,0.55) 0%, rgba(250,204,21,0) 65%); }
+      #end-pill { font-family: Manrope, sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 14px 46px 18px; border-radius: 999px; box-shadow: 0 16px 40px rgba(19,19,19,0.3); }
+      #end-pill .y { color: #facc15; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="motion-edit-of-mlabs-5" data-start="0" data-duration="28.8" data-fps="30" data-width="1080" data-height="1920">
+      <!-- cream wall -->
+      <div id="bg" class="layer clip" data-start="0" data-duration="28.8" data-track-index="0">
+        <div class="bg-base"></div>
+        <div class="bg-beam" id="beam"></div>
+        <svg class="bg-grid" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="cell" width="110" height="110" patternUnits="userSpaceOnUse" x="35" y="40"><path d="M110 0 L0 0 0 110" fill="none" stroke="rgba(19,19,19,0.13)" stroke-width="2" stroke-dasharray="7 9" /></pattern></defs>
+          <rect x="0" y="0" width="1080" height="1920" fill="url(#cell)" />
+        </svg>
+        <svg class="hex-tl" id="hex-tl" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="170,40 262,93 262,199 170,252 78,199 78,93" fill="#131313" />
+          <polygon points="318,130 372,161 372,223 318,254 264,223 264,161" fill="#facc15" />
+          <polygon points="226,262 270,287 270,337 226,362 182,337 182,287" fill="#131313" />
+          <polygon points="80,250 108,266 108,298 80,314 52,298 52,266" fill="#facc15" opacity="0.9" />
+        </svg>
+        <svg class="hex-br" data-layout-allow-overflow viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="250,60 342,113 342,219 250,272 158,219 158,113" fill="#131313" />
+          <polygon points="140,230 194,261 194,323 140,354 86,323 86,261" fill="#131313" />
+          <polygon points="330,280 374,305 374,355 330,380 286,355 286,305" fill="#131313" />
+        </svg>
+      </div>
+
+      <!-- data links under the 3D -->
+      <div id="under" class="layer clip" data-start="0" data-duration="28.8" data-track-index="1">
+        <svg id="links" class="fill" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <line id="ln1" x1="205" y1="860" x2="540" y2="1190" /><line id="ln2" x1="875" y1="860" x2="540" y2="1190" />
+          <line id="ln3" x1="150" y1="1200" x2="540" y2="1190" /><line id="ln4" x1="930" y1="1200" x2="540" y2="1190" />
+          <line id="ln5" x1="215" y1="1540" x2="540" y2="1190" /><line id="ln6" x1="865" y1="1540" x2="540" y2="1190" />
+        </svg>
+      </div>
+
+      <!-- 3D props -->
+      <div id="gl" class="layer clip" data-start="0" data-duration="28.8" data-track-index="2">
+        <canvas id="gl-out" data-layout-allow-occlusion data-layout-allow-overflow width="1080" height="1920"></canvas>
+      </div>
+
+      <!-- jeans pocket (above the phone, so the phone sits inside it) -->
+      <div id="pk" class="layer clip" data-start="0" data-duration="28.8" data-track-index="3" data-layout-allow-overflow>
+        <svg id="pocket" data-layout-allow-overflow viewBox="0 0 740 560" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="denim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f73a8" /><stop offset="0.55" stop-color="#365a8f" /><stop offset="1" stop-color="#284574" /></linearGradient>
+            <pattern id="twill" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="12" height="12" fill="none" /><line x1="0" y1="0" x2="0" y2="12" stroke="rgba(255,255,255,0.09)" stroke-width="4" /></pattern>
+          </defs>
+          <path d="M8 18 Q370 -6 732 18 L706 420 L370 552 L34 420 Z" fill="url(#denim)" />
+          <path d="M8 18 Q370 -6 732 18 L706 420 L370 552 L34 420 Z" fill="url(#twill)" />
+          <path d="M30 44 Q370 22 710 44" fill="none" stroke="#e9a940" stroke-width="5" stroke-dasharray="14 9" />
+          <path d="M30 64 Q370 42 710 64" fill="none" stroke="#e9a940" stroke-width="5" stroke-dasharray="14 9" />
+          <path d="M52 400 L370 520 L688 400" fill="none" stroke="#e9a940" stroke-width="5" stroke-dasharray="14 9" />
+          <path d="M90 230 Q230 300 370 250 Q510 300 650 230" fill="none" stroke="#e9a940" stroke-width="5" stroke-dasharray="14 9" opacity="0.8" />
+          <circle cx="40" cy="36" r="13" fill="#c98a3a" stroke="#8a5a20" stroke-width="3" />
+          <circle cx="700" cy="36" r="13" fill="#c98a3a" stroke="#8a5a20" stroke-width="3" />
+        </svg>
+      </div>
+
+      <!-- text -->
+      <div id="text" data-layout-allow-occlusion class="layer clip" data-start="0" data-duration="28.8" data-track-index="4">
+        <!-- Socho, aapke business ka AI assistant aapki pocket mein ho. -->
+        <section class="scene" id="s1">
+          <div class="t small center" id="s1-a" style="top: 392px">Socho… aapke business ka</div>
+          <div class="t big center ink" id="s1-b" style="top: 448px; font-size: 128px"><span class="hl"><span class="hl-bar" id="s1-aibar"></span>AI</span> Assistant</div>
+          <div class="t mid center ink" id="s1-c" style="top: 600px; font-size: 72px">aapki <span class="hl"><span class="hl-bar" id="s1-pbar"></span>pocket</span> mein</div>
+        </section>
+        <!-- the three questions -->
+        <section class="scene" id="s2">
+          <div class="qtext" id="q1" style="top: 400px">“Is month sales kitni hui?”</div>
+          <div class="qtext" id="q2" style="top: 380px">“Best-selling product kaunsa hai?”</div>
+          <div class="qtext" id="q3" style="top: 380px">“Profit kahan <span class="red">leak</span> ho raha hai?”</div>
+        </section>
+        <!-- Bas poochho... connected business data ... in seconds -->
+        <section class="scene" id="s3">
+          <div class="t big center ink" id="s3-a" style="top: 410px; font-size: 150px">Bas poochho.</div>
+          <div class="t small center" id="s3-b" style="top: 400px">answer from your</div>
+          <div class="t mid center ink" id="s3-c" style="top: 460px; font-size: 80px">connected <span class="hl"><span class="hl-bar" id="s3-dbar"></span>business data</span></div>
+          <div class="t big center ink" id="s3-d" style="top: 420px; font-size: 140px">in <span class="hl"><span class="hl-bar" id="s3-sbar"></span>seconds</span></div>
+        </section>
+        <!-- No Excel hunting. No jumping between dashboards. No waiting for reports. -->
+        <section class="scene" id="s4">
+          <div class="t big center grad" id="s4-h" style="top: 420px; font-size: 130px">NO MORE…</div>
+          <div class="rowtxt" id="r1" style="top: 722px"><span class="no">No</span> Excel hunting.</div>
+          <div class="rowtxt" id="r2" style="top: 990px"><span class="no">No</span> jumping between dashboards.</div>
+          <div class="rowtxt" id="r3" style="top: 1290px"><span class="no">No</span> waiting for reports.</div>
+          <div class="xm" id="x1" style="left: 300px; top: 670px"><svg viewBox="0 0 36 36"><path d="M8 8 L28 28 M28 8 L8 28" stroke="#fff" stroke-width="7" stroke-linecap="round" /></svg></div>
+          <div class="xm" id="x2" style="left: 300px; top: 970px"><svg viewBox="0 0 36 36"><path d="M8 8 L28 28 M28 8 L8 28" stroke="#fff" stroke-width="7" stroke-linecap="round" /></svg></div>
+          <div class="xm" id="x3" style="left: 300px; top: 1270px"><svg viewBox="0 0 36 36"><path d="M8 8 L28 28 M28 8 L8 28" stroke="#fff" stroke-width="7" stroke-linecap="round" /></svg></div>
+        </section>
+        <!-- Your business data. Your AI assistant. In your pocket. -->
+        <section class="scene" id="s5">
+          <div class="t mid center ink" id="s5-a" style="top: 400px; font-size: 70px">Your business data.</div>
+          <div class="t mid center ink" id="s5-b" style="top: 490px; font-size: 70px">Your AI assistant.</div>
+          <div class="t big center ink" id="s5-c" style="top: 585px; font-size: 104px">In your <span class="hl"><span class="hl-bar" id="s5-pbar"></span>pocket.</span></div>
+        </section>
+      </div>
+
+      <!-- bees -->
+      <div id="bees" class="layer clip" data-start="0" data-duration="28.8" data-track-index="5" data-layout-allow-occlusion data-layout-allow-overflow>
+        <svg id="trail" class="trail" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="bee" id="bee-q"><img src="public/bees/queen.png" alt="" /></div>
+        <div class="bee" id="bee-q2"><img src="public/bees/queen.png" alt="" /></div>
+      </div>
+
+      <!-- wordmark: opening only -->
+      <div id="top" class="layer clip" data-start="0" data-duration="3.4" data-track-index="6">
+        <div class="logo-row" id="logo-row"><div class="logo"><span class="y">Mlabs</span>Growth</div></div>
+      </div>
+
+      <!-- end card (light) -->
+      <div id="end" class="layer clip" data-start="20.9" data-duration="7.9" data-track-index="7" data-layout-allow-occlusion>
+        <div id="end-bg"></div>
+        <svg id="end-comb" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="combp" width="103.92" height="180" patternUnits="userSpaceOnUse"><path d="M51.96 0 L103.92 30 L103.92 90 L51.96 120 L0 90 L0 30 Z M51.96 120 L51.96 180" fill="none" stroke="rgba(180,140,0,0.22)" stroke-width="3" /></pattern></defs>
+          <rect width="1080" height="1920" fill="url(#combp)" />
+        </svg>
+        <div id="end-glow"></div>
+        <svg id="trail-end" class="trail" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="row" style="top: 380px"><div id="end-pill" data-layout-allow-occlusion><span class="y">Mlabs</span>Growth</div></div>
+        <div class="t big center ink" id="e-a" style="top: 520px; font-size: 92px">Free 30-minute audit</div>
+        <div class="row" style="top: 650px"><div class="btn ink" id="e-btn" data-layout-allow-overflow>Book karo →<span class="shine" id="e-shine"></span></div></div>
+        <div class="bee" id="bee-throne"><img src="public/bees/throne.png" alt="" /></div>
+        <div class="bee" id="bee-e1"><img src="public/bees/social.png" alt="" /></div>
+        <div class="bee" id="bee-e2"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="t mid center ink" id="e-b" style="top: 1440px; font-size: 64px">Bring us your problem.</div>
+        <div class="t center" id="e-c" style="top: 1530px; font-weight: 600; font-size: 50px; color: #2a2a2a">We’ll show you <span class="hl"><span class="hl-bar" id="e-cbar"></span>what AI can do.</span></div>
+        <div class="t center" id="e-url" style="top: 1700px; font-weight: 700; font-size: 40px; color: #131313">www.mlabsgrowth.com</div>
+      </div>
+
+      <!-- fx -->
+      <div id="fx" class="layer clip" data-start="0" data-duration="28.8" data-track-index="8">
+        <div class="flash" id="flash"></div>
+      </div>
+
+      <audio id="voice" src="public/audio/voice.wav" data-start="0.2" data-duration="26.72" data-track-index="9" data-volume="1" preload="auto"></audio>
+      <audio id="sfx" src="public/audio/sfx.wav" data-start="0" data-duration="28.8" data-track-index="10" data-volume="1" preload="auto"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene } from './public/motion/scene3d.mjs';
+
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      let resolveBuild;
+      window.__hf.buildReady['mlabs-edit5-scene3d'] = new Promise((r) => (resolveBuild = r));
+
+      await Promise.all(['500', '600', '700', '800'].map((w) => document.fonts.load(`${w} 48px Montserrat`)).concat([document.fonts.load('800 48px Manrope')]));
+      const queen = new Image();
+      queen.src = 'public/bees/queen.png';
+      await queen.decode();
+
+      const { renderAt } = await createScene({ out: document.getElementById('gl-out'), queen });
+      const bees = BeeFlight();
+      const frame = (t) => {
+        renderAt(t);
+        bees.at(t);
+      };
+      window.addEventListener('hf-seek', (e) => frame(e.detail.time));
+
+      const tl = gsap.timeline({ paused: true });
+      const K = Kit(tl);
+
+      // ---------- HOOK ----------
+      tl.fromTo('#logo-row', { opacity: 1 }, { opacity: 0, y: -20, filter: 'blur(10px)', duration: 0.3, ease: 'power2.in' }, 3.0);
+      tl.fromTo('#s1-b', { scale: 1.1 }, { scale: 1, duration: 0.6, ease: 'expo.out' }, 0);
+      tl.fromTo('#s1-a, #s1-c', { y: 16 }, { y: 0, duration: 0.6, ease: 'expo.out' }, 0);
+      K.bar('#s1-aibar', 1.74, 0.3);
+      K.bar('#s1-pbar', 3.22, 0.3);
+      tl.fromTo('#pocket', { y: 60 }, { y: 0, duration: 0.7, ease: 'expo.out' }, 0);
+      tl.fromTo('#pocket', { scaleY: 1 }, { scaleY: 0.96, duration: 0.1, yoyo: true, repeat: 1, ease: 'power2.out', transformOrigin: '50% 0%', immediateRender: false }, 3.42);
+      K.up('#s1-a, #s1-b, #s1-c', 4.0, 0.22);
+      tl.to('#pocket', { y: 640, duration: 0.4, ease: 'power3.in' }, 4.0);
+
+      // ---------- QUESTIONS ----------
+      K.bigIn('#q1', 4.2, 0.4);
+      K.swap('#q1', 5.5);
+      K.bigIn('#q2', 5.6, 0.4);
+      K.swap('#q2', 6.94);
+      K.bigIn('#q3', 7.04, 0.4);
+      K.out('#q3', 8.28, 0.2);
+
+      // ---------- CONNECTED DATA, IN SECONDS ----------
+      K.bigIn('#s3-a', 8.42);
+      K.swap('#s3-a', 9.3);
+      K.word('#s3-b', 9.4);
+      K.word('#s3-c', 10.56);
+      K.bar('#s3-dbar', 11.36, 0.35);
+      K.up('#s3-b, #s3-c', 11.96, 0.2);
+      K.bigIn('#s3-d', 12.1);
+      K.bar('#s3-sbar', 12.38, 0.3);
+      K.out('#s3-d', 13.02, 0.2);
+      tl.fromTo('#links line', { opacity: 0 }, { opacity: 0.7, duration: 0.3, stagger: 0.12 }, 9.45);
+      tl.fromTo('#links line', { strokeDashoffset: 0 }, { strokeDashoffset: -200, duration: 3.7, ease: 'none' }, 9.45);
+      tl.to('#links line', { opacity: 0, duration: 0.2 }, 12.95);
+
+      // ---------- NO MORE ----------
+      K.bigIn('#s4-h', 13.28);
+      K.slideIn('#r1', 13.3, 80);
+      K.stamp('#x1', 13.75, 0);
+      K.slideIn('#r2', 14.46, 80);
+      K.stamp('#x2', 15.2, 0);
+      K.slideIn('#r3', 16.18, 80);
+      K.stamp('#x3', 16.85, 0);
+      tl.to('#s4', { x: -1100, duration: 0.3, ease: 'power3.in' }, 17.3);
+
+      // ---------- YOUR DATA. YOUR AI. YOUR POCKET. ----------
+      K.word('#s5-a', 17.68);
+      K.word('#s5-b', 18.78);
+      K.bigIn('#s5-c', 20.08, 0.4);
+      K.bar('#s5-pbar', 20.3, 0.3);
+      tl.to('#pocket', { y: 0, duration: 0.35, ease: 'expo.out' }, 19.85);
+      tl.fromTo('#pocket', { scaleY: 1 }, { scaleY: 0.95, duration: 0.1, yoyo: true, repeat: 1, ease: 'power2.out', transformOrigin: '50% 0%', immediateRender: false }, 20.32);
+      K.flash('#flash', 20.32, 0.35);
+
+      // ---------- END ----------
+      tl.fromTo('#end', { opacity: 0 }, { opacity: 1, duration: 0.3, ease: 'power1.inOut' }, 20.9);
+      tl.fromTo('#end-glow', { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.2, ease: 'power2.out' }, 21.0);
+      tl.fromTo('#end-pill', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.8)' }, 21.0);
+      K.bigIn('#e-a', 21.9);
+      tl.fromTo('#e-btn', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.9)' }, 23.2);
+      K.shine('#e-shine', 23.8, 520);
+      K.word('#e-b', 23.96);
+      K.word('#e-c', 24.96);
+      K.bar('#e-cbar', 25.7, 0.4);
+      K.word('#e-url', 26.3);
+      K.shine('#e-shine', 27.0, 520);
+
+      tl.fromTo('#hex-tl', { rotation: -3, y: 0 }, { rotation: 3, y: 14, duration: 28.8, ease: 'sine.inOut' }, 0);
+      tl.fromTo('#beam', { x: -60, rotation: -24 }, { x: 60, rotation: -20, duration: 28.8, ease: 'none' }, 0);
+
+      // ---------- bees ----------
+      bees.add('#bee-q', [[0, 1180, 520, 1], [1.0, 980, 660, 1], [2.1, 885, 800, 1], [4.0, 885, 800, 1], [4.5, 120, 720, 1], [8.25, 120, 720, 1], [8.7, -260, 520, 1]], { size: 210, trail: '#trail', phase: 0.5 });
+      bees.add('#bee-q2', [[18.5, 1300, 900, 1], [19.0, 790, 1180, 1], [19.75, 790, 1180, 1], [20.2, 560, 1520, 0.35]], { size: 320, trail: '#trail', shrinkOut: 0.15, until: 20.25 });
+      bees.add('#bee-throne', [[21.0, 540, 1170, 1], [28.8, 540, 1150, 1]], { size: 470, pop: true, bob: 10, buzz: 0 });
+      bees.add('#bee-e1', [[21.3, 1300, 900, 1], [21.9, 900, 1000, 1], [23.1, 930, 1150, 1], [24.5, 900, 1020, 1], [26.1, 940, 1160, 1], [28.8, 900, 1040, 1]], { size: 170, trail: '#trail-end' });
+      bees.add('#bee-e2', [[21.5, -200, 1300, 1], [22.1, 170, 1180, 1], [23.5, 150, 1040, 1], [24.9, 175, 1190, 1], [26.3, 150, 1060, 1], [28.8, 170, 1170, 1]], { size: 165, trail: '#trail-end' });
+
+      frame(0);
+      window.__timelines['motion-edit-of-mlabs-5'] = tl;
+      resolveBuild();
+    </script>
+  </body>
+</html>

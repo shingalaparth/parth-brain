@@ -1,0 +1,97 @@
+/* MLabs motion kit (Edits 4-10): light worlds only (cream wall, yellow honeycomb, Surat map), bees from mlabsgrowth.com. */
+@font-face { font-family: Montserrat; src: url('../fonts/Montserrat-Medium.ttf') format('truetype'); font-weight: 500; font-display: block; }
+@font-face { font-family: Montserrat; src: url('../fonts/Montserrat-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: block; }
+@font-face { font-family: Montserrat; src: url('../fonts/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; font-display: block; }
+@font-face { font-family: Montserrat; src: url('../fonts/Montserrat-ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: block; }
+@font-face { font-family: 'Nirmala UI'; src: local('Nirmala UI'); font-weight: 400 700; }
+@font-face { font-family: Manrope; src: url('../fonts/manrope.woff2') format('woff2'); font-weight: 200 800; font-display: block; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #f4f1e8; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: Montserrat, sans-serif; color: #131313; }
+.layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; }
+.fill { position: absolute; inset: 0; }
+
+/* ---------- world 1: cream wall ---------- */
+.bg-base { position: absolute; inset: 0; background: radial-gradient(ellipse 85% 65% at 50% 46%, #fdfbf6 0%, #f6f2e8 48%, #e9e2d2 82%, #d9d0bb 100%); }
+.bg-beam { position: absolute; left: -300px; top: 520px; width: 1700px; height: 360px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 45%, rgba(255,255,255,0) 100%); filter: blur(30px); opacity: 0.7; }
+.bg-grid { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; -webkit-mask-image: radial-gradient(ellipse 380px 560px at 540px 900px, #000 35%, transparent 100%); mask-image: radial-gradient(ellipse 380px 560px at 540px 900px, #000 35%, transparent 100%); }
+.hex-tl { position: absolute; left: -70px; top: -60px; width: 420px; height: 420px; filter: drop-shadow(14px 22px 16px rgba(40,30,0,0.22)); }
+.hex-br { position: absolute; left: 760px; top: 1560px; width: 420px; height: 420px; filter: blur(9px); opacity: 0.2; }
+
+/* ---------- world 2: yellow honeycomb ---------- */
+.bg-yellow { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 45%, #ffe26a 0%, #facc15 55%, #edbd0b 100%); }
+.bg-comb { position: absolute; inset: 0; width: 1080px; height: 1920px; opacity: 0.55; }
+.bg-comb-soft { -webkit-mask-image: radial-gradient(ellipse 520px 760px at 540px 900px, transparent 30%, #000 100%); mask-image: radial-gradient(ellipse 520px 760px at 540px 900px, transparent 30%, #000 100%); }
+
+/* ---------- world 3: Surat map (paper white) ---------- */
+.bg-paper { position: absolute; inset: 0; background: radial-gradient(ellipse 90% 70% at 50% 44%, #ffffff 0%, #fbf8f1 52%, #efe8d8 100%); }
+.bg-map { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+
+/* ---------- type ---------- */
+.scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+.t { position: absolute; white-space: nowrap; line-height: 1.05; }
+.center { left: 0; width: 1080px; text-align: center; }
+.lft { left: 90px; }
+.small { font-weight: 500; font-size: 48px; color: #3a3a3a; letter-spacing: -0.01em; }
+.mid { font-weight: 700; font-size: 76px; letter-spacing: -0.02em; }
+.big { font-weight: 800; letter-spacing: -0.04em; }
+.ink { color: #131313; text-shadow: 0 10px 26px rgba(19,19,19,0.12); }
+.red { color: #ff5a4e; }
+.white { color: #ffffff; }
+.grad { background: linear-gradient(180deg, #2a2a2a 10%, #5f5f5f 70%, #777 100%); -webkit-background-clip: text; background-clip: text; color: transparent; padding: 0 0.04em 0.06em; }
+.w { display: inline-block; }
+.hl { position: relative; display: inline-block; isolation: isolate; }
+.hl-bar { position: absolute; left: -0.06em; right: -0.06em; bottom: 0.06em; height: 0.46em; background: #facc15; border-radius: 0.1em; transform-origin: 0% 50%; z-index: -1; }
+.hl-bar.redbar { background: #ff9b92; }
+.hl-bar.white { background: #ffffff; }
+.strike { position: absolute; left: -3%; width: 106%; top: 46%; height: 16px; background: #ff5a4e; border: 4px solid #131313; border-radius: 10px; transform-origin: 0% 50%; }
+.mlabs { font-family: Manrope, sans-serif; font-weight: 800; letter-spacing: -0.03em; }
+.gu { font-family: 'Nirmala UI', sans-serif; font-weight: 700; }
+
+/* ---------- pieces ---------- */
+.row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; align-items: center; gap: 24px; }
+.tick { width: 76px; height: 76px; border-radius: 50%; background: #facc15; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(19,19,19,0.18); flex: none; }
+.tick svg { width: 44px; height: 44px; }
+.xmark { width: 76px; height: 76px; border-radius: 50%; background: #ff5a4e; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(19,19,19,0.18); flex: none; }
+.xmark svg { width: 40px; height: 40px; }
+.chip-row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+.chip { display: flex; align-items: center; gap: 22px; max-width: 940px; padding: 18px 36px 18px 18px; background: #131313; color: #ffffff; border-radius: 22px; font-weight: 600; font-size: 40px; line-height: 1.2; letter-spacing: -0.01em; box-shadow: 0 18px 36px rgba(19,19,19,0.26); }
+.chip .num { width: 58px; height: 58px; border-radius: 50%; background: #facc15; color: #131313; font-weight: 800; font-size: 32px; display: flex; align-items: center; justify-content: center; flex: none; }
+.chip .txt { white-space: normal; }
+.chip.light { background: #ffffff; color: #131313; box-shadow: 0 18px 40px rgba(60,45,0,0.16); border: 3px solid #131313; }
+.tag { position: absolute; padding: 10px 24px; border-radius: 14px; background: #131313; color: #ffffff; font-weight: 700; font-size: 34px; letter-spacing: 0.04em; box-shadow: 0 10px 24px rgba(0,0,0,0.2); white-space: nowrap; }
+.tag.y { background: #facc15; color: #131313; }
+.tag.r { background: #ff5a4e; color: #ffffff; }
+.badge { position: absolute; min-width: 74px; height: 74px; padding: 0 18px; border-radius: 999px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 38px; color: #ffffff; background: #ff5a4e; border: 5px solid #ffffff; box-shadow: 0 12px 26px rgba(0,0,0,0.22); }
+
+/* chat bubbles */
+.bubble { position: absolute; max-width: 800px; padding: 24px 34px; border-radius: 34px; font-weight: 600; font-size: 44px; line-height: 1.22; letter-spacing: -0.01em; box-shadow: 0 18px 40px rgba(60,45,0,0.16); white-space: normal; }
+.bubble.them { background: #ffffff; color: #131313; border-bottom-left-radius: 10px; }
+.bubble.me { background: #131313; color: #ffffff; border-bottom-right-radius: 10px; }
+.bubble.yel { background: #facc15; color: #131313; border-bottom-right-radius: 10px; }
+.bubble .who { display: block; font-size: 28px; font-weight: 700; color: #8b8270; margin-bottom: 6px; letter-spacing: 0.02em; }
+.bubble.me .who { color: #facc15; }
+
+/* bees (driven per frame by BeeFlight in kit.js; never tween them with GSAP) */
+.bee { position: absolute; left: 0; top: 0; transform-origin: 50% 50%; will-change: transform; filter: drop-shadow(0 26px 22px rgba(70,50,0,0.22)); }
+.bee img { display: block; width: 100%; height: auto; }
+.trail { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+
+/* wordmark pill */
+.logo-row { position: absolute; left: 0; top: 66px; width: 1080px; display: flex; justify-content: center; }
+.logo { font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 12px 32px 14px; border-radius: 999px; box-shadow: 0 12px 28px rgba(19,19,19,0.22); }
+.logo .y { color: #facc15; }
+
+/* CTA */
+.btn { position: relative; overflow: hidden; font-weight: 800; font-size: 50px; padding: 26px 60px; border-radius: 999px; }
+.btn.ink { background: #131313; color: #facc15; box-shadow: 0 18px 44px rgba(19,19,19,0.32); text-shadow: none; }
+.btn.yel { background: #facc15; color: #131313; box-shadow: 0 18px 44px rgba(150,110,0,0.3); }
+.btn .shine { position: absolute; top: -20px; left: 0; width: 110px; height: 160px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.45) 50%, rgba(255,255,255,0) 100%); }
+
+#gl-out { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+
+/* fx */
+.flash { position: absolute; inset: 0; background: #fffbe8; opacity: 0; }
+.hexwipe { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.endfade { position: absolute; inset: 0; background: #000; opacity: 0; }

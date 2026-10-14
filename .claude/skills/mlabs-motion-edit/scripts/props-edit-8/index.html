@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Motion Edit of MLabs 8 — Surat D2C, traffic vs orders</title>
+    <script src="public/vendor/gsap.min.js"></script>
+    <script src="public/kit/kit.js"></script>
+    <link rel="stylesheet" href="public/kit/kit.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./public/vendor/three/three.module.js",
+          "three/addons/": "./public/vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      #scrim { position: absolute; left: 0; top: 0; width: 1080px; height: 900px; background: linear-gradient(180deg, rgba(251,248,241,1) 0%, rgba(251,248,241,0.94) 45%, rgba(251,248,241,0) 100%); }
+      #dim { position: absolute; inset: 0; background: radial-gradient(circle 700px at 540px 1150px, rgba(255,246,207,0.85) 0%, rgba(251,248,241,0.94) 60%); opacity: 0; }
+      #gu { position: absolute; left: 700px; top: 336px; padding: 2px 22px 8px; background: #facc15; color: #131313; border-radius: 16px; border: 4px solid #131313; font-size: 42px; box-shadow: 0 10px 22px rgba(0,0,0,0.18); transform: rotate(-7deg); }
+      .dot { position: absolute; left: 0; top: 0; width: 36px; height: 36px; margin: -18px 0 0 -18px; border-radius: 50%; border: 4px solid #131313; opacity: 0; }
+      .slam { color: #ff5a4e; text-shadow: 8px 7px 0 #131313; }
+      .chipq { position: absolute; padding: 14px 28px; border-radius: 26px; background: #ffffff; border: 4px solid #131313; font-weight: 800; font-size: 38px; color: #131313; box-shadow: 0 12px 26px rgba(0,0,0,0.14); white-space: nowrap; }
+      .chipq.y { background: #facc15; }
+      .task { position: absolute; padding: 14px 26px; border-radius: 18px; background: #ffffff; border: 4px solid #131313; font-weight: 800; font-size: 34px; color: #131313; box-shadow: 0 12px 26px rgba(0,0,0,0.16); white-space: nowrap; }
+      .zone { position: absolute; left: 150px; width: 780px; height: 210px; background: #ffffff; border: 5px solid #131313; border-radius: 34px; box-shadow: 0 20px 40px rgba(60,45,0,0.14); display: flex; align-items: center; gap: 28px; padding: 0 30px; font-weight: 800; font-size: 46px; letter-spacing: -0.02em; }
+      .zone .ic { width: 130px; height: 130px; border-radius: 30px; background: #facc15; display: flex; align-items: center; justify-content: center; flex: none; }
+      .zone .ic svg { width: 84px; height: 84px; }
+      .zone .lk { position: absolute; right: 34px; top: 50%; width: 92px; height: 92px; margin-top: -46px; }
+      .zone .fx { position: absolute; right: 34px; top: 50%; width: 92px; height: 92px; margin-top: -46px; border-radius: 50%; background: #facc15; border: 5px solid #131313; display: flex; align-items: center; justify-content: center; }
+      .zone .fx svg { width: 50px; height: 50px; }
+      .bars { position: absolute; bottom: 0; width: 200px; border-radius: 24px 24px 0 0; border: 5px solid #131313; transform-origin: 50% 100%; }
+      .blab { position: absolute; width: 420px; text-align: center; font-weight: 800; font-size: 40px; line-height: 1.1; }
+      .steplab { position: absolute; width: 300px; margin-left: -150px; text-align: center; font-weight: 800; font-size: 52px; letter-spacing: 0.02em; }
+      .arrow { position: absolute; font-weight: 800; font-size: 70px; color: #131313; }
+      #end-pill { font-family: Manrope, sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 14px 46px 18px; border-radius: 999px; box-shadow: 0 16px 40px rgba(19,19,19,0.3); }
+      #end-pill .y { color: #facc15; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="motion-edit-of-mlabs-8" data-start="0" data-duration="44.7" data-fps="30" data-width="1080" data-height="1920">
+      <!-- Surat map world -->
+      <div id="bg" class="layer clip" data-start="0" data-duration="44.7" data-track-index="0">
+        <div class="bg-paper"></div>
+        <svg id="map" class="bg-map" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div id="scrim"></div>
+        <div id="dim"></div>
+      </div>
+
+      <!-- 3D props -->
+      <div id="gl" class="layer clip" data-start="0" data-duration="44.7" data-track-index="1">
+        <canvas id="gl-out" data-layout-allow-occlusion data-layout-allow-overflow width="1080" height="1920"></canvas>
+      </div>
+
+      <!-- traffic dots (above the funnel, they vanish into its mouth) -->
+      <div id="dots" class="layer clip" data-start="0" data-duration="7" data-track-index="2" data-layout-allow-overflow></div>
+
+      <!-- text + diagrams -->
+      <div id="text" data-layout-allow-occlusion class="layer clip" data-start="0" data-duration="44.7" data-track-index="3">
+        <!-- Surat ke D2C business owners — Meta Ads se traffic aa raha hai. Lekin kya woh traffic orders mein convert ho raha hai? -->
+        <section class="scene" id="s1">
+          <div class="t small center" id="s1-a" style="top: 372px; color: #131313; font-weight: 600; font-size: 56px">Surat ke</div>
+          <div id="gu" class="gu">સુરત</div>
+          <div class="t big center ink" id="s1-b" style="top: 430px; font-size: 128px">D2C owners</div>
+          <div class="t small center" id="s1-c" style="top: 380px; color: #131313; font-weight: 600; font-size: 56px">Meta Ads se</div>
+          <div class="t big center ink" id="s1-d" style="top: 450px; font-size: 140px"><span class="hl"><span class="hl-bar" id="s1-tbar"></span>TRAFFIC</span> ✓</div>
+          <div class="t small center" id="s1-e" style="top: 380px; color: #131313; font-weight: 600; font-size: 56px">lekin kya woh traffic</div>
+          <div class="t big center slam" id="s1-f" style="top: 440px; font-size: 170px">ORDERS?</div>
+          <div class="t mid center ink" id="s1-g" style="top: 640px; font-size: 60px">mein convert ho raha hai?</div>
+          <div class="tag y" id="tg-traffic" style="left: 205px; top: 1030px; transform: translateX(-50%)">TRAFFIC</div>
+          <div class="tag r" id="tg-orders" style="left: 560px; top: 1700px; transform: translateX(-50%)">ORDERS ?</div>
+        </section>
+
+        <!-- Customer ko right product mil raha hai? Checkout se pehle uske doubts clear ho rahe hain? -->
+        <section class="scene" id="s2">
+          <div class="t small center" id="s2-a" style="top: 380px; color: #131313; font-weight: 600; font-size: 56px">Customer ko</div>
+          <div class="t big center ink" id="s2-b" style="top: 445px; font-size: 112px"><span class="hl"><span class="hl-bar" id="s2-pbar"></span>right product?</span></div>
+          <div class="t small center" id="s2-c" style="top: 380px; color: #131313; font-weight: 600; font-size: 56px">checkout se pehle</div>
+          <div class="t big center ink" id="s2-d" style="top: 445px; font-size: 112px"><span class="hl"><span class="hl-bar redbar" id="s2-dbar"></span>doubts</span> clear?</div>
+          <div class="chipq" id="dq1" style="left: 60px; top: 880px">Size kaunsa lu?</div>
+          <div class="chipq" id="dq2" style="left: 690px; top: 1090px">COD hai?</div>
+          <div class="chipq" id="dq3" style="left: 50px; top: 1420px">Return ho jayega?</div>
+        </section>
+
+        <!-- Aur order ke baad COD confirmation aur delivery follow-ups — kya aapki team abhi bhi ye sab manually kar rahi hai? -->
+        <section class="scene" id="s3">
+          <div class="t small center" id="s3-a" style="top: 380px; color: #131313; font-weight: 600; font-size: 56px">order ke baad…</div>
+          <div class="chipq y" id="cq1" style="left: 80px; top: 470px">📞 COD confirmation</div>
+          <div class="chipq y" id="cq2" style="left: 420px; top: 590px">🚚 Delivery follow-ups</div>
+          <div class="t small center" id="s3-b" style="top: 380px; color: #131313; font-weight: 600; font-size: 56px">team abhi bhi ye sab</div>
+          <div class="t big center slam" id="s3-c" style="top: 445px; font-size: 136px">MANUALLY?</div>
+          <div class="task" id="tk1" style="left: 160px; top: 980px; transform: rotate(-8deg)">📞 COD call</div>
+          <div class="task" id="tk2" style="left: 560px; top: 1020px; transform: rotate(6deg)">💬 Follow-up</div>
+          <div class="task" id="tk3" style="left: 300px; top: 1140px; transform: rotate(3deg)">📦 Order update</div>
+          <div class="task" id="tk4" style="left: 640px; top: 1220px; transform: rotate(-5deg)">📞 COD call</div>
+          <div class="task" id="tk5" style="left: 120px; top: 1330px; transform: rotate(7deg)">🚚 Delivery check</div>
+          <div class="task" id="tk6" style="left: 500px; top: 1420px; transform: rotate(-3deg)">💬 Reminder</div>
+          <div class="task" id="tk7" style="left: 260px; top: 1540px; transform: rotate(-9deg)">📞 COD call</div>
+        </section>
+
+        <!-- MLabs Growth: Shopify store, order operations, AI workflows — leaks identify + fix -->
+        <section class="scene" id="s4">
+          <div class="t center mlabs" id="s4-a" style="top: 380px; font-size: 118px"><span class="hl"><span class="hl-bar" id="s4-mbar"></span>Mlabs</span>Growth</div>
+          <div class="t mid center ink" id="s4-b" style="top: 530px; font-size: 62px">growth ke <span class="red">leaks</span> identify + fix</div>
+          <div class="zone" id="z1" style="top: 720px"><div class="ic"><svg viewBox="0 0 84 84"><path d="M8 18 H20 L30 58 H66 L74 30 H26" fill="none" stroke="#131313" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" /><circle cx="34" cy="70" r="6" fill="#131313" /><circle cx="62" cy="70" r="6" fill="#131313" /></svg></div>Shopify store<svg class="lk" id="lk1" viewBox="0 0 92 92"><path d="M46 8 C 30 34, 18 48, 18 62 a28 28 0 0 0 56 0 C 74 48, 62 34, 46 8 Z" fill="#ff5a4e" stroke="#131313" stroke-width="5" /></svg><div class="fx" id="fx1"><svg viewBox="0 0 50 50"><path d="M9 26 L20 37 L42 13" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg></div></div>
+          <div class="zone" id="z2" style="top: 960px"><div class="ic"><svg viewBox="0 0 84 84"><path d="M42 8 L74 24 V60 L42 76 L10 60 V24 Z M10 24 L42 40 L74 24 M42 40 V76" fill="none" stroke="#131313" stroke-width="7" stroke-linejoin="round" /></svg></div>Order operations<svg class="lk" id="lk2" viewBox="0 0 92 92"><path d="M46 8 C 30 34, 18 48, 18 62 a28 28 0 0 0 56 0 C 74 48, 62 34, 46 8 Z" fill="#ff5a4e" stroke="#131313" stroke-width="5" /></svg><div class="fx" id="fx2"><svg viewBox="0 0 50 50"><path d="M9 26 L20 37 L42 13" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg></div></div>
+          <div class="zone" id="z3" style="top: 1200px"><div class="ic"><svg viewBox="0 0 84 84"><rect x="18" y="18" width="48" height="48" rx="8" fill="none" stroke="#131313" stroke-width="7" /><text x="42" y="50" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="24" fill="#131313">AI</text><path d="M30 6 V16 M42 6 V16 M54 6 V16 M30 68 V78 M42 68 V78 M54 68 V78 M6 30 H16 M6 42 H16 M6 54 H16 M68 30 H78 M68 42 H78 M68 54 H78" stroke="#131313" stroke-width="5" stroke-linecap="round" /></svg></div>AI workflows<svg class="lk" id="lk3" viewBox="0 0 92 92"><path d="M46 8 C 30 34, 18 48, 18 62 a28 28 0 0 0 56 0 C 74 48, 62 34, 46 8 Z" fill="#ff5a4e" stroke="#131313" stroke-width="5" /></svg><div class="fx" id="fx3"><svg viewBox="0 0 50 50"><path d="M9 26 L20 37 L42 13" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg></div></div>
+        </section>
+
+        <!-- Goal: existing traffic aur orders se better output, bina team par aur repetitive kaam daale -->
+        <section class="scene" id="s5">
+          <div class="t small center" id="s5-a" style="top: 380px; color: #131313; font-weight: 600; font-size: 56px">Goal: same traffic &amp; orders se</div>
+          <div class="t big center ink" id="s5-b" style="top: 445px; font-size: 120px"><span class="hl"><span class="hl-bar" id="s5-bbar"></span>better output</span></div>
+          <div id="chart" style="position: absolute; left: 0; top: 0; width: 1080px; height: 1920px">
+            <div class="bars" id="bar1" style="left: 220px; top: 1100px; height: 360px; background: #d6cdb8"></div>
+            <div class="bars" id="bar2" style="left: 660px; top: 860px; height: 600px; background: #facc15"></div>
+            <div class="blab" id="bl1" style="left: 110px; top: 1490px">Same traffic</div>
+            <div class="blab" id="bl2" style="left: 550px; top: 1490px">Better output ↑</div>
+          </div>
+          <div class="t small center" id="s5-c" style="top: 640px; color: #131313; font-weight: 600; font-size: 50px">bina team par aur</div>
+          <div class="t center" id="s5-d" style="top: 700px"><span class="hl mid ink" style="font-size: 76px">repetitive kaam<span class="strike" id="s5-strike"></span></span></div>
+        </section>
+
+        <!-- Har cheez ek saath fix karne ki zarurat nahi. Ek problem pakdo, solve karo, phir scale karo. -->
+        <section class="scene" id="s6">
+          <div class="t small center" id="s6-a" style="top: 380px; color: #131313; font-weight: 600; font-size: 56px">Har cheez ek saath?</div>
+          <div class="t big center slam" id="s6-b" style="top: 450px; font-size: 110px">ZARURAT NAHI</div>
+          <div class="t mid center ink" id="s6-c" style="top: 420px; font-size: 80px">Ek problem at a time</div>
+          <div class="steplab" id="sl1" style="left: 200px; top: 1340px">PAKDO</div>
+          <div class="steplab" id="sl2" style="left: 540px; top: 1340px">SOLVE</div>
+          <div class="steplab" id="sl3" style="left: 880px; top: 1340px">SCALE</div>
+          <div class="arrow" id="ar1" style="left: 337px; top: 1132px">→</div>
+          <div class="arrow" id="ar2" style="left: 677px; top: 1132px">→</div>
+        </section>
+
+        <!-- END -->
+        <section class="scene" id="s7">
+          <div class="row" style="top: 372px"><div id="end-pill" data-layout-allow-occlusion><span class="y">Mlabs</span>Growth</div></div>
+          <div class="t big center ink" id="e-a" style="top: 500px; font-size: 92px">Free 30-minute audit</div>
+          <div class="row" style="top: 628px"><div class="btn ink" id="e-btn" data-layout-allow-overflow>Book karo →<span class="shine" id="e-shine"></span></div></div>
+          <div class="t mid center ink" id="e-b" style="top: 1468px; font-size: 62px">Apni problem lekar aao —</div>
+          <div class="t center" id="e-c" style="top: 1552px; font-weight: 700; font-size: 48px; color: #131313">hum batayenge pehle kaunsa</div>
+          <div class="t big center ink" id="e-d" style="top: 1612px; font-size: 76px"><span class="hl"><span class="hl-bar" id="e-dbar"></span>leak close</span> karna hai</div>
+          <div class="t center" id="e-url" style="top: 1730px; font-weight: 700; font-size: 36px; color: #131313">www.mlabsgrowth.com</div>
+        </section>
+      </div>
+
+      <!-- bees -->
+      <div id="bees" class="layer clip" data-start="0" data-duration="44.7" data-track-index="4" data-layout-allow-occlusion data-layout-allow-overflow>
+        <svg id="trail" class="trail" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="bee" id="bee-shop"><img src="public/bees/shopify.png" alt="" /></div>
+        <div class="bee" id="bee-call"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="bee" id="bee-seo"><img src="public/bees/seo.png" alt="" /></div>
+        <div class="bee" id="bee-throne"><img src="public/bees/throne.png" alt="" /></div>
+        <div class="bee" id="bee-e1"><img src="public/bees/shopify.png" alt="" /></div>
+        <div class="bee" id="bee-e2"><img src="public/bees/calling.png" alt="" /></div>
+      </div>
+
+      <!-- wordmark: opening only -->
+      <div id="top" class="layer clip" data-start="0" data-duration="3.4" data-track-index="5">
+        <div class="logo-row" id="logo-row"><div class="logo"><span class="y">Mlabs</span>Growth</div></div>
+      </div>
+
+      <!-- fx -->
+      <div id="fx" class="layer clip" data-start="0" data-duration="44.7" data-track-index="6">
+        <div class="flash" id="flash"></div>
+      </div>
+
+      <audio id="voice" src="public/audio/voice.wav" data-start="0.2" data-duration="42.56" data-track-index="7" data-volume="1" preload="auto"></audio>
+      <audio id="sfx" src="public/audio/sfx.wav" data-start="0" data-duration="44.7" data-track-index="8" data-volume="1" preload="auto"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene } from './public/motion/scene3d.mjs';
+
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      let resolveBuild;
+      window.__hf.buildReady['mlabs-edit8-scene3d'] = new Promise((r) => (resolveBuild = r));
+
+      await Promise.all(['500', '600', '700', '800'].map((w) => document.fonts.load(`${w} 48px Montserrat`)).concat([document.fonts.load('800 48px Manrope'), document.fonts.load("700 48px 'Nirmala UI'")]));
+      buildSuratMap('#map');
+
+      // traffic stream: Meta tile -> funnel mouth (deterministic per frame)
+      const hash = (i) => {
+        const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
+        return x - Math.floor(x);
+      };
+      const N = 120;
+      const dotsEl = document.getElementById('dots');
+      const DOTS = [];
+      for (let i = 0; i < N; i++) {
+        const d = document.createElement('div');
+        d.className = 'dot';
+        d.style.background = i % 3 ? '#facc15' : '#ffffff';
+        dotsEl.appendChild(d);
+        DOTS.push({ el: d, L: -1.0 + i * 0.062, ex: 380 + hash(i) * 360, cy: 640 + hash(i + 50) * 160, s: 0.8 + hash(i + 9) * 0.5 });
+      }
+      const dotsAt = (t) => {
+        DOTS.forEach((p) => {
+          const u = (t - p.L) / 0.95;
+          if (u < 0 || u > 1 || t > 6.6) {
+            p.el.style.opacity = '0';
+            return;
+          }
+          const x0 = 250;
+          const y0 = 860;
+          const cx = (x0 + p.ex) / 2;
+          const x = (1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * cx + u * u * p.ex;
+          const y = (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * p.cy + u * u * 990;
+          const fade = Math.min(1, u * 6) * (u > 0.85 ? (1 - u) / 0.15 : 1);
+          p.el.style.opacity = fade.toFixed(3);
+          p.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${(p.s * (1 - 0.4 * u)).toFixed(3)})`;
+        });
+      };
+
+      const { renderAt } = await createScene({ out: document.getElementById('gl-out') });
+      const bees = BeeFlight();
+      const frame = (t) => {
+        renderAt(t);
+        dotsAt(t);
+        bees.at(t);
+      };
+      window.addEventListener('hf-seek', (e) => frame(e.detail.time));
+
+      const tl = gsap.timeline({ paused: true });
+      const K = Kit(tl);
+
+      tl.fromTo('#mapg', { scale: 1.28, svgOrigin: '540 1250' }, { scale: 1, svgOrigin: '540 1250', duration: 1.6, ease: 'expo.out' }, 0);
+      tl.fromTo('#mapg', { x: 0 }, { x: -40, duration: 44, ease: 'none' }, 0);
+
+      // ---------- HOOK ----------
+      tl.fromTo('#logo-row', { opacity: 1 }, { opacity: 0, y: -20, filter: 'blur(10px)', duration: 0.3, ease: 'power2.in' }, 3.0);
+      tl.fromTo('#s1-b', { scale: 1.16 }, { scale: 1, duration: 0.7, ease: 'expo.out' }, 0);
+      tl.fromTo('#gu', { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2.4)' }, 0.3);
+      K.pop('#tg-traffic', 0.5);
+      K.up('#s1-a, #s1-b, #gu', 2.2, 0.18, 0.02);
+      K.word('#s1-c', 2.3);
+      K.bigIn('#s1-d', 2.86);
+      K.bar('#s1-tbar', 3.1, 0.3);
+      K.up('#s1-c, #s1-d', 3.98, 0.18);
+      K.word('#s1-e', 4.08);
+      K.slam('#s1-f', 5.24, 1.6);
+      K.wiggle('#s1-f', 5.46, 3, 3);
+      K.flash('#flash', 5.46, 0.45);
+      K.word('#s1-g', 5.8);
+      K.pop('#tg-orders', 5.9);
+      tl.fromTo('#tg-orders', { rotation: 0 }, { rotation: 4, duration: 0.06, yoyo: true, repeat: 5, ease: 'none', immediateRender: false }, 6.2);
+      K.out('#s1', 6.62, 0.18);
+
+      // ---------- RIGHT PRODUCT? DOUBTS? ----------
+      K.word('#s2-a', 6.84);
+      K.bigIn('#s2-b', 7.3);
+      K.bar('#s2-pbar', 7.6, 0.3);
+      K.up('#s2-a, #s2-b', 8.66, 0.16);
+      K.word('#s2-c', 8.74);
+      K.bigIn('#s2-d', 9.5);
+      K.bar('#s2-dbar', 9.76, 0.3);
+      K.bubble('#dq1', 9.7);
+      K.bubble('#dq2', 10.0, 'right');
+      K.bubble('#dq3', 10.3);
+      K.out('#s2', 11.06, 0.18);
+
+      // ---------- COD + DELIVERY, MANUALLY ----------
+      K.word('#s3-a', 11.2);
+      K.pop('#cq1', 12.3);
+      K.pop('#cq2', 13.06);
+      K.up('#s3-a, #cq1, #cq2', 14.62, 0.18);
+      K.word('#s3-b', 14.76);
+      [1, 2, 3, 4, 5, 6, 7].forEach((i) => tl.fromTo(`#tk${i}`, { opacity: 0, y: -260, scale: 0.7 }, { opacity: 1, y: 0, scale: 1, duration: 0.32, ease: 'back.out(1.6)' }, 14.9 + i * 0.17));
+      K.slam('#s3-c', 16.1, 1.6);
+      K.wiggle('#s3-c', 16.32, 3, 3);
+      tl.to('#s3 .task', { rotation: '+=6', duration: 0.08, yoyo: true, repeat: 3, ease: 'none' }, 16.32);
+      K.out('#s3', 17.06, 0.18);
+
+      // ---------- MLABS: three zones, leaks found and fixed ----------
+      K.bigIn('#s4-a', 17.2);
+      K.bar('#s4-mbar', 17.46, 0.35);
+      K.slideIn('#z1', 18.1, -120);
+      K.slideIn('#z2', 19.42, 120);
+      K.slideIn('#z3', 20.2, -120);
+      K.word('#s4-b', 21.3);
+      ['#lk1', '#lk2', '#lk3'].forEach((s, i) => tl.fromTo(s, { opacity: 0, scale: 0.2, y: -30 }, { opacity: 1, scale: 1, y: 0, duration: 0.35, ease: 'back.out(2.4)' }, 21.4 + i * 0.14));
+      ['#lk1', '#lk2', '#lk3'].forEach((s, i) => tl.to(s, { opacity: 0, scale: 0.3, duration: 0.15 }, 23.5 + i * 0.22));
+      ['#fx1', '#fx2', '#fx3'].forEach((s, i) => tl.fromTo(s, { opacity: 0, scale: 0.2, rotation: -90 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.35, ease: 'back.out(2.4)' }, 23.58 + i * 0.22));
+      K.out('#s4', 25.08, 0.2);
+
+      // ---------- GOAL: BETTER OUTPUT, NO EXTRA REPETITIVE WORK ----------
+      K.word('#s5-a', 25.3);
+      K.bigIn('#s5-b', 27.6);
+      K.bar('#s5-bbar', 27.86, 0.35);
+      tl.fromTo('#bar1', { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: 'expo.out' }, 26.0);
+      K.word('#bl1', 26.1);
+      tl.fromTo('#bar2', { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: 'back.out(1.4)' }, 27.66);
+      K.word('#bl2', 27.8);
+      K.word('#s5-c', 28.44);
+      K.word('#s5-d', 29.34);
+      K.bar('#s5-strike', 30.0, 0.25);
+      K.out('#s5', 30.7, 0.18);
+
+      // ---------- ONE PROBLEM AT A TIME ----------
+      K.word('#s6-a', 30.88);
+      K.slam('#s6-b', 32.4, 1.5);
+      K.up('#s6-a, #s6-b', 33.1, 0.16);
+      K.word('#s6-c', 33.22);
+      K.pop('#sl1', 33.62);
+      K.pop('#ar1', 34.1);
+      K.pop('#sl2', 34.56);
+      K.pop('#ar2', 34.9);
+      K.pop('#sl3', 35.36);
+      K.out('#s6', 35.72, 0.18);
+
+      // ---------- END ----------
+      tl.fromTo('#dim', { opacity: 0 }, { opacity: 1, duration: 0.4 }, 35.76);
+      tl.fromTo('#end-pill', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.8)' }, 35.9);
+      K.bigIn('#e-a', 36.7);
+      tl.fromTo('#e-btn', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.9)' }, 37.96);
+      K.shine('#e-shine', 38.5, 520);
+      K.word('#e-b', 38.7);
+      K.word('#e-c', 39.9);
+      K.bigIn('#e-d', 41.2, 0.45);
+      K.bar('#e-dbar', 41.4, 0.4);
+      K.word('#e-url', 42.3);
+      K.shine('#e-shine', 43.2, 520);
+
+      // ---------- bees ----------
+      bees.add('#bee-shop', [[0, 1240, 980, 1], [0.9, 900, 1120, 1], [6.5, 900, 1120, 1], [6.95, 860, 860, 1], [10.95, 860, 860, 1], [11.3, 1340, 760, 1]], { size: 230, trail: '#trail' });
+      bees.add('#bee-call', [[11.6, -260, 900, 1], [12.3, 860, 860, 1], [14.6, 860, 860, 1], [15.0, 1340, 700, 1]], { size: 230, trail: '#trail', flip: true });
+      bees.add('#bee-seo', [[21.3, 1340, 1650, 1], [21.9, 880, 1560, 1], [22.4, 300, 1560, 1], [22.9, 880, 1560, 1], [24.9, 880, 1560, 1], [25.3, 1340, 1700, 1]], { size: 230, trail: '#trail' });
+      bees.add('#bee-throne', [[35.95, 540, 1120, 1], [44.7, 540, 1110, 1]], { size: 440, pop: true, bob: 10, buzz: 0 });
+      bees.add('#bee-e1', [[36.2, 1300, 900, 1], [36.8, 880, 1000, 1], [38.2, 910, 1150, 1], [39.8, 880, 1020, 1], [41.6, 920, 1160, 1], [44.7, 880, 1040, 1]], { size: 165, trail: '#trail' });
+      bees.add('#bee-e2', [[36.4, -200, 1300, 1], [37.0, 190, 1180, 1], [38.6, 170, 1040, 1], [40.2, 195, 1190, 1], [42.0, 170, 1060, 1], [44.7, 190, 1170, 1]], { size: 160, trail: '#trail' });
+
+      frame(0);
+      window.__timelines['motion-edit-of-mlabs-8'] = tl;
+      resolveBuild();
+    </script>
+  </body>
+</html>
