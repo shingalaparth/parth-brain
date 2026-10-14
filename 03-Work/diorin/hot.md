@@ -12,6 +12,7 @@ Up: [[03-Work/diorin/index|index]]
 # Diorin — hot (read before making any video)
 
 ## Live (read 2026-10-13)
+- **BATCH-2 PREMIUM (20) done 2026-10-14:** `_edits\BATCH-2-PREMIUM\` → [[03-Work/diorin/execution/2026-10-14-batch-2-premium|record]]. Premium sets now end on the Sanskruti logo outro.
 - **READY-25 PREMIUM (25) done 2026-10-13:** `_edits\READY-25-PREMIUM\` — Mehul-skill look, live prices, product-page features → [[03-Work/diorin/execution/2026-10-13-ready-25-premium|record]]. Use these instead of the old READY-25 cuts.
 - **diorin.com offer:** "Diwali Sale is live — jewellery starting at just ₹399"; product pages show compare-at strikes (most 57–86% OFF); mangalsutras "any 2, lower-priced free".
 - **54 ad videos made:** READY-25 (25), BATCH-2 (28), MOTION-01 (1) in `E:\Z temps\Diorin Creative\_edits\`. Plus 2 Mac-era tests (`V-GIFT\TEST-01.mp4`, `V-DW\V-DW-I-02-pearlbar-final.mp4`).
