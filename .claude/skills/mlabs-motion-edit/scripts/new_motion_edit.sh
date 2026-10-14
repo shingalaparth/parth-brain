@@ -3,7 +3,7 @@
 # usage: bash new_motion_edit.sh "<New Folder Name>" "<voiceover.mp3|wav>" [script.txt]
 #   - creates  D:\Exported video from capcut\Mehul_labs\Ai edits\<New Folder Name>\
 #   - copies the template code (this skill) + fonts/three.js/gsap (from the last approved project)
-#   - saves the voiceover in source/, makes analysis/vo48.wav, word timings, and the tightened voice.wav
+#   - saves the voiceover in source/, makes analysis/vo48.wav, word timings, and the tightened voice.wav (no music is made: Parth adds it in CapCut)
 # After this: write the scenes (index.html text + scene3d.mjs props) from the printed speech chunks + analysis/words-check.json.
 set -euo pipefail
 SKILL="$(cd "$(dirname "$0")" && pwd)"
@@ -27,9 +27,8 @@ python "$P/analysis/tighten_voice.py"
 python "$SKILL/transcribe_words.py" "$P/public/audio/voice.wav" "$P/analysis/words-check.json" ${SCRIPT_TXT:+"$SCRIPT_TXT"}
 VOICE_S=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$P/public/audio/voice.wav")
 DUR=$(python -c "print(round($VOICE_S + 0.2 + 1.9, 1))")   # voice starts at 0.2 s, ~1.9 s end-card hold
-python "$P/analysis/make_music.py" "$DUR"
 echo
-echo "Ready: $P   (video length ~${DUR}s -> root data-duration; run build_audio.py $DUR after editing its events)"
+echo "Ready: $P   (video length ~${DUR}s -> root data-duration; edit the events in analysis/build_audio.py, then run: python analysis/build_audio.py $DUR). No music: Parth adds it in CapCut."
 echo
 python "$SKILL/speech_chunks.py" "$P/public/audio/voice.wav" 0.2
 echo

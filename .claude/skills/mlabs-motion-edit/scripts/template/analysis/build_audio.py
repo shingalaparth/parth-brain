@@ -1,4 +1,4 @@
-"""Builds public/audio/sfx.wav, music.wav and out/voice-and-sfx-no-music.wav for Motion Edit of MLabs 1.
+"""Builds public/audio/sfx.wav and out/voice-and-sfx-no-music.wav (music.wav only if music-raw.wav exists; default: no music) for Motion Edit of MLabs 1.
 The voiceover (public/audio/voice.wav) comes from analysis/tighten_voice.py and starts at 0.2 s in the edit.
 Run: python analysis/build_audio.py   (after python analysis/make_music.py)
 """
@@ -151,23 +151,26 @@ for start, clip, gain in events:
     place(sfx, clip, start, gain)
 
 # ---------- music ----------
-m, msr = sf.read(AUDIO / "music-raw.wav", dtype="float32")
-if m.ndim > 1:
-    m = m.mean(axis=1)
-m = resample_poly(m, SR, msr).astype("float32") if msr != SR else m
-m = np.pad(m, (0, max(0, N - len(m))))[:N]
-m /= np.abs(m).max() + 1e-9
-win = int(0.25 * SR)
-cs = np.concatenate([[0.0], np.cumsum(np.abs(voice), dtype="float64")])
-venv = np.interp(np.arange(N), np.arange(N) + win // 2, (cs[np.minimum(np.arange(N) + win, N)] - cs[np.arange(N)]) / win)
-venv = np.clip(venv / (venv.max() + 1e-9) * 4, 0, 1)
-gain = 0.30 - 0.12 * venv
-t = np.arange(N) / SR
-gain *= np.clip(t / 0.6, 0, 1) * np.clip((DURATION - t) / 1.6, 0, 1)
-music = m * gain
+music = None
+if (AUDIO / "music-raw.wav").exists():  # default: NO music (Parth adds it in CapCut). Only built when music-raw.wav exists.
+    m, msr = sf.read(AUDIO / "music-raw.wav", dtype="float32")
+    if m.ndim > 1:
+        m = m.mean(axis=1)
+    m = resample_poly(m, SR, msr).astype("float32") if msr != SR else m
+    m = np.pad(m, (0, max(0, N - len(m))))[:N]
+    m /= np.abs(m).max() + 1e-9
+    win = int(0.25 * SR)
+    cs = np.concatenate([[0.0], np.cumsum(np.abs(voice), dtype="float64")])
+    venv = np.interp(np.arange(N), np.arange(N) + win // 2, (cs[np.minimum(np.arange(N) + win, N)] - cs[np.arange(N)]) / win)
+    venv = np.clip(venv / (venv.max() + 1e-9) * 4, 0, 1)
+    gain = 0.30 - 0.12 * venv
+    t = np.arange(N) / SR
+    gain *= np.clip(t / 0.6, 0, 1) * np.clip((DURATION - t) / 1.6, 0, 1)
+    music = m * gain
 
 sf.write(AUDIO / "sfx.wav", np.clip(sfx, -1, 1), SR)
-sf.write(AUDIO / "music.wav", music, SR)
+if music is not None:
+    sf.write(AUDIO / "music.wav", music, SR)
 (ROOT / "out").mkdir(exist_ok=True)
 sf.write(ROOT / "out" / "voice-and-sfx-no-music.wav", np.clip(voice + sfx, -1, 1), SR)
 print("audio written", DURATION, "s")
