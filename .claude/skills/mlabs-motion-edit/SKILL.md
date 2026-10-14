@@ -11,19 +11,24 @@ Two edits are approved by Parth (2026-10-13/14). Copy their style exactly. Parth
 |---|---|---|---|
 | Brand before ads | `Mlabsgrowth-motion-clarity\` | Kokoro `hf_beta` (Indian female), Claude's script | 34.6 s |
 | Motion Edit of MLabs 1 (D2C infrastructure) | `Motion Edit of MLabs 1\` | Parth's ElevenLabs VO ("MehulBhai" voice), Parth's Hinglish script | 34.6 s |
+| Motion Edit of MLabs 2 (the hiring trap) — delivered 2026-10-14, waiting for Parth's feedback | `Motion Edit of MLabs 2\` | Parth's ElevenLabs VO, Hinglish script | 43.6 s |
+
+Edit 2 shows how to vary the series while keeping the theme. See "Variations" below.
 
 Style source: the Klickpin "Solution Wagon" reel, saved in each project's `references\motion-reference.mp4`. Its look is grey 3D props and blur transitions. We recolour it to MLabs yellow and ink.
 
 ## Parth's rules (owner-confirmed)
 1. **Script.** If Claude writes it, show it as a table first: voiceover / on-screen text / prop. **Do not build until Parth approves.** If Parth gives the script and voiceover, build straight away and save the script in the folder.
 2. **Voice.** Use Parth's ElevenLabs file when he gives one. Otherwise use Kokoro `hf_beta`, `-l en-us`, speed 0.95 (`npx hyperframes tts`). He rejected US/UK male voices. Never use `-l hi` for English text, because it adds stray "he/and" sounds.
-3. **Cut the silences.** Pauses become 0.11–0.16 s (`tighten_voice.py`). Then re-transcribe the voiceover and check that **every word survived**.
+3. **Cut the silences.** Pauses become 0.11–0.16 s (`tighten_voice.py`). The script prints the *loudest removed frame* and fails if it is above −30 dB, which proves that only silence was cut (Edit 2: −35 dB, 4.3 s removed). Re-transcribing the voiceover is only a rough cross-check, because Whisper randomly skips or translates Hinglish lines.
 4. **Wordmark only at the start and end.** Show the MlabsGrowth pill for the first ~3.3 s and on the end screen. Never put it on every frame; Parth said it "does not look good".
 5. **One idea per beat.** Each spoken line gets its big word(s) and its own 3D prop. Text lands on the word timestamps.
-6. **No invented results, numbers or client claims.** CTA and claims come only from mlabsgrowth.com: "Book your free audit call", "Free 30-minute audit", "Human-led. Brand-focused." Re-check the site if unsure.
+6. **No invented results, numbers or client claims.** CTA and claims come only from mlabsgrowth.com ("Book your free audit call", "Free 30-minute audit", "Human-led. Brand-focused.") or from Parth's own script (for example "up to 3X more efficiency" in Edit 2, which is owner-supplied). Re-check the site if unsure.
 7. **New folder for every edit.** Keep the original voiceover in `source\` and the script in `SCRIPT.md`.
 8. **Deliver** a 1080×1920 30 fps MP4 rendered at `--crf 12`, audio at −14 LUFS. Also deliver `<name>-no-music.mp4`, because Parth may add music in CapCut. Send both files when done.
 9. Parth is a marketer. Ask only content questions (script, voice, CTA, music). Don't explain the build. Treat "make video" as approval to render after checks.
+10. **The first 3–5 seconds matter most** (Parth 2026-10-14). The hook text must be fully readable on **frame 0**. Add motion in the first 0.3 s and a payoff beat by ~2 s (a snap, slam, flash or shake with a strong sound effect). Then cut to the story with a clear transition.
+11. **Each new edit must look different from the last one** while keeping the theme: yellow, ink, cream, honeycomb, glossy 3D, Montserrat. Change at least the hook idea, the props, the colour moments (dark, yellow, cream screens) and the transition device. Don't reuse a prop as a hero object in back-to-back edits.
 
 ## The look (copy exactly)
 - **Canvas:** 1080×1920, 30 fps, ~34–35 s. The voice starts at 0.2 s. Content stays inside y 400–1700 and x 60–1020.
@@ -55,15 +60,23 @@ Style source: the Klickpin "Solution Wagon" reel, saved in each project's `refer
 - **End screen:** dark radial background, four yellow ripple rings, a hex icon that draws on, the wordmark letter by letter, a yellow CTA pill with a shine sweep, the spoken CTA lines, `www.mlabsgrowth.com` at y 1700, and a fade to black over the last 0.45 s.
 - **Audio:** the voice, a soft synth music bed (`make_music.py`, ducked under the voice), and synth sound effects (whoosh on prop entries, thud on landings, pop on chips and ticks, chime on reveals, boom on the end screen).
 
+## Variations (proven in Edit 2: use them to keep the series fresh)
+- **Dark hook:** an ink radial background, two scrolling yellow/ink caution tapes with the topic words ("⚠ D2C TRAP"), and white plus yellow hook words already on frame 0. A huge payoff word slams in (scale 1.7→1, 0.22 s) with a red offset shadow. At the same moment the 3D prop snaps, the camera shakes (decaying sine on the camera position), a cream flash hits and a red/yellow burst SVG appears.
+- **Yellow wipe transition:** a skewed yellow slab with hazard-stripe edges sweeps across (`wipe(cover)`, 0.24 s in, 0.32 s out). Switch the background at the exact cover moment with `tl.set`. Use it 3–4 times, at section changes only.
+- **Colour screens:** a full-yellow screen with an ink grid for the big question ("REAL SCALING?", slammed words plus a scribble underline), and a yellow end screen with an ink pill wordmark, an ink CTA button with yellow text, and a 3D ink hexagon with a yellow "M" that sways (it never spins edge-on).
+- **Red accent `#FF5A4E`** only for problem moments: cost lines, the "atka" lock, a "+1 hire" badge, the crossed-out hire, the red edge pulse. Yellow stays the solution colour.
+- **Seek-safe counters** ("1X→2X→3X"): stack the versions in one spot and switch them with `tl.set` opacity. Never use `tl.call` or textContent.
+- **HUD labels:** small ink tags ("ORDERS ↑", "TEAM ↑") and "+1" badges placed at the known pixel positions of the 3D props.
+
 ## Process
 1. **Scaffold:** `bash scripts/new_motion_edit.sh "<Folder Name>" "<voiceover.mp3>" [script.txt]`. This creates the folder from `scripts/template/` and copies three.js, GSAP and the fonts from the last project. It also transcribes the voiceover, tightens it, re-transcribes it and makes the music.
    - With no voiceover yet: write the script and get approval. Then make the lines with `npx hyperframes tts "<line>" -v hf_beta -l en-us -s 0.95 -o public/audio/lines/NN.wav`. Place them with `build_audio.py` from the Brand-before-ads project (`scripts/props-brand-before-ads/`).
-2. **Check the cut:** `analysis/words-check.json` must contain every script word. Video time = voice time + 0.2 s.
+2. **Check the cut:** the scaffold prints "loudest removed frame" (must be below −30 dB). Take the timings from `analysis/words.json` (the original transcript, remapped onto the tightened voice). Video time = voice time + 0.2 s. Video length = voice length + 0.2 s + ~1.9 s end hold. The scaffold prints this value; use it for the root `data-duration`.
 3. **Plan the beats:** for each line, choose the big word(s), the accent (highlight, strike, chips, ticks) and one prop. Reuse props from the library below before building new ones.
 4. **Write `index.html`:** one `<section class="scene">` per line, with timings from the word list. Wordmark `#top` clip 0–3.5 s. End screen clip from the CTA line to the end. Audio clips: voice `data-start="0.2"`, then music and sfx.
 5. **Write `scene3d.mjs`:** one `xxxAt(t)` per prop, plus `WIN` and `FAST` entries. Everything must be a pure function of `t`: no `Math.random`, use `lcg(seed)`.
-6. **Audio:** `python analysis/build_audio.py`. Edit its `events` list to match the new beats. It writes `sfx.wav`, `music.wav` and `out/voice-and-sfx-no-music.wav`.
-7. **Check:** `npx hyperframes lint` → 0 errors, then `npx hyperframes check` → passed. Mark intended overlaps with `data-layout-allow-occlusion` (on the text layer and canvas) or `data-layout-allow-overflow`.
+6. **Audio:** edit the `events` list in `analysis/build_audio.py` to match the new beats, then run `python analysis/make_music.py <dur>` (calm bed) or `make_music_pulse.py <dur>` (drone hook, soft kick, silence drop, brighter solution; used in Edit 2), then `python analysis/build_audio.py <dur>`. These write `sfx.wav`, `music.wav` and `out/voice-and-sfx-no-music.wav`. Put each new section's beats into `make_music_pulse.py`'s constants (`HOOK_END`, `Q_START`, `Q_END`).
+7. **Check:** `npx hyperframes lint` → 0 errors, then `npx hyperframes check` → passed. The full-frame 3D canvas counts as "covering" any text that stays on screen across two check samples. Put `data-layout-allow-occlusion` on **that text element itself**, and on any inner `<span>` the check names. An attribute on an ancestor is not enough. Use `data-layout-allow-overflow` for intended overflow.
 8. **Look:** `npx hyperframes snapshot --at <every scene midpoint> --no-end` and read the contact sheets. Fix text that runs off the edge, props that cover text, and empty frames.
 9. **Render:** `npx hyperframes render --crf 12 --player-ready-timeout 180000 --output out/hq-render.mp4`, then `bash analysis/finish.sh`. This loudnorms to −14 LUFS, makes the no-music copy and writes `analysis/final-sheet.jpg`. Read the sheet, then send both MP4s.
 
@@ -84,7 +97,16 @@ Style source: the Klickpin "Solution Wagon" reel, saved in each project's `refer
   - question mark, Meta and Google Ads tiles
   - falling ₹ coins
   - seesaw (small yellow ball lifts the big black ball)
-- **Tile glyphs** (`textures.mjs` → `glyph(kind)`): instagram, facebook, youtube, google, whatsapp, shopify, meta, gads, ads, tracking, automation, fulfilment, data, retention, M, hexlogo. Plus `cardFace()`, `coinFace()` and `glowSprite()` in the brand-before-ads copy.
+- **Motion Edit of MLabs 2** (`scripts/props-edit-2/scene3d.mjs` and `index.html`):
+  - mousetrap that snaps shut on a "D2C" box (hinged steel bar, wooden base)
+  - order-box pile plus chess-pawn "people" that pop in with "+1" badges
+  - revenue (yellow), cost (red) and profit (ink) lines drawn as tubes with tip balls, plus a padlock on the flat profit line
+  - three meshing gears (extruded gear shapes, ratio by teeth)
+  - AI workflow: four tiles (box, AI chip, chat, check) on curved tubes with glowing dots flowing along them
+  - podium with the team on top and a yellow spotlight glow
+  - conveyor belt with accelerating boxes through a yellow "AI" gate, three crew pawns, and a red ghost hire that gets crossed out
+  - 3D ink hexagon with a yellow "M" for a light end screen
+- **Tile glyphs** (`textures.mjs` → `glyph(kind)`): instagram, facebook, youtube, google, whatsapp, shopify, meta, gads, ads, tracking, automation, fulfilment, data, retention, M, hexlogo, box, ai, chat, check, plus `txt:ANY` (any short word, e.g. `txt:D2C`). `cardFace()`, `coinFace()` and `glowSprite()` are there too.
 
 ## Speed lessons (measured on this PC)
 - A render takes about 3 min for 35 s at `--crf 12` on the hardware GPU (Intel Iris Xe). Run **one render at a time**. Snapshots take about 1 min.
@@ -109,3 +131,5 @@ Style source: the Klickpin "Solution Wagon" reel, saved in each project's `refer
 | HyperFrames skills | `~/.claude/skills/hyperframes*`, `general-video`, `media-use` |
 | Brand facts | mlabsgrowth.com: yellow `rgb(250,204,21)`, Quicksand/Manrope, "Book my free audit call", free 30-min audit |
 | Claude memory | `C:\Users\parth\.claude\projects\D--Exported-video-from-capcut-Mehul-labs-Ai-edits\memory\` (mlabs-motion-edit-1, voice-preference) |
+
+Note: `scripts/template/` is still Edit 1. Start a new edit from it, or copy `scripts/props-edit-2/` (index.html + scene3d.mjs) over it for the Edit 2 structure (dark hook, wipes, yellow screens). The textures in `template/` have only Edit 1's glyphs; `props-edit-2/textures.mjs` has them all.

@@ -25,7 +25,9 @@ ffmpeg -v error -y -i "$P/source/voiceover-original.$ext" -ac 1 -ar 48000 "$P/an
 python "$SKILL/transcribe_words.py" "$P/analysis/vo48.wav" "$P/analysis/words-orig.json" ${SCRIPT_TXT:+"$SCRIPT_TXT"}
 python "$P/analysis/tighten_voice.py"
 python "$SKILL/transcribe_words.py" "$P/public/audio/voice.wav" "$P/analysis/words-check.json" ${SCRIPT_TXT:+"$SCRIPT_TXT"}
-python "$P/analysis/make_music.py"
+VOICE_S=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$P/public/audio/voice.wav")
+DUR=$(python -c "print(round($VOICE_S + 0.2 + 1.9, 1))")   # voice starts at 0.2 s, ~1.9 s end-card hold
+python "$P/analysis/make_music.py" "$DUR"
 echo
-echo "Ready: $P"
+echo "Ready: $P   (video length ~${DUR}s -> root data-duration; run build_audio.py $DUR after editing its events)"
 echo "Next: compare words-orig vs words-check (every word must survive), then time the scenes from words-check.json (+0.2 s voice offset)."

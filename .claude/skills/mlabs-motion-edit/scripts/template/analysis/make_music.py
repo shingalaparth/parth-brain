@@ -2,6 +2,7 @@
 Local MusicGen cannot load on this PC (out of memory), so the bed is generated procedurally. Deterministic.
 """
 from pathlib import Path
+import sys
 
 import numpy as np
 import soundfile as sf
@@ -9,7 +10,7 @@ from scipy.signal import butter, sosfilt, fftconvolve, sawtooth
 
 ROOT = Path(__file__).resolve().parent.parent
 SR = 48000
-DUR = 35.0
+DUR = float(sys.argv[1]) if len(sys.argv) > 1 else 35.0  # video length + ~0.4 s
 N = int(DUR * SR)
 BPM = 96
 BEAT = 60 / BPM

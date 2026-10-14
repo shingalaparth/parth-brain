@@ -86,4 +86,8 @@ sf.write(ROOT / "public" / "audio" / "voice.wav", out, sr)
 (A / "words.json").write_text(json.dumps(mapped, ensure_ascii=False, indent=0), encoding="utf8")
 (A / "cuts.json").write_text(json.dumps(cuts, indent=0))
 print(f"original {len(audio)/sr:.2f}s -> tightened {len(out)/sr:.2f}s, {len(cuts)} cuts")
+# proof that only silence was removed: loudest 10 ms frame inside any cut, relative to the loudest speech frame
+loudest = max((db[int(a / 0.01):max(int(a / 0.01) + 1, int(b / 0.01))].max() for a, b in cuts), default=-99.0)
+print(f"loudest removed frame {loudest:.1f} dB (speech peak = 0 dB; must stay below -30 dB)")
+assert loudest < -30, "a cut removed audible sound - check the threshold"
 print(" ".join(f"{w}@{s}" for s, e, w in mapped))

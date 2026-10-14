@@ -4,6 +4,7 @@ Run: python analysis/build_audio.py   (after python analysis/make_music.py)
 """
 from pathlib import Path
 import json
+import sys
 
 import numpy as np
 import soundfile as sf
@@ -12,7 +13,7 @@ from scipy.signal import butter, sosfilt, resample_poly
 ROOT = Path(__file__).resolve().parent.parent
 AUDIO = ROOT / "public" / "audio"
 SR = 48000
-DURATION = 34.6
+DURATION = float(sys.argv[1]) if len(sys.argv) > 1 else 34.6  # = root data-duration
 VO_START = 0.2
 N = int(DURATION * SR)
 rng = np.random.default_rng(7)
