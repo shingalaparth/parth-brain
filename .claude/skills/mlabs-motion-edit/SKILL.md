@@ -190,7 +190,9 @@ Instead of one prop per line, build ONE hero object that stays on screen and let
 | What | Path |
 |---|---|
 | Edit folders | `D:\Exported video from capcut\Mehul_labs\Ai edits\<Folder>\` |
-| three.js 0.181.2, GSAP 3.15, fonts | `...\Motion Edit of MLabs 1\public\vendor\`, `...\public\fonts\` (also in Windows user fonts) |
+| three.js 0.181.2, GSAP 3.15, fonts | `...\Ai edits\_mlabs_shared\assets\vendor\`, `...\assets\fonts\` (also in Windows user fonts) |
+| Shared kit for fast batches (Edits 12-18 + English re-voices) | `...\Ai edits\_mlabs_shared\`: skeleton + assemble.py, kitx (black, flicker, glitch, kinetic hook, WhatsApp CTA), sfxlib2 (stereo mix, premium samples, low ducked music), hookpatch.py, mken.py (English re-voice through time-warp anchors), render_all.sh |
+| Delivered videos | `...\Ai edits\FINAL - MLabs Videos\` (Hindi, English, older). The old project folders (Edits 1-11, ad-1, ad-4, motion-clarity) were removed on 2026-10-26; their code examples stay in this skill's `scripts/props-*` |
 | Whisper model | `D:\AI-Storage\huggingface\hub\models--Systran--faster-whisper-small\` |
 | HyperFrames skills | `~/.claude/skills/hyperframes*`, `general-video`, `media-use` |
 | Brand facts | mlabsgrowth.com: yellow `rgb(250,204,21)`, Quicksand/Manrope, "Book my free audit call", free 30-min audit |
