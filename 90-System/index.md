@@ -19,4 +19,4 @@ Up: [[index|index]]
 - Views (Obsidian Bases tables used on [[HOME|Home]]): `90-System/views/` — Today, Backlog, Waiting, Review, Active Projects, Businesses, Ideas, [[90-System/views/All Notes.base|All Notes]]
 - Imports: [[90-System/imports/import-manifest|import manifest]] · [[90-System/imports/unresolved-identity|unresolved identity register]]
 - Tools: `90-System/tools/brain.py` — `check` (read-only validation)
-- AI skills: `.claude/skills/` (Claude Code; list in `.claude/skills/README.md`). `.agents/skills/` is Codex's copy (older on 2026-11-03; the checker skips both).
+- AI skills: real files in `.claude/skills/` (Claude Code). `.agents/skills/` (Codex) is a Windows junction to the same folder, so there is one copy. List and how-to: [[50-How-To/ai-skills|AI skills]]. Registry: `90-System/skills-registry.csv`. Tool: `90-System/tools/skills.py` (status · copy · record · list). The old Codex copy is archived in `99-Archive/skills/codex-copy-2026-10-20/`.

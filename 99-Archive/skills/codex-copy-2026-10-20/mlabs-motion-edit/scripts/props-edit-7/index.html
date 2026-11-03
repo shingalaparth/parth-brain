@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Motion Edit of MLabs 7 — Surat café, local ad angle</title>
+    <script src="public/vendor/gsap.min.js"></script>
+    <script src="public/kit/kit.js"></script>
+    <link rel="stylesheet" href="public/kit/kit.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./public/vendor/three/three.module.js",
+          "three/addons/": "./public/vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      #map { opacity: 0.95; }
+      #scrim { position: absolute; left: 0; top: 0; width: 1080px; height: 900px; background: linear-gradient(180deg, rgba(251,248,241,1) 0%, rgba(251,248,241,0.94) 45%, rgba(251,248,241,0) 100%); }
+      #dim { position: absolute; inset: 0; background: radial-gradient(circle 700px at 540px 1200px, rgba(255,246,207,0.82) 0%, rgba(251,248,241,0.93) 60%); opacity: 0; }
+      #gu { position: absolute; left: 800px; top: 320px; padding: 4px 26px 10px; background: #facc15; color: #131313; border-radius: 18px; border: 4px solid #131313; font-size: 50px; box-shadow: 0 10px 22px rgba(0,0,0,0.18); transform: rotate(-7deg); }
+      #s1-slam { color: #ff5a4e; text-shadow: 8px 7px 0 #131313; }
+      .ring { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .ring circle { fill: none; stroke: #131313; stroke-width: 5; }
+      .person { position: absolute; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; background: #ffffff; border: 5px solid #131313; box-shadow: 0 10px 22px rgba(0,0,0,0.16); display: flex; align-items: center; justify-content: center; }
+      .person svg { width: 50px; height: 50px; }
+      .person .qm { position: absolute; right: -26px; top: -30px; width: 50px; height: 50px; border-radius: 50%; background: #ff5a4e; color: #ffffff; font-weight: 800; font-size: 34px; display: flex; align-items: center; justify-content: center; border: 4px solid #ffffff; }
+      .person .ok { position: absolute; right: -26px; top: -30px; width: 50px; height: 50px; border-radius: 50%; background: #facc15; border: 4px solid #131313; display: flex; align-items: center; justify-content: center; }
+      .person .ok svg { width: 28px; height: 28px; }
+      /* post + ad cards */
+      .post { position: absolute; left: 215px; width: 650px; background: #ffffff; border-radius: 34px; box-shadow: 0 30px 60px rgba(60,45,0,0.2); overflow: hidden; border: 3px solid #e7dfcd; }
+      .post .hd { display: flex; align-items: center; gap: 18px; height: 104px; padding: 0 26px; }
+      .post .av { width: 62px; height: 62px; border-radius: 50%; background: #facc15; border: 4px solid #131313; flex: none; }
+      .post .nm { font-weight: 800; font-size: 32px; }
+      .post .sub { font-weight: 600; font-size: 24px; color: #8b8270; }
+      .post .img { position: relative; height: 470px; background: radial-gradient(circle at 50% 40%, #ffe680 0%, #facc15 60%, #eab308 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      .post .ft { height: 92px; display: flex; align-items: center; gap: 26px; padding: 0 28px; }
+      .post .ft svg { width: 44px; height: 44px; }
+      #post-x { position: absolute; left: 540px; top: 1060px; width: 210px; height: 210px; margin: -105px 0 0 -105px; }
+      /* story cards */
+      .story { position: absolute; width: 440px; height: 480px; margin: -240px 0 0 -220px; background: #ffffff; border-radius: 36px; border: 4px solid #131313; box-shadow: 0 24px 50px rgba(60,45,0,0.16); overflow: hidden; }
+      .story .top { height: 330px; background: radial-gradient(circle at 50% 55%, #fff3b8 0%, #fde68a 55%, #facc15 100%); display: flex; align-items: center; justify-content: center; }
+      .story .top svg { width: 210px; height: 210px; }
+      .story .lab { height: 146px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 800; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em; }
+      .story .n { position: absolute; left: 22px; top: 22px; width: 56px; height: 56px; border-radius: 50%; background: #131313; color: #facc15; font-weight: 800; font-size: 30px; display: flex; align-items: center; justify-content: center; }
+      .ptag { position: absolute; transform: translateX(-50%); }
+      #end-pill { font-family: Manrope, sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 14px 46px 18px; border-radius: 999px; box-shadow: 0 16px 40px rgba(19,19,19,0.3); }
+      #end-pill .y { color: #facc15; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="motion-edit-of-mlabs-7" data-start="0" data-duration="30.4" data-fps="30" data-width="1080" data-height="1920">
+      <!-- Surat map world -->
+      <div id="bg" class="layer clip" data-start="0" data-duration="30.4" data-track-index="0">
+        <div class="bg-paper"></div>
+        <svg id="map" class="bg-map" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div id="scrim"></div>
+        <div id="dim"></div>
+      </div>
+
+      <!-- on the map, under the 3D: rings and people -->
+      <div id="under" class="layer clip" data-start="0" data-duration="30.4" data-track-index="1" data-layout-allow-overflow>
+        <svg class="ring" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <circle class="r1" cx="540" cy="1300" r="120" /><circle class="r1" cx="540" cy="1300" r="120" /><circle class="r1" cx="540" cy="1300" r="120" />
+          <circle id="vring" cx="470" cy="1475" r="250" style="stroke: #131313; stroke-width: 6; stroke-dasharray: 16 14; fill: rgba(250,204,21,0.16)" />
+          <circle class="r2" cx="540" cy="1300" r="120" /><circle class="r2" cx="540" cy="1300" r="120" />
+        </svg>
+        <div id="people1"></div>
+        <div id="people2"></div>
+      </div>
+
+      <!-- 3D props -->
+      <div id="gl" class="layer clip" data-start="0" data-duration="30.4" data-track-index="2">
+        <canvas id="gl-out" data-layout-allow-occlusion data-layout-allow-overflow width="1080" height="1920"></canvas>
+      </div>
+
+      <!-- text -->
+      <div id="text" data-layout-allow-occlusion class="layer clip" data-start="0" data-duration="30.4" data-track-index="3">
+        <!-- Surat mein café open kiya hai, par aas-paas ke logon ko abhi tak pata hi nahi? -->
+        <section class="scene" id="s1">
+          <div class="t big center ink" id="s1-a" style="top: 350px; font-size: 236px">SURAT</div>
+          <div id="gu" class="gu">સુરત</div>
+          <div class="t mid center ink" id="s1-b" style="top: 610px; font-size: 72px">mein <span class="hl"><span class="hl-bar" id="s1-cbar"></span>café</span> open kiya?</div>
+          <div class="t small center" id="s1-c" style="top: 618px; color: #131313; font-weight: 600; font-size: 56px">par aas-paas ke logon ko…</div>
+          <div class="t big center" id="s1-slam" style="top: 600px; font-size: 106px">PATA HI NAHI?</div>
+          <div class="tag y" id="s1-tag" style="left: 540px; top: 1400px; transform: translateX(-50%)">☕ NEW CAFÉ</div>
+        </section>
+
+        <!-- Ek "We are open" post se unhe puri story nahi milegi. -->
+        <section class="scene" id="s2">
+          <div class="t small center" id="s2-a" style="top: 390px; color: #131313; font-weight: 600; font-size: 54px">Ek “We are open” post se</div>
+          <div class="t big center ink" id="s2-b" style="top: 452px; font-size: 128px">puri story?</div>
+          <div class="t mid center red" id="s2-c" style="top: 610px; font-size: 66px">nahi milegi.</div>
+          <div class="post" id="post" style="top: 720px">
+            <div class="hd"><div class="av"></div><div><div class="nm">your.cafe</div><div class="sub">Surat</div></div></div>
+            <div class="img"><div style="font-weight: 800; font-size: 96px; letter-spacing: -0.03em; line-height: 0.95; text-align: center">WE ARE<br />OPEN!</div><div style="margin-top: 22px; font-weight: 700; font-size: 34px">☕ ☕ ☕</div></div>
+            <div class="ft">
+              <svg viewBox="0 0 44 44"><path d="M22 38 L8 24 A8 8 0 0 1 22 12 A8 8 0 0 1 36 24 Z" fill="none" stroke="#131313" stroke-width="4" stroke-linejoin="round" /></svg>
+              <svg viewBox="0 0 44 44"><path d="M8 10 H36 V30 H20 L12 37 V30 H8 Z" fill="none" stroke="#131313" stroke-width="4" stroke-linejoin="round" /></svg>
+              <svg viewBox="0 0 44 44"><path d="M6 22 L38 8 L28 38 L22 25 Z" fill="none" stroke="#131313" stroke-width="4" stroke-linejoin="round" /></svg>
+            </div>
+          </div>
+          <svg id="post-x" viewBox="0 0 210 210"><circle cx="105" cy="105" r="96" fill="#ff5a4e" stroke="#ffffff" stroke-width="10" /><path d="M66 66 L144 144 M144 66 L66 144" stroke="#ffffff" stroke-width="22" stroke-linecap="round" /></svg>
+        </section>
+
+        <!-- Unhe dikhaiye: best item, space kaisa hai, kis area mein, kaise pahunchein -->
+        <section class="scene" id="s3">
+          <div class="t mid center ink" id="s3-a" style="top: 372px; font-size: 64px">Unhe <span class="hl"><span class="hl-bar" id="s3-bar"></span>dikhaiye:</span></div>
+          <div class="story" id="st1" style="left: 290px; top: 720px"><div class="n">1</div><div class="top"><svg viewBox="0 0 210 210"><rect x="40" y="80" width="110" height="100" rx="22" fill="#131313" /><path d="M150 102 a26 26 0 0 1 0 52" fill="none" stroke="#131313" stroke-width="14" /><path d="M70 66 c-12 -14 12 -22 0 -40 M100 66 c-12 -14 12 -22 0 -40 M130 66 c-12 -14 12 -22 0 -40" fill="none" stroke="#131313" stroke-width="9" stroke-linecap="round" /><rect x="22" y="182" width="150" height="14" rx="7" fill="#131313" /></svg></div><div class="lab">Best item</div></div>
+          <div class="story" id="st2" style="left: 790px; top: 720px"><div class="n">2</div><div class="top"><svg viewBox="0 0 210 210"><rect x="40" y="60" width="130" height="70" rx="20" fill="#131313" /><rect x="22" y="104" width="166" height="56" rx="20" fill="#131313" /><rect x="40" y="160" width="14" height="30" rx="5" fill="#131313" /><rect x="156" y="160" width="14" height="30" rx="5" fill="#131313" /><rect x="60" y="120" width="90" height="16" rx="8" fill="#facc15" /></svg></div><div class="lab">Space kaisa hai</div></div>
+          <div class="story" id="st3" style="left: 290px; top: 1240px"><div class="n">3</div><div class="top"><svg viewBox="0 0 210 210"><path d="M105 196 C 60 140, 44 116, 44 88 A 61 61 0 0 1 166 88 C 166 116, 150 140, 105 196 Z" fill="#131313" /><circle cx="105" cy="88" r="24" fill="#facc15" /></svg></div><div class="lab">Kis area mein</div></div>
+          <div class="story" id="st4" style="left: 790px; top: 1240px"><div class="n">4</div><div class="top"><svg viewBox="0 0 210 210"><path d="M40 170 C 70 120, 150 150, 150 100 S 90 60, 130 36" fill="none" stroke="#131313" stroke-width="10" stroke-dasharray="4 16" stroke-linecap="round" /><circle cx="40" cy="170" r="16" fill="#131313" /><path d="M130 36 V 6 L 168 18 L 130 30" fill="#131313" stroke="#131313" stroke-width="6" stroke-linejoin="round" /></svg></div><div class="lab">Kaise pahunchein</div></div>
+        </section>
+
+        <!-- Vesu, Adajan, Pal ya Piplode — ad mein apni actual locality boliye -->
+        <section class="scene" id="s4">
+          <div class="tag ptag" id="pt-VESU">VESU</div>
+          <div class="tag y ptag" id="pt-ADAJAN">ADAJAN</div>
+          <div class="tag ptag" id="pt-PAL">PAL</div>
+          <div class="tag y ptag" id="pt-PIPLODE">PIPLODE</div>
+          <div class="t small center" id="s4-a" style="top: 382px; color: #131313; font-weight: 600; font-size: 54px">Ad mein apni</div>
+          <div class="t big center ink" id="s4-b" style="top: 440px; font-size: 104px"><span class="hl"><span class="hl-bar" id="s4-lbar"></span>actual locality</span></div>
+          <div class="t mid center ink" id="s4-c" style="top: 575px; font-size: 66px">boliye.</div>
+          <div class="post" id="ad" style="top: 720px; left: 190px; width: 700px">
+            <div class="hd"><div class="av"></div><div><div class="nm">your.cafe</div><div class="sub">Sponsored</div></div></div>
+            <div class="img" style="height: 440px"><div style="font-weight: 700; font-size: 44px">Now open in</div><div style="font-weight: 800; font-size: 150px; letter-spacing: -0.04em; line-height: 1"><span class="hl"><span class="hl-bar white" id="ad-bar"></span>VESU</span></div><div style="margin-top: 14px; font-weight: 700; font-size: 36px">☕ Best item · cosy space</div></div>
+            <div class="ft" style="background: #131313; color: #facc15; justify-content: center; font-weight: 800; font-size: 36px">Get directions →</div>
+          </div>
+        </section>
+
+        <!-- taaki sahi log turant samajh sakein ki aap unke paas hain -->
+        <section class="scene" id="s5">
+          <div class="t small center" id="s5-a" style="top: 390px; color: #131313; font-weight: 600; font-size: 52px">taaki sahi log turant samjhein —</div>
+          <div class="t mid center ink" id="s5-b" style="top: 455px; font-size: 76px">aap unke</div>
+          <div class="t big center ink" id="s5-c" style="top: 535px; font-size: 190px"><span class="hl"><span class="hl-bar" id="s5-pbar"></span>PAAS</span> hain</div>
+        </section>
+
+        <!-- END: MLabs Growth par free 30-minute audit book karo. Hum aapke café ke liye pehla local ad angle identify karenge. -->
+        <section class="scene" id="s6">
+          <div class="row" style="top: 380px"><div id="end-pill" data-layout-allow-occlusion><span class="y">Mlabs</span>Growth</div></div>
+          <div class="t big center ink" id="e-a" style="top: 515px; font-size: 92px">Free 30-minute audit</div>
+          <div class="row" style="top: 645px"><div class="btn ink" id="e-btn" data-layout-allow-overflow>Book karo →<span class="shine" id="e-shine"></span></div></div>
+          <div class="t center" id="e-b" style="top: 1462px; font-weight: 700; font-size: 50px; color: #131313">Hum aapke café ke liye pehla</div>
+          <div class="t big center ink" id="e-c" style="top: 1530px; font-size: 92px"><span class="hl"><span class="hl-bar" id="e-cbar"></span>local ad angle</span></div>
+          <div class="t center" id="e-d" style="top: 1640px; font-weight: 700; font-size: 50px; color: #131313">identify karenge.</div>
+          <div class="t center" id="e-url" style="top: 1722px; font-weight: 700; font-size: 38px; color: #131313">www.mlabsgrowth.com</div>
+        </section>
+      </div>
+
+      <!-- bees -->
+      <div id="bees" class="layer clip" data-start="0" data-duration="30.4" data-track-index="4" data-layout-allow-occlusion data-layout-allow-overflow>
+        <svg id="trail" class="trail" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="bee" id="bee-m"><img src="public/bees/marketing.png" alt="" /></div>
+        <div class="bee" id="bee-m2"><img src="public/bees/marketing.png" alt="" /></div>
+      </div>
+
+      <!-- wordmark: opening only -->
+      <div id="top" class="layer clip" data-start="0" data-duration="3.4" data-track-index="5">
+        <div class="logo-row" id="logo-row"><div class="logo"><span class="y">Mlabs</span>Growth</div></div>
+      </div>
+
+      <!-- fx -->
+      <div id="fx" class="layer clip" data-start="0" data-duration="30.4" data-track-index="6">
+        <div class="flash" id="flash"></div>
+      </div>
+
+      <audio id="voice" src="public/audio/voice.wav" data-start="0.2" data-duration="28.32" data-track-index="7" data-volume="1" preload="auto"></audio>
+      <audio id="sfx" src="public/audio/sfx.wav" data-start="0" data-duration="30.4" data-track-index="8" data-volume="1" preload="auto"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene } from './public/motion/scene3d.mjs';
+
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      let resolveBuild;
+      window.__hf.buildReady['mlabs-edit7-scene3d'] = new Promise((r) => (resolveBuild = r));
+
+      await Promise.all(['500', '600', '700', '800'].map((w) => document.fonts.load(`${w} 48px Montserrat`)).concat([document.fonts.load('800 48px Manrope'), document.fonts.load("700 48px 'Nirmala UI'")]));
+      buildSuratMap('#map');
+      const A = SURAT.areas;
+
+      // people around the café (hook) and around Vesu (they come close)
+      const USER = '<svg viewBox="0 0 50 50"><circle cx="25" cy="17" r="10" fill="#131313"/><path d="M6 46 a19 17 0 0 1 38 0 Z" fill="#131313"/></svg>';
+      const P1 = [];
+      for (let i = 0; i < 8; i++) {
+        const a = (i / 8) * Math.PI * 2 + 0.4;
+        P1.push([540 + 410 * Math.cos(a), 1250 + 400 * Math.sin(a)]);
+      }
+      document.getElementById('people1').innerHTML = P1.map(([x, y], i) => `<div class="person" id="pa${i}" style="left:${x.toFixed(0)}px;top:${y.toFixed(0)}px">${USER}<div class="qm" id="qa${i}">?</div></div>`).join('');
+      const P2 = [];
+      for (let i = 0; i < 7; i++) {
+        const a = Math.PI * (1.08 + (i / 6) * 0.84);
+        P2.push([A.VESU[0] + 250 * Math.cos(a), A.VESU[1] + 250 * Math.sin(a), Math.cos(a), Math.sin(a)]);
+      }
+      const OK = '<svg viewBox="0 0 28 28"><path d="M5 15 L11 21 L23 7" fill="none" stroke="#131313" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      document.getElementById('people2').innerHTML = P2.map(([x, y], i) => `<div class="person" id="pb${i}" style="left:${x.toFixed(0)}px;top:${y.toFixed(0)}px">${USER}<div class="ok" id="ob${i}">${OK}</div></div>`).join('');
+      Object.entries(A).forEach(([k, [x, y]]) => {
+        const el = document.getElementById(`pt-${k}`);
+        el.style.left = `${x}px`;
+        el.style.top = `${y - 345}px`;
+      });
+
+      const { renderAt } = await createScene({ out: document.getElementById('gl-out'), areas: A });
+      const bees = BeeFlight();
+      const frame = (t) => {
+        renderAt(t);
+        bees.at(t);
+      };
+      window.addEventListener('hf-seek', (e) => frame(e.detail.time));
+
+      const tl = gsap.timeline({ paused: true });
+      const K = Kit(tl);
+
+      // map: zooms in to Surat on the hook, then holds still (pins sit on it)
+      tl.fromTo('#mapg', { scale: 1.28, svgOrigin: '540 1250' }, { scale: 1, svgOrigin: '540 1250', duration: 1.6, ease: 'expo.out' }, 0);
+      tl.set('#vring', { opacity: 0 }, 0);
+      tl.set('.r1, .r2', { opacity: 0 }, 0);
+      const pulse = (sel, at) => tl.fromTo(sel, { scale: 0.4, opacity: 0.8, svgOrigin: '540 1300' }, { scale: 2.6, opacity: 0, svgOrigin: '540 1300', duration: 1.4, ease: 'power1.out', stagger: 0.45, immediateRender: false }, at);
+
+      // ---------- HOOK ----------
+      tl.fromTo('#logo-row', { opacity: 1 }, { opacity: 0, y: -20, filter: 'blur(10px)', duration: 0.3, ease: 'power2.in' }, 3.0);
+      tl.fromTo('#s1-a', { scale: 1.16 }, { scale: 1, duration: 0.7, ease: 'expo.out' }, 0);
+      tl.fromTo('#gu', { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2.4)' }, 0.32);
+      tl.fromTo('#s1-b', { y: 18 }, { y: 0, duration: 0.6, ease: 'expo.out' }, 0);
+      K.bar('#s1-cbar', 0.66, 0.3);
+      pulse('.r1', 0.32);
+      K.pop('#s1-tag', 1.1);
+      K.up('#s1-b', 2.06, 0.2);
+      K.word('#s1-c', 2.14, { to: { duration: 0.35 } });
+      for (let i = 0; i < 8; i++) {
+        tl.fromTo(`#pa${i}`, { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'back.out(2.2)' }, 2.3 + i * 0.07);
+        tl.fromTo(`#qa${i}`, { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.6)' }, 3.2 + i * 0.07);
+      }
+      K.up('#s1-c', 3.9, 0.15);
+      K.slam('#s1-slam', 3.94, 1.6);
+      K.wiggle('#s1-slam', 4.16, 3, 3);
+      K.flash('#flash', 4.16, 0.5);
+      tl.to('#people1 .person', { scale: 1.15, duration: 0.08, yoyo: true, repeat: 3, ease: 'none' }, 4.16);
+      K.out('#s1', 4.6, 0.2);
+      tl.to('#people1', { opacity: 0, duration: 0.2 }, 4.6);
+
+      // ---------- WE ARE OPEN POST ----------
+      K.word('#s2-a', 4.8);
+      tl.fromTo('#post', { opacity: 0, y: 160, rotation: 4, scale: 0.9 }, { opacity: 1, y: 0, rotation: 0, scale: 1, duration: 0.55, ease: 'back.out(1.5)' }, 4.95);
+      K.bigIn('#s2-b', 6.5);
+      K.word('#s2-c', 7.18);
+      tl.to('#post', { rotation: -5, filter: 'grayscale(0.85)', duration: 0.3, ease: 'power2.out' }, 7.25);
+      tl.fromTo('#post-x', { opacity: 0, scale: 2.2, rotation: -40 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.24, ease: 'power4.in' }, 7.25);
+      K.out('#s2', 7.86, 0.2);
+
+      // ---------- SHOW THEM ----------
+      K.word('#s3-a', 8.06);
+      K.bar('#s3-bar', 8.3, 0.3);
+      const storyIn = (id, at) => tl.fromTo(id, { opacity: 0, scale: 0.5, y: 60, rotation: -6 }, { opacity: 1, scale: 1, y: 0, rotation: 0, duration: 0.5, ease: 'back.out(1.7)' }, at);
+      storyIn('#st1', 8.98);
+      storyIn('#st2', 9.88);
+      storyIn('#st3', 11.38);
+      storyIn('#st4', 12.56);
+      tl.to('#s3 .story, #s3-a', { y: -900, opacity: 0, duration: 0.3, ease: 'power3.in', stagger: 0.04 }, 13.25);
+
+      // ---------- VESU / ADAJAN / PAL / PIPLODE ----------
+      [['VESU', 13.5], ['ADAJAN', 14.28], ['PAL', 15.06], ['PIPLODE', 15.6]].forEach(([k, t0]) => {
+        tl.fromTo(`#pt-${k}`, { opacity: 0, y: 30, scale: 0.5 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: 'back.out(2.2)' }, t0 + 0.32);
+        tl.to(`#pt-${k}`, { opacity: 0, y: -20, duration: 0.2 }, 16.12);
+      });
+      tl.to('.area-label', { fill: '#131313', duration: 0.3 }, 13.5);
+      tl.to('.area-label', { fill: '#a89f8b', duration: 0.3 }, 16.2);
+      K.word('#s4-a', 16.3);
+      K.bigIn('#s4-b', 16.9);
+      K.bar('#s4-lbar', 17.5, 0.35);
+      K.word('#s4-c', 17.95);
+      tl.fromTo('#ad', { opacity: 0, y: 160, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: 'back.out(1.5)' }, 16.45);
+      K.bar('#ad-bar', 17.6, 0.35);
+      K.out('#s4', 18.42, 0.2);
+
+      // ---------- AAP UNKE PAAS HAIN ----------
+      tl.fromTo('#vring', { opacity: 0, scale: 0.3, svgOrigin: '470 1475' }, { opacity: 1, scale: 1, svgOrigin: '470 1475', duration: 0.5, ease: 'back.out(1.6)', immediateRender: false }, 18.85);
+      P2.forEach(([x, y, cx, cy], i) => {
+        tl.fromTo(`#pb${i}`, { opacity: 0, x: cx * 420, y: cy * 420 }, { opacity: 1, x: 0, y: 0, duration: 1.0, ease: 'power3.out' }, 19.1 + i * 0.1);
+        tl.fromTo(`#ob${i}`, { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.6)' }, 20.3 + i * 0.07);
+      });
+      K.word('#s5-a', 18.64);
+      K.word('#s5-b', 20.4);
+      K.bigIn('#s5-c', 21.0, 0.4);
+      K.bar('#s5-pbar', 21.22, 0.3);
+      K.out('#s5', 21.6, 0.18);
+      tl.to('#vring, #people2', { opacity: 0, duration: 0.2 }, 21.6);
+
+      // ---------- END ----------
+      tl.fromTo('#dim', { opacity: 0 }, { opacity: 1, duration: 0.4 }, 21.66);
+      pulse('.r2', 22.0);
+      tl.fromTo('#end-pill', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.8)' }, 21.78);
+      K.bigIn('#e-a', 22.6);
+      tl.fromTo('#e-btn', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.9)' }, 23.92);
+      K.shine('#e-shine', 24.5, 520);
+      K.word('#e-b', 24.66);
+      K.bigIn('#e-c', 26.04, 0.45);
+      K.bar('#e-cbar', 26.4, 0.4);
+      K.word('#e-d', 27.0);
+      K.word('#e-url', 27.7);
+      K.shine('#e-shine', 28.6, 520);
+
+      // ---------- bees ----------
+      bees.add('#bee-m', [[8.1, 1320, 1700, 1], [8.65, 540, 1650, 1], [13.2, 540, 1650, 1], [13.6, -320, 1500, 1]], { size: 270, trail: '#trail', flip: true });
+      bees.add('#bee-m2', [[21.9, 1320, 1150, 1], [22.6, 840, 1180, 1], [30.4, 860, 1160, 1]], { size: 250, trail: '#trail', flip: true });
+
+      frame(0);
+      window.__timelines['motion-edit-of-mlabs-7'] = tl;
+      resolveBuild();
+    </script>
+  </body>
+</html>

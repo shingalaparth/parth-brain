@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Motion Edit of MLabs 6 — D2C infrastructure gaps</title>
+    <script src="public/vendor/gsap.min.js"></script>
+    <script src="public/kit/kit.js"></script>
+    <link rel="stylesheet" href="public/kit/kit.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./public/vendor/three/three.module.js",
+          "three/addons/": "./public/vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      /* hook: launch checklist card */
+      #card { position: absolute; left: 110px; top: 380px; width: 860px; padding: 34px 48px 38px; background: #ffffff; border: 4px solid #131313; border-radius: 40px; box-shadow: 0 30px 60px rgba(60,45,0,0.16); }
+      #card .head { font-weight: 700; font-size: 30px; letter-spacing: 0.14em; color: #8b8270; margin-bottom: 18px; }
+      #card .line { display: flex; align-items: center; gap: 30px; height: 96px; font-weight: 800; font-size: 66px; letter-spacing: -0.03em; }
+      .box { position: relative; width: 66px; height: 66px; border: 5px solid #131313; border-radius: 16px; flex: none; }
+      .box .fillc { position: absolute; inset: -5px; border-radius: 16px; background: #facc15; border: 5px solid #131313; }
+      .box svg { position: absolute; left: 2px; top: 2px; width: 52px; height: 52px; }
+      #s1-sales { color: #ff5a4e; text-shadow: 10px 9px 0 #131313; }
+      #red-pulse { position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(255,90,78,0) 55%, rgba(255,90,78,0.42) 100%); opacity: 0; }
+      /* question bubbles */
+      .q { left: 70px; }
+      /* comb outlines */
+      #comb-lines polygon { fill: rgba(255,255,255,0.35); stroke: #131313; stroke-width: 5; stroke-dasharray: 14 12; }
+      .gapmark { position: absolute; width: 74px; height: 74px; margin: -37px 0 0 -37px; border-radius: 50%; background: #ff5a4e; color: #ffffff; font-weight: 800; font-size: 46px; display: flex; align-items: center; justify-content: center; border: 5px solid #ffffff; box-shadow: 0 10px 24px rgba(0,0,0,0.25); opacity: 0; }
+      .okmark { position: absolute; width: 74px; height: 74px; margin: -37px 0 0 -37px; border-radius: 50%; background: #facc15; display: flex; align-items: center; justify-content: center; border: 5px solid #131313; box-shadow: 0 10px 24px rgba(0,0,0,0.25); opacity: 0; }
+      .okmark svg { width: 42px; height: 42px; }
+      /* end card */
+      #end-bg { position: absolute; inset: 0; background: radial-gradient(circle 760px at 540px 1080px, #fff6cf 0%, #f8f1df 40%, #efe7d4 75%, #e2d8c2 100%); }
+      #end-comb { position: absolute; inset: 0; opacity: 0.5; }
+      #end-glow { position: absolute; left: 140px; top: 700px; width: 800px; height: 800px; border-radius: 50%; background: radial-gradient(circle, rgba(250,204,21,0.55) 0%, rgba(250,204,21,0) 65%); }
+      #end-pill { font-family: Manrope, sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 14px 46px 18px; border-radius: 999px; box-shadow: 0 16px 40px rgba(19,19,19,0.3); }
+      #end-pill .y { color: #facc15; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="motion-edit-of-mlabs-6" data-start="0" data-duration="35.1" data-fps="30" data-width="1080" data-height="1920">
+      <!-- cream wall -->
+      <div id="bg" class="layer clip" data-start="0" data-duration="35.1" data-track-index="0">
+        <div class="bg-base"></div>
+        <div class="bg-beam" id="beam"></div>
+        <svg class="bg-grid" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="cell" width="110" height="110" patternUnits="userSpaceOnUse" x="35" y="40"><path d="M110 0 L0 0 0 110" fill="none" stroke="rgba(19,19,19,0.13)" stroke-width="2" stroke-dasharray="7 9" /></pattern></defs>
+          <rect x="0" y="0" width="1080" height="1920" fill="url(#cell)" />
+        </svg>
+        <svg class="hex-tl" id="hex-tl" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="170,40 262,93 262,199 170,252 78,199 78,93" fill="#131313" />
+          <polygon points="318,130 372,161 372,223 318,254 264,223 264,161" fill="#facc15" />
+          <polygon points="226,262 270,287 270,337 226,362 182,337 182,287" fill="#131313" />
+          <polygon points="80,250 108,266 108,298 80,314 52,298 52,266" fill="#facc15" opacity="0.9" />
+        </svg>
+        <svg class="hex-br" data-layout-allow-overflow viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="250,60 342,113 342,219 250,272 158,219 158,113" fill="#131313" />
+          <polygon points="140,230 194,261 194,323 140,354 86,323 86,261" fill="#131313" />
+          <polygon points="330,280 374,305 374,355 330,380 286,355 286,305" fill="#131313" />
+        </svg>
+      </div>
+
+      <!-- under the 3D: empty comb slots -->
+      <div id="under" class="layer clip" data-start="0" data-duration="35.1" data-track-index="1">
+        <svg id="comb-lines" class="fill" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+
+      <!-- 3D props -->
+      <div id="gl" class="layer clip" data-start="0" data-duration="35.1" data-track-index="2">
+        <canvas id="gl-out" data-layout-allow-occlusion data-layout-allow-overflow width="1080" height="1920"></canvas>
+      </div>
+
+      <!-- text (above the 3D) -->
+      <div id="text" data-layout-allow-occlusion class="layer clip" data-start="0" data-duration="35.1" data-track-index="3">
+        <!-- Product hai. Inventory hai. Shopify store bhi ready hai. -->
+        <section class="scene" id="s1">
+          <div id="card">
+            <div class="head">D2C LAUNCH CHECKLIST</div>
+            <div class="line"><span class="box" id="bx1"><span class="fillc"></span><svg viewBox="0 0 52 52"><path d="M10 27 L21 38 L42 14" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg></span>Product</div>
+            <div class="line"><span class="box" id="bx2"><span class="fillc"></span><svg viewBox="0 0 52 52"><path d="M10 27 L21 38 L42 14" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg></span>Inventory</div>
+            <div class="line"><span class="box" id="bx3"><span class="fillc"></span><svg viewBox="0 0 52 52"><path d="M10 27 L21 38 L42 14" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg></span>Shopify store</div>
+          </div>
+          <!-- Phir bhi sales nahi aa rahi? -->
+          <div class="t small center" id="s1-a" style="top: 420px; font-weight: 600; color: #131313">phir bhi</div>
+          <div class="t big center" id="s1-sales" style="top: 470px; font-size: 250px">SALES</div>
+          <div class="t mid center ink" id="s1-b" style="top: 735px; font-size: 84px">nahi aa rahi?</div>
+        </section>
+
+        <!-- Meta Ads kaise run karein? Budget kitna rakhein? Orders ke baad fulfilment aur follow-ups? -->
+        <section class="scene" id="s2">
+          <div class="bubble them q" id="b1" style="top: 410px"><span class="who">FOUNDER</span>Meta Ads kaise run karein?</div>
+          <div class="bubble them q" id="b2" style="top: 575px"><span class="who">FOUNDER</span>Budget kitna rakhein?</div>
+          <div class="bubble them q" id="b3" style="top: 740px; max-width: 900px"><span class="who">FOUNDER</span>Orders ke baad fulfilment aur customer follow-ups kaise manage karein?</div>
+        </section>
+
+        <!-- Agar ye sab clear nahi hai, -->
+        <section class="scene" id="s3">
+          <div class="t small center" id="s3-a" style="top: 520px">Agar ye sab</div>
+          <div class="t center" id="s3-b" style="top: 575px"><span class="hl big grad" style="font-size: 240px">CLEAR<span class="strike" id="s3-strike" style="top: 44%"></span></span></div>
+          <div class="t mid center ink" id="s3-c" style="top: 850px">nahi hai,</div>
+        </section>
+
+        <!-- toh aapke D2C infrastructure mein gaps ho sakte hain. -->
+        <section class="scene" id="s4">
+          <div class="t mid center ink" id="s4-a" style="top: 400px; font-size: 72px">aapke <span class="hl"><span class="hl-bar" id="s4-d2c"></span>D2C</span></div>
+          <div class="t big center grad" id="s4-b" style="top: 485px; font-size: 118px">infrastructure</div>
+          <div class="t mid center ink" id="s4-c" style="top: 640px; font-size: 64px">mein <span class="hl"><span class="hl-bar redbar" id="s4-gapbar"></span>GAPS</span> ho sakte hain</div>
+          <!-- Ads. Tracking. Automation. Fulfilment. Customer data. Retention. -->
+          <div class="t big center ink" id="l1" style="top: 520px; font-size: 230px">Ads</div>
+          <div class="t big center ink" id="l2" style="top: 560px; font-size: 160px">Tracking</div>
+          <div class="t big center ink" id="l3" style="top: 565px; font-size: 150px">Automation</div>
+          <div class="t big center ink" id="l4" style="top: 565px; font-size: 150px">Fulfilment</div>
+          <div class="t big center ink" id="l5" style="top: 585px; font-size: 118px">Customer data</div>
+          <div class="t big center ink" id="l6" style="top: 560px; font-size: 160px">Retention</div>
+          <!-- ye systems milkar growth ko support karte hain -->
+          <div class="t small center" id="s4-d" style="top: 410px">ye systems milkar</div>
+          <div class="t big center grad" id="s4-e" style="top: 462px; font-size: 220px">GROWTH</div>
+          <div class="t mid center ink" id="s4-f" style="top: 700px; font-size: 66px">ko <span class="hl"><span class="hl-bar" id="s4-supbar"></span>support</span> karte hain</div>
+        </section>
+
+        <!-- MLabs Growth aapke brand mein gaps identify karke right systems build karne mein help karta hai. -->
+        <section class="scene" id="s5">
+          <div class="t center mlabs" id="s5-a" style="top: 400px; font-size: 128px"><span class="hl"><span class="hl-bar" id="s5-mbar"></span>Mlabs</span>Growth</div>
+          <div class="t small center" id="s5-b" style="top: 568px">aapke brand mein</div>
+          <div class="t mid center ink" id="s5-c" style="top: 628px; font-size: 86px"><span class="hl"><span class="hl-bar redbar" id="s5-gbar"></span>gaps</span> identify karke</div>
+          <div class="t mid center ink" id="s5-d" style="top: 628px; font-size: 86px"><span class="hl"><span class="hl-bar" id="s5-rbar"></span>right systems</span> build</div>
+          <div class="t small center" id="s5-e" style="top: 742px">karne mein help karta hai</div>
+          <div class="gapmark" id="gm1" style="left: 791px; top: 1115px">!</div>
+          <div class="gapmark" id="gm2" style="left: 289px; top: 1115px">!</div>
+          <div class="okmark" id="ok1" style="left: 791px; top: 1115px"><svg viewBox="0 0 42 42"><path d="M8 22 L17 31 L34 11" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+          <div class="okmark" id="ok2" style="left: 289px; top: 1115px"><svg viewBox="0 0 42 42"><path d="M8 22 L17 31 L34 11" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+        </section>
+      </div>
+
+      <!-- bees -->
+      <div id="bees" class="layer clip" data-start="0" data-duration="35.1" data-track-index="4" data-layout-allow-occlusion data-layout-allow-overflow>
+        <svg id="trail" class="trail" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="bee" id="bee-shop"><img src="public/bees/shopify.png" alt="" /></div>
+        <div class="bee" id="bee-seo"><img src="public/bees/seo.png" alt="" /></div>
+        <div class="bee" id="bee-wipe"><img src="public/bees/marketing.png" alt="" /></div>
+        <div class="bee" id="bee-o1"><img src="public/bees/marketing.png" alt="" /></div>
+        <div class="bee" id="bee-o2"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="bee" id="bee-o3"><img src="public/bees/social.png" alt="" /></div>
+        <div class="bee" id="bee-o4"><img src="public/bees/shopify.png" alt="" /></div>
+        <div class="bee" id="bee-seo2"><img src="public/bees/seo.png" alt="" /></div>
+      </div>
+
+      <!-- wordmark: opening only -->
+      <div id="top" class="layer clip" data-start="0" data-duration="3.4" data-track-index="5">
+        <div class="logo-row" id="logo-row"><div class="logo"><span class="y">Mlabs</span>Growth</div></div>
+      </div>
+
+      <!-- end card (light) -->
+      <div id="end" class="layer clip" data-start="28.4" data-duration="6.7" data-track-index="6" data-layout-allow-occlusion>
+        <div id="end-bg"></div>
+        <svg id="end-comb" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="combp" width="103.92" height="180" patternUnits="userSpaceOnUse"><path d="M51.96 0 L103.92 30 L103.92 90 L51.96 120 L0 90 L0 30 Z M51.96 120 L51.96 180" fill="none" stroke="rgba(180,140,0,0.22)" stroke-width="3" /></pattern></defs>
+          <rect width="1080" height="1920" fill="url(#combp)" />
+        </svg>
+        <div id="end-glow"></div>
+        <svg id="trail-end" class="trail" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="row" style="top: 380px"><div id="end-pill" data-layout-allow-occlusion><span class="y">Mlabs</span>Growth</div></div>
+        <div class="t big center ink" id="e-a" style="top: 520px; font-size: 92px">Free 30-minute audit</div>
+        <div class="row" style="top: 650px"><div class="btn ink" id="e-btn" data-layout-allow-overflow>Book karo →<span class="shine" id="e-shine"></span></div></div>
+        <div class="bee" id="bee-throne"><img src="public/bees/throne.png" alt="" /></div>
+        <div class="bee" id="bee-e1"><img src="public/bees/shopify.png" alt="" /></div>
+        <div class="bee" id="bee-e2"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="t mid center ink" id="e-b" style="top: 1440px; font-size: 64px">Bring us your problem.</div>
+        <div class="t center" id="e-c" style="top: 1530px; font-weight: 600; font-size: 50px; color: #2a2a2a">We’ll tell you <span class="hl"><span class="hl-bar" id="e-cbar"></span>what to fix first.</span></div>
+        <div class="t center" id="e-url" style="top: 1700px; font-weight: 700; font-size: 40px; color: #131313">www.mlabsgrowth.com</div>
+      </div>
+
+      <!-- fx -->
+      <div id="fx" class="layer clip" data-start="0" data-duration="35.1" data-track-index="7">
+        <div id="red-pulse"></div>
+        <div class="flash" id="flash"></div>
+      </div>
+
+      <audio id="voice" src="public/audio/voice.wav" data-start="0.2" data-duration="33.02" data-track-index="8" data-volume="1" preload="auto"></audio>
+      <audio id="sfx" src="public/audio/sfx.wav" data-start="0" data-duration="35.1" data-track-index="9" data-volume="1" preload="auto"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene, COMB } from './public/motion/scene3d.mjs';
+
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      let resolveBuild;
+      window.__hf.buildReady['mlabs-edit6-scene3d'] = new Promise((r) => (resolveBuild = r));
+
+      await Promise.all(['500', '600', '700', '800'].map((w) => document.fonts.load(`${w} 48px Montserrat`)).concat([document.fonts.load('800 48px Manrope')]));
+
+      // empty comb slots (same pixel spots as the 3D cells)
+      const svg = document.getElementById('comb-lines');
+      COMB.slots.forEach(([x, y], i) => {
+        const p = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
+        const r = COMB.rPx * 0.98;
+        p.setAttribute('points', [0, 1, 2, 3, 4, 5].map((k) => `${(x + r * Math.cos((k * Math.PI) / 3)).toFixed(1)},${(y + r * Math.sin((k * Math.PI) / 3)).toFixed(1)}`).join(' '));
+        p.setAttribute('id', `slot${i}`);
+        svg.appendChild(p);
+      });
+
+      const { renderAt } = await createScene({ out: document.getElementById('gl-out') });
+      const bees = BeeFlight();
+      const frame = (t) => {
+        renderAt(t);
+        bees.at(t);
+      };
+      window.addEventListener('hf-seek', (e) => frame(e.detail.time));
+
+      const tl = gsap.timeline({ paused: true });
+      const K = Kit(tl);
+
+      // ---------- HOOK: checklist ticks, Shopify bee, SALES? ----------
+      tl.fromTo('#logo-row', { opacity: 1 }, { opacity: 0, y: -20, filter: 'blur(10px)', duration: 0.3, ease: 'power2.in' }, 3.0);
+      tl.fromTo('#card', { scale: 1.05, y: 20 }, { scale: 1, y: 0, duration: 0.6, ease: 'expo.out' }, 0);
+      const tickBox = (id, at) => {
+        tl.fromTo(`${id} .fillc`, { scale: 0 }, { scale: 1, duration: 0.3, ease: 'back.out(2.6)' }, at);
+        K.draw(`${id} path`, at + 0.08, 0.25, 60);
+      };
+      tickBox('#bx1', 0.32);
+      tickBox('#bx2', 1.14);
+      tickBox('#bx3', 2.9);
+      tl.to('#card', { y: -60, opacity: 0, filter: 'blur(16px)', duration: 0.24, ease: 'power2.in' }, 3.46);
+      K.word('#s1-a', 3.52, { to: { duration: 0.3 } });
+      K.slam('#s1-sales', 3.72);
+      K.wiggle('#s1-sales', 3.94, 3, 3);
+      K.word('#s1-b', 4.02, { to: { duration: 0.3 } });
+      K.flash('#flash', 3.94, 0.7);
+      tl.fromTo('#red-pulse', { opacity: 0 }, { opacity: 0.8, duration: 0.12 }, 3.94);
+      tl.to('#red-pulse', { opacity: 0, duration: 0.6 }, 4.15);
+      K.out('#s1', 4.5, 0.18);
+
+      // ---------- QUESTIONS ----------
+      K.bubble('#b1', 4.66);
+      K.bubble('#b2', 6.2);
+      K.bubble('#b3', 7.36);
+      tl.fromTo('#b1, #b2, #b3', { rotation: 0 }, { rotation: -1.2, duration: 0.07, yoyo: true, repeat: 5, ease: 'none', immediateRender: false }, 10.5);
+      K.up('#b1, #b2, #b3', 11.3, 0.24, 0.04);
+
+      // ---------- CLEAR NAHI? ----------
+      K.word('#s3-a', 11.55);
+      K.bigIn('#s3-b', 12.0);
+      K.word('#s3-c', 12.42);
+      K.bar('#s3-strike', 12.5, 0.24);
+      K.out('#s3', 12.98, 0.2);
+
+      // ---------- INFRASTRUCTURE GAPS ----------
+      K.word('#s4-a', 13.26);
+      K.bar('#s4-d2c', 13.62, 0.3);
+      K.bigIn('#s4-b', 14.06);
+      K.word('#s4-c', 14.66);
+      K.bar('#s4-gapbar', 15.0, 0.3);
+      tl.fromTo('#comb-lines polygon', { opacity: 0, scale: 0.6, transformOrigin: '50% 50%' }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2)', stagger: 0.06 }, 13.5);
+      tl.to('#comb-lines polygon', { stroke: '#ff5a4e', duration: 0.15 }, 15.0);
+      tl.fromTo('#comb-lines polygon', { scale: 1 }, { scale: 1.06, duration: 0.14, yoyo: true, repeat: 3, ease: 'sine.inOut', immediateRender: false }, 15.0);
+      K.up('#s4-a, #s4-b, #s4-c', 15.92, 0.2);
+      const LIST = [16.12, 16.76, 17.44, 18.28, 18.98, 19.9];
+      LIST.forEach((at, i) => {
+        K.bigIn(`#l${i + 1}`, at, 0.4);
+        K.swap(`#l${i + 1}`, i < 5 ? LIST[i + 1] - 0.12 : 20.5);
+        tl.to(`#slot${i}`, { opacity: 0, duration: 0.2 }, at + 0.25);
+      });
+      K.word('#s4-d', 20.68);
+      K.bigIn('#s4-e', 21.56);
+      K.word('#s4-f', 22.1);
+      K.bar('#s4-supbar', 22.3, 0.3);
+      K.up('#s4-d, #s4-e, #s4-f', 22.98, 0.2);
+
+      // ---------- MLABS FINDS THE GAPS ----------
+      tl.set('#slot1, #slot5', { stroke: '#ff5a4e' }, 23.0);
+      tl.fromTo('#slot1, #slot5', { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: false }, 23.4);
+      K.bigIn('#s5-a', 23.26);
+      K.bar('#s5-mbar', 23.5, 0.35);
+      K.word('#s5-b', 24.1);
+      K.word('#s5-c', 24.82);
+      K.bar('#s5-gbar', 25.0, 0.3);
+      K.pop('#gm1', 24.95);
+      K.pop('#gm2', 25.7);
+      K.swap('#s5-c', 26.26);
+      K.word('#s5-d', 26.4);
+      K.bar('#s5-rbar', 26.62, 0.35);
+      tl.to('#slot1, #slot5', { opacity: 0, duration: 0.2 }, 26.6);
+      tl.to('#gm1, #gm2', { opacity: 0, scale: 0.4, duration: 0.18 }, 26.42);
+      K.pop('#ok1', 26.78);
+      K.pop('#ok2', 26.92);
+      K.word('#s5-e', 27.3);
+      K.out('#s5', 28.25, 0.2);
+
+      // ---------- END (light) ----------
+      tl.fromTo('#end', { opacity: 0 }, { opacity: 1, duration: 0.3, ease: 'power1.inOut' }, 28.4);
+      tl.fromTo('#end-glow', { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.2, ease: 'power2.out' }, 28.5);
+      tl.fromTo('#end-pill', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.8)' }, 28.5);
+      K.bigIn('#e-a', 28.62);
+      tl.fromTo('#e-btn', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.9)' }, 29.66);
+      K.shine('#e-shine', 30.2, 520);
+      K.word('#e-b', 30.36);
+      K.word('#e-c', 31.36);
+      K.bar('#e-cbar', 31.9, 0.4);
+      K.word('#e-url', 32.6);
+      K.shine('#e-shine', 33.4, 520);
+
+      // background life
+      tl.fromTo('#hex-tl', { rotation: -3, y: 0 }, { rotation: 3, y: 14, duration: 35, ease: 'sine.inOut' }, 0);
+      tl.fromTo('#beam', { x: -60, rotation: -24 }, { x: 60, rotation: -20, duration: 35, ease: 'none' }, 0);
+
+      // ---------- bees ----------
+      bees.add('#bee-shop', [[1.94, 1300, 760, 1], [2.5, 880, 1000, 1], [4.3, 880, 1000, 1], [4.7, -320, 820, 1]], { size: 300, trail: '#trail' });
+      bees.add('#bee-seo', [[4.7, 1300, 1800, 1], [5.3, 870, 1590, 1], [11.15, 870, 1590, 1], [11.5, 1340, 1450, 1]], { size: 270, trail: '#trail' });
+      bees.add('#bee-wipe', [[12.88, -460, 1560, 1], [13.4, 1520, 520, 1]], { size: 760, bob: 0, sway: 0 });
+      // four bees orbit the finished comb
+      const orbit = (id, ph, size) => {
+        const keys = [];
+        for (let i = 0; i <= 10; i++) {
+          const t = 20.75 + i * 0.22;
+          const a = ph + i * 0.42;
+          keys.push([t, 540 + 450 * Math.cos(a), 1260 + 470 * Math.sin(a), 1]);
+        }
+        keys[0] = [20.6, 540 + 900 * Math.cos(ph), 1260 + 900 * Math.sin(ph), 1];
+        keys.push([23.1, 540 + 1000 * Math.cos(ph + 4.6), 1260 + 1000 * Math.sin(ph + 4.6), 1]);
+        bees.add(id, keys, { size, bob: 6 });
+      };
+      orbit('#bee-o1', 0.3, 160);
+      orbit('#bee-o2', 1.87, 150);
+      orbit('#bee-o3', 3.44, 160);
+      orbit('#bee-o4', 5.01, 150);
+      // SEO bee scans the comb: finds the two gaps
+      bees.add('#bee-seo2', [[23.35, 1320, 1700, 1], [24.0, 960, 1500, 1], [24.85, 905, 975, 1], [25.45, 905, 975, 1], [26.05, 170, 975, 1], [26.6, 170, 975, 1], [27.3, 880, 1690, 1], [28.25, 880, 1690, 1], [28.55, 1300, 1900, 1]], { size: 260, trail: '#trail' });
+      // end
+      bees.add('#bee-throne', [[28.5, 540, 1170, 1], [35.1, 540, 1150, 1]], { size: 470, pop: true, bob: 10, buzz: 0 });
+      bees.add('#bee-e1', [[28.8, 1300, 900, 1], [29.4, 900, 1000, 1], [30.6, 930, 1150, 1], [32, 900, 1020, 1], [33.6, 940, 1160, 1], [35.1, 900, 1040, 1]], { size: 170, trail: '#trail-end' });
+      bees.add('#bee-e2', [[29.0, -200, 1300, 1], [29.6, 170, 1180, 1], [31, 150, 1040, 1], [32.4, 175, 1190, 1], [33.8, 150, 1060, 1], [35.1, 170, 1170, 1]], { size: 165, trail: '#trail-end' });
+
+      frame(0);
+      window.__timelines['motion-edit-of-mlabs-6'] = tl;
+      resolveBuild();
+    </script>
+  </body>
+</html>

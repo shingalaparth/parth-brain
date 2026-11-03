@@ -12,3 +12,6 @@ __pycache__/
 *.mp4
 *.mov
 *.mp3
+
+# Codex reads .agents/skills, a junction to .claude/skills (one real copy, tracked there)
+.agents/

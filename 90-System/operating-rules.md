@@ -50,3 +50,8 @@ owner-confirmed · measured / artifact-verified · reported · interpretation ·
 - `python 90-System/tools/brain.py check` must pass after every change (read-only; nonzero exit on errors).
 - Git commits after meaningful changes — **local only. Never push to GitHub or any remote, never add a remote, never create repos or PRs (Parth 2026-10-13).** Off-device backup is **not configured yet** — local Git is not protection against drive failure.
 - Archive superseded notes to `99-Archive/` keeping their `id`.
+- **AI skills:** one real copy in `.claude/skills/`; `.agents/skills/` (Codex) is a junction to it, so never make a second copy.
+  - **Copy from Mehul** only with `python 90-System/tools/skills.py copy <skill>` (it adds the "Paths on this PC" note, archives any old version, and records Mehul's fingerprint).
+  - **After editing or creating a skill,** run `skills.py record <skill>` (`--state modified` for a changed Mehul skill, `--state own --business <b>` for a new own skill).
+  - **Name new skills** `<business>-<name>`; skills for every business get no prefix.
+  - **`brain.py check`** shows skills that are new or updated at Mehul, or edited but not recorded.

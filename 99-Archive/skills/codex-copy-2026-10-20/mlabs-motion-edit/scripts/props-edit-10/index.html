@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Motion Edit of MLabs 10 — Surat, ₹5 lakh service free</title>
+    <script src="public/vendor/gsap.min.js"></script>
+    <script src="public/kit/kit.js"></script>
+    <link rel="stylesheet" href="public/kit/kit.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./public/vendor/three/three.module.js",
+          "three/addons/": "./public/vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      #gu { position: absolute; left: 84px; top: 300px; padding: 2px 22px 8px; background: #ffffff; color: #131313; border-radius: 16px; border: 4px solid #131313; font-size: 42px; box-shadow: 0 10px 22px rgba(0,0,0,0.18); transform: rotate(-8deg); }
+      #lakh { text-shadow: 0 14px 30px rgba(120,90,0,0.25); }
+      #free { position: absolute; left: 0; width: 1080px; top: 655px; display: flex; justify-content: center; align-items: center; gap: 22px; }
+      #free .ks { font-weight: 700; font-size: 72px; letter-spacing: -0.02em; color: #131313; }
+      #stamp { background: #ff5a4e; color: #ffffff; font-weight: 800; font-size: 96px; letter-spacing: 0.02em; padding: 0 34px 8px; border-radius: 22px; border: 6px solid #131313; box-shadow: 0 16px 34px rgba(0,0,0,0.22); }
+      .seatlab { position: absolute; width: 220px; margin-left: -110px; text-align: center; font-weight: 800; font-size: 30px; letter-spacing: 0.08em; color: #131313; }
+      #agency { position: absolute; left: 290px; top: 960px; width: 500px; height: 330px; background: #131313; border-radius: 40px; box-shadow: 0 26px 50px rgba(0,0,0,0.25); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+      #agency .a1 { color: #facc15; font-weight: 800; font-size: 76px; letter-spacing: 0.04em; }
+      #agency .a2 { background: #facc15; color: #131313; font-weight: 800; font-size: 34px; padding: 8px 26px; border-radius: 999px; }
+      #flat { position: absolute; left: 120px; top: 1560px; width: 840px; height: 160px; }
+      .qb { position: absolute; left: 90px; width: 900px; padding: 30px 40px; border-radius: 40px; background: #131313; color: #ffffff; font-weight: 800; font-size: 66px; line-height: 1.1; letter-spacing: -0.02em; box-shadow: 0 24px 48px rgba(0,0,0,0.25); white-space: normal; }
+      .qb .who { display: block; font-size: 30px; color: #facc15; letter-spacing: 0.06em; margin-bottom: 8px; }
+      #again { position: absolute; left: 0; width: 1080px; top: 1500px; display: flex; justify-content: center; }
+      .cause { position: absolute; left: 110px; width: 860px; height: 230px; background: #ffffff; border: 5px solid #131313; border-radius: 36px; box-shadow: 0 20px 40px rgba(60,45,0,0.14); display: flex; align-items: center; gap: 28px; padding: 0 30px; white-space: normal; font-weight: 800; font-size: 46px; line-height: 1.1; letter-spacing: -0.02em; }
+      .cause .ic { width: 140px; height: 140px; border-radius: 32px; background: #facc15; display: flex; align-items: center; justify-content: center; flex: none; }
+      .cause .ic svg { width: 92px; height: 92px; }
+      .cause .x { position: absolute; right: -24px; top: -24px; width: 70px; height: 70px; border-radius: 50%; background: #ff5a4e; border: 5px solid #ffffff; color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 40px; box-shadow: 0 10px 22px rgba(0,0,0,0.2); }
+      #rings { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      #rings ellipse { fill: none; stroke: rgba(19,19,19,0.28); stroke-width: 3; stroke-dasharray: 8 10; }
+      #hive-glow { position: absolute; left: 190px; top: 900px; width: 700px; height: 700px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.85) 0%, rgba(255,255,255,0) 65%); }
+      .hexlab { position: absolute; width: 360px; margin-left: -180px; text-align: center; font-weight: 800; font-size: 54px; letter-spacing: 0.02em; }
+      #psarrow { position: absolute; left: 470px; top: 1190px; font-weight: 800; font-size: 110px; color: #131313; }
+      #offer { display: inline-block; padding: 12px 30px 14px; background: #ffffff; border: 5px solid #131313; border-radius: 22px; font-weight: 800; font-size: 38px; color: #131313; box-shadow: 0 14px 30px rgba(0,0,0,0.14); }
+      #offer .r { color: #ff5a4e; }
+      #end-pill { font-family: Manrope, sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 14px 46px 18px; border-radius: 999px; box-shadow: 0 16px 40px rgba(19,19,19,0.3); }
+      #end-pill .y { color: #facc15; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="motion-edit-of-mlabs-10" data-start="0" data-duration="44.7" data-fps="30" data-width="1080" data-height="1920">
+      <!-- worlds: yellow honeycomb (hook, hive, end) and cream (story) -->
+      <div id="bg" class="layer clip" data-start="0" data-duration="44.7" data-track-index="0">
+        <div id="cream" class="fill">
+          <div class="bg-base"></div>
+          <div class="bg-beam" id="beam"></div>
+          <svg class="bg-grid" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="cell" width="110" height="110" patternUnits="userSpaceOnUse" x="35" y="40"><path d="M110 0 L0 0 0 110" fill="none" stroke="rgba(19,19,19,0.13)" stroke-width="2" stroke-dasharray="7 9" /></pattern></defs>
+            <rect x="0" y="0" width="1080" height="1920" fill="url(#cell)" />
+          </svg>
+          <svg class="hex-tl" id="hex-tl" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="170,40 262,93 262,199 170,252 78,199 78,93" fill="#131313" />
+            <polygon points="318,130 372,161 372,223 318,254 264,223 264,161" fill="#facc15" />
+            <polygon points="226,262 270,287 270,337 226,362 182,337 182,287" fill="#131313" />
+            <polygon points="80,250 108,266 108,298 80,314 52,298 52,266" fill="#ff5a4e" opacity="0.9" />
+          </svg>
+        </div>
+        <div id="yellow" class="fill">
+          <div class="bg-yellow"></div>
+          <svg class="bg-comb" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="combp" width="103.92" height="180" patternUnits="userSpaceOnUse"><path d="M51.96 0 L103.92 30 L103.92 90 L51.96 120 L0 90 L0 30 Z M51.96 120 L51.96 180" fill="none" stroke="rgba(19,19,19,0.13)" stroke-width="3" /></pattern></defs>
+            <rect width="1080" height="1920" fill="url(#combp)" />
+          </svg>
+          <div id="hive-glow"></div>
+          <svg id="rings" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><ellipse cx="540" cy="1250" rx="440" ry="215" /><ellipse cx="540" cy="1250" rx="330" ry="160" /></svg>
+        </div>
+      </div>
+
+      <!-- 3D props -->
+      <div id="gl" class="layer clip" data-start="0" data-duration="44.7" data-track-index="1">
+        <canvas id="gl-out" data-layout-allow-occlusion data-layout-allow-overflow width="1080" height="1920"></canvas>
+      </div>
+
+      <!-- bees -->
+      <div id="bees" class="layer clip" data-start="0" data-duration="44.7" data-track-index="2" data-layout-allow-occlusion data-layout-allow-overflow>
+        <svg id="trail" class="trail" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="bee" id="bee-seo"><img src="public/bees/seo.png" alt="" /></div>
+        <div class="bee" id="ob0"><img src="public/bees/marketing.png" alt="" /></div>
+        <div class="bee" id="ob1"><img src="public/bees/social.png" alt="" /></div>
+        <div class="bee" id="ob2"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="bee" id="ob3"><img src="public/bees/shopify.png" alt="" /></div>
+        <div class="bee" id="ob4"><img src="public/bees/seo.png" alt="" /></div>
+        <div class="bee" id="queen"><img src="public/bees/queen.png" alt="" /></div>
+        <div class="bee" id="throne"><img src="public/bees/throne.png" alt="" /></div>
+        <div class="bee" id="e1"><img src="public/bees/marketing.png" alt="" /></div>
+        <div class="bee" id="e2"><img src="public/bees/shopify.png" alt="" /></div>
+      </div>
+
+      <!-- text -->
+      <div id="text" data-layout-allow-occlusion class="layer clip" data-start="0" data-duration="44.7" data-track-index="3">
+        <!-- Surat ke pehle 2 D2C brands ko main ₹5 lakh ki service free dene wala hoon. -->
+        <section class="scene" id="s1">
+          <div id="gu" class="gu">સુરત</div>
+          <div class="t mid center ink" id="s1-a" style="top: 368px; font-size: 54px">Surat ke pehle <span class="hl"><span class="hl-bar white" id="s1-2bar"></span>2 D2C brands</span> ko</div>
+          <div class="t big center ink" id="lakh" style="top: 438px; font-size: 200px">₹5 LAKH</div>
+          <div id="free"><span class="ks" id="s1-ks">ki service</span><span id="stamp">FREE</span></div>
+          <div class="seatlab" id="sl1" style="left: 175px; top: 1500px">SLOT 1</div>
+          <div class="seatlab" id="sl2" style="left: 905px; top: 1500px">SLOT 2</div>
+        </section>
+
+        <!-- Agar tumne agency hire ki hai, toh tum bhi Meta Ads chala rahe hoge. Aur uske baad agar orders nahi aa rahe, toh shayad tumne ye line suni hogi: -->
+        <section class="scene" id="s2">
+          <div class="t small center" id="s2-a" style="top: 392px; color: #131313; font-weight: 600; font-size: 56px">Agar tumne</div>
+          <div class="t big center ink" id="s2-b" style="top: 452px; font-size: 118px"><span class="hl"><span class="hl-bar" id="s2-abar"></span>agency</span> hire ki</div>
+          <div id="agency"><div class="a1">AGENCY</div><div class="a2">HIRED ✓</div></div>
+          <div class="t small center" id="s2-c" style="top: 392px; color: #131313; font-weight: 600; font-size: 56px">toh tum bhi</div>
+          <div class="t big center ink" id="s2-d" style="top: 452px; font-size: 130px">Meta Ads ✓</div>
+          <div class="t small center" id="s2-e" style="top: 392px; color: #131313; font-weight: 600; font-size: 56px">uske baad agar</div>
+          <div class="t big center red" id="s2-f" style="top: 452px; font-size: 140px; text-shadow: 8px 7px 0 #131313">ORDERS?</div>
+          <svg id="flat" viewBox="0 0 840 160"><path id="flatp" d="M10 30 C 120 40, 200 90, 300 110 S 600 122, 830 124" fill="none" stroke="#ff5a4e" stroke-width="14" stroke-linecap="round" /></svg>
+          <div class="t mid center ink" id="s2-g" style="top: 420px; font-size: 62px">toh shayad ye line suni hogi…</div>
+        </section>
+
+        <!-- 'Ads me change karne padenge.' -->
+        <section class="scene" id="s3">
+          <div class="qb" id="q1" style="top: 560px; transform: rotate(-3deg)"><span class="who">AGENCY</span>“Ads me change karne padenge.”</div>
+          <div class="qb" id="q2" style="top: 860px; transform: rotate(2deg); background: #2a2a2a"><span class="who">AGENCY</span>“Ads me change karne padenge.”</div>
+          <div class="qb" id="q3" style="top: 1160px; transform: rotate(-1deg); background: #3a3a3a"><span class="who">AGENCY</span>“Ads me change karne padenge.”</div>
+          <div id="again"><span class="tag r" style="position: relative; font-size: 44px">PHIR SE? 🙄</span></div>
+        </section>
+
+        <!-- Mere apne brand ke saath bhi yahi hua. Phir samajh aaya — problem har baar ads mein nahi hoti. -->
+        <section class="scene" id="s4">
+          <div class="t small center" id="s4-a" style="top: 392px; color: #131313; font-weight: 600; font-size: 56px">Mere apne brand ke saath bhi</div>
+          <div class="t big center ink" id="s4-b" style="top: 452px; font-size: 140px">yahi hua.</div>
+          <div class="t small center" id="s4-c" style="top: 392px; color: #131313; font-weight: 600; font-size: 56px">phir samajh aaya…</div>
+          <div class="t small center" id="s4-d" style="top: 392px; color: #131313; font-weight: 600; font-size: 56px">problem har baar</div>
+          <div class="t center" id="s4-e" style="top: 452px"><span class="hl big ink" style="font-size: 230px">ADS<span class="strike" id="s4-strike"></span></span></div>
+          <div class="t mid center ink" id="s4-f" style="top: 700px; font-size: 70px">mein nahi hoti.</div>
+        </section>
+
+        <!-- Kabhi website, kabhi cart, kabhi galat audience -->
+        <section class="scene" id="s5">
+          <div class="t mid center ink" id="s5-a" style="top: 400px; font-size: 60px">Problem <span class="hl"><span class="hl-bar" id="s5-bar"></span>kahin bhi</span> ho sakti hai</div>
+          <div class="cause" id="c1" style="top: 560px"><div class="ic"><svg viewBox="0 0 92 92"><rect x="8" y="14" width="76" height="64" rx="10" fill="none" stroke="#131313" stroke-width="7" /><rect x="8" y="14" width="76" height="16" fill="#131313" /><rect x="18" y="40" width="26" height="28" rx="4" fill="#131313" /><rect x="52" y="42" width="24" height="8" rx="4" fill="#131313" /><rect x="52" y="58" width="18" height="8" rx="4" fill="#131313" /></svg></div>Website pe aaya, par product nahi kharida<div class="x" id="x1">✗</div></div>
+          <div class="cause" id="c2" style="top: 830px"><div class="ic"><svg viewBox="0 0 92 92"><path d="M8 16 H22 L32 60 H70 L80 30 H28" fill="none" stroke="#131313" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" /><circle cx="36" cy="74" r="7" fill="#131313" /><circle cx="66" cy="74" r="7" fill="#131313" /></svg></div>Cart mein add kiya, phir chala gaya<div class="x" id="x2">✗</div></div>
+          <div class="cause" id="c3" style="top: 1100px"><div class="ic"><svg viewBox="0 0 92 92"><circle cx="46" cy="46" r="34" fill="none" stroke="#131313" stroke-width="7" /><circle cx="46" cy="46" r="19" fill="none" stroke="#131313" stroke-width="7" /><circle cx="46" cy="46" r="6" fill="#131313" /><path d="M70 8 L84 22 M84 8 L70 22" stroke="#ff5a4e" stroke-width="7" stroke-linecap="round" /></svg></div>Ad galat audience tak pahunch rahi<div class="x" id="x3">✗</div></div>
+        </section>
+
+        <!-- Humne apne brand ke operations mein AI agents aur workflows use kiye hain. -->
+        <section class="scene" id="s6">
+          <div class="t small center" id="s6-a" style="top: 396px; color: #131313; font-weight: 600; font-size: 46px">Humne apne brand ke operations mein</div>
+          <div class="t big center ink" id="s6-b" style="top: 452px; font-size: 118px">AI agents</div>
+          <div class="t mid center ink" id="s6-c" style="top: 590px; font-size: 76px">+ <span class="hl"><span class="hl-bar white" id="s6-wbar"></span>workflows</span></div>
+        </section>
+
+        <!-- Ab main Surat ke brands ke saath pehle problem identify karke, uske liye solution banana chahta hoon. -->
+        <section class="scene" id="s7">
+          <div class="t small center" id="s7-a" style="top: 392px; color: #131313; font-weight: 600; font-size: 56px">Ab main</div>
+          <div class="t big center ink" id="s7-b" style="top: 448px; font-size: 200px">SURAT</div>
+          <div class="t mid center ink" id="s7-c" style="top: 676px; font-size: 62px">ke brands ke saath</div>
+          <div class="hexlab" id="hl1" style="left: 280px; top: 1440px">PROBLEM</div>
+          <div class="hexlab" id="hl2" style="left: 800px; top: 1440px">SOLUTION</div>
+          <div id="psarrow">→</div>
+          <div class="t small center" id="s7-d" style="top: 392px; color: #131313; font-weight: 600; font-size: 56px">pehle problem identify,</div>
+          <div class="t big center ink" id="s7-e" style="top: 452px; font-size: 128px">phir solution</div>
+        </section>
+
+        <!-- END -->
+        <section class="scene" id="s8">
+          <div class="row" style="top: 370px"><div id="end-pill" data-layout-allow-occlusion><span class="y">Mlabs</span>Growth</div></div>
+          <div class="t big center ink" id="e-a" style="top: 500px; font-size: 92px">Free 30-minute audit</div>
+          <div class="row" style="top: 628px"><div class="btn ink" id="e-btn" data-layout-allow-overflow>Book karo →<span class="shine" id="e-shine"></span></div></div>
+          <div class="row" style="top: 770px"><div id="offer"><span class="r">₹5 lakh</span> service FREE · pehle 2 Surat D2C brands</div></div>
+          <div class="t mid center ink" id="e-b" style="top: 1430px; font-size: 62px">Apni problem lekar aao —</div>
+          <div class="t center" id="e-c" style="top: 1515px; font-weight: 700; font-size: 48px; color: #131313">hum dekhenge paisa sabse pehle</div>
+          <div class="t big center ink" id="e-d" style="top: 1578px; font-size: 80px">kahan <span class="hl"><span class="hl-bar white" id="e-dbar"></span>leak</span> ho raha hai</div>
+          <div class="t center" id="e-url" style="top: 1712px; font-weight: 700; font-size: 38px; color: #131313">www.mlabsgrowth.com</div>
+        </section>
+      </div>
+
+      <!-- wordmark: opening only -->
+      <div id="top" class="layer clip" data-start="0" data-duration="3.4" data-track-index="4">
+        <div class="logo-row" id="logo-row"><div class="logo"><span class="y">Mlabs</span>Growth</div></div>
+      </div>
+
+      <!-- fx -->
+      <div id="fx" class="layer clip" data-start="0" data-duration="44.7" data-track-index="5" data-layout-allow-overflow>
+        <div class="flash" id="flash"></div>
+        <svg id="hexwipe" class="hexwipe" data-layout-allow-overflow viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+
+      <audio id="voice" src="public/audio/voice.wav" data-start="0.2" data-duration="42.63" data-track-index="6" data-volume="1" preload="auto"></audio>
+      <audio id="sfx" src="public/audio/sfx.wav" data-start="0" data-duration="44.7" data-track-index="7" data-volume="1" preload="auto"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene } from './public/motion/scene3d.mjs';
+
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      let resolveBuild;
+      window.__hf.buildReady['mlabs-edit10-scene3d'] = new Promise((r) => (resolveBuild = r));
+
+      await Promise.all(['500', '600', '700', '800'].map((w) => document.fonts.load(`${w} 48px Montserrat`)).concat([document.fonts.load('800 48px Manrope'), document.fonts.load("700 48px 'Nirmala UI'")]));
+      buildHexWipe('#hexwipe');
+
+      const { renderAt } = await createScene({ out: document.getElementById('gl-out') });
+      const bees = BeeFlight();
+      const frame = (t) => {
+        renderAt(t);
+        bees.at(t);
+      };
+      window.addEventListener('hf-seek', (e) => frame(e.detail.time));
+
+      const tl = gsap.timeline({ paused: true });
+      const K = Kit(tl);
+      const W1 = 5.42;
+      const W2 = 26.3;
+      tl.set('#yellow', { opacity: 1 }, 0);
+      tl.set('#yellow', { opacity: 0 }, W1);
+      tl.set('#yellow', { opacity: 1 }, W2);
+      tl.set('#rings, #hive-glow', { opacity: 0 }, 0);
+      K.hexWipe(W1);
+      K.hexWipe(W2);
+
+      // ---------- HOOK (yellow): ₹5 LAKH service FREE, first 2 brands ----------
+      tl.fromTo('#logo-row', { opacity: 1 }, { opacity: 0, y: -20, filter: 'blur(10px)', duration: 0.3, ease: 'power2.in' }, 3.0);
+      tl.fromTo('#lakh', { scale: 1.18 }, { scale: 1, duration: 0.6, ease: 'expo.out' }, 0);
+      tl.fromTo('#s1-a, #free', { y: 16 }, { y: 0, duration: 0.6, ease: 'expo.out' }, 0);
+      tl.fromTo('#gu', { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2.4)' }, 0.25);
+      K.bar('#s1-2bar', 1.0, 0.3);
+      K.pop('#sl1', 1.2);
+      K.pop('#sl2', 1.36);
+      tl.fromTo('#lakh', { scale: 1 }, { scale: 1.12, duration: 0.12, yoyo: true, repeat: 1, ease: 'power2.out', immediateRender: false }, 2.95);
+      K.flash('#flash', 2.95, 0.55);
+      tl.fromTo('#stamp', { scale: 0.8, rotation: -14 }, { scale: 1, rotation: -6, duration: 0.5, ease: 'back.out(2.4)' }, 0);
+      tl.fromTo('#stamp', { scale: 1.7, rotation: -18 }, { scale: 1, rotation: -6, duration: 0.2, ease: 'power4.in', immediateRender: false }, 4.2);
+      K.wiggle('#lakh', 4.42, 2, 3);
+      K.up('#s1 > *', 5.12, 0.18, 0.01);
+
+      // ---------- AGENCY / META ADS / ORDERS? (cream) ----------
+      K.word('#s2-a', 5.5);
+      K.bigIn('#s2-b', 5.86);
+      K.bar('#s2-abar', 6.1, 0.3);
+      tl.fromTo('#agency', { opacity: 0, scale: 0.5, rotation: -8, y: 80 }, { opacity: 1, scale: 1, rotation: 0, y: 0, duration: 0.5, ease: 'back.out(1.7)' }, 6.1);
+      tl.to('#agency', { opacity: 0, scale: 0.6, duration: 0.2 }, 7.12);
+      K.up('#s2-a, #s2-b', 7.16, 0.16);
+      K.word('#s2-c', 7.28);
+      K.bigIn('#s2-d', 7.72);
+      K.up('#s2-c, #s2-d', 8.94, 0.16);
+      K.word('#s2-e', 9.06);
+      K.slam('#s2-f', 9.84, 1.5);
+      K.draw('#flatp', 9.9, 0.6, 900);
+      K.up('#s2-e, #s2-f', 10.96, 0.16);
+      K.word('#s2-g', 11.1);
+      K.out('#s2', 12.78, 0.18);
+
+      // ---------- THE LINE ----------
+      K.bubble('#q1', 12.96);
+      K.bubble('#q2', 13.36, 'right');
+      K.bubble('#q3', 13.72);
+      K.stamp('#again', 13.98, -4);
+      K.out('#s3', 14.48, 0.18);
+
+      // ---------- OUR OWN BRAND, THE BULB, NOT ALWAYS ADS ----------
+      K.word('#s4-a', 14.66);
+      K.bigIn('#s4-b', 15.6);
+      K.up('#s4-a, #s4-b', 16.3, 0.16);
+      K.word('#s4-c', 16.4);
+      K.up('#s4-c', 17.12, 0.14);
+      K.word('#s4-d', 17.24);
+      K.bigIn('#s4-e', 17.9);
+      K.bar('#s4-strike', 18.6, 0.24);
+      K.word('#s4-f', 18.7);
+      K.out('#s4', 19.26, 0.16);
+
+      // ---------- THREE CAUSES ----------
+      K.word('#s5-a', 19.38);
+      K.bar('#s5-bar', 19.7, 0.3);
+      K.slideIn('#c1', 19.5, -120);
+      K.slideIn('#c2', 21.84, 120);
+      K.slideIn('#c3', 23.86, -120);
+      K.pop('#x1', 21.0);
+      K.pop('#x2', 23.2);
+      K.pop('#x3', 25.0);
+
+      // ---------- OUR AI AGENTS + WORKFLOWS (yellow hive) ----------
+      tl.set('#s5', { opacity: 0 }, W2);
+      K.word('#s6-a', 26.36);
+      K.bigIn('#s6-b', 27.9);
+      K.word('#s6-c', 28.8);
+      K.bar('#s6-wbar', 29.06, 0.3);
+      tl.fromTo('#rings, #hive-glow', { opacity: 0, scale: 0.6, transformOrigin: '50% 65%' }, { opacity: 1, scale: 1, duration: 0.6, ease: 'expo.out', immediateRender: false }, 26.5);
+      tl.to('#rings, #hive-glow', { opacity: 0, duration: 0.25 }, 30.3);
+      K.out('#s6', 30.3, 0.18);
+
+      // ---------- SURAT: PROBLEM -> SOLUTION ----------
+      K.word('#s7-a', 30.5);
+      K.bigIn('#s7-b', 30.7);
+      K.word('#s7-c', 31.1);
+      K.up('#s7-a, #s7-b, #s7-c', 32.0, 0.16);
+      K.word('#s7-d', 32.1);
+      K.pop('#hl1', 32.6);
+      K.pop('#psarrow', 33.6);
+      K.pop('#hl2', 34.5);
+      K.up('#s7-d', 33.56, 0.14);
+      K.bigIn('#s7-e', 33.66);
+      K.out('#s7', 35.5, 0.16);
+
+      // ---------- END (yellow) ----------
+      tl.fromTo('#end-pill', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.8)' }, 35.64);
+      K.bigIn('#e-a', 36.5);
+      tl.fromTo('#e-btn', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.9)' }, 37.7);
+      K.shine('#e-shine', 38.2, 520);
+      tl.fromTo('#offer', { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'back.out(2)' }, 36.2);
+      K.word('#e-b', 38.42);
+      K.word('#e-c', 39.66);
+      K.bigIn('#e-d', 41.4, 0.45);
+      K.bar('#e-dbar', 41.8, 0.35);
+      K.word('#e-url', 42.6);
+      K.shine('#e-shine', 43.4, 520);
+
+      tl.fromTo('#hex-tl', { rotation: -3, y: 0 }, { rotation: 3, y: 14, duration: 44, ease: 'sine.inOut' }, 0);
+      tl.fromTo('#beam', { x: -60, rotation: -24 }, { x: 60, rotation: -20, duration: 44, ease: 'none' }, 0);
+
+      // ---------- bees ----------
+      bees.add('#bee-seo', [[19.4, 1340, 1650, 1], [20.0, 860, 1560, 1], [21.9, 300, 1600, 1], [23.9, 860, 1580, 1], [25.6, 600, 1600, 1], [26.1, 600, 2300, 1]], { size: 250, trail: '#trail' });
+      bees.add('#queen', [[26.5, 540, 1235, 1], [30.35, 540, 1235, 1]], { size: 320, pop: true, bob: 10, buzz: 0, shrinkOut: 0.2 });
+      const RX = [440, 330, 440, 330, 440];
+      const RY = [215, 160, 215, 160, 215];
+      [0, 1, 2, 3, 4].forEach((i) => {
+        const keys = [];
+        const w = i % 2 ? -0.5 : 0.4;
+        for (let t = 26.6 + i * 0.08; t <= 30.4; t += 0.2) {
+          const a = i * 1.26 + w * (t - 26.6);
+          keys.push([t, 540 + RX[i] * Math.cos(a), 1250 + RY[i] * Math.sin(a), 0.85 + 0.15 * Math.sin(a)]);
+        }
+        bees.add(`#ob${i}`, keys, { size: 150, pop: true, bob: 4, phase: i, shrinkOut: 0.2 });
+      });
+      bees.add('#throne', [[35.7, 540, 1150, 1], [44.7, 540, 1140, 1]], { size: 420, pop: true, bob: 10, buzz: 0 });
+      bees.add('#e1', [[36.0, 1300, 900, 1], [36.6, 880, 1010, 1], [38.2, 910, 1160, 1], [39.8, 880, 1030, 1], [41.6, 920, 1170, 1], [44.7, 880, 1050, 1]], { size: 165, trail: '#trail' });
+      bees.add('#e2', [[36.2, -200, 1300, 1], [36.8, 190, 1180, 1], [38.4, 170, 1040, 1], [40.0, 195, 1190, 1], [41.8, 170, 1060, 1], [44.7, 190, 1170, 1]], { size: 160, trail: '#trail' });
+
+      frame(0);
+      window.__timelines['motion-edit-of-mlabs-10'] = tl;
+      resolveBuild();
+    </script>
+  </body>
+</html>

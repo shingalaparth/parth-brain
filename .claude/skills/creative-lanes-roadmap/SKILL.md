@@ -13,7 +13,7 @@ description: Build the creative testing roadmap — define avatars on the six ps
 
 The creative-strategy layer from Marketing Expert Kit **file 21 §8–§9**, run against a live account.
 
-**Read `50-How-To/Marketing-Expert-Kit/21-finance-led-scaling-system.md` §8–§9** for the full method,
+**Read `00-Shared/Marketing-Expert-Kit/21-finance-led-scaling-system.md` §8–§9** for the full method,
 and **`16-ai-creative-brief-system.md`** for the brief/production contract this roadmap feeds.
 
 **The one idea:** post-Andromeda, **creative does the targeting.** So the unit of testing is not an
@@ -238,4 +238,4 @@ The roadmap file holds: the avatars (all six variables each), the lane matrix wi
 weighting, the concurrent-lane budget reality, the format gap list, and the tested-lane ledger with
 batch counts so the pivot-or-drop rule has something to count.
 
-Never write brand creative into `50-How-To/` — that layer is method only.
+Never write brand creative into `00-Shared/` — that layer is method only.

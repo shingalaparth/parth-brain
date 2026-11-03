@@ -26,3 +26,4 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 - Sharing, publishing, messaging, spending, account changes: need Parth's explicit OK for that action.
 - Archive, never delete (`99-Archive/`). Large media stays outside the vault; notes point to it.
 - One task system: `40-Planning/tasks/`. No second editable task list anywhere.
+- One skill folder: `.claude/skills/` (Codex's `.agents/skills/` is a junction to it). Copy skills from Mehul with `python 90-System/tools/skills.py copy <skill>`; after creating or editing a skill run `skills.py record <skill>`. List: `50-How-To/ai-skills.md`.

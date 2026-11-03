@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Motion Edit of MLabs 4 — AI competitors</title>
+    <script src="public/vendor/gsap.min.js"></script>
+    <script src="public/kit/kit.js"></script>
+    <link rel="stylesheet" href="public/kit/kit.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./public/vendor/three/three.module.js",
+          "three/addons/": "./public/vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      .aipill { display: inline-block; background: #131313; color: #facc15; padding: 0 0.22em 0.06em; border-radius: 0.2em; }
+      #nahi { color: #ff5a4e; text-shadow: 10px 9px 0 #131313; }
+      #empty { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      #empty polygon { fill: rgba(255,255,255,0.35); stroke: #131313; stroke-width: 6; stroke-dasharray: 16 12; }
+      #aap { position: absolute; left: 0; width: 1080px; top: 1478px; text-align: center; font-weight: 800; font-size: 64px; color: #131313; letter-spacing: -0.02em; }
+      .aitag { position: absolute; width: 132px; margin-left: -66px; padding: 6px 0 8px; text-align: center; border-radius: 999px; background: #131313; color: #facc15; font-weight: 800; font-size: 30px; letter-spacing: 0.04em; box-shadow: 0 10px 20px rgba(0,0,0,0.22); opacity: 0; }
+      /* bee cards */
+      .card { position: absolute; width: 450px; height: 470px; margin-left: -225px; background: #ffffff; border-radius: 40px; border: 4px solid #131313; box-shadow: 0 24px 50px rgba(60,45,0,0.16); overflow: hidden; }
+      .card .bg { position: absolute; left: 0; top: 0; width: 100%; height: 330px; background: radial-gradient(circle at 50% 60%, #fff3b8 0%, #fde68a 55%, #facc15 100%); }
+      .card img { position: absolute; left: 75px; top: 34px; width: 300px; }
+      .card .lab { position: absolute; left: 0; bottom: 0; width: 100%; height: 140px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 800; font-size: 46px; line-height: 1.05; letter-spacing: -0.02em; }
+      .speed { position: absolute; height: 10px; border-radius: 5px; background: #131313; opacity: 0; }
+      .lane-tag { position: absolute; left: 110px; }
+      .track { position: absolute; left: 110px; width: 860px; height: 72px; border-radius: 36px; background: #e8e1d0; box-shadow: inset 0 4px 10px rgba(0,0,0,0.08); overflow: hidden; }
+      .track .fillb { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 36px; transform-origin: 0% 50%; }
+      #gapline { position: absolute; left: 411px; top: 1480px; width: 490px; height: 12px; background: #ff5a4e; border-radius: 6px; transform-origin: 0% 50%; }
+      #gapline::before, #gapline::after { content: ''; position: absolute; top: -26px; width: 12px; height: 64px; background: #ff5a4e; border-radius: 6px; }
+      #gapline::before { left: 0; }
+      #gapline::after { right: 0; }
+      #gaptag { position: absolute; left: 0; width: 1080px; top: 1530px; text-align: center; }
+      #eq { position: absolute; left: 0; width: 1080px; top: 1050px; text-align: center; font-weight: 800; font-size: 200px; color: #131313; }
+      #matkaro { position: absolute; left: 0; width: 1080px; top: 860px; display: flex; justify-content: center; }
+      #matkaro span { background: #ff5a4e; color: #ffffff; font-weight: 800; font-size: 96px; letter-spacing: 0.02em; padding: 6px 40px 12px; border-radius: 22px; border: 6px solid #131313; box-shadow: 0 18px 36px rgba(0,0,0,0.2); }
+      #rings { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      #rings ellipse { fill: none; stroke: rgba(19,19,19,0.28); stroke-width: 3; stroke-dasharray: 8 10; }
+      #hive-glow { position: absolute; left: 190px; top: 880px; width: 700px; height: 700px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.85) 0%, rgba(255,255,255,0) 65%); }
+      #end-pill { font-family: Manrope, sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 14px 46px 18px; border-radius: 999px; box-shadow: 0 16px 40px rgba(19,19,19,0.3); }
+      #end-pill .y { color: #facc15; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="motion-edit-of-mlabs-4" data-start="0" data-duration="31.9" data-fps="30" data-width="1080" data-height="1920">
+      <!-- worlds: yellow honeycomb (hook, hive, end) and cream (story) -->
+      <div id="bg" class="layer clip" data-start="0" data-duration="31.9" data-track-index="0">
+        <div id="cream">
+          <div class="bg-base"></div>
+          <div class="bg-beam" id="beam"></div>
+          <svg class="bg-grid" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="cell" width="110" height="110" patternUnits="userSpaceOnUse" x="35" y="40"><path d="M110 0 L0 0 0 110" fill="none" stroke="rgba(19,19,19,0.13)" stroke-width="2" stroke-dasharray="7 9" /></pattern></defs>
+            <rect x="0" y="0" width="1080" height="1920" fill="url(#cell)" />
+          </svg>
+          <svg class="hex-tl" id="hex-tl" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="170,40 262,93 262,199 170,252 78,199 78,93" fill="#131313" />
+            <polygon points="318,130 372,161 372,223 318,254 264,223 264,161" fill="#facc15" />
+            <polygon points="226,262 270,287 270,337 226,362 182,337 182,287" fill="#131313" />
+            <polygon points="80,250 108,266 108,298 80,314 52,298 52,266" fill="#ff5a4e" opacity="0.9" />
+          </svg>
+        </div>
+        <div id="yellow" class="fill">
+          <div class="bg-yellow"></div>
+          <svg class="bg-comb" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="combp" width="103.92" height="180" patternUnits="userSpaceOnUse"><path d="M51.96 0 L103.92 30 L103.92 90 L51.96 120 L0 90 L0 30 Z M51.96 120 L51.96 180" fill="none" stroke="rgba(19,19,19,0.13)" stroke-width="3" /></pattern></defs>
+            <rect width="1080" height="1920" fill="url(#combp)" />
+          </svg>
+          <div id="hive-glow"></div>
+          <svg id="rings" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+            <ellipse id="rg1" cx="540" cy="1230" rx="440" ry="215" /><ellipse id="rg2" cx="540" cy="1230" rx="330" ry="160" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- under the 3D: the empty seat -->
+      <div id="under" class="layer clip" data-start="0" data-duration="4.6" data-track-index="1">
+        <svg id="empty" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><polygon id="emptyhex" points="680,1520 610,1641 470,1641 400,1520 470,1399 610,1399" /></svg>
+      </div>
+
+      <!-- 3D props -->
+      <div id="gl" class="layer clip" data-start="0" data-duration="31.9" data-track-index="2">
+        <canvas id="gl-out" data-layout-allow-occlusion data-layout-allow-overflow width="1080" height="1920"></canvas>
+      </div>
+
+      <!-- bees (above the 3D, below the text) -->
+      <div id="bees" class="layer clip" data-start="0" data-duration="31.9" data-track-index="3" data-layout-allow-occlusion data-layout-allow-overflow>
+        <svg id="trail" class="trail" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="bee" id="hb0"><img src="public/bees/marketing.png" alt="" /></div>
+        <div class="bee" id="hb1"><img src="public/bees/social.png" alt="" /></div>
+        <div class="bee" id="hb2"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="bee" id="hb3"><img src="public/bees/shopify.png" alt="" /></div>
+        <div class="bee" id="hb4"><img src="public/bees/seo.png" alt="" /></div>
+        <div class="bee" id="fb0"><img src="public/bees/marketing.png" alt="" /></div>
+        <div class="bee" id="fb1"><img src="public/bees/shopify.png" alt="" /></div>
+        <div class="bee" id="fb2"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="bee" id="fb3"><img src="public/bees/social.png" alt="" /></div>
+        <div class="bee" id="race"><img src="public/bees/marketing.png" alt="" /></div>
+        <div class="bee" id="ob0"><img src="public/bees/marketing.png" alt="" /></div>
+        <div class="bee" id="ob1"><img src="public/bees/social.png" alt="" /></div>
+        <div class="bee" id="ob2"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="bee" id="ob3"><img src="public/bees/shopify.png" alt="" /></div>
+        <div class="bee" id="ob4"><img src="public/bees/seo.png" alt="" /></div>
+        <div class="bee" id="queen"><img src="public/bees/queen.png" alt="" /></div>
+      </div>
+
+      <!-- text -->
+      <div id="text" data-layout-allow-occlusion class="layer clip" data-start="0" data-duration="31.9" data-track-index="4">
+        <!-- Sab apne D2C brand mein AI use kar rahe hain... aur aap abhi bhi nahi? -->
+        <section class="scene" id="s1">
+          <div class="t small center" id="s1-a" style="top: 390px; color: #131313; font-weight: 600; font-size: 52px">Sab apne D2C brand mein</div>
+          <div class="t big center ink" id="s1-b" style="top: 458px; font-size: 94px"><span class="aipill">AI</span> use kar rahe…</div>
+          <div class="t small center" id="s1-c" style="top: 400px; color: #131313; font-weight: 600; font-size: 54px">aur aap abhi bhi</div>
+          <div class="t big center" id="nahi" style="top: 455px; font-size: 270px">NAHI?</div>
+          <div class="aitag" id="tg0" style="left: 220px; top: 820px">AI ✓</div>
+          <div class="aitag" id="tg1" style="left: 540px; top: 820px">AI ✓</div>
+          <div class="aitag" id="tg2" style="left: 860px; top: 820px">AI ✓</div>
+          <div class="aitag" id="tg3" style="left: 380px; top: 1100px">AI ✓</div>
+          <div class="aitag" id="tg4" style="left: 700px; top: 1100px">AI ✓</div>
+          <div id="aap"><span class="red">AAP?</span></div>
+        </section>
+
+        <!-- AI ab sirf content likhne ke liye nahi hai. -->
+        <section class="scene" id="s2">
+          <div class="t small center" id="s2-a" style="top: 410px">AI ab sirf</div>
+          <div class="t center" id="s2-b" style="top: 465px"><span class="hl big ink" style="font-size: 130px">content likhne<span class="strike" id="s2-strike"></span></span></div>
+          <div class="t mid center ink" id="s2-c" style="top: 625px; font-size: 70px">ke liye <span class="red">nahi</span> hai.</div>
+        </section>
+
+        <!-- Marketing, operations, customer support aur decision-making mein bhi -->
+        <section class="scene" id="s3">
+          <div class="card" id="c1" style="left: 290px; top: 470px"><div class="bg"></div><img src="public/bees/marketing.png" alt="" /><div class="lab">Marketing</div></div>
+          <div class="card" id="c2" style="left: 790px; top: 470px"><div class="bg"></div><img src="public/bees/shopify.png" alt="" /><div class="lab">Operations</div></div>
+          <div class="card" id="c3" style="left: 290px; top: 990px"><div class="bg"></div><img src="public/bees/calling.png" alt="" /><div class="lab">Customer<br />support</div></div>
+          <div class="card" id="c4" style="left: 790px; top: 990px"><div class="bg"></div><img src="public/bees/social.png" alt="" /><div class="lab">Decision-<br />making</div></div>
+          <!-- ye aapki team ko faster bana sakta hai -->
+          <div class="t small center" id="s3-a" style="top: 520px">ye aapki team ko</div>
+          <div class="t big center ink" id="s3-b" style="top: 575px; font-size: 250px; font-style: italic"><span class="hl"><span class="hl-bar" id="s3-fbar"></span>FASTER</span></div>
+          <div class="t mid center ink" id="s3-c" style="top: 855px">bana sakta hai.</div>
+          <div class="speed" id="sp1" style="left: 60px; top: 640px; width: 220px"></div>
+          <div class="speed" id="sp2" style="left: 30px; top: 720px; width: 160px"></div>
+          <div class="speed" id="sp3" style="left: 80px; top: 800px; width: 120px"></div>
+        </section>
+
+        <!-- Socho, competitor ke paas bhi wahi resources hain. -->
+        <section class="scene" id="s4">
+          <div class="t small center" id="s4-a" style="top: 400px">Socho, competitor ke paas bhi</div>
+          <div class="t big center ink" id="s4-b" style="top: 458px; font-size: 118px"><span class="hl"><span class="hl-bar" id="s4-wbar"></span>wahi</span> resources</div>
+          <div class="tag" id="s4-t1" style="left: 270px; top: 700px; transform: translateX(-50%)">COMPETITOR</div>
+          <div class="tag y" id="s4-t2" style="left: 810px; top: 700px; transform: translateX(-50%)">AAP</div>
+          <div id="eq">=</div>
+        </section>
+
+        <!-- Lekin woh faster kaam kar raha hai. Tab usse compete karna aur mushkil ho jaata hai. -->
+        <section class="scene" id="s5">
+          <div class="t small center" id="s5-a" style="top: 400px">Lekin woh</div>
+          <div class="t big center ink" id="s5-b" style="top: 452px; font-size: 200px; font-style: italic">FASTER</div>
+          <div class="t mid center ink" id="s5-c" style="top: 660px; font-size: 64px">kaam kar raha hai</div>
+          <div class="t mid center ink" id="s5-d" style="top: 410px; font-size: 70px">Compete karna aur</div>
+          <div class="t big center red" id="s5-e" style="top: 500px; font-size: 200px; text-shadow: 9px 8px 0 #131313">MUSHKIL</div>
+          <div class="tag lane-tag" id="lt1" style="top: 880px">COMPETITOR</div>
+          <div class="track" id="tr1" style="top: 960px"><div class="fillb" id="f1" style="background: #facc15; border: 5px solid #131313"></div></div>
+          <div class="tag y lane-tag" id="lt2" style="top: 1160px">AAP</div>
+          <div class="track" id="tr2" style="top: 1240px"><div class="fillb" id="f2" style="background: #b9b09d"></div></div>
+          <div id="gapline"></div>
+          <div id="gaptag"><span class="tag r" style="position: relative">GAP ↑</span></div>
+        </section>
+
+        <!-- AI ko ignore mat karo. Use it where it actually helps your business. -->
+        <section class="scene" id="s6">
+          <div class="t small center" id="s6-a" style="top: 520px; color: #131313; font-weight: 600">AI ko</div>
+          <div class="t center" id="s6-b" style="top: 580px"><span class="hl big ink" style="font-size: 220px">IGNORE<span class="strike" id="s6-strike"></span></span></div>
+          <div id="matkaro"><span id="mk">MAT KARO</span></div>
+          <div class="t small center" id="s6-c" style="top: 400px; color: #131313; font-weight: 600">Use it where it</div>
+          <div class="t big center ink" id="s6-d" style="top: 458px; font-size: 124px">actually <span class="hl"><span class="hl-bar white" id="s6-hbar"></span>helps</span></div>
+          <div class="t mid center ink" id="s6-e" style="top: 615px; font-size: 70px">your business.</div>
+        </section>
+
+        <!-- MLabs Growth par free 30-minute audit book karo. We'll tell you where AI can actually help your business. -->
+        <section class="scene" id="s7">
+          <div class="row" style="top: 380px"><div id="end-pill" data-layout-allow-occlusion><span class="y">Mlabs</span>Growth</div></div>
+          <div class="t big center ink" id="e-a" style="top: 515px; font-size: 92px">Free 30-minute audit</div>
+          <div class="row" style="top: 645px"><div class="btn ink" id="e-btn" data-layout-allow-overflow>Book karo →<span class="shine" id="e-shine"></span></div></div>
+          <div class="t center" id="e-b" style="top: 1520px; font-weight: 700; font-size: 54px; color: #131313">We’ll tell you where AI can</div>
+          <div class="t center" id="e-c" style="top: 1590px; font-weight: 800; font-size: 58px; color: #131313">actually help your business.</div>
+          <div class="t center" id="e-url" style="top: 1715px; font-weight: 700; font-size: 40px; color: #131313">www.mlabsgrowth.com</div>
+        </section>
+      </div>
+
+      <!-- wordmark: opening only -->
+      <div id="top" class="layer clip" data-start="0" data-duration="3.4" data-track-index="5">
+        <div class="logo-row" id="logo-row"><div class="logo"><span class="y">Mlabs</span>Growth</div></div>
+      </div>
+
+      <!-- fx: flash + honeycomb wipe -->
+      <div id="fx" class="layer clip" data-start="0" data-duration="31.9" data-track-index="6" data-layout-allow-overflow>
+        <div class="flash" id="flash"></div>
+        <svg id="hexwipe" class="hexwipe" data-layout-allow-overflow viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+
+      <audio id="voice" src="public/audio/voice.wav" data-start="0.2" data-duration="29.79" data-track-index="7" data-volume="1" preload="auto"></audio>
+      <audio id="sfx" src="public/audio/sfx.wav" data-start="0" data-duration="31.9" data-track-index="8" data-volume="1" preload="auto"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene, SEATS, POP } from './public/motion/scene3d.mjs';
+
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      let resolveBuild;
+      window.__hf.buildReady['mlabs-edit4-scene3d'] = new Promise((r) => (resolveBuild = r));
+
+      await Promise.all(['500', '600', '700', '800'].map((w) => document.fonts.load(`${w} 48px Montserrat`)).concat([document.fonts.load('800 48px Manrope')]));
+      buildHexWipe('#hexwipe');
+
+      const { renderAt } = await createScene({ out: document.getElementById('gl-out') });
+      const bees = BeeFlight();
+      const frame = (t) => {
+        renderAt(t);
+        bees.at(t);
+      };
+      window.addEventListener('hf-seek', (e) => frame(e.detail.time));
+
+      const tl = gsap.timeline({ paused: true });
+      const K = Kit(tl);
+      const W1 = 4.68;
+      const W2 = 20.2;
+
+      // worlds
+      tl.set('#yellow', { opacity: 1 }, 0);
+      tl.set('#yellow', { opacity: 0 }, W1);
+      tl.set('#yellow', { opacity: 1 }, W2);
+      tl.set('#rings, #hive-glow', { opacity: 0 }, 0);
+      K.hexWipe(W1);
+      K.hexWipe(W2);
+
+      // ---------- HOOK (yellow) ----------
+      tl.fromTo('#logo-row', { opacity: 1 }, { opacity: 0, y: -20, filter: 'blur(10px)', duration: 0.3, ease: 'power2.in' }, 3.0);
+      tl.fromTo('#s1-b', { scale: 1.12 }, { scale: 1, duration: 0.55, ease: 'expo.out' }, 0);
+      tl.fromTo('#s1-a', { y: 14 }, { y: 0, duration: 0.55, ease: 'expo.out' }, 0);
+      tl.fromTo('#emptyhex', { opacity: 0.4 }, { opacity: 1, duration: 0.5, ease: 'power1.out' }, 0);
+      tl.fromTo('#aap', { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2)' }, 1.5);
+      [0, 1, 2, 3, 4].forEach((i) => tl.fromTo(`#tg${i}`, { opacity: 0, scale: 0.3, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: 'back.out(2.4)' }, 1.96 + i * 0.07));
+      K.up('#s1-a, #s1-b', 3.3, 0.18);
+      K.word('#s1-c', 3.36, { to: { duration: 0.3 } });
+      K.slam('#nahi', 3.92);
+      K.wiggle('#nahi', 4.14, 4, 3);
+      K.flash('#flash', 4.14, 0.6);
+      tl.to('#emptyhex', { stroke: '#ff5a4e', duration: 0.1 }, 3.5);
+      tl.fromTo('#emptyhex', { scale: 1, transformOrigin: '50% 50%' }, { scale: 1.08, duration: 0.12, yoyo: true, repeat: 3, ease: 'sine.inOut', immediateRender: false }, 3.5);
+      tl.fromTo('#aap', { scale: 1 }, { scale: 1.2, duration: 0.12, yoyo: true, repeat: 3, ease: 'sine.inOut', immediateRender: false }, 3.5);
+
+      // ---------- SIRF CONTENT NAHI (cream) ----------
+      tl.set('#s1', { opacity: 0 }, W1);
+      K.word('#s2-a', 4.72);
+      K.bigIn('#s2-b', 5.3);
+      K.word('#s2-c', 6.08);
+      K.bar('#s2-strike', 6.36, 0.22);
+      K.out('#s2', 6.78, 0.18);
+
+      // ---------- FOUR JOBS ----------
+      const cardIn = (id, at) => tl.fromTo(id, { opacity: 0, scale: 0.5, y: 80, rotation: -6 }, { opacity: 1, scale: 1, y: 0, rotation: 0, duration: 0.5, ease: 'back.out(1.7)' }, at);
+      cardIn('#c1', 6.9);
+      cardIn('#c2', 7.78);
+      cardIn('#c3', 8.62);
+      cardIn('#c4', 9.66);
+      ['#c1 img', '#c2 img', '#c3 img', '#c4 img'].forEach((s, i) => tl.fromTo(s, { y: 0 }, { y: -14, duration: 0.6, yoyo: true, repeat: 7, ease: 'sine.inOut' }, 6.9 + i * 0.3));
+      tl.to('#c1, #c2, #c3, #c4', { y: -900, opacity: 0, rotation: 8, duration: 0.3, ease: 'power3.in', stagger: 0.04 }, 10.85);
+      K.word('#s3-a', 11.06);
+      tl.fromTo('#s3-b', { opacity: 0, x: -500, skewX: -25 }, { opacity: 1, x: 0, skewX: 0, duration: 0.35, ease: 'expo.out' }, 11.62);
+      K.bar('#s3-fbar', 11.86, 0.3);
+      ['#sp1', '#sp2', '#sp3'].forEach((s, i) => tl.fromTo(s, { opacity: 0, scaleX: 0, transformOrigin: '100% 50%' }, { opacity: 1, scaleX: 1, duration: 0.25, ease: 'power2.out' }, 11.66 + i * 0.05));
+      K.word('#s3-c', 12.2);
+      K.out('#s3', 12.9, 0.2);
+
+      // ---------- SAME RESOURCES ----------
+      K.word('#s4-a', 13.1);
+      K.bigIn('#s4-b', 14.4);
+      K.bar('#s4-wbar', 14.62, 0.3);
+      K.pop('#s4-t1', 13.56);
+      K.pop('#s4-t2', 13.76);
+      K.slam('#eq', 14.98, 1.8);
+      K.out('#s4', 15.62, 0.2);
+
+      // ---------- THE RACE ----------
+      K.word('#s5-a', 15.8);
+      tl.fromTo('#s5-b', { opacity: 0, x: -500, skewX: -25 }, { opacity: 1, x: 0, skewX: 0, duration: 0.35, ease: 'expo.out' }, 16.42);
+      K.word('#s5-c', 16.86);
+      K.pop('#lt1', 15.86);
+      K.pop('#lt2', 15.96);
+      tl.fromTo('#tr1, #tr2', { opacity: 0, scaleX: 0.3, transformOrigin: '0% 50%' }, { opacity: 1, scaleX: 1, duration: 0.4, ease: 'expo.out', stagger: 0.08 }, 15.86);
+      tl.fromTo('#f1', { scaleX: 0 }, { scaleX: 0.92, duration: 0.95, ease: 'power2.out' }, 16.5);
+      tl.fromTo('#f2', { scaleX: 0 }, { scaleX: 0.35, duration: 3.2, ease: 'power1.out' }, 16.5);
+      K.up('#s5-a, #s5-b, #s5-c', 17.72, 0.2);
+      K.word('#s5-d', 17.84);
+      K.slam('#s5-e', 19.12, 1.6);
+      K.wiggle('#s5-e', 19.34, 3, 3);
+      tl.fromTo('#gapline', { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: 'power2.out' }, 18.9);
+      K.pop('#gaptag', 19.3);
+      K.out('#s5', 20.0, 0.18);
+
+      // ---------- IGNORE MAT KARO (yellow) + HIVE ----------
+      K.word('#s6-a', W2 + 0.06);
+      K.bigIn('#s6-b', 20.62);
+      K.bar('#s6-strike', 21.02, 0.2);
+      K.stamp('#mk', 21.06, -6);
+      K.up('#s6-a, #s6-b, #matkaro', 21.62, 0.18);
+      K.word('#s6-c', 21.78);
+      K.bigIn('#s6-d', 22.4);
+      K.bar('#s6-hbar', 22.98, 0.3);
+      K.word('#s6-e', 23.26);
+      tl.fromTo('#rings, #hive-glow', { opacity: 0, scale: 0.6, transformOrigin: '50% 64%' }, { opacity: 1, scale: 1, duration: 0.6, ease: 'expo.out', immediateRender: false }, 21.7);
+      K.up('#s6-c, #s6-d, #s6-e', 23.94, 0.18);
+
+      // ---------- END ----------
+      tl.fromTo('#end-pill', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.8)' }, 24.06);
+      K.bigIn('#e-a', 24.62);
+      tl.fromTo('#e-btn', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.9)' }, 26.1);
+      K.shine('#e-shine', 26.7, 520);
+      K.word('#e-b', 26.84);
+      K.word('#e-c', 27.8);
+      K.word('#e-url', 28.9);
+      K.shine('#e-shine', 29.6, 520);
+      tl.fromTo('#rg1', { rotation: 0, transformOrigin: '50% 50%' }, { rotation: 4, duration: 10, ease: 'sine.inOut' }, 21.7);
+
+      tl.fromTo('#hex-tl', { rotation: -3, y: 0 }, { rotation: 3, y: 14, duration: 31.9, ease: 'sine.inOut' }, 0);
+      tl.fromTo('#beam', { x: -60, rotation: -24 }, { x: 60, rotation: -20, duration: 31.9, ease: 'none' }, 0);
+
+      // ---------- bees ----------
+      SEATS.forEach(([x, y], i) => {
+        bees.add(`#hb${i}`, [[POP[i], x, y - 6, 1], [W1, x, y - 6, 1]], { size: 230, pop: true, bob: 6, phase: i });
+      });
+      // the FASTER fly-by (also the cut to the next scene)
+      ['#fb0', '#fb1', '#fb2', '#fb3'].forEach((id, i) => {
+        bees.add(id, [[11.55 + i * 0.12, -260, 1180 + i * 120, 1], [12.35 + i * 0.12, 540, 1250 + i * 60, 1], [13.15 + i * 0.12, 1340, 1120 + i * 100, 1]], { size: 210, trail: '#trail', trailDy: 20, bob: 4 });
+      });
+      bees.add('#race', [[16.4, 120, 905, 1], [16.75, 520, 905, 1], [17.45, 880, 905, 1], [20.0, 900, 905, 1]], { size: 170, trail: '#trail', trailDy: 40 });
+      // the hive: queen in the middle, five bees on the rings
+      bees.add('#queen', [[21.65, 540, 1215, 1], [31.9, 540, 1215, 1]], { size: 330, pop: true, bob: 10, buzz: 0 });
+      const RX = [440, 330, 440, 330, 440];
+      const RY = [215, 160, 215, 160, 215];
+      [0, 1, 2, 3, 4].forEach((i) => {
+        const keys = [];
+        const w = i % 2 ? -0.42 : 0.33;
+        for (let t = 21.8 + i * 0.1; t <= 31.95; t += 0.25) {
+          const a = i * 1.26 + w * (t - 21.8);
+          keys.push([t, 540 + RX[i] * Math.cos(a), 1230 + RY[i] * Math.sin(a), 0.85 + 0.15 * Math.sin(a)]);
+        }
+        bees.add(`#ob${i}`, keys, { size: 150, pop: true, bob: 4, phase: i });
+      });
+
+      frame(0);
+      window.__timelines['motion-edit-of-mlabs-4'] = tl;
+      resolveBuild();
+    </script>
+  </body>
+</html>

@@ -30,6 +30,7 @@ What is live: [[hot]] · Folder map: [[index]] · Every note with a one-line sum
 - [[90-System/views/Active Projects.base|Active projects]]
 - [[90-System/views/Review.base|Review]]: done, needs checking
 - [[30-Businesses/_ideas/index|Business ideas]]
+- [[50-How-To/ai-skills|AI skills]]: what each Claude/Codex skill does
 
 ## Where do I put this?
 | I have… | Put it in |
@@ -41,6 +42,7 @@ What is live: [[hot]] · Folder map: [[index]] · Every note with a one-line sum
 | A new business idea | `30-Businesses/_ideas/` |
 | A task or a project, for any business | `40-Planning` (tag it with `area: <business>`) |
 | A method I will use again in many businesses | `50-How-To` |
+| A new AI skill (or one from Mehul) | `.claude/skills/`, then run the skills tool (see [[50-How-To/ai-skills\|AI skills]]) |
 | A lesson, course, book, or mentor talk | `60-Learning` |
 | Old stuff I don't need now | `99-Archive` (never delete) |
 

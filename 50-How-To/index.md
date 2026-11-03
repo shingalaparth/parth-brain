@@ -14,4 +14,5 @@ Up: [[index|index]]
 
 A method goes here once it has worked in one business and is written without that brand's details, so any business can use it. Brand-specific rules stay in that business's folder.
 
+- [[50-How-To/ai-skills|AI skills]]: every skill Claude and Codex use, what each does, and how to add or update one
 - [[50-How-To/video-ads-method|Video Ads Method]] — hook + double hook, 7 ad formats, QA rules (proven on Diorin, Oct 2026)

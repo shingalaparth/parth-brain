@@ -4,7 +4,7 @@
 
 Checks: YAML frontmatter parses (safe_load) · required properties per type · unique UUID ids · valid status/state/visibility/stage/relationship · summary present (warn) ·
 done tasks have evidence + verification · every wikilink / markdown link resolves (vault-path, spaces, Unicode, Windows separators,
-ambiguous bare names) · orphans (notes nobody links to) · no writes outside the vault (this tool never writes).
+ambiguous bare names) · orphans (notes nobody links to) · AI skills status (skills.py status) · no writes outside the vault (this tool never writes).
 Requires: Python 3.12, PyYAML 6.x.
 """
 import os, re, sys, uuid
@@ -119,6 +119,10 @@ def check():
     for k, n in inbound.items():
         if n == 0 and k not in ROOT_OK and not is_raw(k) and not k.startswith(TEMPLATE_DIR) and not k.startswith('40-Planning/daily/'):
             warns.append(f'{k}: orphan (no note links to it)')
+    try:   # skills: registry, Mehul updates, Codex link (read-only)
+        sys.path.insert(0, str(Path(__file__).parent)); import skills
+        warns += [f'skills: {m}' for m in skills.status(quiet=True)]
+    except Exception as e: warns.append(f'skills: check failed ({e})')
     for w in warns: print('WARN ', w)
     for e in errs: print('ERROR', e)
     print(f'checked {sum(1 for p in all_files if p.suffix == ".md")} notes · {len(errs)} errors · {len(warns)} warnings')

@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Motion Edit of MLabs 9 — Surat doctors, OPD interruptions</title>
+    <script src="public/vendor/gsap.min.js"></script>
+    <script src="public/kit/kit.js"></script>
+    <link rel="stylesheet" href="public/kit/kit.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./public/vendor/three/three.module.js",
+          "three/addons/": "./public/vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      #scrim { position: absolute; left: 0; top: 0; width: 1080px; height: 900px; background: linear-gradient(180deg, rgba(251,248,241,1) 0%, rgba(251,248,241,0.94) 45%, rgba(251,248,241,0) 100%); }
+      #dim { position: absolute; inset: 0; background: radial-gradient(circle 700px at 540px 1150px, rgba(255,246,207,0.85) 0%, rgba(251,248,241,0.94) 60%); opacity: 0; }
+      #gu { position: absolute; left: 700px; top: 336px; padding: 2px 22px 8px; background: #facc15; color: #131313; border-radius: 16px; border: 4px solid #131313; font-size: 42px; box-shadow: 0 10px 22px rgba(0,0,0,0.18); transform: rotate(-7deg); }
+      #s1-slam { color: #ff5a4e; text-shadow: 8px 7px 0 #131313; }
+      #miss { position: absolute; left: 742px; top: 862px; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%; background: #ff5a4e; border: 6px solid #ffffff; box-shadow: 0 12px 26px rgba(0,0,0,0.25); color: #ffffff; font-weight: 800; font-size: 50px; }
+      #miss span { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+      .rq { left: 70px; font-size: 50px; max-width: 860px; }
+      .node { position: absolute; border-radius: 50%; background: #ffffff; border: 6px solid #131313; display: flex; align-items: center; justify-content: center; box-shadow: 0 18px 36px rgba(60,45,0,0.16); }
+      .node svg { width: 58%; height: 58%; }
+      .qchip { position: absolute; padding: 10px 22px; border-radius: 999px; background: #ffffff; border: 4px solid #131313; font-weight: 800; font-size: 32px; color: #131313; box-shadow: 0 10px 22px rgba(0,0,0,0.14); transform: translateX(-50%); }
+      #deps line { stroke: #131313; stroke-width: 6; stroke-dasharray: 12 12; }
+      #focus { position: absolute; left: 290px; top: 1000px; width: 500px; height: 500px; }
+      .half { position: absolute; left: 0; top: 0; width: 500px; height: 500px; }
+      .fnode { position: absolute; width: 330px; height: 130px; margin: -65px 0 0 -165px; background: #ffffff; border: 5px solid #131313; border-radius: 30px; display: flex; align-items: center; gap: 20px; padding: 0 24px; box-shadow: 0 18px 36px rgba(60,45,0,0.16); font-weight: 800; font-size: 40px; }
+      .fnode .ic { width: 78px; height: 78px; border-radius: 22px; background: #facc15; display: flex; align-items: center; justify-content: center; flex: none; }
+      .fnode .ic svg { width: 50px; height: 50px; }
+      #flow path { fill: none; stroke: #131313; stroke-width: 6; stroke-dasharray: 4 16; stroke-linecap: round; }
+      .card { position: absolute; width: 450px; height: 520px; margin: -260px 0 0 -225px; background: #ffffff; border-radius: 40px; border: 4px solid #131313; box-shadow: 0 24px 50px rgba(60,45,0,0.16); overflow: hidden; }
+      .card .bg { position: absolute; left: 0; top: 0; width: 100%; height: 340px; background: radial-gradient(circle at 50% 55%, #fff3b8 0%, #fde68a 55%, #facc15 100%); display: flex; align-items: center; justify-content: center; }
+      .card .bg svg { width: 220px; height: 220px; }
+      .card .lab { position: absolute; left: 0; bottom: 0; width: 100%; height: 180px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 800; font-size: 46px; line-height: 1.05; letter-spacing: -0.02em; }
+      #urlbox { display: inline-block; padding: 12px 34px 16px; background: #ffffff; border: 5px solid #131313; border-radius: 999px; font-weight: 800; font-size: 46px; box-shadow: 0 14px 30px rgba(0,0,0,0.14); }
+      #end-pill { font-family: Manrope, sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.02em; color: #ffffff; background: #131313; padding: 14px 46px 18px; border-radius: 999px; box-shadow: 0 16px 40px rgba(19,19,19,0.3); }
+      #end-pill .y { color: #facc15; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="motion-edit-of-mlabs-9" data-start="0" data-duration="37.5" data-fps="30" data-width="1080" data-height="1920">
+      <!-- Surat map world -->
+      <div id="bg" class="layer clip" data-start="0" data-duration="37.5" data-track-index="0">
+        <div class="bg-paper"></div>
+        <svg id="map" class="bg-map" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div id="scrim"></div>
+        <div id="dim"></div>
+      </div>
+
+      <!-- 3D props -->
+      <div id="gl" class="layer clip" data-start="0" data-duration="37.5" data-track-index="1">
+        <canvas id="gl-out" data-layout-allow-occlusion data-layout-allow-overflow width="1080" height="1920"></canvas>
+      </div>
+
+      <!-- text + diagrams -->
+      <div id="text" data-layout-allow-occlusion class="layer clip" data-start="0" data-duration="37.5" data-track-index="2">
+        <!-- Surat ke doctors — OPD ke beech reception se baar-baar call aata hai? -->
+        <section class="scene" id="s1">
+          <div class="t small center" id="s1-a" style="top: 372px; color: #131313; font-weight: 600; font-size: 56px">Surat ke</div>
+          <div id="gu" class="gu">સુરત</div>
+          <div class="t big center ink" id="s1-b" style="top: 428px; font-size: 182px">DOCTORS</div>
+          <div class="t mid center ink" id="s1-c" style="top: 638px; font-size: 58px">OPD ke beech reception se…</div>
+          <div class="t big center" id="s1-slam" style="top: 622px; font-size: 90px">BAAR-BAAR CALL?</div>
+          <div id="miss"><span id="m1">1</span><span id="m2">2</span><span id="m3">3</span><span id="m4">4</span><span id="m5">5</span></div>
+        </section>
+
+        <!-- three reception questions -->
+        <section class="scene" id="s2">
+          <div class="bubble them rq" id="b1" style="top: 400px"><span class="who">RECEPTION</span>“Ye slot confirm kar dein?”</div>
+          <div class="bubble them rq" id="b2" style="top: 590px"><span class="who">RECEPTION</span>“Patient reschedule chahta hai.”</div>
+          <div class="bubble them rq" id="b3" style="top: 780px"><span class="who">RECEPTION</span>“WhatsApp enquiry ka kya reply dein?”</div>
+        </section>
+
+        <!-- Aap patient dekh rahe ho, lekin booking ke chhote decisions ke liye team aap par depend karti hai. -->
+        <section class="scene" id="s3">
+          <div class="t mid center ink" id="s3-a" style="top: 400px; font-size: 66px">Aap patient dekh rahe ho…</div>
+          <div class="t small center" id="s3-b" style="top: 392px; left: 60px; width: 960px; white-space: normal; font-size: 50px; color: #131313; font-weight: 600">lekin booking ke chhote decisions ke liye</div>
+          <div class="t mid center ink" id="s3-c" style="top: 392px; font-size: 70px">team aap par</div>
+          <div class="t big center ink" id="s3-d" style="top: 470px; font-size: 200px"><span class="hl"><span class="hl-bar" id="s3-dbar"></span>DEPEND</span></div>
+          <div class="t small center" id="s3-e" style="top: 690px; color: #131313; font-weight: 600">karti hai.</div>
+          <svg id="deps" class="fill" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><line id="dl1" x1="200" y1="1540" x2="430" y2="1270" /><line id="dl2" x1="540" y1="1600" x2="540" y2="1330" /><line id="dl3" x1="880" y1="1540" x2="650" y2="1270" /></svg>
+          <div class="node" id="doc" style="left: 380px; top: 860px; width: 320px; height: 320px"><svg viewBox="0 0 100 100"><path d="M30 14 v26 a20 20 0 0 0 40 0 v-26" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" /><path d="M50 60 v12 a14 14 0 0 0 28 0 v-6" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" /><circle cx="78" cy="60" r="9" fill="#facc15" stroke="#131313" stroke-width="5" /><circle cx="30" cy="12" r="5" fill="#131313" /><circle cx="70" cy="12" r="5" fill="#131313" /></svg></div>
+          <div class="tag y" id="doc-tag" style="left: 540px; top: 1200px; transform: translateX(-50%)">DOCTOR · with patient</div>
+          <div class="node" id="tm1" style="left: 125px; top: 1475px; width: 150px; height: 150px"><svg viewBox="0 0 50 50"><circle cx="25" cy="17" r="10" fill="#131313" /><path d="M6 46 a19 17 0 0 1 38 0 Z" fill="#131313" /></svg></div>
+          <div class="node" id="tm2" style="left: 465px; top: 1560px; width: 150px; height: 150px"><svg viewBox="0 0 50 50"><circle cx="25" cy="17" r="10" fill="#131313" /><path d="M6 46 a19 17 0 0 1 38 0 Z" fill="#131313" /></svg></div>
+          <div class="node" id="tm3" style="left: 805px; top: 1475px; width: 150px; height: 150px"><svg viewBox="0 0 50 50"><circle cx="25" cy="17" r="10" fill="#131313" /><path d="M6 46 a19 17 0 0 1 38 0 Z" fill="#131313" /></svg></div>
+          <div class="tag" id="tm-tag" style="left: 540px; top: 1730px; transform: translateX(-50%)">TEAM</div>
+          <div class="qchip" id="qc1" style="left: 300px; top: 1380px">slot?</div>
+          <div class="qchip" id="qc2" style="left: 540px; top: 1440px">reschedule?</div>
+          <div class="qchip" id="qc3" style="left: 790px; top: 1380px">reply?</div>
+        </section>
+
+        <!-- Replies late hote hain, slots confuse hote hain, aur aapka focus toot ta hai. -->
+        <section class="scene" id="s4">
+          <div class="t small center" id="s4-a" style="top: 400px; color: #131313; font-weight: 600; font-size: 56px">Replies</div>
+          <div class="t big center red" id="s4-b" style="top: 460px; font-size: 230px; text-shadow: 9px 8px 0 #131313">LATE</div>
+          <div class="t small center" id="s4-c" style="top: 400px; color: #131313; font-weight: 600; font-size: 56px">Slots</div>
+          <div class="t big center red" id="s4-d" style="top: 470px; font-size: 176px; text-shadow: 9px 8px 0 #131313">CONFUSE</div>
+          <div class="t small center" id="s4-e" style="top: 400px; color: #131313; font-weight: 600; font-size: 56px">aur aapka focus</div>
+          <div class="t big center red" id="s4-f" style="top: 470px; font-size: 128px; text-shadow: 8px 7px 0 #131313">TOOT TA HAI</div>
+          <div id="focus">
+            <svg class="half" id="fh1" viewBox="0 0 500 500"><defs><clipPath id="cl"><polygon points="0,0 262,0 230,120 270,230 225,330 258,500 0,500" /></clipPath></defs><g clip-path="url(#cl)"><circle cx="250" cy="250" r="230" fill="#ffffff" stroke="#131313" stroke-width="12" /><circle cx="250" cy="250" r="160" fill="#facc15" stroke="#131313" stroke-width="12" /><circle cx="250" cy="250" r="80" fill="#ffffff" stroke="#131313" stroke-width="12" /><circle cx="250" cy="250" r="26" fill="#131313" /></g></svg>
+            <svg class="half" id="fh2" viewBox="0 0 500 500"><defs><clipPath id="cr"><polygon points="262,0 500,0 500,500 258,500 225,330 270,230 230,120" /></clipPath></defs><g clip-path="url(#cr)"><circle cx="250" cy="250" r="230" fill="#ffffff" stroke="#131313" stroke-width="12" /><circle cx="250" cy="250" r="160" fill="#facc15" stroke="#131313" stroke-width="12" /><circle cx="250" cy="250" r="80" fill="#ffffff" stroke="#131313" stroke-width="12" /><circle cx="250" cy="250" r="26" fill="#131313" /></g></svg>
+            <svg class="half" id="crack" viewBox="0 0 500 500"><path id="crackp" d="M262 0 L230 120 L270 230 L225 330 L258 500" fill="none" stroke="#ff5a4e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" /></svg>
+          </div>
+        </section>
+
+        <!-- MLabs Growth ke free 30-minute audit mein: enquiry se confirmed appointment tak process -->
+        <section class="scene" id="s5">
+          <div class="t center mlabs" id="s5-a" style="top: 392px; font-size: 118px"><span class="hl"><span class="hl-bar" id="s5-mbar"></span>Mlabs</span>Growth</div>
+          <div class="t mid center ink" id="s5-b" style="top: 538px; font-size: 62px">free 30-minute audit mein</div>
+          <div class="t mid center ink" id="s5-c" style="top: 400px; font-size: 47px">Enquiry se confirmed appointment tak</div>
+          <div class="t small center" id="s5-d" style="top: 470px; color: #131313; font-weight: 600">poora process dekhenge</div>
+          <svg id="flow" class="fill" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><path id="flowp" d="M240 820 C 520 820, 560 1010, 840 1010 S 520 1200, 240 1200 S 560 1390, 840 1390" /></svg>
+          <div class="fnode" id="n1" style="left: 240px; top: 820px"><div class="ic"><svg viewBox="0 0 50 50"><path d="M6 8 H44 V34 H22 L12 43 V34 H6 Z" fill="#131313" /></svg></div>Enquiry</div>
+          <div class="fnode" id="n2" style="left: 840px; top: 1010px"><div class="ic"><svg viewBox="0 0 50 50"><path d="M20 10 L6 24 L20 38 V29 C 32 29, 40 33, 46 42 C 44 28, 36 19, 20 19 Z" fill="#131313" /></svg></div>Reply</div>
+          <div class="fnode" id="n3" style="left: 240px; top: 1200px"><div class="ic"><svg viewBox="0 0 50 50"><rect x="6" y="10" width="38" height="34" rx="6" fill="none" stroke="#131313" stroke-width="5" /><rect x="6" y="10" width="38" height="10" fill="#131313" /><rect x="14" y="26" width="8" height="7" rx="2" fill="#131313" /><rect x="28" y="26" width="8" height="7" rx="2" fill="#131313" /></svg></div>Slot</div>
+          <div class="fnode" id="n4" style="left: 840px; top: 1390px; width: 380px; margin-left: -190px"><div class="ic"><svg viewBox="0 0 50 50"><path d="M9 26 L20 37 L42 13" fill="none" stroke="#131313" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg></div>Confirmed</div>
+        </section>
+
+        <!-- Team ko kahan clear rules chahiye, aur kaunsa admin kaam automate ho sakta hai — pehle woh identify karenge. -->
+        <section class="scene" id="s6">
+          <div class="t small center" id="s6-a" style="top: 392px; color: #131313; font-weight: 600; font-size: 54px">Team ko kahan</div>
+          <div class="t big center ink" id="s6-b" style="top: 450px; font-size: 124px"><span class="hl"><span class="hl-bar" id="s6-rbar"></span>clear rules</span></div>
+          <div class="t small center" id="s6-c" style="top: 392px; color: #131313; font-weight: 600; font-size: 54px">kaunsa admin kaam</div>
+          <div class="t big center ink" id="s6-d" style="top: 450px; font-size: 140px"><span class="hl"><span class="hl-bar" id="s6-abar"></span>AUTOMATE</span></div>
+          <div class="t small center" id="s6-e" style="top: 392px; color: #131313; font-weight: 600; font-size: 54px">pehle woh</div>
+          <div class="t big center ink" id="s6-f" style="top: 450px; font-size: 140px"><span class="hl"><span class="hl-bar" id="s6-ibar"></span>IDENTIFY</span></div>
+          <div class="card" id="cd1" style="left: 290px; top: 1080px"><div class="bg"><svg viewBox="0 0 220 220"><rect x="40" y="26" width="140" height="176" rx="18" fill="#ffffff" stroke="#131313" stroke-width="10" /><path d="M64 76 l12 12 l22 -24 M64 126 l12 12 l22 -24" fill="none" stroke="#131313" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" /><rect x="110" y="74" width="48" height="12" rx="6" fill="#131313" /><rect x="110" y="124" width="48" height="12" rx="6" fill="#131313" /><rect x="64" y="166" width="94" height="12" rx="6" fill="#131313" /></svg></div><div class="lab">Clear rules<br />for the team</div></div>
+          <div class="card" id="cd2" style="left: 790px; top: 1080px"><div class="bg"><svg id="gear" viewBox="0 0 220 220"><path d="M110 30 l14 0 l6 24 a60 60 0 0 1 18 8 l22 -12 l10 10 l-12 22 a60 60 0 0 1 8 18 l24 6 l0 14 l-24 6 a60 60 0 0 1 -8 18 l12 22 l-10 10 l-22 -12 a60 60 0 0 1 -18 8 l-6 24 l-14 0 l-14 0 l-6 -24 a60 60 0 0 1 -18 -8 l-22 12 l-10 -10 l12 -22 a60 60 0 0 1 -8 -18 l-24 -6 l0 -14 l24 -6 a60 60 0 0 1 8 -18 l-12 -22 l10 -10 l22 12 a60 60 0 0 1 18 -8 l6 -24 Z" fill="#131313" /><circle cx="110" cy="117" r="30" fill="#facc15" /></svg></div><div class="lab">Automate<br />admin kaam</div></div>
+        </section>
+
+        <!-- END: Website par audit book karo. Woh booking problem lekar aao jo roz aapki OPD interrupt karti hai. -->
+        <section class="scene" id="s7">
+          <div class="row" style="top: 372px"><div id="end-pill" data-layout-allow-occlusion><span class="y">Mlabs</span>Growth</div></div>
+          <div class="t big center ink" id="e-a" style="top: 500px; font-size: 92px">Free 30-minute audit</div>
+          <div class="row" style="top: 628px; gap: 20px"><div class="btn ink" id="e-btn" data-layout-allow-overflow>Book karo →<span class="shine" id="e-shine"></span></div></div>
+          <div class="row" style="top: 772px"><div id="urlbox">www.mlabsgrowth.com</div></div>
+          <div class="t mid center ink" id="e-b" style="top: 1478px; font-size: 62px">Woh booking problem lekar aao</div>
+          <div class="t center" id="e-c" style="top: 1566px; font-weight: 700; font-size: 48px; color: #131313">jo roz aapki <span class="hl"><span class="hl-bar" id="e-cbar"></span>OPD interrupt</span> karti hai.</div>
+        </section>
+      </div>
+
+      <!-- bees -->
+      <div id="bees" class="layer clip" data-start="0" data-duration="37.5" data-track-index="3" data-layout-allow-occlusion data-layout-allow-overflow>
+        <svg id="trail" class="trail" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="bee" id="bee-c"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="bee" id="bee-s"><img src="public/bees/seo.png" alt="" /></div>
+        <div class="bee" id="bee-end"><img src="public/bees/calling.png" alt="" /></div>
+        <div class="bee" id="bee-q"><img src="public/bees/queen.png" alt="" /></div>
+      </div>
+
+      <!-- wordmark: opening only -->
+      <div id="top" class="layer clip" data-start="0" data-duration="3.4" data-track-index="4">
+        <div class="logo-row" id="logo-row"><div class="logo"><span class="y">Mlabs</span>Growth</div></div>
+      </div>
+
+      <!-- fx -->
+      <div id="fx" class="layer clip" data-start="0" data-duration="37.5" data-track-index="5">
+        <div class="flash" id="flash"></div>
+      </div>
+
+      <audio id="voice" src="public/audio/voice.wav" data-start="0.2" data-duration="35.42" data-track-index="6" data-volume="1" preload="auto"></audio>
+      <audio id="sfx" src="public/audio/sfx.wav" data-start="0" data-duration="37.5" data-track-index="7" data-volume="1" preload="auto"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene } from './public/motion/scene3d.mjs';
+
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      let resolveBuild;
+      window.__hf.buildReady['mlabs-edit9-scene3d'] = new Promise((r) => (resolveBuild = r));
+
+      await Promise.all(['500', '600', '700', '800'].map((w) => document.fonts.load(`${w} 48px Montserrat`)).concat([document.fonts.load('800 48px Manrope'), document.fonts.load("700 48px 'Nirmala UI'")]));
+      buildSuratMap('#map');
+
+      const { renderAt } = await createScene({ out: document.getElementById('gl-out') });
+      const bees = BeeFlight();
+      const frame = (t) => {
+        renderAt(t);
+        bees.at(t);
+      };
+      window.addEventListener('hf-seek', (e) => frame(e.detail.time));
+
+      const tl = gsap.timeline({ paused: true });
+      const K = Kit(tl);
+
+      tl.fromTo('#mapg', { scale: 1.28, svgOrigin: '540 1250' }, { scale: 1, svgOrigin: '540 1250', duration: 1.6, ease: 'expo.out' }, 0);
+      tl.fromTo('#mapg', { x: 0 }, { x: -40, duration: 37, ease: 'none' }, 0);
+
+      // ---------- HOOK ----------
+      tl.fromTo('#logo-row', { opacity: 1 }, { opacity: 0, y: -20, filter: 'blur(10px)', duration: 0.3, ease: 'power2.in' }, 3.0);
+      tl.fromTo('#s1-b', { scale: 1.16 }, { scale: 1, duration: 0.7, ease: 'expo.out' }, 0);
+      tl.fromTo('#gu', { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2.4)' }, 0.3);
+      K.word('#s1-c', 1.34);
+      tl.fromTo('#miss', { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.6)' }, 0.55);
+      K.stack(['#m1', '#m2', '#m3', '#m4', '#m5'], [0, 1.3, 2.1, 2.9, 3.5]);
+      [1.3, 2.1, 2.9, 3.5].forEach((t) => tl.fromTo('#miss', { scale: 1.35 }, { scale: 1, duration: 0.25, ease: 'back.out(3)', immediateRender: false }, t));
+      K.up('#s1-c', 2.84, 0.15);
+      K.slam('#s1-slam', 2.92, 1.6);
+      K.wiggle('#s1-slam', 3.14, 3, 3);
+      K.flash('#flash', 3.14, 0.5);
+      K.up('#s1-a, #s1-b, #gu, #s1-slam', 3.98, 0.2, 0.02);
+      tl.to('#miss', { opacity: 0, scale: 0.4, duration: 0.2 }, 4.0);
+
+      // ---------- RECEPTION QUESTIONS ----------
+      K.bubble('#b1', 4.14);
+      K.bubble('#b2', 5.4);
+      K.bubble('#b3', 6.88);
+      K.up('#b1, #b2, #b3', 8.48, 0.22, 0.04);
+
+      // ---------- DOCTOR + TEAM ----------
+      K.word('#s3-a', 8.66);
+      tl.fromTo('#doc', { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'back.out(1.8)' }, 8.8);
+      K.pop('#doc-tag', 9.2);
+      ['#tm1', '#tm2', '#tm3'].forEach((s, i) => tl.fromTo(s, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2.2)' }, 10.2 + i * 0.1));
+      K.pop('#tm-tag', 10.5);
+      K.swap('#s3-a', 10.04);
+      K.word('#s3-b', 10.14);
+      K.pop('#qc1', 10.82);
+      K.pop('#qc2', 11.1);
+      K.pop('#qc3', 11.38);
+      K.up('#s3-b', 12.02, 0.18);
+      K.word('#s3-c', 12.12);
+      K.bigIn('#s3-d', 12.66);
+      K.bar('#s3-dbar', 12.9, 0.3);
+      K.word('#s3-e', 13.0);
+      tl.set('#deps', { opacity: 0 }, 0);
+      tl.set('#deps', { opacity: 1 }, 12.4);
+      K.draw('#deps line', 12.4, 0.5, 400);
+      tl.fromTo('#doc', { rotation: 0 }, { rotation: 5, duration: 0.06, yoyo: true, repeat: 5, ease: 'none', immediateRender: false }, 12.9);
+      K.out('#s3', 13.52, 0.2);
+
+      // ---------- LATE / CONFUSE / FOCUS TOOTA ----------
+      K.word('#s4-a', 13.7);
+      K.slam('#s4-b', 13.95, 1.5);
+      K.up('#s4-a, #s4-b', 15.0, 0.16);
+      K.word('#s4-c', 15.14);
+      K.slam('#s4-d', 15.36, 1.5);
+      K.up('#s4-c, #s4-d', 16.48, 0.16);
+      K.word('#s4-e', 16.6);
+      tl.fromTo('#focus', { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'back.out(1.8)' }, 16.62);
+      tl.set('#crackp', { opacity: 0 }, 0);
+      tl.set('#crackp', { opacity: 1 }, 17.26);
+      K.draw('#crackp', 17.26, 0.18, 560);
+      K.slam('#s4-f', 17.3, 1.5);
+      tl.to('#fh1', { x: -70, y: 30, rotation: -10, duration: 0.35, ease: 'power3.out' }, 17.46);
+      tl.to('#fh2', { x: 70, y: 50, rotation: 12, duration: 0.35, ease: 'power3.out' }, 17.46);
+      tl.to('#crack', { opacity: 0, duration: 0.15 }, 17.46);
+      K.out('#s4', 17.92, 0.18);
+
+      // ---------- AUDIT: enquiry -> confirmed ----------
+      K.bigIn('#s5-a', 18.1);
+      K.bar('#s5-mbar', 18.36, 0.35);
+      K.word('#s5-b', 18.72);
+      K.up('#s5-a, #s5-b', 20.5, 0.18);
+      K.word('#s5-c', 20.62);
+      K.word('#s5-d', 23.56);
+      tl.fromTo('#flowp', { strokeDashoffset: 0, opacity: 0 }, { strokeDashoffset: -120, opacity: 1, duration: 3.4, ease: 'none' }, 20.9);
+      const nodeIn = (s, at) => tl.fromTo(s, { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.42, ease: 'back.out(2)' }, at);
+      nodeIn('#n1', 21.0);
+      nodeIn('#n2', 21.6);
+      nodeIn('#n3', 22.1);
+      nodeIn('#n4', 22.62);
+      tl.fromTo('#n4', { backgroundColor: '#ffffff' }, { backgroundColor: '#fff3b8', duration: 0.3, immediateRender: false }, 23.3);
+      K.out('#s5', 24.3, 0.2);
+
+      // ---------- RULES / AUTOMATE / IDENTIFY ----------
+      K.word('#s6-a', 24.52);
+      K.bigIn('#s6-b', 25.1);
+      K.bar('#s6-rbar', 25.36, 0.3);
+      const cardIn = (id, at) => tl.fromTo(id, { opacity: 0, scale: 0.5, y: 80, rotation: -6 }, { opacity: 1, scale: 1, y: 0, rotation: 0, duration: 0.5, ease: 'back.out(1.7)' }, at);
+      cardIn('#cd1', 25.2);
+      K.up('#s6-a, #s6-b', 26.26, 0.16);
+      K.word('#s6-c', 26.38);
+      K.bigIn('#s6-d', 27.4);
+      K.bar('#s6-abar', 27.66, 0.3);
+      cardIn('#cd2', 27.0);
+      tl.fromTo('#gear', { rotation: 0, transformOrigin: '50% 53%' }, { rotation: 180, duration: 3, ease: 'none' }, 27.0);
+      K.up('#s6-c, #s6-d', 28.5, 0.16);
+      K.word('#s6-e', 28.6);
+      K.bigIn('#s6-f', 29.0);
+      K.bar('#s6-ibar', 29.2, 0.3);
+      K.out('#s6', 29.86, 0.2);
+
+      // ---------- END ----------
+      tl.fromTo('#dim', { opacity: 0 }, { opacity: 1, duration: 0.4 }, 29.86);
+      tl.fromTo('#end-pill', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.8)' }, 29.94);
+      tl.fromTo('#urlbox', { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'back.out(2)' }, 30.0);
+      K.bigIn('#e-a', 30.5);
+      tl.fromTo('#e-btn', { opacity: 0, scale: 0.6, filter: 'blur(10px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.5, ease: 'back.out(1.9)' }, 30.86);
+      K.shine('#e-shine', 31.4, 520);
+      K.word('#e-b', 31.5);
+      K.word('#e-c', 33.06);
+      K.bar('#e-cbar', 33.9, 0.4);
+      K.shine('#e-shine', 35.0, 520);
+
+      // ---------- bees ----------
+      // calling bee rides the enquiry -> confirmed flow
+      bees.add('#bee-c', [[20.7, -260, 700, 1], [21.2, 240, 690, 1], [21.75, 840, 880, 1], [22.25, 240, 1070, 1], [22.8, 840, 1260, 1], [24.2, 860, 1250, 1], [24.5, 1340, 1100, 1]], { size: 200, trail: '#trail', trailDy: 60 });
+      bees.add('#bee-s', [[28.5, 1340, 1700, 1], [29.0, 560, 1560, 1], [29.85, 600, 1580, 1], [30.1, 600, 2200, 1]], { size: 260, trail: '#trail' });
+      bees.add('#bee-end', [[30.0, 540, 1150, 1], [37.5, 540, 1140, 1]], { size: 400, pop: true, bob: 10 });
+      bees.add('#bee-q', [[30.6, 1320, 1000, 1], [31.2, 860, 1080, 1], [37.5, 880, 1100, 1]], { size: 170, trail: '#trail' });
+
+      frame(0);
+      window.__timelines['motion-edit-of-mlabs-9'] = tl;
+      resolveBuild();
+    </script>
+  </body>
+</html>

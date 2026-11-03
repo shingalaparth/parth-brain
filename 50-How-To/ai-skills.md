@@ -1,0 +1,40 @@
+---
+id: 8588283d-9b2b-4f13-a386-05b92ef25817
+title: AI skills — what each one does
+type: index
+summary: Every AI skill Claude and Codex use in this brain — what it does, which business it is for, where it came from, and how to add or update one.
+status: active
+created: 2026-11-03
+updated: 2026-11-03
+visibility: private
+---
+Up: [[50-How-To/index|How-To]]
+
+# AI skills
+
+**This note is rebuilt by the tool; don't edit it by hand.** To change a skill, edit its folder, then run the `record` command below.
+- **Files:** `.claude/skills/<skill>/SKILL.md`, a hidden folder that Obsidian does not show.
+- **Codex:** reads `.agents/skills/`, which is linked to the same folder. One copy, always the same.
+- **Registry:** `90-System/skills-registry.csv`.
+
+| Skill | For | From | State | What it does | Recorded |
+|---|---|---|---|---|---|
+| `creative-lanes-roadmap` | all | Mehul's brain | same as Mehul | Build the creative testing roadmap — define avatars on the six psychographic variables, build the avatar x angle lane matrix, prioritise lanes by market share, audit the account for missing ad formats, and run the bi-weekly retro that decides pivot-or-drop. | 2026-11-03 |
+| `diorin-quality-bar` | diorin | Mehul's brain | same as Mehul | Use before creating or reviewing ANY Diorin-facing output - Reels, ad creative, product photography, website copy, packaging, landing pages, social posts, creative briefs, content review, "is this good enough", brand check. | 2026-11-03 |
+| `diorin-video-editing` | diorin | Mehul's brain | changed by Parth | Edit raw Diorin jewellery footage into premium, scroll-stopping 9:16 Meta/Instagram ads. | 2026-11-03 |
+| `meta-audit` | all | Mehul's brain | same as Mehul | Audit a Meta (Facebook/Instagram) ad account and return scale / hold / stop verdicts per ad, adset and campaign, plus a breakeven ROAS guard, account structure drift and creative fatigue flags. | 2026-11-03 |
+| `meta-research` | all | Mehul's brain | same as Mehul | Research and write Meta (Facebook/Instagram) ad creative briefs for a new campaign or a creative refresh. | 2026-11-03 |
+| `mlabs-motion-edit` | mlabs-growth | Parth (own) | Parth's own | Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and Meta-ad creatives in the approved "yellow 3D" style. | 2026-11-03 |
+| `verification-before-shipping` | all | Mehul's brain | same as Mehul | Use before delivering ANY output containing facts, numbers, claims, or recommendations - final check, verify, fact-check, before sending, before shipping, is this accurate, review my work, QA, sanity check. | 2026-11-03 |
+
+**Mehul's skills not copied on purpose:** `d2c-ads-launch`, `d2c-ads-plan`, `decision-rules`, `ecom-brand-audit`, `ecom-profit-engine`, `failure-archaeology`, `hardest-open-problem`, `mehul-voice-and-style`, `meta-ads-stairway`, `meta-cycle`, `meta-launch`, `meta-scaling-optimizer`, `mlabs-analytics`, `project-orientation`, `running-ai-app-pipeline`, `running-daily-ai-trend-scan`, `running-diorin-weekly-cycle`.
+
+## How to…
+| I want to… | Tell the AI / run |
+|---|---|
+| See what changed (new or updated skills at Mehul, my edits) | `python 90-System/tools/skills.py status` |
+| Copy a skill from Mehul | `python 90-System/tools/skills.py copy <skill>`. It refuses to overwrite a skill you changed unless you add `--force`, and archives the old version first. |
+| Save after I (or the AI) edited a skill | `python 90-System/tools/skills.py record <skill>` (add `--state modified` if it was Mehul's) |
+| Make a brand-new skill of my own | Create `.claude/skills/<business>-<name>/SKILL.md`, then `python 90-System/tools/skills.py record <business>-<name> --state own --business <business>` |
+
+**Name rule for new skills:** start with the business: `diorin-…`, `mlabs-…`, `hive-…`. Skills that work for every business get no prefix.
