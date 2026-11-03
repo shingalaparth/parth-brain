@@ -24,10 +24,12 @@ Up: [[50-How-To/index|How-To]]
 | `diorin-video-editing` | diorin | Mehul's brain | changed by Parth | Edit raw Diorin jewellery footage into premium, scroll-stopping 9:16 Meta/Instagram ads. | 2026-11-03 |
 | `meta-audit` | all | Mehul's brain | same as Mehul | Audit a Meta (Facebook/Instagram) ad account and return scale / hold / stop verdicts per ad, adset and campaign, plus a breakeven ROAS guard, account structure drift and creative fatigue flags. | 2026-11-03 |
 | `meta-research` | all | Mehul's brain | same as Mehul | Research and write Meta (Facebook/Instagram) ad creative briefs for a new campaign or a creative refresh. | 2026-11-03 |
+| `mlabs-analytics` | mlabs-growth | Mehul's brain | same as Mehul | Fetch MLabs performance from Instagram AND YouTube, pair the same video across both platforms, append a dated snapshot, refresh the per-script performance blocks, and rebuild "what is working". | 2026-11-03 |
 | `mlabs-motion-edit` | mlabs-growth | Parth (own) | Parth's own | Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and Meta-ad creatives in the approved "yellow 3D" style. | 2026-11-03 |
+| `mlabs-revenue` | mlabs-growth | Mehul's brain | same as Mehul | Review mlabs leads, product revenue, brand-service pipeline and customer feedback; write a dated weekly decision note. | 2026-11-03 |
 | `verification-before-shipping` | all | Mehul's brain | same as Mehul | Use before delivering ANY output containing facts, numbers, claims, or recommendations - final check, verify, fact-check, before sending, before shipping, is this accurate, review my work, QA, sanity check. | 2026-11-03 |
 
-**Mehul's skills not copied on purpose:** `d2c-ads-launch`, `d2c-ads-plan`, `decision-rules`, `ecom-brand-audit`, `ecom-profit-engine`, `failure-archaeology`, `hardest-open-problem`, `mehul-voice-and-style`, `meta-ads-stairway`, `meta-cycle`, `meta-launch`, `meta-scaling-optimizer`, `mlabs-analytics`, `project-orientation`, `running-ai-app-pipeline`, `running-daily-ai-trend-scan`, `running-diorin-weekly-cycle`.
+**Mehul's skills not copied on purpose:** `d2c-ads-launch`, `d2c-ads-plan`, `decision-rules`, `ecom-brand-audit`, `ecom-profit-engine`, `failure-archaeology`, `hardest-open-problem`, `mehul-voice-and-style`, `meta-ads-stairway`, `meta-cycle`, `meta-launch`, `meta-scaling-optimizer`, `project-orientation`, `running-ai-app-pipeline`, `running-daily-ai-trend-scan`, `running-diorin-weekly-cycle`.
 
 ## How to…
 | I want to… | Tell the AI / run |
