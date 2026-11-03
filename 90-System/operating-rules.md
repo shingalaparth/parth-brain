@@ -52,7 +52,7 @@ owner-confirmed · measured / artifact-verified · reported · interpretation ·
 
 ## Maintenance
 - `python 90-System/tools/brain.py check` must pass after every change (read-only; nonzero exit on errors).
-- **Git: no commits unless Parth asks in that request (Parth 2026-11-03). Never push to GitHub or any remote, never add a remote, never create repos or PRs (Parth 2026-10-13).** Off-device backup is **not configured yet** — local Git is not protection against drive failure.
+- **Git: no commits unless Parth asks in that request (Parth 2026-11-03). Backup: private GitHub repo `shingalaparth/parth-brain` (remote `origin`, branch `master`; published on Parth's request 2026-11-03). Push to it only when Parth asks; never make it public, never add other remotes, never push Mehul's brain.** Off-device backup = that private repo, up to date only as of the last push.
 - Archive superseded notes to `99-Archive/` keeping their `id`.
 - **People data from Mehul's brain:** copy only through `90-System/people-sources.csv` + `python 90-System/tools/people.py refresh`, after each pull. Never copy from Mehul's `04-Me/` (he stopped sharing it on 2026-10-09). `brain.py check` flags blocks that are out of date.
 - **AI skills:** one real copy in `.claude/skills/`; `.agents/skills/` (Codex) is a junction to it, so never make a second copy.

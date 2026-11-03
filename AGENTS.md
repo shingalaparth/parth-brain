@@ -23,7 +23,7 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 - Mentor advice becomes a rule only through a Decision note made by Parth.
 - Imported sources and published work are never edited; corrections get a new note.
 - A task is `done` only with evidence that proves its completion condition (a draft does not prove publication). Mark `verification: reported` vs `verified`.
-- **Git: no commits and never push** unless Parth asks in that request (Parth 2026-11-03). Never write in or push Mehul's brain (it has a GitHub remote).
+- **Git: no commits and no push** unless Parth asks in that request (Parth 2026-11-03). Backup remote: private repo `shingalaparth/parth-brain`; never make it public. Never write in or push Mehul's brain (it has a GitHub remote).
 - Sharing, publishing, messaging, spending, account changes: need Parth's explicit OK for that action.
 - Archive, never delete (`99-Archive/`). Large media stays outside the vault; notes point to it.
 - One task system: `40-Planning/tasks/`. No second editable task list anywhere.
