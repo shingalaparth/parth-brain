@@ -19,7 +19,7 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 
 ## Hard rules
 - **Never write in `E:\Business\Brains\mehul_brain`** — read-only source.
-- Parth Shingala ≠ Parth Patel. Unclear matches go to `90-System/imports/unresolved-identity.md`, never into Parth's facts.
+- Parth Shingala ≠ Parth Patel. "Parth Patel" in Mehul's vault = **Parth Bhanderi**, co-founder (owner-confirmed 2026-11-03). Unclear matches go to `90-System/imports/unresolved-identity.md`, never into Parth's facts.
 - Mentor advice becomes a rule only through a Decision note made by Parth.
 - Imported sources and published work are never edited; corrections get a new note.
 - A task is `done` only with evidence that proves its completion condition (a draft does not prove publication). Mark `verification: reported` vs `verified`.

@@ -29,7 +29,7 @@ Up: [[30-Businesses/index|Businesses]]
 | Mehul Kalathiya | owner-confirmed 2026-11-03 |
 | Parth Bhanderi | owner-confirmed 2026-11-03 |
 
-Mehul's brain (`06-MLabs/`, read 2026-11-03) calls MLabs "Mehul-led", with Mehul as the face of its AI content. Its priorities note (2026-09-11) lists three partners: "Mehul, Parth Patel, Parth Singhada". It says the equity split is **undecided**. Whether "Parth Patel" there means Parth Bhanderi is not confirmed; see [[90-System/imports/unresolved-identity|identity register]].
+Mehul's brain (`06-MLabs/`, read 2026-11-03) calls MLabs "Mehul-led", with Mehul as the face of its AI content. Its priorities note (2026-09-11) lists three partners: "Mehul, Parth Patel, Parth Singhada". It says the equity split is **undecided**. "Parth Patel" in Mehul's vault = Parth Bhanderi (owner-confirmed 2026-11-03; see [[90-System/imports/unresolved-identity|identity register]]).
 
 ## What MLabs is (reported — Mehul's brain, 2026-10-03 to 10-12)
 - **Two money lines:** (1) software and digital products, led by **mlabs Skill Manager** (a local desktop AI-skill scheduler, not released yet); (2) **brand services**: scoped AI and business systems for D2C brands.
