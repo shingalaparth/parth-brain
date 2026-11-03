@@ -16,7 +16,7 @@ evidence: "[[30-Businesses/diorin/evidence/sources/2026-10-12-03-video-count-and
 verification: verified
 due: 2026-10-12
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Count usable Diorin videos and make the relaunch hook plan
 

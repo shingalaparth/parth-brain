@@ -8,7 +8,7 @@ created: 2026-11-03
 updated: 2026-11-03
 visibility: private
 ---
-Up: [[20-Goals/index|Goals]]
+Up: [[20-Goals/Goals|Goals]]
 
 # Money scoreboard
 

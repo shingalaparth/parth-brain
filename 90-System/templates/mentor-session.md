@@ -2,17 +2,19 @@
 id: 
 title: "{{title}}"
 type: mentor-session
+summary: ""
+area: ""
 mentor: Mehul Kalathiya
-date: 
+date: "{{date:YYYY-MM-DD}}"
 status: active
 created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: 
+Up: [[60-Learning/mentors/mehul/Mentor Mehul|Mentor Mehul]]
 
-## Advice (source)
+# {{title}}
 
+## Advice (source, not a rule)
 ## My interpretation
-
-## Decision? (link a Decision note if adopted)
+## Decision? (make a Decision note if I adopt it)

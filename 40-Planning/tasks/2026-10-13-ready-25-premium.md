@@ -16,7 +16,7 @@ evidence: "[[30-Businesses/diorin/execution/2026-10-13-ready-25-premium|READY-25
 verification: verified
 due: 2026-10-13
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Rebuild READY-25 as premium
 

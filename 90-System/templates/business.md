@@ -16,12 +16,12 @@ created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: [[30-Businesses/index|Businesses]]
+Up: [[30-Businesses/Businesses|Businesses]]
 
 # {{title}}
 
 What this business is, who owns it, what Parth does in it, where its files live outside the vault.
-Live state: hot.md · Plans/tasks: 40-Planning (area: same as `area` above)
+Live state: `<Business> hot.md` · Plans/tasks: 40-Planning (area: same as `area` above)
 
 ## Founders / owner
 | Person | Role | Basis |

@@ -15,7 +15,7 @@ completion: New videos rendered, frame-checked, added to the registry
 evidence: ""
 verification: none
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Make next batch from the remaining-footage backlog
 

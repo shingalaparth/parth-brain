@@ -16,7 +16,7 @@ created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: [[30-Businesses/_ideas/index|Ideas]]
+Up: [[30-Businesses/_ideas/Ideas|Ideas]]
 
 # {{title}}
 

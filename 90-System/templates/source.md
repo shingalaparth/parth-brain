@@ -2,8 +2,9 @@
 id: 
 title: "{{title}}"
 type: source
+summary: ""
 origin: ""
-captured: 
+captured: "{{date:YYYY-MM-DD}}"
 classification: ""
 review: 
 status: active
@@ -15,4 +16,4 @@ Up:
 
 # {{title}}
 
-> Source copy — do not edit.
+> Source copy: do not edit. Corrections go in a new note.

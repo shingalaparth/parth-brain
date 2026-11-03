@@ -8,7 +8,7 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[30-Businesses/diorin/execution/index|index]]
+Up: [[30-Businesses/diorin/execution/Diorin execution|Diorin — Execution]]
 
 # READY-25 PREMIUM
 

@@ -36,6 +36,13 @@
       }
     },
     {
+      "query": "path:15-People",
+      "color": {
+        "a": 1,
+        "rgb": 2541274
+      }
+    },
+    {
       "query": "path:10-Me",
       "color": {
         "a": 1,
@@ -95,6 +102,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.3168153765939827,
-  "close": false
+  "scale": 0.5563875726278653,
+  "close": true
 }

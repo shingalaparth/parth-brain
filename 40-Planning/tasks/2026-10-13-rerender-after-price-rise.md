@@ -16,7 +16,7 @@ evidence: ""
 verification: none
 waiting_on: Mehul (price change on site)
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Re-render price cards after Diorin raises sub-₹700 prices
 

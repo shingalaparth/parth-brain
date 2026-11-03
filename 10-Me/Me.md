@@ -1,0 +1,41 @@
+---
+id: 99aecd4f-f7a8-5fe3-a463-f098d7339f7c
+title: Me
+type: index
+summary: Facts about Parth only — profile, working style, work history; life areas get notes when Parth supplies them.
+status: active
+created: 2026-10-13
+updated: 2026-11-03
+visibility: private
+---
+Up: [[MAP|Map]]
+
+# Me
+
+Facts about Parth only. Business facts belong in `30-Businesses/`. Other people's targets, money and schedules (for example Mehul's) never go here.
+
+| Note | What's inside |
+|---|---|
+| [[10-Me/profile\|Profile]] | Who Parth is, his businesses, partners and role (confirmed vs reported) |
+| [[10-Me/working-preferences\|Working preferences]] | How Parth wants AI and work done |
+| [[10-Me/professional-history\|Professional history]] | Dated work record (reported vs verified) |
+
+**Life areas** (health, personal money, relationships, habits, career) get a note each once Parth gives the information. None are set yet.
+
+## Everything in this folder (automatic)
+```base
+filters:
+  and:
+    - file.inFolder("10-Me")
+    - 'type != "index"'
+views:
+  - type: table
+    name: In this folder
+    order:
+      - title
+      - summary
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+```

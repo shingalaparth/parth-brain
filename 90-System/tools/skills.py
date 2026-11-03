@@ -28,10 +28,10 @@ FIELDS = ['skill', 'business', 'origin', 'state', 'recorded', 'mehul_hash', 'loc
 STATES = {'same', 'modified', 'own', 'skipped'}   # same = unchanged copy of Mehul's · modified = Mehul's, changed by Parth · own = Parth's
 TODAY = datetime.date.today().isoformat()
 PATH_NOTE = """> **Copied into Parth Shingala's brain on {date} from Mehul's vault (read-only source). Paths on this Windows PC:**
-> - Mehul's `01-Diorin/...` notes → read-only copies in `30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/` (same sub-path, e.g. `01-Diorin/Diorin/context/audience.md` → `.../Diorin/context/audience.md`; old `01-Diorin/context/X` → `.../Diorin/context/X`). Other Mehul paths (`00-Shared/`, `06-MLabs/`…) are in `E:\\Business\\Brains\\mehul_brain\\` (read-only).
+> - Mehul's notes (`01-Diorin/`, `00-Shared/`, `06-MLabs/`…) → read them in Mehul's live brain `E:\\Business\\Brains\\mehul_brain\\` at the same path (read-only; updated by GitHub pull).
 > - `/Users/mehulkalathiya/Downloads/Diorin Creative/` → `E:\\Z temps\\Diorin Creative\\` · logos `D:\\Editing Project\\Diorin\\Logo\\` · Mac-only paths (CoWork, HyperFrames plugin cache, Mangasutra Edit) are not on this PC.
 > - Write new work into Parth's brain (`30-Businesses/<business>/`), tasks into `40-Planning/tasks/`. **Never write into `E:\\Business\\Brains\\mehul_brain`.** Live ad-account changes need the owner's OK.
-> - **Reading vs writing:** read Mehul's files where they are (read-only). When this skill says to append to or update a file in Mehul's brain, write that row or note into Parth's brain instead, using Parth's folders: `06-MLabs/...` → `30-Businesses/mlabs-growth/` (HiveBundles products → `30-Businesses/hivebundles/`), `01-Diorin/...` → `30-Businesses/diorin/`. Data and scans go in `evidence/`, decisions and reviews in `strategy/`. Create the folder with an `index.md` if it is missing.
+> - **Reading vs writing:** read Mehul's files where they are (read-only). When this skill says to append to or update a file in Mehul's brain, write that row or note into Parth's brain instead, using Parth's folders: `06-MLabs/...` → `30-Businesses/mlabs-growth/` (HiveBundles products → `30-Businesses/hivebundles/`), `01-Diorin/...` → `30-Businesses/diorin/`. Data and scans go in `evidence/`, decisions and reviews in `strategy/`. Create the folder with its folder note (named after the folder) if it is missing.
 """
 
 
@@ -173,7 +173,7 @@ created: 2026-11-03
 updated: {TODAY}
 visibility: private
 ---
-Up: [[50-How-To/index|How-To]]
+Up: [[50-How-To/How-To|How-To]]
 
 # AI skills
 

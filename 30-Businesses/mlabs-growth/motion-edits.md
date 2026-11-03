@@ -8,7 +8,7 @@ created: 2026-11-03
 updated: 2026-11-03
 visibility: private
 ---
-Up: [[30-Businesses/mlabs-growth/index|MLabs Growth]]
+Up: [[30-Businesses/mlabs-growth/MLabs Growth|MLabs Growth]]
 
 # MLabs motion edits — delivered
 

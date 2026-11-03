@@ -4,7 +4,7 @@
 
 Checks: YAML frontmatter parses (safe_load) · required properties per type · unique UUID ids · valid status/state/visibility/stage/relationship · summary present (warn) ·
 done tasks have evidence + verification · every wikilink / markdown link resolves (vault-path, spaces, Unicode, Windows separators,
-ambiguous bare names) · orphans (notes nobody links to) · AI skills status (skills.py status) · no writes outside the vault (this tool never writes).
+ambiguous bare names) · orphans (notes nobody links to) · AI skills + people status (skills.py / people.py status) · no writes outside the vault (this tool never writes).
 Requires: Python 3.12, PyYAML 6.x.
 """
 import os, re, sys, uuid
@@ -14,7 +14,7 @@ import yaml
 VAULT = Path(__file__).resolve().parents[2]
 SKIP_DIRS = {'.git', '.obsidian', '.trash', '99-Archive', '.claude', '.agents'}   # .claude/.agents = AI skill files, not notes
 TEMPLATE_DIR = '90-System/templates'
-ROOT_OK = {'AGENTS.md', 'CLAUDE.md', 'README.md', 'index.md', 'hot.md', 'HOME.md'}
+ROOT_OK = {'AGENTS.md', 'CLAUDE.md', 'README.md', 'MAP.md', 'HOT.md', 'HOME.md', 'HOW TO USE.md'}
 RAW_FILE = VAULT / '90-System' / 'raw-imports.txt'
 RAW = [l.strip().rstrip('/') + '/' for l in (RAW_FILE.read_text(encoding='utf-8').splitlines() if RAW_FILE.exists() else []) if l.strip() and not l.startswith('#')]
 def is_raw(r): return any(r.startswith(x) for x in RAW)
@@ -26,6 +26,11 @@ BY_TYPE = {'task': ['state', 'owner', 'project', 'completion', 'verification'], 
 STATUS = {'active', 'stale', 'archived'}; VIS = {'private', 'shareable'}
 STATES = {'todo', 'doing', 'blocked', 'verify', 'done', 'canceled'}; VERIF = {'reported', 'verified', 'none'}
 STAGES = {'', 'idea', 'testing', 'building', 'scaling', 'paused', 'closed'}; RELS = {'own', 'work-for', 'client'}
+TYPES = {'index', 'hot', 'dashboard', 'business', 'idea', 'person', 'goal', 'scoreboard', 'task', 'project', 'decision', 'review',
+         'daily', 'learning', 'mentor', 'mentor-session', 'method', 'note', 'context', 'evidence', 'strategy', 'execution', 'source',
+         'profile', 'history', 'registry', 'rules', 'schema', 'guide'}   # add a new type here AND in 90-System/schema.md
+def area_values():   # business folder names + me + all
+    return {p.name for p in (VAULT / '30-Businesses').iterdir() if p.is_dir() and not p.name.startswith('_')} | {'me', 'all'}
 WIKI = re.compile(r'(!?)\[\[([^\]|#^]+)(?:[#^][^\]|]*)?(?:\|[^\]]*)?\]\]')
 MDLINK = re.compile(r'\[[^\]]*\]\(([^)\s]+?)\)')
 
@@ -50,6 +55,8 @@ def check():
     for p in all_files:
         by_stem.setdefault(p.stem.lower(), []).append(p); by_stem.setdefault(p.name.lower(), []).append(p)
     ids, inbound = {}, {rel(p): 0 for p in all_files if p.suffix == '.md'}
+    has_up = set()   # a note with a working Up: link is connected; folder notes list their notes automatically
+    AREAS = area_values()
 
     def resolve(target, src):
         t = target.strip().rstrip('\\').replace('\\', '/')   # rstrip: the '\|' escape Obsidian needs inside tables
@@ -74,7 +81,7 @@ def check():
             errs.append(f'{r}: YAML error {e}'); continue
         is_tpl = r.startswith(TEMPLATE_DIR)
         raw_copy = is_raw(r)
-        if not is_tpl and not raw_copy and r not in ROOT_OK - {'index.md', 'hot.md'}:
+        if not is_tpl and not raw_copy and r not in ROOT_OK - {'MAP.md', 'HOT.md', 'HOME.md', 'HOW TO USE.md'}:
             if meta is None: errs.append(f'{r}: no frontmatter'); meta = {}
             else:
                 for k in COMMON:
@@ -97,6 +104,12 @@ def check():
                 if meta.get('type') == 'business' and meta.get('relationship') not in RELS: errs.append(f'{r}: bad relationship')
                 if not meta.get('summary') and meta.get('type') != 'source': warns.append(f'{r}: no summary (one line: what this file holds)')
                 if 'Up:' not in body and r not in ROOT_OK: warns.append(f'{r}: no Up: link')
+                if meta.get('type') not in TYPES: warns.append(f'{r}: unknown type "{meta.get("type")}" (allowed types: 90-System/schema.md)')
+                if meta.get('area') not in (None, '') and meta.get('area') not in AREAS:
+                    errs.append(f'{r}: area "{meta.get("area")}" is not a business folder (use one of: {", ".join(sorted(AREAS))})')
+                if meta.get('type') in ('task', 'project', 'decision') and not meta.get('area'): warns.append(f'{r}: {meta.get("type")} has no area')
+                up = re.search(r'^Up:.*?\[\[([^\]|#]+)', body, re.M)
+                if up and resolve(up.group(1), p) not in (None, 'AMBIGUOUS'): has_up.add(r)
         scan = '' if is_tpl else re.sub(r'`[^`\n]*`', '', text)   # ignore links shown as code
         is_source = (meta or {}).get('type') == 'source'           # source copies stay unchanged: their old links only warn
         report = warns if (is_source or raw_copy) else errs
@@ -117,11 +130,13 @@ def check():
                 k = rel(hit)
                 if k in inbound and k != r: inbound[k] += 1
     for k, n in inbound.items():
-        if n == 0 and k not in ROOT_OK and not is_raw(k) and not k.startswith(TEMPLATE_DIR) and not k.startswith('40-Planning/daily/'):
+        if n == 0 and k not in has_up and k not in ROOT_OK and not is_raw(k) and not k.startswith(TEMPLATE_DIR) and not k.startswith('40-Planning/daily/'):
             warns.append(f'{k}: orphan (no note links to it)')
     try:   # skills: registry, Mehul updates, Codex link (read-only)
         sys.path.insert(0, str(Path(__file__).parent)); import skills
         warns += [f'skills: {m}' for m in skills.status(quiet=True)]
+        import people
+        warns += [f'people: {m}' for m in people.status(quiet=True)]
     except Exception as e: warns.append(f'skills: check failed ({e})')
     for w in warns: print('WARN ', w)
     for e in errs: print('ERROR', e)

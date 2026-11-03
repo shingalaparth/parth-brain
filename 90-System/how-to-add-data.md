@@ -1,0 +1,104 @@
+---
+id: 55621e1d-0578-4169-bfa3-c004adefb7de
+title: How to add data
+type: guide
+summary: The one guide for adding anything to the brain — where it goes, which template, how to name it, which values are allowed. Humans and AIs follow this.
+status: active
+created: 2026-11-03
+updated: 2026-11-03
+visibility: private
+---
+Up: [[90-System/System|System]]
+
+# How to add data
+
+**This is the only guide.** Every other note points here. If something is not covered, see "A new kind of data" at the end.
+
+## The same 4 steps, every time
+1. **Find its place** in the table below. **Search first.** If a note already exists, update it instead of making a second one.
+2. **Create it** with the tool: it picks the folder, file name, id, dates, Up link and business tag for you.
+   `python 90-System/tools/add.py new <kind> "Title" [--area <business>] [--summary "one line"]`
+   Or just tell the AI, for example "add a task for MLabs: …". It uses the same tool.
+3. **Fill it in:**
+   - **Summary:** write a one-line `summary`.
+   - **Claims:** label each claim (see "Allowed values").
+   - **Sources:** link where every number came from.
+4. **Keep the live notes true, then check:**
+   - If what is live changed, update `HOT.md` and the business's `<Business> hot.md`.
+   - Update the business's `stage` and `next_step` too.
+   - Run `python 90-System/tools/brain.py check`. It must say **0 errors**.
+
+## Where everything goes
+| I have… | Kind (`add.py new …`) | Goes to | File name |
+|---|---|---|---|
+| A quick thought, not sure where it goes | `inbox` | `00-Inbox/` | `2026-11-03-short-title.md` |
+| A fact about me (profile, history, how I work) | — edit the existing note | `10-Me/` (`profile`, `professional-history`, `working-preferences`) | — |
+| A life area (health, money habits, family) | — new note in `10-Me/`, copied from a template | `10-Me/` | `short-title.md` |
+| A person (friend, partner, mentor, client contact) | `person` | `15-People/` | `full-name.md` |
+| A goal | `goal` | `20-Goals/` | `short-title.md` |
+| A money number (income, savings, net worth) | — add a row | `20-Goals/money-scoreboard.md` | — |
+| A new business I own, work for, or a client | `business` (`--relationship own/work-for/client --role "…"`) | `30-Businesses/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
+| Facts about a business (brand, offer, customers, team) | `note --business <b> --section context` | `30-Businesses/<b>/context/` | `short-title.md` |
+| Numbers, reports, checks, research about a business | `note --business <b> --section evidence` | `30-Businesses/<b>/evidence/` | `2026-11-03-short-title.md` |
+| A plan, backlog or strategy for a business | `note --business <b> --section strategy` | `30-Businesses/<b>/strategy/` | `short-title.md` |
+| What was made or done (a video batch, a launch) | `note --business <b> --section execution` | `30-Businesses/<b>/execution/` | `2026-11-03-short-title.md` |
+| What is live right now in a business | — edit it | `30-Businesses/<b>/<Name> hot.md` | — |
+| A new business idea | `idea` | `30-Businesses/_ideas/` | `short-title.md` |
+| A bigger outcome made of many tasks | `project --area <b>` | `40-Planning/projects/` | `short-title.md` |
+| One thing to do | `task --area <b> [--due YYYY-MM-DD]` | `40-Planning/tasks/` | `2026-11-03-short-title.md` |
+| A decision I made (and why) | `decision --area <b>` | `40-Planning/decisions/` | `2026-11-03-short-title.md` |
+| My weekly / monthly review | `weekly-review` / `monthly-review` | `40-Planning/reviews/` | `2026-W45-weekly-review.md` / `2026-11-monthly-review.md` |
+| Today's notes | Obsidian **Daily notes** button | `40-Planning/daily/` | `2026-11-03.md` |
+| A lesson (from a mistake, book, course, video) | `lesson --area <b or me>` | `60-Learning/lessons/` | `2026-11-03-short-title.md` |
+| What my mentor told me | `mentor-session --area <b> [--mentor mehul]` | `60-Learning/mentors/<mentor>/` | `2026-11-03-short-title.md` |
+| A method I will reuse in many businesses | `method` | `50-How-To/` | `short-title.md` |
+| A new AI skill | see [[50-How-To/ai-skills\|AI skills]] | `.claude/skills/<business>-<name>/` | — |
+| Big files (videos, images, PSDs) | — never inside the brain | outside (D:, E:); the note holds the path | — |
+| Something finished or replaced | — move it, keep its `id` | `99-Archive/` | same name |
+
+**Once a year (January):** move `done` and `canceled` tasks older than a year to `99-Archive/tasks-<year>/`, keeping their ids, so the task list stays fast to read.
+
+**Folders are created on first use.** For example, the first decision creates `40-Planning/decisions/` with its folder note. Every folder note lists its notes automatically, so you never have to maintain a list by hand.
+
+## Data from Mehul's brain (after each GitHub pull)
+| What | How |
+|---|---|
+| People data (Parth Bhanderi, Mehul) | "refresh people" → `python 90-System/tools/people.py refresh` |
+| New or updated skills | "check skills" → `python 90-System/tools/skills.py status`, then `copy` the ones you want |
+| Business facts (ads, clients, results) | A short `note --section evidence` (or the business's hot note), labelled **reported** and naming the source file |
+| A full unchanged copy (rare) | A dated folder `30-Businesses/<b>/evidence/sources/<name>-YYYY-MM-DD/`, listed in `90-System/raw-imports.txt` and [[90-System/imports/import-manifest\|the import manifest]] |
+
+**Never:**
+- write in Mehul's brain
+- copy his `04-Me/` folder
+- commit or push anything to git or GitHub (unless Parth asks)
+
+## Allowed values (the checker enforces these)
+| Field | Values |
+|---|---|
+| `area` (tasks, projects, decisions, lessons, notes) | a business folder name (`mlabs-growth`, `hivebundles`, `diorin`, …) · `me` · `all` |
+| `state` (tasks, projects) | `todo` · `doing` · `blocked` (fill `waiting_on`) · `verify` · `done` (needs `evidence`) · `canceled` |
+| `verification` | `none` · `reported` (someone said so) · `verified` (checked the file or data) |
+| `stage` (businesses, ideas) | `idea` · `testing` · `building` · `scaling` · `paused` · `closed` |
+| `relationship` (businesses) | `own` · `work-for` · `client` |
+| Claim labels (in the text) | owner-confirmed · measured / artifact-verified · reported · interpretation · hypothesis |
+| `status` / `visibility` | `active` · `stale` · `archived` / `private` · `shareable` |
+
+## Names
+- **Folder notes** are named after their folder, so the graph shows real names: `MLabs Growth.md`, `Diorin evidence.md`, `Tasks.md`.
+- **Business folder:** `lowercase-dashes`. This name is also its `area` tag.
+- **Dated things** (tasks, decisions, lessons, evidence, execution, inbox) start with the date: `2026-11-03-…`.
+- **Everything else:** a short title in `lowercase-dashes`.
+
+## Adding by hand in Obsidian
+1. Make the note in the right folder (table above). Press `Ctrl+P` → "Insert template", then pick the template.
+2. Run `python 90-System/tools/add.py fill`. It gives the note its id.
+3. Run `brain.py check`.
+
+## A new kind of data
+If nothing in the table fits:
+1. Put it in `00-Inbox` for now.
+2. Decide its home, then add a row to this table.
+3. Add the type to [[90-System/schema\|Schema]] and to `TYPES` in `brain.py`, add a template, and add the kind to `add.py`.
+
+That is how the brain grows without confusion: **one place for each kind of data, written down here.**

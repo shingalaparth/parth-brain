@@ -1,8 +1,8 @@
 filters:
   and:
     - file.inFolder("40-Planning/projects")
-    - 'type == "project"'
-    - 'state == "doing"'
+    - type == "project"
+    - state == "doing"
 views:
   - type: table
     name: Active Projects

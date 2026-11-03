@@ -8,7 +8,7 @@ created: 2026-11-03
 updated: 2026-11-03
 visibility: private
 ---
-Up: [[50-How-To/index|How-To]]
+Up: [[50-How-To/How-To|How-To]]
 
 # AI skills
 
@@ -29,7 +29,7 @@ Up: [[50-How-To/index|How-To]]
 | `mlabs-revenue` | mlabs-growth | Mehul's brain | same as Mehul | Review mlabs leads, product revenue, brand-service pipeline and customer feedback; write a dated weekly decision note. | 2026-11-03 |
 | `verification-before-shipping` | all | Mehul's brain | same as Mehul | Use before delivering ANY output containing facts, numbers, claims, or recommendations - final check, verify, fact-check, before sending, before shipping, is this accurate, review my work, QA, sanity check. | 2026-11-03 |
 
-**Mehul's skills not copied on purpose:** `d2c-ads-launch`, `d2c-ads-plan`, `decision-rules`, `ecom-brand-audit`, `ecom-profit-engine`, `failure-archaeology`, `hardest-open-problem`, `mehul-voice-and-style`, `meta-ads-stairway`, `meta-cycle`, `meta-launch`, `meta-scaling-optimizer`, `project-orientation`, `running-ai-app-pipeline`, `running-daily-ai-trend-scan`, `running-diorin-weekly-cycle`.
+**Mehul's skills not copied on purpose:** `d2c-ads-launch`, `d2c-ads-plan`, `daily-ads-check`, `decision-rules`, `ecom-brand-audit`, `ecom-profit-engine`, `failure-archaeology`, `hardest-open-problem`, `mehul-voice-and-style`, `meta-ads-stairway`, `meta-cycle`, `meta-launch`, `meta-scaling-optimizer`, `project-orientation`, `running-ai-app-pipeline`, `running-daily-ai-trend-scan`, `running-diorin-weekly-cycle`.
 
 ## How to…
 | I want to… | Tell the AI / run |

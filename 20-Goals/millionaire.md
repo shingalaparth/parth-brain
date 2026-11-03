@@ -11,7 +11,7 @@ created: 2026-11-03
 updated: 2026-11-03
 visibility: private
 ---
-Up: [[20-Goals/index|Goals]]
+Up: [[20-Goals/Goals|Goals]]
 
 # Become a millionaire
 
@@ -32,9 +32,9 @@ Parth chooses these:
 | This quarter | — | not set |
 
 ## Ventures that feed this goal
-- [[30-Businesses/mlabs-growth/index|MLabs Growth]] (co-founder)
-- [[30-Businesses/hivebundles/index|HiveBundles]] (co-founder)
-- [[30-Businesses/diorin/index|Diorin]] (salary / part-time income)
-- New ideas: [[30-Businesses/_ideas/index|ideas pipeline]]
+- [[30-Businesses/mlabs-growth/MLabs Growth|MLabs Growth]] (co-founder)
+- [[30-Businesses/hivebundles/HiveBundles|HiveBundles]] (co-founder)
+- [[30-Businesses/diorin/Diorin|Diorin]] (salary / part-time income)
+- New ideas: [[30-Businesses/_ideas/Ideas|ideas pipeline]]
 
 Progress is tracked in [[20-Goals/money-scoreboard|the money scoreboard]].

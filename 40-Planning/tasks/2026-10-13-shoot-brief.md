@@ -15,7 +15,7 @@ completion: Brief covering mangalsutra, H Charm, Elegant Crystal Drop on-body, n
 evidence: ""
 verification: none
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Write a shoot brief for products with no footage
 

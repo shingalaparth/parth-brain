@@ -8,7 +8,7 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[30-Businesses/diorin/evidence/index|index]]
+Up: [[30-Businesses/diorin/evidence/Diorin evidence|Diorin — Evidence]]
 
 Which source clip shows which diorin.com product. Every row was matched by comparing video frames with the website photo (Oct 2026), except where marked "collection".
 

@@ -8,7 +8,7 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[30-Businesses/diorin/context/index|index]]
+Up: [[30-Businesses/diorin/context/Diorin context|Diorin — Context]]
 
 # Diorin brand identity for ads
 

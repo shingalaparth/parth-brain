@@ -8,7 +8,7 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[30-Businesses/diorin/strategy/index|index]]
+Up: [[30-Businesses/diorin/strategy/Diorin strategy|Diorin — Strategy]]
 
 # What can still be made
 

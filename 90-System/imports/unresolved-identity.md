@@ -8,7 +8,7 @@ created: 2026-10-13
 updated: 2026-11-03
 visibility: private
 ---
-Up: [[90-System/index|index]]
+Up: [[90-System/System|System]]
 
 # Unresolved identity register
 
@@ -16,7 +16,7 @@ Matches that must **not** become Parth Shingala's confirmed facts until Parth co
 
 | Found | Where | Why unresolved |
 |---|---|---|
-| "Parth Singhada" — partner, equity undecided | mehul_brain `01-Diorin/Diorin/context/priorities.md` | **Partly resolved 2026-11-03:** Parth confirmed he is a co-founder of MLabs Growth + HiveBundles with Mehul and Parth Bhanderi, so this row very likely means Parth Shingala (spelling differs). Equity is still undecided. |
+| "Parth Singhada" — partner, equity undecided | mehul_brain `01-Diorin/Diorin/context/priorities.md` | **Resolved 2026-11-03:** Parth confirmed he is a co-founder of MLabs Growth + HiveBundles with Mehul and Parth Bhanderi, and Mehul's own team note `00-Home/team/parth-shingala.md` (2026-10-22) says this "Parth Singhada" is Parth Shingala. **Resolved.** Equity is still undecided. |
 | "Parth Patel" listed as the third partner (same note: "Mehul, Parth Patel, Parth Singhada") | mehul_brain `01-Diorin/Diorin/context/priorities.md` | **Resolved 2026-11-03 (owner-confirmed):** "Parth Patel" in Mehul's vault is **Parth Bhanderi**, the third co-founder. |
 | "Product images" task, Notion owner Parth Patel, Slack assigned to Shingala | mehul_brain `00-Home/task-log.md` 2026-10-07 | Ownership disputed in the source |
 | "Parth x2" task rows | mehul_brain task-log 2026-10-10 | Unclear which Parth |

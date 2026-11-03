@@ -8,7 +8,7 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[30-Businesses/diorin/evidence/index|index]]
+Up: [[30-Businesses/diorin/evidence/Diorin evidence|Diorin — Evidence]]
 
 # Video inventory & count
 

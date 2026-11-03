@@ -12,10 +12,10 @@ owner: Mehul (Diorin owner)
 project: "[[40-Planning/projects/diorin-meta-ads-creative|Diorin creative]]"
 area: diorin
 completion: "Owner decision recorded"
-evidence: "[[30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/Diorin/ads-research/Relaunch Plan/02-campaigns-adsets-ads|02 latest]]: budget ₹6,000/day; 6d Cold · Gift all genders 25–45 to 10 Nov"
+evidence: "02 latest (Mehul's brain `mehul_brain/01-Diorin/Diorin/ads-research/Relaunch Plan/02-campaigns-adsets-ads.md`): budget ₹6,000/day; 6d Cold · Gift all genders 25–45 to 10 Nov"
 verification: reported
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Diorin owner: festive/gift ad set + budget
 

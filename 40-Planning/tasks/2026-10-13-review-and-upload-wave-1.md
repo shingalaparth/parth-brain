@@ -15,7 +15,7 @@ completion: Wave 1 ads live in Meta (ad IDs recorded)
 evidence: ""
 verification: none
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Review the 54 videos and upload Wave 1 ads
 

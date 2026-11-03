@@ -2,6 +2,7 @@
 id: 
 title: "{{title}}"
 type: goal
+summary: ""
 outcome: ""
 measure: ""
 projects: []
@@ -10,6 +11,10 @@ created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: 
+Up: [[20-Goals/Goals|Goals]]
 
 # {{title}}
+
+**Outcome:** 
+**Measured by:** 
+**By when:** 

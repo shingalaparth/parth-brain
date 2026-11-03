@@ -8,26 +8,30 @@ created: 2026-10-13
 updated: 2026-11-03
 visibility: private
 ---
-Up: [[90-System/index|index]]
+Up: [[90-System/System|System]]
 
 # Operating rules
 
 Chain for every topic: **context → evidence → interpretation → decision → execution → learning.**
 
+**Where each kind of data goes, how to name it, allowed values:** [[90-System/how-to-add-data|How to add data]] (the one guide). This note holds the rules behind it.
+
 ## Ownership
 - **Top folders** (numbered in tens so new ones fit in between):
   - `00-Inbox`: captures
   - `10-Me`: facts about Parth only
+  - `15-People`: one note per person; Parth's own part on top, and blocks copied from Mehul's brain below, refreshed by `people.py refresh` and never hand-edited
   - `20-Goals`: goals + money scoreboard
   - `30-Businesses`: one folder per business, plus `_ideas/`
-  - `40-Planning`: owns all task/project status, for every business
+  - `40-Planning`: owns all task, project and decision status, for every business (`tasks/`, `projects/`, `decisions/`, `reviews/`, `daily/`)
   - `50-How-To`: methods reused across businesses
-  - `60-Learning`: mentors, courses, lessons
+  - `60-Learning`: `lessons/` (one note per lesson) and `mentors/<name>/` (sessions)
   - `90-System`, `99-Archive`
-- **Business folders:** `30-Businesses/<business>/index.md` has `type: business` and says `relationship` (own | work-for | client), `business_owner`, `my_role`, `stage` (idea | testing | building | scaling | paused | closed), `area`, `summary`. Own businesses (MLabs Growth, HiveBundles) hold Parth's data. Work-for businesses (Diorin) hold that company's data. Mentor input = `60-Learning/mentors/`.
+- **Folder notes:** each folder's main note is named after it, so the graph and search show real names (`MLabs Growth.md`, `Diorin context.md`, `Tasks.md`). Root: `HOME.md` (dashboard), `MAP.md` (folder map), `HOT.md` (what is live). A business's live note is `<Business> hot.md`.
+- **Business folders:** the folder note `30-Businesses/<business>/<Business>.md` has `type: business` and says `relationship` (own | work-for | client), `business_owner`, `my_role`, `stage` (idea | testing | building | scaling | paused | closed), `area`, `summary`. Own businesses (MLabs Growth, HiveBundles) hold Parth's data. Work-for businesses (Diorin) hold that company's data. Mentor input = `60-Learning/mentors/`.
 - **Tasks and projects** carry `area: <business folder name>` (or `me`). Each business page embeds its own open tasks, so there is no second task list.
 - **Ideas:** a new business idea = one note in `30-Businesses/_ideas/` (`type: idea`, `stage`, scores). At `building` it gets its own business folder. An idea for an existing business goes in that business's folder.
-- **Folders:** every active folder has an `index.md` with a "what's inside" table. Large business modules also get `hot.md` + context/evidence/strategy/execution.
+- **Folders:** every active folder has a folder note whose table lists its notes automatically (no hand-kept lists). Every note has an `Up:` link to its folder note; that is what connects it. Large business modules also get `<Business> hot.md` + context/evidence/strategy/execution (folder notes `<Business> context.md` etc.).
 - No empty placeholder folders; create a module when it has content and register it in the module registry.
 
 ## Records
@@ -48,8 +52,9 @@ owner-confirmed · measured / artifact-verified · reported · interpretation ·
 
 ## Maintenance
 - `python 90-System/tools/brain.py check` must pass after every change (read-only; nonzero exit on errors).
-- Git commits after meaningful changes — **local only. Never push to GitHub or any remote, never add a remote, never create repos or PRs (Parth 2026-10-13).** Off-device backup is **not configured yet** — local Git is not protection against drive failure.
+- **Git: no commits unless Parth asks in that request (Parth 2026-11-03). Never push to GitHub or any remote, never add a remote, never create repos or PRs (Parth 2026-10-13).** Off-device backup is **not configured yet** — local Git is not protection against drive failure.
 - Archive superseded notes to `99-Archive/` keeping their `id`.
+- **People data from Mehul's brain:** copy only through `90-System/people-sources.csv` + `python 90-System/tools/people.py refresh`, after each pull. Never copy from Mehul's `04-Me/` (he stopped sharing it on 2026-10-09). `brain.py check` flags blocks that are out of date.
 - **AI skills:** one real copy in `.claude/skills/`; `.agents/skills/` (Codex) is a junction to it, so never make a second copy.
   - **Copy from Mehul** only with `python 90-System/tools/skills.py copy <skill>` (it adds the "Paths on this PC" note, archives any old version, and records Mehul's fingerprint).
   - **After editing or creating a skill,** run `skills.py record <skill>` (`--state modified` for a changed Mehul skill, `--state own --business <b>` for a new own skill).

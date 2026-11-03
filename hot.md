@@ -10,14 +10,17 @@ visibility: private
 ---
 # Hot — what is live now
 
-**Owner:** Parth Shingala · **Partners:** Mehul Kalathiya, Parth Bhanderi · **Mentor:** [[60-Learning/mentors/mehul/index|Mehul]] · Dashboard: [[HOME|Home]]
+**Owner:** Parth Shingala · **Partners:** Mehul Kalathiya, Parth Bhanderi · **Mentor:** [[60-Learning/mentors/mehul/Mentor Mehul|Mehul]] · Dashboard: [[HOME|Home]]
 
 ## My businesses
-- **[[30-Businesses/mlabs-growth/index|MLabs Growth]]** (co-founder): 25 motion-graphics videos delivered (Hindi + English Meta ads V09–V15, older edits 1–11). Live: [[30-Businesses/mlabs-growth/hot|MLabs hot]].
-- **[[30-Businesses/hivebundles/index|HiveBundles]]** (co-founder): digital-products store. Launch status since Oct 12 is unknown.
+- **[[30-Businesses/mlabs-growth/MLabs Growth|MLabs Growth]]** (co-founder): 25 motion-graphics videos delivered (Hindi + English Meta ads V09–V15, older edits 1–11).
+  - **Ads (reported, as of Oct 23):** the National campaign was paused on Oct 22 (₹2,767 for 25 WhatsApp chats).
+  - **Your open work:** V3 alternate videos, the content demand map, 2 videos a week.
+  - Live: [[30-Businesses/mlabs-growth/MLabs Growth hot|MLabs hot]].
+- **[[30-Businesses/hivebundles/HiveBundles|HiveBundles]]** (co-founder): digital-products store. The ad account is **CLOSED** (reported Oct 23); a new account is needed before any paid ads.
 
 ## Work for others
-- **[[30-Businesses/diorin/index|Diorin]]** (part-time): Meta-ads creative production. 54 ad videos plus 45 premium remakes, last recorded 2026-10-14 ([[40-Planning/projects/diorin-meta-ads-creative|project]]). Live: [[30-Businesses/diorin/hot|Diorin hot]]. Nothing has been recorded here since Oct 14.
+- **[[30-Businesses/diorin/Diorin|Diorin]]** (part-time): Meta-ads creative production. 54 ad videos plus 45 premium remakes, last recorded 2026-10-14 ([[40-Planning/projects/diorin-meta-ads-creative|project]]). Live: [[30-Businesses/diorin/Diorin hot|Diorin hot]]. Nothing has been recorded here since Oct 14.
 
 ## Overdue / due soon (as of 2026-11-03)
 - [[40-Planning/tasks/2026-10-25-karwa-chauth-copy-stop|Pause Karwa Chauth ads]]: was due **Oct 25**, still `todo`.

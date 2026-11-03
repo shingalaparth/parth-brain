@@ -5,15 +5,15 @@
 This vault holds Parth's personal life, goals (millionaire goal), learning, businesses (own: MLabs Growth, HiveBundles; work-for: Diorin), projects and future ventures. Plain Markdown + YAML properties, viewed in Obsidian.
 
 ## Read before any task
-1. This file → `90-System/operating-rules.md` (full rules) → root `hot.md` (what is live) → the relevant `index.md`. Humans start at `HOME.md`.
-2. Work on Diorin videos? Also read `30-Businesses/diorin/hot.md` and the live registry `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv`. MLabs videos? Read `30-Businesses/mlabs-growth/hot.md`.
+1. This file → `90-System/how-to-add-data.md` (where every kind of data goes) → `90-System/operating-rules.md` (full rules) → root `HOT.md` (what is live) → the folder note of the area you work in (named after the folder, e.g. `30-Businesses/mlabs-growth/MLabs Growth.md`). Humans start at `HOME.md`; folder map: `MAP.md`; Parth's routine (daily → yearly) and the phrases he uses: `HOW TO USE.md`.
+2. Work on Diorin videos? Also read `30-Businesses/diorin/Diorin hot.md` and the live registry `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv`. MLabs videos? Read `30-Businesses/mlabs-growth/MLabs Growth hot.md`.
 
 ## The save transaction (every AI, every time)
 1. Resolve whose information and authority this is (Parth? which company in `30-Businesses/<company>/`? whose business is it — see its `relationship`?).
-2. Search existing notes before creating anything; update instead of duplicating.
+2. Find its place in `90-System/how-to-add-data.md`. Search existing notes first; update instead of duplicating.
 3. Label claims: owner-confirmed · measured/artifact-verified · reported · interpretation · hypothesis.
-4. New notes: copy a template from `90-System/templates/`, give a new UUID `id`, write a one-line `summary`, link from the folder `index.md` (no orphans). Tasks/projects get `area: <business>`.
-5. Update `updated:`, navigation and the relevant `hot.md` if what is live changed.
+4. New notes: create them with `python 90-System/tools/add.py new <kind> "Title" [--area <business>] [--summary "…"]`. It sets folder, name, id, dates, Up link and area. Then write the one-line `summary` and the content. Never invent a new folder or kind; if nothing fits, use `00-Inbox` and follow "A new kind of data" in the guide.
+5. Update `updated:`, navigation and the relevant hot note (`HOT.md`, `<Business> hot.md`) if what is live changed.
 6. Run `python 90-System/tools/brain.py check` — must exit 0.
 7. Report what was saved, what was verified, what is unknown. Chat-only AI: say "prepared", not "saved", until Parth saves it.
 
@@ -23,7 +23,9 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 - Mentor advice becomes a rule only through a Decision note made by Parth.
 - Imported sources and published work are never edited; corrections get a new note.
 - A task is `done` only with evidence that proves its completion condition (a draft does not prove publication). Mark `verification: reported` vs `verified`.
+- **Git: no commits and never push** unless Parth asks in that request (Parth 2026-11-03). Never write in or push Mehul's brain (it has a GitHub remote).
 - Sharing, publishing, messaging, spending, account changes: need Parth's explicit OK for that action.
 - Archive, never delete (`99-Archive/`). Large media stays outside the vault; notes point to it.
 - One task system: `40-Planning/tasks/`. No second editable task list anywhere.
+- People: `15-People/<name>.md`. Never edit inside `<!-- from-mehul:... -->` blocks; after a pull of Mehul's brain run `python 90-System/tools/people.py refresh`. Never copy Mehul's `04-Me/`.
 - One skill folder: `.claude/skills/` (Codex's `.agents/skills/` is a junction to it). Copy skills from Mehul with `python 90-System/tools/skills.py copy <skill>`; after creating or editing a skill run `skills.py record <skill>`. List: `50-How-To/ai-skills.md`.

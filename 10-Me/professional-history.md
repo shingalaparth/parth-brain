@@ -5,10 +5,10 @@ type: history
 summary: "Dated record of Parth's work (Diorin, MLabs, HiveBundles), marked reported or verified."
 status: active
 created: 2026-10-13
-updated: 2026-10-13
+updated: 2026-11-03
 visibility: private
 ---
-Up: [[10-Me/index|index]]
+Up: [[10-Me/Me|Me]]
 
 # Professional history (dated, imported 2026-10-13)
 
@@ -28,5 +28,11 @@ Work record. "reported" = Parth said it in a check-in (from Mehul's vault `00-Ho
 | 2026-10-13 | READY-25: 25 Diorin ad videos (music + no-music) | artifact-verified | E:\Z temps\Diorin Creative\_edits\READY-25 (50 files) |
 | 2026-10-13 | BATCH-2: 28 category + hook videos incl. vox pop | artifact-verified | E:\Z temps\Diorin Creative\_edits\BATCH-2 (28 files) |
 | 2026-10-13 | MOTION-01 motion promo | artifact-verified | E:\Z temps\Diorin Creative\_edits\MOTION |
+
+| Jan–Jul 2026 | Full-stack developer: MenuMeets (182 + 78 + 21 + 15 commits), Trivera (139 + 92 + 44), TheHookLab (37 + 31 + 4), small Diorin tools | reported | Mehul's brain `00-Home/team/parth-shingala.md` (git stats to 2026-10-22) |
+| 2026-08-31 → 10-03 | Built mlabsgrowth.com (20 commits: Astro conversion, orbit-bees animation, theme, navbar) | reported | same team note |
+| 2026-10-04 → 10-22 | Notion: 28 tasks (23 done, 5 open), 20 MLabs + 7 Diorin; mostly video, images, posts | reported | same team note |
+| 2026-10-21 | English MLabs creatives on hold: ElevenLabs token expired (Mehul to renew) | reported | Mehul's brain `00-Home/next-steps.md` |
+| 2026-10-26 | 7 Hindi + 7 English MLabs Meta-ad videos (V09–V15) exported | artifact-verified | `FINAL - MLabs Videos` (files dated 2026-10-26) |
 
 Mehul's task log also lists daily "Edit daily video (mlabs)" assignments 2026-10-05 → 2026-10-13; several left open for missing links. Rows about Parth Patel were not imported.

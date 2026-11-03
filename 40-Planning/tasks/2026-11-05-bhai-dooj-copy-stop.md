@@ -16,7 +16,7 @@ evidence: ""
 verification: none
 due: 2026-11-05
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Pause Bhai Dooj ads (BATCH-2 HOOK-08)
 

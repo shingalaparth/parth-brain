@@ -1,3 +1,4 @@
 # Folders holding unchanged copies of outside sources (one per line).
 # brain.py check: no property rules, links only warn, no orphan warnings inside these.
-30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/
+# The 2026-10-13 copy of Mehul's 01-Diorin was archived on 2026-11-03 (99-Archive/imports/).
+30-Businesses/diorin/evidence/sources/

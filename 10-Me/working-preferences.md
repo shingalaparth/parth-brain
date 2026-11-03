@@ -5,10 +5,10 @@ type: profile
 summary: "How Parth likes AI and work done: simple English, ask questions up front, one output folder, report at the end."
 status: active
 created: 2026-10-13
-updated: 2026-10-13
+updated: 2026-11-03
 visibility: private
 ---
-Up: [[10-Me/index|index]]
+Up: [[10-Me/Me|Me]]
 
 # How Parth works
 
@@ -21,5 +21,5 @@ Learned from the Diorin creative sessions (Oct 2026). Up: [[HOME|Home]]
 - Wants a **CSV/registry** of everything made so future work never repeats.
 - Creative bar: hook in the first 3–4 s, brand colours, creative/varied text styles, never hide the product, different music per video, funny/engaging where it fits (vox pop).
 - "Don't add your own way": offers/prices must come from the website, not invented.
-- Prefers music-only exports now (no no-music copies).
+- Exports differ per business: **Diorin** videos with music; **MLabs** videos one no-music file only (Parth adds music in CapCut). The skill for each business holds the exact rule.
 - Uses Claude desktop (Code tab) on a Windows PC; owner of the Diorin brand context is Mehul (`E:\Business\Brains\mehul_brain`).

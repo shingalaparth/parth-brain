@@ -8,11 +8,11 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[30-Businesses/diorin/strategy/index|index]]
+Up: [[30-Businesses/diorin/strategy/Diorin strategy|Diorin — Strategy]]
 
 # Meta relaunch — current plan
 
-Summary of Mehul's newest relaunch files (read-only copies): [[30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/Diorin/ads-research/Relaunch Plan/00-README|00-README]] · [[30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/Diorin/ads-research/Relaunch Plan/02-campaigns-adsets-ads|02 build sheet (latest)]] · [[30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/Diorin/ads-research/Relaunch Plan/01-campaign-plan-full-funnel-inr-account|01 campaign plan]] · [[30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/Diorin/ads-research/Relaunch Plan/06-mangalsutra-25-video-test|06 mangalsutra test]] · launch log [[30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/Diorin/Ads-Log/2026-10-13-ms-creative-test-collection-motion-launch|13 Oct launch]]. Older working copy (11 Oct): [[30-Businesses/diorin/evidence/sources/2026-10-11-02-campaigns-adsets-ads|02 v1]].
+Summary of Mehul's newest relaunch files (read-only copies): 00-README (Mehul's brain `mehul_brain/01-Diorin/Diorin/ads-research/Relaunch Plan/00-README.md`) · 02 build sheet (latest) (Mehul's brain `mehul_brain/01-Diorin/Diorin/ads-research/Relaunch Plan/02-campaigns-adsets-ads.md`) · 01 campaign plan (Mehul's brain `mehul_brain/01-Diorin/Diorin/ads-research/Relaunch Plan/01-campaign-plan-full-funnel-inr-account.md`) · 06 mangalsutra test (Mehul's brain `mehul_brain/01-Diorin/Diorin/ads-research/Relaunch Plan/06-mangalsutra-25-video-test.md`) · launch log 13 Oct launch (Mehul's brain `mehul_brain/01-Diorin/Diorin/Ads-Log/2026-10-13-ms-creative-test-collection-motion-launch.md`). Older working copy (11 Oct): [[30-Businesses/diorin/evidence/sources/2026-10-11-02-campaigns-adsets-ads|02 v1]].
 
 ## Account
 - **INR account `25809647898640333`** · **pixel 2.0 `1470380767995225`** (owner 2026-10-11) · catalog `999720785713906` (never `969310078786742`) · Page `877808652087680`.

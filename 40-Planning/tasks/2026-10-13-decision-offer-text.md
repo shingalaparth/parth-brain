@@ -16,7 +16,7 @@ evidence: ""
 verification: none
 waiting_on: Mehul
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Diorin owner: approve "% OFF" ad text + genuine compare-at prices
 

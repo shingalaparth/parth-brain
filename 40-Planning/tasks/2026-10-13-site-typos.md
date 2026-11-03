@@ -15,7 +15,7 @@ completion: Message sent / titles fixed on site
 evidence: ""
 verification: none
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Report diorin.com title typos ("Snack" → "Snake") to the site owner
 

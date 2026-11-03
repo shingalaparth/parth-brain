@@ -12,13 +12,13 @@ owner: Parth Shingala
 area: diorin
 completion: All relaunch waves have approved creatives; footage backlog used or retired
 ---
-Up: [[40-Planning/projects/index|index]]
+Up: [[40-Planning/projects/Projects|Projects]]
 
 # Diorin Meta-ads creative production
 
-Make video/motion ads for the Diorin Meta relaunch from the footage library, using live diorin.com offers. Engagement record: [[30-Businesses/diorin/index|Diorin]].
+Make video/motion ads for the Diorin Meta relaunch from the footage library, using live diorin.com offers. Engagement record: [[30-Businesses/diorin/Diorin|Diorin]].
 
 **Completion condition:** the relaunch ad plan has enough distinct, approved creatives for all waves, and the remaining footage is used or retired.
 
 ## Tasks
-See the task notes linked to this project in [[40-Planning/tasks/index|Tasks]].
+See the task notes linked to this project in [[40-Planning/tasks/Tasks|Tasks]].

@@ -2,6 +2,7 @@
 id: 
 title: "{{title}}"
 type: task
+summary: ""
 state: todo
 owner: Parth Shingala
 project: ""
@@ -16,8 +17,10 @@ created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: 
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # {{title}}
 
-Part of: 
+**Done when:** (same as `completion` above)
+
+## Notes

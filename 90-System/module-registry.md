@@ -8,13 +8,14 @@ created: 2026-10-13
 updated: 2026-11-03
 visibility: private
 ---
-Up: [[90-System/index|index]]
+Up: [[90-System/System|System]]
 
 # Module registry
 
 | Module | Path | State | Since |
 |---|---|---|---|
 | Me (identity) | `10-Me/` | active | 2026-10-13 |
+| People | `15-People/` | active | 2026-11-03 |
 | Goals + money scoreboard | `20-Goals/` | active | 2026-11-03 |
 | MLabs Growth (own, co-founder) | `30-Businesses/mlabs-growth/` | active | 2026-11-03 |
 | HiveBundles (own, co-founder) | `30-Businesses/hivebundles/` | active | 2026-11-03 |
@@ -24,5 +25,6 @@ Up: [[90-System/index|index]]
 | How-To methods | `50-How-To/` | active | 2026-10-13 |
 | Mentor Mehul | `60-Learning/mentors/mehul/` | active | 2026-10-13 |
 | Automation | `70-Automation/` | not created (no jobs yet) | — |
+<!-- add.py: new modules go above this line -->
 
 A paused module contributes no active tasks or jobs.

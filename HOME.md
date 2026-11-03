@@ -10,13 +10,20 @@ visibility: private
 ---
 # Home
 
-What is live: [[hot]] · Folder map: [[index]] · Every note with a one-line summary: [[90-System/views/All Notes.base|All notes]]
+**New here or unsure what to do?** Read [[HOW TO USE|How to use my brain]]: the daily, weekly and monthly routine.
+
+What is live: [[HOT]] · Folder map: [[MAP]] · Every note with a one-line summary: [[90-System/views/All Notes.base|All notes]]
 
 ## Today
 ![[90-System/views/Today.base]]
 
 ## My businesses
 ![[90-System/views/Businesses.base]]
+
+## People
+- [[15-People/parth-bhanderi|Parth Bhanderi]]: best friend, co-founder
+- [[15-People/mehul-kalathiya|Mehul Kalathiya]]: mentor, co-founder, Diorin owner
+- After you pull Mehul's brain from GitHub, say "refresh people" to update both
 
 ## Goals
 - [[20-Goals/millionaire|Become a millionaire]]: the number and date are not set yet
@@ -29,14 +36,17 @@ What is live: [[hot]] · Folder map: [[index]] · Every note with a one-line sum
 - [[90-System/views/Backlog.base|Backlog]]: all to-do tasks
 - [[90-System/views/Active Projects.base|Active projects]]
 - [[90-System/views/Review.base|Review]]: done, needs checking
-- [[30-Businesses/_ideas/index|Business ideas]]
+- [[30-Businesses/_ideas/Ideas|Business ideas]]
 - [[50-How-To/ai-skills|AI skills]]: what each Claude/Codex skill does
 
 ## Where do I put this?
+Full guide with file names and the add tool: [[90-System/how-to-add-data|How to add data]].
+
 | I have… | Put it in |
 |---|---|
 | A quick thought, not sure where it goes | `00-Inbox` |
 | Something about me: health, money, habits, history | `10-Me` |
+| Something about a person: friend, partner, mentor | `15-People/<name>` |
 | A goal or a money number | `20-Goals` |
 | Information about a business | `30-Businesses/<business>/` |
 | A new business idea | `30-Businesses/_ideas/` |

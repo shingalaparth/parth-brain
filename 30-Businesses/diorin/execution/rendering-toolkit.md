@@ -8,11 +8,11 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[30-Businesses/diorin/execution/index|index]]
+Up: [[30-Businesses/diorin/execution/Diorin execution|Diorin — Execution]]
 
 # Rendering toolkit
 
-How the Diorin ads are built on this PC, and the gotchas. Up: [[30-Businesses/diorin/index|index]]
+How the Diorin ads are built on this PC, and the gotchas. Up: [[30-Businesses/diorin/Diorin|Diorin]]
 
 ## Environment
 - Windows 11, Git Bash + PowerShell. ffmpeg/ffprobe via winget (`C:\Users\parth\AppData\Local\Microsoft\WinGet\Links\`) — has `drawtext`/libass, but text is drawn as Pillow PNG cards for full control.

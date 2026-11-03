@@ -16,7 +16,7 @@ evidence: ""
 verification: none
 waiting_on: Mehul
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Confirm creator usage rights + vox-pop passer-by release
 

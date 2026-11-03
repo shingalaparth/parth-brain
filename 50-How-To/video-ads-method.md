@@ -8,7 +8,7 @@ created: 2026-10-13
 updated: 2026-10-13
 visibility: private
 ---
-Up: [[50-How-To/index|index]]
+Up: [[50-How-To/How-To|How-To]]
 
 # Video Ads Method (brand-free)
 

@@ -55,14 +55,14 @@ Tools: ffmpeg/ffprobe, Python 3.12 + Pillow + numpy (`PYTHONIOENCODING=utf-8` �
 **R13 · Dated wording.** "Diwali Sale" one setting (`SALE` in `v4_render.py`) — remove after 31 Oct. Karwa Chauth / Bhai Dooj copy only until their pause dates (brain tasks).
 
 ## PREMIUM process (a batch)
-1. **Read first:** brain `30-Businesses/diorin/hot.md`, `VIDEO-REGISTRY.csv`, backlog. Ask Parth everything **before** starting; give him the **exact number** of videos.
+1. **Read first:** brain `30-Businesses/diorin/Diorin hot.md`, `VIDEO-REGISTRY.csv`, backlog. Ask Parth everything **before** starting; give him the **exact number** of videos.
 2. **Shot maps (parallel agents, read-only):** brief `_edits\_hf\ANALYST-BRIEF.md` → `analysis\<ID>.json` (clean `segs`, shots with product y/x, `product_parts`, `free_bands` + bg, `creator_text` windows, `speech`, end-card `still`). 3 agents × ~8 videos.
 3. **Hero products** for lookbooks (one agent): frame vs site photo, live price, page features.
 4. **Copy:** add each video to `COPY` in `hf_plan.py` (slug, product, music, lead + big hook with `[highlight]`, rows from the page, optional `voice`, `no_name`).
 5. **Plan:** `python hf_plan.py <ID…>` → `specs\<ID>.json`. Read the printed windows; hand-fix a spec when a plan looks wrong (hook/price positions, split CTA `hold` + `cont`).
 6. **Pilot one video**, look at its 4-fps sheet + 3 full frames, then build + render the rest **one at a time** in the background: `python -u hf_build.py all <ID…> > run.log`.
 7. **QA every 4-fps sheet** (or 2 reviewer agents): nothing on the jewellery, no text on eyes, no overlapping blocks, nothing cut at the edge, caption price = end-card price. Fix → re-plan/patch → re-render only those videos.
-8. **Log:** `premium_report.py` (REPORT.md + registry rows), brain execution note + done task + hot.md line, `brain.py check`, commit.
+8. **Log:** `premium_report.py` (REPORT.md + registry rows), brain execution note + done task + a line in `Diorin hot.md`, `brain.py check` (no git commit unless Parth asks).
 
 ## FAST process (a batch)
 Spec JSON + `batch2_render.py` (`prices`, `render <ID|all|cat|hook>`) or `ready25_render.py`; one video fix: `fix_render.py` / `v4_render.py` (single product with value card). Same rules R1–R13; QA with a 1-fps sheet + 4 fps around every reveal.

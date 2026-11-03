@@ -16,7 +16,7 @@ evidence: ""
 verification: none
 due: 2026-10-25
 ---
-Up: [[40-Planning/tasks/index|index]]
+Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Pause Karwa Chauth ads (READY-25 #01)
 
