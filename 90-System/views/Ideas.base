@@ -1,0 +1,16 @@
+filters:
+  and:
+    - file.inFolder("30-Businesses/_ideas")
+    - 'type == "idea"'
+views:
+  - type: table
+    name: Ideas
+    order:
+      - title
+      - stage
+      - score_total
+      - next_test
+      - summary
+    sort:
+      - property: score_total
+        direction: DESC

@@ -2,6 +2,7 @@
 id: 0f671392-346f-59ae-b870-cddeb89faf53
 title: Inbox
 type: index
+summary: "Drop zone for quick thoughts and captures; sort them into the right folder every week."
 status: active
 created: 2026-10-13
 updated: 2026-10-13

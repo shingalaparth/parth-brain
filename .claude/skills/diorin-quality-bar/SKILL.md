@@ -4,9 +4,9 @@ description: Use before creating or reviewing ANY Diorin-facing output - Reels, 
 ---
 
 > **Copied into Parth Shingala's brain on 2026-10-13 from Mehul's vault (read-only source). Paths on this Windows PC:**
-> - Mehul's `01-Diorin/...` notes → read-only copies in `03-Work/diorin/evidence/sources/mehul-brain-2026-10-13/` (same sub-path, e.g. `01-Diorin/Diorin/context/audience.md` → `.../Diorin/context/audience.md`; old `01-Diorin/context/X` → `.../Diorin/context/X`).
+> - Mehul's `01-Diorin/...` notes → read-only copies in `30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/` (same sub-path, e.g. `01-Diorin/Diorin/context/audience.md` → `.../Diorin/context/audience.md`; old `01-Diorin/context/X` → `.../Diorin/context/X`).
 > - `/Users/mehulkalathiya/Downloads/Diorin Creative/` → `E:\Z temps\Diorin Creative\` · logos `D:\Editing Project\Diorin\Logo\` · Mac-only paths (CoWork, HyperFrames plugin cache, Mangasutra Edit) are not on this PC.
-> - Write new Diorin work into `03-Work/diorin/` (Parth's brain), tasks into `02-Planning/tasks/`. **Never write into `E:\Business\Brains\mehul_brain`.** Live Meta account changes need Mehul's OK.
+> - Write new Diorin work into `30-Businesses/diorin/` (Parth's brain), tasks into `40-Planning/tasks/`. **Never write into `E:\Business\Brains\mehul_brain`.** Live Meta account changes need Mehul's OK.
 
 
 # Diorin Quality Bar

@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.inFolder("30-Businesses")
+    - 'type == "business"'
+views:
+  - type: table
+    name: Businesses
+    order:
+      - title
+      - relationship
+      - my_role
+      - stage
+      - monthly_revenue
+      - next_step
+      - summary

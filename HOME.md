@@ -1,0 +1,50 @@
+---
+id: 6ea05c91-c545-530a-9f5b-f3baa8899676
+title: Home — dashboard
+type: dashboard
+summary: Open this first — today's tasks, all businesses, goals, waiting items and where to put things.
+status: active
+created: 2026-10-13
+updated: 2026-11-03
+visibility: private
+---
+# Home
+
+What is live: [[hot]] · Folder map: [[index]] · Every note with a one-line summary: [[90-System/views/All Notes.base|All notes]]
+
+## Today
+![[90-System/views/Today.base]]
+
+## My businesses
+![[90-System/views/Businesses.base]]
+
+## Goals
+- [[20-Goals/millionaire|Become a millionaire]]: the number and date are not set yet
+- [[20-Goals/money-scoreboard|Money scoreboard]]: fill one row every month
+
+## Waiting on others
+![[90-System/views/Waiting.base]]
+
+## More views
+- [[90-System/views/Backlog.base|Backlog]]: all to-do tasks
+- [[90-System/views/Active Projects.base|Active projects]]
+- [[90-System/views/Review.base|Review]]: done, needs checking
+- [[30-Businesses/_ideas/index|Business ideas]]
+
+## Where do I put this?
+| I have… | Put it in |
+|---|---|
+| A quick thought, not sure where it goes | `00-Inbox` |
+| Something about me: health, money, habits, history | `10-Me` |
+| A goal or a money number | `20-Goals` |
+| Information about a business | `30-Businesses/<business>/` |
+| A new business idea | `30-Businesses/_ideas/` |
+| A task or a project, for any business | `40-Planning` (tag it with `area: <business>`) |
+| A method I will use again in many businesses | `50-How-To` |
+| A lesson, course, book, or mentor talk | `60-Learning` |
+| Old stuff I don't need now | `99-Archive` (never delete) |
+
+## Rhythm
+- **Daily:** empty `00-Inbox`, pick today's tasks, write progress in the daily note.
+- **Weekly:** what got done, what is stuck, what I learned, next week's top 3 ([[90-System/templates/weekly-review|template]]).
+- **Monthly:** fill [[20-Goals/money-scoreboard|the money scoreboard]], update each business's `stage` and `next_step`, check goals.

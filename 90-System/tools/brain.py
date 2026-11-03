@@ -2,7 +2,7 @@
 
   python 90-System/tools/brain.py check     read-only validation; exit 1 on errors, 0 if clean (warnings allowed)
 
-Checks: YAML frontmatter parses (safe_load) · required properties per type · unique UUID ids · valid status/state/visibility ·
+Checks: YAML frontmatter parses (safe_load) · required properties per type · unique UUID ids · valid status/state/visibility/stage/relationship · summary present (warn) ·
 done tasks have evidence + verification · every wikilink / markdown link resolves (vault-path, spaces, Unicode, Windows separators,
 ambiguous bare names) · orphans (notes nobody links to) · no writes outside the vault (this tool never writes).
 Requires: Python 3.12, PyYAML 6.x.
@@ -12,18 +12,20 @@ from pathlib import Path
 import yaml
 
 VAULT = Path(__file__).resolve().parents[2]
-SKIP_DIRS = {'.git', '.obsidian', '.trash', '99-Archive', '.claude'}
+SKIP_DIRS = {'.git', '.obsidian', '.trash', '99-Archive', '.claude', '.agents'}   # .claude/.agents = AI skill files, not notes
 TEMPLATE_DIR = '90-System/templates'
-ROOT_OK = {'AGENTS.md', 'CLAUDE.md', 'README.md', 'index.md', 'hot.md'}
+ROOT_OK = {'AGENTS.md', 'CLAUDE.md', 'README.md', 'index.md', 'hot.md', 'HOME.md'}
 RAW_FILE = VAULT / '90-System' / 'raw-imports.txt'
 RAW = [l.strip().rstrip('/') + '/' for l in (RAW_FILE.read_text(encoding='utf-8').splitlines() if RAW_FILE.exists() else []) if l.strip() and not l.startswith('#')]
 def is_raw(r): return any(r.startswith(x) for x in RAW)
 COMMON = ['id', 'title', 'type', 'status', 'created', 'updated', 'visibility']
 BY_TYPE = {'task': ['state', 'owner', 'project', 'completion', 'verification'], 'project': ['state', 'owner', 'completion'],
            'goal': ['outcome', 'measure'], 'decision': ['reason', 'approved_by', 'effective'], 'learning': ['source', 'interpretation'],
-           'source': ['origin', 'captured', 'classification']}
+           'source': ['origin', 'captured', 'classification'], 'business': ['relationship', 'business_owner', 'my_role', 'stage', 'area'],
+           'idea': ['stage']}
 STATUS = {'active', 'stale', 'archived'}; VIS = {'private', 'shareable'}
 STATES = {'todo', 'doing', 'blocked', 'verify', 'done', 'canceled'}; VERIF = {'reported', 'verified', 'none'}
+STAGES = {'', 'idea', 'testing', 'building', 'scaling', 'paused', 'closed'}; RELS = {'own', 'work-for', 'client'}
 WIKI = re.compile(r'(!?)\[\[([^\]|#^]+)(?:[#^][^\]|]*)?(?:\|[^\]]*)?\]\]')
 MDLINK = re.compile(r'\[[^\]]*\]\(([^)\s]+?)\)')
 
@@ -91,6 +93,9 @@ def check():
                     if meta.get('verification') not in VERIF: errs.append(f'{r}: bad verification')
                     if meta.get('state') == 'done' and not meta.get('evidence'): errs.append(f'{r}: done without evidence')
                     if meta.get('state') == 'blocked' and not meta.get('waiting_on'): warns.append(f'{r}: blocked without waiting_on')
+                if meta.get('type') in ('business', 'idea') and (meta.get('stage') or '') not in STAGES: errs.append(f'{r}: bad stage {meta.get("stage")}')
+                if meta.get('type') == 'business' and meta.get('relationship') not in RELS: errs.append(f'{r}: bad relationship')
+                if not meta.get('summary') and meta.get('type') != 'source': warns.append(f'{r}: no summary (one line: what this file holds)')
                 if 'Up:' not in body and r not in ROOT_OK: warns.append(f'{r}: no Up: link')
         scan = '' if is_tpl else re.sub(r'`[^`\n]*`', '', text)   # ignore links shown as code
         is_source = (meta or {}).get('type') == 'source'           # source copies stay unchanged: their old links only warn
@@ -112,7 +117,7 @@ def check():
                 k = rel(hit)
                 if k in inbound and k != r: inbound[k] += 1
     for k, n in inbound.items():
-        if n == 0 and k not in ROOT_OK and not is_raw(k) and not k.startswith(TEMPLATE_DIR) and not k.startswith('02-Planning/daily/'):
+        if n == 0 and k not in ROOT_OK and not is_raw(k) and not k.startswith(TEMPLATE_DIR) and not k.startswith('40-Planning/daily/'):
             warns.append(f'{k}: orphan (no note links to it)')
     for w in warns: print('WARN ', w)
     for e in errs: print('ERROR', e)

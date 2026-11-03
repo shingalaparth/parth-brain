@@ -7,7 +7,8 @@
   },
   "alwaysUpdateLinks": true,
   "userIgnoreFilters": [
-    "99-Archive/"
+    "99-Archive/",
+    "30-Businesses/diorin/evidence/sources/"
   ],
   "newLinkFormat": "absolute",
   "useMarkdownLinks": false,

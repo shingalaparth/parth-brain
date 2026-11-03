@@ -1,3 +1,3 @@
 # Folders holding unchanged copies of outside sources (one per line).
 # brain.py check: no property rules, links only warn, no orphan warnings inside these.
-03-Work/diorin/evidence/sources/mehul-brain-2026-10-13/
+30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/

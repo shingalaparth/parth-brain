@@ -4,16 +4,16 @@ description: Build the creative testing roadmap — define avatars on the six ps
 ---
 
 > **Copied into Parth Shingala's brain on 2026-10-13 from Mehul's vault (read-only source). Paths on this Windows PC:**
-> - Mehul's `01-Diorin/...` notes → read-only copies in `03-Work/diorin/evidence/sources/mehul-brain-2026-10-13/` (same sub-path, e.g. `01-Diorin/Diorin/context/audience.md` → `.../Diorin/context/audience.md`; old `01-Diorin/context/X` → `.../Diorin/context/X`).
+> - Mehul's `01-Diorin/...` notes → read-only copies in `30-Businesses/diorin/evidence/sources/mehul-brain-2026-10-13/` (same sub-path, e.g. `01-Diorin/Diorin/context/audience.md` → `.../Diorin/context/audience.md`; old `01-Diorin/context/X` → `.../Diorin/context/X`).
 > - `/Users/mehulkalathiya/Downloads/Diorin Creative/` → `E:\Z temps\Diorin Creative\` · logos `D:\Editing Project\Diorin\Logo\` · Mac-only paths (CoWork, HyperFrames plugin cache, Mangasutra Edit) are not on this PC.
-> - Write new Diorin work into `03-Work/diorin/` (Parth's brain), tasks into `02-Planning/tasks/`. **Never write into `E:\Business\Brains\mehul_brain`.** Live Meta account changes need Mehul's OK.
+> - Write new Diorin work into `30-Businesses/diorin/` (Parth's brain), tasks into `40-Planning/tasks/`. **Never write into `E:\Business\Brains\mehul_brain`.** Live Meta account changes need Mehul's OK.
 
 
 # Creative Lanes Roadmap
 
 The creative-strategy layer from Marketing Expert Kit **file 21 §8–§9**, run against a live account.
 
-**Read `00-Shared/Marketing-Expert-Kit/21-finance-led-scaling-system.md` §8–§9** for the full method,
+**Read `50-How-To/Marketing-Expert-Kit/21-finance-led-scaling-system.md` §8–§9** for the full method,
 and **`16-ai-creative-brief-system.md`** for the brief/production contract this roadmap feeds.
 
 **The one idea:** post-Andromeda, **creative does the targeting.** So the unit of testing is not an
@@ -238,4 +238,4 @@ The roadmap file holds: the avatars (all six variables each), the lane matrix wi
 weighting, the concurrent-lane budget reality, the format gap list, and the tested-lane ledger with
 batch counts so the pivot-or-drop rule has something to count.
 
-Never write brand creative into `00-Shared/` — that layer is method only.
+Never write brand creative into `50-How-To/` — that layer is method only.

@@ -1,0 +1,20 @@
+filters:
+  and:
+    - file.ext == "md"
+    - not:
+        - file.inFolder("30-Businesses/diorin/evidence/sources")
+        - file.inFolder("90-System/templates")
+        - file.inFolder("99-Archive")
+views:
+  - type: table
+    name: All notes
+    order:
+      - file.folder
+      - title
+      - summary
+      - updated
+    sort:
+      - property: file.folder
+        direction: ASC
+      - property: title
+        direction: ASC

@@ -2,9 +2,10 @@
 id: d9910073-2e0d-51b7-b4f7-3d80ce50efb4
 title: Unresolved identity register
 type: registry
+summary: "Name matches not yet confirmed (Parth Shingala vs Parth Patel / Singhada / Bhanderi)."
 status: active
 created: 2026-10-13
-updated: 2026-10-13
+updated: 2026-11-03
 visibility: private
 ---
 Up: [[90-System/index|index]]
@@ -15,8 +16,9 @@ Matches that must **not** become Parth Shingala's confirmed facts until Parth co
 
 | Found | Where | Why unresolved |
 |---|---|---|
-| "Parth Singhada" — partner, equity undecided | mehul_brain `01-Diorin/Diorin/context/priorities.md` | Spelling differs; partner status not confirmed by Parth |
+| "Parth Singhada" — partner, equity undecided | mehul_brain `01-Diorin/Diorin/context/priorities.md` | **Partly resolved 2026-11-03:** Parth confirmed he is a co-founder of MLabs Growth + HiveBundles with Mehul and Parth Bhanderi, so this row very likely means Parth Shingala (spelling differs). Equity is still undecided. |
+| "Parth Patel" listed as the third partner (same note: "Mehul, Parth Patel, Parth Singhada") | mehul_brain `01-Diorin/Diorin/context/priorities.md` | Parth names the third co-founder **Parth Bhanderi** (2026-11-03). Hypothesis: the Parth Patel in Mehul's vault (Tech: SEO, blog, Instagram) is Parth Bhanderi. Not confirmed; ask Parth. |
 | "Product images" task, Notion owner Parth Patel, Slack assigned to Shingala | mehul_brain `00-Home/task-log.md` 2026-10-07 | Ownership disputed in the source |
 | "Parth x2" task rows | mehul_brain task-log 2026-10-10 | Unclear which Parth |
 
-Parth Patel (Tech: SEO, blog, Instagram) is a different person; his work is never imported here.
+Parth Patel (Tech: SEO, blog, Instagram) is a different person from Parth Shingala; his work is never imported into Parth Shingala's facts.

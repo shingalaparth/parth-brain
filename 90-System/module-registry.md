@@ -2,9 +2,10 @@
 id: 919d491b-1253-52f6-8b0a-e151f1bae9fe
 title: Module registry
 type: registry
+summary: "List of every module (business, section) and whether it is active or paused."
 status: active
 created: 2026-10-13
-updated: 2026-10-13
+updated: 2026-11-03
 visibility: private
 ---
 Up: [[90-System/index|index]]
@@ -13,12 +14,15 @@ Up: [[90-System/index|index]]
 
 | Module | Path | State | Since |
 |---|---|---|---|
-| Parth (identity) | `01-Parth/` | active | 2026-10-13 |
-| Planning | `02-Planning/` | active | 2026-10-13 |
-| Diorin (work-for) | `03-Work/diorin/` | active | 2026-10-13 |
-| Mentor Mehul | `04-Learning/mentors/mehul/` | active | 2026-10-13 |
-| Shared methods | `00-Shared/` | active | 2026-10-13 |
-| Automation | `05-Automation/` | not created (no jobs yet) | — |
-| mlabs Growth / HiveBundles | `03-Work/<name>/` when added | not imported yet | — |
+| Me (identity) | `10-Me/` | active | 2026-10-13 |
+| Goals + money scoreboard | `20-Goals/` | active | 2026-11-03 |
+| MLabs Growth (own, co-founder) | `30-Businesses/mlabs-growth/` | active | 2026-11-03 |
+| HiveBundles (own, co-founder) | `30-Businesses/hivebundles/` | active | 2026-11-03 |
+| Diorin (work-for, part-time) | `30-Businesses/diorin/` | active | 2026-10-13 |
+| Business ideas pipeline | `30-Businesses/_ideas/` | active | 2026-11-03 |
+| Planning | `40-Planning/` | active | 2026-10-13 |
+| How-To methods | `50-How-To/` | active | 2026-10-13 |
+| Mentor Mehul | `60-Learning/mentors/mehul/` | active | 2026-10-13 |
+| Automation | `70-Automation/` | not created (no jobs yet) | — |
 
 A paused module contributes no active tasks or jobs.

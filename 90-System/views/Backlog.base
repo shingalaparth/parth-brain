@@ -1,0 +1,16 @@
+filters:
+  and:
+    - file.inFolder("40-Planning/tasks")
+    - 'type == "task"'
+    - 'state == "todo"'
+views:
+  - type: table
+    name: Backlog
+    order:
+      - file.name
+      - area
+      - state
+      - due
+      - owner
+      - project
+      - verification
