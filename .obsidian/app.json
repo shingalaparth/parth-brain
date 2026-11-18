@@ -8,7 +8,7 @@
   "alwaysUpdateLinks": true,
   "userIgnoreFilters": [
     "99-Archive/",
-    "30-Businesses/diorin/evidence/sources/",
+    "35-Work-for-Others/diorin/evidence/sources/",
     "90-System/templates/"
   ],
   "newLinkFormat": "absolute",

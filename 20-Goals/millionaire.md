@@ -8,7 +8,7 @@ measure: ""
 projects: []
 status: active
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-11-18
 visibility: private
 ---
 Up: [[20-Goals/Goals|Goals]]
@@ -32,9 +32,11 @@ Parth chooses these:
 | This quarter | — | not set |
 
 ## Ventures that feed this goal
-- [[30-Businesses/mlabs-growth/MLabs Growth|MLabs Growth]] (co-founder)
-- [[30-Businesses/hivebundles/HiveBundles|HiveBundles]] (co-founder)
-- [[30-Businesses/diorin/Diorin|Diorin]] (salary / part-time income)
-- New ideas: [[30-Businesses/_ideas/Ideas|ideas pipeline]]
+- [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]] (co-founder)
+- [[30-Ventures/hivebundles/HiveBundles|HiveBundles]] (co-founder)
+- [[30-Ventures/techyy-trio/Techyy Trio|Techyy Trio]] (co-creator)
+- [[30-Ventures/menumeets/MenuMeets|MenuMeets]] (CTO)
+- [[35-Work-for-Others/diorin/Diorin|Diorin]] (salary / part-time income)
+- New ideas: [[30-Ventures/_ideas/Ideas|ideas pipeline]]
 
 Progress is tracked in [[20-Goals/money-scoreboard|the money scoreboard]].

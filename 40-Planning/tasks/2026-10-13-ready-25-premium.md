@@ -12,7 +12,7 @@ owner: Parth Shingala
 project: "[[40-Planning/projects/diorin-meta-ads-creative|Diorin creative]]"
 area: diorin
 completion: 25 videos rendered, hyperframes check passed, 4-fps QA
-evidence: "[[30-Businesses/diorin/execution/2026-10-13-ready-25-premium|READY-25 PREMIUM record]] — files in _edits/READY-25-PREMIUM"
+evidence: "[[35-Work-for-Others/diorin/execution/2026-10-13-ready-25-premium|READY-25 PREMIUM record]] — files in _edits/READY-25-PREMIUM"
 verification: verified
 due: 2026-10-13
 ---
@@ -20,4 +20,4 @@ Up: [[40-Planning/tasks/Tasks|Tasks]]
 
 # Rebuild READY-25 as premium
 
-Part of [[40-Planning/projects/diorin-meta-ads-creative|Diorin creative]]. Record: [[30-Businesses/diorin/execution/2026-10-13-ready-25-premium|READY-25 PREMIUM]].
+Part of [[40-Planning/projects/diorin-meta-ads-creative|Diorin creative]]. Record: [[35-Work-for-Others/diorin/execution/2026-10-13-ready-25-premium|READY-25 PREMIUM]].

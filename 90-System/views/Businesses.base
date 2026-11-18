@@ -1,15 +1,52 @@
 filters:
   and:
-    - file.inFolder("30-Businesses")
     - 'type == "business"'
 views:
   - type: table
-    name: Businesses
+    name: Ventures
+    filters:
+      and:
+        - file.inFolder("30-Ventures")
+    order:
+      - title
+      - my_role
+      - stage
+      - monthly_revenue
+      - next_step
+      - summary
+  - type: table
+    name: Work for others
+    filters:
+      and:
+        - file.inFolder("35-Work-for-Others")
     order:
       - title
       - relationship
       - my_role
       - stage
-      - monthly_revenue
+      - next_step
+      - summary
+  - type: table
+    name: Clients
+    filters:
+      and:
+        - file.inFolder("35-Work-for-Others/clients")
+    order:
+      - title
+      - my_role
+      - stage
+      - next_step
+      - summary
+  - type: table
+    name: All
+    filters:
+      or:
+        - file.inFolder("30-Ventures")
+        - file.inFolder("35-Work-for-Others")
+    order:
+      - title
+      - relationship
+      - my_role
+      - stage
       - next_step
       - summary

@@ -16,7 +16,7 @@ Up: [[40-Planning/projects/Projects|Projects]]
 
 # Diorin Meta-ads creative production
 
-Make video/motion ads for the Diorin Meta relaunch from the footage library, using live diorin.com offers. Engagement record: [[30-Businesses/diorin/Diorin|Diorin]].
+Make video/motion ads for the Diorin Meta relaunch from the footage library, using live diorin.com offers. Engagement record: [[35-Work-for-Others/diorin/Diorin|Diorin]].
 
 **Completion condition:** the relaunch ad plan has enough distinct, approved creatives for all waves, and the remaining footage is used or retired.
 

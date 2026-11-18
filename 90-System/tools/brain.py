@@ -29,8 +29,12 @@ STAGES = {'', 'idea', 'testing', 'building', 'scaling', 'paused', 'closed'}; REL
 TYPES = {'index', 'hot', 'dashboard', 'business', 'idea', 'person', 'goal', 'scoreboard', 'task', 'project', 'decision', 'review',
          'daily', 'learning', 'mentor', 'mentor-session', 'method', 'note', 'context', 'evidence', 'strategy', 'execution', 'source',
          'profile', 'history', 'registry', 'rules', 'schema', 'guide'}   # add a new type here AND in 90-System/schema.md
-def area_values():   # business folder names + me + all
-    return {p.name for p in (VAULT / '30-Businesses').iterdir() if p.is_dir() and not p.name.startswith('_')} | {'me', 'all'}
+BIZ_ROOTS = {'30-Ventures': 'own', '35-Work-for-Others': 'work-for', '35-Work-for-Others/clients': 'client'}   # folder -> its relationship
+def biz_root(r):   # '35-Work-for-Others/clients/trivara/Trivara.md' -> '35-Work-for-Others/clients'
+    return next((k for k in sorted(BIZ_ROOTS, key=len, reverse=True) if r.startswith(k + '/') and r.count('/') == k.count('/') + 2), None)
+def area_values():   # venture, work-for and client folder names + me + all
+    return {p.name for r in BIZ_ROOTS if (VAULT / r).exists() for p in (VAULT / r).iterdir()
+            if p.is_dir() and not p.name.startswith('_') and p.name != 'clients'} | {'me', 'all'}
 WIKI = re.compile(r'(!?)\[\[([^\]|#^]+)(?:[#^][^\]|]*)?(?:\|[^\]]*)?\]\]')
 MDLINK = re.compile(r'\[[^\]]*\]\(([^)\s]+?)\)')
 
@@ -102,6 +106,9 @@ def check():
                     if meta.get('state') == 'blocked' and not meta.get('waiting_on'): warns.append(f'{r}: blocked without waiting_on')
                 if meta.get('type') in ('business', 'idea') and (meta.get('stage') or '') not in STAGES: errs.append(f'{r}: bad stage {meta.get("stage")}')
                 if meta.get('type') == 'business' and meta.get('relationship') not in RELS: errs.append(f'{r}: bad relationship')
+                if meta.get('type') == 'business' and meta.get('relationship') in RELS and biz_root(r) and BIZ_ROOTS[biz_root(r)] != meta.get('relationship'):
+                    want = next(k for k, v in BIZ_ROOTS.items() if v == meta.get('relationship'))
+                    errs.append(f'{r}: relationship "{meta.get("relationship")}" belongs in {want}/')
                 if not meta.get('summary') and meta.get('type') != 'source': warns.append(f'{r}: no summary (one line: what this file holds)')
                 if 'Up:' not in body and r not in ROOT_OK: warns.append(f'{r}: no Up: link')
                 if meta.get('type') not in TYPES: warns.append(f'{r}: unknown type "{meta.get("type")}" (allowed types: 90-System/schema.md)')

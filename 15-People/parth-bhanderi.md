@@ -15,7 +15,7 @@ Up: [[15-People/People|People]]
 # Parth Bhanderi
 
 ## My notes (Parth writes here)
-- **Best friend** and **co-founder** of [[30-Businesses/mlabs-growth/MLabs Growth|MLabs Growth]] and [[30-Businesses/hivebundles/HiveBundles|HiveBundles]], with Parth Shingala and Mehul Kalathiya (owner-confirmed 2026-11-03).
+- **Best friend** and **co-founder** of [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]] and [[30-Ventures/hivebundles/HiveBundles|HiveBundles]], with Parth Shingala and Mehul Kalathiya (owner-confirmed 2026-11-03).
 - **Same person** as "Parth Patel" in Mehul's brain (owner-confirmed 2026-11-03).
 - **What I want to remember:** birthday, family, what he is great at, what we plan together.
 

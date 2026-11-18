@@ -5,7 +5,7 @@ type: rules
 summary: "The full rules for how this brain is organised and kept."
 status: active
 created: 2026-10-13
-updated: 2026-11-03
+updated: 2026-11-18
 visibility: private
 ---
 Up: [[90-System/System|System]]
@@ -22,15 +22,16 @@ Chain for every topic: **context → evidence → interpretation → decision �
   - `10-Me`: facts about Parth only
   - `15-People`: one note per person; Parth's own part on top, and blocks copied from Mehul's brain below, refreshed by `people.py refresh` and never hand-edited
   - `20-Goals`: goals + money scoreboard
-  - `30-Businesses`: one folder per business, plus `_ideas/`
+  - `30-Ventures`: Parth's own ventures (`relationship: own`), one folder each, plus `_ideas/`
+  - `35-Work-for-Others`: other people's businesses Parth works for (`work-for`, e.g. Diorin), one folder each; `clients/` inside it holds client jobs (`client`, e.g. Trivara)
   - `40-Planning`: owns all task, project and decision status, for every business (`tasks/`, `projects/`, `decisions/`, `reviews/`, `daily/`)
   - `50-How-To`: methods reused across businesses
   - `60-Learning`: `lessons/` (one note per lesson) and `mentors/<name>/` (sessions)
   - `90-System`, `99-Archive`
 - **Folder notes:** each folder's main note is named after it, so the graph and search show real names (`MLabs Growth.md`, `Diorin context.md`, `Tasks.md`). Root: `HOME.md` (dashboard), `MAP.md` (folder map), `HOT.md` (what is live). A business's live note is `<Business> hot.md`.
-- **Business folders:** the folder note `30-Businesses/<business>/<Business>.md` has `type: business` and says `relationship` (own | work-for | client), `business_owner`, `my_role`, `stage` (idea | testing | building | scaling | paused | closed), `area`, `summary`. Own businesses (MLabs Growth, HiveBundles) hold Parth's data. Work-for businesses (Diorin) hold that company's data. Mentor input = `60-Learning/mentors/`.
+- **Business folders:** the folder note `30-Ventures/<business>/<Business>.md` (own) or `35-Work-for-Others/<business>/<Business>.md` (work-for) or `35-Work-for-Others/clients/<client>/<Client>.md` (client) has `type: business` and says `relationship` (own | work-for | client), `business_owner`, `my_role`, `stage` (idea | testing | building | scaling | paused | closed), `area`, `summary`. Own ventures (MLabs Growth, HiveBundles, Techyy Trio, MenuMeets) hold Parth's data. Client folders (Trivara) hold the work done for that client. Work-for businesses (Diorin) hold that company's data. Mentor input = `60-Learning/mentors/`.
 - **Tasks and projects** carry `area: <business folder name>` (or `me`). Each business page embeds its own open tasks, so there is no second task list.
-- **Ideas:** a new business idea = one note in `30-Businesses/_ideas/` (`type: idea`, `stage`, scores). At `building` it gets its own business folder. An idea for an existing business goes in that business's folder.
+- **Ideas:** a new business idea = one note in `30-Ventures/_ideas/` (`type: idea`, `stage`, scores). At `building` it gets its own business folder. An idea for an existing business goes in that business's folder.
 - **Folders:** every active folder has a folder note whose table lists its notes automatically (no hand-kept lists). Every note has an `Up:` link to its folder note; that is what connects it. Large business modules also get `<Business> hot.md` + context/evidence/strategy/execution (folder notes `<Business> context.md` etc.).
 - No empty placeholder folders; create a module when it has content and register it in the module registry.
 

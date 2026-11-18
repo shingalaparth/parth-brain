@@ -12,7 +12,7 @@ owner: Parth Shingala
 project: "[[40-Planning/projects/diorin-meta-ads-creative|Diorin creative]]"
 area: diorin
 completion: 03 plan file with counts and per-video hooks
-evidence: "[[30-Businesses/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan]]"
+evidence: "[[35-Work-for-Others/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan]]"
 verification: verified
 due: 2026-10-12
 ---

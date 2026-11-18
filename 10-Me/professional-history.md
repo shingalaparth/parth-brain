@@ -24,7 +24,7 @@ Work record. "reported" = Parth said it in a check-in (from Mehul's vault `00-Ho
 | 2026-10-09 | "Edit daily video (from Wed)" done; open: ₹399 creatives, category images | reported | task-log 2026-10-09 |
 | 2026-10-10 | mlabs YouTube video + IG post scheduled; 5 HiveBundles ad creatives done (10 statics); Nas.com creative plan in progress | reported | task-log 2026-10-10 |
 | 2026-10-12 | 10 more HiveBundles creatives; Diorin 60+ creatives / Mangalsutra 4 videos "done"; mlabs video ongoing | reported (Mehul asked for confirmation) | task-log 2026-10-12 evening |
-| 2026-10-12 | Diorin video analysis → count + relaunch hook plan (03 plan) | artifact-verified | [[30-Businesses/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan]] |
+| 2026-10-12 | Diorin video analysis → count + relaunch hook plan (03 plan) | artifact-verified | [[35-Work-for-Others/diorin/evidence/sources/2026-10-12-03-video-count-and-hook-plan|03 plan]] |
 | 2026-10-13 | READY-25: 25 Diorin ad videos (music + no-music) | artifact-verified | E:\Z temps\Diorin Creative\_edits\READY-25 (50 files) |
 | 2026-10-13 | BATCH-2: 28 category + hook videos incl. vox pop | artifact-verified | E:\Z temps\Diorin Creative\_edits\BATCH-2 (28 files) |
 | 2026-10-13 | MOTION-01 motion promo | artifact-verified | E:\Z temps\Diorin Creative\_edits\MOTION |

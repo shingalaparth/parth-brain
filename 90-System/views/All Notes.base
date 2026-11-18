@@ -2,7 +2,7 @@ filters:
   and:
     - file.ext == "md"
     - not:
-        - file.inFolder("30-Businesses/diorin/evidence/sources")
+        - file.inFolder("35-Work-for-Others/diorin/evidence/sources")
         - file.inFolder("90-System/templates")
         - file.inFolder("99-Archive")
 views:

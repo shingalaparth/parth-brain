@@ -5,14 +5,14 @@ type: index
 summary: Facts about Parth only — profile, working style, work history; life areas get notes when Parth supplies them.
 status: active
 created: 2026-10-13
-updated: 2026-11-03
+updated: 2026-11-18
 visibility: private
 ---
 Up: [[MAP|Map]]
 
 # Me
 
-Facts about Parth only. Business facts belong in `30-Businesses/`. Other people's targets, money and schedules (for example Mehul's) never go here.
+Facts about Parth only. Business facts belong in `30-Ventures/` (my ventures) or `35-Work-for-Others/` (businesses I work for, and `clients/`). Other people's targets, money and schedules (for example Mehul's) never go here.
 
 | Note | What's inside |
 |---|---|

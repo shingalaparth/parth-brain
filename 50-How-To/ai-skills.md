@@ -5,7 +5,7 @@ type: index
 summary: Every AI skill Claude and Codex use in this brain — what it does, which business it is for, where it came from, and how to add or update one.
 status: active
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-11-18
 visibility: private
 ---
 Up: [[50-How-To/How-To|How-To]]
@@ -19,15 +19,15 @@ Up: [[50-How-To/How-To|How-To]]
 
 | Skill | For | From | State | What it does | Recorded |
 |---|---|---|---|---|---|
-| `creative-lanes-roadmap` | all | Mehul's brain | same as Mehul | Build the creative testing roadmap — define avatars on the six psychographic variables, build the avatar x angle lane matrix, prioritise lanes by market share, audit the account for missing ad formats, and run the bi-weekly retro that decides pivot-or-drop. | 2026-11-03 |
-| `diorin-quality-bar` | diorin | Mehul's brain | same as Mehul | Use before creating or reviewing ANY Diorin-facing output - Reels, ad creative, product photography, website copy, packaging, landing pages, social posts, creative briefs, content review, "is this good enough", brand check. | 2026-11-03 |
-| `diorin-video-editing` | diorin | Mehul's brain | changed by Parth | Edit raw Diorin jewellery footage into premium, scroll-stopping 9:16 Meta/Instagram ads. | 2026-11-03 |
-| `meta-audit` | all | Mehul's brain | same as Mehul | Audit a Meta (Facebook/Instagram) ad account and return scale / hold / stop verdicts per ad, adset and campaign, plus a breakeven ROAS guard, account structure drift and creative fatigue flags. | 2026-11-03 |
-| `meta-research` | all | Mehul's brain | same as Mehul | Research and write Meta (Facebook/Instagram) ad creative briefs for a new campaign or a creative refresh. | 2026-11-03 |
-| `mlabs-analytics` | mlabs-growth | Mehul's brain | same as Mehul | Fetch MLabs performance from Instagram AND YouTube, pair the same video across both platforms, append a dated snapshot, refresh the per-script performance blocks, and rebuild "what is working". | 2026-11-03 |
+| `creative-lanes-roadmap` | all | Mehul's brain | same as Mehul | Build the creative testing roadmap — define avatars on the six psychographic variables, build the avatar x angle lane matrix, prioritise lanes by market share, audit the account for missing ad formats, and run the bi-weekly retro that decides pivot-or-drop. | 2026-11-18 |
+| `diorin-quality-bar` | diorin | Mehul's brain | same as Mehul | Use before creating or reviewing ANY Diorin-facing output - Reels, ad creative, product photography, website copy, packaging, landing pages, social posts, creative briefs, content review, "is this good enough", brand check. | 2026-11-18 |
+| `diorin-video-editing` | diorin | Mehul's brain | changed by Parth | Edit raw Diorin jewellery footage into premium, scroll-stopping 9:16 Meta/Instagram ads. | 2026-11-18 |
+| `meta-audit` | all | Mehul's brain | same as Mehul | Audit a Meta (Facebook/Instagram) ad account and return scale / hold / stop verdicts per ad, adset and campaign, plus a breakeven ROAS guard, account structure drift and creative fatigue flags. | 2026-11-18 |
+| `meta-research` | all | Mehul's brain | same as Mehul | Research and write Meta (Facebook/Instagram) ad creative briefs for a new campaign or a creative refresh. | 2026-11-18 |
+| `mlabs-analytics` | mlabs-growth | Mehul's brain | same as Mehul | Fetch MLabs performance from Instagram AND YouTube, pair the same video across both platforms, append a dated snapshot, refresh the per-script performance blocks, and rebuild "what is working". | 2026-11-18 |
 | `mlabs-motion-edit` | mlabs-growth | Parth (own) | Parth's own | Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and Meta-ad creatives in the approved "yellow 3D" style. | 2026-11-03 |
-| `mlabs-revenue` | mlabs-growth | Mehul's brain | same as Mehul | Review mlabs leads, product revenue, brand-service pipeline and customer feedback; write a dated weekly decision note. | 2026-11-03 |
-| `verification-before-shipping` | all | Mehul's brain | same as Mehul | Use before delivering ANY output containing facts, numbers, claims, or recommendations - final check, verify, fact-check, before sending, before shipping, is this accurate, review my work, QA, sanity check. | 2026-11-03 |
+| `mlabs-revenue` | mlabs-growth | Mehul's brain | same as Mehul | Review mlabs leads, product revenue, brand-service pipeline and customer feedback; write a dated weekly decision note. | 2026-11-18 |
+| `verification-before-shipping` | all | Mehul's brain | same as Mehul | Use before delivering ANY output containing facts, numbers, claims, or recommendations - final check, verify, fact-check, before sending, before shipping, is this accurate, review my work, QA, sanity check. | 2026-11-18 |
 
 **Mehul's skills not copied on purpose:** `d2c-ads-launch`, `d2c-ads-plan`, `daily-ads-check`, `decision-rules`, `ecom-brand-audit`, `ecom-profit-engine`, `failure-archaeology`, `hardest-open-problem`, `mehul-voice-and-style`, `meta-ads-stairway`, `meta-cycle`, `meta-launch`, `meta-scaling-optimizer`, `project-orientation`, `running-ai-app-pipeline`, `running-daily-ai-trend-scan`, `running-diorin-weekly-cycle`.
 

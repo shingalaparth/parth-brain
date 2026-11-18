@@ -1,27 +1,27 @@
 skill,business,origin,state,recorded,mehul_hash,local_hash,note
-creative-lanes-roadmap,all,mehul,same,2026-11-03,ac27300eb6bcd4b4,8a24644369401dd7,Copied 2026-10-13
+creative-lanes-roadmap,all,mehul,same,2026-11-18,ac27300eb6bcd4b4,09bb6850db39a63d,Copied 2026-10-13
 d2c-ads-launch,all,mehul,skipped,2026-11-03,bd0a9f16bee885a4,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 d2c-ads-plan,all,mehul,skipped,2026-11-03,1b134ceed7f0d3a2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 daily-ads-check,all,mehul,skipped,2026-11-03,c14315503f155cb2,,Skipped 2026-11-03: Mehul's AI runs the daily ads checks; Parth reads the results. Copy later with skills.py copy if needed
 decision-rules,all,mehul,skipped,2026-11-03,ac1163e34d343dd6,,Skipped 2026-10-13: Mehul's own or changes ad accounts
-diorin-quality-bar,diorin,mehul,same,2026-11-03,0405bc9ca04c31b0,6a6c5cd0c0cfe7ef,Copied 2026-10-13
-diorin-video-editing,diorin,mehul,modified,2026-11-03,77ade59a99054eff,175b796fb4f18deb,Rewritten by Parth 2026-10-13 (PREMIUM + FAST methods); no longer follows Mehul's copy
+diorin-quality-bar,diorin,mehul,same,2026-11-18,0405bc9ca04c31b0,0f3ee0fe51d33a19,Copied 2026-10-13
+diorin-video-editing,diorin,mehul,modified,2026-11-18,77ade59a99054eff,47e7e1689654efc3,Rewritten by Parth 2026-10-13 (PREMIUM + FAST methods); no longer follows Mehul's copy
 ecom-brand-audit,all,mehul,skipped,2026-11-03,5ac0e4042206169f,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 ecom-profit-engine,all,mehul,skipped,2026-11-03,eeb34058618440e1,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 failure-archaeology,all,mehul,skipped,2026-11-03,c2bd218167c36cd1,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 hardest-open-problem,all,mehul,skipped,2026-11-03,b80741ee56aef775,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 mehul-voice-and-style,all,mehul,skipped,2026-11-03,186826ba5a45335f,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 meta-ads-stairway,all,mehul,skipped,2026-11-03,b502f4e560fcfcbd,,Skipped 2026-10-13: Mehul's own or changes ad accounts
-meta-audit,all,mehul,same,2026-11-03,e617321b2a9aae7f,7619f3ad557ae190,"Copied 2026-10-13. Points to ../_meta-ads-kit/references/, which does not exist here or in Mehul's brain (checked 2026-11-03)"
+meta-audit,all,mehul,same,2026-11-18,e617321b2a9aae7f,6b6941fa4cf30ce9,"Copied 2026-10-13. Points to ../_meta-ads-kit/references/, which does not exist here or in Mehul's brain (checked 2026-11-03)"
 meta-cycle,all,mehul,skipped,2026-11-03,63dbebbeba12915a,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 meta-launch,all,mehul,skipped,2026-11-03,727a6cd93c99a8fc,,Skipped 2026-10-13: Mehul's own or changes ad accounts
-meta-research,all,mehul,same,2026-11-03,62a9085960541d31,0834601d022ec4cb,"Copied 2026-10-13. Points to ../_meta-ads-kit/references/, which does not exist here or in Mehul's brain (checked 2026-11-03)"
+meta-research,all,mehul,same,2026-11-18,62a9085960541d31,f64dcdaf4b50ea94,"Copied 2026-10-13. Points to ../_meta-ads-kit/references/, which does not exist here or in Mehul's brain (checked 2026-11-03)"
 meta-scaling-optimizer,all,mehul,skipped,2026-11-03,a23f7f8719bbda89,,Skipped 2026-10-13: Mehul's own or changes ad accounts
-mlabs-analytics,mlabs-growth,mehul,same,2026-11-03,266cdb76399c8923,4cb6c2efeef791aa,"Copied 2026-11-03. Skipped on 2026-10-13 by mistake (MLabs is co-owned by Parth, Mehul and Parth Bhanderi). Needs the mlabs-instagram and mlabs-youtube connections, not set up on this PC"
+mlabs-analytics,mlabs-growth,mehul,same,2026-11-18,266cdb76399c8923,6b7b4b9f78626702,"Copied 2026-11-03. Skipped on 2026-10-13 by mistake (MLabs is co-owned by Parth, Mehul and Parth Bhanderi). Needs the mlabs-instagram and mlabs-youtube connections, not set up on this PC"
 mlabs-motion-edit,mlabs-growth,own,own,2026-11-03,,cd617c91c6b00f9d,Built 2026-10-14 from Parth's MLabs edits
-mlabs-revenue,mlabs-growth,mehul,same,2026-11-03,ab7b763ffaed67f0,1a4111c44bd0f7b7,Copied 2026-11-03 (MLabs money and feedback review)
+mlabs-revenue,mlabs-growth,mehul,same,2026-11-18,ab7b763ffaed67f0,8adb3141ac319638,Copied 2026-11-03 (MLabs money and feedback review)
 project-orientation,all,mehul,skipped,2026-11-03,6341bee5b14b8155,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 running-ai-app-pipeline,all,mehul,skipped,2026-11-03,6602aa0076b81499,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 running-daily-ai-trend-scan,all,mehul,skipped,2026-11-03,8b9834b8f7591fe2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 running-diorin-weekly-cycle,all,mehul,skipped,2026-11-03,4a9807185a3a52c2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
-verification-before-shipping,all,mehul,same,2026-11-03,4f50a9f8fe89e793,2f0c78020f929c9c,Copied 2026-10-13
+verification-before-shipping,all,mehul,same,2026-11-18,4f50a9f8fe89e793,04ede299b8fe6664,Copied 2026-10-13

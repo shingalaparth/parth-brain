@@ -23,4 +23,4 @@ Up: [[40-Planning/tasks/Tasks|Tasks]]
 Part of [[40-Planning/projects/mlabs-meta-ads-creative|MLabs videos]].
 
 - **Source (reported):** Mehul's board `00-Home/tasks.md` row ML-10 (due 2026-10-12, `todo`). `00-Home/next-steps.md` (2026-10-23) lists it for Parth Shingala as "still todo". It comes from Mehul's YouTube learning note of 2026-10-09.
-- **Where it goes:** save it as `30-Businesses/mlabs-growth/evidence/content-demand-map.md` in this brain. Mehul's board expects it at `06-MLabs/content/analytics/demand-map.md` in his brain, so tell him once it is done.
+- **Where it goes:** save it as `30-Ventures/mlabs-growth/evidence/content-demand-map.md` in this brain. Mehul's board expects it at `06-MLabs/content/analytics/demand-map.md` in his brain, so tell him once it is done.

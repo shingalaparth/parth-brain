@@ -5,7 +5,7 @@ type: guide
 summary: The one guide for adding anything to the brain — where it goes, which template, how to name it, which values are allowed. Humans and AIs follow this.
 status: active
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-11-18
 visibility: private
 ---
 Up: [[90-System/System|System]]
@@ -37,13 +37,15 @@ Up: [[90-System/System|System]]
 | A person (friend, partner, mentor, client contact) | `person` | `15-People/` | `full-name.md` |
 | A goal | `goal` | `20-Goals/` | `short-title.md` |
 | A money number (income, savings, net worth) | — add a row | `20-Goals/money-scoreboard.md` | — |
-| A new business I own, work for, or a client | `business` (`--relationship own/work-for/client --role "…"`) | `30-Businesses/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
-| Facts about a business (brand, offer, customers, team) | `note --business <b> --section context` | `30-Businesses/<b>/context/` | `short-title.md` |
-| Numbers, reports, checks, research about a business | `note --business <b> --section evidence` | `30-Businesses/<b>/evidence/` | `2026-11-03-short-title.md` |
-| A plan, backlog or strategy for a business | `note --business <b> --section strategy` | `30-Businesses/<b>/strategy/` | `short-title.md` |
-| What was made or done (a video batch, a launch) | `note --business <b> --section execution` | `30-Businesses/<b>/execution/` | `2026-11-03-short-title.md` |
-| What is live right now in a business | — edit it | `30-Businesses/<b>/<Name> hot.md` | — |
-| A new business idea | `idea` | `30-Businesses/_ideas/` | `short-title.md` |
+| A new business **I own** (venture) | `business --relationship own --role "…"` | `30-Ventures/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
+| A business **someone else owns** that I work for | `business --relationship work-for --role "…"` | `35-Work-for-Others/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
+| A **client** job (freelance, paid delivery) | `business --relationship client --role "…"` | `35-Work-for-Others/clients/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
+| Facts about a business (brand, offer, customers, team) | `note --business <b> --section context` | `<b's folder>/context/` | `short-title.md` |
+| Numbers, reports, checks, research about a business | `note --business <b> --section evidence` | `<b's folder>/evidence/` | `2026-11-03-short-title.md` |
+| A plan, backlog or strategy for a business | `note --business <b> --section strategy` | `<b's folder>/strategy/` | `short-title.md` |
+| What was made or done (a video batch, a launch) | `note --business <b> --section execution` | `<b's folder>/execution/` | `2026-11-03-short-title.md` |
+| What is live right now in a business | — edit it | `<b's folder>/<Name> hot.md` | — |
+| A new business idea | `idea` | `30-Ventures/_ideas/` | `short-title.md` |
 | A bigger outcome made of many tasks | `project --area <b>` | `40-Planning/projects/` | `short-title.md` |
 | One thing to do | `task --area <b> [--due YYYY-MM-DD]` | `40-Planning/tasks/` | `2026-11-03-short-title.md` |
 | A decision I made (and why) | `decision --area <b>` | `40-Planning/decisions/` | `2026-11-03-short-title.md` |
@@ -60,13 +62,15 @@ Up: [[90-System/System|System]]
 
 **Folders are created on first use.** For example, the first decision creates `40-Planning/decisions/` with its folder note. Every folder note lists its notes automatically, so you never have to maintain a list by hand.
 
+`<b's folder>` means `30-Ventures/<b>` for my own ventures, `35-Work-for-Others/<b>` for businesses I work for, and `35-Work-for-Others/clients/<b>` for clients. The add tool finds it from the name.
+
 ## Data from Mehul's brain (after each GitHub pull)
 | What | How |
 |---|---|
 | People data (Parth Bhanderi, Mehul) | "refresh people" → `python 90-System/tools/people.py refresh` |
 | New or updated skills | "check skills" → `python 90-System/tools/skills.py status`, then `copy` the ones you want |
 | Business facts (ads, clients, results) | A short `note --section evidence` (or the business's hot note), labelled **reported** and naming the source file |
-| A full unchanged copy (rare) | A dated folder `30-Businesses/<b>/evidence/sources/<name>-YYYY-MM-DD/`, listed in `90-System/raw-imports.txt` and [[90-System/imports/import-manifest\|the import manifest]] |
+| A full unchanged copy (rare) | A dated folder `<b's folder>/evidence/sources/<name>-YYYY-MM-DD/`, listed in `90-System/raw-imports.txt` and [[90-System/imports/import-manifest\|the import manifest]] |
 
 **Never:**
 - write in Mehul's brain
@@ -76,11 +80,11 @@ Up: [[90-System/System|System]]
 ## Allowed values (the checker enforces these)
 | Field | Values |
 |---|---|
-| `area` (tasks, projects, decisions, lessons, notes) | a business folder name (`mlabs-growth`, `hivebundles`, `diorin`, …) · `me` · `all` |
+| `area` (tasks, projects, decisions, lessons, notes) | a venture or client folder name (`mlabs-growth`, `hivebundles`, `menumeets`, `diorin`, …) · `me` · `all` |
 | `state` (tasks, projects) | `todo` · `doing` · `blocked` (fill `waiting_on`) · `verify` · `done` (needs `evidence`) · `canceled` |
 | `verification` | `none` · `reported` (someone said so) · `verified` (checked the file or data) |
 | `stage` (businesses, ideas) | `idea` · `testing` · `building` · `scaling` · `paused` · `closed` |
-| `relationship` (businesses) | `own` · `work-for` · `client` |
+| `relationship` (businesses) | `own` (lives in `30-Ventures`) · `work-for` (lives in `35-Work-for-Others`) · `client` (lives in `35-Work-for-Others/clients`) |
 | Claim labels (in the text) | owner-confirmed · measured / artifact-verified · reported · interpretation · hypothesis |
 | `status` / `visibility` | `active` · `stale` · `archived` / `private` · `shareable` |
 

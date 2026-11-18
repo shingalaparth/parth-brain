@@ -14,7 +14,7 @@ Up: [[60-Learning/Learning|Learning]]
 
 Person note (his goals, how he decides, how to write for him): [[15-People/mehul-kalathiya|Mehul Kalathiya]].
 
-Mehul mentors Parth and owns Diorin. He is also Parth's partner: co-founder, with Parth Shingala and Parth Bhanderi, of [[30-Businesses/mlabs-growth/MLabs Growth|MLabs Growth]] and [[30-Businesses/hivebundles/HiveBundles|HiveBundles]] (owner-confirmed 2026-11-03). His guidance is **source material**; it becomes Parth's operating rule only through a Decision note by Parth.
+Mehul mentors Parth and owns Diorin. He is also Parth's partner: co-founder, with Parth Shingala and Parth Bhanderi, of [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]] and [[30-Ventures/hivebundles/HiveBundles|HiveBundles]] (owner-confirmed 2026-11-03). His guidance is **source material**; it becomes Parth's operating rule only through a Decision note by Parth.
 
 - Mehul's own brain (read-only, never write): `E:\Business\Brains\mehul_brain`.
 - Reusable principle taken from his universal build guide: **context → evidence → interpretation → decision → execution → learning**.

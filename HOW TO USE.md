@@ -5,7 +5,7 @@ type: guide
 summary: Parth's routine for using the brain — what to do every day, every 2–3 days, every week, month, quarter and year, what to say to the AI, and the rules never to break.
 status: active
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-11-18
 visibility: private
 ---
 # How to use my brain
@@ -45,13 +45,13 @@ Dashboard: [[HOME|Home]] · What is live: [[HOT]] · Folder map: [[MAP]] · Wher
 ## Every month (1st of the month, 30 minutes)
 - [ ] **[[20-Goals/money-scoreboard|Money scoreboard]]:** add one row (income per business, saved, net worth) with real numbers.
 - [ ] **Monthly review:** *"start my monthly review"*.
-- [ ] **Each business:** update its `stage` and `next_step` (Home → My businesses shows them).
+- [ ] **Each business:** update its `stage` and `next_step` (Home → My ventures and Work for others show them).
 - [ ] **[[20-Goals/millionaire|Millionaire goal]]:** on track or not? What changes next month?
 - [ ] **Make decision notes** for every big choice this month: *"add a decision: …"*. Write the why, and when to check it.
 
 ## Every 3 months
 - [ ] **Goal ladder:** check the 10-year → 3-year → this year → this quarter targets in the millionaire goal.
-- [ ] **[[30-Businesses/_ideas/Ideas|Ideas]]:** score every idea. Test the best one cheaply. Close the dead ones (write why).
+- [ ] **[[30-Ventures/_ideas/Ideas|Ideas]]:** score every idea. Test the best one cheaply. Close the dead ones (write why).
 - [ ] **People notes:** add what you want to remember about partners and friends.
 - [ ] **Cleanup:** *"archive what is finished"*. Old things move to `99-Archive`; nothing is deleted.
 

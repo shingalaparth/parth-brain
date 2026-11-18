@@ -23,7 +23,7 @@ Built over 80 videos (READY-25, BATCH-2, MOTION, READY-25-PREMIUM, 2026-10-12/13
 | Music | `_edits\_music\` (38 Mixkit tracks, all used at least once → reuse across batches, unique within a batch, or `scripts/make_music.py`) |
 | Fonts | `_edits\_tools\fonts\` Inter Medium/SemiBold/Bold/ExtraBold (rsms/inter v4.1, OFL); Georgia for FAST hooks |
 | Logos | `D:\Editing Project\Diorin\Logo\` (`Logo_Color.png` = rose; `Logo-Black.png` is actually **cream**; icon = top 425 px of it) |
-| Brain | `30-Businesses/diorin/` (hot, context, execution, footage map, backlog) |
+| Brain | `35-Work-for-Others/diorin/` (hot, context, execution, footage map, backlog) |
 
 Tools: ffmpeg/ffprobe, Python 3.12 + Pillow + numpy (`PYTHONIOENCODING=utf-8` — ₹ breaks cp1252), Node 22 + `npx.cmd --yes hyperframes@0.8.151` (HyperFrames skills in `~/.claude/skills/hyperframes*`).
 
@@ -55,7 +55,7 @@ Tools: ffmpeg/ffprobe, Python 3.12 + Pillow + numpy (`PYTHONIOENCODING=utf-8` �
 **R13 · Dated wording.** "Diwali Sale" one setting (`SALE` in `v4_render.py`) — remove after 31 Oct. Karwa Chauth / Bhai Dooj copy only until their pause dates (brain tasks).
 
 ## PREMIUM process (a batch)
-1. **Read first:** brain `30-Businesses/diorin/Diorin hot.md`, `VIDEO-REGISTRY.csv`, backlog. Ask Parth everything **before** starting; give him the **exact number** of videos.
+1. **Read first:** brain `35-Work-for-Others/diorin/Diorin hot.md`, `VIDEO-REGISTRY.csv`, backlog. Ask Parth everything **before** starting; give him the **exact number** of videos.
 2. **Shot maps (parallel agents, read-only):** brief `_edits\_hf\ANALYST-BRIEF.md` → `analysis\<ID>.json` (clean `segs`, shots with product y/x, `product_parts`, `free_bands` + bg, `creator_text` windows, `speech`, end-card `still`). 3 agents × ~8 videos.
 3. **Hero products** for lookbooks (one agent): frame vs site photo, live price, page features.
 4. **Copy:** add each video to `COPY` in `hf_plan.py` (slug, product, music, lead + big hook with `[highlight]`, rows from the page, optional `voice`, `no_name`).

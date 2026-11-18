@@ -16,7 +16,7 @@ Up: [[15-People/People|People]]
 
 ## My notes (Parth writes here)
 - **Mentor.** Sessions and lessons: [[60-Learning/mentors/mehul/Mentor Mehul|mentor notes]].
-- **Co-founder** of [[30-Businesses/mlabs-growth/MLabs Growth|MLabs Growth]] and [[30-Businesses/hivebundles/HiveBundles|HiveBundles]] with Parth Shingala and Parth Bhanderi. **Owner** of [[30-Businesses/diorin/Diorin|Diorin]], where Parth works part-time.
+- **Co-founder** of [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]] and [[30-Ventures/hivebundles/HiveBundles|HiveBundles]] with Parth Shingala and Parth Bhanderi. **Owner** of [[35-Work-for-Others/diorin/Diorin|Diorin]], where Parth works part-time.
 - **His brain** (read-only): `E:\Business\Brains\mehul_brain` (pulled from GitHub).
 - **Not copied on purpose:** his personal folder `04-Me` (self-data, weaknesses, failures, successes, learning notes). Mehul stopped sharing it on GitHub on 2026-10-09. Ask him before using it.
 - **His advice is source material.** It becomes my rule only when I decide it, in a Decision note.

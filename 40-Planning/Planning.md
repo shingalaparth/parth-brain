@@ -5,14 +5,14 @@ type: index
 summary: The one place for projects, tasks and reviews of every business; each task is tagged with its business (area).
 status: active
 created: 2026-10-13
-updated: 2026-11-03
+updated: 2026-11-18
 visibility: private
 ---
 Up: [[MAP|Map]]
 
 # Planning
 
-**One task system for all businesses.** Every task and project has `area:` = the business folder name (`mlabs-growth`, `hivebundles`, `diorin`, or `me` for personal). The Home page shows all of them together, and each business page shows only its own.
+**One task system for all businesses.** Every task and project has `area:` = the venture or client folder name (`mlabs-growth`, `hivebundles`, `menumeets`, `diorin`, …, or `me` for personal). The Home page shows all of them together, and each business page shows only its own.
 
 | Folder | What's inside |
 |---|---|
@@ -21,4 +21,4 @@ Up: [[MAP|Map]]
 | [[40-Planning/reviews/Reviews\|Reviews]] | Weekly / monthly reviews |
 | `40-Planning/daily/` | Daily notes `YYYY-MM-DD.md` (Obsidian Daily notes, template `90-System/templates/daily`) |
 
-Goals live in [[20-Goals/Goals|20-Goals]]. New business ideas go in [[30-Businesses/_ideas/Ideas|the ideas pipeline]], not here; an idea becomes a project only once you decide to build it.
+Goals live in [[20-Goals/Goals|20-Goals]]. New business ideas go in [[30-Ventures/_ideas/Ideas|the ideas pipeline]], not here; an idea becomes a project only once you decide to build it.

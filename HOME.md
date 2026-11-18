@@ -5,7 +5,7 @@ type: dashboard
 summary: Open this first — today's tasks, all businesses, goals, waiting items and where to put things.
 status: active
 created: 2026-10-13
-updated: 2026-11-03
+updated: 2026-11-18
 visibility: private
 ---
 # Home
@@ -17,8 +17,11 @@ What is live: [[HOT]] · Folder map: [[MAP]] · Every note with a one-line summa
 ## Today
 ![[90-System/views/Today.base]]
 
-## My businesses
-![[90-System/views/Businesses.base]]
+## My ventures
+![[90-System/views/Businesses.base#Ventures]]
+
+## Work for others (Diorin + clients)
+![[90-System/views/Businesses.base#Work for others]]
 
 ## People
 - [[15-People/parth-bhanderi|Parth Bhanderi]]: best friend, co-founder
@@ -36,7 +39,7 @@ What is live: [[HOT]] · Folder map: [[MAP]] · Every note with a one-line summa
 - [[90-System/views/Backlog.base|Backlog]]: all to-do tasks
 - [[90-System/views/Active Projects.base|Active projects]]
 - [[90-System/views/Review.base|Review]]: done, needs checking
-- [[30-Businesses/_ideas/Ideas|Business ideas]]
+- [[30-Ventures/_ideas/Ideas|Business ideas]]
 - [[50-How-To/ai-skills|AI skills]]: what each Claude/Codex skill does
 
 ## Where do I put this?
@@ -48,8 +51,10 @@ Full guide with file names and the add tool: [[90-System/how-to-add-data|How to 
 | Something about me: health, money, habits, history | `10-Me` |
 | Something about a person: friend, partner, mentor | `15-People/<name>` |
 | A goal or a money number | `20-Goals` |
-| Information about a business | `30-Businesses/<business>/` |
-| A new business idea | `30-Businesses/_ideas/` |
+| Information about my own business | `30-Ventures/<venture>/` |
+| Information about a business I work for (Diorin) | `35-Work-for-Others/<business>/` |
+| Information about a client job | `35-Work-for-Others/clients/<client>/` |
+| A new business idea | `30-Ventures/_ideas/` |
 | A task or a project, for any business | `40-Planning` (tag it with `area: <business>`) |
 | A method I will use again in many businesses | `50-How-To` |
 | A new AI skill (or one from Mehul) | `.claude/skills/`, then run the skills tool (see [[50-How-To/ai-skills\|AI skills]]) |

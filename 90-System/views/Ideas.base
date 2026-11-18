@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("30-Businesses/_ideas")
+    - file.inFolder("30-Ventures/_ideas")
     - 'type == "idea"'
 views:
   - type: table

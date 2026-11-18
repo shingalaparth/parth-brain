@@ -5,7 +5,7 @@ type: schema
 summary: "Which properties each note type must have."
 status: active
 created: 2026-10-13
-updated: 2026-11-03
+updated: 2026-11-18
 visibility: private
 ---
 Up: [[90-System/System|System]]
@@ -24,8 +24,8 @@ Common: `id, title, type, status, created, updated, visibility` + `summary` (one
 | source | `origin, captured, classification, review` |
 | content | `content_state (draft|ready|published), url, proof` |
 | mentor-session | `mentor, date` |
-| business (`30-Businesses/<business>/<Business>.md`, the folder note) | `relationship` (own / work-for / client), `business_owner`, `my_role`, `stage` (idea / testing / building / scaling / paused / closed), `area`, `website?`, `monthly_revenue?`, `next_step?` |
-| idea (`30-Businesses/_ideas/`) | `stage`, `score_money/market/fit/effort/total` (1–5 each), `partners`, `next_test` |
+| business (`30-Ventures/<business>/<Business>.md` if own, `35-Work-for-Others/<business>/<Business>.md` if work-for, `35-Work-for-Others/clients/<client>/<Client>.md` if client; the folder note) | `relationship` (own / work-for / client), `business_owner`, `my_role`, `stage` (idea / testing / building / scaling / paused / closed), `area`, `website?`, `monthly_revenue?`, `next_step?` |
+| idea (`30-Ventures/_ideas/`) | `stage`, `score_money/market/fit/effort/total` (1–5 each), `partners`, `next_test` |
 | scoreboard | common only (monthly money table in the body) |
 | person (`15-People/`) | `aliases`, `relationship`; body: "My notes" + `from-mehul` blocks (`people-sources.csv`) |
 | decision (`40-Planning/decisions/`) | + `area` |
@@ -34,4 +34,4 @@ Common: `id, title, type, status, created, updated, visibility` + `summary` (one
 | note (inbox, business notes) | + `area` for business notes |
 | index / hot / dashboard / profile / history / context / evidence / strategy / execution / method / mentor / rules / schema / registry / guide | common only |
 
-**Allowed types** are exactly the ones in this table (`brain.py` warns on any other). `area` must be a business folder name, `me` or `all` (`brain.py` errors otherwise). A new type: add it here, to `TYPES` in `brain.py`, as a template and as a kind in `add.py` — see [[90-System/how-to-add-data|How to add data]].
+**Allowed types** are exactly the ones in this table (`brain.py` warns on any other). `area` must be a venture or client folder name, `me` or `all` (`brain.py` errors otherwise). A new type: add it here, to `TYPES` in `brain.py`, as a template and as a kind in `add.py` — see [[90-System/how-to-add-data|How to add data]].
