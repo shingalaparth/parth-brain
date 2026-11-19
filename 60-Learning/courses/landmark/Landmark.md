@@ -5,7 +5,7 @@ type: index
 summary: "Landmark: the international personal-development company. My path: the Forum (done Oct 2026), the seminar series next, the Advanced Course and a leadership program later."
 status: active
 created: "2026-11-19"
-updated: "2026-11-19"
+updated: 2026-11-19
 visibility: private
 ---
 Up: [[60-Learning/courses/Courses|Courses]]
@@ -18,7 +18,7 @@ Up: [[60-Learning/courses/Courses|Courses]]
 | Step | Course | State |
 |---|---|---|
 | 1 | [[60-Learning/courses/landmark/forum/The Landmark Forum|the Landmark Forum]] | **completed**, 23–25 Oct 2026 |
-| 2 | Seminar series (commitment and integrity, after the Forum) | next; dates not recorded yet |
+| 2 | Seminar series (commitment and integrity, after the Forum) | **attending**: session on 2026-11-19, 8–10 pm ([[10-Me/journal/2026/2026-11/2026-11-19\|19 Nov journal]]) |
 | 3 | The Landmark Advanced Course | planned (my interest; not booked) |
 | 4 | A leadership program | planned (my interest; not booked) |
 

@@ -3,7 +3,7 @@ id: f802aa05-b170-4463-b6d0-7ed001196db0
 title: Pattern report
 type: registry
 summary: "How often each story, racket, filter and excuse ran, by week, month, year and all time, plus integrity. Generated from the journal by patterns.py."
-data_fingerprint: a83af9e199d5f519
+data_fingerprint: 6eced668c5dcb7e6
 generated: 2026-11-19
 status: active
 created: 2026-11-19
@@ -14,15 +14,15 @@ Up: [[10-Me/patterns/Patterns|Patterns]]
 
 # Pattern report
 
-**Generated from the journal by `patterns.py report` on 2026-11-19. Do not edit by hand.** 0 journal days written. "Ran" = days the pattern showed up. "Caught" = days I caught it and took the new action.
+**Generated from the journal by `patterns.py report` on 2026-11-19. Do not edit by hand.** 1 journal days written (2026-11-18 → 2026-11-19). "Ran" = days the pattern showed up. "Caught" = days I caught it and took the new action.
 
 ## At a glance
 | Period | Days journaled | Patterns ran | Caught | Top racket | Top story | Top excuse | Integrity (kept/made) |
 |---|---|---|---|---|---|---|---|
-| **This week** (2026-W47) | 0 | 0 | 0 | — | — | — | — |
-| **This month** (November 2026) | 0 | 0 | 0 | — | — | — | — |
-| **This year** (2026) | 0 | 0 | 0 | — | — | — | — |
-| **All time** (since 2026-11-18) | 0 | 0 | 0 | — | — | — | — |
+| **This week** (2026-W47) | 1 | 0 | 0 | — | — | — | — |
+| **This month** (November 2026) | 1 | 0 | 0 | — | — | — | — |
+| **This year** (2026) | 1 | 0 | 0 | — | — | — | — |
+| **All time** (since 2026-11-18) | 1 | 0 | 0 | — | — | — | — |
 
 ## Most run, by kind
 Sorted by how often each ran in all time. Focus next week on the top one, and plan its new action before it runs again.
@@ -66,7 +66,7 @@ How many days each pattern ran. A pattern getting weaker = the new action is wor
 | 2026-W44 | 0 | — |
 | 2026-W45 | 0 | — |
 | 2026-W46 | 0 | — |
-| 2026-W47 | 0 | — |
+| 2026-W47 | 1 | — |
 
 ## Quiet for 30+ days
 - None yet.

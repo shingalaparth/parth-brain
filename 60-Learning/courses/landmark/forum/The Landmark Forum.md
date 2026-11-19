@@ -12,7 +12,7 @@ paid_by: "Loan from Bhautik Vekariya (fuva)"
 area: me
 status: active
 created: "2026-11-19"
-updated: "2026-11-19"
+updated: 2026-11-19
 visibility: private
 ---
 Up: [[60-Learning/courses/landmark/Landmark|Landmark]]
@@ -25,7 +25,8 @@ Up: [[60-Learning/courses/landmark/Landmark|Landmark]]
 - **Provider:** [[60-Learning/courses/landmark/Landmark|Landmark]]
 - **Dates:** 23, 24 and 25 October 2026 (3 full days), plus one 4-hour session as the last part. I count these as the 4 rounds; finishing them means I graduated from the Forum. *(What exactly the "4 rounds" are: to confirm.)*
 - **Cost:** ₹26,000. I did not have the money, so I borrowed it from [[15-People/bhautik-vekariya|Bhautik fuva]]. The loan is in [[20-Goals/money-scoreboard|the money scoreboard]].
-- **Next:** the seminar series, about commitment and integrity and talking into the future. Dates are not recorded yet.
+- **Next:** the seminar series, about commitment and integrity and talking into the future.
+  - **Sessions attended:** 2026-11-19, 8–10 pm, the "commitment seminar" ([[10-Me/journal/2026/2026-11/2026-11-19|19 Nov journal]]). Content not recorded yet.
 
 ## How I joined
 Bhautik fuva told me to do this course. I did not have the money. We talked and negotiated for about 2 hours. My honest first thought was that this was **"a pure MLM marketing fraud program"**, and that he was convincing me with "if you want to be successful, join". In the end I told him: if you give me the ₹26,000, I will join. He gave it, and I joined.
