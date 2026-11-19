@@ -1,0 +1,18 @@
+filters:
+  and:
+    - file.inFolder("60-Learning/courses")
+    - 'type == "course"'
+views:
+  - type: table
+    name: Courses
+    order:
+      - title
+      - provider
+      - course_state
+      - started
+      - finished
+      - cost
+      - summary
+    sort:
+      - property: started
+        direction: DESC

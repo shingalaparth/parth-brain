@@ -24,7 +24,7 @@ Chain for every topic: **context → evidence → interpretation → decision �
   - `20-Goals`: goals + money scoreboard
   - `30-Ventures`: Parth's own ventures (`relationship: own`), one folder each, plus `_ideas/`
   - `35-Work-for-Others`: other people's businesses Parth works for (`work-for`, e.g. Diorin), one folder each; `clients/` inside it holds client jobs (`client`, e.g. Trivara)
-  - `40-Planning`: owns all task, project and decision status, for every business (`tasks/`, `projects/`, `decisions/`, `reviews/`, `daily/`)
+  - `40-Planning`: owns all task, project and decision status, for every business (`tasks/`, `projects/`, `decisions/`, `reviews/`). The daily record is the journal in `10-Me/journal/`
   - `50-How-To`: methods reused across businesses
   - `60-Learning`: `lessons/` (one note per lesson) and `mentors/<name>/` (sessions)
   - `90-System`, `99-Archive`

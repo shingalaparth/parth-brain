@@ -8,28 +8,28 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:30-Ventures/mlabs-growth",
+      "query": "path:30-Businesses/mlabs-growth",
       "color": {
         "a": 1,
         "rgb": 16436245
       }
     },
     {
-      "query": "path:30-Ventures/hivebundles",
+      "query": "path:30-Businesses/hivebundles",
       "color": {
         "a": 1,
         "rgb": 16088064
       }
     },
     {
-      "query": "path:35-Work-for-Others/diorin",
+      "query": "path:30-Businesses/diorin",
       "color": {
         "a": 1,
         "rgb": 12092939
       }
     },
     {
-      "query": "path:30-Ventures/_ideas",
+      "query": "path:30-Businesses/_ideas",
       "color": {
         "a": 1,
         "rgb": 10233776
@@ -102,6 +102,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.6245787179458039,
+  "scale": 1.096878063586672,
   "close": true
 }

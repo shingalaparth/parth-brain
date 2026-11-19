@@ -1,6 +1,6 @@
 {
-  "folder": "40-Planning/daily",
-  "format": "YYYY-MM-DD",
-  "template": "90-System/templates/daily",
+  "folder": "10-Me/journal",
+  "format": "YYYY/YYYY-MM/YYYY-MM-DD",
+  "template": "90-System/templates/journal",
   "autorun": false
 }

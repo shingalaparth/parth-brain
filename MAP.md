@@ -5,7 +5,7 @@ type: index
 summary: Map of every top folder — what it holds and where to start.
 status: active
 created: 2026-10-13
-updated: 2026-11-18
+updated: 2026-11-19
 visibility: private
 ---
 # Vault map
@@ -15,14 +15,14 @@ Start at [[HOME|Home]]. Routine: [[HOW TO USE|How to use my brain]]. The numbers
 | Folder | Holds | Start |
 |---|---|---|
 | `00-Inbox` | Quick captures, sorted weekly | [[00-Inbox/Inbox\|Inbox]] |
-| `10-Me` | Parth: profile, working style, history, life areas | [[10-Me/Me\|Me]] |
+| `10-Me` | Parth: profile, working style, history, life areas, daily journal, patterns | [[10-Me/Me\|Me]] |
 | `15-People` | Partners, friends, mentors: one note each | [[15-People/People\|People]] |
 | `20-Goals` | Millionaire goal, goal ladder, money scoreboard | [[20-Goals/Goals\|Goals]] |
 | `30-Ventures` | My own ventures, one folder each (MLabs Growth, HiveBundles, Techyy Trio, MenuMeets) + ideas pipeline | [[30-Ventures/Ventures\|Ventures]] |
 | `35-Work-for-Others` | Other people's businesses: where I work (Diorin) and, in `clients/`, paid client jobs (Trivara) | [[35-Work-for-Others/Work for Others\|Work for Others]] |
 | `40-Planning` | Projects, tasks, reviews for all ventures and clients (owns task status) | [[40-Planning/Planning\|Planning]] |
 | `50-How-To` | Methods reused in every business | [[50-How-To/How-To\|How-To]] |
-| `60-Learning` | Mentors, courses, lessons | [[60-Learning/Learning\|Learning]] |
+| `60-Learning` | Mentors, courses (Landmark …), lessons | [[60-Learning/Learning\|Learning]] |
 | `90-System` | Rules, schema, templates, views, imports, tools | [[90-System/System\|System]] |
 | `99-Archive` | Superseded records (never deleted) | — |
 

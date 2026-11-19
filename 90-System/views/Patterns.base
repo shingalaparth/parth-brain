@@ -1,0 +1,16 @@
+filters:
+  and:
+    - file.inFolder("10-Me/patterns")
+    - 'type == "pattern"'
+views:
+  - type: table
+    name: Patterns
+    order:
+      - title
+      - kind
+      - pattern_state
+      - first_seen
+      - summary
+    sort:
+      - property: kind
+        direction: ASC

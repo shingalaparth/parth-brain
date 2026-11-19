@@ -1,0 +1,33 @@
+filters:
+  and:
+    - file.inFolder("10-Me/journal")
+    - 'type == "journal"'
+views:
+  - type: table
+    name: Recent
+    order:
+      - file.name
+      - mood
+      - energy
+      - sleep_hours
+      - work_hours
+      - promises_made
+      - promises_kept
+      - patterns
+      - summary
+    sort:
+      - property: file.name
+        direction: DESC
+    limit: 31
+  - type: table
+    name: All entries
+    order:
+      - file.name
+      - mood
+      - energy
+      - areas
+      - people
+      - summary
+    sort:
+      - property: file.name
+        direction: DESC

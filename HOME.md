@@ -5,7 +5,7 @@ type: dashboard
 summary: Open this first — today's tasks, all businesses, goals, waiting items and where to put things.
 status: active
 created: 2026-10-13
-updated: 2026-11-18
+updated: 2026-11-19
 visibility: private
 ---
 # Home
@@ -36,6 +36,8 @@ What is live: [[HOT]] · Folder map: [[MAP]] · Every note with a one-line summa
 ![[90-System/views/Waiting.base]]
 
 ## More views
+- [[10-Me/journal/Journal|Journal]]: one entry per day, with month and year summaries
+- [[10-Me/patterns/Pattern report|Pattern report]]: which racket, story and excuse ran most this week, month and year
 - [[90-System/views/Backlog.base|Backlog]]: all to-do tasks
 - [[90-System/views/Active Projects.base|Active projects]]
 - [[90-System/views/Review.base|Review]]: done, needs checking
@@ -49,6 +51,7 @@ Full guide with file names and the add tool: [[90-System/how-to-add-data|How to 
 |---|---|
 | A quick thought, not sure where it goes | `00-Inbox` |
 | Something about me: health, money, habits, history | `10-Me` |
+| How my day went (at night) | `10-Me/journal` (say "journal: today I …") |
 | Something about a person: friend, partner, mentor | `15-People/<name>` |
 | A goal or a money number | `20-Goals` |
 | Information about my own business | `30-Ventures/<venture>/` |
@@ -62,6 +65,6 @@ Full guide with file names and the add tool: [[90-System/how-to-add-data|How to 
 | Old stuff I don't need now | `99-Archive` (never delete) |
 
 ## Rhythm
-- **Daily:** empty `00-Inbox`, pick today's tasks, write progress in the daily note.
+- **Daily:** empty `00-Inbox`, pick today's tasks. At night, tell the AI how the day went: it writes the journal.
 - **Weekly:** what got done, what is stuck, what I learned, next week's top 3 ([[90-System/templates/weekly-review|template]]).
 - **Monthly:** fill [[20-Goals/money-scoreboard|the money scoreboard]], update each business's `stage` and `next_step`, check goals.

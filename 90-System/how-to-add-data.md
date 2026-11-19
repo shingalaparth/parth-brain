@@ -5,7 +5,7 @@ type: guide
 summary: The one guide for adding anything to the brain — where it goes, which template, how to name it, which values are allowed. Humans and AIs follow this.
 status: active
 created: 2026-11-03
-updated: 2026-11-18
+updated: 2026-11-19
 visibility: private
 ---
 Up: [[90-System/System|System]]
@@ -50,7 +50,11 @@ Up: [[90-System/System|System]]
 | One thing to do | `task --area <b> [--due YYYY-MM-DD]` | `40-Planning/tasks/` | `2026-11-03-short-title.md` |
 | A decision I made (and why) | `decision --area <b>` | `40-Planning/decisions/` | `2026-11-03-short-title.md` |
 | My weekly / monthly review | `weekly-review` / `monthly-review` | `40-Planning/reviews/` | `2026-W45-weekly-review.md` / `2026-11-monthly-review.md` |
-| Today's notes | Obsidian **Daily notes** button | `40-Planning/daily/` | `2026-11-03.md` |
+| How my day went (journal, written at night) | `journal today` (or Obsidian **Daily notes** button) | `10-Me/journal/YYYY/YYYY-MM/` (month and year notes made for you) | `2026-11-03.md` |
+| A course or program I take (Landmark Forum, Advanced Course, …) | `course --provider <p> --state planned/enrolled/attending/completed` | `60-Learning/courses/<provider>/<course>/` (provider folder made on first use) | `<Course Title>.md` |
+| Notes from a course (ideas, handouts) | — new note in the course folder, then `add.py fill` | `60-Learning/courses/<provider>/<course>/` | `short-title.md` |
+| A pattern that runs me (story, racket, filter, looking good, excuse, identity, winning formula) | `pattern --as <kind>` | `10-Me/patterns/<kind folder>/` (one readable page per kind + counts: `patterns.py report` → `Rackets.md`, … and `Pattern report.md`) | `<kind>-short-title.md` |
+| A loan / money I owe | — add a row | `20-Goals/money-scoreboard.md` → What I owe | — |
 | A lesson (from a mistake, book, course, video) | `lesson --area <b or me>` | `60-Learning/lessons/` | `2026-11-03-short-title.md` |
 | What my mentor told me | `mentor-session --area <b> [--mentor mehul]` | `60-Learning/mentors/<mentor>/` | `2026-11-03-short-title.md` |
 | A method I will reuse in many businesses | `method` | `50-How-To/` | `short-title.md` |

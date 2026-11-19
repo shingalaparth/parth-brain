@@ -2,6 +2,9 @@
 
   python 90-System/tools/add.py kinds                                  list what you can add and where it goes
   python 90-System/tools/add.py new <kind> "<Title>" [options]         create the note (id, dates, Up link, area filled)
+  python 90-System/tools/add.py new journal today|yesterday|YYYY-MM-DD  today's journal entry (makes the month/year notes too)
+  python 90-System/tools/add.py new course "The Landmark Forum" --provider landmark --state completed
+  python 90-System/tools/add.py new pattern "Irritated when Mom interrupts my call" --as racket
   python 90-System/tools/add.py fill                                   give an id to notes made by hand in Obsidian
 
 Options: --area <business|me|all>  --business <folder>  --section context|evidence|strategy|execution
@@ -45,6 +48,9 @@ KINDS = {
     'mentor-session': ('mentor-session', '60-Learning/mentors/{mentor}', '{date}-{slug}', None, True),
     'method':         ('method',         '50-How-To',             '{slug}',        None,        False),
     'inbox':          ('inbox',          '00-Inbox',              '{date}-{slug}', None,        False),
+    'course':         ('course',         '60-Learning/courses/<provider>/<slug>', '{title}', None, False),
+    'pattern':        ('pattern',        '10-Me/patterns/<kind dir>', '<as>-{slug}', None,      False),
+    'journal':        ('journal',        '10-Me/journal/YYYY/YYYY-MM', 'YYYY-MM-DD', None,   False),
     'note':           ('business-note',  '{bizroot}/{business}/{section}', '{dated}{slug}', '{btitle} {section}', False),
     'business':       ('business',       '30-Ventures|35-Work-for-Others[/clients]/{slug}', '{title}', None,  False),
 }
@@ -52,7 +58,7 @@ SECTIONS = {'context': False, 'evidence': True, 'strategy': False, 'execution': 
 
 
 def slugify(title):
-    s = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')
+    s = re.sub(r'[^a-z0-9]+', '-', re.sub(r"['’]", '', title.lower())).strip('-')   # can't -> cant
     return s[:60].rstrip('-') or 'note'
 
 
@@ -70,7 +76,7 @@ def field(fm, key):
 def folder_note(folder):
     """The folder's own note: the .md file in it whose type is index or business."""
     for p in sorted(folder.glob('*.md')):
-        if field(frontmatter(p)[1], 'type') in ('index', 'business', 'mentor'): return p
+        if field(frontmatter(p)[1], 'type') in ('index', 'business', 'mentor', 'journal-period', 'course'): return p
     return None
 
 
@@ -127,6 +133,9 @@ def q(s):
 
 def new(kind, title, o):
     if kind not in KINDS: sys.exit(f'unknown kind "{kind}". Run: add.py kinds')
+    if kind == 'journal': return new_journal(title, o)
+    if kind == 'course': return new_course(title, slugify(title), o)
+    if kind == 'pattern': return new_pattern(title, slugify(title), o)
     template, folder_pat, name_pat, fn_title, needs_area = KINDS[kind]
     slug = slugify(title)
     area = o.get('area')
@@ -192,6 +201,7 @@ def new_business(title, slug, o):
 
 def fill():
     """Give a UUID to notes created by hand (id: empty) and set missing created/updated."""
+    journal_fill()
     n = 0
     for p in VAULT.rglob('*.md'):
         parts = set(p.relative_to(VAULT).parts)
@@ -202,6 +212,119 @@ def fill():
         if re.search(r'^id:\s*$', fm, re.M): new_t = re.sub(r'^id:\s*$', f'id: {uuid.uuid4()}', new_t, count=1, flags=re.M)
         if new_t != t: p.write_text(new_t, encoding='utf-8'); n += 1; print(f'id added: {p.relative_to(VAULT).as_posix()}')
     print(f'{n} notes given an id')
+
+
+# ---------- courses: 60-Learning/courses/<provider>/<course>/<Course>.md ----------
+COURSES = VAULT / '60-Learning' / 'courses'
+COURSE_STATES = ('planned', 'enrolled', 'attending', 'completed', 'dropped')
+
+
+def new_course(title, slug, o):
+    prov = o.get('provider')
+    if not prov: sys.exit('course needs --provider <folder>, e.g. --provider landmark')
+    prov = slugify(prov)
+    pdir = COURSES / prov
+    if not pdir.exists():
+        make_folder_note(pdir, o.get('provider-title', prov.replace('-', ' ').title()), folder_note(COURSES))
+    folder = pdir / slug
+    if folder.exists(): sys.exit(f'{folder.relative_to(VAULT).as_posix()} already exists: update it instead')
+    state = o.get('state', 'planned')
+    if state not in COURSE_STATES: sys.exit(f'--state must be one of {COURSE_STATES}')
+    folder.mkdir(parents=True)
+    path = folder / f'{title}.md'
+    text = render('course', title, {'summary': q(o['summary']) if o.get('summary') else None,
+                                    'provider': prov, 'course_state': state})
+    path.write_text(set_up(text, folder_note(pdir)), encoding='utf-8')
+    print(f'created {path.relative_to(VAULT).as_posix()}')
+    return path
+
+
+# ---------- patterns: 10-Me/patterns/<kind>-<slug>.md (rackets, stories, filters ...) ----------
+PATTERNS = VAULT / '10-Me' / 'patterns'
+PATTERN_KINDS = ('story', 'racket', 'filter', 'looking-good', 'excuse', 'identity', 'winning-formula')
+
+
+def new_pattern(title, slug, o):
+    k = o.get('as')
+    if k not in PATTERN_KINDS: sys.exit(f'pattern needs --as one of {PATTERN_KINDS}')
+    sys.path.insert(0, str(Path(__file__).parent)); import patterns as pt
+    pt.VAULT = VAULT; pt.JOURNAL = VAULT / '10-Me' / 'journal'; pt.PATTERNS = PATTERNS; pt.REPORT = PATTERNS / 'Pattern report.md'
+    path = PATTERNS / pt.KIND_DIR[k] / f'{k}-{slug}.md'
+    if list(PATTERNS.rglob(path.name)): sys.exit(f'{path.stem} already exists: add to it instead')
+    if path.exists(): sys.exit(f'{path.relative_to(VAULT).as_posix()} already exists: add to it instead')
+    path.parent.mkdir(parents=True, exist_ok=True)
+    text = render('pattern', title, {'summary': q(o['summary']) if o.get('summary') else None, 'kind': k,
+                                     'pattern_state': o.get('state', 'candidate'), 'source': q(o['source']) if o.get('source') else None})
+    text = text.replace('SLUG', path.stem).replace('[[KIND-PAGE]]', f'[[10-Me/patterns/{pt.KIND_DIR[k]}/{pt.KIND_PAGE[k]}|{pt.KIND_PAGE[k]}]]')
+    path.write_text(text, encoding='utf-8')
+    pt.report()   # the kind page and counts now include it
+    print(f'created {path.relative_to(VAULT).as_posix()}  (journal entries list it as: {path.stem})')
+    return path
+
+
+# ---------- journal: 10-Me/journal/YYYY/YYYY-MM/YYYY-MM-DD.md ----------
+JOURNAL = VAULT / '10-Me' / 'journal'
+ENTRY_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+
+
+def journal_date(s):
+    s = (s or 'today').strip().lower()
+    if s == 'today': return TODAY
+    if s == 'yesterday': return TODAY - datetime.timedelta(days=1)
+    try: return datetime.date.fromisoformat(s)
+    except ValueError: sys.exit('journal date must be today, yesterday or YYYY-MM-DD')
+
+
+def date_tokens(t, d):
+    """Fill the Obsidian-style {{date:...}} tokens the journal templates use, for date d."""
+    for tok, val in [('{{date:dddd, D MMMM YYYY}}', f'{d:%A}, {d.day} {d:%B %Y}'), ('{{date:MMMM YYYY}}', f'{d:%B %Y}'),
+                     ('{{date:YYYY-MM-DD}}', d.isoformat()), ('{{date:YYYY-MM}}', f'{d:%Y-%m}'), ('{{date:YYYY}}', f'{d:%Y}'),
+                     ('{{date:dddd}}', f'{d:%A}')]:
+        t = t.replace(tok, val)
+    return t
+
+
+def journal_period(d, unit):
+    """The year note (2026/2026.md) or month note (2026/2026-11/2026-11.md); created on first use."""
+    year = JOURNAL / f'{d:%Y}'
+    folder, name, title = (year, f'{d:%Y}', f'{d:%Y}') if unit == 'year' else (year / f'{d:%Y-%m}', f'{d:%Y-%m}', f'{d:%B %Y}')
+    note = folder / f'{name}.md'
+    if note.exists(): return note
+    up = JOURNAL / 'Journal.md' if unit == 'year' else journal_period(d, 'year')
+    folder.mkdir(parents=True, exist_ok=True)
+    t = (TPL / 'journal-period.md').read_text(encoding='utf-8')
+    for k, v in {'{{title}}': title, '{{period}}': name, '{{unit}}': unit,
+                 '{{list_heading}}': 'Months' if unit == 'year' else 'Days',
+                 '{{list_type}}': 'journal-period' if unit == 'year' else 'journal',
+                 'FOLDER-PATH': folder.relative_to(VAULT).as_posix(), '{{date:YYYY-MM-DD}}': DAILY_FMT}.items():
+        t = t.replace(k, v)
+    t = re.sub(r'^id:\s*$', f'id: {uuid.uuid4()}', t, count=1, flags=re.M)
+    t = re.sub(r'^summary: ""$', 'summary: ' + q(f'Journal {title}: the {unit} summary and its ' + ('months.' if unit == 'year' else 'daily entries.')), t, count=1, flags=re.M)
+    note.write_text(set_up(t, up), encoding='utf-8')
+    print(f'created {note.relative_to(VAULT).as_posix()}')
+    return note
+
+
+def new_journal(when, o):
+    d = journal_date(when)
+    journal_period(d, 'month')
+    path = JOURNAL / f'{d:%Y}' / f'{d:%Y-%m}' / f'{d.isoformat()}.md'
+    if path.exists():
+        print(f'{path.relative_to(VAULT).as_posix()} already exists: add to it (one entry per day)'); return path
+    t = date_tokens((TPL / 'journal.md').read_text(encoding='utf-8'), d)
+    t = re.sub(r'^id:\s*$', f'id: {uuid.uuid4()}', t, count=1, flags=re.M)
+    t = re.sub(r'^(created|updated): .*$', lambda m: f'{m.group(1)}: "{DAILY_FMT}"', t, flags=re.M)
+    if o.get('summary'): t = re.sub(r'^summary: ""$', 'summary: ' + q(o['summary']), t, count=1, flags=re.M)
+    path.write_text(t, encoding='utf-8')
+    print(f'created {path.relative_to(VAULT).as_posix()}')
+    return path
+
+
+def journal_fill():
+    """Entries made with the Obsidian Daily notes button: create their missing month and year notes."""
+    if not JOURNAL.exists(): return
+    for p in JOURNAL.rglob('*.md'):
+        if ENTRY_RE.match(p.stem): journal_period(datetime.date.fromisoformat(p.stem), 'month')
 
 
 def kinds():
@@ -216,6 +339,7 @@ if __name__ == '__main__':
     if not a: print(__doc__); sys.exit(2)
     if a[0] == 'kinds': kinds()
     elif a[0] == 'fill': fill()
+    elif a[0] == 'new' and len(a) == 2 and a[1] == 'journal': new_journal('today', {})
     elif a[0] == 'new' and len(a) >= 3:
         opts = {}
         i = 3

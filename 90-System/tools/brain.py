@@ -22,19 +22,56 @@ COMMON = ['id', 'title', 'type', 'status', 'created', 'updated', 'visibility']
 BY_TYPE = {'task': ['state', 'owner', 'project', 'completion', 'verification'], 'project': ['state', 'owner', 'completion'],
            'goal': ['outcome', 'measure'], 'decision': ['reason', 'approved_by', 'effective'], 'learning': ['source', 'interpretation'],
            'source': ['origin', 'captured', 'classification'], 'business': ['relationship', 'business_owner', 'my_role', 'stage', 'area'],
-           'idea': ['stage']}
+           'idea': ['stage'], 'journal': ['date'], 'journal-period': ['period', 'unit'],
+           'course': ['provider', 'course_state'], 'pattern': ['kind', 'pattern_state', 'first_seen']}
 STATUS = {'active', 'stale', 'archived'}; VIS = {'private', 'shareable'}
 STATES = {'todo', 'doing', 'blocked', 'verify', 'done', 'canceled'}; VERIF = {'reported', 'verified', 'none'}
 STAGES = {'', 'idea', 'testing', 'building', 'scaling', 'paused', 'closed'}; RELS = {'own', 'work-for', 'client'}
 TYPES = {'index', 'hot', 'dashboard', 'business', 'idea', 'person', 'goal', 'scoreboard', 'task', 'project', 'decision', 'review',
          'daily', 'learning', 'mentor', 'mentor-session', 'method', 'note', 'context', 'evidence', 'strategy', 'execution', 'source',
-         'profile', 'history', 'registry', 'rules', 'schema', 'guide'}   # add a new type here AND in 90-System/schema.md
+         'profile', 'history', 'registry', 'rules', 'schema', 'guide', 'journal', 'journal-period', 'course', 'pattern'}   # add a new type here AND in 90-System/schema.md
 BIZ_ROOTS = {'30-Ventures': 'own', '35-Work-for-Others': 'work-for', '35-Work-for-Others/clients': 'client'}   # folder -> its relationship
 def biz_root(r):   # '35-Work-for-Others/clients/trivara/Trivara.md' -> '35-Work-for-Others/clients'
     return next((k for k in sorted(BIZ_ROOTS, key=len, reverse=True) if r.startswith(k + '/') and r.count('/') == k.count('/') + 2), None)
 def area_values():   # venture, work-for and client folder names + me + all
     return {p.name for r in BIZ_ROOTS if (VAULT / r).exists() for p in (VAULT / r).iterdir()
             if p.is_dir() and not p.name.startswith('_') and p.name != 'clients'} | {'me', 'all'}
+JOURNAL_PATH = re.compile(r'^10-Me/journal/(\d{4})/(\d{4}-\d{2})/(\d{4}-\d{2}-\d{2})\.md$')
+def journal_errors(r, meta, areas):   # one entry per day, filed as 10-Me/journal/YYYY/YYYY-MM/YYYY-MM-DD.md
+    e, m, d = [], JOURNAL_PATH.match(r), str(meta.get('date', ''))
+    if not m or not (m.group(3).startswith(m.group(2)) and m.group(2).startswith(m.group(1))):
+        e.append(f'{r}: a journal entry must be 10-Me/journal/YYYY/YYYY-MM/YYYY-MM-DD.md')
+    elif d != m.group(3): e.append(f'{r}: journal date {d} does not match the file name')
+    for k in ('mood', 'energy'):
+        v = meta.get(k)
+        if v not in (None, '') and v not in (1, 2, 3, 4, 5): e.append(f'{r}: {k} must be 1-5 (or empty)')
+    for a in meta.get('areas') or []:
+        if a not in areas: e.append(f'{r}: journal area "{a}" is not a venture/client folder, me or all')
+    if meta.get('visibility') != 'private': e.append(f'{r}: journal entries are always visibility: private')
+    for p in meta.get('patterns') or []:
+        if not list((VAULT / '10-Me' / 'patterns').rglob(f'{p}.md')): e.append(f'{r}: pattern "{p}" has no note in 10-Me/patterns (add.py new pattern)')
+    for p in meta.get('patterns_handled') or []:
+        if p not in (meta.get('patterns') or []): e.append(f'{r}: patterns_handled "{p}" is not in patterns (a pattern can only be caught on a day it ran)')
+    made, kept = meta.get('promises_made'), meta.get('promises_kept')
+    for k, v in (('promises_made', made), ('promises_kept', kept)):
+        if v not in (None, '') and (not isinstance(v, int) or v < 0): e.append(f'{r}: {k} must be a whole number (or empty)')
+    if isinstance(made, int) and isinstance(kept, int) and kept > made: e.append(f'{r}: promises_kept is more than promises_made')
+    return e
+PATTERN_KINDS = {'story', 'racket', 'filter', 'looking-good', 'excuse', 'identity', 'winning-formula'}
+KIND_DIR = {'racket': 'rackets', 'story': 'stories', 'excuse': 'excuses', 'filter': 'filters', 'looking-good': 'looking-good',
+            'identity': 'identity', 'winning-formula': 'winning-formula'}   # same as patterns.py
+PATTERN_STATES = {'candidate', 'active', 'dissolving', 'dissolved'}
+COURSE_STATES = ('planned', 'enrolled', 'attending', 'completed', 'dropped')
+def pattern_errors(r, meta):   # 10-Me/patterns/<kind>-<slug>.md
+    e = []
+    if meta.get('kind') not in PATTERN_KINDS: e.append(f'{r}: pattern kind must be one of {", ".join(sorted(PATTERN_KINDS))}')
+    elif not (r.startswith(f'10-Me/patterns/{KIND_DIR[meta["kind"]]}/') and Path(r).stem.startswith(meta['kind'] + '-')):
+        e.append(f'{r}: a {meta["kind"]} pattern must be 10-Me/patterns/{KIND_DIR[meta["kind"]]}/{meta["kind"]}-<name>.md')
+    if meta.get('pattern_state') not in PATTERN_STATES: e.append(f'{r}: pattern_state must be one of {", ".join(sorted(PATTERN_STATES))}')
+    return e
+def journal_warns(r, meta):
+    return [f'{r}: person "{p}" has no note in 15-People (add.py new person)' for p in meta.get('people') or []
+            if not (VAULT / '15-People' / f'{p}.md').exists()]
 WIKI = re.compile(r'(!?)\[\[([^\]|#^]+)(?:[#^][^\]|]*)?(?:\|[^\]]*)?\]\]')
 MDLINK = re.compile(r'\[[^\]]*\]\(([^)\s]+?)\)')
 
@@ -115,6 +152,10 @@ def check():
                 if meta.get('area') not in (None, '') and meta.get('area') not in AREAS:
                     errs.append(f'{r}: area "{meta.get("area")}" is not a business folder (use one of: {", ".join(sorted(AREAS))})')
                 if meta.get('type') in ('task', 'project', 'decision') and not meta.get('area'): warns.append(f'{r}: {meta.get("type")} has no area')
+                if meta.get('type') == 'journal': errs.extend(journal_errors(r, meta, AREAS)); warns.extend(journal_warns(r, meta))
+                if meta.get('type') == 'pattern': errs.extend(pattern_errors(r, meta))
+                if meta.get('type') == 'course' and meta.get('course_state') not in COURSE_STATES:
+                    errs.append(f'{r}: course_state must be one of {", ".join(COURSE_STATES)}')
                 up = re.search(r'^Up:.*?\[\[([^\]|#]+)', body, re.M)
                 if up and resolve(up.group(1), p) not in (None, 'AMBIGUOUS'): has_up.add(r)
         scan = '' if is_tpl else re.sub(r'`[^`\n]*`', '', text)   # ignore links shown as code
@@ -145,6 +186,13 @@ def check():
         import people
         warns += [f'people: {m}' for m in people.status(quiet=True)]
     except Exception as e: warns.append(f'skills: check failed ({e})')
+    try:   # the pattern report must match the journal (patterns.py)
+        import importlib.util as _iu
+        _sp = _iu.spec_from_file_location('patterns', Path(__file__).with_name('patterns.py')); _pm = _iu.module_from_spec(_sp); _sp.loader.exec_module(_pm)
+        _pm.VAULT, _pm.JOURNAL, _pm.PATTERNS = VAULT, VAULT / '10-Me' / 'journal', VAULT / '10-Me' / 'patterns'; _pm.REPORT = _pm.PATTERNS / 'Pattern report.md'
+        _why = _pm.stale()
+        if _why: warns.append(f'10-Me/patterns/Pattern report.md: {_why}')
+    except Exception as _e: warns.append(f'pattern report not checked: {_e}')
     for w in warns: print('WARN ', w)
     for e in errs: print('ERROR', e)
     print(f'checked {sum(1 for p in all_files if p.suffix == ".md")} notes · {len(errs)} errors · {len(warns)} warnings')

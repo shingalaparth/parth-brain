@@ -5,7 +5,7 @@ type: guide
 summary: Parth's routine for using the brain — what to do every day, every 2–3 days, every week, month, quarter and year, what to say to the AI, and the rules never to break.
 status: active
 created: 2026-11-03
-updated: 2026-11-18
+updated: 2026-11-19
 visibility: private
 ---
 # How to use my brain
@@ -22,7 +22,7 @@ Dashboard: [[HOME|Home]] · What is live: [[HOT]] · Folder map: [[MAP]] · Wher
 - [ ] **Do the work.** When a task is finished, tell the AI: *"mark task X done, proof: <file or link>"*. A task is done only with proof.
 - [ ] **New thing to do?** *"add a task for MLabs: …, due Friday"*
 - [ ] **A thought you don't want to lose?** *"put in inbox: …"*. Don't sort it now.
-- [ ] *(Optional)* Open today's **daily note** (Obsidian: Daily notes button) and write 3 lines: done, stuck, next.
+- [ ] **At night: journal.** Tell the AI how your day went: *"journal: today I …"*. It writes today's entry in the [[10-Me/journal/Journal|Journal]] and files tasks, lessons and money in their places.
 
 ## Every 2–3 days (10 minutes)
 - [ ] **Empty `00-Inbox`:** move each thought to its place, or ask the AI *"sort my inbox"*.
@@ -39,12 +39,13 @@ Dashboard: [[HOME|Home]] · What is live: [[HOT]] · Folder map: [[MAP]] · Wher
   - what you learned
   - next week's **top 3**
 - [ ] **Update each business's hot note** (`MLabs Growth hot`, `Diorin hot`…), so it says what is live now.
+- [ ] **Patterns:** open the [[10-Me/patterns/Pattern report|Pattern report]]. Which racket, story and excuse ran most this week? Pick **one focus pattern** for next week and decide its new action before it runs again.
 - [ ] **Turn big lessons into lesson notes:** *"add a lesson: …"*. In 5 years these become your playbook.
 - [ ] **Check the brain:** *"check my brain"*. It must say **0 errors**.
 
 ## Every month (1st of the month, 30 minutes)
 - [ ] **[[20-Goals/money-scoreboard|Money scoreboard]]:** add one row (income per business, saved, net worth) with real numbers.
-- [ ] **Monthly review:** *"start my monthly review"*.
+- [ ] **Monthly review:** *"start my monthly review"*. It includes *"write the journal summary for last month"*.
 - [ ] **Each business:** update its `stage` and `next_step` (Home → My ventures and Work for others show them).
 - [ ] **[[20-Goals/millionaire|Millionaire goal]]:** on track or not? What changes next month?
 - [ ] **Make decision notes** for every big choice this month: *"add a decision: …"*. Write the why, and when to check it.
@@ -57,7 +58,7 @@ Dashboard: [[HOME|Home]] · What is live: [[HOT]] · Folder map: [[MAP]] · Wher
 
 ## Every year (January)
 - [ ] Move `done` and `canceled` tasks older than a year to `99-Archive/tasks-<year>/`.
-- [ ] Write the year's review: money, businesses, best and worst decisions, top lessons.
+- [ ] Write the year's review: money, businesses, best and worst decisions, top lessons. Also say *"write the journal summary for the year"*.
 - [ ] Set next year's targets in the millionaire goal ladder.
 
 ---
@@ -74,6 +75,10 @@ Dashboard: [[HOME|Home]] · What is live: [[HOT]] · Folder map: [[MAP]] · Wher
 | Note what Mehul said | "add a mentor session with Mehul: …" |
 | Add a person | "add a person: <name>, my <relationship>" |
 | Update from Mehul's brain | "refresh people" · "check skills" · "what changed in Mehul's brain for me?" |
+| Write today's journal | "journal: today I …" (at night; say "journal for yesterday: …" after midnight) |
+| See my patterns | "what racket ran most this month?" · "which excuse do I give most?" · "how is my integrity this week?" · "show my pattern report" |
+| Add a course | "add a course: Landmark Advanced Course, I enrolled" |
+| Read back my days | "what did I do last week?" · "how was my mood this month?" |
 | Make sure all is fine | "check my brain" |
 
 The AI follows [[90-System/how-to-add-data|How to add data]]. It puts things in the right place and never commits or pushes to GitHub.

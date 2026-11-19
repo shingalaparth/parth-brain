@@ -19,6 +19,6 @@ Up: [[MAP|Map]]
 | [[40-Planning/projects/Projects\|Projects]] | Bigger outcomes made of many tasks |
 | [[40-Planning/tasks/Tasks\|Tasks]] | One note per task. States: todo · doing · blocked · verify · done · canceled |
 | [[40-Planning/reviews/Reviews\|Reviews]] | Weekly / monthly reviews |
-| `40-Planning/daily/` | Daily notes `YYYY-MM-DD.md` (Obsidian Daily notes, template `90-System/templates/daily`) |
+| Daily notes | Moved: the day is written in the [[10-Me/journal/Journal|Journal]] (`10-Me/journal/`), the one daily file |
 
 Goals live in [[20-Goals/Goals|20-Goals]]. New business ideas go in [[30-Ventures/_ideas/Ideas|the ideas pipeline]], not here; an idea becomes a project only once you decide to build it.
