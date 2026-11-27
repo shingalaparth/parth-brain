@@ -15,3 +15,10 @@ __pycache__/
 
 # Codex reads .agents/skills, a junction to .claude/skills (one real copy, tracked there)
 .agents/
+
+# Money data never lives in this vault (40-Planning/decisions/2026-11-24-money-data-stays-private.md).
+# Raw files and full reports go to D:\App data\Money\ ; these lines are a safety net.
+AccountStatement*
+money-manager-*
+*settlement*.xlsx
+Money report*.html

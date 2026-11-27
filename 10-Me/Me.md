@@ -5,7 +5,7 @@ type: index
 summary: Facts about Parth only — profile, working style, work history; life areas get notes when Parth supplies them.
 status: active
 created: 2026-10-13
-updated: 2026-11-19
+updated: 2026-11-24
 visibility: private
 ---
 Up: [[MAP|Map]]
@@ -20,9 +20,10 @@ Facts about Parth only. Business facts belong in `30-Ventures/` (my ventures) or
 | [[10-Me/working-preferences\|Working preferences]] | How Parth wants AI and work done |
 | [[10-Me/professional-history\|Professional history]] | Dated work record (reported vs verified) |
 | [[10-Me/patterns/Patterns\|Patterns]] | My stories, rackets, filters and identity patterns (Landmark), one note each, counted from the journal; plus my [[10-Me/patterns/identity-map\|identity map]] |
+| [[10-Me/money\|Money]] | Income, spending, who owes me, patterns, the monthly money check (private, never shared) |
 | [[10-Me/journal/Journal\|Journal]] | One entry per day, by year and month (`journal/YYYY/YYYY-MM/YYYY-MM-DD.md`) |
 
-**Life areas** (health, personal money, relationships, habits, career) get a note each once Parth gives the information. None are set yet.
+**Life areas** (health, personal money, relationships, habits, career) get a note each once Parth gives the information. Set so far: [[10-Me/money|Money]] (2026-11-24).
 
 ## Everything in this folder (automatic)
 ```base

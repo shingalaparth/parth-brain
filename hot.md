@@ -5,7 +5,7 @@ type: hot
 summary: What is live right now across all businesses, what is overdue, and what is still unknown.
 status: active
 created: 2026-10-13
-updated: 2026-11-18
+updated: 2026-11-24
 visibility: private
 ---
 # Hot — what is live now
@@ -25,6 +25,11 @@ visibility: private
 - **[[35-Work-for-Others/diorin/Diorin|Diorin]]** (part-time): Meta-ads creative production. 54 ad videos plus 45 premium remakes, last recorded 2026-10-14 ([[40-Planning/projects/diorin-meta-ads-creative|project]]). Live: [[35-Work-for-Others/diorin/Diorin hot|Diorin hot]]. Nothing has been recorded here since Oct 14.
 - **[[35-Work-for-Others/clients/trivara/Trivara|Trivara]]** (client, backend web dev): an outside Surat business (Trivara Logistics). Whether the work is still active is unknown. Live: [[35-Work-for-Others/clients/trivara/Trivara hot|Trivara hot]].
 
+## Money (private, never share)
+- Friends owe me **₹27,431**: Ashish ₹8,376 (settlement message ready), Alap ₹7,000, Rutvik ₹5,300, Parth Bhanderi ₹4,230, Utsav ₹2,525. Om (₹11,340) and Henny still need to be confirmed.
+- I owe Bhautik fuva **₹26,000** (Landmark). No repayment plan yet.
+- Income about ₹25,733 a month since June 2026. Details: [[10-Me/money|Money]] · [[20-Goals/money-scoreboard|scoreboard]].
+
 ## Overdue / due soon (as of 2026-11-03)
 - [[40-Planning/tasks/2026-10-25-karwa-chauth-copy-stop|Pause Karwa Chauth ads]]: was due **Oct 25**, still `todo`.
 - [[40-Planning/tasks/2026-11-05-bhai-dooj-copy-stop|Pause Bhai Dooj ads]]: due **Nov 5**.
@@ -32,5 +37,5 @@ visibility: private
 
 ## Unknown (not supplied yet; do not invent)
 - **Goals:** the millionaire number and date, Parth's weekly hours.
-- **Money:** income, equity split in MLabs/HiveBundles.
+- **Money:** equity split in MLabs/HiveBundles; net worth (MLabs AU account, Groww, cash).
 - **MLabs/HiveBundles:** results since mid-October.

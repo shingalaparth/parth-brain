@@ -26,6 +26,7 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 - A task is `done` only with evidence that proves its completion condition (a draft does not prove publication). Mark `verification: reported` vs `verified`.
 - **Git: no commits and no push** unless Parth asks in that request (Parth 2026-11-03). Backup remote: private repo `shingalaparth/parth-brain`; never make it public. Never write in or push Mehul's brain (it has a GitHub remote).
 - Sharing, publishing, messaging, spending, account changes: need Parth's explicit OK for that action.
+- **Money data is private (Parth 2026-11-24, `40-Planning/decisions/2026-11-24-money-data-stays-private.md`):** bank statements, Money Manager exports, balances, income, money reports and who owes whom are never shared, sent, published (no Artifact or link), uploaded or made `shareable`. Raw files and full reports stay outside the brain in `D:\App data\Money\`; the brain keeps only summaries (no account numbers, UPI refs or transaction lists). Parth sends any money message himself.
 - Archive, never delete (`99-Archive/`). Large media stays outside the vault; notes point to it.
 - One task system: `40-Planning/tasks/`. No second editable task list anywhere.
 - People: `15-People/<name>.md`. Never edit inside `<!-- from-mehul:... -->` blocks; after a pull of Mehul's brain run `python 90-System/tools/people.py refresh`. Never copy Mehul's `04-Me/`.
