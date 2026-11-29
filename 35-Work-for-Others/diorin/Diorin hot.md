@@ -5,12 +5,17 @@ type: hot
 summary: "What is live at Diorin — video batches, offers, registry, Meta relaunch facts, lessons; read before any Diorin video."
 status: active
 created: 2026-10-13
-updated: 2026-10-13
+updated: 2026-11-27
 visibility: private
 ---
 Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
+
+## Avatars and scripts (2026-11-27)
+- [[35-Work-for-Others/diorin/strategy/diorin-avatar-map|Avatar map]]: use its FINAL LIST of 15 avatars (test 6, 5, 1 first; not approved, unproven).
+- **Check before use:** many scripts carry claims that Mehul's rules ban ("anti-tarnish" and others). Whether any are live is unknown.
+- Mangalsutra offer on diorin.com checked 2026-11-27: ₹699 each, any 2 for ₹699 (71 products). The rest of this note is from 13 Oct.
 
 ## Live (read 2026-10-13)
 - **BATCH-2 PREMIUM (20) done 2026-10-14:** `_edits\BATCH-2-PREMIUM\` → [[35-Work-for-Others/diorin/execution/2026-10-14-batch-2-premium|record]]. Premium sets now end on the Sanskruti logo outro.

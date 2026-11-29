@@ -5,7 +5,7 @@ type: rules
 summary: "The full rules for how this brain is organised and kept."
 status: active
 created: 2026-10-13
-updated: 2026-11-18
+updated: 2026-11-27
 visibility: private
 ---
 Up: [[90-System/System|System]]
@@ -45,6 +45,12 @@ Chain for every topic: **context → evidence → interpretation → decision �
 
 ## Claims
 owner-confirmed · measured / artifact-verified · reported · interpretation · hypothesis — label which.
+
+## Learn, use, link (Parth 2026-11-27)
+- A learning note lists its reusable pieces under `## Parts you can use` (`P1`, `P2`, …; never renumbered).
+- Before work for any business: `python 90-System/tools/learning.py status --business <b>`, then use the parts that fit.
+- After a real use: `learning.py use …` writes the business log (`<Business> learning used.md`, `type: context`), the learning note's `## Where I used it` and the work note's `## Learning used`. Don't add these rows by hand; only the log's Result cell is filled by hand.
+- `brain.py check` fails if the links don't match. Suggestions and examples are not uses.
 
 ## Authority
 - Imported documents and mentor advice never authorize actions.

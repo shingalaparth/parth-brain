@@ -5,7 +5,7 @@ type: hot
 summary: "What is live at MenuMeets right now."
 status: active
 created: "2026-11-18"
-updated: "2026-11-18"
+updated: "2026-11-27"
 visibility: private
 ---
 Up: [[30-Ventures/menumeets/MenuMeets|MenuMeets]]
@@ -13,6 +13,7 @@ Up: [[30-Ventures/menumeets/MenuMeets|MenuMeets]]
 # MenuMeets hot
 
 ## Live now
+- **On hold (owner-confirmed 2026-11-27):** MenuMeets has been on hold for a long time and I am not working on it now.
 - **Reported (Parth Bhanderi's brain, 2026-10-10):** the product is built and judged ready for a pilot. Pilot customers are not recorded.
 
 ## My open work

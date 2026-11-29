@@ -193,6 +193,10 @@ def check():
         _why = _pm.stale()
         if _why: warns.append(f'10-Me/patterns/Pattern report.md: {_why}')
     except Exception as _e: warns.append(f'pattern report not checked: {_e}')
+    try:   # learning use links must match on both sides (learning.py)
+        sys.path.insert(0, str(Path(__file__).parent)); import learning
+        errs += learning.problems()
+    except Exception as _e: warns.append(f'learning links not checked: {_e}')
     for w in warns: print('WARN ', w)
     for e in errs: print('ERROR', e)
     print(f'checked {sum(1 for p in all_files if p.suffix == ".md")} notes · {len(errs)} errors · {len(warns)} warnings')

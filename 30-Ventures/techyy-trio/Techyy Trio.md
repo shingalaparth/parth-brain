@@ -6,14 +6,14 @@ summary: "Parth's tech, coding and memes creator page on Instagram and YouTube, 
 relationship: own
 business_owner: "Parth Shingala and friends"
 my_role: "co-creator (with friends)"
-stage: paused
+stage: closed
 website: "https://www.instagram.com/techyytrio/"
 monthly_revenue: ""
-next_step: "Log in to Instagram and rank past reels by views, then decide whether to restart and with which series"
+next_step: "None. Parth no longer works on it (owner-confirmed 2026-11-27)."
 area: techyy-trio
 status: active
 created: "2026-11-17"
-updated: "2026-11-17"
+updated: "2026-11-27"
 visibility: private
 ---
 Up: [[30-Ventures/Ventures|Ventures]]

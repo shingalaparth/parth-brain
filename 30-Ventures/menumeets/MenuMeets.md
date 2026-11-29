@@ -6,14 +6,14 @@ summary: "Parth's own venture (CTO): MenuMeets, a POS-first restaurant operation
 relationship: own
 business_owner: "Co-founders: Parth Bhanderi (COO), Parth Shingala (CTO), Ashish (CMO), Mahesh Patel (CFO) — reported"
 my_role: "CTO, Implementation Head"
-stage: building
+stage: paused
 website: ""
 monthly_revenue: ""
-next_step: ""
+next_step: "None. On hold for a long time; Parth is not working on it (owner-confirmed 2026-11-27)."
 area: menumeets
 status: active
 created: "2026-11-18"
-updated: "2026-11-18"
+updated: "2026-11-27"
 visibility: private
 ---
 Up: [[30-Ventures/Ventures|Ventures]]

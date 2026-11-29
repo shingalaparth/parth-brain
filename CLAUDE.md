@@ -17,6 +17,13 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 6. Run `python 90-System/tools/brain.py check` — must exit 0.
 7. Report what was saved, what was verified, what is unknown. Chat-only AI: say "prepared", not "saved", until Parth saves it.
 
+## Learn, use, link (Parth 2026-11-27, owner-confirmed)
+`60-Learning/` is where Parth keeps what he learns and does. He wants that learning used in ventures, work and clients, and every use recorded and linked both ways. Applies to every AI, without being asked.
+1. **Saving a learning:** list its reusable pieces under `## Parts you can use` (`P1`, `P2`, …). Never renumber a part.
+2. **Before work for a venture, work-for business or client** (ads, content, offers, website, sales, plans): run `python 90-System/tools/learning.py status --business <b>`, read `<Business> learning used.md` if it exists, then open the learning notes and take the parts that fit this work. Look at used and not-used parts. A used part can be used again; say what the earlier use gave if that is recorded.
+3. **After a part really went into the work:** put the work in a note in that business (create one if the work lives outside the brain), then run `python 90-System/tools/learning.py use --learning <note> --parts P1,P3 --business <b> --work <work note> --how "…"`. It links the learning, the business log and the work note. An idea or suggestion is not a use.
+4. **Report it:** say which parts were used and which fitting parts were left unused. When a result is known, fill the Result cell in the business log (measured or reported). If no saved learning fits, say so; never force one.
+
 ## Hard rules
 - **Never write in `E:\Business\Brains\mehul_brain`** — read-only source.
 - **Never write in `E:\Business\Brains\My-Brain`** (Parth Bhanderi's brain, has its own GitHub remote) — read-only source; facts taken from it are labelled **reported**.

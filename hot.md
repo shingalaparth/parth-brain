@@ -5,25 +5,26 @@ type: hot
 summary: What is live right now across all businesses, what is overdue, and what is still unknown.
 status: active
 created: 2026-10-13
-updated: 2026-11-24
+updated: 2026-11-27
 visibility: private
 ---
 # Hot — what is live now
 
 **Owner:** Parth Shingala · **Partners:** Mehul Kalathiya, Parth Bhanderi · **Mentor:** [[60-Learning/mentors/mehul/Mentor Mehul|Mehul]] · Dashboard: [[HOME|Home]]
 
+**My job now (owner-confirmed 2026-11-27):** creatives in all three live businesses: Diorin, MLabs Growth and HiveBundles. That means ad videos, static creatives, scripts, reels, and social pages (Instagram, Facebook, YouTube).
+
 ## My ventures
-- **[[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]** (co-founder): 25 motion-graphics videos delivered (Hindi + English Meta ads V09–V15, older edits 1–11).
-  - **Ads (reported, as of Oct 23):** the National campaign was paused on Oct 22 (₹2,767 for 25 WhatsApp chats).
+- **[[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]** (co-founder): 25 motion-graphics videos delivered (Hindi + English Meta ads V09–V15, older edits 1–11). My side: Insta reels, YouTube videos, the Facebook account, and research on the agency's social presence.
+  - **Ads (reported, Mehul's brain 2026-11-02):** the Hindi All-India V09–V15 campaign went live on Oct 27, with 85 chats at ₹45 per chat. HI-V09 ("ChatGPT ≠ AI system") is the winner. Older campaigns are paused.
   - **Your open work:** V3 alternate videos, the content demand map, 2 videos a week.
   - Live: [[30-Ventures/mlabs-growth/MLabs Growth hot|MLabs hot]].
-- **[[30-Ventures/hivebundles/HiveBundles|HiveBundles]]** (co-founder): digital-products store. The ad account is **CLOSED** (reported Oct 23); a new account is needed before any paid ads.
-- **[[30-Ventures/techyy-trio/Techyy Trio|Techyy Trio]]** (co-creator, with friends): a tech, coding and memes creator page with 16.1K Instagram followers. It is **paused**, with no post since 7 Oct 2026 (checked 2026-11-17). Live: [[30-Ventures/techyy-trio/Techyy Trio hot|Techyy Trio hot]].
-- **[[30-Ventures/menumeets/MenuMeets|MenuMeets]]** (CTO, reported): a POS-first restaurant operations platform. Reported ready for a pilot (Oct 10); pilot customers are unknown. Live: [[30-Ventures/menumeets/MenuMeets hot|MenuMeets hot]].
+- **[[30-Ventures/hivebundles/HiveBundles|HiveBundles]]** (co-founder): digital-products store. My side: winning creatives to sell the products, plus the Instagram and Facebook pages. The ad account is **CLOSED** (reported Oct 23); a new account is needed before any paid ads.
+- **Not mine now (owner-confirmed 2026-11-27):** [[30-Ventures/techyy-trio/Techyy Trio|Techyy Trio]] is closed for me (I don't work on it). [[30-Ventures/menumeets/MenuMeets|MenuMeets]] has been on hold for a long time.
 
 ## Work for others
 - **[[35-Work-for-Others/diorin/Diorin|Diorin]]** (part-time): Meta-ads creative production. 54 ad videos plus 45 premium remakes, last recorded 2026-10-14 ([[40-Planning/projects/diorin-meta-ads-creative|project]]). Live: [[35-Work-for-Others/diorin/Diorin hot|Diorin hot]]. Nothing has been recorded here since Oct 14.
-- **[[35-Work-for-Others/clients/trivara/Trivara|Trivara]]** (client, backend web dev): an outside Surat business (Trivara Logistics). Whether the work is still active is unknown. Live: [[35-Work-for-Others/clients/trivara/Trivara hot|Trivara hot]].
+- **[[35-Work-for-Others/clients/trivara/Trivara|Trivara]]** (client, backend web dev): **closed, delivered** (owner-confirmed 2026-11-27). Live: https://www.trivaralogistics.com/.
 
 ## Money (private, never share)
 - Friends owe me **₹27,431**: Ashish ₹8,376 (settlement message ready), Alap ₹7,000, Rutvik ₹5,300, Parth Bhanderi ₹4,230, Utsav ₹2,525. Om (₹11,340) and Henny still need to be confirmed.

@@ -5,7 +5,7 @@ type: hot
 summary: "What is live at Techyy Trio right now."
 status: active
 created: "2026-11-17"
-updated: "2026-11-17"
+updated: "2026-11-27"
 visibility: private
 ---
 Up: [[30-Ventures/techyy-trio/Techyy Trio|Techyy Trio]]
@@ -13,6 +13,8 @@ Up: [[30-Ventures/techyy-trio/Techyy Trio|Techyy Trio]]
 # Techyy Trio hot
 
 ## Live now
+- **Closed for me (owner-confirmed 2026-11-27):** I don't work on Techyy Trio any more. The "open work" below is dropped unless I decide to come back.
+
 Checked on 2026-11-17 from the public Instagram profile while logged out (measured):
 - **Followers:** 16.1K (21 following).
 - **Posting:** the last reel is from 7 Oct 2026, so nothing has been posted for 41 days. Before that, a reel went up almost daily from 22 Jul to 4 Aug 2026.

@@ -5,7 +5,7 @@ type: index
 summary: Parth's daily journal — one entry per day, written at night from what Parth tells the AI, filed by year and month, with month and year summaries.
 status: active
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-11-29
 visibility: private
 ---
 Up: [[10-Me/Me|Me]]
@@ -46,7 +46,7 @@ Template: `90-System/templates/journal.md`. Create one with `python 90-System/to
 | `patterns_handled` | the ones from `patterns` I **caught** and answered with the new action (must also be in `patterns`) |
 | `promises_made`, `promises_kept` | whole numbers: my word given today, and kept (integrity) |
 
-**Sections:** Summary · **Landmark check** · What I did (one `###` per area) · Wins · Problems · What I learned · Mind and feelings · Health · Money · People · Tomorrow · Filed elsewhere · Later notes.
+**Sections:** Summary · **Landmark check** · Questions and answers · What I did (one `###` per area) · Wins · Problems · What I learned · Mind and feelings · Health · Money · People · Tomorrow · Filed elsewhere · Later notes.
 Leave out a section or check line that has nothing in it.
 
 ## How the AI writes the entry (rules)
@@ -63,7 +63,7 @@ Leave out a section or check line that has nothing in it.
 11. Run `python 90-System/tools/brain.py check`. It must say 0 errors.
 
 ## The Landmark check: how the AI does it
-Parth just talks about his day. He does not have to name the ideas; the AI finds them.
+Parth just talks about his day. He does not have to name the ideas; the AI finds them, first from the journal and then from his answers to the [[10-Me/journal/Journal#After the entry: the question list (Parth 2026-11-29, owner-confirmed)|question list]].
 1. **Read first:** [[60-Learning/courses/landmark/forum/distinctions|distinctions]] (what each idea means and the *Spot it* question), the [[10-Me/patterns/Patterns|pattern library]] (his known patterns) and [[10-Me/patterns/identity-map|identity map]].
 2. **Map the day** onto the eight check lines: story · racket · filter · looking good · excuse/assumption · identity/winning formula · integrity · new action. Quote the moment briefly ("4 pm, Mom came in during the client call"). Leave a line empty if nothing fits. Never force it.
 3. **Who named it:** if Parth named it himself, write it plainly. If the AI is reading it from his words, end the line with *(AI read)*, so he can confirm or correct it next time.
@@ -73,21 +73,59 @@ Parth just talks about his day. He does not have to name the ideas; the AI finds
 7. **Log it in the pattern's own note:** add one line under **Log**, newest at the bottom: `- 2026-11-19 · 4 pm, Mom came in during the client call · caught it: no · new action: tell her calmly "2 minutes" → [[10-Me/journal/2026/2026-11/2026-11-19|19 Nov]]`. New facts about a pattern (a trigger, cost, payoff, root or age) go into that note or the identity map, labelled with the date.
 8. **Update the counts:** run `python 90-System/tools/patterns.py report`. It rebuilds the one-page-per-kind pages (Rackets, Stories, Excuses …) and [[10-Me/patterns/Pattern report|Pattern report]] (this week, month, year, all time; top racket, story and excuse; month-by-month trend; integrity). `brain.py check` warns if you forget.
 
+## After the entry: the question list (Parth 2026-11-29, owner-confirmed)
+Parth's detailed day is only the starting point. A blind spot is not in the journal, because he has not seen it yet. So the AI questions him about the day to find it. It must be quick, without losing depth.
+
+1. **Parth shares his day** in detail.
+2. **The AI saves it** as he told it (all the rules above).
+3. **The AI gives one list of 5 to 7 questions**, all at once, **never one question at a time**. He answers them together, by voice if he likes, and may skip any.
+4. **The AI analyses the journal and the answers together.**
+5. **The AI tells him what it found.**
+6. **The AI updates the records:** the entry, the pattern notes and logs, the [[10-Me/patterns/identity-map|identity map]], then `patterns.py report` and `brain.py check`.
+
+**One follow-up list at most:** only if an answer opens something important that is still unclear, up to 3 questions. He can skip it.
+
+### What the questions look for
+| Concept ([[60-Learning/courses/landmark/forum/distinctions|distinctions]]) | What to find |
+|---|---|
+| What happened vs story | The facts, and the meaning he added |
+| Listening filter and looking good | What he heard instead of what was said; where he acted or held back because of other people |
+| Racket | What keeps repeating with the same feeling; what he gets from it and what it costs him |
+| Identity genesis | When he first remembers this, and what he decided then |
+| Winning formula | What he is trying to prove, and to whom |
+
+Also his **excuses and assumptions, integrity and authenticity**.
+
+### How to ask
+- Tie each question to a real moment from the day, or to something connected to it: a past incident, a repeated habit, or something he mentioned only briefly or left out.
+- Ask for facts and exact words before meaning. Do not put the answer inside the question (not "did the 10 km irritate you?" but "what did you tell yourself then?").
+- Go deeper only where something shows up. **Never force all five concepts into one day.**
+- Be direct and kind, and don't preach. If his words do not match each other, or he seems to be avoiding something, say so and ask about it.
+
+### Truth rule
+**His answers decide what is true.** A guess by the AI is never recorded as his racket or identity: in the entry it ends with *(AI read)*, a pattern the AI spotted stays `candidate` until he confirms it, and the identity map gets only what he said.
+
+### Where the answers go
+Add them to that day's entry under **Questions and answers**, in his voice, then complete the Landmark check from them. If he answers on a later day, write the date he answered; the earlier text stays, and changed findings go under **Later notes**.
+
 ## What the AI says back in chat (every night)
-After saving, reply with a short **Today's state**:
+**First reply, after saving:** short. Say what was saved, then give the question list. Leave the analysis until he has answered, so it does not steer his answers.
+
+**After his answers:** say what is **clear from his own words**, what is **only the AI's reading** and needs his confirmation, and what was **not found**. Then give one new action and a short **Today's state**:
 ```
 Today's state: 2026-11-19
 Story:      …
 Racket:     …   (ran 3× this month, caught 1×)
 Filter:     …
 Looking good: …
+Identity / winning formula: …
 Excuse:     …
 Integrity:  4 made · 3 kept (75%)
 This week so far: top racket … ×2 · top excuse … ×3   (from the Pattern report)
 New action for tomorrow: …
 Saved: 10-Me/journal/2026/2026-11/2026-11-19.md · filed: 1 task, 1 pattern update
 ```
-Then ask **one** question at most, only if it helps him see something (for example, "What did that irritation get you: being right?"). Be honest and kind, and don't preach.
+If he does not answer or says to skip the questions, give the Today's state from the journal alone.
 
 ## Years
 ```base

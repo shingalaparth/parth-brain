@@ -37,6 +37,9 @@ Up: [[10-Me/journal/{{date:YYYY}}/{{date:YYYY-MM}}/{{date:YYYY-MM}}|{{date:MMMM 
 - **Integrity:** promises made: · kept: · broken (and how I clean it up):
 - **New action (what's so → so what → now what):**
 
+## Questions and answers
+<!-- the AI's question list for the day and Parth's answers in his voice; leave out if not answered -->
+
 ## What I did
 <!-- one ### heading per area touched today: ### MLabs Growth, ### Diorin, ### Me … -->
 

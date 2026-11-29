@@ -6,14 +6,14 @@ summary: "Client work, not Parth's own venture (owner-confirmed 2026-11-18): Tri
 relationship: client
 business_owner: "Unclear (reported)"
 my_role: "Backend web development (reported)"
-stage: ""
-website: ""
+stage: closed
+website: "https://www.trivaralogistics.com/"
 monthly_revenue: ""
-next_step: ""
+next_step: "None. Software delivered; engagement closed (owner-confirmed 2026-11-27)."
 area: trivara
 status: active
 created: "2026-11-18"
-updated: 2026-11-18
+updated: "2026-11-27"
 visibility: private
 ---
 Up: [[35-Work-for-Others/clients/Clients|Clients]]

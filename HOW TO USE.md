@@ -5,7 +5,7 @@ type: guide
 summary: Parth's routine for using the brain — what to do every day, every 2–3 days, every week, month, quarter and year, what to say to the AI, and the rules never to break.
 status: active
 created: 2026-11-03
-updated: 2026-11-19
+updated: 2026-11-29
 visibility: private
 ---
 # How to use my brain
@@ -22,7 +22,7 @@ Dashboard: [[HOME|Home]] · What is live: [[HOT]] · Folder map: [[MAP]] · Wher
 - [ ] **Do the work.** When a task is finished, tell the AI: *"mark task X done, proof: <file or link>"*. A task is done only with proof.
 - [ ] **New thing to do?** *"add a task for MLabs: …, due Friday"*
 - [ ] **A thought you don't want to lose?** *"put in inbox: …"*. Don't sort it now.
-- [ ] **At night: journal.** Tell the AI how your day went: *"journal: today I …"*. It writes today's entry in the [[10-Me/journal/Journal|Journal]] and files tasks, lessons and money in their places.
+- [ ] **At night: journal.** Tell the AI how your day went: *"journal: today I …"*. It writes today's entry in the [[10-Me/journal/Journal|Journal]] and files tasks, lessons and money in their places. Then it gives you one list of 5 to 7 questions; answer them together, and it tells you your blind spots, story and racket.
 
 ## Every 2–3 days (10 minutes)
 - [ ] **Empty `00-Inbox`:** move each thought to its place, or ask the AI *"sort my inbox"*.

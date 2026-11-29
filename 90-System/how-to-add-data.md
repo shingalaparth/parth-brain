@@ -5,7 +5,7 @@ type: guide
 summary: The one guide for adding anything to the brain — where it goes, which template, how to name it, which values are allowed. Humans and AIs follow this.
 status: active
 created: 2026-11-03
-updated: 2026-11-24
+updated: 2026-11-27
 visibility: private
 ---
 Up: [[90-System/System|System]]
@@ -58,6 +58,7 @@ Up: [[90-System/System|System]]
 | Money someone owes me | — add a row | `20-Goals/money-scoreboard.md` → Owed to me | — |
 | Bank statements, money-app exports, money reports | — **never inside the brain, never shared** ([[40-Planning/decisions/2026-11-24-money-data-stays-private\|rule]]) | `D:\App data\Money\`; [[10-Me/money\|Money]] keeps the summary | — |
 | A lesson (from a mistake, book, course, video) | `lesson --area <b or me>` | `60-Learning/lessons/` | `2026-11-03-short-title.md` |
+| I used a learning in a venture, work or client | — `learning.py use` ([[90-System/operating-rules\|rules]]) | `<b's folder>/<Business> learning used.md` + links in the learning note and the work note | — |
 | What my mentor told me | `mentor-session --area <b> [--mentor mehul]` | `60-Learning/mentors/<mentor>/` | `2026-11-03-short-title.md` |
 | A method I will reuse in many businesses | `method` | `50-How-To/` | `short-title.md` |
 | A new AI skill | see [[50-How-To/ai-skills\|AI skills]] | `.claude/skills/<business>-<name>/` | — |
