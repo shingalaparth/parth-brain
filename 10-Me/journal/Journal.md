@@ -78,12 +78,22 @@ Parth's detailed day is only the starting point. A blind spot is not in the jour
 
 1. **Parth shares his day** in detail.
 2. **The AI saves it** as he told it (all the rules above).
-3. **The AI gives one list of 5 to 7 questions**, all at once, **never one question at a time**. He answers them together, by voice if he likes, and may skip any.
+3. **The AI gives one list of 5 to 7 questions**, all at once, **never one question at a time**. He answers them together, by voice if he likes, and may skip any. **This is the only round of questions.**
 4. **The AI analyses the journal and the answers together.**
 5. **The AI tells him what it found.**
 6. **The AI updates the records:** the entry, the pattern notes and logs, the [[10-Me/patterns/identity-map|identity map]], then `patterns.py report` and `brain.py check`.
 
-**One follow-up list at most:** only if an answer opens something important that is still unclear, up to 3 questions. He can skip it.
+### One round only, kept short (Parth 2026-11-29, owner-confirmed)
+He journals every day. If it gets long or goes back and forth, he starts avoiding it. For now, while he builds the daily habit:
+- **No follow-up questions** and no follow-up list. After his answers, give the result and stop. Do not end with a question or ask him to confirm.
+- **Make the one list cover everything**, because there is no second chance to ask. Pick the day's one or two main moments and ask about them in short, plain questions, in this order:
+  1. What happened, and the exact words said (facts, listening filter).
+  2. What he told himself right then, and how he felt (story, racket).
+  3. What he got from it, what it cost, and whether he acted or held back because of how someone would see him (payoff, cost, looking good).
+  4. The first time he remembers this, what he decided then, and what mattered most to him in that moment (identity genesis, winning formula).
+  5. What he had given his word on today, by what time, and what he kept (integrity).
+- Fit the words to the real moment. Add a question (up to 7) only if the day has a second moment that matters.
+- **What he does not answer is "not found".** Do not chase it. If the same thing comes up on another day, that day's list can cover it.
 
 ### What the questions look for
 | Concept ([[60-Learning/courses/landmark/forum/distinctions|distinctions]]) | What to find |
@@ -99,8 +109,8 @@ Also his **excuses and assumptions, integrity and authenticity**.
 ### How to ask
 - Tie each question to a real moment from the day, or to something connected to it: a past incident, a repeated habit, or something he mentioned only briefly or left out.
 - Ask for facts and exact words before meaning. Do not put the answer inside the question (not "did the 10 km irritate you?" but "what did you tell yourself then?").
-- Go deeper only where something shows up. **Never force all five concepts into one day.**
-- Be direct and kind, and don't preach. If his words do not match each other, or he seems to be avoiding something, say so and ask about it.
+- Put the most questions where something shows up. **Never force all five concepts into one day.**
+- Be direct and kind, and don't preach. If his words do not match each other, or he seems to be avoiding something, say so; before his answers put it in the question list, and after them put it in the result.
 
 ### Truth rule
 **His answers decide what is true.** A guess by the AI is never recorded as his racket or identity: in the entry it ends with *(AI read)*, a pattern the AI spotted stays `candidate` until he confirms it, and the identity map gets only what he said.
@@ -111,7 +121,7 @@ Add them to that day's entry under **Questions and answers**, in his voice, then
 ## What the AI says back in chat (every night)
 **First reply, after saving:** short. Say what was saved, then give the question list. Leave the analysis until he has answered, so it does not steer his answers.
 
-**After his answers:** say what is **clear from his own words**, what is **only the AI's reading** and needs his confirmation, and what was **not found**. Then give one new action and a short **Today's state**:
+**After his answers:** keep the result **short**: the **Today's state** below, with the AI's guesses marked *(my reading)* and missing things marked *not found*, then the one main **blind spot** (if one showed up). **End with Improve tomorrow** (below). If he corrects or confirms a reading on his own, record it. If he says nothing, a reading stays *(AI read)*.
 ```
 Today's state: 2026-11-19
 Story:      …
@@ -122,10 +132,18 @@ Identity / winning formula: …
 Excuse:     …
 Integrity:  4 made · 3 kept (75%)
 This week so far: top racket … ×2 · top excuse … ×3   (from the Pattern report)
-New action for tomorrow: …
 Saved: 10-Me/journal/2026/2026-11/2026-11-19.md · filed: 1 task, 1 pattern update
+
+Improve tomorrow (don't repeat → do instead):
+1. Don't …  → …
 ```
-If he does not answer or says to skip the questions, give the Today's state from the journal alone.
+If he does not answer or says to skip the questions, give the Today's state from the journal alone. It still ends with Improve tomorrow.
+
+### The ending: Improve tomorrow (Parth 2026-11-29, owner-confirmed)
+The last thing in the result is **never a question or a follow-up list**. It is the improvement he should know, so he does not repeat it the next day.
+- **1 to 3 lines**, the most important first: *don't do this → do this instead*.
+- Take them only from what happened that day: his words or readings he confirmed. Never add a line just to reach three.
+- The first line is the Landmark check's **new action**. Put the same lines under **Tomorrow** in the entry.
 
 ## Years
 ```base

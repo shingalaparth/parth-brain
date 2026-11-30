@@ -17,14 +17,15 @@ Up: [[10-Me/patterns/Patterns|Patterns]]
 
 | Pattern | Week | Month | Year | All time | Caught | Last ran | State |
 |---|---|---|---|---|---|---|---|
-| [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] | 1 | 1 | 1 | 1 | 0 | 2026-11-29 | candidate |
+| [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] | 1 | 1 | 1 | 1 | 0 | 2026-11-29 | active |
 | [[10-Me/patterns/stories/story-if-im-late-ill-be-punished\|If I'm late, I'll be punished]] | 0 | 0 | 0 | 0 | 0 | — | active |
 
 ## Put off important work and chill with friends
-Ran **1×** (this month 1×), caught 0×. State: `candidate` · full note: [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends|Put off important work and chill with friends]]
+Ran **1×** (this month 1×), caught 0×. State: `active` · full note: [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends|Put off important work and chill with friends]]
 
 **What happens:**
 - **Trigger:** I have a lot of important work. On 29 Nov I also said I was bored.
+- **Who starts it (Parth, 2026-11-29):** nobody suggested meeting; I called. Whenever I want to chill with friends, at any random point, I do. My friends do not pull me away; I reach for them (confirmed). The work I left included the MLabs avatar; I know the avatar, so not knowing it is not the reason (corrected by me).
 - **What I feel / do:** I put the work off and go out to sit or hang out with friends. I know it and still do it.
 
 **Cost:** On 29 Nov: my work stayed undone (the MLabs Growth thinking), I lost focus on becoming a millionaire, and I was inauthentic.
@@ -32,7 +33,7 @@ Ran **1×** (this month 1×), caught 0×. State: `candidate` · full note: [[10-
 **New action:** *To choose.* For example: finish one important piece of work before meeting anyone. *(AI suggestion)*
 
 **Latest log** (1 of 1):
-- 2026-11-29 · had a lot of work; met a friend around 2 pm and said I was bored, and later hung out with society friends · caught it: no (I knew it and still did it) · new action: before meeting any friend tomorrow, write down the MLabs avatar (AI suggestion) → [[10-Me/journal/2026/2026-11/2026-11-29|29 Nov]]
+- 2026-11-29 · had a lot of work; called a friend myself and met him around 2 pm, said I was bored, and later hung out with society friends · caught it: no (I knew it and still did it) · new action: before calling any friend tomorrow, write the first version of the MLabs avatar (AI suggestion) → [[10-Me/journal/2026/2026-11/2026-11-29|29 Nov]]
 
 ## If I'm late, I'll be punished
 Ran **0×** (this month 0×), caught 0×. State: `active` · full note: [[10-Me/patterns/stories/story-if-im-late-ill-be-punished|If I'm late, I'll be punished]]

@@ -4,9 +4,9 @@ title: "Put off important work and chill with friends"
 type: pattern
 summary: "I know important work is waiting and still go to sit or hang out with friends."
 kind: story
-pattern_state: candidate
+pattern_state: active
 first_seen: "2026-11-29"
-source: "Parth's journal 2026-11-29, where he calls it his story; the AI wrote this note, waiting for his confirmation"
+source: "Parth's journal 2026-11-29: he calls it his story, and the same day confirmed that he reaches for friends himself"
 area: me
 status: active
 created: "2026-11-29"
@@ -19,6 +19,7 @@ Up: [[10-Me/patterns/stories/Stories|Stories]]
 
 ## What happens
 - **Trigger:** I have a lot of important work. On 29 Nov I also said I was bored.
+- **Who starts it (Parth, 2026-11-29):** nobody suggested meeting; I called. Whenever I want to chill with friends, at any random point, I do. My friends do not pull me away; I reach for them (confirmed). The work I left included the MLabs avatar; I know the avatar, so not knowing it is not the reason (corrected by me).
 - **What I feel / do:** I put the work off and go out to sit or hang out with friends. I know it and still do it.
 
 ## The story I tell myself
@@ -39,7 +40,7 @@ On 29 Nov: my work stayed undone (the MLabs Growth thinking), I lost focus on be
 ## Log
 <!-- The AI adds one line each time it runs, newest at the bottom:
      - YYYY-MM-DD · the moment (what happened) · caught it: yes/no · new action: … → link to that journal entry -->
-- 2026-11-29 · had a lot of work; met a friend around 2 pm and said I was bored, and later hung out with society friends · caught it: no (I knew it and still did it) · new action: before meeting any friend tomorrow, write down the MLabs avatar (AI suggestion) → [[10-Me/journal/2026/2026-11/2026-11-29|29 Nov]]
+- 2026-11-29 · had a lot of work; called a friend myself and met him around 2 pm, said I was bored, and later hung out with society friends · caught it: no (I knew it and still did it) · new action: before calling any friend tomorrow, write the first version of the MLabs avatar (AI suggestion) → [[10-Me/journal/2026/2026-11/2026-11-29|29 Nov]]
 
 ## Times it ran
 ```base

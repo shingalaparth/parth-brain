@@ -17,17 +17,23 @@ Up: [[10-Me/patterns/Patterns|Patterns]]
 
 | Pattern | Week | Month | Year | All time | Caught | Last ran | State |
 |---|---|---|---|---|---|---|---|
-| [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] | 0 | 0 | 0 | 0 | 0 | — | active |
+| [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] | 1 | 1 | 1 | 1 | 0 | 2026-11-29 | active |
 | [[10-Me/patterns/rackets/racket-who-is-he-to-correct-me\|Who is he to correct me]] | 0 | 0 | 0 | 0 | 0 | — | active |
 
 ## Irritated when Mom interrupts my call
-Ran **0×** (this month 0×), caught 0×. State: `active` · full note: [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call|Irritated when Mom interrupts my call]]
+Ran **1×** (this month 1×), caught 0×. State: `active` · full note: [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call|Irritated when Mom interrupts my call]]
 
 **What happens:**
 - **Trigger:** Mom interrupts me while I am on a phone call.
 - **What I feel / do:** I get irritated and frustrated, and angry words come out of my mouth. It happens every time.
+- **Wider trigger (Parth, 2026-11-29):** it does not go well most of the time because she asks me or tells me things in every area, for example "Who is this? Who is that?" when someone calls. On 29 Nov it was the temple: I answered in a rude tone.
+
+**Story:** My words on 29 Nov: "she has to ask me or tell me in every area". At the temple moment I said: "I know I have to go... Why are you telling me that?" What I hear when she speaks: "I am telling you what to do" (confirmed 2026-11-29). Related: [[10-Me/patterns/rackets/racket-who-is-he-to-correct-me|Who is he to correct me]] sounds close (I agree).
 
 **New action:** *To choose.* Catch the irritation before the words come out, take 100% responsibility for my reaction, and answer Mom calmly.
+
+**Latest log** (1 of 1):
+- 2026-11-29 · Mom, about going to the temple ("Let's go, let's go"); I answered in a rude tone (counted here from my own call example, confirmed) · caught it: no (I noticed a racket and still spoke rudely) · new action: not chosen yet → [[10-Me/journal/2026/2026-11/2026-11-29|29 Nov]]
 
 ## Who is he to correct me
 Ran **0×** (this month 0×), caught 0×. State: `active` · full note: [[10-Me/patterns/rackets/racket-who-is-he-to-correct-me|Who is he to correct me]]

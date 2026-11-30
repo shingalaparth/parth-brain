@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-30
 visibility: private
 ---
 Up: [[60-Learning/courses/sam-piliero/creative-overhaul/Creative Overhaul|Creative Overhaul]]
@@ -89,3 +89,4 @@ Rows are added by `learning.py use`. An empty table means not used yet.
 | Date | Business | Parts | Used in | Log |
 |---|---|---|---|---|
 | 2026-11-27 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P1, P5, P9 | [[35-Work-for-Others/diorin/strategy/diorin-avatar-map\|Diorin avatar map]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
+| 2026-11-30 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P1 | [[30-Ventures/mlabs-growth/strategy/mlabs-avatar-map\|MLabs avatar map]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |

@@ -5,7 +5,7 @@ type: hot
 summary: What is live at MLabs right now — ads, clients, Parth's open work — read before making any MLabs video.
 status: active
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-11-30
 visibility: private
 ---
 Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
@@ -33,6 +33,10 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
   - **New SEO leads (2026-10-14, research done, nothing promised):** JK Industries (JK Vibratory Motors) and Awqaf Dubai.
   - **Argoned:** a draft growth approach to send.
 - **Goal "3 MLabs clients by Oct 31"** (board ML-04) was marked at risk. Whether it was met is unknown.
+
+## Avatars (planning, 2026-11-30)
+- [[30-Ventures/mlabs-growth/strategy/mlabs-avatar-map|MLabs avatar map]]: six website-based avatars, all unproven; suggested test order M1 → M3 → M2 (not approved).
+- **Reported (Mehul's brain, to 2026-11-02):** the ads had 4 audits booked, 0 proposals and 0 wins, and the lead's business type was blank on almost all of them. Newer than the ad figures below.
 
 ## My open work
 - [[40-Planning/tasks/2026-10-22-mlabs-v3-alternate-videos|V3 alternate videos]]: check whether V09–V15 already cover it.
