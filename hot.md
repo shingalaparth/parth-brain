@@ -5,7 +5,7 @@ type: hot
 summary: What is live right now across all businesses, what is overdue, and what is still unknown.
 status: active
 created: 2026-10-13
-updated: 2026-11-27
+updated: 2026-12-01
 visibility: private
 ---
 # Hot — what is live now
@@ -26,7 +26,11 @@ visibility: private
 - **[[35-Work-for-Others/diorin/Diorin|Diorin]]** (part-time): Meta-ads creative production. 54 ad videos plus 45 premium remakes, last recorded 2026-10-14 ([[40-Planning/projects/diorin-meta-ads-creative|project]]). Live: [[35-Work-for-Others/diorin/Diorin hot|Diorin hot]]. Nothing has been recorded here since Oct 14.
 - **[[35-Work-for-Others/clients/trivara/Trivara|Trivara]]** (client, backend web dev): **closed, delivered** (owner-confirmed 2026-11-27). Live: https://www.trivaralogistics.com/.
 
+## For friends
+- **[[40-Planning/projects/rumit-dihora-portfolio-website|Rumit Dihora portfolio website]]** ([[15-People/rumit-dihora|Rumit]], friend): "Mist" design chosen and applied on 2026-11-30, not published. Needs their videos and their approval of the content. Code: `E:\web-site\rumit-portfolio`, private repo `shingalaparth/rumit-portfolio`; I connect it to Vercel myself.
+
 ## Money (private, never share)
+- **[[40-Planning/projects/web-app-money-manager-on-my-pc|Money Manager web app]]:** set up on this PC on 2026-11-30, local only; I created my admin account the same day. Folder: `E:\web-site\Money Manager`. The [[40-Planning/projects/redesign-of-money-manager-app|phone-friendly redesign]] is in my app and pushed (2026-11-30); my phone check is left. [[40-Planning/projects/money-manager-modify-balance-and-code-cleanup|Modify balance and the code cleanup]] are live since 2026-12-01 (Vercel deployed commit `8161382`). A [[40-Planning/projects/money-manager-sync-stuck-as-offline-fix|fix for sync stuck as "Offline"]] and an update bug is pushed to GitHub (2026-12-01), but Vercel refused to deploy it because my GitHub account has no access to the Vercel project.
 - Friends owe me **₹27,431**: Ashish ₹8,376 (settlement message ready), Alap ₹7,000, Rutvik ₹5,300, Parth Bhanderi ₹4,230, Utsav ₹2,525. Om (₹11,340) and Henny still need to be confirmed.
 - I owe Bhautik fuva **₹26,000** (Landmark). No repayment plan yet.
 - Income about ₹25,733 a month since June 2026. Details: [[10-Me/money|Money]] · [[20-Goals/money-scoreboard|scoreboard]].

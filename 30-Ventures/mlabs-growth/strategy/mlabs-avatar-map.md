@@ -46,7 +46,9 @@ Made 2026-11-30. Parth gave his own two lists and asked to be judged, then asked
 **Avatar for MLabs:** Businesses looking to integrate AI · Websites aiming to rank with SEO · Who have to do marketing in their business · Who have problem to use AI · Memory issue in AI (forgets things in a new chat) · Startup founders
 
 ## Judgement (AI interpretation, 2026-11-30)
-**Verdict:** about half understood. Keeping ICP and avatar as two lists is right. But none of the six "avatars" is complete (one person + a specific problem or wish).
+**Verdict (corrected 2026-11-30 after the full transcript):** Parth has the basic idea; the avatars need narrowing before an ad. Keeping ICP and avatar as two lists is right.
+
+**What was wrong in the first judgement:** it said none of the six avatars was complete and "about half understood". That used a fill-in sentence we made ourselves. In [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-1-transcript|lesson 1]], Sam's own "base avatars" are broad: people with hair loss, someone with metabolism issues, someone who just wants to be healthy. By those examples, three of Parth's pass as written and a fourth passes after rewording. Naming the exact person is **our** extra step, so MLabs can write an ad and sell to someone who fits.
 
 | ICP idea | Verdict | Why |
 |---|---|---|
@@ -57,18 +59,18 @@ Made 2026-11-30. Parth gave his own two lists and asked to be judged, then asked
 | Doctors (4 kinds) | Not on the site | Splitting is a useful habit, but a speciality is not a different problem by itself |
 | Insurance agents and agencies | Not on the site | No page or example |
 
-| Avatar idea | Verdict | Why |
+| Avatar idea | As a base avatar (Sam's examples) | Before writing an MLabs ad (our check) |
 |---|---|---|
-| Memory issue in AI | Best one: a real pain | Person is missing. Matches Claude Brain ("stop explaining your brand") |
-| Businesses looking to integrate AI | Half | "Business" is anyone; AI is a solution, not the pain |
-| Have a problem using AI | Half | Which person, which problem? They may only want training; the site sells built services |
-| Websites aiming to rank with SEO | Not an avatar | A website is not a person. SEO is not one of the three services (the home page shows an "SEO Agent"). Reported SEO leads exist in [[30-Ventures/mlabs-growth/MLabs Growth hot\|MLabs hot]]: decide whether MLabs sells SEO |
-| Have to do marketing | Not an avatar | Fits nearly every business; names no problem |
-| Startup founders | Not an avatar | A label with no problem. Pre-launch founders are "not yet" on the site |
+| Memory issue in AI | Passes: a clear problem. Best one | Name who. Matches Claude Brain ("stop explaining your brand") |
+| Have a problem using AI | Passes, broad | Which problem? They may only want training; the site sells built services |
+| Businesses looking to integrate AI | Passes, broad: a wish | "Business" is anyone; AI is the chosen solution, so find the pain behind it |
+| Websites aiming to rank with SEO | Passes once reworded to the business owner who wants the site to rank | SEO is not one of the three services (the home page shows an "SEO Agent"). Reported SEO leads exist in [[30-Ventures/mlabs-growth/MLabs Growth hot\|MLabs hot]]: decide whether MLabs sells SEO |
+| Have to do marketing | Weak: a task, with no clear problem or wish | Fits nearly every business |
+| Startup founders | Does not pass: only a label | Pre-launch founders are "not yet" on the site |
 
 ## ICP and avatar are different
 - **ICP** = which company is worth selling to: type, size signals, problem, someone to own it, ability to pay. (General marketing knowledge; Sam's two lessons do not teach ICP.)
-- **Avatar** = the one person the ad talks to, with one problem or wish. "This ad is for a ___ who ___ and wants ___."
+- **Avatar** = the person or persona the ad targets (Sam). To sharpen it for an ad, our own tool: "This ad is for a ___ who ___ and wants ___."
 
 ## MLabs ICP (from the website; the price filter is our reading)
 1. **Main: D2C brand** that already gets orders · has a problem in the store, delivery or repeated marketing work · has someone to own the workflow · can pay for the pilot.

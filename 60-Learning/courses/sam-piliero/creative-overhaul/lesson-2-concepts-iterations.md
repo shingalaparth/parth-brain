@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: 2026-11-27
-updated: 2026-11-30
+updated: 2026-12-01
 visibility: private
 ---
 Up: [[60-Learning/courses/sam-piliero/creative-overhaul/Creative Overhaul|Creative Overhaul]]
@@ -18,8 +18,10 @@ Up: [[60-Learning/courses/sam-piliero/creative-overhaul/Creative Overhaul|Creati
 # Lesson 2 - Concepts and iterations
 
 - **Video:** [Concepts and Iterations Explained](https://www.loom.com/share/d26c38d61ab24e2d9d3eab1687bbce0a), Sam Piliero, 12:12. On screen: a Notion page "2 Types Of Creative" in "Creative Overhaul Skool".
-- **How this was saved:** Claude watched it on 2026-11-27 with `/watch` in local mode: a speech-to-text transcript from WhisperX (it can mishear words) plus selected screen frames, not every moment.
-- **Reported:** everything under "What Sam teaches" is the creator's teaching and has not been tested by us. Times are minute:second in the video.
+- **Full transcript:** [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-2-transcript|Lesson 2 transcript]] (pasted by Parth, 2026-11-30).
+- **How this was saved:** Claude watched it on 2026-11-27 with `/watch` in local mode: a speech-to-text transcript from WhisperX (it can mishear words) plus selected screen frames, not every moment. Checked against Parth's full transcript and corrected on 2026-11-30.
+- **Reported:** everything under "What Sam teaches" is the creator's teaching and has not been tested by us. Times are minute:second in the video and may differ by a few seconds from the transcript.
+- **Missing earlier module:** he says the previous module covered **offers, mechanisms, education and avatars**, that you need to understand them very clearly, and not to skip it (0:51-1:14, 8:00). No note on that module is saved here.
 
 ## Parts you can use
 Small reusable pieces. Never renumber a part: use logs point to these numbers.
@@ -47,13 +49,17 @@ Small reusable pieces. Never renumber a part: use logs point to these numbers.
 - Picture: the concept is the show; iterations are the cast (2:25).
 - Main job: build concepts that work, not many random ones (2:49).
 - He says that after Meta's "Andromeda" change, concepts match to audiences (3:21), and an audience can be as small as a few thousand people (6:44).
+- A concept appeals to a similar kind of person, "not necessarily as straight as an avatar" (3:38). Concepts build audiences, and audiences build scale (4:09; the transcript's wording is slightly garbled).
 
 ### Iteration (4:19)
 - A controlled version of something **already proven to work**. Not a new idea or a new structure.
+- He says many people call iterations **angles** (0:39). The change should be a **meaningful** adjustment inside a winning concept (4:38-4:50).
 - It changes **what is emphasised**, not how the ad basically works (7:07).
 - Question it answers: what happens if we tell the same story through a slightly different lens?
 
 ### The six layers you can change (even one change counts)
+Some examples in this table are **not spoken** in the full transcript: the named emotions and promises, the kinds of user and awareness stage, bonus stacking, risk reversal, time-limited or value-stacked framing, and motion pace. The 27 Nov note also used screen frames, so they may come from the on-screen page; the frames were not re-checked.
+
 | Layer | Examples |
 |---|---|
 | 1. Message | Headline, hook, emotion (fear, aspiration, urgency), promise (speed, ease, certainty, exclusivity) |
@@ -79,8 +85,9 @@ Put all your ads on one board and group them. You will see clear concepts that w
 Upload a few ads → some work → make about five similar ones → if those work, that is a clear concept → keep adding iterations.
 
 ## How lesson 1 and lesson 2 fit (AI interpretation)
-- Lesson 1 says **avatar + angle = concept**. Lesson 2 defines a concept as the **structure**, and lists avatar as one thing an iteration can change.
-- Lesson 1 says angles usually belong to one avatar. Lesson 2 calls iterations "angles".
+- **Both call a concept a repeatable ad structure** (lesson 1 at 0:49-1:02).
+- The difference: lesson 1 builds it as **avatar + angle = concept**. Lesson 2 says one concept can be used across avatars, and lists avatar as a thing an iteration can change.
+- Lesson 1 says angles usually belong to one avatar. Lesson 2 says many people call iterations "angles".
 - These two videos do not settle the difference. A working reading: the concept is the reusable ad structure, and each version changes something inside it. If you change the avatar, write the angle again for that person.
 
 ## Where I used it
@@ -90,3 +97,6 @@ Rows are added by `learning.py use`. An empty table means not used yet.
 |---|---|---|---|---|
 | 2026-11-27 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P1, P5, P9 | [[35-Work-for-Others/diorin/strategy/diorin-avatar-map\|Diorin avatar map]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 | 2026-11-30 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P1 | [[30-Ventures/mlabs-growth/strategy/mlabs-avatar-map\|MLabs avatar map]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-11-30 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P1 | [[30-Ventures/mlabs-growth/strategy/mlabs-brain-demo-ad-scripts\|MLabs brain demo ad scripts]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-12-01 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P5 | [[30-Ventures/mlabs-growth/strategy/mlabs-brain-demo-ad-scripts\|MLabs brain demo ad scripts]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-12-01 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P3, P6 | [[30-Ventures/mlabs-growth/strategy/mlabs-brain-demo-ad-scripts\|MLabs brain demo ad scripts]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |

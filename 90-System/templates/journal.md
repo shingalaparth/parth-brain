@@ -72,3 +72,9 @@ Up: [[10-Me/journal/{{date:YYYY}}/{{date:YYYY-MM}}/{{date:YYYY-MM}}|{{date:MMMM 
 
 ## Later notes
 <!-- corrections added after the day, dated; the text above stays as it was -->
+
+## My original words
+<!-- exactly as Parth said or pasted it, nothing fixed; one collapsed box per message, always last:
+> [!quote]- My words (journal, told on YYYY-MM-DD)
+> first line
+> second line -->

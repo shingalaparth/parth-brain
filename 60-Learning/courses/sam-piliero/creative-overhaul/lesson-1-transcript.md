@@ -9,6 +9,10 @@ status: active
 created: 2026-11-30
 updated: 2026-11-30
 visibility: private
+origin: "Pasted by Parth in chat; speech from Sam Piliero's lesson video"
+captured: 2026-11-30
+classification: reported
+review: 2026-11-30
 ---
 Up: [[60-Learning/courses/sam-piliero/creative-overhaul/Creative Overhaul|Creative Overhaul]]
 

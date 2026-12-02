@@ -5,7 +5,7 @@ type: index
 summary: Parth's daily journal — one entry per day, written at night from what Parth tells the AI, filed by year and month, with month and year summaries.
 status: active
 created: 2026-11-18
-updated: 2026-11-29
+updated: 2026-12-02
 visibility: private
 ---
 Up: [[10-Me/Me|Me]]
@@ -46,21 +46,30 @@ Template: `90-System/templates/journal.md`. Create one with `python 90-System/to
 | `patterns_handled` | the ones from `patterns` I **caught** and answered with the new action (must also be in `patterns`) |
 | `promises_made`, `promises_kept` | whole numbers: my word given today, and kept (integrity) |
 
-**Sections:** Summary · **Landmark check** · Questions and answers · What I did (one `###` per area) · Wins · Problems · What I learned · Mind and feelings · Health · Money · People · Tomorrow · Filed elsewhere · Later notes.
+**Sections:** Summary · **Landmark check** · Questions and answers · What I did (one `###` per area) · Wins · Problems · What I learned · Mind and feelings · Health · Money · People · Tomorrow · Filed elsewhere · Later notes · **My original words** (always last).
 Leave out a section or check line that has nothing in it.
 
 ## How the AI writes the entry (rules)
 1. **Date:** use the day Parth is describing. A message after midnight about "today" usually means the day before; ask if it is unclear.
 2. **Create or open** the entry with `add.py new journal <date>`. If it already exists, add to it. Never make a second file for the same day.
-3. **Write in Parth's voice** (first person, "I …"), in simple English. Keep his meaning and fix voice-typing mistakes (see his voice-typing words). Do not add feelings or events he did not say.
+3. **Write in Parth's voice** (first person, "I …"), in simple English. His exact words are kept separately at the bottom (see "Save his original words" below). Keep his meaning and fix voice-typing mistakes (see his voice-typing words). Do not add feelings or events he did not say.
 4. **Labels:** what Parth says about his own day is owner-confirmed. Claims about other people or numbers from elsewhere are labelled **reported**, with where they came from.
 5. **Fill the properties** (`summary`, `mood`, `energy`, `areas`, `people`) from what he said. Leave a property empty rather than guess.
 6. **Landmark check (every entry), see below.**
 7. **File the rest in its proper place and link back.** A new task goes to `40-Planning/tasks/`, a lesson to `60-Learning/lessons/`, money to [[20-Goals/money-scoreboard|the money scoreboard]], and business news to that business's hot note. List each one under **Filed elsewhere**. The journal tells the day; the other notes keep the facts.
 8. **Past entries are not rewritten.** A correction goes under **Later notes** with its date.
 9. **Summaries:** at the end of each month, write the month note's Summary: themes, wins, problems, average mood and energy, **which patterns ran most and which got weaker, integrity % (kept ÷ made)**, what to change. At the end of the year, write the year note's Summary. This is part of the monthly and yearly reviews.
-10. **Private:** the journal is always `visibility: private`. Never share, publish or send an entry, or quote it outside this brain, without Parth's OK for that action.
+10. **Private:** the journal is always `visibility: private`. Never share, publish or send an entry (the original words included), or quote it outside this brain, without Parth's OK for that action.
 11. Run `python 90-System/tools/brain.py check`. It must say 0 errors.
+
+### Save his original words (Parth 2026-12-02, owner-confirmed)
+His whole day, in his own words, is useful later. So every entry ends with **My original words**:
+- **Exactly as he said or pasted it**, one collapsed box per message: his journal, his answers to the question list, his replies, and any note he adds about that day. Nothing is fixed, shortened or reordered, voice-typing mistakes included. Only the paste wrapper is removed.
+- **Put them at the very bottom**, after **Later notes**, as Obsidian callouts: `> [!quote]- My words (journal, told on 2 Dec)`, with every line starting `> `. Start from the template, which has the section.
+- **The cleaned entry above stays the main text** and is what the AI reads first. It opens the original only when it needs the exact words: to check a voice-typing reading, to quote him, or in a review.
+- **The original is never edited.** A correction goes under **Later notes**.
+- **If the exact text is not available** (for example, only the AI's version exists), leave the box out. Never rebuild the original from memory.
+- It is the most personal part of the entry. The privacy rule above covers it.
 
 ## The Landmark check: how the AI does it
 Parth just talks about his day. He does not have to name the ideas; the AI finds them, first from the journal and then from his answers to the [[10-Me/journal/Journal#After the entry: the question list (Parth 2026-11-29, owner-confirmed)|question list]].
@@ -116,7 +125,7 @@ Also his **excuses and assumptions, integrity and authenticity**.
 **His answers decide what is true.** A guess by the AI is never recorded as his racket or identity: in the entry it ends with *(AI read)*, a pattern the AI spotted stays `candidate` until he confirms it, and the identity map gets only what he said.
 
 ### Where the answers go
-Add them to that day's entry under **Questions and answers**, in his voice, then complete the Landmark check from them. If he answers on a later day, write the date he answered; the earlier text stays, and changed findings go under **Later notes**.
+Add them to that day's entry under **Questions and answers**, in his voice, then complete the Landmark check from them. His exact answers go into a box under **My original words**. If he answers on a later day, write the date he answered; the earlier text stays, and changed findings go under **Later notes**.
 
 ## What the AI says back in chat (every night)
 **First reply, after saving:** short. Say what was saved, then give the question list. Leave the analysis until he has answered, so it does not steer his answers.

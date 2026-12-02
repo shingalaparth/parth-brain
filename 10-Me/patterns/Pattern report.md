@@ -3,26 +3,26 @@ id: f802aa05-b170-4463-b6d0-7ed001196db0
 title: Pattern report
 type: registry
 summary: "How often each story, racket, filter and excuse ran, by week, month, year and all time, plus integrity. Generated from the journal by patterns.py."
-data_fingerprint: 8d633dd335512b8e
-generated: 2026-11-29
+data_fingerprint: b5079800267fdb4a
+generated: 2026-12-02
 status: active
 created: 2026-11-19
-updated: 2026-11-29
+updated: 2026-12-02
 visibility: private
 ---
 Up: [[10-Me/patterns/Patterns|Patterns]]
 
 # Pattern report
 
-**Generated from the journal by `patterns.py report` on 2026-11-29. Do not edit by hand.** 2 journal days written (2026-11-18 → 2026-11-29). "Ran" = days the pattern showed up. "Caught" = days I caught it and took the new action.
+**Generated from the journal by `patterns.py report` on 2026-12-02. Do not edit by hand.** 4 journal days written (2026-11-18 → 2026-12-01). "Ran" = days the pattern showed up. "Caught" = days I caught it and took the new action.
 
 ## At a glance
 | Period | Days journaled | Patterns ran | Caught | Top racket | Top story | Top excuse | Integrity (kept/made) |
 |---|---|---|---|---|---|---|---|
-| **This week** (2026-W48) | 1 | 2 | 0 | [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] ×1 | [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] ×1 | — | — |
-| **This month** (November 2026) | 2 | 2 | 0 | [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] ×1 | [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] ×1 | — | — |
-| **This year** (2026) | 2 | 2 | 0 | [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] ×1 | [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] ×1 | — | — |
-| **All time** (since 2026-11-18) | 2 | 2 | 0 | [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] ×1 | [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] ×1 | — | — |
+| **This week** (2026-W49) | 2 | 3 | 0 | — | [[10-Me/patterns/stories/story-forget-everything-i-just-want-to-scroll\|Forget everything, I just want to scroll]] ×2 | [[10-Me/patterns/excuses/excuse-junk-food-is-not-an-issue\|Junk food is not an issue]] ×1 | 1/2 (50%) |
+| **This month** (December 2026) | 1 | 2 | 0 | — | [[10-Me/patterns/stories/story-forget-everything-i-just-want-to-scroll\|Forget everything, I just want to scroll]] ×1 | [[10-Me/patterns/excuses/excuse-junk-food-is-not-an-issue\|Junk food is not an issue]] ×1 | 1/2 (50%) |
+| **This year** (2026) | 4 | 5 | 0 | [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] ×1 | [[10-Me/patterns/stories/story-forget-everything-i-just-want-to-scroll\|Forget everything, I just want to scroll]] ×2 | [[10-Me/patterns/excuses/excuse-junk-food-is-not-an-issue\|Junk food is not an issue]] ×1 | 1/2 (50%) |
+| **All time** (since 2026-11-18) | 4 | 5 | 0 | [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] ×1 | [[10-Me/patterns/stories/story-forget-everything-i-just-want-to-scroll\|Forget everything, I just want to scroll]] ×2 | [[10-Me/patterns/excuses/excuse-junk-food-is-not-an-issue\|Junk food is not an issue]] ×1 | 1/2 (50%) |
 
 ## Most run, by kind
 Sorted by how often each ran in all time. Focus next week on the top one, and plan its new action before it runs again.
@@ -30,14 +30,20 @@ Sorted by how often each ran in all time. Focus next week on the top one, and pl
 ### Rackets
 | Pattern | Week | Month | Year | All time | Caught (all time) | Last ran | State |
 |---|---|---|---|---|---|---|---|
-| [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] | 1 | 1 | 1 | 1 | 0 | 2026-11-29 | active |
+| [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] | 0 | 0 | 1 | 1 | 0 | 2026-11-29 | active |
 | [[10-Me/patterns/rackets/racket-who-is-he-to-correct-me\|Who is he to correct me]] | 0 | 0 | 0 | 0 | 0 | — | active |
 
 ### Stories
 | Pattern | Week | Month | Year | All time | Caught (all time) | Last ran | State |
 |---|---|---|---|---|---|---|---|
-| [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] | 1 | 1 | 1 | 1 | 0 | 2026-11-29 | active |
+| [[10-Me/patterns/stories/story-forget-everything-i-just-want-to-scroll\|Forget everything, I just want to scroll]] | 2 | 1 | 2 | 2 | 0 | 2026-12-01 | candidate |
+| [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] | 0 | 0 | 1 | 1 | 0 | 2026-11-29 | active |
 | [[10-Me/patterns/stories/story-if-im-late-ill-be-punished\|If I'm late, I'll be punished]] | 0 | 0 | 0 | 0 | 0 | — | active |
+
+### Excuses and assumptions
+| Pattern | Week | Month | Year | All time | Caught (all time) | Last ran | State |
+|---|---|---|---|---|---|---|---|
+| [[10-Me/patterns/excuses/excuse-junk-food-is-not-an-issue\|Junk food is not an issue]] | 1 | 1 | 1 | 1 | 0 | 2026-12-01 | candidate |
 
 ### Looking good / avoiding looking bad
 | Pattern | Week | Month | Year | All time | Caught (all time) | Last ran | State |
@@ -53,15 +59,16 @@ Sorted by how often each ran in all time. Focus next week on the top one, and pl
 ## Month by month (last 6 months)
 How many days each pattern ran. A pattern getting weaker = the new action is working.
 
-| Pattern | Jun 2026 | Jul 2026 | Aug 2026 | Sep 2026 | Oct 2026 | Nov 2026 | Trend |
+| Pattern | Jul 2026 | Aug 2026 | Sep 2026 | Oct 2026 | Nov 2026 | Dec 2026 | Trend |
 |---|---|---|---|---|---|---|---|
-| [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] | 0 | 0 | 0 | 0 | 0 | 1 | ↑ stronger |
-| [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] | 0 | 0 | 0 | 0 | 0 | 1 | ↑ stronger |
+| [[10-Me/patterns/stories/story-forget-everything-i-just-want-to-scroll\|Forget everything, I just want to scroll]] | 0 | 0 | 0 | 0 | 1 | 1 | → same |
+| [[10-Me/patterns/excuses/excuse-junk-food-is-not-an-issue\|Junk food is not an issue]] | 0 | 0 | 0 | 0 | 0 | 1 | ↑ stronger |
+| [[10-Me/patterns/rackets/racket-irritated-when-mom-interrupts-my-call\|Irritated when Mom interrupts my call]] | 0 | 0 | 0 | 0 | 1 | 0 | ↓ weaker |
+| [[10-Me/patterns/stories/story-put-off-important-work-and-chill-with-friends\|Put off important work and chill with friends]] | 0 | 0 | 0 | 0 | 1 | 0 | ↓ weaker |
 
 ## Integrity by week (last 8 weeks)
 | Week | Days journaled | Promises kept / made |
 |---|---|---|
-| 2026-W41 | 0 | — |
 | 2026-W42 | 0 | — |
 | 2026-W43 | 0 | — |
 | 2026-W44 | 0 | — |
@@ -69,9 +76,11 @@ How many days each pattern ran. A pattern getting weaker = the new action is wor
 | 2026-W46 | 0 | — |
 | 2026-W47 | 1 | — |
 | 2026-W48 | 1 | — |
+| 2026-W49 | 2 | 1/2 (50%) |
 
 ## Quiet for 30+ days
 - None yet.
 
 ## Waiting for my confirmation (candidates)
-- None.
+- [[10-Me/patterns/excuses/excuse-junk-food-is-not-an-issue|Junk food is not an issue]]
+- [[10-Me/patterns/stories/story-forget-everything-i-just-want-to-scroll|Forget everything, I just want to scroll]]
