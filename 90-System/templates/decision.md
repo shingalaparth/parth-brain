@@ -13,7 +13,7 @@ created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: [[40-Planning/decisions/Decisions|Decisions]]
+Up: [[40-Action/decisions/Decisions|Decisions]]
 
 # {{title}}
 

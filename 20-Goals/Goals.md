@@ -25,4 +25,4 @@ views:
       - summary
 ```
 
-New goal: `add.py new goal "Title"` (template: [[90-System/templates/goal|goal]]) and link it to the projects that serve it ([[40-Planning/projects/Projects|Projects]]).
+New goal: `add.py new goal "Title"` (template: [[90-System/templates/goal|goal]]) and link it to the projects that serve it ([[40-Action/projects/Projects|Projects]]).

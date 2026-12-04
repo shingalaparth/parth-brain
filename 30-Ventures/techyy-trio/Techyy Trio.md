@@ -21,7 +21,7 @@ Up: [[30-Ventures/Ventures|Ventures]]
 # Techyy Trio
 
 A tech creator page: "Making tech fun & easy to understand", covering coding, tech, memes and creator life. The bio invites paid collaborations and promotions.
-Live state: [[30-Ventures/techyy-trio/Techyy Trio hot|Techyy Trio hot]] · Plans/tasks: 40-Planning (area: `techyy-trio`)
+Live state: [[30-Ventures/techyy-trio/Techyy Trio hot|Techyy Trio hot]] · Plans/tasks: 40-Action (area: `techyy-trio`)
 
 ## Channels
 | Channel | Link | Basis |
@@ -47,7 +47,7 @@ Live state: [[30-Ventures/techyy-trio/Techyy Trio hot|Techyy Trio hot]] · Plans
 ```base
 filters:
   and:
-    - file.inFolder("40-Planning/tasks")
+    - file.inFolder("40-Action/tasks")
     - 'area == "techyy-trio"'
     - 'state != "done"'
     - 'state != "canceled"'

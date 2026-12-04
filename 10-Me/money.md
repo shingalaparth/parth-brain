@@ -13,7 +13,7 @@ Up: [[10-Me/Me|Me]]
 
 # Money
 
-> **Private. Never share, send or publish anything from this note or its sources.** Rule: [[40-Planning/decisions/2026-11-24-money-data-stays-private|Money data stays private]].
+> **Private. Never share, send or publish anything from this note or its sources.** Rule: [[40-Action/decisions/2026-11-24-money-data-stays-private|Money data stays private]].
 > The raw files, the full report (`Money report 2026-11-24.html`) and the Ashish workbook are in `D:\App data\Money\`, outside the brain on purpose.
 
 ## Where the numbers come from

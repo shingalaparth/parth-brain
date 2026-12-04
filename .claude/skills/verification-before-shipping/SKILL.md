@@ -6,7 +6,7 @@ description: Use before delivering ANY output containing facts, numbers, claims,
 > **Copied into Parth Shingala's brain on 2026-10-13 from Mehul's vault (read-only source). Paths on this Windows PC:**
 > - Mehul's notes (`01-Diorin/`, `00-Shared/`, `06-MLabs/`…) → read them in Mehul's live brain `E:\Business\Brains\mehul_brain\` at the same path (read-only; updated by GitHub pull).
 > - `/Users/mehulkalathiya/Downloads/Diorin Creative/` → `E:\Z temps\Diorin Creative\` · logos `D:\Editing Project\Diorin\Logo\` · Mac-only paths (CoWork, HyperFrames plugin cache, Mangasutra Edit) are not on this PC.
-> - Write new Diorin work into `35-Work-for-Others/diorin/` (Parth's brain), tasks into `40-Planning/tasks/`. **Never write into `E:\Business\Brains\mehul_brain`.** Live Meta account changes need Mehul's OK.
+> - Write new Diorin work into `35-Work-for-Others/diorin/` (Parth's brain), tasks into `40-Action/tasks/`. **Never write into `E:\Business\Brains\mehul_brain`.** Live Meta account changes need Mehul's OK.
 
 
 # Verification Before Anything Ships

@@ -53,7 +53,7 @@ Mehul's brain (`06-MLabs/`, read 2026-11-03) calls MLabs "Mehul-led", with Mehul
 ```base
 filters:
   and:
-    - file.inFolder("40-Planning/tasks")
+    - file.inFolder("40-Action/tasks")
     - 'area == "mlabs-growth"'
     - 'state != "done"'
     - 'state != "canceled"'

@@ -5,7 +5,7 @@ type: guide
 summary: The one guide for adding anything to the brain — where it goes, which template, how to name it, which values are allowed. Humans and AIs follow this.
 status: active
 created: 2026-11-03
-updated: 2026-11-27
+updated: 2026-12-04
 visibility: private
 ---
 Up: [[90-System/System|System]]
@@ -40,23 +40,24 @@ Up: [[90-System/System|System]]
 | A new business **I own** (venture) | `business --relationship own --role "…"` | `30-Ventures/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
 | A business **someone else owns** that I work for | `business --relationship work-for --role "…"` | `35-Work-for-Others/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
 | A **client** job (freelance, paid delivery) | `business --relationship client --role "…"` | `35-Work-for-Others/clients/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
+| **Free** work for a friend, their family or the community (a website, tech help) | `project --area samaj-seva` (small job: `note --business samaj-seva --section execution`) | `40-Action/projects/` → shows on [[35-Work-for-Others/samaj-seva/Samaj Seva\|Samaj Seva]]; **also** a new note in `35-Work-for-Others/samaj-seva/friends/<full-name>/` (or `family/`, `community/`) linking to it — never move the original | `short-title.md` |
 | Facts about a business (brand, offer, customers, team) | `note --business <b> --section context` | `<b's folder>/context/` | `short-title.md` |
 | Numbers, reports, checks, research about a business | `note --business <b> --section evidence` | `<b's folder>/evidence/` | `2026-11-03-short-title.md` |
 | A plan, backlog or strategy for a business | `note --business <b> --section strategy` | `<b's folder>/strategy/` | `short-title.md` |
 | What was made or done (a video batch, a launch) | `note --business <b> --section execution` | `<b's folder>/execution/` | `2026-11-03-short-title.md` |
 | What is live right now in a business | — edit it | `<b's folder>/<Name> hot.md` | — |
 | A new business idea | `idea` | `30-Ventures/_ideas/` | `short-title.md` |
-| A bigger outcome made of many tasks | `project --area <b>` | `40-Planning/projects/` | `short-title.md` |
-| One thing to do | `task --area <b> [--due YYYY-MM-DD]` | `40-Planning/tasks/` | `2026-11-03-short-title.md` |
-| A decision I made (and why) | `decision --area <b>` | `40-Planning/decisions/` | `2026-11-03-short-title.md` |
-| My weekly / monthly review | `weekly-review` / `monthly-review` | `40-Planning/reviews/` | `2026-W45-weekly-review.md` / `2026-11-monthly-review.md` |
+| A bigger outcome made of many tasks | `project --area <b>` | `40-Action/projects/` | `short-title.md` |
+| One thing to do | `task --area <b> [--due YYYY-MM-DD]` | `40-Action/tasks/` | `2026-11-03-short-title.md` |
+| A decision I made (and why) | `decision --area <b>` | `40-Action/decisions/` | `2026-11-03-short-title.md` |
+| My weekly / monthly review | `weekly-review` / `monthly-review` | `40-Action/reviews/` | `2026-W45-weekly-review.md` / `2026-11-monthly-review.md` |
 | How my day went (journal, written at night) | `journal today` (or Obsidian **Daily notes** button) | `10-Me/journal/YYYY/YYYY-MM/` (month and year notes made for you) | `2026-11-03.md` |
 | A course or program I take (Landmark Forum, Advanced Course, …) | `course --provider <p> --state planned/enrolled/attending/completed` | `60-Learning/courses/<provider>/<course>/` (provider folder made on first use) | `<Course Title>.md` |
 | Notes from a course (ideas, handouts) | — new note in the course folder, then `add.py fill` | `60-Learning/courses/<provider>/<course>/` | `short-title.md` |
 | A pattern that runs me (story, racket, filter, looking good, excuse, identity, winning formula) | `pattern --as <kind>` | `10-Me/patterns/<kind folder>/` (one readable page per kind + counts: `patterns.py report` → `Rackets.md`, … and `Pattern report.md`) | `<kind>-short-title.md` |
 | A loan / money I owe | — add a row | `20-Goals/money-scoreboard.md` → What I owe | — |
 | Money someone owes me | — add a row | `20-Goals/money-scoreboard.md` → Owed to me | — |
-| Bank statements, money-app exports, money reports | — **never inside the brain, never shared** ([[40-Planning/decisions/2026-11-24-money-data-stays-private\|rule]]) | `D:\App data\Money\`; [[10-Me/money\|Money]] keeps the summary | — |
+| Bank statements, money-app exports, money reports | — **never inside the brain, never shared** ([[40-Action/decisions/2026-11-24-money-data-stays-private\|rule]]) | `D:\App data\Money\`; [[10-Me/money\|Money]] keeps the summary | — |
 | A lesson (from a mistake, book, course, video) | `lesson --area <b or me>` | `60-Learning/lessons/` | `2026-11-03-short-title.md` |
 | I used a learning in a venture, work or client | — `learning.py use` ([[90-System/operating-rules\|rules]]) | `<b's folder>/<Business> learning used.md` + links in the learning note and the work note | — |
 | What my mentor told me | `mentor-session --area <b> [--mentor mehul]` | `60-Learning/mentors/<mentor>/` | `2026-11-03-short-title.md` |
@@ -67,7 +68,7 @@ Up: [[90-System/System|System]]
 
 **Once a year (January):** move `done` and `canceled` tasks older than a year to `99-Archive/tasks-<year>/`, keeping their ids, so the task list stays fast to read.
 
-**Folders are created on first use.** For example, the first decision creates `40-Planning/decisions/` with its folder note. Every folder note lists its notes automatically, so you never have to maintain a list by hand.
+**Folders are created on first use.** For example, the first decision creates `40-Action/decisions/` with its folder note. Every folder note lists its notes automatically, so you never have to maintain a list by hand.
 
 `<b's folder>` means `30-Ventures/<b>` for my own ventures, `35-Work-for-Others/<b>` for businesses I work for, and `35-Work-for-Others/clients/<b>` for clients. The add tool finds it from the name.
 

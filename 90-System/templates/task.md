@@ -17,7 +17,7 @@ created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: [[40-Planning/tasks/Tasks|Tasks]]
+Up: [[40-Action/tasks/Tasks|Tasks]]
 
 # {{title}}
 

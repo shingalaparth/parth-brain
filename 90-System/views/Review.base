@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("40-Planning/tasks")
+    - file.inFolder("40-Action/tasks")
     - 'type == "task"'
     - 'state == "verify"'
 views:

@@ -8,7 +8,7 @@ created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: [[40-Planning/Planning|Planning]]
+Up: [[40-Action/Action|Action]]
 
 ## Today
 - 

@@ -56,7 +56,7 @@ Leave out a section or check line that has nothing in it.
 4. **Labels:** what Parth says about his own day is owner-confirmed. Claims about other people or numbers from elsewhere are labelled **reported**, with where they came from.
 5. **Fill the properties** (`summary`, `mood`, `energy`, `areas`, `people`) from what he said. Leave a property empty rather than guess.
 6. **Landmark check (every entry), see below.**
-7. **File the rest in its proper place and link back.** A new task goes to `40-Planning/tasks/`, a lesson to `60-Learning/lessons/`, money to [[20-Goals/money-scoreboard|the money scoreboard]], and business news to that business's hot note. List each one under **Filed elsewhere**. The journal tells the day; the other notes keep the facts.
+7. **File the rest in its proper place and link back.** A new task goes to `40-Action/tasks/`, a lesson to `60-Learning/lessons/`, money to [[20-Goals/money-scoreboard|the money scoreboard]], and business news to that business's hot note. List each one under **Filed elsewhere**. The journal tells the day; the other notes keep the facts.
 8. **Past entries are not rewritten.** A correction goes under **Later notes** with its date.
 9. **Summaries:** at the end of each month, write the month note's Summary: themes, wins, problems, average mood and energy, **which patterns ran most and which got weaker, integrity % (kept ÷ made)**, what to change. At the end of the year, write the year note's Summary. This is part of the monthly and yearly reviews.
 10. **Private:** the journal is always `visibility: private`. Never share, publish or send an entry (the original words included), or quote it outside this brain, without Parth's OK for that action.

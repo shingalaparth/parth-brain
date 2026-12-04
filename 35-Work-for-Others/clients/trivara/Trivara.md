@@ -20,7 +20,7 @@ Up: [[35-Work-for-Others/clients/Clients|Clients]]
 
 # Trivara
 
-**Client work, not my own venture** (owner-confirmed 2026-11-18). Trivara is an outside business. Parth Bhanderi's brain still lists it under his ventures. Live state: [[35-Work-for-Others/clients/trivara/Trivara hot|hot]] · Plans/tasks: 40-Planning (area: `trivara`).
+**Client work, not my own venture** (owner-confirmed 2026-11-18). Trivara is an outside business. Parth Bhanderi's brain still lists it under his ventures. Live state: [[35-Work-for-Others/clients/trivara/Trivara hot|hot]] · Plans/tasks: 40-Action (area: `trivara`).
 
 > **Source:** **reported**, from Parth Bhanderi's brain (`E:\Business\Brains\My-Brain\20-Ventures\Trivara\Trivara.md`, updated 2026-10-18 and 2026-10-27; read-only, read 2026-11-18).
 
@@ -40,7 +40,7 @@ Up: [[35-Work-for-Others/clients/Clients|Clients]]
 ```base
 filters:
   and:
-    - file.inFolder("40-Planning/tasks")
+    - file.inFolder("40-Action/tasks")
     - 'area == "trivara"'
     - 'state != "done"'
     - 'state != "canceled"'

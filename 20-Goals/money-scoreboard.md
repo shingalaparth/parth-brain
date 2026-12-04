@@ -36,7 +36,7 @@ Every loan, from family too. **Net worth** subtracts the open ones.
 When a loan is repaid, set Status to `repaid YYYY-MM-DD` and keep the row.
 
 ## Owed to me
-Money friends must give back. **Private: never share this table** ([[40-Planning/decisions/2026-11-24-money-data-stays-private|rule]]). Checked 2026-11-24.
+Money friends must give back. **Private: never share this table** ([[40-Action/decisions/2026-11-24-money-data-stays-private|rule]]). Checked 2026-11-24.
 
 | Since | From | Amount | For | Status | Basis |
 |---|---|---|---|---|---|

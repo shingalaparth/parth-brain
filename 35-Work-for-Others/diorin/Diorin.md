@@ -25,7 +25,7 @@ Parth works here as an **employee / part-timer** (owner-confirmed 2026-11-03). T
 **Diorin:** diorin.com, Indian 18K gold-plated demi-fine jewellery. Buyers are mostly women aged 25–44, and most prices are ₹399–₹1,700. Owner: Mehul Kalathiya.
 **Sister brand:** Sanskruti by Diorin (sanskrutibydiorin.com) is a different store. Never mix its clips, prices or logo into diorin.com ads.
 
-Live state: [[35-Work-for-Others/diorin/Diorin hot|hot]] · Project: [[40-Planning/projects/diorin-meta-ads-creative|Diorin creative]]
+Live state: [[35-Work-for-Others/diorin/Diorin hot|hot]] · Project: [[40-Action/projects/diorin-meta-ads-creative|Diorin creative]]
 
 | Folder | Holds |
 |---|---|
@@ -38,7 +38,7 @@ Live state: [[35-Work-for-Others/diorin/Diorin hot|hot]] · Project: [[40-Planni
 ```base
 filters:
   and:
-    - file.inFolder("40-Planning/tasks")
+    - file.inFolder("40-Action/tasks")
     - 'area == "diorin"'
     - 'state != "done"'
     - 'state != "canceled"'

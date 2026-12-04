@@ -17,7 +17,7 @@ Up: [[30-Ventures/menumeets/MenuMeets|MenuMeets]]
 - **Reported (Parth Bhanderi's brain, 2026-10-10):** the product is built and judged ready for a pilot. Pilot customers are not recorded.
 
 ## My open work
-- Nothing is recorded in this brain yet. Tasks go in 40-Planning with `--area menumeets`.
+- Nothing is recorded in this brain yet. Tasks go in 40-Action with `--area menumeets`.
 
 ## Waiting on others
 - Product scope and timing are decided by the COO (Parth Bhanderi).

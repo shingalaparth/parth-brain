@@ -36,11 +36,11 @@ DAILY_FMT = TODAY.isoformat()
 
 # kind: (template, folder, file name pattern, folder-note title if the folder must be created, needs area?)
 KINDS = {
-    'task':           ('task',           '40-Planning/tasks',     '{date}-{slug}', None,        True),
-    'project':        ('project',        '40-Planning/projects',  '{slug}',        None,        True),
-    'decision':       ('decision',       '40-Planning/decisions', '{date}-{slug}', 'Decisions', True),
-    'weekly-review':  ('weekly-review',  '40-Planning/reviews',   '{week}-weekly-review',   None, False),
-    'monthly-review': ('monthly-review', '40-Planning/reviews',   '{month}-monthly-review', None, False),
+    'task':           ('task',           '40-Action/tasks',     '{date}-{slug}', None,        True),
+    'project':        ('project',        '40-Action/projects',  '{slug}',        None,        True),
+    'decision':       ('decision',       '40-Action/decisions', '{date}-{slug}', 'Decisions', True),
+    'weekly-review':  ('weekly-review',  '40-Action/reviews',   '{week}-weekly-review',   None, False),
+    'monthly-review': ('monthly-review', '40-Action/reviews',   '{month}-monthly-review', None, False),
     'goal':           ('goal',           '20-Goals',              '{slug}',        None,        False),
     'person':         ('person',         '15-People',             '{slug}',        None,        False),
     'idea':           ('idea',           '30-Ventures/_ideas',  '{slug}',        None,        False),
@@ -92,9 +92,23 @@ def areas():
                   if p.is_dir() and not p.name.startswith('_') and p.name not in NOT_A_BUSINESS) + ['me', 'all']
 
 
+_STEMS = None
+def _stem_count(stem):
+    """How many notes share this file name (archive and tool folders ignored); cached per run."""
+    global _STEMS
+    if _STEMS is None:
+        _STEMS = {}
+        for f in VAULT.rglob('*.md'):
+            if {'.git', '.obsidian', '99-Archive', '.claude', '.agents'} & set(f.relative_to(VAULT).parts): continue
+            _STEMS[f.stem] = _STEMS.get(f.stem, 0) + 1
+    return _STEMS.get(stem, 0)
+
+
 def link(p, label=None):
+    """Plain-name wikilink when the file name is unique in the vault (Parth 2026-12-04); full path only when two notes share it."""
     rel = p.relative_to(VAULT).with_suffix('').as_posix()
-    return f'[[{rel}|{label or p.stem}]]'
+    target = p.stem if _stem_count(p.stem) <= 1 else rel
+    return f'[[{target}|{label or p.stem}]]'
 
 
 def render(template, title, extra):
@@ -112,7 +126,12 @@ def set_up(text, up):
     """Point the note's Up: line at its folder note (labelled with that note's title)."""
     if up is None: return text
     label = field(frontmatter(up)[1], 'title') or up.stem
-    return re.sub(r'^Up:.*$', lambda m: f'Up: {link(up, label)}', text, count=1, flags=re.M)
+    lk = link(up, label)
+    text = re.sub(r'^Up:.*$', lambda m: f'Up: {lk}', text, count=1, flags=re.M)
+    # also an `up` property (Parth 2026-12-04); the Up: line stays because the checker uses it
+    prop = 'up: ' + q(lk)
+    if re.search(r'^up:.*$', text, re.M): return re.sub(r'^up:.*$', lambda m: prop, text, count=1, flags=re.M)
+    return text.replace('\nstatus: ', '\n' + prop + '\nstatus: ', 1)
 
 
 def make_folder_note(folder, title, up):

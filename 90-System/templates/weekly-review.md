@@ -8,7 +8,7 @@ created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: [[40-Planning/reviews/Reviews|Reviews]]
+Up: [[40-Action/reviews/Reviews|Reviews]]
 
 # {{title}}
 

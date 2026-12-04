@@ -84,7 +84,7 @@ Dashboard: [[HOME|Home]] · What is live: [[HOT]] · Folder map: [[MAP]] · Wher
 The AI follows [[90-System/how-to-add-data|How to add data]]. It puts things in the right place and never commits or pushes to GitHub.
 
 ## Rules never to break
-1. **One place for each thing.** Tasks only in `40-Planning`. Don't keep a second list in WhatsApp, Notion or paper.
+1. **One place for each thing.** Tasks only in `40-Action`. Don't keep a second list in WhatsApp, Notion or paper.
 2. **Proof before "done".** A draft is not proof of publishing.
 3. **Real numbers only.** Say where each number came from. Don't guess money or results.
 4. **Mehul's brain is read-only.** Never edit it and never copy his personal `04-Me` folder.

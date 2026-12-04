@@ -12,7 +12,7 @@ created: "{{date:YYYY-MM-DD}}"
 updated: "{{date:YYYY-MM-DD}}"
 visibility: private
 ---
-Up: [[40-Planning/projects/Projects|Projects]]
+Up: [[40-Action/projects/Projects|Projects]]
 
 # {{title}}
 

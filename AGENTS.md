@@ -15,7 +15,7 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 4. New notes: create them with `python 90-System/tools/add.py new <kind> "Title" [--area <business>] [--summary "…"]`. It sets folder, name, id, dates, Up link and area. Then write the one-line `summary` and the content. Never invent a new folder or kind; if nothing fits, use `00-Inbox` and follow "A new kind of data" in the guide.
 5. Update `updated:`, navigation and the relevant hot note (`HOT.md`, `<Business> hot.md`) if what is live changed.
 6. Run `python 90-System/tools/brain.py check` — must exit 0.
-7. Report what was saved, what was verified, what is unknown. Chat-only AI: say "prepared", not "saved", until Parth saves it.
+7. Save without asking. End the turn with **one line saying where it was saved**; add what is unknown only if it matters. Chat-only AI: say "prepared", not "saved", until Parth saves it.
 
 ## Learn, use, link (Parth 2026-11-27, owner-confirmed)
 `60-Learning/` is where Parth keeps what he learns and does. He wants that learning used in ventures, work and clients, and every use recorded and linked both ways. Applies to every AI, without being asked.
@@ -25,6 +25,11 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 4. **Report it:** say which parts were used and which fitting parts were left unused. When a result is known, fill the Result cell in the business log (measured or reported). If no saved learning fits, say so; never force one.
 
 ## Hard rules
+- **Fix the rule, not just the output (Parth 2026-12-04).** If a process fails or I make a mistake, update the instruction (this file, the guide, a skill or a tool) in the same turn, then fix the output.
+- **Newer statements override older ones.** When Parth's new statement conflicts with an older note, the new one wins; keep the conflict as a dated note (what changed, when), never silently overwrite.
+- **Live numbers are dated snapshots** (`2026-12-04: 1,200 followers`), never a bare number. Save permanent IDs and links, not expiring ones (signed, temporary or session URLs).
+- **Never delete; move to `99-Archive/`. Nothing new in the vault root** (root holds only `CLAUDE.md`, `AGENTS.md`, `MAP.md`, `HOT.md`, `HOME.md`, `HOW TO USE.md`).
+- **Note format (Parth 2026-12-04):** every note starts with properties (`type`, `up`, `status`, and `area` or `relationship` where they apply), has an `Up:` line, is linked from its hub so it is never an orphan, and links by **plain note name** (`[[Diorin]]`); use the full path only when two notes share a name.
 - **Never write in `E:\Business\Brains\mehul_brain`** — read-only source.
 - **Never write in `E:\Business\Brains\My-Brain`** (Parth Bhanderi's brain, has its own GitHub remote) — read-only source; facts taken from it are labelled **reported**.
 - Parth Shingala ≠ Parth Patel. "Parth Patel" in Mehul's vault = **Parth Bhanderi**, co-founder (owner-confirmed 2026-11-03). Unclear matches go to `90-System/imports/unresolved-identity.md`, never into Parth's facts.
@@ -33,8 +38,8 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 - A task is `done` only with evidence that proves its completion condition (a draft does not prove publication). Mark `verification: reported` vs `verified`.
 - **Git: no commits and no push** unless Parth asks in that request (Parth 2026-11-03). Backup remote: private repo `shingalaparth/parth-brain`; never make it public. Never write in or push Mehul's brain (it has a GitHub remote).
 - Sharing, publishing, messaging, spending, account changes: need Parth's explicit OK for that action.
-- **Money data is private (Parth 2026-11-24, `40-Planning/decisions/2026-11-24-money-data-stays-private.md`):** bank statements, Money Manager exports, balances, income, money reports and who owes whom are never shared, sent, published (no Artifact or link), uploaded or made `shareable`. Raw files and full reports stay outside the brain in `D:\App data\Money\`; the brain keeps only summaries (no account numbers, UPI refs or transaction lists). Parth sends any money message himself.
+- **Money data is private (Parth 2026-11-24, `40-Action/decisions/2026-11-24-money-data-stays-private.md`):** bank statements, Money Manager exports, balances, income, money reports and who owes whom are never shared, sent, published (no Artifact or link), uploaded or made `shareable`. Raw files and full reports stay outside the brain in `D:\App data\Money\`; the brain keeps only summaries (no account, card, IFSC or UPI numbers, no references and no transaction lists; amounts and totals are fine). Parth sends any money message himself.
 - Archive, never delete (`99-Archive/`). Large media stays outside the vault; notes point to it.
-- One task system: `40-Planning/tasks/`. No second editable task list anywhere.
+- One task system: `40-Action/tasks/`. No second editable task list anywhere.
 - People: `15-People/<name>.md`. Never edit inside `<!-- from-mehul:... -->` blocks; after a pull of Mehul's brain run `python 90-System/tools/people.py refresh`. Never copy Mehul's `04-Me/`.
 - One skill folder: `.claude/skills/` (Codex's `.agents/skills/` is a junction to it). Copy skills from Mehul with `python 90-System/tools/skills.py copy <skill>`; after creating or editing a skill run `skills.py record <skill>`. List: `50-How-To/ai-skills.md`.

@@ -20,7 +20,7 @@ Up: [[30-Ventures/Ventures|Ventures]]
 
 # MenuMeets
 
-**Parth's own venture.** Parth is the **CTO and Implementation Head**. Live state: [[30-Ventures/menumeets/MenuMeets hot|hot]] · Plans/tasks: 40-Planning (area: `menumeets`).
+**Parth's own venture.** Parth is the **CTO and Implementation Head**. Live state: [[30-Ventures/menumeets/MenuMeets hot|hot]] · Plans/tasks: 40-Action (area: `menumeets`).
 
 > **Source:** everything below is **reported**, from Parth Bhanderi's brain (`E:\Business\Brains\My-Brain\20-Ventures\MenuMeets\MenuMeets.md`, last updated 2026-10-18; read-only, read 2026-11-18). Parth has not confirmed it here yet.
 
@@ -63,7 +63,7 @@ The equity split is **unknown**.
 ```base
 filters:
   and:
-    - file.inFolder("40-Planning/tasks")
+    - file.inFolder("40-Action/tasks")
     - 'area == "menumeets"'
     - 'state != "done"'
     - 'state != "canceled"'

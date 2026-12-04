@@ -21,7 +21,7 @@ Up: [[30-Ventures/Ventures|Ventures]]
 # {{title}}
 
 What this business is, who owns it, what Parth does in it, where its files live outside the vault.
-Live state: `<Business> hot.md` · Plans/tasks: 40-Planning (area: same as `area` above)
+Live state: `<Business> hot.md` · Plans/tasks: 40-Action (area: same as `area` above)
 
 ## Founders / owner
 | Person | Role | Basis |
@@ -39,7 +39,7 @@ Live state: `<Business> hot.md` · Plans/tasks: 40-Planning (area: same as `area
 ```base
 filters:
   and:
-    - file.inFolder("40-Planning/tasks")
+    - file.inFolder("40-Action/tasks")
     - 'area == "CHANGE-ME"'
     - 'state != "done"'
     - 'state != "canceled"'

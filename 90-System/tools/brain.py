@@ -178,7 +178,7 @@ def check():
                 k = rel(hit)
                 if k in inbound and k != r: inbound[k] += 1
     for k, n in inbound.items():
-        if n == 0 and k not in has_up and k not in ROOT_OK and not is_raw(k) and not k.startswith(TEMPLATE_DIR) and not k.startswith('40-Planning/daily/'):
+        if n == 0 and k not in has_up and k not in ROOT_OK and not is_raw(k) and not k.startswith(TEMPLATE_DIR) and not k.startswith('40-Action/daily/'):
             warns.append(f'{k}: orphan (no note links to it)')
     try:   # skills: registry, Mehul updates, Codex link (read-only)
         sys.path.insert(0, str(Path(__file__).parent)); import skills

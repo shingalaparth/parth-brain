@@ -23,7 +23,7 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 ## Meta ads (reported — Mehul's daily checks, last 2026-10-23)
 - **Account:** `4439803522998384` (Mlabs Growth Ads) is active and has a payment method. Leads are WhatsApp chats, judged on cost per chat.
 - **National campaign:** lifetime **₹2,766.99 for 25 chats, ₹110.68 per chat**. It was **paused on 22 Oct at 15:56 IST** from the Ads Manager Android app, and the reason was not recorded. Surat has been paused since 21 Oct. So as of Oct 23, nothing was delivering.
-- **One-ad risk:** V3-A1 carried 86% of spend. Alternates are needed → [[40-Planning/tasks/2026-10-22-mlabs-v3-alternate-videos|task]].
+- **One-ad risk:** V3-A1 carried 86% of spend. Alternates are needed → [[40-Action/tasks/2026-10-22-mlabs-v3-alternate-videos|task]].
 - **Status after Oct 23 is unknown.**
 
 ## Website and leads (reported, Mehul's brain to 2026-10-23)
@@ -39,9 +39,9 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 - **Reported (Mehul's brain, to 2026-11-02):** the ads had 4 audits booked, 0 proposals and 0 wins, and the lead's business type was blank on almost all of them. Newer than the ad figures below.
 
 ## My open work
-- [[40-Planning/tasks/2026-10-22-mlabs-v3-alternate-videos|V3 alternate videos]]: check whether V09–V15 already cover it.
-- [[40-Planning/tasks/2026-10-12-mlabs-content-demand-map|Content demand map]] (ML-10, due Oct 12).
-- **Standing:** 2 videos a week (ML-02) → [[40-Planning/projects/mlabs-meta-ads-creative|project]].
+- [[40-Action/tasks/2026-10-22-mlabs-v3-alternate-videos|V3 alternate videos]]: check whether V09–V15 already cover it.
+- [[40-Action/tasks/2026-10-12-mlabs-content-demand-map|Content demand map]] (ML-10, due Oct 12).
+- **Standing:** 2 videos a week (ML-02) → [[40-Action/projects/mlabs-meta-ads-creative|project]].
 - **Also on Mehul's board:** visual upgrade of mlabsgrowth.com, a home studio setup plan.
 
 ## Unknown — ask Parth or Mehul

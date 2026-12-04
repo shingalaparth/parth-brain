@@ -17,7 +17,7 @@ Up: [[15-People/People|People]]
 ## My notes (Parth writes here)
 - Who they are to me: friend (owner-confirmed 2026-11-30).
 - Businesses we share:
-- What I want to remember: I am building their portfolio website: [[40-Planning/projects/rumit-dihora-portfolio-website|portfolio project]] (owner-confirmed 2026-11-30).
+- What I want to remember: I am building their portfolio website: [[40-Action/projects/rumit-dihora-portfolio-website|portfolio project]] (owner-confirmed 2026-11-30).
 
 ## From their CV (reported; CV given by Parth 2026-11-30)
 Source file (outside the brain): `D:\Downloads\Rumit Dihora - CV.pdf`

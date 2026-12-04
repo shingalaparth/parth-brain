@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("40-Planning/projects")
+    - file.inFolder("40-Action/projects")
     - type == "project"
     - state == "doing"
 views:

@@ -57,7 +57,7 @@
       }
     },
     {
-      "query": "path:40-Planning",
+      "query": "path:40-Action",
       "color": {
         "a": 1,
         "rgb": 2001125
@@ -102,6 +102,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.43793981731166876,
+  "scale": 0.41707392629014883,
   "close": true
 }

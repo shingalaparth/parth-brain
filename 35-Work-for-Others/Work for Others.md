@@ -2,10 +2,10 @@
 id: 048ecf21-1dbc-42a6-8a8f-260412fdbb92
 title: Work for Others
 type: index
-summary: Other people's businesses — where Parth works (Diorin) and, in clients/, paid client jobs (Trivara). Parth's own ventures are in 30-Ventures.
+summary: Other people's businesses — where Parth works (Diorin), paid client jobs in clients/ (Trivara), and free work for friends and family in samaj-seva/. Parth's own ventures are in 30-Ventures.
 status: active
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-04
 visibility: private
 ---
 Up: [[MAP|Map]]
@@ -18,6 +18,7 @@ Up: [[MAP|Map]]
 |---|---|---|
 | `35-Work-for-Others/<business>/` | A business where I have a role, for example [[35-Work-for-Others/diorin/Diorin|Diorin]] | `work-for` |
 | `35-Work-for-Others/clients/<client>/` | A paid job or freelance delivery: [[35-Work-for-Others/clients/Clients|Clients]] | `client` |
+| `35-Work-for-Others/samaj-seva/` | **Free** work for friends, their families and others: [[35-Work-for-Others/samaj-seva/Samaj Seva|Samaj Seva]]. Each job is a project with `area: samaj-seva` | `work-for` |
 
 Every folder here has the same layout as a venture: `<Name>.md`, `<Name> hot.md`, `context/`, `evidence/`, `strategy/`, `execution/`. The checker makes sure `work-for` businesses sit here and `client` ones sit in `clients/`.
 

@@ -30,7 +30,7 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 ## From Mehul's brain (read 2026-10-13)
 - Relaunch runs in **INR account `25809647898640333`, pixel 2.0**; budget **₹6,000/day**; **Reels ON** for video; Gift ad set all genders to 10 Nov → [[35-Work-for-Others/diorin/strategy/meta-relaunch-campaign-plan|plan]].
 - **Mangalsutra campaigns live since 13 Oct** (Campaign 0 + 25-video test + Collection Motion).
-- **Owner will raise sub-₹700 prices before launch** → re-render affected price cards ([[40-Planning/tasks/2026-10-13-rerender-after-price-rise|task]]).
+- **Owner will raise sub-₹700 prices before launch** → re-render affected price cards ([[40-Action/tasks/2026-10-13-rerender-after-price-rise|task]]).
 - Business context for creative: [[35-Work-for-Others/diorin/context/diorin-business-context|audience, position, quality bar]] · full import: Mehul brain import (archived 2026-11-03; live: Mehul's brain `mehul_brain/01-Diorin/`).
 
 ## Lessons (don't repeat)

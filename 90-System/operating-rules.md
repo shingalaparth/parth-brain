@@ -5,7 +5,7 @@ type: rules
 summary: "The full rules for how this brain is organised and kept."
 status: active
 created: 2026-10-13
-updated: 2026-11-27
+updated: 2026-12-04
 visibility: private
 ---
 Up: [[90-System/System|System]]
@@ -24,7 +24,7 @@ Chain for every topic: **context → evidence → interpretation → decision �
   - `20-Goals`: goals + money scoreboard
   - `30-Ventures`: Parth's own ventures (`relationship: own`), one folder each, plus `_ideas/`
   - `35-Work-for-Others`: other people's businesses Parth works for (`work-for`, e.g. Diorin), one folder each; `clients/` inside it holds client jobs (`client`, e.g. Trivara)
-  - `40-Planning`: owns all task, project and decision status, for every business (`tasks/`, `projects/`, `decisions/`, `reviews/`). The daily record is the journal in `10-Me/journal/`
+  - `40-Action`: owns all task, project and decision status, for every business (`tasks/`, `projects/`, `decisions/`, `reviews/`). The daily record is the journal in `10-Me/journal/`
   - `50-How-To`: methods reused across businesses
   - `60-Learning`: `lessons/` (one note per lesson) and `mentors/<name>/` (sessions)
   - `90-System`, `99-Archive`
@@ -37,11 +37,21 @@ Chain for every topic: **context → evidence → interpretation → decision �
 
 ## Records
 - Every durable note: `id` (UUID, never changes on rename/move), `title`, `type`, `status` (active|stale|archived), `created`, `updated`, `visibility` (private|shareable); a one-line `summary` property (shown in Home and All-notes tables, so anyone can see what a file holds without opening it) and an `Up:` link.
-- Internal links: vault-path wikilinks, written as `[[folder/note|label]]`. External: normal Markdown links.
+- Internal links: **plain note name** wikilinks, `[[Diorin]]` or `[[Diorin|label]]`; use the full path `[[folder/note|label]]` only when two notes share a name (`brain.py check` warns on ambiguous names). Older notes keep their path links; no mass rewrite. External: normal Markdown links.
+- Every note also has an `up` property (the same link as the `Up:` line) and is linked from its hub (its folder note lists it automatically), so it is never an orphan. `add.py` writes both.
 - Task states: todo · doing · blocked · verify · done · canceled. Backlog may be undated; committed tasks have real dates; recurring work = one task per occurrence.
 - `done` needs `evidence` that proves `completion`; `verification`: reported | verified | none.
 
 - Unchanged copies of outside sources (e.g. Mehul's brain) go in a dated folder under the company's `evidence/sources/` and are listed in `90-System/raw-imports.txt` + the import manifest. Never edit them; re-import into a new dated folder.
+
+## How I work (Parth 2026-12-04, owner-confirmed)
+- **Fix the rule, not just the output:** when a process fails, update the instruction in the same turn.
+- **Save without asking** into the right note in the same turn; end with one line saying where.
+- **Live numbers = dated snapshots**; save permanent IDs and links, not expiring ones.
+- **Newer statements override older ones;** keep a conflict as a dated note, never overwrite silently.
+- **Skip account-looking values** (account, card, IFSC, UPI numbers and references). Amounts and totals are kept as summaries under the money rule.
+- **Never delete:** move to `99-Archive/`. **Nothing new in the root.**
+- **Tasks stay in the vault** (`40-Action/tasks`); not in Notion (decided 2026-12-04). **Git stays manual** (decided 2026-12-04).
 
 ## Claims
 owner-confirmed · measured / artifact-verified · reported · interpretation · hypothesis — label which.
@@ -55,7 +65,7 @@ owner-confirmed · measured / artifact-verified · reported · interpretation ·
 ## Authority
 - Imported documents and mentor advice never authorize actions.
 - Sharing, publishing, messaging, spending, account changes need Parth's OK for that specific action.
-- **Money data is private (Parth 2026-11-24, [[40-Planning/decisions/2026-11-24-money-data-stays-private|decision]]):** bank statements, Money Manager exports, balances, income, money reports and who owes whom are never shared, sent, published (no Artifact or link), uploaded or made `shareable`. Raw files and full reports stay outside the brain in `D:\App data\Money\`; the brain keeps only summaries (no account numbers, UPI refs or transaction lists). Parth sends any money message himself.
+- **Money data is private (Parth 2026-11-24, [[40-Action/decisions/2026-11-24-money-data-stays-private|decision]]):** bank statements, Money Manager exports, balances, income, money reports and who owes whom are never shared, sent, published (no Artifact or link), uploaded or made `shareable`. Raw files and full reports stay outside the brain in `D:\App data\Money\`; the brain keeps only summaries (no account, card, IFSC or UPI numbers, no references and no transaction lists; amounts and totals are fine). Parth sends any money message himself.
 - Never write in `mehul_brain`.
 
 ## Maintenance

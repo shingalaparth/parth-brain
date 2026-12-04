@@ -17,7 +17,7 @@ Up: [[35-Work-for-Others/clients/trivara/Trivara|Trivara]]
 - **Closed, delivered (owner-confirmed 2026-11-27):** we delivered the software successfully. Live site: https://www.trivaralogistics.com/. No open work.
 
 ## My open work
-- Nothing is recorded yet. Tasks go in 40-Planning with `--area trivara`.
+- Nothing is recorded yet. Tasks go in 40-Action with `--area trivara`.
 
 ## Waiting on others
 - Nothing recorded.
