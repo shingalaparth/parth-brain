@@ -5,7 +5,7 @@ type: index
 summary: Parth's daily journal — one entry per day, written at night from what Parth tells the AI, filed by year and month, with month and year summaries.
 status: active
 created: 2026-11-18
-updated: 2026-12-02
+updated: 2026-12-04
 visibility: private
 ---
 Up: [[10-Me/Me|Me]]
@@ -76,7 +76,7 @@ Parth just talks about his day. He does not have to name the ideas; the AI finds
 1. **Read first:** [[60-Learning/courses/landmark/forum/distinctions|distinctions]] (what each idea means and the *Spot it* question), the [[10-Me/patterns/Patterns|pattern library]] (his known patterns) and [[10-Me/patterns/identity-map|identity map]].
 2. **Map the day** onto the eight check lines: story · racket · filter · looking good · excuse/assumption · identity/winning formula · integrity · new action. Quote the moment briefly ("4 pm, Mom came in during the client call"). Leave a line empty if nothing fits. Never force it.
 3. **Who named it:** if Parth named it himself, write it plainly. If the AI is reading it from his words, end the line with *(AI read)*, so he can confirm or correct it next time.
-4. **Known pattern?** Link its note and add its file name to `patterns:`. If Parth caught it in the moment and took the new action, also add it to `patterns_handled:`. **New pattern?** If it is clearly a repeat ("every time", "again") or the AI has seen it in 2 entries, create it: `add.py new pattern "Name" --as racket|story|filter|looking-good|excuse|identity|winning-formula`, with `pattern_state: candidate` until Parth confirms. A one-off stays only in the entry.
+4. **Known pattern?** Link its note and add its file name to `patterns:`. If Parth caught it in the moment and took the new action, also add it to `patterns_handled:`. **New pattern?** If it is clearly a repeat ("every time", "again") or the AI has seen it in 2 entries, create it: `add.py new pattern "Name" --as racket|story|filter|looking-good|excuse|identity|winning-formula`, with `pattern_state: candidate` until Parth confirms. **Exception (Parth 2026-12-04): if Parth names it himself** (he says "my story", "my racket", "my excuse", "my pattern" or "as per Landmark"), create the candidate the same day, even the first time. Before sending the result, search his words (journal and answers) for those phrases and check that each one is logged. Any other one-off stays only in the entry, and the result says so in one line.
 5. **Integrity:** count the promises he mentions (to others and to himself, like "I'll finish by 9 pm"): `promises_made`, `promises_kept`. If one was broken, note how he will clean it up.
 6. **New action:** for the main pattern of the day, write *what's so → so what → now what*: one concrete action for tomorrow. Put it under **Tomorrow** too.
 7. **Log it in the pattern's own note:** add one line under **Log**, newest at the bottom: `- 2026-11-19 · 4 pm, Mom came in during the client call · caught it: no · new action: tell her calmly "2 minutes" → [[10-Me/journal/2026/2026-11/2026-11-19|19 Nov]]`. New facts about a pattern (a trigger, cost, payoff, root or age) go into that note or the identity map, labelled with the date.
@@ -118,6 +118,7 @@ Also his **excuses and assumptions, integrity and authenticity**.
 ### How to ask
 - Tie each question to a real moment from the day, or to something connected to it: a past incident, a repeated habit, or something he mentioned only briefly or left out.
 - Ask for facts and exact words before meaning. Do not put the answer inside the question (not "did the 10 km irritate you?" but "what did you tell yourself then?").
+- If you ask about the earlier Improve lines, write each one out in full inside the question. He may not remember them (Parth 2026-12-04: "I don't know what you are trying to say").
 - Put the most questions where something shows up. **Never force all five concepts into one day.**
 - Be direct and kind, and don't preach. If his words do not match each other, or he seems to be avoiding something, say so; before his answers put it in the question list, and after them put it in the result.
 
@@ -150,7 +151,7 @@ If he does not answer or says to skip the questions, give the Today's state from
 
 ### The ending: Improve tomorrow (Parth 2026-11-29, owner-confirmed)
 The last thing in the result is **never a question or a follow-up list**. It is the improvement he should know, so he does not repeat it the next day.
-- **1 to 3 lines**, the most important first: *don't do this → do this instead*.
+- **1 to 3 lines**, the most important first: *don't do this → do this instead*. Keep each line short and plain, so he can remember it.
 - Take them only from what happened that day: his words or readings he confirmed. Never add a line just to reach three.
 - The first line is the Landmark check's **new action**. Put the same lines under **Tomorrow** in the entry.
 

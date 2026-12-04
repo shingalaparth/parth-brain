@@ -5,7 +5,7 @@ type: hot
 summary: "What is live at Diorin — video batches, offers, registry, Meta relaunch facts, lessons; read before any Diorin video."
 status: active
 created: 2026-10-13
-updated: 2026-11-27
+updated: 2026-12-03
 visibility: private
 ---
 Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
@@ -16,6 +16,7 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 - [[35-Work-for-Others/diorin/strategy/diorin-avatar-map|Avatar map]]: use its FINAL LIST of 15 avatars (test 6, 5, 1 first; not approved, unproven).
 - **Check before use:** many scripts carry claims that Mehul's rules ban ("anti-tarnish" and others). Whether any are live is unknown.
 - Mangalsutra offer on diorin.com checked 2026-11-27: ₹699 each, any 2 for ₹699 (71 products). The rest of this note is from 13 Oct.
+- **Avatar creatives (2026-12-03, re-made after Parth's review, not posted):** 6 videos (Married x3, Burned Once x3), real Palak voice, in `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar diorin creatives\FINAL\` (HyperFrames kit `_diorin_shared`, specs, `PLAN.md`). Avatar face first in every video; the avatar's speaking moments are cut (`speech.json`); voice says "Dee-orin" and "ay-teen karat" (Parth picked by ear); every video checked on frames, -14 LUFS. Since the evening round all text sits inside the middle 1:1 square (y 420-1250), so one 9:16 file serves Reels, Feed 4:5 and 1:1 (owner-confirmed ask). Married 3 says "1,000+ orders per day" (Parth: that is the real number). Claims in the scripts (18K gold plating, anti-tarnish, 2 lakh+, 1,000+ orders 4.5+) still need Parth's decision before posting. Footage analysis (every track-5 and 6th-shoot clip, never re-watch): `Ai edits\_Project Analysis\footage\`. → [[35-Work-for-Others/diorin/execution/2026-12-03-avatar-creatives-6-diorin-videos-married-x3-burned-once-x3|record]]
 
 ## Live (read 2026-10-13)
 - **BATCH-2 PREMIUM (20) done 2026-10-14:** `_edits\BATCH-2-PREMIUM\` → [[35-Work-for-Others/diorin/execution/2026-10-14-batch-2-premium|record]]. Premium sets now end on the Sanskruti logo outro.
@@ -38,3 +39,5 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 - Track 9 (Navratri) = Sanskruti → never for diorin.com.
 - Vox pops contain wrong prices (₹1,200), "30% off" promises, film memes → cut.
 - Every video gets its own Mixkit track (38 downloaded, 37 used).
+- **Voiceover (2026-12-03, cost ~5 h):** ElevenLabs reads "18K" and even "eighteen" as Hindi "aathara" and the brand as "Daai-orin". Spell them "ay-teen karat" and "Dee-orin" in the spoken text (captions keep 18K / DIORIN). Make one short test clip of every brand word and number, let Parth pick by ear, then the full takes; send him the brand/number parts before any render. Whisper cannot judge pronunciation and can translate Hindi: use ElevenLabs word times.
+- **Avatar videos:** avatar face at 0 s in every video; no smile on a problem line; no brand box under the offer; no phone screen showing "2 Lakh+" or a sale timer; run `plan_report.py` (no overlapping clip reuse) and look at every changed shot BEFORE rendering. Render with `build_all.sh` then `render_fast.sh` (2 workers, ~4.5 min per video). → [[35-Work-for-Others/diorin/execution/2026-12-03-avatar-creatives-6-diorin-videos-married-x3-burned-once-x3|record]]

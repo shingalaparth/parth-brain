@@ -10,7 +10,7 @@ source: "Parth's answer about 30 Nov (told 2026-12-01); the AI created the note,
 area: me
 status: active
 created: "2026-12-01"
-updated: "2026-12-01"
+updated: "2026-12-03"
 visibility: private
 ---
 Up: [[10-Me/patterns/stories/Stories|Stories]]
@@ -20,6 +20,7 @@ Up: [[10-Me/patterns/stories/Stories|Stories]]
 ## What happens
 - **Trigger:** *Not recorded yet for 30 Nov.* On 1 Dec, in my words: the shoot plan, script plan, new script, new angle and new avatar are very unique and creative, and need more brain work. I don't have clarity on what I want the end result to be, and I fear a wrong script or angle burns Meta ad money. So "by default I just avoid it and watch Reels".
 - **What I feel / do:** I doom scroll Instagram Reels. On 30 Nov it took 2 to 3 hours.
+- **How it starts (Parth, about 2 Dec):** "Scrolling basically starts automatically. I go to open Instagram, and I just scroll the reels." It took about 30 minutes that day, and the cost in my words is brain rot and lost energy.
 
 ## The story I tell myself
 "Forget everything. I just wanted to doom scroll."
@@ -41,6 +42,8 @@ On 1 Dec I said: "Earlier, I decided that it's very confusing", and now it acts 
      - YYYY-MM-DD · the moment (what happened) · caught it: yes/no · new action: … → link to that journal entry -->
 - 2026-11-30 · "Forget everything"; doom scrolled Instagram Reels for 2 to 3 hours instead of work · caught it: not said · new action: finish the real MLabs script before opening Instagram (AI suggestion) → [[10-Me/journal/2026/2026-11/2026-11-30|30 Nov]]
 - 2026-12-01 · after starting the MLabs script and avatars, watched Reels for 3 to 4 hours; the confusing creative part felt like too much thinking · caught it: late (after 3 to 4 hours I realized and started the Damini creatives course) · new action: not chosen yet (AI suggestion: write the end result in one line, then a rough first script) → [[10-Me/journal/2026/2026-12/2026-12-01|1 Dec]]
+- 2026-12-02 · while working on the Diorin short plan, about 30 minutes of Instagram scrolling "and other things"; the plan stayed about 70% done · caught it: noticed, how I stopped not said · new action: not chosen yet → [[10-Me/journal/2026/2026-12/2026-12-02|2 Dec]]
+- 2026-12-03 · after 2 pm the script work took 2 hours and drained my energy; then I opened Instagram again and scrolled 57 minutes in total · caught it: not said (I said I wanted to break it and then did more planning) · new action: not chosen yet → [[10-Me/journal/2026/2026-12/2026-12-03|3 Dec]]
 
 ## Times it ran
 ```base
