@@ -182,7 +182,12 @@ def new(kind, title, o):
             up = make_folder_note(folder, fn_title, folder_note(folder.parent))
         else: sys.exit(f'{folder.relative_to(VAULT).as_posix()} has no folder note; create the folder first')
     iso = TODAY.isocalendar()
-    name = name_pat.format(date=DAILY_FMT, slug=slug, title=title, week=f'{iso.year}-W{iso.week:02d}', month=TODAY.strftime('%Y-%m'),
+    week_year, week_no = iso.year, iso.week
+    asked = re.search(r'\bweek\s*0*(\d{1,2})\b', title, re.I) if kind == 'weekly-review' else None
+    if asked:   # "Week 49" written on the Monday of week 50 is still week 49
+        week_no = int(asked.group(1))
+        week_year = iso.year - 1 if week_no > iso.week + 1 else iso.year
+    name = name_pat.format(date=DAILY_FMT, slug=slug, title=title, week=f'{week_year}-W{week_no:02d}', month=TODAY.strftime('%Y-%m'),
                            dated=(DAILY_FMT + '-') if kind == 'note' and SECTIONS[o['section']] else '')
     path = folder / f'{name}.md'
     if path.exists(): sys.exit(f'{path.relative_to(VAULT).as_posix()} already exists: update it instead of making a second one')
@@ -360,10 +365,14 @@ if __name__ == '__main__':
     elif a[0] == 'fill': fill()
     elif a[0] == 'new' and len(a) == 2 and a[1] == 'journal': new_journal('today', {})
     elif a[0] == 'new' and len(a) >= 3:
-        opts = {}
-        i = 3
+        # Options may come before or after the title (the guide writes `note --business <b> --section ...`).
+        opts, rest = {}, []
+        i = 2
         while i < len(a):
-            if a[i].startswith('--') and i + 1 < len(a): opts[a[i][2:]] = a[i + 1]; i += 2
-            else: sys.exit(f'bad option {a[i]}')
-        new(a[1], a[2], opts)
+            if a[i].startswith('--'):
+                if i + 1 >= len(a): sys.exit(f'option {a[i]} needs a value')
+                opts[a[i][2:]] = a[i + 1]; i += 2
+            else: rest.append(a[i]); i += 1
+        if len(rest) != 1: sys.exit(f'give exactly one title in quotes (got {len(rest)}: {rest})')
+        new(a[1], rest[0], opts)
     else: print(__doc__); sys.exit(2)

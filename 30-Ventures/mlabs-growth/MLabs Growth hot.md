@@ -5,7 +5,7 @@ type: hot
 summary: What is live at MLabs right now — ads, clients, Parth's open work — read before making any MLabs video.
 status: active
 created: 2026-11-03
-updated: 2026-11-30
+updated: 2026-12-04
 visibility: private
 ---
 Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
@@ -36,6 +36,8 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 
 ## Avatars (planning, 2026-11-30)
 - [[30-Ventures/mlabs-growth/strategy/mlabs-avatar-map|MLabs avatar map]]: six website-based avatars, all unproven; suggested test order M1 → M3 → M2 (not approved).
+- [[krishna-business-brain-content|Krishna business brain content]] (2026-12-04): Krishna's life as the 4 pillars of a Business Brain, a 9-reel series, a Krishna demo vault for screen recordings and the content types needed. Drafts, nothing recorded.
+- [[mlabs-story-pillar-reel-ideas|MLabs story pillar reel ideas]] (2026-12-04): 5 more reels in the same pillar format (Pandav, Chanakya, Dabbawala, family doctor, cricket DRS), with 30 s scripts. Ideas only.
 - **Reported (Mehul's brain, to 2026-11-02):** the ads had 4 audits booked, 0 proposals and 0 wins, and the lead's business type was blank on almost all of them. Newer than the ad figures below.
 
 ## My open work

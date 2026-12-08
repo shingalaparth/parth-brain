@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: "2026-12-02"
-updated: "2026-12-02"
+updated: 2026-12-07
 visibility: private
 ---
 Up: [[60-Learning/lessons/Lessons|Lessons]]
@@ -163,5 +163,8 @@ Rows are added by `learning.py use`.
 
 | Date | Business | Parts | Used in | Log |
 |---|---|---|---|---|
+| 2026-12-04 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P5, P6 | [[30-Ventures/mlabs-growth/strategy/krishna-business-brain-content\|Krishna business brain content]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-12-04 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P4, P5 | [[30-Ventures/mlabs-growth/strategy/mlabs-story-pillar-reel-ideas\|MLabs story pillar reel ideas]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-12-07 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P4, P8 | [[35-Work-for-Others/diorin/strategy/status-girl-and-outfit-change-creative-plan\|Status girl and outfit change creative plan]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 
 ## Result (fill in later)

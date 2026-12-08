@@ -196,7 +196,11 @@ def problems():
             bad = [x.strip() for x in ids.split(',') if x.strip() not in parts(VAULT / ln)]
             if bad: errs.append(f'{rel(log)}: {ln} has no part {", ".join(bad)}')
             if not (VAULT / work).exists(): errs.append(f'{rel(log)}: work note {work} is missing')
-            elif f'[[{ln[:-3]}' not in section(read(VAULT / work), WORK_H): errs.append(f'{work}: no link back to {ln} under "{WORK_H}"')
+            else:
+                # Links may use the full path or the plain note name (note-format rule, Parth 2026-12-04).
+                ws = section(read(VAULT / work), WORK_H)
+                if f'[[{ln[:-3]}' not in ws and f'[[{Path(ln).stem}|' not in ws and f'[[{Path(ln).stem}]]' not in ws:
+                    errs.append(f'{work}: no link back to {ln} under "{WORK_H}"')
         if with_summary(t) != t: errs.append(f'{rel(log)}: "Used and not used yet" is out of date (run: learning.py refresh)')
     errs += [f'{x[1]}: use of {x[2]} in {x[3]} is missing from the business log' for x in sorted(a - b)]
     errs += [f'{x[1]}: "{USED_H}" is missing the use of {x[2]} in {x[3]}' for x in sorted(b - a)]

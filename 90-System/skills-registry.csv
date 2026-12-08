@@ -25,4 +25,4 @@ running-ai-app-pipeline,all,mehul,skipped,2026-11-03,6602aa0076b81499,,Skipped 2
 running-daily-ai-trend-scan,all,mehul,skipped,2026-11-03,8b9834b8f7591fe2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 running-diorin-weekly-cycle,all,mehul,skipped,2026-11-03,4a9807185a3a52c2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 verification-before-shipping,all,mehul,modified,2026-12-04,4f50a9f8fe89e793,683b8eec37461e08,tasks path changed 40-Planning -> 40-Action (2026-12-04)
-watch,all,own,own,2026-11-27,,a52b106a40b70d6a,"Third-party (not Parth's or Mehul's): github.com/bradautomates/claude-video v0.3.2, commit 03ceb42, MIT, installed 2026-11-27 from skills/watch; plugin SessionStart hook not installed. Same version as Mehul's Mac plugin."
+watch,all,own,own,2026-12-04,,b02bf7fb2a352cb1,"Third-party (not Parth's or Mehul's): github.com/bradautomates/claude-video v0.3.2, commit 03ceb42, MIT, installed 2026-11-27 from skills/watch; plugin SessionStart hook not installed. Same version as Mehul's Mac plugin."

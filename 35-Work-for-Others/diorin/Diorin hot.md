@@ -5,12 +5,19 @@ type: hot
 summary: "What is live at Diorin — video batches, offers, registry, Meta relaunch facts, lessons; read before any Diorin video."
 status: active
 created: 2026-10-13
-updated: 2026-12-03
+updated: 2026-12-08
 visibility: private
 ---
 Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
+
+## R1 reel (2026-12-08, not posted)
+- Draw-to-Instagram reel made from Parth's clips, in `...\Ai edits\Content diorin\R 1\FINAL\`. → [[2026-12-08-diorin-r1-reel-draw-to-instagram|record]]
+
+## Next avatars: status girl and outfit change (2026-12-07)
+- [[status-girl-and-outfit-change-creative-plan]]: concepts and shoot zones; planning only.
+- 2026-12-07 snapshot (Meta, 3-7 Dec): M4 prospecting, 8 avatar ads, ₹11,067 spent, 16 purchases, ROAS 1.18 (breakeven about 2.0, reported). Too early for a winner.
 
 ## Avatars and scripts (2026-11-27)
 - [[35-Work-for-Others/diorin/strategy/diorin-avatar-map|Avatar map]]: use its FINAL LIST of 15 avatars (test 6, 5, 1 first; not approved, unproven).

@@ -28,7 +28,7 @@ Up: [[50-How-To/How-To|How-To]]
 | `mlabs-motion-edit` | mlabs-growth | Parth (own) | Parth's own | Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and Meta-ad creatives in the approved "yellow 3D" style. | 2026-11-03 |
 | `mlabs-revenue` | mlabs-growth | Mehul's brain | changed by Parth | Review mlabs leads, product revenue, brand-service pipeline and customer feedback; write a dated weekly decision note. | 2026-12-04 |
 | `verification-before-shipping` | all | Mehul's brain | changed by Parth | Use before delivering ANY output containing facts, numbers, claims, or recommendations - final check, verify, fact-check, before sending, before shipping, is this accurate, review my work, QA, sanity check. | 2026-12-04 |
-| `watch` | all | Parth (own) | Parth's own | Watch a video (URL or local path). | 2026-11-27 |
+| `watch` | all | Parth (own) | Parth's own | Use ONLY when Parth explicitly says "use watch" or types /watch (Parth 2026-12-04); for any other video, watch it manually (yt-dlp download, ffmpeg frames, ffmpeg audio + transcription) without this skill. | 2026-12-04 |
 
 **Mehul's skills not copied on purpose:** `d2c-ads-launch`, `d2c-ads-plan`, `daily-ads-check`, `decision-rules`, `ecom-brand-audit`, `ecom-profit-engine`, `failure-archaeology`, `hardest-open-problem`, `mehul-voice-and-style`, `meta-ads-stairway`, `meta-cycle`, `meta-launch`, `meta-scaling-optimizer`, `project-orientation`, `running-ai-app-pipeline`, `running-daily-ai-trend-scan`, `running-diorin-weekly-cycle`.
 
