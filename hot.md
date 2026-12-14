@@ -5,7 +5,7 @@ type: hot
 summary: What is live right now across all businesses, what is overdue, and what is still unknown.
 status: active
 created: 2026-10-13
-updated: 2026-12-13
+updated: 2026-12-14
 visibility: private
 ---
 # Hot — what is live now
@@ -23,7 +23,7 @@ visibility: private
 - **Not mine now (owner-confirmed 2026-11-27):** [[30-Ventures/techyy-trio/Techyy Trio|Techyy Trio]] is closed for me (I don't work on it). [[30-Ventures/menumeets/MenuMeets|MenuMeets]] has been on hold for a long time.
 
 ## Work for others
-- **[[35-Work-for-Others/diorin/Diorin|Diorin]]** (part-time): Meta-ads creative production. 54 ad videos plus 45 premium remakes, last recorded 2026-10-14 ([[40-Action/projects/diorin-meta-ads-creative|project]]). Live: [[35-Work-for-Others/diorin/Diorin hot|Diorin hot]]. Nothing has been recorded here since Oct 14.
+- **[[35-Work-for-Others/diorin/Diorin|Diorin]]** (part-time): Meta-ads creative production. 54 ad videos plus 45 premium remakes, last recorded 2026-10-14 ([[40-Action/projects/diorin-meta-ads-creative|project]]). Live: [[35-Work-for-Others/diorin/Diorin hot|Diorin hot]]. 2026-12-14: 7 new mangalsutras (118-124) are Shopify drafts with a CSV for other platforms, not live yet ([[2026-12-14-mangalsutra-listing-batch-118-124-7-drafts-csv-image-to-sku|record]]).
 - **[[35-Work-for-Others/clients/trivara/Trivara|Trivara]]** (client, backend web dev): **closed, delivered** (owner-confirmed 2026-11-27). Live: https://www.trivaralogistics.com/.
 
 ## Samaj Seva (free work for friends and family)
@@ -35,6 +35,9 @@ visibility: private
 
 ## Cloned projects (code in `E:\It-Project`)
 - **[[40-Action/projects/pixelboard-github-clone|Vboard]]** (my fork of the PixelBoard Gboard mod): built from source 2026-12-05, public source-only repo https://github.com/shingalaparth/Vboard, code in `E:\It-Project\Vboard`. APK installed on my phone 2026-12-05 but not enabled or tried yet; the old author's app is still my default keyboard.
+
+## Health
+- **[[10-Me/health-and-gym|Gym]]** (2026-12-14): 39 gym days from 5 Oct to 14 Dec. Legs up strongly; several upper-body weights unchanged; push-ups 20. My body weight and age are still missing. Goal: [[50-push-ups-and-10-pull-ups|50 push-ups and 10 pull-ups]]; first max test this week, next 11 Jan 2027.
 
 ## Money (private, never share)
 - **[[40-Action/projects/web-app-money-manager-on-my-pc|Money Manager web app]]:** set up on this PC on 2026-11-30, local only; I created my admin account the same day. Folder: `E:\web-site\Money Manager`. The [[40-Action/projects/redesign-of-money-manager-app|phone-friendly redesign]] is in my app and pushed (2026-11-30); my phone check is left. [[40-Action/projects/money-manager-modify-balance-and-code-cleanup|Modify balance and the code cleanup]] are live since 2026-12-01 (Vercel deployed commit `8161382`). A [[40-Action/projects/money-manager-sync-stuck-as-offline-fix|fix for sync stuck as "Offline"]] and an update bug is pushed to GitHub (2026-12-01), but Vercel refused to deploy it because my GitHub account has no access to the Vercel project.

@@ -5,7 +5,7 @@ type: index
 summary: Every AI skill Claude and Codex use in this brain — what it does, which business it is for, where it came from, and how to add or update one.
 status: active
 created: 2026-11-03
-updated: 2026-12-04
+updated: 2026-12-14
 visibility: private
 ---
 Up: [[50-How-To/How-To|How-To]]
@@ -20,6 +20,7 @@ Up: [[50-How-To/How-To|How-To]]
 | Skill | For | From | State | What it does | Recorded |
 |---|---|---|---|---|---|
 | `creative-lanes-roadmap` | all | Mehul's brain | changed by Parth | Build the creative testing roadmap — define avatars on the six psychographic variables, build the avatar x angle lane matrix, prioritise lanes by market share, audit the account for missing ad formats, and run the bi-weekly retro that decides pivot-or-drop. | 2026-12-04 |
+| `diorin-listing` | diorin | Parth (own) | Parth's own | List a new batch of Diorin mangalsutras (or other jewellery) from supplier photo zips. | 2026-12-14 |
 | `diorin-quality-bar` | diorin | Mehul's brain | changed by Parth | Use before creating or reviewing ANY Diorin-facing output - Reels, ad creative, product photography, website copy, packaging, landing pages, social posts, creative briefs, content review, "is this good enough", brand check. | 2026-12-04 |
 | `diorin-video-editing` | diorin | Mehul's brain | changed by Parth | Edit raw Diorin jewellery footage into premium, scroll-stopping 9:16 Meta/Instagram ads. | 2026-11-18 |
 | `meta-audit` | all | Mehul's brain | changed by Parth | Audit a Meta (Facebook/Instagram) ad account and return scale / hold / stop verdicts per ad, adset and campaign, plus a breakeven ROAS guard, account structure drift and creative fatigue flags. | 2026-12-04 |

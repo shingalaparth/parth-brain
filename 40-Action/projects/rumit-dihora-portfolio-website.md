@@ -49,6 +49,9 @@ Up: [[40-Action/projects/Projects|Projects]]
 - Opening screen added on request (2-second "Rumit / Art Work" on black, then the first screen): **pushed and live** (commit `0c035f7`, artifact-verified 2026-12-13: Vercel deployment succeeded, live checks passed). Files: `assets/css/intro.css`, `assets/js/intro.js`, `index.html`.
 - Second review round done and live (commit `bc49c28`, 2026-12-13): new opening line, About redesigned around video editing (`assets/css/about.css`, `assets/js/about.js`), new "How do I get started?" answer. Waiting on Rumit's OK.
 - About design is now style B, the compact dark panel with chrome corner (commit `e888aea`, live, 2026-12-13); it replaced the timeline version.
+- Third review round (2026-12-14): pushed (commit `0c6855b`); Vercel reported success for the later commit `39e3e79`. See the decision note.
+- Colour trial from Rumit's message (2026-12-14, reported): beige page, brick-red bold text, black for the rest, colour reference https://www.thecontentsociety.in/. Built **locally only** in `assets/css/theme.css`, not pushed, waiting on the choice between brick red and the reference orange.
+- Choice (2026-12-14, owner-confirmed): buttons stay black, cream and white; brick red only on hover and press. Done locally, not pushed.
 - Still waiting: Rumit's videos (the cards are placeholders), real client feedback, and their OK on the change list.
 
 ## Design now (2026-11-30)

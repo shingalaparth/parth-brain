@@ -45,6 +45,8 @@ Done by the AI and not marked by Rumit (to confirm with them): the form's "Send 
 
 **About design picked (owner-confirmed 2026-12-13):** preview B, the dark panel with chrome corner (from style 5, with bright text). Replaces the earlier AI-made timeline design, which I found too big. Picked from six styles and then three previews. Live in commit `e888aea`.
 
+**Third review round (2026-12-14, owner-confirmed request):** shorter cut line on "too complex"; "must-watch" without the dot; "Fashion" replaces "and more."; chrome shape removed; contact card keeps only "Reach me directly" and the form; budget in rupees starting at ₹2,000; Instagram, Email and LinkedIn buttons replaced by one "Reach me directly" button to the form; first screen also shows Fashion, Events, Real estate. Budget ranges above ₹5,000 are the AI's choice, to confirm with Rumit. This ends the earlier plan to show Instagram and LinkedIn as contact buttons.
+
 ## Why
 Rumit's review of the live site, passed on by Parth with marked screenshots and their own About text (reported).
 

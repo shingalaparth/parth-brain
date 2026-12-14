@@ -5,12 +5,15 @@ type: hot
 summary: "What is live at Diorin — video batches, offers, registry, Meta relaunch facts, lessons; read before any Diorin video."
 status: active
 created: 2026-10-13
-updated: 2026-12-12
+updated: 2026-12-14
 visibility: private
 ---
 Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
+
+## Product listing 118-124 (2026-12-14, drafts, not live)
+- 7 new mangalsutras are **drafts** on diorin.com (₹699, stock 25); CSV, SKU photo folders and image-to-SKU map are in `D:\Downloads\6764931865604946361\Listing\`. Zip 3 was already live as 024. Next SKU after this: 125. How to repeat: skill `diorin-listing`. → [[2026-12-14-mangalsutra-listing-batch-118-124-7-drafts-csv-image-to-sku|record]]
 
 ## Meta upload (2026-12-12, not uploaded yet)
 - 13 videos (Avatar 3 ×3, Avatar 4 ×3, Avatar 5 ×4, Diorin 2 making, Married 4-5) staged in the local **Diorin Meta Uploader** (`D:\Diorin Meta Uploader`, localhost:8768, `Meta-Uploads\`) for Diorin `25809647898640333` only. Meta's upload tool is still being rolled out, so nothing is in Meta yet. → [[2026-12-12-diorin-meta-uploader-local-page|record]]

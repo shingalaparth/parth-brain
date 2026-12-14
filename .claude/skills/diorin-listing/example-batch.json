@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-14",
+ "price": "699.00",
+ "mrp": "1099.00",
+ "stock": 25,
+ "location": "gid://shopify/Location/96710623589",
+ "items": [
+  {
+   "zip": "1_listing.zip",
+   "sku": "Mangalsutra_118",
+   "name": "Nitya",
+   "design": "Black Leaf Infinity",
+   "chain": "full",
+   "motif": "Infinity centre with a diagonal line of pavé clear accents and two black leaf-shaped accents",
+   "desc": "A gold-tone mangalsutra with a full black bead-style chain and an infinity-shaped centre, set with a diagonal line of pavé clear accents and two black leaf-shaped accents. The flowing shape pairs well with sarees, kurtas and everyday outfits.",
+   "tags": [
+    "infinity",
+    "leaf",
+    "pave"
+   ],
+   "stones": "Black and clear accents",
+   "meta": "Gold-tone mangalsutra with an infinity centre, pavé line and black leaf accents on a black bead-style chain. From Diorin."
+  },
+  {
+   "zip": "2_listing.zip",
+   "sku": "Mangalsutra_119",
+   "name": "Sindhu",
+   "design": "Pear Drop V",
+   "chain": "spaced",
+   "motif": "Polished V centre holding a single clear pear-shaped accent",
+   "desc": "A gold-tone mangalsutra with a fine chain, spaced black bead-style stations and a polished V centre holding a single clear pear-shaped accent. The light, simple look suits Indian and western outfits.",
+   "tags": [
+    "minimal",
+    "pear",
+    "v shape"
+   ],
+   "stones": "Clear accent",
+   "meta": "Gold-tone mangalsutra with a polished V and a clear pear-shaped accent on a fine black bead chain. A light look from Diorin."
+  },
+  {
+   "zip": "4_listing.zip",
+   "sku": "Mangalsutra_120",
+   "name": "Kirti",
+   "design": "Double V Solitaire",
+   "chain": "full",
+   "motif": "Polished V above a pavé clear-accent V with a single round accent between them",
+   "desc": "A gold-tone mangalsutra with a full black bead-style chain and a double V centre: a polished V above a pavé clear-accent V, with a single round accent between them. The layered shape adds a modern touch.",
+   "tags": [
+    "v shape",
+    "pave",
+    "modern"
+   ],
+   "stones": "Clear accents",
+   "meta": "Gold-tone mangalsutra with a double V, pavé line and a round clear accent on a black bead-style chain. From Diorin."
+  },
+  {
+   "zip": "5_listing.zip",
+   "sku": "Mangalsutra_121",
+   "name": "Chandraghanta",
+   "design": "Open Circle",
+   "chain": "spaced",
+   "motif": "Open circle with small black and clear accents and five graduated round clear accents",
+   "desc": "A gold-tone mangalsutra with a fine chain, spaced black bead-style stations and an open circle centre. Small black and clear accents run around the top, with five graduated round clear accents along the bottom.",
+   "tags": [
+    "circle",
+    "round stone",
+    "modern"
+   ],
+   "stones": "Black and clear accents",
+   "meta": "Gold-tone mangalsutra with an open circle of black and clear accents on a fine black bead chain. From Diorin."
+  },
+  {
+   "zip": "6_listing .zip",
+   "sku": "Mangalsutra_122",
+   "name": "Gomati",
+   "design": "Pear Cluster",
+   "chain": "full",
+   "motif": "Triangle of pear-shaped clear accents framed by two curved pavé arms",
+   "desc": "A gold-tone mangalsutra with a full black bead-style chain and a centre of pear-shaped clear accents arranged in a triangle, framed by two curved pavé arms. A bright design for festive days.",
+   "tags": [
+    "pear",
+    "pave",
+    "festive"
+   ],
+   "stones": "Clear accents",
+   "meta": "Gold-tone mangalsutra with a cluster of pear-shaped clear accents and pavé arms on a black bead-style chain. From Diorin."
+  },
+  {
+   "zip": "7_listing.zip",
+   "sku": "Mangalsutra_123",
+   "name": "Shashvati",
+   "design": "Baguette Infinity",
+   "chain": "spaced",
+   "motif": "Infinity centre crossed by a diagonal band of baguette clear accents",
+   "desc": "A gold-tone mangalsutra with a fine chain, spaced black bead-style stations and an infinity-shaped centre crossed by a diagonal band of baguette clear accents. A clean, modern look for every day.",
+   "tags": [
+    "infinity",
+    "baguette",
+    "modern"
+   ],
+   "stones": "Clear accents",
+   "meta": "Gold-tone mangalsutra with an infinity centre and a baguette accent band on a fine black bead chain. From Diorin."
+  },
+  {
+   "zip": "8_listing.zip",
+   "sku": "Mangalsutra_124",
+   "name": "Dhriti",
+   "design": "Baguette Bow Drop",
+   "chain": "spaced",
+   "motif": "Bow of baguette clear accents with a pavé middle and a pear-shaped drop",
+   "desc": "A gold-tone mangalsutra with a fine chain, spaced black bead-style stations and a bow centre made of baguette clear accents, with a pavé middle and a pear-shaped drop below. A dressy look that stays light.",
+   "tags": [
+    "bow",
+    "baguette",
+    "drop"
+   ],
+   "stones": "Clear accents",
+   "meta": "Gold-tone mangalsutra with a baguette bow and pear-shaped drop on a fine black bead chain. A dressy look from Diorin."
+  }
+ ],
+ "skip": [
+  {
+   "zip": "3_listing.zip",
+   "sku": "Mangalsutra_024",
+   "title": "Mahagauri Mangalsutra",
+   "reason": "same photos as live SKU Mangalsutra_024",
+   "urls": [
+    "https://cdn.shopify.com/s/files/1/0856/3792/3173/files/Mangalsutra_024_1.png",
+    "https://cdn.shopify.com/s/files/1/0856/3792/3173/files/Mangalsutra_024_2.png",
+    "https://cdn.shopify.com/s/files/1/0856/3792/3173/files/Mangalsutra_024_3.png",
+    "https://cdn.shopify.com/s/files/1/0856/3792/3173/files/Mangalsutra_024_4.png"
+   ]
+  }
+ ]
+}

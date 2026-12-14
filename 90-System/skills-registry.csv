@@ -4,6 +4,7 @@ d2c-ads-launch,all,mehul,skipped,2026-11-03,bd0a9f16bee885a4,,Skipped 2026-10-13
 d2c-ads-plan,all,mehul,skipped,2026-11-03,1b134ceed7f0d3a2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 daily-ads-check,all,mehul,skipped,2026-11-03,c14315503f155cb2,,Skipped 2026-11-03: Mehul's AI runs the daily ads checks; Parth reads the results. Copy later with skills.py copy if needed
 decision-rules,all,mehul,skipped,2026-11-03,ac1163e34d343dd6,,Skipped 2026-10-13: Mehul's own or changes ad accounts
+diorin-listing,diorin,own,own,2026-12-14,,23899092ebfb4718,"From Parth Bhanderi's diorin-listing (read-only, reported) + first full run 2026-12-14"
 diorin-quality-bar,diorin,mehul,modified,2026-12-04,0405bc9ca04c31b0,7ee1830717ff401c,tasks path changed 40-Planning -> 40-Action (2026-12-04)
 diorin-video-editing,diorin,mehul,modified,2026-11-18,77ade59a99054eff,47e7e1689654efc3,Rewritten by Parth 2026-10-13 (PREMIUM + FAST methods); no longer follows Mehul's copy
 ecom-brand-audit,all,mehul,skipped,2026-11-03,5ac0e4042206169f,,Skipped 2026-10-13: Mehul's own or changes ad accounts
