@@ -5,12 +5,33 @@ type: hot
 summary: "What is live at Diorin — video batches, offers, registry, Meta relaunch facts, lessons; read before any Diorin video."
 status: active
 created: 2026-10-13
-updated: 2026-12-08
+updated: 2026-12-12
 visibility: private
 ---
 Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
+
+## Meta upload (2026-12-12, not uploaded yet)
+- 13 videos (Avatar 3 ×3, Avatar 4 ×3, Avatar 5 ×4, Diorin 2 making, Married 4-5) staged in the local **Diorin Meta Uploader** (`D:\Diorin Meta Uploader`, localhost:8768, `Meta-Uploads\`) for Diorin `25809647898640333` only. Meta's upload tool is still being rolled out, so nothing is in Meta yet. → [[2026-12-12-diorin-meta-uploader-local-page|record]]
+
+## Making videos: 5 script videos (2026-12-12, all 5 made, not posted)
+- **5 videos from Parth's own 5 scripts** in `...\Ai edits\Making videos Diorin\FINAL\`: 1 Har Festival (offer, 49.9 s), 2 Kitne Haathon Se (Build Your Box, Diorin logo, 54.8 s), 3 Rakhi Mein Kitna Pyaar (37.1 s), 4 Har Raakhi Ki Kahaani (42.3 s), 5 Miliye Haathon Se (33.3 s); 1/3/4/5 end on the Sanskruti outro. **v2 same day:** silent break and SFX removed, split screens (2-3 clips at once), fewer repeated clips; 48.2 / 52.5 / 35.3 / 40.7 / 30.8 s; waiting for Parth's review. Voice Geet M (not yet heard by Parth; `voice\new\brand words check.mp3`). The first 4 videos of 11 Dec moved to `_old versions\`. Open: BOGO (expired on Shopify 28 May), 2-piece box has no free gift, mangalsutra + box offer in one ad (Mehul's rule), women's OK. → [[2026-12-11-making-videos-mangalsutra-rakhi-quality-check-mix-plan|record]] · [[2026-12-12-making-videos-redo-5-new-scripts-replace-the-first-4-videos|decision]]
+
+## Avatar 4 status girl (3 videos DONE 2026-12-12, not posted)
+- 3 finals in `...\Ai edits\Avatar 4 status girl\FINAL\` (+ NO MUSIC): `Photo Group Mein Bheji` (chat banners), `Friend Meet Cafe` (lip-fitted voices), `Show-off Nahi Karna Chahiye` (her own cleaned voice). Claude chose Tara as her voice and no price on screen; waiting for Parth's ear check, voice (clone or library), offer line (Pack 04 Status Girl parked by Mehul), claim wording. 2026-12-12: Parth wants AI voices (two) with word-exact lip sync in the cafe and WhatsApp-style popups in the group chat; built the same day: popups + AI-voice cafe in FINAL, lip sync approved, voices rejected as AI-sounding; Parth picked Geet and cinematic captions; 2 cafe videos (film colour + natural) made, waiting for his review ([[2026-12-12-avatar-4-voice-is-geet-with-small-cinematic-captions-and-a-f|decision]]); earlier: ([[2026-12-12-avatar-4-lip-sync-approved-voices-sound-ai-captions-go-on-to|decision]]); not posted ([[2026-12-12-avatar-4-cafe-gets-ai-voices-and-group-chat-gets-whatsapp-st|decision]]). → [[2026-12-11-avatar-4-status-girl-three-videos-plan|plan]] **2026-12-12 latest:** cafe cuts at 6 s straight to Mansi (friend in black) saying "badhiya, badhiya"; 39.0 s; finals renamed `Diorin - Show-off Girl - ...`; waiting for Parth's review. Later the same day all cafe voices were re-made (voice catching); waiting for review. **Done (Parth 2026-12-12):** `Avatar 4 - SF Cafe / SF Group Chat / SF  Selfie`; older names and "waiting for review" above are history.
+
+## Avatar ads on Meta (2026-12-09 snapshot)
+- M4 Prospecting CBO (live since 4 Dec, ₹3,000/day, cap ₹21,000 with about ₹1,900 left): 8 avatar videos, ₹19,094 spent, 26 purchases, ROAS 1.12 (Meta, breakeven about 2.0, reported). Married 1 best (₹8,165, 14 purchases, ROAS 1.26; 1.50 on women only); Married 2 ₹7,376, ROAS 1.01; Burned 3 paused by Mehul 9 Dec. Men took 36% of spend at ROAS 0.94. → [[2026-12-09-avatar-ads-meta-results|record]]
+
+## Avatar 3 Mansi = outfit girl (2026-12-11, final videos chosen, not posted)
+- **Decided by Parth:** the three videos in `...\Avatar 3 diorin creatives\FINAL\` are final: `Avatar 3 - 4 Jewellery Tips`, `Avatar 3 - Necklace Layering`, `Avatar 3 - Kurti Ke Saath` (renamed 2026-12-11; were College / Layering / Wedding, ElevenLabs voice); all other versions removed. Their voice is **Geet M**, not Palak (Palak = Avatar 1-2); Parth called it "Palak", to confirm. Wedding still has the old dark-flash cuts (not rebuilt). → [[2026-12-11-avatar-3-outfit-girl-mansi-voice-and-final-videos|decision]] · [[2026-12-10-avatar-3-mansi-six-videos|record]]
+
+## Avatar Married 5 and 6 (2026-12-10, v2 rendered, waiting for Parth)
+- v2 after his review, in `...\Ai edits\Avatar 1,2 diorin creatives\FINAL\Married 5-6 v2 (10 Dec)\`, each with music and as NO MUSIC. Married 6 is now v3: original voice back, opens with 1, 2, 3 mangalsutras in hand; Married 5 is FINAL (2026-12-10, v4: lost-shine clip at 3 s, soft music, her wearing it on the comfortable line): opens on the locker and shows the problem part in black and white. Not posted. → [[2026-12-09-avatar-married-5-and-6-videos|record]]
+
+## R2 compare reel (2026-12-08, not posted)
+- 7 plated necklaces vs 1 gold chain, in `...\Ai edits\Content diorin\R2\FINAL\`; wording and claims need Parth's OK. → [[2026-12-08-diorin-r2-reel-18k-plated-vs-real-gold-compare|record]]
 
 ## R1 reel (2026-12-08, not posted)
 - Draw-to-Instagram reel made from Parth's clips, in `...\Ai edits\Content diorin\R 1\FINAL\`. → [[2026-12-08-diorin-r1-reel-draw-to-instagram|record]]
@@ -23,6 +44,7 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 - [[35-Work-for-Others/diorin/strategy/diorin-avatar-map|Avatar map]]: use its FINAL LIST of 15 avatars (test 6, 5, 1 first; not approved, unproven).
 - **Check before use:** many scripts carry claims that Mehul's rules ban ("anti-tarnish" and others). Whether any are live is unknown.
 - Mangalsutra offer on diorin.com checked 2026-11-27: ₹699 each, any 2 for ₹699 (71 products). The rest of this note is from 13 Oct.
+- **Box offers (Shopify read 2026-12-09):** Mangalsutra Box (any 3 ₹999 / 4 ₹1,199 / 5 ₹1,399, mix other jewelry) and Jewelry Box (2 pieces ₹1,299; 3 + free jewelry ₹1,799; 5 + free jewelry ₹2,499) → [[2026-12-09-diorin-box-offers-shopify-9-dec|note]]. Mehul's 9 Dec brief: jewellery box = 4 pieces ₹1,799 (any 3 + 1 free) and any 5 + 1 free ₹2,499; **never in the same ad, pack or page as Any 2 ₹699**.
 - **Avatar creatives (2026-12-03, re-made after Parth's review, not posted):** 6 videos (Married x3, Burned Once x3), real Palak voice, in `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar diorin creatives\FINAL\` (HyperFrames kit `_diorin_shared`, specs, `PLAN.md`). Avatar face first in every video; the avatar's speaking moments are cut (`speech.json`); voice says "Dee-orin" and "ay-teen karat" (Parth picked by ear); every video checked on frames, -14 LUFS. Since the evening round all text sits inside the middle 1:1 square (y 420-1250), so one 9:16 file serves Reels, Feed 4:5 and 1:1 (owner-confirmed ask). Married 3 says "1,000+ orders per day" (Parth: that is the real number). Claims in the scripts (18K gold plating, anti-tarnish, 2 lakh+, 1,000+ orders 4.5+) still need Parth's decision before posting. Footage analysis (every track-5 and 6th-shoot clip, never re-watch): `Ai edits\_Project Analysis\footage\`. → [[35-Work-for-Others/diorin/execution/2026-12-03-avatar-creatives-6-diorin-videos-married-x3-burned-once-x3|record]]
 
 ## Live (read 2026-10-13)
@@ -30,6 +52,7 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 - **READY-25 PREMIUM (25) done 2026-10-13:** `_edits\READY-25-PREMIUM\` — Mehul-skill look, live prices, product-page features → [[35-Work-for-Others/diorin/execution/2026-10-13-ready-25-premium|record]]. Use these instead of the old READY-25 cuts.
 - **diorin.com offer:** "Diwali Sale is live — jewellery starting at just ₹399"; product pages show compare-at strikes (most 57–86% OFF); mangalsutras "any 2, lower-priced free".
 - **54 ad videos made:** READY-25 (25), BATCH-2 (28), MOTION-01 (1) in `E:\Z temps\Diorin Creative\_edits\`. Plus 2 Mac-era tests (`V-GIFT\TEST-01.mp4`, `V-DW\V-DW-I-02-pearlbar-final.mp4`).
+- **Influencer video 1 (Sakshi), 2026-12-11:** low voice replaced by AI voice Diljit (ElevenLabs), picture untouched, `Influencer\\1\\Sakshi - AI voice.mp4`; waiting for Parth to listen. [[2026-12-11-influencer-sakshi-video-ai-voice-replaces-low-voice]]
 - **Registry (source of truth):** `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv` — check before every new video. Snapshot: [[35-Work-for-Others/diorin/evidence/video-registry-snapshot-2026-10-13.csv|csv]].
 - **Footage left:** ≈30 fully-different videos ([[35-Work-for-Others/diorin/strategy/remaining-footage-backlog|backlog]]). No footage: mangalsutra, H Charm, Elegant Crystal Drop (worn), new arrivals.
 - **Waiting on owner:** see Waiting view in [[HOME|Home]].

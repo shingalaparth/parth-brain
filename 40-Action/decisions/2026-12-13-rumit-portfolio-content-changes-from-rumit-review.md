@@ -1,0 +1,52 @@
+---
+id: 45001960-c702-400c-951b-2244961dbb95
+title: "Rumit portfolio - content changes from Rumit review"
+type: decision
+summary: "Rumit's review changes (given by Parth 2026-12-13): own About text, no wedding content anywhere, no WhatsApp/phone, Instagram added, Business Speaker category."
+area: samaj-seva
+reason: ""
+sources: []
+approved_by: Parth Shingala
+effective: "2026-12-13"
+up: "[[Decisions|Decisions]]"
+status: active
+created: "2026-12-13"
+updated: "2026-12-13"
+visibility: private
+---
+Up: [[Decisions|Decisions]]
+
+# Rumit portfolio - content changes from Rumit review
+
+## Decision
+Apply Rumit's review to [[40-Action/projects/rumit-dihora-portfolio-website|the portfolio]], and change nothing else (owner-confirmed 2026-12-13).
+
+- **About:** only Rumit's own text; experience, skills, education and volunteer work removed.
+- **No wedding content anywhere** in the portfolio. "Weddings & Events" became "Events"; the "Wedding documentary" became a "Real estate" video in a new "Real Estate" category.
+- **Categories:** "Travel & Vlogs" and "Education & Tech" removed; "Business Speaker" added.
+- **First screen:** the headline and the "Weddings · Trailers" label removed.
+- **Contact:** WhatsApp, phone number and the "Video Editor - Surat" line removed; Instagram https://www.instagram.com/therumitdihora added. Contact is Instagram, LinkedIn and email.
+- **FAQ "How do I get started?":** direct message on Instagram or LinkedIn, or send details by email.
+
+Done by the AI and not marked by Rumit (to confirm with them): the form's "Send on WhatsApp" button was removed and "Book an appointment" now goes to the contact section, because both used the removed number.
+
+**Also decided (owner-confirmed 2026-12-13):** the footer line "Every great story deserves a great editor" stays. "Surat" stays in the browser tab title for now.
+
+**Added later the same day (owner-confirmed 2026-12-13):** a 2-second opening screen with "RUMIT - ART WORK" when the site opens, in the style of https://keshavmedia.vercel.app/.
+
+**Second review round (owner-confirmed 2026-12-13):**
+- Opening screen says "Creative stuff takes time" instead of "Loading...".
+- About: removed the words "the" (beauty industry) and "pharmaceuticals".
+- "How do I get started?" reads: "Fill in the contact form or send a direct message on Instagram, LinkedIn, whichever you feel good. Or send your details via email and a reference video and deadline times."
+- About must look creative with strong highlights and match the site's own theme. The picture sent (cream slide with yellow highlights) was only an example, not a design to copy.
+- Push straight to the live site.
+
+**My design choice for About (AI-made, open to change):** video-editing theme in black, white and silver: "too complex" struck out and "must-watch." popping in, industries as timeline clips, a paragraph that lights up on scroll, and a black final frame.
+
+**About design picked (owner-confirmed 2026-12-13):** preview B, the dark panel with chrome corner (from style 5, with bright text). Replaces the earlier AI-made timeline design, which I found too big. Picked from six styles and then three previews. Live in commit `e888aea`.
+
+## Why
+Rumit's review of the live site, passed on by Parth with marked screenshots and their own About text (reported).
+
+## Check later
+When Rumit replies to the change list.

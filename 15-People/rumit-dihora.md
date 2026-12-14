@@ -32,6 +32,8 @@ Source file (outside the brain): `D:\Downloads\Rumit Dihora - CV.pdf`
 - **Types of video:** social media, ads with AI visuals, podcasts, weddings and events, travel and vlogs, education and tech, trailers, motion graphics.
 - **Languages:** conversational Hindi and Gujarati; intermediate English.
 - **Contact:** +91 85115 36320 · rumitdihora45@gmail.com · https://www.linkedin.com/in/rumit-dihora-7aa5881aa/
+- **Instagram** (given 2026-12-13): https://www.instagram.com/therumitdihora
+- **For the public portfolio** (2026-12-13): they want no phone number or WhatsApp on it, only Instagram, LinkedIn and email.
 
 **CV problems to tell them (artifact-verified in the PDF):** the bullets under the Udemy course talk about "board members of the IMA" and the "IT business industry", which looks like leftover template text. "Begginers" is misspelled. The CV says "over two years" of experience, while the three job periods add up to about three years.
 

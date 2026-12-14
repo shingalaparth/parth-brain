@@ -2,14 +2,14 @@
 id: 23003263-9332-4d72-89e9-fa16bd085b0d
 title: "Rumit Dihora portfolio website"
 type: project
-summary: "Video-editing portfolio site for friend Rumit Dihora: Mist first screen chosen 2026-11-30, not published yet, needs their videos."
+summary: "Video-editing portfolio site for friend Rumit Dihora: live on Vercel; their review changes published 2026-12-13, waiting on their OK and videos."
 state: doing
 owner: Parth Shingala
 area: samaj-seva
 completion: "The site is live at a public address with Rumit's real videos, and Rumit has approved the content."
 status: active
 created: "2026-11-30"
-updated: "2026-12-04"
+updated: "2026-12-13"
 visibility: private
 ---
 Up: [[40-Action/projects/Projects|Projects]]
@@ -39,6 +39,17 @@ Up: [[40-Action/projects/Projects|Projects]]
 2. He sent three AI-style references (a misty motion-blur portrait; a ribbed-glass poster; a blurred crowd with a focus square). The AI built one first screen from each, plus the old one in black.
 3. He chose **option 1, "Mist"**.
 4. He then asked to remove the numbered "01 ---- Selected work" heading and present it the way About is presented. The AI applied the About style to every heading.
+
+## Update 2026-12-13 (newer than the sections below)
+- **Live** (artifact-verified 2026-12-13): https://rumit-portfolio.vercel.app, matching commit `79e44ad`. This replaces "not deployed / not published" below.
+- **Project folder is now** `E:\It-Project\rumit-portfolio` (it was `E:\web-site\rumit-portfolio`).
+- Rumit reviewed the site; the changes are in [[2026-12-13-rumit-portfolio-content-changes-from-rumit-review|the decision note]].
+- **State on 2026-12-13 (artifact-verified):** the changes are pushed (commit `d4873be`) and live. Vercel reported the deployment succeeded, in Parth's own Vercel account. The live site passed 36 of 36 checks on phone and laptop size.
+- Footer line and "Surat" in the tab title stay (owner-confirmed 2026-12-13).
+- Opening screen added on request (2-second "Rumit / Art Work" on black, then the first screen): **pushed and live** (commit `0c035f7`, artifact-verified 2026-12-13: Vercel deployment succeeded, live checks passed). Files: `assets/css/intro.css`, `assets/js/intro.js`, `index.html`.
+- Second review round done and live (commit `bc49c28`, 2026-12-13): new opening line, About redesigned around video editing (`assets/css/about.css`, `assets/js/about.js`), new "How do I get started?" answer. Waiting on Rumit's OK.
+- About design is now style B, the compact dark panel with chrome corner (commit `e888aea`, live, 2026-12-13); it replaced the timeline version.
+- Still waiting: Rumit's videos (the cards are placeholders), real client feedback, and their OK on the change list.
 
 ## Design now (2026-11-30)
 - **First screen, "Mist":** his portrait melts into a sideways motion blur on a pale silver background; name on the chest, two small labels, one headline, one main button.

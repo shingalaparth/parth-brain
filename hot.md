@@ -5,7 +5,7 @@ type: hot
 summary: What is live right now across all businesses, what is overdue, and what is still unknown.
 status: active
 created: 2026-10-13
-updated: 2026-12-04
+updated: 2026-12-13
 visibility: private
 ---
 # Hot — what is live now
@@ -28,7 +28,10 @@ visibility: private
 
 ## Samaj Seva (free work for friends and family)
 - [[35-Work-for-Others/samaj-seva/Samaj Seva|Samaj Seva]]: free work for friends, their families and others.
-- **[[40-Action/projects/rumit-dihora-portfolio-website|Rumit Dihora portfolio website]]** ([[15-People/rumit-dihora|Rumit]], friend): "Mist" design chosen and applied on 2026-11-30, not published. Needs their videos and their approval of the content. Code: `E:\web-site\rumit-portfolio`, private repo `shingalaparth/rumit-portfolio`; I connect it to Vercel myself.
+- **[[40-Action/projects/rumit-dihora-portfolio-website|Rumit Dihora portfolio website]]** ([[15-People/rumit-dihora|Rumit]], friend): live at https://rumit-portfolio.vercel.app (2026-12-13). Rumit's review changes published (`d4873be`); a 2-second name opening screen and a compact dark About panel published (`e888aea`). Waiting on their OK and their videos. Code: `E:\It-Project\rumit-portfolio`, private repo `shingalaparth/rumit-portfolio`.
+
+## Personal videos
+- **[[many-hands-cinematic-reel|Many hands cinematic reel]]** (2026-12-11): version 2 delivered, a 5 s hand part in my real room like the reference (the 19 s cinematic version was not what I wanted). Waiting for my feedback.
 
 ## Cloned projects (code in `E:\It-Project`)
 - **[[40-Action/projects/pixelboard-github-clone|Vboard]]** (my fork of the PixelBoard Gboard mod): built from source 2026-12-05, public source-only repo https://github.com/shingalaparth/Vboard, code in `E:\It-Project\Vboard`. APK installed on my phone 2026-12-05 but not enabled or tried yet; the old author's app is still my default keyboard.

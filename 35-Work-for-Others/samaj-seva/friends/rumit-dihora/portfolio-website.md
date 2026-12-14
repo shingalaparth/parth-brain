@@ -24,6 +24,10 @@ Added 2026-12-04 as the Samaj Seva note for this job. The original notes stay wh
 - GitHub: private repo `shingalaparth/rumit-portfolio`.
 - Vercel: not deployed; I connect it myself.
 
+## Status (2026-12-13, newer than below)
+- **Live:** https://rumit-portfolio.vercel.app. Code folder is now `E:\It-Project\rumit-portfolio`.
+- Rumit's review changes are published (commit `d4873be`): [[2026-12-13-rumit-portfolio-content-changes-from-rumit-review|decision note]].
+
 ## Status (2026-11-30)
 - **Not published.** Waiting on Rumit's videos and his OK on categories, FAQ, prices, phone/email shown publicly, and the web address.
 - Paid: no (free work).

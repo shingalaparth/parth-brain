@@ -14,6 +14,7 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 3. Label claims: owner-confirmed · measured/artifact-verified · reported · interpretation · hypothesis.
 4. New notes: create them with `python 90-System/tools/add.py new <kind> "Title" [--area <business>] [--summary "…"]`. It sets folder, name, id, dates, Up link and area. Then write the one-line `summary` and the content. Never invent a new folder or kind; if nothing fits, use `00-Inbox` and follow "A new kind of data" in the guide.
 5. Update `updated:`, navigation and the relevant hot note (`HOT.md`, `<Business> hot.md`) if what is live changed.
+   **A choice Parth makes is a Decision (Parth 2026-12-11, owner-confirmed):** when he keeps, rejects or picks a version, voice, cut, offer or tool ("keep these 3", "remove the others", "X is best"), save it in that same turn without being asked: `add.py new decision`, the hot-note line, and the project note; name any open doubt in it. Do not wait for "save brain".
 6. Run `python 90-System/tools/brain.py check` — must exit 0.
 7. Save without asking. End the turn with **one line saying where it was saved**; add what is unknown only if it matters. Chat-only AI: say "prepared", not "saved", until Parth saves it.
 

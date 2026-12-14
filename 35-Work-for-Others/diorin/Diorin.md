@@ -13,7 +13,7 @@ next_step: ""
 area: diorin
 status: active
 created: 2026-10-13
-updated: 2026-11-18
+updated: 2026-12-11
 visibility: private
 ---
 Up: [[35-Work-for-Others/Work for Others|Work for Others]]
@@ -49,6 +49,22 @@ views:
       - file.name
       - state
       - due
+      - summary
+```
+
+## Decisions (Parth's picks about Diorin work)
+Latest: [[40-Action/decisions/2026-12-11-avatar-3-outfit-girl-mansi-voice-and-final-videos|2026-12-11 Avatar 3 outfit girl (Mansi): final videos and voice]]
+```base
+filters:
+  and:
+    - file.inFolder("40-Action/decisions")
+    - 'area == "diorin"'
+views:
+  - type: table
+    name: Diorin decisions
+    order:
+      - file.name
+      - effective
       - summary
 ```
 

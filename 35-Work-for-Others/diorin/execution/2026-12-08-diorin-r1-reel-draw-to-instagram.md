@@ -39,6 +39,18 @@ Edit `D:\Exported video from capcut\Mehul_labs\Ai edits\Content diorin\R 1` (ref
 - Flicker cause: a wide cut-out around the marker carried shaky paper and line from the clip. Fix: the clip is no longer shown; one marker cut-out moves along the traced stroke and the line grows from its tip.
 - Measured on the final file (frames 0-3.5 s): 0 pixels change outside the pen and line; no line pixel disappears again. -14.0 LUFS.
 
+## Round 4 (owner-confirmed ask, Parth 2026-12-08)
+- Ask: sync to the song he added; a stray bit of line shows at the heart crossing (his screenshot).
+- Song: the Malcolm Todd track he put in `R 1` (downloaded copy), from 25.94 s; its chorus drop (29.37 s) lands on the screen lighting up. 8.63 s, -14.1 LUFS. Measured: drop 3.44 s, screen 3.47 s. Sound step: `_work\mux.py`. This replaces the reference audio.
+- Stray line fixed: only ink the pen tip has passed is shown, and the crossing is a clean single line until the second stroke reaches it.
+- The song is commercial music: an ad or upload with it may be muted or rejected (hypothesis, not tested).
+
+## Final (owner-confirmed "good", Parth 2026-12-08)
+- Delivered full-quality master: `R 1/FINAL/Diorin R1 - Draw To Instagram - HQ.mp4` (1080x1920, 30 fps, H.264 CRF 8, AAC 320k, 8.63 s, -14.0 LUFS; phone screen supersampled).
+
+## Screen turned (owner-confirmed, Parth 2026-12-08)
+- The profile is now turned 180 degrees: its top is at the lower right, where the real phone's top is, so the scroll moves the other way. Same HQ file name, rebuilt.
+
 ## Unknown / to improve
 - Raw clips are WhatsApp copies (720x1280); original camera files would give a sharper video.
 - The audio was not listened to by the assistant (it cannot hear).

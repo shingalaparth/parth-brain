@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: "2026-12-02"
-updated: 2026-12-07
+updated: 2026-12-13
 visibility: private
 ---
 Up: [[60-Learning/lessons/Lessons|Lessons]]
@@ -166,5 +166,8 @@ Rows are added by `learning.py use`.
 | 2026-12-04 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P5, P6 | [[30-Ventures/mlabs-growth/strategy/krishna-business-brain-content\|Krishna business brain content]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 | 2026-12-04 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P4, P5 | [[30-Ventures/mlabs-growth/strategy/mlabs-story-pillar-reel-ideas\|MLabs story pillar reel ideas]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 | 2026-12-07 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P4, P8 | [[35-Work-for-Others/diorin/strategy/status-girl-and-outfit-change-creative-plan\|Status girl and outfit change creative plan]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
+| 2026-12-09 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P3 | [[35-Work-for-Others/diorin/evidence/2026-12-09-avatar-ads-meta-results\|Avatar ads Meta results]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
+| 2026-12-11 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P5, P6 | [[35-Work-for-Others/diorin/execution/2026-12-11-making-videos-mangalsutra-rakhi-quality-check-mix-plan\|Making videos - mangalsutra, rakhi, quality check, mix (plan)]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
+| 2026-12-13 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P5 | [[30-Ventures/mlabs-growth/strategy/mlabs-r1-ai-agents-meeting-reel\|MLabs R1 AI agents meeting reel]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 
 ## Result (fill in later)

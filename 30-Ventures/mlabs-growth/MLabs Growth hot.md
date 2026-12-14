@@ -5,7 +5,7 @@ type: hot
 summary: What is live at MLabs right now — ads, clients, Parth's open work — read before making any MLabs video.
 status: active
 created: 2026-11-03
-updated: 2026-12-04
+updated: 2026-12-13
 visibility: private
 ---
 Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
@@ -39,6 +39,8 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 - [[krishna-business-brain-content|Krishna business brain content]] (2026-12-04): Krishna's life as the 4 pillars of a Business Brain, a 9-reel series, a Krishna demo vault for screen recordings and the content types needed. Drafts, nothing recorded.
 - [[mlabs-story-pillar-reel-ideas|MLabs story pillar reel ideas]] (2026-12-04): 5 more reels in the same pillar format (Pandav, Chanakya, Dabbawala, family doctor, cricket DRS), with 30 s scripts. Ideas only.
 - **Reported (Mehul's brain, to 2026-11-02):** the ads had 4 audits booked, 0 proposals and 0 wins, and the lead's business type was blank on almost all of them. Newer than the ad figures below.
+
+- [[mlabs-r1-ai-agents-meeting-reel|R1 AI agents meeting reel]] (2026-12-09): Parth's meeting with 4 AI agents, agent answers in ElevenLabs voices with room sound. Demo figures, not real results. 2026-12-13: continues from the simple captions version; adding a Business Brain + book-a-call ending and making it smaller ([[2026-12-13-r1-meeting-reel-continues-with-the-simple-captions-version|decision]]); v4 built (58.6 s, Business Brain + book-a-call ending), awaiting Parth's review. Full voice cleaning was too much; 60% clear is final; version 5 adds bees to the ending and fixes the first line; a trial version 6 with only a POV line 'Meeting in 2027' is built ([[2026-12-13-r1-meeting-reel-trial-version-uses-only-a-pov-line|decision]]); trial hook is now Parth's own '2027 meetings / 4 departments' line ([[2026-12-13-r1-trial-reel-pov-hook-is-meetings-in-2027-and-4-departments|decision]]); version 7 uses the real recorded voice with no pings ([[2026-12-13-r1-reel-uses-the-real-recorded-voice-and-no-ping-sounds|decision]]); only version 5 was kept at cleanup ([[2026-12-13-r1-meeting-reel-keeps-only-version-5|cleanup decision]]) ([[2026-12-13-r1-meeting-reel-voice-is-final-at-60-percent-clear|decision]]).
 
 ## My open work
 - [[40-Action/tasks/2026-10-22-mlabs-v3-alternate-videos|V3 alternate videos]]: check whether V09–V15 already cover it.

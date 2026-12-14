@@ -20,6 +20,7 @@ Up: [[90-System/System|System]]
    `python 90-System/tools/add.py new <kind> "Title" [--area <business>] [--summary "one line"]`
    Or just tell the AI, for example "add a task for MLabs: …". It uses the same tool.
 3. **Fill it in:**
+   - **Keep the properties the tool wrote** (`id`, `up`, dates). Fill the body with Edit, or Read the file first and keep its `id:` line. A full overwrite that drops `id` fails `brain.py check` (2026-12-09).
    - **Summary:** write a one-line `summary`.
    - **Claims:** label each claim (see "Allowed values").
    - **Sources:** link where every number came from.
@@ -49,7 +50,7 @@ Up: [[90-System/System|System]]
 | A new business idea | `idea` | `30-Ventures/_ideas/` | `short-title.md` |
 | A bigger outcome made of many tasks | `project --area <b>` | `40-Action/projects/` | `short-title.md` |
 | One thing to do | `task --area <b> [--due YYYY-MM-DD]` | `40-Action/tasks/` | `2026-11-03-short-title.md` |
-| A decision I made (and why) | `decision --area <b>` | `40-Action/decisions/` | `2026-11-03-short-title.md` |
+| A decision I made (and why); **also every pick, keep or drop of a version, voice, cut or offer** - save it the moment he says it, not when he says "save brain" (2026-12-11); the business's folder note must show it (a Decisions table for `area == <b>`; Diorin has one) | `decision --area <b>` | `40-Action/decisions/` | `2026-11-03-short-title.md` |
 | My weekly / monthly review | `weekly-review` / `monthly-review` | `40-Action/reviews/` | `2026-W45-weekly-review.md` / `2026-11-monthly-review.md` |
 | How my day went (journal, written at night) | `journal today` (or Obsidian **Daily notes** button) | `10-Me/journal/YYYY/YYYY-MM/` (month and year notes made for you) | `2026-11-03.md` |
 | A course or program I take (Landmark Forum, Advanced Course, …) | `course --provider <p> --state planned/enrolled/attending/completed` | `60-Learning/courses/<provider>/<course>/` (provider folder made on first use) | `<Course Title>.md` |

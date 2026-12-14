@@ -6,7 +6,7 @@ summary: "Which learning was used at MLabs Growth, which part, where, and what i
 area: mlabs-growth
 status: active
 created: "2026-11-30"
-updated: 2026-12-07
+updated: 2026-12-13
 visibility: private
 ---
 Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
@@ -31,6 +31,7 @@ Rows are added by `learning.py use`. You can update the **Result** cell by hand 
 | 2026-12-04 | [[60-Learning/lessons/2026-12-02-meta-ads-creative-strategy-2026-blue-sense-digital\|Meta ads creative strategy 2026 - Blue Sense Digital]] | P4, P5 | [[30-Ventures/mlabs-growth/strategy/mlabs-story-pillar-reel-ideas\|MLabs story pillar reel ideas]] | Wrote each of 5 reel ideas as persona x angle x offer x format and labelled its hook type (ideas, nothing recorded) | not known yet |
 | 2026-12-04 | [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-2-concepts-iterations\|Lesson 2 - Concepts and iterations]] | P1 | [[30-Ventures/mlabs-growth/strategy/mlabs-story-pillar-reel-ideas\|MLabs story pillar reel ideas]] | Kept one story-pillars concept and swapped only the story for 5 ideas (ideas, nothing recorded) | not known yet |
 | 2026-12-07 | [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-2-concepts-iterations\|Lesson 2 - Concepts and iterations]] | P8 | [[30-Ventures/mlabs-growth/strategy/mlabs-story-pillar-reel-ideas\|MLabs story pillar reel ideas]] | Made a second version of the Mahabharat reel that changes only the opening visual: a real person on camera says the same hook with the same voice (concept not proven yet; not published) | not known yet |
+| 2026-12-13 | [[60-Learning/lessons/2026-12-02-meta-ads-creative-strategy-2026-blue-sense-digital\|Meta ads creative strategy 2026 - Blue Sense Digital]] | P5 | [[30-Ventures/mlabs-growth/strategy/mlabs-r1-ai-agents-meeting-reel\|MLabs R1 AI agents meeting reel]] | Checked the trial reel POV hook for clarity, relevance, novelty, specificity and credibility and picked a curiosity-gap line | not known yet |
 
 ## Used and not used yet
 Only learnings already used here are listed. This table is rebuilt by the tool.
