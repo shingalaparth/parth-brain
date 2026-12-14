@@ -10,13 +10,13 @@ sources:
   - "[[2026-12-09-avatar-3-face-cleanup-test]]"
 approved_by: Parth Shingala
 effective: "2026-12-11"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-11"
 updated: "2026-12-11"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Avatar 3 outfit girl Mansi voice and final videos
 

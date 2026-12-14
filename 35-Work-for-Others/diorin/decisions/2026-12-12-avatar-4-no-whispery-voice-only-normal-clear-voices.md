@@ -8,13 +8,13 @@ reason: "Whisper-like voices are not good"
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-12"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-12"
 updated: "2026-12-12"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Avatar 4 no whispery voice, only normal clear voices
 
@@ -26,3 +26,8 @@ His review. Cause found (artifact-measured): the soft Aisha voice plus the rubbe
 
 ## Check later
 His review of the next render.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-12-avatar-4-cafe-has-no-background-noise-soft-cafe-music-and-lo|Avatar 4 cafe has no background noise, soft cafe music and low volume]]
+<!-- /links.py -->

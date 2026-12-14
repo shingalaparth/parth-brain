@@ -8,13 +8,13 @@ reason: "Parth wrote his own 5 scripts (offer, brand, 3 rakhi stories) for the a
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-12"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-12"
 updated: "2026-12-12"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Making videos redo - 5 new scripts replace the first 4 videos, brand logo per script
 
@@ -40,3 +40,8 @@ Up: [[Decisions|Decisions]]
 
 ## Check later
 Parth's review of the 5 videos; ad results once posted.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-11-making-videos-mangalsutra-rakhi-quality-check-mix-plan|Making videos - mangalsutra, rakhi, quality check, mix (plan)]]
+<!-- /links.py -->

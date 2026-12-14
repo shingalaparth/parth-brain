@@ -23,3 +23,7 @@ Up: [[Inbox|Inbox]]
 
 **Unknown:** payment, the client's own reaction to the final, and whether Satyam has seen the last export.
 
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-W49-weekly-review|Week 49]]
+<!-- /links.py -->

@@ -103,3 +103,8 @@ All five: 1080x1920, 30 fps, -14 LUFS, frame sheets looked at.
 - Still on disk (not in FINAL): `_old\` (first-round College/Layering, Gargi v1, first copy of v2), project renders in `projects\*\out\` (picture + mixes, so any version can be rebuilt with `a3_mux.sh`), voice takes in `voice\`.
 
 - **Renamed 2026-12-11 (Parth: "Avatar 3 - topic"):** `FINAL\Avatar 3 - 4 Jewellery Tips.mp4`, `Avatar 3 - Necklace Layering.mp4`, `Avatar 3 - Kurti Ke Saath.mp4` (were College / Layering / Wedding ... ElevenLabs voice).
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-13-work-reported-done-11-and-12-dec|Work reported done 11 and 12 Dec]]
+<!-- /links.py -->

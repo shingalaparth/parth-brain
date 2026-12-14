@@ -8,13 +8,13 @@ reason: "Her mouth on screen makes the lip match easy"
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-12"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-12"
 updated: "2026-12-12"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Avatar 4 cafe cuts straight to Mansi saying badhiya and videos are renamed
 

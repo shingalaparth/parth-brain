@@ -40,7 +40,7 @@ Up: [[35-Work-for-Others/clients/Clients|Clients]]
 ```base
 filters:
   and:
-    - file.inFolder("40-Action/tasks")
+    - 'type == "task"'
     - 'area == "trivara"'
     - 'state != "done"'
     - 'state != "canceled"'

@@ -17,7 +17,7 @@ Up: [[15-People/People|People]]
 ## My notes (Parth writes here)
 - Who they are to me: friend (owner-confirmed 2026-11-30).
 - Businesses we share:
-- What I want to remember: I am building their portfolio website: [[40-Action/projects/rumit-dihora-portfolio-website|portfolio project]] (owner-confirmed 2026-11-30).
+- What I want to remember: I am building their portfolio website: [[35-Work-for-Others/samaj-seva/projects/rumit-dihora-portfolio-website|portfolio project]] (owner-confirmed 2026-11-30).
 
 ## From their CV (reported; CV given by Parth 2026-11-30)
 Source file (outside the brain): `D:\Downloads\Rumit Dihora - CV.pdf`
@@ -40,3 +40,8 @@ Source file (outside the brain): `D:\Downloads\Rumit Dihora - CV.pdf`
 ## From Mehul's brain (refreshed by `people.py`)
 <!-- Only if Mehul's brain has a note on this person: add a row to 90-System/people-sources.csv,
      put the two marker lines here (from-mehul:<key> start / end), then run people.py refresh. -->
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[portfolio-website|Rumit portfolio website — Samaj Seva note]]
+<!-- /links.py -->

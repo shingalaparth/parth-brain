@@ -91,3 +91,14 @@ Check = frame sheets at the mouth and the lip-check numbers, but Parth's ear is 
 
 ## Learning used
 No saved learning applied yet (a plan only; an idea is not a use).
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-12-avatar-4-cafe-cuts-straight-to-mansi-saying-badhiya-and-vide|Avatar 4 cafe cuts straight to Mansi saying badhiya and videos are renamed]]
+- [[2026-12-12-avatar-4-cafe-voices-are-all-re-made-because-they-caught-for|Avatar 4 cafe voices are all re-made because they caught for micro seconds]]
+- [[2026-12-12-avatar-4-group-chat-background-music-is-replaced|Avatar 4 group chat background music is replaced]]
+- [[2026-12-12-avatar-4-lip-sync-approved-voices-sound-ai-captions-go-on-to|Avatar 4 lip sync approved, voices sound AI, captions go on top word by word]]
+- [[2026-12-12-avatar-4-old-video-versions-are-removed-only-the-latest-kept|Avatar 4 old video versions are removed, only the latest kept]]
+- [[2026-12-12-avatar-4-status-girl-three-videos-are-done|Avatar 4 status girl three videos are done]]
+- [[2026-12-13-work-reported-done-11-and-12-dec|Work reported done 11 and 12 Dec]]
+<!-- /links.py -->

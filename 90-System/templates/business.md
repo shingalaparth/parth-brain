@@ -39,7 +39,7 @@ Live state: `<Business> hot.md` · Plans/tasks: 40-Action (area: same as `area` 
 ```base
 filters:
   and:
-    - file.inFolder("40-Action/tasks")
+    - 'type == "task"'
     - 'area == "CHANGE-ME"'
     - 'state != "done"'
     - 'state != "canceled"'

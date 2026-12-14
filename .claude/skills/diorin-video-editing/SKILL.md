@@ -1,89 +1,127 @@
 ---
 name: diorin-video-editing
-description: Edit raw Diorin jewellery footage into premium, scroll-stopping 9:16 Meta/Instagram ads. Two methods — PREMIUM (Mehul's skill look, HyperFrames; Parth's choice since 2026-10-13) and FAST (Pillow text cards + ffmpeg). Live diorin.com prices, hook on frame 0, price by 1 s, "worth it" features from the product page, text never on the jewellery or on eyes, Instagram safe zone, frame-checked, logged in the video registry. Use whenever Parth asks to "edit these videos", "make ads from these clips", "make premium", "use Mehul's skill", "make the next batch", "fix this video", "category / hook / vox pop / motion video", or hands over footage plus hooks.
+description: Make or change any Diorin video fast and right the first time - avatar videos with AI voice (HyperFrames avatar kit, one folder and one spec per video), lip sync of an AI voice on a person, cinematic captions, split-screen making videos, and 9:16 product ads with text cards. One 10-second sample for approval, then finish all; checks before sending; sound changes without re-rendering. Use whenever Parth gives footage or a script, or asks to "edit this video", "make the avatar videos", "add voice", "lip sync", "change the voice / music / captions", "fix this video", "make ads from these clips", "make premium" or "make the next batch".
 ---
 
 # Diorin video editing
 
-Built over 80 videos (READY-25, BATCH-2, MOTION, READY-25-PREMIUM, 2026-10-12/13). Two ways to make the same ad:
+Goal (Parth 2026-12-14): he gives a video, it comes out fast, with few changes. Read this file before touching footage.
 
-| Method | Look | Speed on this PC | Use when |
-|---|---|---|---|
-| **PREMIUM** (default for new work) | Mehul's skill: ivory captions on the footage, blush price, cream proof pills, ivory Shop-now button, white flash into the end card | ~3.5 min per video (build + check + render), **one at a time** | Parth asks for premium / Mehul's skill / "best quality" |
-| **FAST** | cream cards + rose pills drawn with Pillow | < 1 min per video, parallel OK | quick tests, many variants, category formats (Which one / Guess price / Beat cut / Vox pop), motion promo |
+## 1. Pick the kind of job
+| Job | Method | Tools |
+|---|---|---|
+| Avatar + AI voiceover over footage (default) | HyperFrames avatar kit: one spec per video builds the project | `scripts/kit/new_job.sh`, `scripts/avatar-kit/` |
+| AI voice that must match a person's lips | takes fitted on real word times | `scripts/kit/voice_fit.py`, `scripts/lip-and-cinematic/` |
+| Cinematic story look (captions per speaker, film title, grade) | ffmpeg + ASS, renders in minutes | `scripts/lip-and-cinematic/a4_cine.py`, `a4_grade.py` |
+| "Making" / craft videos with split screens | Python frame engine | `scripts/split-screen/engine.py`, `s1.py` (spec example) |
+| Product ads with text cards (hook, price, end card) | rules R1-R13 | [product-ads.md](product-ads.md) |
+| MLabs motion graphics | not this skill | `mlabs-motion-edit` |
 
-## Where things are (this Windows PC)
-| What | Path |
+`lip-and-cinematic/` and `split-screen/` are working examples made for one job each: copy into the new job and change the lines and paths.
+
+## 2. Order of work (one approval, then finish everything)
+1. **Intake:** `bash scripts/kit/new_job.sh "<Job name>" <footage file or folder>`. Read `analysis\INTAKE.md` (what is said, with times; length; HDR; real frame rate) and the frame strips. Do not re-watch or re-guess the footage. Older footage may already be indexed in `Ai edits\_Project Analysis\footage\`.
+2. **Look up what is decided:** the voice sheet below, `35-Work-for-Others/diorin/Diorin hot.md`, the avatar's Decision notes.
+3. **Ask every question once** (script, voice for a new avatar, offer, how many files) and give a time estimate. List the deliverables and their count.
+4. **One sample, about 10 s:** real voice, captions, music, 2-3 clips. Send it and wait for his yes.
+5. **Build all** (never stop after one when several were approved), check, render, run the checks in section 8, send each file as soon as it is ready.
+6. **Save** the Decision and the project note. Delete only what he names.
+
+### A change means the smallest redo
+| He changes | Redo | Never |
+|---|---|---|
+| Voice, music, sound effect, level | new mix + `scripts/kit/swap_audio.py <video> <mix.wav>` | re-render the picture |
+| One caption, one clip, one timing | edit the spec, `build_video.py` (cached), render only that video | rebuild the whole batch |
+| Look or style | a new sample first | change many before he sees one |
+
+"Do not change anything else" = keep the picture stream and every timing; back up the current file first.
+
+## 3. Folder structure (made by `new_job.sh`)
+```
+Ai edits\<Job>\
+  raw\              footage, or a note saying where it lives
+  analysis\         INTAKE.md, frame strips, word times
+  specs\<id>.json   one spec per video: caption chunks, shots, music, end card
+  voice\            <id>.txt (spoken spelling), <id>.mp3, <id>.words.json
+  projects\<name>\  HyperFrames project: index.html, public\clips, public\audio\mix.wav, analysis\timeline.json, out\
+  _diorin_shared\   the kit (build_video.py, render.sh, kit\*.css/js)
+  FINAL\            finished files only; _qa\ check sheets; NO MUSIC\ only when he asks
+```
+Commands, run from `<Job>\_diorin_shared` (details and spec fields: `scripts/avatar-kit/README.md`):
+```
+python build_video.py ..\specs\<id>.json --voice ..\voice\<id>.mp3    # voice prep, word times, shots, mix, index.html
+python plan_report.py                                                 # reuse and avatar-face checks: 0 problems before any render
+bash build_all.sh <id> <id> ...                                       # build every video first (always pass the ids)
+bash render_fast.sh <id> <id> ...                                     # then render one at a time
+```
+Footage of this job is used in a spec as `"job:<file name>"`; clips of the older shoots as `t5:`, `t6:`, `6th:`. The kit was made for the married / burned-once avatars: for another avatar check the clip prefixes, end card and fonts in `build_video.py` and `kit\` on the sample.
+
+## 4. Voice sheet (owner-confirmed; never guess)
+| Avatar | Voice (ElevenLabs) |
 |---|---|
-| Footage + Gemini analysis | `E:\Z temps\Diorin Creative\` (Track 1–9, Influencer Reel; `INDEX.md`, `_analysis\`) |
-| Tools (working copies) | `E:\Z temps\Diorin Creative\_edits\_tools\` — snapshots in `scripts/tools/` here |
-| Premium workspace | `_edits\_hf\` — `ANALYST-BRIEF.md`, `analysis\R25-NN.json` (shot maps), `specs\`, one HyperFrames project per video, `_render-tmp\` |
-| Outputs | `_edits\<BATCH>\` (e.g. `READY-25-PREMIUM\`) + `_check-frames\` (4-fps sheets) + `REPORT.md` |
-| **Registry of every video** | `_edits\VIDEO-REGISTRY.csv` — **read before choosing footage** |
-| Music | `_edits\_music\` (38 Mixkit tracks, all used at least once → reuse across batches, unique within a batch, or `scripts/make_music.py`) |
-| Fonts | `_edits\_tools\fonts\` Inter Medium/SemiBold/Bold/ExtraBold (rsms/inter v4.1, OFL); Georgia for FAST hooks |
-| Logos | `D:\Editing Project\Diorin\Logo\` (`Logo_Color.png` = rose; `Logo-Black.png` is actually **cream**; icon = top 425 px of it) |
-| Brain | `35-Work-for-Others/diorin/` (hot, context, execution, footage map, backlog) |
+| 1 Married woman, 2 Burned once | Palak |
+| 3 Mansi (outfit girl) | Geet M `MSW4lLtYz03g2rQLpawz` (he once called it "Palak": ask before switching) |
+| 4 Status girl | Geet M; her friend in black (Mansi): Anika `jUjRbhZWoMK4aDciW36V` |
 
-Tools: ffmpeg/ffprobe, Python 3.12 + Pillow + numpy (`PYTHONIOENCODING=utf-8` — ₹ breaks cp1252), Node 22 + `npx.cmd --yes hyperframes@0.8.151` (HyperFrames skills in `~/.claude/skills/hyperframes*`).
+A new avatar: 2-3 numbered options, he picks by ear; add the row here and record the Decision.
 
-## Rules (check every one before calling a video done)
-**R1 · Nothing on the jewellery, nothing on eyes.** Place text **per shot** from a shot map: product y-range (+ `product_parts` when pieces are far apart) and face-free bands. A caption may move at a cut (max 2 positions per message). Chin, neck, forehead, hair are OK; eyes never.
+- **Spellings in the spoken text:** `Dee-orin` (never plain Diorin), `ay-teen karat` (never 18K or "eighteen"), `one thousand plus orders per day`, `four point five plus customer rating`. Captions keep DIORIN, 18K, 4.5+. Hindi lines in Devanagari.
+- **A new brand word or number:** one short test clip with 2-4 spellings before any full take. His ear decides; Whisper cannot judge pronunciation.
+- **Use ElevenLabs word times**, not Whisper (Whisper translates Hinglish and breaks captions).
+- **Sound:** clear full voice, no whisper style, no added room echo or "thought" effect. Never stretch syllable by syllable. Over about 1.3x, make a faster take. If a plain speed change is needed use `atempo`, not `rubberband` (breathy).
+- **A person on camera:** keep their real recording, cleaned at about 60% strength. AI voice only when he asks or the take is unusable.
+- **Music** about 20 dB under the voice (15-19 dB was accepted on Avatar 4). **No sound effects unless asked**; never ping, tick or snip sounds. Final loudness -14 LUFS.
 
-**R2 · First 3 seconds sell it.** Hook fully visible on **frame 0** (no fade-in), biggest text in the video, ≤ 12 words on screen in 0–3 s. **Price readable by ~1 s, held ≥ 3 s** (move it after the hook only when the frame has no room). Each message stays ≥ max(1.3 s, words ÷ 3 + 0.6 s); lines enter whole (rise + fade), never word by word.
+## 5. Lip sync (AI voice on a person)
+1. Write the line to fit what the mouth is already doing ("badhiya badhiya" matched Mansi's lips). Ask him if a shot could say something easier.
+2. Goals = real word times from the take (intake `*.words.json`). On a noisy take the Voice Changer gave gibberish; new takes fitted to the times worked.
+3. Two or more takes per line, then `python voice_fit.py <takes> <goals.json> <out> --mouth <mouth.json>`. It keeps each line in one piece and reports speed, word error and mouth agreement. Mouth openness per frame: `lip-and-cinematic/a4_mouth.py`.
+4. Never let a source clip show someone talking over our voiceover: cut those moments.
 
-**R3 · Message order.** hook → live price (+ strike + % OFF) → "worth it" rows (features from the product page) → `COD · Free delivery · 5-day exchange` + **Shop now →** → Diorin end card. Every message gives a new reason to keep watching; never show the same message 3 times.
+## 6. Picture rules he has given
+- Avatar's face at second 0 and again mid-video (about 3 s, eyes down, no smile, no speech) so people remember the character.
+- First line spoken within 3-4 s; hook readable on frame 0. No clip over 3 s; slight smooth zoom, alternating in and out.
+- No silent music-only break. No repeated shot or design in a video; give each video its own clips; use 2-3 panel split screens when the footage allows.
+- Every clip fits its line: no smile on a problem line, no gift box on an offer line, no phone screen with "2 Lakh+" or a sale timer.
+- Text never on a face, body or jewellery. Avatar videos: all text inside y 420-1250 (one file also works in Feed).
+- Skin: light clean-up only (version B), real wardrobe and background colours, warm and not dark.
+- No flicker or wobble: no moving cut-out masks, check real frame rate before slowing, still background for flat-lays, tone-map HDR.
+- 1080p, not 4K. A reference video = copy only the part he names, keep his footage.
 
-**R4 · Prices only from the live site.** `https://diorin.com/products/<handle>.js` on render day; % OFF = (compare − price) / compare **rounded down**; variant `available` in the colour shown. Collections: "<Label>, starting at ₹<lowest available>".
+## 7. Speed (this PC: 8 GB RAM, Intel Iris Xe)
+| Step | Measured | When |
+|---|---|---|
+| Avatar video, 42 s: `hyperframes check` | 45 s | 2026-12-14 |
+| Avatar video, 42 s: render + loudness | 5 min (2 workers); six in a row were 4.3-4.8 min each | 2026-12-14 / 12-03 |
+| Sound-only change (swap, no render) | 3 s | 2026-12-14 |
+| New job from 2 raw clips to a checked 9 s sample (intake 57 s, build 50 s, check + render 116 s) | under 4 min | 2026-12-14 |
+| MLabs motion video, 30-45 s: render | about 2-4 min | 2026-10 (that skill) |
 
-**R5 · Claims (Parth 2026-10-13).** Features **only when that product's own page states them**: Anti-tarnish, Waterproof, Lightweight, Everyday wear, Adjustable (+ plain design facts: "Double layer", "Pearl detailing", "Necklace + earrings"). "18K gold plated" only where the page says it. **Never** Stainless steel, Hypoallergenic, warranty, "lasts / never take off", other lakh numbers, competitor or luxury names, "best / #1" unless proven. (Mehul's relaunch plan bans anti-tarnish/waterproof — Parth chose the website wording for now.) No emoji in our text.
+So six 40-second videos render in about 30 minutes: the rest of the time goes on decisions, which is why the sample comes first.
 
-**R6 · Clean cut.** 10–20 s of footage + 3 s end card (8–9 s is acceptable when the source has no more clean footage — never pad with repeats). Best product moment first. Remove: flash shots < 0.4 s (especially at frame 0), split screens / collages / phone mock-ups, light leaks, white flashes, whip / warp / page-curl transitions, black frames, third-party or movie/meme clips, burned prices, readable customer names. Never change speed.
+- One render at a time, 2 workers with `--no-low-memory-mode` (set by `render_fast.sh`); no Whisper or other heavy work beside it; temp files in `D:\hf-tmp`.
+- Whisper `large-v3` on this CPU can take over 10 minutes: use `small` for intake and never hold a finished file back for a long check.
+- Say the time before starting. Send finished files at once; keep updates to a line.
 
-**R7 · Creators.** Their **burned-in captions stay**, and our captions do not show while theirs are on screen. Keep a creator's real voice (music low under it, fade the voice at a sentence end).
+## 8. Checks before he sees a file
+1. `python scripts/kit/check_video.py FINAL\<file>.mp4` (size, loudness, black, frozen, silent gaps, long shots; add `--captions caps.ass --clean <no-text.mp4>` for text on a person).
+2. Look at every 2-per-second sheet in `_qa`, and each split panel on its own (hands or product visible, no feet).
+3. Captions against the words actually spoken; transcribe the final voice.
+4. After a mix change, confirm which files went into the mix (a reused variable once brought back old noise and echo without anyone asking).
+5. Say plainly what could not be judged: nothing is checked by ear.
 
-**R8 · Safe zone.** Prefer y 270–1250, x 65–1015 (Meta Reels ads: top 14 %, bottom 35 %, sides 6 %). Hard limit y 250–1536 (Mehul's R7) when the jewellery fills the middle.
-
-**R9 · Brand.** No logo on the footage. Premium palette: ivory `#FCF8F1`, blush `#F6C9D8` (money word, over dark shade only), mauve `#8E4F68` (pills, % OFF chip, button text); Diorin rose `#BC8A97`, cream `#FBF6F1`, ink `#2B2024`. End card = current Diorin design (rose logo, framed product still, name, price + strike + % OFF, Shop now · diorin.com, COD line, Trusted by 2 Lakh+), all inside y 290–1230, 3 s, white flash + whoosh on the cut. Never the Sanskruti outro on diorin.com ads.
-
-**R10 · Trust pill** "Trusted by 2 Lakh+ customers" from frame 0 only in **some** videos (Parth) — e.g. same-product pairs with / without it as a test.
-
-**R11 · Variety.** A new video = new footage, a new product or a new format; unique music within a batch; no near-copies. A new motion video must not repeat a piece already in a motion video.
-
-**R12 · Product matching.** Name a product only after comparing frames with the diorin.com photos; unsure → collection landing. Lookbooks get a **hero product** (the piece the hook is about).
-
-**R13 · Dated wording.** "Diwali Sale" one setting (`SALE` in `v4_render.py`) — remove after 31 Oct. Karwa Chauth / Bhai Dooj copy only until their pause dates (brain tasks).
-
-## PREMIUM process (a batch)
-1. **Read first:** brain `35-Work-for-Others/diorin/Diorin hot.md`, `VIDEO-REGISTRY.csv`, backlog. Ask Parth everything **before** starting; give him the **exact number** of videos.
-2. **Shot maps (parallel agents, read-only):** brief `_edits\_hf\ANALYST-BRIEF.md` → `analysis\<ID>.json` (clean `segs`, shots with product y/x, `product_parts`, `free_bands` + bg, `creator_text` windows, `speech`, end-card `still`). 3 agents × ~8 videos.
-3. **Hero products** for lookbooks (one agent): frame vs site photo, live price, page features.
-4. **Copy:** add each video to `COPY` in `hf_plan.py` (slug, product, music, lead + big hook with `[highlight]`, rows from the page, optional `voice`, `no_name`).
-5. **Plan:** `python hf_plan.py <ID…>` → `specs\<ID>.json`. Read the printed windows; hand-fix a spec when a plan looks wrong (hook/price positions, split CTA `hold` + `cont`).
-6. **Pilot one video**, look at its 4-fps sheet + 3 full frames, then build + render the rest **one at a time** in the background: `python -u hf_build.py all <ID…> > run.log`.
-7. **QA every 4-fps sheet** (or 2 reviewer agents): nothing on the jewellery, no text on eyes, no overlapping blocks, nothing cut at the edge, caption price = end-card price. Fix → re-plan/patch → re-render only those videos.
-8. **Log:** `premium_report.py` (REPORT.md + registry rows), brain execution note + done task + a line in `Diorin hot.md`, `brain.py check` (no git commit unless Parth asks).
-
-## FAST process (a batch)
-Spec JSON + `batch2_render.py` (`prices`, `render <ID|all|cat|hook>`) or `ready25_render.py`; one video fix: `fix_render.py` / `v4_render.py` (single product with value card). Same rules R1–R13; QA with a 1-fps sheet + 4 fps around every reveal.
-
-## Keep it fast (lessons 2026-10-13)
-- **Get block heights right before rendering:** price ≈ 300 px (name + price + strike line), no-name 235, compact one-row price 140, rows 116 each, CTA 285 (lite 176), hook 175. Under-sizing the price block cost a full 25-video re-render.
-- **8 GB RAM → one HyperFrames render at a time** (~2.5 min + ~1 min build/check). 25 videos ≈ 1.5 h.
-- **C: is nearly full** → HyperFrames temp + frame cache go to E: (`hf_build.py` sets `TEMP`/`TMP` and `--frames-cache-dir`). Free C: when possible.
-- Selfie / portrait shots rarely have a face-free band → end the cut on a close-up so the CTA has room; drop optional name lines over faces.
-- Pilot one video, QA, then batch. Fix the planner/template, not one video at a time.
-- `hyperframes check` must show 0 errors, 0 warnings, contrast pass — sub-compositions must not carry `html,body` CSS (it makes the layer opaque).
+## 9. What cost hours before
+| What happened | Rule now |
+|---|---|
+| 4 voice rounds: "aathara karat", "Daai-orin" | test clip first; the spellings above |
+| Voices he disliked (Tara; a whispery one) | the voice sheet; samples by ear |
+| Voice "catching" after syllable stretching and glued pieces | `voice_fit.py`, faster takes |
+| Noise and echo came back after a script change | check the mix inputs |
+| Text on faces, flicker, repeated clips, silent break, loud SFX | sections 6 and 8 |
+| Made 1 video when 3 were asked | list and count deliverables before and after |
+| Whole video re-rendered for a sound change | `swap_audio.py` |
+| Built a whole new look from a reference | smallest faithful version first |
+| Hours passed with no estimate | time first, early sample |
 
 ## Working with Parth
-- He wants it **simple and premium**, not long plans. Answer exactly what he asks (counts first), then act.
-- Ask all questions **before** starting; then work unattended and finish everything (he leaves).
-- Show **one video** for review before changing many.
-- All videos of a batch **in one folder**; music versions only; names that show the format; a registry row for every video; report with counts at the end.
-- Never write in `E:\Business\Brains\mehul_brain` (read-only). Live Meta account changes need Mehul's OK.
-
-## Scripts here
-- `scripts/tools/` — snapshots (2026-10-13) of every tool: `hf_plan.py`, `hf_build.py`, `premium_report.py`, `ANALYST-BRIEF.md` (premium); `ready25_render.py`, `batch2_render.py`, `fix_render.py`, `v4_render.py`, `motion_promo.py`, `registry_build.py` (fast). The working copies in `_edits\_tools\` are the ones to run (they import each other: hf_build → v4_render → fix_render → batch2_render → ready25_render).
-- `scripts/product_map.py` — shot cuts + a gridded frame per shot.
-- `scripts/make_music.py` — synthesized music bed when no licensed track is left.
-- The 2026-10-12 HyperFrames mangalsutra template from Mehul's vault is archived in `99-Archive/skills/diorin-video-editing-hyperframes-2026-10-13/` (reference only; the premium look above is built by `hf_build.py`).
+Simple and short. Answer what he asks, then act. Ask before starting, then finish without stopping (he leaves). Never write in `E:\Business\Brains\mehul_brain`. Posting, spending and live ad changes need his (and for Meta, Mehul's) OK.

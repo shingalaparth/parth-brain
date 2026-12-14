@@ -164,7 +164,7 @@ def use(o):
     in_business = folder in work.parents
     planning = (VAULT / '40-Action') in work.parents and add.field(add.frontmatter(work)[1], 'area') == o['business']
     if not (in_business or planning) or work == log:
-        sys.exit(f'--work must be a work note inside {rel(folder)}, or a 40-Action note with area: {o["business"]}')
+        sys.exit(f'--work must be a work note inside {rel(folder)} (its tasks, projects and decisions live there too)')
     date, ids = add.TODAY.isoformat(), ', '.join(wanted)
     if log.exists() and any(len(r) > 3 and target(r[1]) == rel(ln) and r[2] == ids and target(r[3]) == rel(work) for r in rows(read(log), LOG_H)):
         sys.exit('this use is already logged')

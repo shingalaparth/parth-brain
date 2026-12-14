@@ -28,7 +28,9 @@ Common: `id, title, type, status, created, updated, visibility` + `summary` (one
 | idea (`30-Ventures/_ideas/`) | `stage`, `score_money/market/fit/effort/total` (1–5 each), `partners`, `next_test` |
 | scoreboard | common only (monthly money table in the body) |
 | person (`15-People/`) | `aliases`, `relationship`; body: "My notes" + `from-mehul` blocks (`people-sources.csv`) |
-| decision (`40-Action/decisions/`) | + `area` |
+| decision (`<business>/decisions/`; `me`/`all`: `40-Action/decisions/`) | + `area` |
+| script (`<business>/scripts/`) | `area`; one ad, reel or video script |
+| activity (`40-Action/activity/YYYY-MM-DD.md`) | `date`; one line per thing done in the brain that day (`add.py log`) |
 | learning (`60-Learning/lessons/`), mentor-session | + `area` |
 | review (weekly / monthly) | common only |
 | journal (`10-Me/journal/YYYY/YYYY-MM/YYYY-MM-DD.md`) | `date` (= file name), `mood`, `energy` (1–5 or empty), `sleep_hours?`, `work_hours?`, `areas` (venture/client folders, me, all), `people` (15-People file names), `patterns` (10-Me/patterns file names), `patterns_handled` (subset of `patterns`: caught + new action), `promises_made`, `promises_kept` (whole numbers); always `visibility: private` |

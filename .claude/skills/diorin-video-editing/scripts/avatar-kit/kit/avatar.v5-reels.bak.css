@@ -1,0 +1,32 @@
+/* Avatar creatives — captions, offer sticker, shades. Loaded after katha.css + tofu.css.
+   Safe zone: text between y 270 and 1240 (Meta Reels ads: bottom 35 % is UI). */
+.shot .lowg { position: absolute; left: 0; right: 0; top: 760px; height: 1160px; background: linear-gradient(180deg, rgba(12, 8, 14, 0) 0%, rgba(12, 8, 14, 0.22) 30%, rgba(12, 8, 14, 0.5) 62%, rgba(12, 8, 14, 0.62) 100%); }
+.shot .top { height: 760px; }
+.shot .none-g { display: none; }
+
+/* captions: one chunk at a time, enters whole */
+.cap { position: absolute; left: 64px; right: 64px; opacity: 0; text-align: center; }
+.cap.top { top: 290px; }
+.cap.mid { top: 600px; }
+.cap.low { top: 960px; height: 280px; display: flex; flex-direction: column; justify-content: flex-end; }
+.cap .l { font: 700 82px/1.02 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75; color: #fff7ef; text-transform: uppercase; letter-spacing: 0.015em;
+  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.55), 0 1px 3px rgba(0, 0, 0, 0.4); }
+.cap .l b { color: #f2c6d1; font-weight: 700; }
+.cap.hook .l { font-size: 104px; line-height: 0.98; }
+.cap.small .l { font-size: 68px; }
+
+/* offer sticker (BUY 1 GET 1 FREE) */
+.offer { position: absolute; left: 0; right: 0; opacity: 0; text-align: center; }
+.offer .bx { display: inline-block; padding: 18px 34px 14px; background: #bc8a97; color: #2a1018; font: 700 112px/1 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75;
+  text-transform: uppercase; letter-spacing: 0.02em; box-shadow: 0 14px 38px rgba(0, 0, 0, 0.4); border: 6px solid #fff7ef; }
+.offer.top { top: 300px; }
+.offer.mid { top: 640px; }
+.offer.low { top: 1040px; }
+.offer .sm { display: block; margin-top: 16px; font: 700 46px/1 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75; color: #fff7ef; text-transform: uppercase; letter-spacing: 0.06em; text-shadow: 0 3px 16px rgba(0, 0, 0, 0.6); }
+
+/* end card tweaks (tofu .end is reused) */
+.end .ek { left: 280px; top: 300px; width: 520px; height: 620px; }
+.end .w { top: 960px; }
+.end .ln { top: 1078px; font-size: 52px; }
+.end .pr { top: 1160px; font-size: 24px; }
+.end .logo { position: absolute; left: 0; right: 0; top: 960px; height: 0; }

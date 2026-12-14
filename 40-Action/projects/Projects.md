@@ -12,13 +12,15 @@ Up: [[40-Action/Action|Action]]
 
 # Projects
 
-Bigger outcomes made of many tasks. Add one: `add.py new project "Title" --area <business>`.
+Bigger outcomes made of many tasks, from every business folder and from here (`me`/`all`). Add one: `add.py new project "Title" --area <business>`; it goes into that business's `projects/`.
 
 ```base
 filters:
   and:
-    - file.inFolder("40-Action/projects")
-    - 'type != "index"'
+    - 'type == "project"'
+    - not:
+        - file.inFolder("90-System/templates")
+        - file.inFolder("99-Archive")
 views:
   - type: table
     name: In this folder

@@ -35,3 +35,11 @@ warranty · anti-tarnish · waterproof · "lasts" / "never take off" / durabilit
 
 ## Clip risks to always cut
 Film/pop songs (replace music) · third-party logos (Audi, Gucci, Marshall, Canon, Starbucks, marketplaces) · AI watermark · burned-in prices or "30% off" · Sanskruti end cards/URLs (Track 9) · meme/film clips inside vox pops.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-11-25-courtroom-drama-ai-video-cast-timeline-image-prompts|Courtroom Drama AI video - cast, timeline, image prompts]]
+- [[diorin-avatar-map|Diorin avatar map]]
+- [[2026-12-09-diorin-box-offers-shopify-9-dec|Diorin box offers (Shopify, 9 Dec)]]
+- [[status-girl-and-outfit-change-creative-plan|Status girl and outfit change creative plan]]
+<!-- /links.py -->

@@ -9,13 +9,13 @@ sources:
   - "[[2026-12-11-making-videos-mangalsutra-rakhi-quality-check-mix-plan]]"
 approved_by: Parth Shingala
 effective: "2026-12-11"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-11"
 updated: "2026-12-11"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Making videos - no person names, mix video approved for awareness
 

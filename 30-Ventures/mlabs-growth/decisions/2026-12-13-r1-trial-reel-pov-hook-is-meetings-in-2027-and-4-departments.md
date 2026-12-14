@@ -8,13 +8,13 @@ reason: ""
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-13"
-up: "[[Decisions|Decisions]]"
+up: "[[MLabs Growth decisions|MLabs Growth decisions]]"
 status: active
 created: "2026-12-13"
 updated: "2026-12-13"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[MLabs Growth decisions|MLabs Growth decisions]]
 
 # R1 trial reel POV hook is Meetings in 2027 and 4 departments
 

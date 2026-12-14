@@ -12,6 +12,9 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
 
+## Video editing workflow (2026-12-14)
+Use the updated `diorin-video-editing` skill for every Diorin video: `new_job.sh` intake, one 10 s sample, then all; sound changes without re-render.
+
 ## Product listing 118-124 (2026-12-14, drafts, not live)
 - 7 new mangalsutras are **drafts** on diorin.com (₹699, stock 25); CSV, SKU photo folders and image-to-SKU map are in `D:\Downloads\6764931865604946361\Listing\`. Zip 3 was already live as 024. Next SKU after this: 125. How to repeat: skill `diorin-listing`. → [[2026-12-14-mangalsutra-listing-batch-118-124-7-drafts-csv-image-to-sku|record]]
 
@@ -63,7 +66,7 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 ## From Mehul's brain (read 2026-10-13)
 - Relaunch runs in **INR account `25809647898640333`, pixel 2.0**; budget **₹6,000/day**; **Reels ON** for video; Gift ad set all genders to 10 Nov → [[35-Work-for-Others/diorin/strategy/meta-relaunch-campaign-plan|plan]].
 - **Mangalsutra campaigns live since 13 Oct** (Campaign 0 + 25-video test + Collection Motion).
-- **Owner will raise sub-₹700 prices before launch** → re-render affected price cards ([[40-Action/tasks/2026-10-13-rerender-after-price-rise|task]]).
+- **Owner will raise sub-₹700 prices before launch** → re-render affected price cards ([[35-Work-for-Others/diorin/tasks/2026-10-13-rerender-after-price-rise|task]]).
 - Business context for creative: [[35-Work-for-Others/diorin/context/diorin-business-context|audience, position, quality bar]] · full import: Mehul brain import (archived 2026-11-03; live: Mehul's brain `mehul_brain/01-Diorin/`).
 
 ## Lessons (don't repeat)

@@ -1,0 +1,39 @@
+/* Left panel: every folder and the notes inside it get the colour of that folder (Parth 2026-12-14).
+   The same colours are the graph's colour groups (.obsidian/graph.json), so the left panel and the graph match.
+   A sub-folder rule (mlabs-growth, hivebundles, _ideas, diorin) comes after its parent and wins. */
+
+.theme-dark {
+  --pb-inbox: #a1887f; --pb-me: #66bb6a; --pb-people: #26c6da; --pb-goals: #ef5350;
+  --pb-ventures: #ffa726; --pb-ideas: #ba68c8; --pb-mlabs: #facc15; --pb-hive: #ff7043;
+  --pb-work: #d4a373; --pb-diorin: #daa520; --pb-action: #42a5f5; --pb-howto: #26a69a;
+  --pb-learning: #ec407a; --pb-system: #9e9e9e; --pb-archive: #757575;
+}
+.theme-light {   /* darker shades so the text stays readable on white */
+  --pb-inbox: #6d4c41; --pb-me: #2e7d32; --pb-people: #00838f; --pb-goals: #c62828;
+  --pb-ventures: #e65100; --pb-ideas: #7b1fa2; --pb-mlabs: #a16207; --pb-hive: #d84315;
+  --pb-work: #8d6e63; --pb-diorin: #8b6508; --pb-action: #1565c0; --pb-howto: #00695c;
+  --pb-learning: #ad1457; --pb-system: #616161; --pb-archive: #757575;
+}
+
+/* top folders */
+.nav-folder-title[data-path="00-Inbox"], .nav-folder-title[data-path^="00-Inbox/"], .nav-file-title[data-path^="00-Inbox/"] { color: var(--pb-inbox); }
+.nav-folder-title[data-path="10-Me"], .nav-folder-title[data-path^="10-Me/"], .nav-file-title[data-path^="10-Me/"] { color: var(--pb-me); }
+.nav-folder-title[data-path="15-People"], .nav-folder-title[data-path^="15-People/"], .nav-file-title[data-path^="15-People/"] { color: var(--pb-people); }
+.nav-folder-title[data-path="20-Goals"], .nav-folder-title[data-path^="20-Goals/"], .nav-file-title[data-path^="20-Goals/"] { color: var(--pb-goals); }
+.nav-folder-title[data-path="30-Ventures"], .nav-folder-title[data-path^="30-Ventures/"], .nav-file-title[data-path^="30-Ventures/"] { color: var(--pb-ventures); }
+.nav-folder-title[data-path="35-Work-for-Others"], .nav-folder-title[data-path^="35-Work-for-Others/"], .nav-file-title[data-path^="35-Work-for-Others/"] { color: var(--pb-work); }
+.nav-folder-title[data-path="40-Action"], .nav-folder-title[data-path^="40-Action/"], .nav-file-title[data-path^="40-Action/"] { color: var(--pb-action); }
+.nav-folder-title[data-path="50-How-To"], .nav-folder-title[data-path^="50-How-To/"], .nav-file-title[data-path^="50-How-To/"] { color: var(--pb-howto); }
+.nav-folder-title[data-path="60-Learning"], .nav-folder-title[data-path^="60-Learning/"], .nav-file-title[data-path^="60-Learning/"] { color: var(--pb-learning); }
+.nav-folder-title[data-path="90-System"], .nav-folder-title[data-path^="90-System/"], .nav-file-title[data-path^="90-System/"] { color: var(--pb-system); }
+.nav-folder-title[data-path="99-Archive"], .nav-folder-title[data-path^="99-Archive/"], .nav-file-title[data-path^="99-Archive/"] { color: var(--pb-archive); }
+
+/* businesses with their own colour (same as the graph) */
+.nav-folder-title[data-path="30-Ventures/_ideas"], .nav-folder-title[data-path^="30-Ventures/_ideas/"], .nav-file-title[data-path^="30-Ventures/_ideas/"] { color: var(--pb-ideas); }
+.nav-folder-title[data-path="30-Ventures/mlabs-growth"], .nav-folder-title[data-path^="30-Ventures/mlabs-growth/"], .nav-file-title[data-path^="30-Ventures/mlabs-growth/"] { color: var(--pb-mlabs); }
+.nav-folder-title[data-path="30-Ventures/hivebundles"], .nav-folder-title[data-path^="30-Ventures/hivebundles/"], .nav-file-title[data-path^="30-Ventures/hivebundles/"] { color: var(--pb-hive); }
+.nav-folder-title[data-path="35-Work-for-Others/diorin"], .nav-folder-title[data-path^="35-Work-for-Others/diorin/"], .nav-file-title[data-path^="35-Work-for-Others/diorin/"] { color: var(--pb-diorin); }
+
+/* folder names a little stronger than the notes inside them */
+.nav-folder-title[data-path] { font-weight: 600; }
+.nav-file-title[data-path] { opacity: 0.9; }

@@ -166,3 +166,8 @@ Not for Diorin customer-facing copy (brand voice, not founder voice). Not for le
 
 **Re-verify:** style preferences drift — check any new writing Mehul has added to root .md files since 2026-07-10 and update excerpts.
 <!-- from-mehul:voice-and-style end -->
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[profile|Profile — Parth Shingala]]
+<!-- /links.py -->

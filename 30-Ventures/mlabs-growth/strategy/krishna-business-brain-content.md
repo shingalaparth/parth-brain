@@ -137,3 +137,8 @@ Stages from the Blue Sense lesson; what MLabs is doing is from Mehul's brain (re
 ## Learning used
 - 2026-12-04: [[2026-12-02-meta-ads-creative-strategy-2026-blue-sense-digital|Meta ads creative strategy 2026 - Blue Sense Digital]], parts P5, P6 (Hook check: visual, copy and audio; grade on clarity, relevance, novelty, specificity, credibility; his 9 hook types; The bridge: move from hook to body to CTA through awareness stages and bring the product in late). Labelled each Krishna series hook with its hook type and mapped MLabs content types to awareness stages, offer last (planning, nothing recorded) Log: [[MLabs Growth learning used|MLabs Growth learning used]]
 - 2026-12-04: [[lesson-2-concepts-iterations|Lesson 2 - Concepts and iterations]], parts P1 (Concept test: variables can be swapped and you can write an SOP for it). Wrote the story-pillars concept as repeatable steps with what can be swapped (story, brain parts, broken pillar); drafts, not recorded Log: [[MLabs Growth learning used|MLabs Growth learning used]]
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-W49-weekly-review|Week 49]]
+<!-- /links.py -->

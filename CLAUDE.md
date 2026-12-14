@@ -15,8 +15,24 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 4. New notes: create them with `python 90-System/tools/add.py new <kind> "Title" [--area <business>] [--summary "…"]`. It sets folder, name, id, dates, Up link and area. Then write the one-line `summary` and the content. Never invent a new folder or kind; if nothing fits, use `00-Inbox` and follow "A new kind of data" in the guide.
 5. Update `updated:`, navigation and the relevant hot note (`HOT.md`, `<Business> hot.md`) if what is live changed.
    **A choice Parth makes is a Decision (Parth 2026-12-11, owner-confirmed):** when he keeps, rejects or picks a version, voice, cut, offer or tool ("keep these 3", "remove the others", "X is best"), save it in that same turn without being asked: `add.py new decision`, the hot-note line, and the project note; name any open doubt in it. Do not wait for "save brain".
-6. Run `python 90-System/tools/brain.py check` — must exit 0.
-7. Save without asking. End the turn with **one line saying where it was saved**; add what is unknown only if it matters. Chat-only AI: say "prepared", not "saved", until Parth saves it.
+6. Run `python 90-System/tools/links.py fix` (adds the "Linked from" list so every link goes both ways), then `python 90-System/tools/brain.py check` — must exit 0.
+7. Save without asking. Log it (`add.py log`, see "Save every activity"). End the turn with **one line saying where it was saved**; add what is unknown only if it matters. Chat-only AI: say "prepared", not "saved", until Parth saves it.
+
+## One folder holds all of a business's work (Parth 2026-12-14, owner-confirmed)
+1. **Everything for a venture lives in its folder** (`30-Ventures/<venture>/`; work-for businesses and clients the same way in `35-Work-for-Others/…`): talks, creatives, scripts, research, tasks, projects and decisions. Nowhere else.
+2. **Fixed sections only:** `context/` facts · `strategy/` plans, avatars, ideas · `scripts/` one note per ad or reel script · `execution/` what was made (videos, creatives, posts; the files stay on D:, the note holds the path) · `evidence/` research, numbers, checks · `tasks/` · `projects/` · `decisions/`. Plus the home note `<Business>.md`, `<Business> hot.md` and `<Business> learning used.md`. `add.py` makes a section folder on first use. No other folder without Parth's OK.
+3. **What stays outside a business folder, on purpose:** skill instructions and code (`.claude/skills/`, the only place Claude loads skills from; what a skill makes goes into the business), big media (D:, E:), people (`15-People/`), courses and lessons (`60-Learning/`; a used part is logged in `<Business> learning used`), the journal (`10-Me/journal/`, linking to the business note), and personal or all-business tasks, projects and decisions (`40-Action/`, `area: me` or `all`). `40-Action/tasks/Tasks.md` lists every task from every folder; it is a view, not a copy.
+4. **Link both ways.** Every note links up to its section (`Up:`), and each section note lists its notes automatically. When two notes are connected (a script, the video made from it, the decision about it, the learning part it used), link them in the text; `links.py fix` then adds a "Linked from" list at the bottom of the other note, and `brain.py check` fails until it is there. Obsidian also shows every link into a note under "Linked mentions" at its bottom.
+5. **Not sure where something goes? Ask Parth** before saving. Never guess and never invent a folder.
+
+## Save every activity (Parth 2026-12-14, owner-confirmed)
+Everything Parth does or talks about with an AI in this brain is saved, every turn, without being asked:
+1. the content goes into its place (the rules above and `how-to-add-data.md`);
+2. one line goes into today's activity log, with a link to where it was saved: `python 90-System/tools/add.py log "what happened → [[note]]" [--area <business>]` (writes `40-Action/activity/YYYY-MM-DD.md`). Questions and quick answers get a line too.
+If it is unclear whether something should be saved, ask Parth. When in doubt, save.
+
+## Archive old versions (Parth 2026-12-14, owner-confirmed)
+When Parth replaces or changes something (a script version, a plan, a fact, an offer, a decision), first copy the old version to `99-Archive/` under the same path with the date added to the file name (`99-Archive/30-Ventures/mlabs-growth/scripts/hiring-trap-2026-12-14.md`; it keeps the note's id). Then change the live note and add a line `Older version: [[99-Archive/…|date]]`. Finished or dropped notes move to `99-Archive/` whole, keeping their id. Small additions (a new row, a new link, a typo fix) are not archived. Nothing is ever deleted.
 
 ## Learn, use, link (Parth 2026-11-27, owner-confirmed)
 `60-Learning/` is where Parth keeps what he learns and does. He wants that learning used in ventures, work and clients, and every use recorded and linked both ways. Applies to every AI, without being asked.
@@ -41,6 +57,6 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 - Sharing, publishing, messaging, spending, account changes: need Parth's explicit OK for that action.
 - **Money data is private (Parth 2026-11-24, `40-Action/decisions/2026-11-24-money-data-stays-private.md`):** bank statements, Money Manager exports, balances, income, money reports and who owes whom are never shared, sent, published (no Artifact or link), uploaded or made `shareable`. Raw files and full reports stay outside the brain in `D:\App data\Money\`; the brain keeps only summaries (no account, card, IFSC or UPI numbers, no references and no transaction lists; amounts and totals are fine). Parth sends any money message himself.
 - Archive, never delete (`99-Archive/`). Large media stays outside the vault; notes point to it.
-- One task system: `40-Action/tasks/`. No second editable task list anywhere.
+- One note per task, in its home (the business's `tasks/`, or `40-Action/tasks/` for `me`/`all`); `40-Action/tasks/Tasks.md` lists them all. No second editable task list anywhere (not Notion, not paper).
 - People: `15-People/<name>.md`. Never edit inside `<!-- from-mehul:... -->` blocks; after a pull of Mehul's brain run `python 90-System/tools/people.py refresh`. Never copy Mehul's `04-Me/`.
 - One skill folder: `.claude/skills/` (Codex's `.agents/skills/` is a junction to it). Copy skills from Mehul with `python 90-System/tools/skills.py copy <skill>`; after creating or editing a skill run `skills.py record <skill>`. List: `50-How-To/ai-skills.md`.

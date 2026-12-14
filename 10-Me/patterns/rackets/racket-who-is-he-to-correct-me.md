@@ -57,3 +57,9 @@ views:
       - property: file.name
         direction: DESC
 ```
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[racket-irritated-when-mom-interrupts-my-call|Irritated when Mom interrupts my call]]
+- [[distinctions|Landmark distinctions]]
+<!-- /links.py -->

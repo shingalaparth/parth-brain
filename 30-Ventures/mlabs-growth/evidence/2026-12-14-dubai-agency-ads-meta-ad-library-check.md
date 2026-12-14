@@ -65,3 +65,8 @@ Parth asked (2026-12-14) for ads of agencies selling automation and marketing to
 
 ## Not known
 Ad copy and creative, prices, results, who runs each agency, whether Meta targeting is Dubai-only.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-11-02-similar-agencies-to-mlabs-and-nas-com|Similar agencies to MLabs and nas.com]]
+<!-- /links.py -->

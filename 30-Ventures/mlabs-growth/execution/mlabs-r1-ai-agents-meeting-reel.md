@@ -1,16 +1,16 @@
 ---
 id: 3ae4bfdc-eaf8-48ee-90fe-962e44e1b6e4
 title: "MLabs R1 AI agents meeting reel"
-type: strategy
+type: execution
 summary: "Edit record for R1: Parth's daily meeting with 4 AI agents, agent answers by ElevenLabs in a room sound, cuts, graphics."
 area: mlabs-growth
-up: "[[MLabs Growth strategy|MLabs Growth strategy]]"
+up: "[[MLabs Growth execution|MLabs Growth execution]]"
 status: active
 created: "2026-12-09"
 updated: 2026-12-13
 visibility: private
 ---
-Up: [[MLabs Growth strategy|MLabs Growth strategy]]
+Up: [[MLabs Growth execution|MLabs Growth execution]]
 
 # MLabs R1 AI agents meeting reel
 

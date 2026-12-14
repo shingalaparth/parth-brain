@@ -86,3 +86,9 @@ One ad by this name was found (name search in the INR account). All time: ₹4,9
 
 ## Next (interpretation, not approved)
 V23's ad copy says "One Diwali offer", so it needs a version without Diwali before it runs again. Retest `Pehla Mangalsutra` beside it.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-09-avatar-3-face-cleanup-test|Avatar 3 face cleanup test]]
+- [[2026-12-09-avatar-ads-meta-results|Avatar ads Meta results]]
+<!-- /links.py -->

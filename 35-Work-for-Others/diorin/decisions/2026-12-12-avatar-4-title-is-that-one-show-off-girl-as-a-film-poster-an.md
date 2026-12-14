@@ -8,13 +8,13 @@ reason: "Earlier title looked plain, friend voice irritating, a caption flashed 
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-12"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-12"
 updated: "2026-12-12"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Avatar 4 title is That one show-off girl as a film poster and the friend gets a new voice
 
@@ -31,3 +31,8 @@ His review with a screenshot of a caption over her face at 0:04. Earlier: [[2026
 
 ## Check later
 His review of the next render. Open: the friend's new voice (Aisha, chosen by Claude).
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-12-avatar-4-cafe-friend-lips-must-match-thoughts-in-a-normal-vo|Avatar 4 cafe friend lips must match, thoughts in a normal voice, say paanch jewellery]]
+<!-- /links.py -->

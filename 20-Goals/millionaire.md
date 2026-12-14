@@ -40,3 +40,8 @@ Parth chooses these:
 - New ideas: [[30-Ventures/_ideas/Ideas|ideas pipeline]]
 
 Progress is tracked in [[20-Goals/money-scoreboard|the money scoreboard]].
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[profile|Profile — Parth Shingala]]
+<!-- /links.py -->

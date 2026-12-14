@@ -33,3 +33,8 @@ Breakeven ROAS ≈ 2.0 at ~50% gross margin (true contribution breakeven ~2.3–
 
 ## Accounts (→ routing (Mehul's brain `mehul_brain/01-Diorin/META-ADS-ACCOUNT-ROUTING.md`))
 Diorin and Sanskruti by Diorin are separate brands and Meta accounts — never mix. The relaunch runs in the INR account `25809647898640333` (see [[35-Work-for-Others/diorin/strategy/meta-relaunch-campaign-plan|campaign plan]]).
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-11-25-courtroom-drama-ai-video-cast-timeline-image-prompts|Courtroom Drama AI video - cast, timeline, image prompts]]
+<!-- /links.py -->

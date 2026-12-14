@@ -128,3 +128,8 @@ Then M4 before the next sales peak. M5 and M6 wait for a B2B example to show.
 ## Learning used
 - 2026-11-30: [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-2-concepts-iterations|Lesson 2 - Concepts and iterations]], parts P1 (Concept test: variables can be swapped and you can write an SOP for it). Wrote each MLabs concept as repeatable steps with what can be swapped (planning only, no ads) Log: [[30-Ventures/mlabs-growth/MLabs Growth learning used|MLabs Growth learning used]]
 - 2026-11-30: [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-1-avatars-angles-offers|Lesson 1 - Avatars, angles, concepts and offers]], parts P1, P2, P4 (Pick one avatar: one type of customer, described by their problem or wish; Write several angles for that one avatar; Join a concept with an offer). Judged Parth's avatar list and drafted six MLabs avatars with three angles each, joined to the website's free audit offer (planning only, no ads) Log: [[30-Ventures/mlabs-growth/MLabs Growth learning used|MLabs Growth learning used]]
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[mlabs-brain-demo-ad-scripts|MLabs brain demo ad scripts]]
+<!-- /links.py -->

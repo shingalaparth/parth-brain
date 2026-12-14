@@ -43,3 +43,9 @@ Up: [[40-Action/decisions/Decisions|Decisions]]
 At every monthly money check:
 - the vault has no bank statements, exports or UPI references;
 - `git status` shows no money files.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[web-app-money-manager-on-my-pc|Money Manager web app on my PC]]
+- [[money-scoreboard|Money scoreboard]]
+<!-- /links.py -->

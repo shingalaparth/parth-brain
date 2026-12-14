@@ -135,3 +135,9 @@ Due times sit in the 01:00–07:00 IST calendar window by owner rule; the Slack 
 5. Roughly how many minutes a day go to blogs, posts, outreach and calls?
 6. Which blog URLs went live this week?
 <!-- from-mehul:work-profile end -->
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[money-scoreboard|Money scoreboard]]
+- [[profile|Profile — Parth Shingala]]
+<!-- /links.py -->

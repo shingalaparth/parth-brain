@@ -168,6 +168,6 @@ Rows are added by `learning.py use`.
 | 2026-12-07 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P4, P8 | [[35-Work-for-Others/diorin/strategy/status-girl-and-outfit-change-creative-plan\|Status girl and outfit change creative plan]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 | 2026-12-09 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P3 | [[35-Work-for-Others/diorin/evidence/2026-12-09-avatar-ads-meta-results\|Avatar ads Meta results]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 | 2026-12-11 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P5, P6 | [[35-Work-for-Others/diorin/execution/2026-12-11-making-videos-mangalsutra-rakhi-quality-check-mix-plan\|Making videos - mangalsutra, rakhi, quality check, mix (plan)]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
-| 2026-12-13 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P5 | [[30-Ventures/mlabs-growth/strategy/mlabs-r1-ai-agents-meeting-reel\|MLabs R1 AI agents meeting reel]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-12-13 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P5 | [[30-Ventures/mlabs-growth/execution/mlabs-r1-ai-agents-meeting-reel\|MLabs R1 AI agents meeting reel]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 
 ## Result (fill in later)

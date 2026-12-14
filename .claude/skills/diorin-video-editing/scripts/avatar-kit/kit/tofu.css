@@ -1,0 +1,36 @@
+/* TOFU reels — footage-first kinetic look on top of katha.css. Safe zone: text between y 270 and 1240 */
+.shot { position: absolute; inset: 0; overflow: hidden; opacity: 0; }
+.shot video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.shot .top { position: absolute; left: 0; right: 0; top: 0; height: 900px; background: linear-gradient(180deg, rgba(12, 8, 14, 0.72) 0%, rgba(12, 8, 14, 0.35) 45%, rgba(12, 8, 14, 0) 100%); }
+.tx { position: absolute; left: 64px; right: 64px; top: 300px; }
+.tx span { display: block; opacity: 0; }
+.tx .s { font: 700 64px/1.05 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75; color: #fff7ef; text-transform: uppercase; letter-spacing: 0.02em; text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45); }
+.tx .b { font: 700 156px/0.92 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75; color: #fff7ef; text-transform: uppercase; text-shadow: 0 6px 34px rgba(0, 0, 0, 0.5); transform-origin: 0% 60%; }
+.tx .b.r, .tx .s.r { color: #f2c6d1; }
+.tx .it { font: italic 700 104px/1 "BodoniI"; color: #f2c6d1; text-shadow: 0 6px 30px rgba(0, 0, 0, 0.5); }
+.tx.c { text-align: center; }
+.tx.c .b { transform-origin: 50% 60%; }
+.dark-tx .s, .dark-tx .b { color: #2a1c15; text-shadow: none; }
+.dark-tx .b.r, .dark-tx .it { color: #8c5363; text-shadow: none; }
+.tag { position: absolute; padding: 12px 24px 10px; background: rgba(20, 12, 18, 0.72); border: 2px solid #bc8a97; color: #fff7ef; font: 700 40px/1 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0; }
+.tag .ck { color: #8fd3a5; margin-left: 10px; }
+.num { position: absolute; width: 120px; height: 120px; border-radius: 60px; background: #bc8a97; color: #2a1018; display: flex; align-items: center; justify-content: center;
+  font: 700 76px/1 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); opacity: 0; }
+.shine { position: absolute; left: -60%; top: -20%; width: 60%; height: 140%; background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 244, 236, 0.38) 50%, rgba(255, 255, 255, 0) 100%); mix-blend-mode: screen; opacity: 0; }
+.lens { position: absolute; width: 340px; height: 340px; border-radius: 50%; overflow: hidden; border: 6px solid #f6ecd8; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45); opacity: 0; }
+.lens video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.lens .lb { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; font: 400 18px/1 "Mono"; letter-spacing: 0.2em; color: #fff7ef; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8); }
+/* end card */
+.end { position: absolute; inset: 0; opacity: 0; background: radial-gradient(ellipse 110% 70% at 50% 40%, #6a3a4a 0%, #321823 55%, #170a10 100%); }
+.end .ek { position: absolute; left: 310px; top: 330px; width: 460px; height: 560px; }
+.end .w { position: absolute; left: 0; right: 0; top: 950px; text-align: center; font: 600 92px/1 "Bodoni"; letter-spacing: 0.32em; padding-left: 0.32em; color: #fff4ec; opacity: 0; }
+.end .ln { position: absolute; left: 0; right: 0; top: 1068px; text-align: center; font: 700 44px/1 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75; color: #f2c6d1; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0; }
+.end .pr { position: absolute; left: 0; right: 0; top: 1140px; text-align: center; font: 400 22px/1 "Mono"; letter-spacing: 0.24em; color: rgba(255, 244, 236, 0.75); text-transform: uppercase; opacity: 0; }
+.splitline { position: absolute; left: 538px; top: 0; width: 4px; height: 1920px; background: #f2c6d1; box-shadow: 0 0 24px rgba(242, 198, 209, 0.9); opacity: 0; }
+/* scroll-stopper caption boxes */
+.hk { position: absolute; left: 60px; right: 60px; top: 300px; text-align: center; }
+.hk .bx { display: block; width: fit-content; margin: 0 auto 12px; padding: 14px 26px 10px; background: #fff7ef; color: #2a1018; font: 700 84px/1 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75; text-transform: uppercase; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); opacity: 0; }
+.hk .bx.r { background: #bc8a97; color: #2a1018; }
+.hk .bx.big { font-size: 128px; }
+.vs { position: absolute; left: 440px; top: 860px; width: 200px; height: 200px; border-radius: 100px; background: #bc8a97; color: #2a1018; display: flex; align-items: center; justify-content: center;
+  font: 700 110px/1 "Bahn"; font-variation-settings: "wght" 700, "wdth" 75; border: 8px solid #fff7ef; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); opacity: 0; }

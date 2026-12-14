@@ -98,3 +98,8 @@ Source folder: `E:\Z temps\Diorin Creative\` (row # = INDEX.md row there). Handl
 | 24 | `Influencer Reel/SaveVid.Net_AQOWJE*.mp4` | collection: best-seller | — | HOOK-15-SpotAll3Pieces |
 
 MOTION-01 uses website photos (cut out) of: silver-luxe-triple-row-open-ring-gold, the-sun-kissed-bird-statement-ring-gold, elegant-crystal-drop-necklace-gold.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-10-13-batch-2|BATCH-2 — 13 category + 15 hook videos]]
+<!-- /links.py -->

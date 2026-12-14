@@ -8,13 +8,13 @@ reason: "Current voices sound like AI; text covered faces and bodies"
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-12"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-12"
 updated: "2026-12-12"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Avatar 4 lip sync approved, voices sound AI, captions go on top word by word
 
@@ -29,3 +29,8 @@ Parth's review of the 2026-12-12 cut. Earlier choice: [[2026-12-12-avatar-4-cafe
 
 ## Check later
 Open: which voice (1 her own cleaned, 2 Neha, 3 Nikita, 4 Geet) and which caption style (A word pop, B moving box, C one big word). Options in `Avatar 4 status girl\FINAL\Options (pick)`.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-12-avatar-4-voice-is-geet-with-small-cinematic-captions-and-a-f|Avatar 4 voice is Geet with small cinematic captions and a film title, in two colour versions]]
+<!-- /links.py -->

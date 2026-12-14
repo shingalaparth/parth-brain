@@ -12,7 +12,7 @@ Up: [[35-Work-for-Others/samaj-seva/friends/rumit-dihora/Rumit Dihora|Rumit Diho
 
 # Rumit portfolio website (free work)
 
-Added 2026-12-04 as the Samaj Seva note for this job. The original notes stay where they are: the full history is in the [[40-Action/projects/rumit-dihora-portfolio-website|project note]], and Rumit himself is in [[15-People/rumit-dihora|his person note]].
+Added 2026-12-04 as the Samaj Seva note for this job. The original notes stay where they are: the full history is in the [[35-Work-for-Others/samaj-seva/projects/rumit-dihora-portfolio-website|project note]], and Rumit himself is in [[15-People/rumit-dihora|his person note]].
 
 ## What I made (owner-confirmed 2026-11-30)
 - A video-editing portfolio site, layout like https://kuldeepmp4.framer.ai/ but white, works on phone, tablet and laptop, with video categories.

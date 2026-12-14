@@ -245,3 +245,8 @@ Parth's ask: one more version where a real person says the opening line on camer
 
 ### Reel 2 variation: split-screen hook (2026-12-07, artifact-verified)
 Parth gave a reference (top half graphics, bottom half presenter with the head popping above the divide). Third version, the others untouched: `D:\Exported video from capcut\Mehul_labs\Ai edits\MLabs Mahabharat Business Formula - Split Hook\out\MLabs Mahabharat - Split Hook.mp4` (1080x1920, 62 s, -14.1 LUFS, with music; not published). First 4.25 s only: top = Krishna with a turning chakra, the five Pandavs popping in on "paanch Pandav", labelled pillar bases (Sales, Ops, Finance, Marketing, Data) on "paanch pillar"; bottom = the retimed, graded real clip with the person cut out above the divider. Light MLabs colours instead of the reference's black top. Same lesson-2 P8 use (iteration by visual) as the Real Hook version.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-W49-weekly-review|Week 49]]
+<!-- /links.py -->

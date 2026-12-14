@@ -8,13 +8,13 @@ reason: ""
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-14"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-14"
 updated: "2026-12-14"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Listing batch 118-124: price 699, stock 25, website drafts, specs to confirm
 

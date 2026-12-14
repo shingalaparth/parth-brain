@@ -58,7 +58,7 @@ Full guide with file names and the add tool: [[90-System/how-to-add-data|How to 
 | Information about a business I work for (Diorin) | `35-Work-for-Others/<business>/` |
 | Information about a client job | `35-Work-for-Others/clients/<client>/` |
 | A new business idea | `30-Ventures/_ideas/` |
-| A task or a project, for any business | `40-Action` (tag it with `area: <business>`) |
+| A task, project or decision for a business | that business's `tasks/`, `projects/`, `decisions/` (personal ones: `40-Action`) |
 | A method I will use again in many businesses | `50-How-To` |
 | A new AI skill (or one from Mehul) | `.claude/skills/`, then run the skills tool (see [[50-How-To/ai-skills\|AI skills]]) |
 | A lesson, course, book, or mentor talk | `60-Learning` |

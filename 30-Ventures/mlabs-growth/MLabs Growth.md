@@ -13,14 +13,16 @@ next_step: ""
 area: mlabs-growth
 status: active
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-14
 visibility: private
 ---
 Up: [[30-Ventures/Ventures|Ventures]]
 
 # MLabs Growth
 
-**Parth's own business.** Live state: [[30-Ventures/mlabs-growth/MLabs Growth hot|hot]] · Videos made: [[30-Ventures/mlabs-growth/motion-edits|motion edits]] · Sister brand: [[30-Ventures/hivebundles/HiveBundles|HiveBundles]]
+**Parth's own business.** Live state: [[30-Ventures/mlabs-growth/MLabs Growth hot|hot]] · Videos made: [[30-Ventures/mlabs-growth/execution/motion-edits|motion edits]] · Sister brand: [[30-Ventures/hivebundles/HiveBundles|HiveBundles]]
+
+**Everything for MLabs lives in this folder** (Parth 2026-12-14). Sections: [[MLabs Growth strategy|Strategy]] · [[MLabs Growth scripts|Scripts]] · [[MLabs Growth execution|Execution]] · [[MLabs Growth evidence|Evidence]] · [[MLabs Growth tasks|Tasks]] · [[MLabs Growth projects|Projects]] · [[MLabs Growth decisions|Decisions]] · [[MLabs Growth learning used|Learning used]]
 
 ## Founders
 | Person | Works on (reported — Mehul's brain team notes, 2026-10-22) | Basis for founder |
@@ -53,7 +55,7 @@ Mehul's brain (`06-MLabs/`, read 2026-11-03) calls MLabs "Mehul-led", with Mehul
 ```base
 filters:
   and:
-    - file.inFolder("40-Action/tasks")
+    - 'type == "task"'
     - 'area == "mlabs-growth"'
     - 'state != "done"'
     - 'state != "canceled"'
@@ -65,6 +67,23 @@ views:
       - state
       - due
       - summary
+```
+
+## Decisions
+```base
+filters:
+  and:
+    - 'type == "decision"'
+    - 'area == "mlabs-growth"'
+views:
+  - type: table
+    name: MLabs decisions
+    order:
+      - file.name
+      - summary
+    sort:
+      - property: file.name
+        direction: DESC
 ```
 
 ## Not known yet (do not invent)

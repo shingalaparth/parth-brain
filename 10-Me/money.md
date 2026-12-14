@@ -110,3 +110,8 @@ Proposed by the AI on 2026-11-24. A rule here becomes real only when Parth makes
 - **Ashish** appears in the bank as "ASHISH C". Whether this is the MenuMeets Ashish is not confirmed.
 - **Known app mistake:** on 5 Jun 2026 the bank balance (₹10,007.51) was typed as income. The real Diorin credit was ₹12,000.
 - **How the 2026-11-24 check was done** (scripts and run order): `D:\App data\Money\workshop\README.md`.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[profile|Profile — Parth Shingala]]
+<!-- /links.py -->

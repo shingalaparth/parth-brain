@@ -8,13 +8,13 @@ reason: ""
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-13"
-up: "[[Decisions|Decisions]]"
+up: "[[MLabs Growth decisions|MLabs Growth decisions]]"
 status: active
 created: "2026-12-13"
 updated: "2026-12-13"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[MLabs Growth decisions|MLabs Growth decisions]]
 
 # R1 meeting reel full voice cleaning is too much
 
@@ -27,3 +27,8 @@ The percentage is Claude's scale (interpretation): 0% = first v4 sound, 100% = t
 
 ## Check later
 Which percentage Parth keeps.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-13-r1-meeting-reel-voice-is-final-at-60-percent-clear|R1 meeting reel voice is final at 60 percent clear]]
+<!-- /links.py -->

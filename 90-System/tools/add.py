@@ -6,12 +6,17 @@
   python 90-System/tools/add.py new course "The Landmark Forum" --provider landmark --state completed
   python 90-System/tools/add.py new pattern "Irritated when Mom interrupts my call" --as racket
   python 90-System/tools/add.py fill                                   give an id to notes made by hand in Obsidian
+  python 90-System/tools/add.py log "what happened" [--area <b>]       add a line to today's activity log (40-Action/activity/)
 
-Options: --area <business|me|all>  --business <folder>  --section context|evidence|strategy|execution
+Options: --area <business|me|all>  --business <folder>  --section context|evidence|strategy|scripts|execution
          --due YYYY-MM-DD  --summary "one line"  --mentor <folder>  --relationship own|work-for|client  --role "..."
 
+A task, project or decision for a business goes in that business's own folder (Parth 2026-12-14):
+  30-Ventures/<b>/tasks|projects|decisions/  (or 35-Work-for-Others/...). Only area me / all stays in 40-Action.
+
 Examples:
-  add.py new task "Cut V3 alternates" --area mlabs-growth --due 2026-11-10 --summary "MLabs task: ..."
+  add.py new task "Cut V3 alternates" --area mlabs-growth --due 2026-11-10 --summary "MLabs task: ..."   -> 30-Ventures/mlabs-growth/tasks/
+  add.py new note "Hiring trap reel" --business mlabs-growth --section scripts                          -> 30-Ventures/mlabs-growth/scripts/
   add.py new business "Acme Store" --relationship own --role "Co-founder"          -> 30-Ventures/acme-store/
   add.py new business "Acme Corp" --relationship work-for --role "Content head"     -> 35-Work-for-Others/acme-corp/
   add.py new business "Pavan Website" --relationship client --role "Web build"   -> 35-Work-for-Others/clients/pavan-website/
@@ -54,7 +59,11 @@ KINDS = {
     'note':           ('business-note',  '{bizroot}/{business}/{section}', '{dated}{slug}', '{btitle} {section}', False),
     'business':       ('business',       '30-Ventures|35-Work-for-Others[/clients]/{slug}', '{title}', None,  False),
 }
-SECTIONS = {'context': False, 'evidence': True, 'strategy': False, 'execution': True}   # True = file names start with the date
+SECTIONS = {'context': False, 'evidence': True, 'strategy': False, 'scripts': False, 'execution': True}   # True = file names start with the date
+SECTION_TYPE = {'scripts': 'script'}     # note type when it differs from the section name
+# A business's own tasks, projects and decisions live in its folder, not in 40-Action (Parth 2026-12-14).
+BIZ_KIND_DIRS = {'task': 'tasks', 'project': 'projects', 'decision': 'decisions'}
+ACTIVITY = VAULT / '40-Action' / 'activity'
 
 
 def slugify(title):
@@ -168,16 +177,18 @@ def new(kind, title, o):
     if kind == 'business':
         if biz_dir(slug): sys.exit(f'{biz_dir(slug).relative_to(VAULT).as_posix()} already exists')
         return new_business(title, slug, o)
+    biz = biz_dir(o['business']) if kind == 'note' else biz_dir(area) if kind in BIZ_KIND_DIRS and area not in ('me', 'all') else None
     btitle = ''
-    if kind == 'note':
-        bn = folder_note(biz_dir(o['business'])); btitle = field(frontmatter(bn)[1], 'title') if bn else o['business']
+    if biz:
+        bn = folder_note(biz); btitle = field(frontmatter(bn)[1], 'title') if bn else biz.name
     mentor = o.get('mentor', 'mehul')
-    bizroot = biz_dir(o['business']).parent.relative_to(VAULT).as_posix() if kind == 'note' else ''
-    folder = VAULT / folder_pat.format(bizroot=bizroot, business=o.get('business', ''), section=o.get('section', ''), mentor=mentor)
+    if kind == 'note': folder = biz / o['section']
+    elif biz: folder = biz / BIZ_KIND_DIRS[kind]
+    else: folder = VAULT / folder_pat.format(mentor=mentor)
     up = folder_note(folder) if folder.exists() else None
     if up is None:
-        if kind == 'note':
-            up = make_folder_note(folder, f'{btitle} {o["section"]}', folder_note(biz_dir(o['business'])))
+        if biz:
+            up = make_folder_note(folder, f'{btitle} {folder.name}', folder_note(biz))
         elif fn_title:
             up = make_folder_note(folder, fn_title, folder_note(folder.parent))
         else: sys.exit(f'{folder.relative_to(VAULT).as_posix()} has no folder note; create the folder first')
@@ -192,7 +203,7 @@ def new(kind, title, o):
     path = folder / f'{name}.md'
     if path.exists(): sys.exit(f'{path.relative_to(VAULT).as_posix()} already exists: update it instead of making a second one')
     extra = {'summary': q(o['summary']) if o.get('summary') else None, 'area': area, 'due': o.get('due')}
-    if kind == 'note': extra['type'] = o['section']
+    if kind == 'note': extra['type'] = SECTION_TYPE.get(o['section'], o['section'])
     text = render(template, title, extra)
     text = set_up(text, up)
     path.write_text(text, encoding='utf-8')
@@ -351,11 +362,45 @@ def journal_fill():
         if ENTRY_RE.match(p.stem): journal_period(datetime.date.fromisoformat(p.stem), 'month')
 
 
+# ---------- activity log: 40-Action/activity/YYYY-MM-DD.md, one line per thing done in the brain ----------
+def log_activity(text, o):
+    """Add one line to today's activity log: what Parth did in the brain with an AI and where it was saved (Parth 2026-12-14)."""
+    text = ' '.join(text.split())
+    if not text: sys.exit('log needs a line of text')
+    area = o.get('area')
+    if area and area not in areas(): sys.exit(f'--area must be one of {areas()}')
+    ACTIVITY.mkdir(parents=True, exist_ok=True)
+    up = folder_note(ACTIVITY) or make_folder_note(ACTIVITY, 'Activity log', folder_note(ACTIVITY.parent))
+    path = ACTIVITY / f'{DAILY_FMT}.md'
+    if not path.exists():
+        path.write_text(set_up(render('activity', f'Activity {DAILY_FMT}', {
+            'date': DAILY_FMT, 'summary': q(f'What happened in the brain on {DAILY_FMT}: every talk with an AI and where it was saved.'),
+        }), up), encoding='utf-8')
+        print(f'created {path.relative_to(VAULT).as_posix()}')
+    t = path.read_text(encoding='utf-8').rstrip('\n')
+    tag = f'**{area}** · ' if area and area not in ('me', 'all') else ''
+    t = re.sub(r'^updated:.*$', f'updated: "{DAILY_FMT}"', t, count=1, flags=re.M) + f'\n- {datetime.datetime.now():%H:%M} · {tag}{text}\n'
+    path.write_text(t, encoding='utf-8')
+    print(f'logged in {path.relative_to(VAULT).as_posix()}')
+
+
 def kinds():
     print(f'{"kind":15} {"goes to":40} file name')
     for k, (tpl, folder, name, _, needs) in KINDS.items():
+        if k in BIZ_KIND_DIRS: folder = f'<business>/{BIZ_KIND_DIRS[k]} (me, all: {folder})'
         print(f'{k:15} {folder.replace("{bizroot}", "30-Ventures|35-Work-for-Others[/clients]"):40} {name}.md' + ('   (needs --area)' if needs else ''))
-    print(f'\nareas: {", ".join(areas())}\nsections for "note": {", ".join(SECTIONS)}')
+    print(f'\nareas: {", ".join(areas())}\nsections for "note": {", ".join(SECTIONS)}\nlog: add.py log "what happened" -> {ACTIVITY.relative_to(VAULT).as_posix()}/{DAILY_FMT}.md')
+
+
+def options(args):
+    """Split '--key value' options from the plain words (options may come before or after the title)."""
+    opts, rest, i = {}, [], 0
+    while i < len(args):
+        if args[i].startswith('--'):
+            if i + 1 >= len(args): sys.exit(f'option {args[i]} needs a value')
+            opts[args[i][2:]] = args[i + 1]; i += 2
+        else: rest.append(args[i]); i += 1
+    return opts, rest
 
 
 if __name__ == '__main__':
@@ -366,13 +411,10 @@ if __name__ == '__main__':
     elif a[0] == 'new' and len(a) == 2 and a[1] == 'journal': new_journal('today', {})
     elif a[0] == 'new' and len(a) >= 3:
         # Options may come before or after the title (the guide writes `note --business <b> --section ...`).
-        opts, rest = {}, []
-        i = 2
-        while i < len(a):
-            if a[i].startswith('--'):
-                if i + 1 >= len(a): sys.exit(f'option {a[i]} needs a value')
-                opts[a[i][2:]] = a[i + 1]; i += 2
-            else: rest.append(a[i]); i += 1
+        opts, rest = options(a[2:])
         if len(rest) != 1: sys.exit(f'give exactly one title in quotes (got {len(rest)}: {rest})')
         new(a[1], rest[0], opts)
+    elif a[0] == 'log' and len(a) >= 2:
+        opts, rest = options(a[1:])
+        log_activity(' '.join(rest), opts)
     else: print(__doc__); sys.exit(2)

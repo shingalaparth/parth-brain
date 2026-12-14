@@ -27,7 +27,7 @@ Businesses that belong to someone else (where I work, or a paid job for a client
 | `strategy/` | Plans, backlogs, business reviews |
 | `execution/` | What was made or done |
 
-Sub-folders appear on first use. Tasks, projects and decisions live in `40-Action`, tagged `area: <folder name>`. Folders in `35-Work-for-Others` use the same layout.
+Sub-folders appear on first use and are only these: `context/ strategy/ scripts/ execution/ evidence/ tasks/ projects/ decisions/` (Parth 2026-12-14). **All of a venture's work lives in its folder**, its tasks, projects and decisions too. Folders in `35-Work-for-Others` use the same layout.
 
 ## Values
 - **`relationship`:** always `own` here (founder / co-founder / co-creator). `work-for` and `client` belong in [[35-Work-for-Others/Work for Others|Work for Others]]; the checker enforces this.

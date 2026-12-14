@@ -106,3 +106,8 @@ All eight end on the "Any 2 @ ₹699" offer. The Married scripts say "18K gold p
 ## Learning used
 - 2026-12-09: [[lesson-1-avatars-angles-offers|Lesson 1 - Avatars, angles, concepts and offers]], parts P2 (Write several angles for that one avatar). Named each launched avatar ad's script type (angle) per avatar and compared which angles got volume Log: [[Diorin learning used|Diorin learning used]]
 - 2026-12-09: [[2026-12-02-meta-ads-creative-strategy-2026-blue-sense-digital|Meta ads creative strategy 2026 - Blue Sense Digital]], parts P3 (Judge ads at the right level: don't switch off ads on ad-level last-click ROAS alone; read the sequence and the campaign). Read the avatar ads at ad set and campaign level; flagged that the budget split starved six of eight ads and that 3 purchases are not a verdict (measured Meta data) Log: [[Diorin learning used|Diorin learning used]]
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-09-married-1-iteration-scripts|Married 1 iteration scripts]]
+<!-- /links.py -->

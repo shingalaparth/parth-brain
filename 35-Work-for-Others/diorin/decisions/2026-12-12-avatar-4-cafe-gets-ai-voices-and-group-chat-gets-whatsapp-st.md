@@ -8,13 +8,13 @@ reason: "Real cafe audio is noisy and unclear; the reference popup looks more en
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-12"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-12"
 updated: "2026-12-12"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Avatar 4 cafe gets AI voices and group chat gets WhatsApp style popups
 
@@ -29,3 +29,8 @@ Parth: too much background noise and the voices are not clear. He calls the MLab
 
 ## Check later
 When the voice test clip is ready: Parth's ear and eye on the lip match. Open: which two voices; the friend's two lines that could not be read; Meta may reject paid ads with popups that look like real notifications.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-12-avatar-4-lip-sync-approved-voices-sound-ai-captions-go-on-to|Avatar 4 lip sync approved, voices sound AI, captions go on top word by word]]
+<!-- /links.py -->

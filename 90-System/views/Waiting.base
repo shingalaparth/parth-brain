@@ -1,6 +1,8 @@
 filters:
   and:
-    - file.inFolder("40-Action/tasks")
+    - not:
+        - file.inFolder("90-System/templates")
+        - file.inFolder("99-Archive")
     - 'type == "task"'
     - 'state == "blocked"'
 views:

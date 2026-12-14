@@ -475,3 +475,9 @@ Chosen for: a clear problem · easy to shoot with one or two people · no banned
 ## Learning used
 - 2026-11-27: [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-2-concepts-iterations|Lesson 2 - Concepts and iterations]], parts P1, P5, P9 (Concept test: variables can be swapped and you can write an SOP for it; Iteration by avatar (another user identity or awareness stage); Ad board: group all ads by concept to find pillars or random ads). Avatar map: swap test for concepts, avatar-layer versions, ad board of 52 scripts by format (planning only) Log: [[35-Work-for-Others/diorin/Diorin learning used|Diorin learning used]]
 - 2026-11-27: [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-1-avatars-angles-offers|Lesson 1 - Avatars, angles, concepts and offers]], parts P1, P2, P3, P4 (Pick one avatar: one type of customer, described by their problem or wish; Write several angles for that one avatar; Turn a working avatar + angle into a repeatable concept and make many versions; Join a concept with an offer). Avatar map: one problem-based avatar per script; angles and a concept for 8 new avatars, paired with the any-2 offer (planning only, no ads yet) Log: [[35-Work-for-Others/diorin/Diorin learning used|Diorin learning used]]
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-09-avatar-ads-meta-results|Avatar ads Meta results]]
+- [[status-girl-and-outfit-change-creative-plan|Status girl and outfit change creative plan]]
+<!-- /links.py -->

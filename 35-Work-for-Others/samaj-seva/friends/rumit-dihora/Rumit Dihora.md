@@ -17,7 +17,7 @@ Friend (owner-confirmed 2026-11-30). Video editor in Surat. Who he is, contact a
 ## Free work I did for him
 | When | Work | Status | Full details |
 |---|---|---|---|
-| 2026-11-30 | [[35-Work-for-Others/samaj-seva/friends/rumit-dihora/portfolio-website\|Portfolio website]] | Live on Vercel with Rumit's review changes (2026-12-13) | [[40-Action/projects/rumit-dihora-portfolio-website\|project note]] |
+| 2026-11-30 | [[35-Work-for-Others/samaj-seva/friends/rumit-dihora/portfolio-website\|Portfolio website]] | Live on Vercel with Rumit's review changes (2026-12-13) | [[35-Work-for-Others/samaj-seva/projects/rumit-dihora-portfolio-website\|project note]] |
 
 ## Everything in this folder (automatic)
 ```base

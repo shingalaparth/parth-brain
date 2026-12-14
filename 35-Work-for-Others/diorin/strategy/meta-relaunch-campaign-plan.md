@@ -38,3 +38,8 @@ SKU names for 4 cold clips + heart necklace · Pineapple Spark restock/swap · P
 | HOOK-01 vox pop | 6e Cold · Price reaction |
 | HOOK-05/06 creator voice, HOOK-03/09/12/14 | 6a Daily wear / 6c Outfit |
 | MOTION-01 | C1 Collections or C3 Warm |
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[diorin-business-context|Diorin business context (from Mehul, for creative work)]]
+<!-- /links.py -->

@@ -47,7 +47,7 @@ Live state: [[30-Ventures/techyy-trio/Techyy Trio hot|Techyy Trio hot]] · Plans
 ```base
 filters:
   and:
-    - file.inFolder("40-Action/tasks")
+    - 'type == "task"'
     - 'area == "techyy-trio"'
     - 'state != "done"'
     - 'state != "canceled"'

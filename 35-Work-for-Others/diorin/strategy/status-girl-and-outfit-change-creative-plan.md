@@ -107,3 +107,8 @@ B-roll once for both: macro on neck and ear, flash on and off, pinch zoom screen
 - 2026-12-07: [[2026-12-02-meta-ads-creative-strategy-2026-blue-sense-digital|Meta ads creative strategy 2026 - Blue Sense Digital]], parts P4, P8 (Concept = persona × angle × offer (× format); test in the order angles, offers, persona, format; Testing cycle: hypothesis, build, launch, analyse, scale, iterate; one variable at a time). Concept as persona x angle x format; one change at a time, 2 hooks per concept (planning only) Log: [[Diorin learning used|Diorin learning used]]
 - 2026-12-07: [[lesson-2-concepts-iterations|Lesson 2 - Concepts and iterations]], parts P1 (Concept test: variables can be swapped and you can write an SOP for it). Separated formats from concepts and wrote each concept as repeatable steps (planning only) Log: [[Diorin learning used|Diorin learning used]]
 - 2026-12-07: [[lesson-1-avatars-angles-offers|Lesson 1 - Avatars, angles, concepts and offers]], parts P1, P2 (Pick one avatar: one type of customer, described by their problem or wish; Write several angles for that one avatar). Split each of the two avatars into several angles, one per concept (planning only) Log: [[Diorin learning used|Diorin learning used]]
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-11-avatar-4-status-girl-three-videos-plan|Avatar 4 status girl - three videos plan]]
+<!-- /links.py -->

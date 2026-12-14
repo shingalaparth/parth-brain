@@ -74,3 +74,10 @@ The checklist is saved for every AI in memory and in the kit README.
 - Parth checked the brand/number parts by ear; the full voices were not listened to end to end by the assistant (it cannot hear audio).
 - One clip overlap left on purpose (3255 in Burned 1 and 2): no other clean worried shot of avatar B exists.
 - No part of `60-Learning` recorded as used for this work.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-10-avatar-3-mansi-six-videos|Avatar 3 Mansi six videos]]
+- [[2026-12-09-avatar-ads-meta-results|Avatar ads Meta results]]
+- [[2026-12-09-avatar-married-5-and-6-videos|Avatar Married 5 and 6 videos]]
+<!-- /links.py -->

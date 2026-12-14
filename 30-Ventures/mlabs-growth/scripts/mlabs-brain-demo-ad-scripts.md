@@ -1,15 +1,16 @@
 ---
 id: f3ee2b08-aaf8-4511-97e9-86737da3c4f0
 title: "MLabs brain demo ad scripts"
-type: strategy
+type: script
 summary: "Parth's two digital-brain demo ad scripts, the rating, three table drafts and 25 plain-text drafts, five for each of the five Business Brain avatars (not recorded yet)."
 area: mlabs-growth
+up: "[[MLabs Growth scripts|MLabs Growth scripts]]"
 status: active
 created: "2026-11-30"
 updated: 2026-12-01
 visibility: private
 ---
-Up: [[30-Ventures/mlabs-growth/strategy/MLabs Growth strategy|MLabs Growth strategy]]
+Up: [[MLabs Growth scripts|MLabs Growth scripts]]
 
 # MLabs brain demo ad scripts
 
@@ -410,3 +411,8 @@ Parth first asked for one script per avatar, written like script 2 (spoken Hingl
 - 2026-12-01: [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-2-concepts-iterations|Lesson 2 - Concepts and iterations]], parts P5 (Iteration by avatar (another user identity or awareness stage)). Kept one split-screen brain-demo concept and changed it by avatar for five drafts; the concept is not proven yet (drafts, not recorded) Log: [[30-Ventures/mlabs-growth/MLabs Growth learning used|MLabs Growth learning used]]
 - 2026-11-30: [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-2-concepts-iterations|Lesson 2 - Concepts and iterations]], parts P1 (Concept test: variables can be swapped and you can write an SOP for it). Wrote each script concept as repeatable steps with what can be swapped (drafts, not recorded) Log: [[30-Ventures/mlabs-growth/MLabs Growth learning used|MLabs Growth learning used]]
 - 2026-11-30: [[60-Learning/courses/sam-piliero/creative-overhaul/lesson-1-avatars-angles-offers|Lesson 1 - Avatars, angles, concepts and offers]], parts P1, P4 (Pick one avatar: one type of customer, described by their problem or wish; Join a concept with an offer). Gave each of three brain-demo script drafts one avatar and joined each to the free audit call (drafts, not recorded) Log: [[30-Ventures/mlabs-growth/MLabs Growth learning used|MLabs Growth learning used]]
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[krishna-business-brain-content|Krishna business brain content]]
+<!-- /links.py -->

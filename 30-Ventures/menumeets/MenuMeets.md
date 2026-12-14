@@ -63,7 +63,7 @@ The equity split is **unknown**.
 ```base
 filters:
   and:
-    - file.inFolder("40-Action/tasks")
+    - 'type == "task"'
     - 'area == "menumeets"'
     - 'state != "done"'
     - 'state != "canceled"'

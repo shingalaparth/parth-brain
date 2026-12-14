@@ -47,7 +47,7 @@ Mehul's records (read-only): `E:\Business\Brains\mehul_brain\06-MLabs\products\`
 ```base
 filters:
   and:
-    - file.inFolder("40-Action/tasks")
+    - 'type == "task"'
     - 'area == "hivebundles"'
     - 'state != "done"'
     - 'state != "canceled"'

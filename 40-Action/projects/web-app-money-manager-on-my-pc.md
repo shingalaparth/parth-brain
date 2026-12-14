@@ -58,3 +58,8 @@ After the final move (2026-11-30): the app started, the home page and its styles
 
 ## Tasks
 Tasks with `project` = this note show on the business page and in the Tasks table.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[money-manager-sync-stuck-as-offline-fix|Money Manager: sync stuck as offline fix]]
+<!-- /links.py -->

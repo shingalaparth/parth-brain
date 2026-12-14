@@ -13,7 +13,7 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 # MLabs Growth — hot
 
 ## My videos (artifact-verified 2026-11-03)
-**25 finished videos** are in `FINAL - MLabs Videos\` → [[30-Ventures/mlabs-growth/motion-edits|list]]:
+**25 finished videos** are in `FINAL - MLabs Videos\` → [[30-Ventures/mlabs-growth/execution/motion-edits|list]]:
 - 7 Hindi Meta ads (V09–V15)
 - 7 English versions of the same ads, dated 2026-10-26
 - 11 older motion edits (1–11)
@@ -23,7 +23,7 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 ## Meta ads (reported — Mehul's daily checks, last 2026-10-23)
 - **Account:** `4439803522998384` (Mlabs Growth Ads) is active and has a payment method. Leads are WhatsApp chats, judged on cost per chat.
 - **National campaign:** lifetime **₹2,766.99 for 25 chats, ₹110.68 per chat**. It was **paused on 22 Oct at 15:56 IST** from the Ads Manager Android app, and the reason was not recorded. Surat has been paused since 21 Oct. So as of Oct 23, nothing was delivering.
-- **One-ad risk:** V3-A1 carried 86% of spend. Alternates are needed → [[40-Action/tasks/2026-10-22-mlabs-v3-alternate-videos|task]].
+- **One-ad risk:** V3-A1 carried 86% of spend. Alternates are needed → [[30-Ventures/mlabs-growth/tasks/2026-10-22-mlabs-v3-alternate-videos|task]].
 - **Status after Oct 23 is unknown.**
 
 ## Website and leads (reported, Mehul's brain to 2026-10-23)
@@ -43,9 +43,9 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 - [[mlabs-r1-ai-agents-meeting-reel|R1 AI agents meeting reel]] (2026-12-09): Parth's meeting with 4 AI agents, agent answers in ElevenLabs voices with room sound. Demo figures, not real results. 2026-12-13: continues from the simple captions version; adding a Business Brain + book-a-call ending and making it smaller ([[2026-12-13-r1-meeting-reel-continues-with-the-simple-captions-version|decision]]); v4 built (58.6 s, Business Brain + book-a-call ending), awaiting Parth's review. Full voice cleaning was too much; 60% clear is final; version 5 adds bees to the ending and fixes the first line; a trial version 6 with only a POV line 'Meeting in 2027' is built ([[2026-12-13-r1-meeting-reel-trial-version-uses-only-a-pov-line|decision]]); trial hook is now Parth's own '2027 meetings / 4 departments' line ([[2026-12-13-r1-trial-reel-pov-hook-is-meetings-in-2027-and-4-departments|decision]]); version 7 uses the real recorded voice with no pings ([[2026-12-13-r1-reel-uses-the-real-recorded-voice-and-no-ping-sounds|decision]]); only version 5 was kept at cleanup ([[2026-12-13-r1-meeting-reel-keeps-only-version-5|cleanup decision]]) ([[2026-12-13-r1-meeting-reel-voice-is-final-at-60-percent-clear|decision]]).
 
 ## My open work
-- [[40-Action/tasks/2026-10-22-mlabs-v3-alternate-videos|V3 alternate videos]]: check whether V09–V15 already cover it.
-- [[40-Action/tasks/2026-10-12-mlabs-content-demand-map|Content demand map]] (ML-10, due Oct 12).
-- **Standing:** 2 videos a week (ML-02) → [[40-Action/projects/mlabs-meta-ads-creative|project]].
+- [[30-Ventures/mlabs-growth/tasks/2026-10-22-mlabs-v3-alternate-videos|V3 alternate videos]]: check whether V09–V15 already cover it.
+- [[30-Ventures/mlabs-growth/tasks/2026-10-12-mlabs-content-demand-map|Content demand map]] (ML-10, due Oct 12).
+- **Standing:** 2 videos a week (ML-02) → [[30-Ventures/mlabs-growth/projects/mlabs-meta-ads-creative|project]].
 - **Also on Mehul's board:** visual upgrade of mlabsgrowth.com, a home studio setup plan.
 
 ## Unknown — ask Parth or Mehul

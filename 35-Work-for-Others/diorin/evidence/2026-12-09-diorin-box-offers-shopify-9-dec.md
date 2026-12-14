@@ -46,3 +46,9 @@ Files: `01-Diorin/Diorin/Creative/2026-12-09-week2-creative-brief.md` (the "jewe
 - Stock: both show inventory 0 but are available for sale (selling without stock tracking, or tracking off).
 - Whether any ad is live with these box offers: Mehul's brief plans Packs 05 and 06 this week; nothing shows they are launched.
 - Skin and plating claims are not part of these pages; the claim rules in [[offer-and-claims-rules]] still apply to any ad about them.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-10-avatar-3-mansi-six-videos|Avatar 3 Mansi six videos]]
+- [[2026-12-11-avatar-4-status-girl-three-videos-plan|Avatar 4 status girl - three videos plan]]
+<!-- /links.py -->

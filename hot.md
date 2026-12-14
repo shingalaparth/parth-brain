@@ -12,6 +12,8 @@ visibility: private
 
 **Owner:** Parth Shingala · **Partners:** Mehul Kalathiya, Parth Bhanderi · **Mentor:** [[60-Learning/mentors/mehul/Mentor Mehul|Mehul]] · Dashboard: [[HOME|Home]]
 
+**How the brain works from 2026-12-14 (owner-confirmed):** all of a business's work lives in its own folder (tasks, scripts and decisions too), links go both ways, every talk with an AI is saved and logged in the [[Activity log]], old versions go to `99-Archive`. Why and what moved: [[2026-12-14-business-work-lives-in-its-folder-every-activity-is-logged-o|decision]].
+
 **My job now (owner-confirmed 2026-11-27):** creatives in all three live businesses: Diorin, MLabs Growth and HiveBundles. That means ad videos, static creatives, scripts, reels, and social pages (Instagram, Facebook, YouTube).
 
 ## My ventures
@@ -23,12 +25,12 @@ visibility: private
 - **Not mine now (owner-confirmed 2026-11-27):** [[30-Ventures/techyy-trio/Techyy Trio|Techyy Trio]] is closed for me (I don't work on it). [[30-Ventures/menumeets/MenuMeets|MenuMeets]] has been on hold for a long time.
 
 ## Work for others
-- **[[35-Work-for-Others/diorin/Diorin|Diorin]]** (part-time): Meta-ads creative production. 54 ad videos plus 45 premium remakes, last recorded 2026-10-14 ([[40-Action/projects/diorin-meta-ads-creative|project]]). Live: [[35-Work-for-Others/diorin/Diorin hot|Diorin hot]]. 2026-12-14: 7 new mangalsutras (118-124) are Shopify drafts with a CSV for other platforms, not live yet ([[2026-12-14-mangalsutra-listing-batch-118-124-7-drafts-csv-image-to-sku|record]]).
+- **[[35-Work-for-Others/diorin/Diorin|Diorin]]** (part-time): Meta-ads creative production. 54 ad videos plus 45 premium remakes, last recorded 2026-10-14 ([[35-Work-for-Others/diorin/projects/diorin-meta-ads-creative|project]]). Live: [[35-Work-for-Others/diorin/Diorin hot|Diorin hot]]. 2026-12-14: 7 new mangalsutras (118-124) are Shopify drafts with a CSV for other platforms, not live yet ([[2026-12-14-mangalsutra-listing-batch-118-124-7-drafts-csv-image-to-sku|record]]).
 - **[[35-Work-for-Others/clients/trivara/Trivara|Trivara]]** (client, backend web dev): **closed, delivered** (owner-confirmed 2026-11-27). Live: https://www.trivaralogistics.com/.
 
 ## Samaj Seva (free work for friends and family)
 - [[35-Work-for-Others/samaj-seva/Samaj Seva|Samaj Seva]]: free work for friends, their families and others.
-- **[[40-Action/projects/rumit-dihora-portfolio-website|Rumit Dihora portfolio website]]** ([[15-People/rumit-dihora|Rumit]], friend): live at https://rumit-portfolio.vercel.app (2026-12-13). Rumit's review changes published (`d4873be`); a 2-second name opening screen and a compact dark About panel published (`e888aea`). Waiting on their OK and their videos. Code: `E:\It-Project\rumit-portfolio`, private repo `shingalaparth/rumit-portfolio`.
+- **[[35-Work-for-Others/samaj-seva/projects/rumit-dihora-portfolio-website|Rumit Dihora portfolio website]]** ([[15-People/rumit-dihora|Rumit]], friend): live at https://rumit-portfolio.vercel.app (2026-12-13). Rumit's review changes published (`d4873be`); a 2-second name opening screen and a compact dark About panel published (`e888aea`). Waiting on their OK and their videos. Code: `E:\It-Project\rumit-portfolio`, private repo `shingalaparth/rumit-portfolio`.
 
 ## Personal videos
 - **[[many-hands-cinematic-reel|Many hands cinematic reel]]** (2026-12-11): version 2 delivered, a 5 s hand part in my real room like the reference (the 19 s cinematic version was not what I wanted). Waiting for my feedback.
@@ -46,8 +48,8 @@ visibility: private
 - Income about ₹25,733 a month since June 2026. Details: [[10-Me/money|Money]] · [[20-Goals/money-scoreboard|scoreboard]].
 
 ## Overdue / due soon (as of 2026-11-03)
-- [[40-Action/tasks/2026-10-25-karwa-chauth-copy-stop|Pause Karwa Chauth ads]]: was due **Oct 25**, still `todo`.
-- [[40-Action/tasks/2026-11-05-bhai-dooj-copy-stop|Pause Bhai Dooj ads]]: due **Nov 5**.
+- [[35-Work-for-Others/diorin/tasks/2026-10-25-karwa-chauth-copy-stop|Pause Karwa Chauth ads]]: was due **Oct 25**, still `todo`.
+- [[35-Work-for-Others/diorin/tasks/2026-11-05-bhai-dooj-copy-stop|Pause Bhai Dooj ads]]: due **Nov 5**.
 - Diorin owner decisions are waiting: see the Waiting view in [[HOME|Home]].
 
 ## Unknown (not supplied yet; do not invent)

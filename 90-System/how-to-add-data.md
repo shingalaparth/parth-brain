@@ -5,7 +5,7 @@ type: guide
 summary: The one guide for adding anything to the brain — where it goes, which template, how to name it, which values are allowed. Humans and AIs follow this.
 status: active
 created: 2026-11-03
-updated: 2026-12-04
+updated: 2026-12-14
 visibility: private
 ---
 Up: [[90-System/System|System]]
@@ -27,7 +27,8 @@ Up: [[90-System/System|System]]
 4. **Keep the live notes true, then check:**
    - If what is live changed, update `HOT.md` and the business's `<Business> hot.md`.
    - Update the business's `stage` and `next_step` too.
-   - Run `python 90-System/tools/brain.py check`. It must say **0 errors**.
+   - Run `python 90-System/tools/links.py fix` (every link goes both ways), then `python 90-System/tools/brain.py check`. It must say **0 errors**.
+   - Log it: `python 90-System/tools/add.py log "what happened → [[note]]"` (every activity, Parth 2026-12-14).
 
 ## Where everything goes
 | I have… | Kind (`add.py new …`) | Goes to | File name |
@@ -44,13 +45,15 @@ Up: [[90-System/System|System]]
 | **Free** work for a friend, their family or the community (a website, tech help) | `project --area samaj-seva` (small job: `note --business samaj-seva --section execution`) | `40-Action/projects/` → shows on [[35-Work-for-Others/samaj-seva/Samaj Seva\|Samaj Seva]]; **also** a new note in `35-Work-for-Others/samaj-seva/friends/<full-name>/` (or `family/`, `community/`) linking to it — never move the original | `short-title.md` |
 | Facts about a business (brand, offer, customers, team) | `note --business <b> --section context` | `<b's folder>/context/` | `short-title.md` |
 | Numbers, reports, checks, research about a business | `note --business <b> --section evidence` | `<b's folder>/evidence/` | `2026-11-03-short-title.md` |
-| A plan, backlog or strategy for a business | `note --business <b> --section strategy` | `<b's folder>/strategy/` | `short-title.md` |
-| What was made or done (a video batch, a launch) | `note --business <b> --section execution` | `<b's folder>/execution/` | `2026-11-03-short-title.md` |
+| A plan, backlog, avatar map or content idea for a business | `note --business <b> --section strategy` | `<b's folder>/strategy/` | `short-title.md` |
+| An ad, reel or video **script** (one note per script; the project folder's `SCRIPT.md` on D: is only a build copy) | `note --business <b> --section scripts` | `<b's folder>/scripts/` | `short-title.md` |
+| What was made or done (a video batch, creatives, a launch, an edit record) | `note --business <b> --section execution` | `<b's folder>/execution/` | `2026-11-03-short-title.md` |
 | What is live right now in a business | — edit it | `<b's folder>/<Name> hot.md` | — |
 | A new business idea | `idea` | `30-Ventures/_ideas/` | `short-title.md` |
-| A bigger outcome made of many tasks | `project --area <b>` | `40-Action/projects/` | `short-title.md` |
-| One thing to do | `task --area <b> [--due YYYY-MM-DD]` | `40-Action/tasks/` | `2026-11-03-short-title.md` |
-| A decision I made (and why); **also every pick, keep or drop of a version, voice, cut or offer** - save it the moment he says it, not when he says "save brain" (2026-12-11); the business's folder note must show it (a Decisions table for `area == <b>`; Diorin has one) | `decision --area <b>` | `40-Action/decisions/` | `2026-11-03-short-title.md` |
+| A bigger outcome made of many tasks | `project --area <b>` | `<b's folder>/projects/` (`me`/`all`: `40-Action/projects/`) | `short-title.md` |
+| One thing to do | `task --area <b> [--due YYYY-MM-DD]` | `<b's folder>/tasks/` (`me`/`all`: `40-Action/tasks/`) | `2026-11-03-short-title.md` |
+| A decision I made (and why); **also every pick, keep or drop of a version, voice, cut or offer** - save it the moment he says it, not when he says "save brain" (2026-12-11); the business's folder note shows it (a Decisions table for `area == <b>`) | `decision --area <b>` | `<b's folder>/decisions/` (`me`/`all`: `40-Action/decisions/`) | `2026-11-03-short-title.md` |
+| **Anything done or talked about in the brain** (every turn with an AI, even a question): one line with a link to where it was saved (Parth 2026-12-14) | — `add.py log "… → [[note]]" [--area <b>]` | `40-Action/activity/` | `2026-12-14.md` (one per day) |
 | My weekly / monthly review | `weekly-review` / `monthly-review` | `40-Action/reviews/` | `2026-W45-weekly-review.md` / `2026-11-monthly-review.md` |
 | How my day went (journal, written at night) | `journal today` (or Obsidian **Daily notes** button) | `10-Me/journal/YYYY/YYYY-MM/` (month and year notes made for you) | `2026-11-03.md` |
 | A course or program I take (Landmark Forum, Advanced Course, …) | `course --provider <p> --state planned/enrolled/attending/completed` | `60-Learning/courses/<provider>/<course>/` (provider folder made on first use) | `<Course Title>.md` |
@@ -65,13 +68,16 @@ Up: [[90-System/System|System]]
 | A method I will reuse in many businesses | `method` | `50-How-To/` | `short-title.md` |
 | A new AI skill | see [[50-How-To/ai-skills\|AI skills]] | `.claude/skills/<business>-<name>/` | — |
 | Big files (videos, images, PSDs) | — never inside the brain | outside (D:, E:); the note holds the path | — |
-| Something finished or replaced | — move it, keep its `id` | `99-Archive/` | same name |
+| Something finished or dropped | — move it whole, keep its `id` | `99-Archive/` + the same path | same name |
+| An old version of something Parth changed (script, plan, fact, offer, decision) - before changing it (Parth 2026-12-14) | — copy it, then add `Older version: [[99-Archive/…\|date]]` to the live note | `99-Archive/` + the same path | `<name>-2026-12-14.md` |
 
 **Once a year (January):** move `done` and `canceled` tasks older than a year to `99-Archive/tasks-<year>/`, keeping their ids, so the task list stays fast to read.
 
 **Folders are created on first use.** For example, the first decision creates `40-Action/decisions/` with its folder note. Every folder note lists its notes automatically, so you never have to maintain a list by hand.
 
 `<b's folder>` means `30-Ventures/<b>` for my own ventures, `35-Work-for-Others/<b>` for businesses I work for, and `35-Work-for-Others/clients/<b>` for clients. The add tool finds it from the name.
+
+**A business's work stays in its folder (Parth 2026-12-14).** Its only sections are `context/ strategy/ scripts/ execution/ evidence/ tasks/ projects/ decisions/`, plus `<Name>.md`, `<Name> hot.md` and `<Name> learning used.md`. Connected notes link to each other both ways (a script ↔ the video ↔ the decision ↔ the learning part). Not sure where something goes: ask Parth. `brain.py check` fails a task, project or decision that sits outside its business folder.
 
 ## Data from Mehul's brain (after each GitHub pull)
 | What | How |

@@ -8,13 +8,13 @@ reason: "Friend voice did not match her lips; thought voice irritating"
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-12"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-12"
 updated: "2026-12-12"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Avatar 4 cafe friend lips must match, thoughts in a normal voice, say paanch jewellery
 
@@ -26,3 +26,8 @@ His review of the render with the poster title. Earlier: [[2026-12-12-avatar-4-t
 
 ## Check later
 His review of the next render.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-12-avatar-4-no-whispery-voice-only-normal-clear-voices|Avatar 4 no whispery voice, only normal clear voices]]
+<!-- /links.py -->

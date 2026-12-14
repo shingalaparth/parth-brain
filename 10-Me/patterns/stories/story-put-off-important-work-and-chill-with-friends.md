@@ -59,3 +59,8 @@ views:
       - property: file.name
         direction: DESC
 ```
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[story-forget-everything-i-just-want-to-scroll|Forget everything, I just want to scroll]]
+<!-- /links.py -->

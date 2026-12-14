@@ -52,3 +52,8 @@ Owner brief (2026-10-13): "we are making task too complicated — just use the s
 | 23 | Fairytale charm, everyday wear. | Fairytale Mouse Charm Bracelet (Gold) | ₹769 (was ₹2,999, 74% OFF) | 11.07 s |
 | 24 | The nail cuff, in silver. | Nail Design Crystal Cuff (Silver) | ₹1,539 (was ₹3,599, 57% OFF) | 11.07 s |
 | 25 | Yes, it's a nail. | Nail Design Crystal Cuff (Gold) | ₹1,539 (was ₹3,599, 57% OFF) | 12.33 s |
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[35-Work-for-Others/diorin/tasks/2026-10-13-ready-25-premium|Rebuild READY-25 as premium (Mehul skill look)]]
+<!-- /links.py -->

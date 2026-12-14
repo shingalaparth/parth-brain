@@ -44,3 +44,8 @@ Raw clip `D:\Editing Project\Diorin\Shoots\Mansi shoot outfits avatar\2026-12-09
 - A 4K version is needed only if a shot crops in tight; the tool would then run on the full 4K frame.
 - Clip index made 2026-12-10: `_Project Analysis\footage\avatar-3-mansi-shoot\INDEX.md`.
 - Related: [[2026-11-27-mangalsutra-video-ads-which-work]].
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-11-avatar-3-outfit-girl-mansi-voice-and-final-videos|Avatar 3 outfit girl Mansi voice and final videos]]
+<!-- /links.py -->

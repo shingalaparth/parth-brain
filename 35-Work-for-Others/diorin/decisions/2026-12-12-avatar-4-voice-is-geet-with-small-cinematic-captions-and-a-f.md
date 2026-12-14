@@ -8,13 +8,13 @@ reason: "Geet sounds best to Parth; he wants an aesthetic, cinematic look"
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-12"
-up: "[[Decisions|Decisions]]"
+up: "[[Diorin decisions|Diorin decisions]]"
 status: active
 created: "2026-12-12"
 updated: "2026-12-12"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Diorin decisions|Diorin decisions]]
 
 # Avatar 4 voice is Geet with small cinematic captions and a film title, in two colour versions
 
@@ -31,3 +31,8 @@ His pick from the four voice options. Follows [[2026-12-12-avatar-4-lip-sync-app
 
 ## Check later
 Parth's review of the two cafe videos. Open: the friend's voice (still Reyanshi), whether the other two Avatar 4 videos get the same captions.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-12-avatar-4-title-is-that-one-show-off-girl-as-a-film-poster-an|Avatar 4 title is That one show-off girl as a film poster and the friend gets a new voice]]
+<!-- /links.py -->

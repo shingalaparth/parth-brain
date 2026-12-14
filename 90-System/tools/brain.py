@@ -4,7 +4,8 @@
 
 Checks: YAML frontmatter parses (safe_load) · required properties per type · unique UUID ids · valid status/state/visibility/stage/relationship · summary present (warn) ·
 done tasks have evidence + verification · every wikilink / markdown link resolves (vault-path, spaces, Unicode, Windows separators,
-ambiguous bare names) · orphans (notes nobody links to) · AI skills + people status (skills.py / people.py status) · no writes outside the vault (this tool never writes).
+ambiguous bare names) · orphans (notes nobody links to) · every link goes both ways (links.py) · business tasks/projects/decisions in their
+business folder · AI skills + people status (skills.py / people.py status) · no writes outside the vault (this tool never writes).
 Requires: Python 3.12, PyYAML 6.x.
 """
 import os, re, sys, uuid
@@ -23,19 +24,25 @@ BY_TYPE = {'task': ['state', 'owner', 'project', 'completion', 'verification'], 
            'goal': ['outcome', 'measure'], 'decision': ['reason', 'approved_by', 'effective'], 'learning': ['source', 'interpretation'],
            'source': ['origin', 'captured', 'classification'], 'business': ['relationship', 'business_owner', 'my_role', 'stage', 'area'],
            'idea': ['stage'], 'journal': ['date'], 'journal-period': ['period', 'unit'],
-           'course': ['provider', 'course_state'], 'pattern': ['kind', 'pattern_state', 'first_seen']}
+           'course': ['provider', 'course_state'], 'pattern': ['kind', 'pattern_state', 'first_seen'], 'activity': ['date']}
 STATUS = {'active', 'stale', 'archived'}; VIS = {'private', 'shareable'}
 STATES = {'todo', 'doing', 'blocked', 'verify', 'done', 'canceled'}; VERIF = {'reported', 'verified', 'none'}
 STAGES = {'', 'idea', 'testing', 'building', 'scaling', 'paused', 'closed'}; RELS = {'own', 'work-for', 'client'}
 TYPES = {'index', 'hot', 'dashboard', 'business', 'idea', 'person', 'goal', 'scoreboard', 'task', 'project', 'decision', 'review',
          'daily', 'learning', 'mentor', 'mentor-session', 'method', 'note', 'context', 'evidence', 'strategy', 'execution', 'source',
-         'profile', 'history', 'registry', 'rules', 'schema', 'guide', 'journal', 'journal-period', 'course', 'pattern'}   # add a new type here AND in 90-System/schema.md
+         'profile', 'history', 'registry', 'rules', 'schema', 'guide', 'journal', 'journal-period', 'course', 'pattern',
+         'script', 'activity'}   # add a new type here AND in 90-System/schema.md
 BIZ_ROOTS = {'30-Ventures': 'own', '35-Work-for-Others': 'work-for', '35-Work-for-Others/clients': 'client'}   # folder -> its relationship
 def biz_root(r):   # '35-Work-for-Others/clients/trivara/Trivara.md' -> '35-Work-for-Others/clients'
     return next((k for k in sorted(BIZ_ROOTS, key=len, reverse=True) if r.startswith(k + '/') and r.count('/') == k.count('/') + 2), None)
 def area_values():   # venture, work-for and client folder names + me + all
     return {p.name for r in BIZ_ROOTS if (VAULT / r).exists() for p in (VAULT / r).iterdir()
             if p.is_dir() and not p.name.startswith('_') and p.name != 'clients'} | {'me', 'all'}
+KIND_DIRS = {'task': 'tasks', 'project': 'projects', 'decision': 'decisions'}
+def home_dir(kind_dir, area):   # where a task/project/decision with this area must live (Parth 2026-12-14)
+    if area in ('me', 'all'): return f'40-Action/{kind_dir}'
+    return next((f'{k}/{area}/{kind_dir}' for k in sorted(BIZ_ROOTS, key=len, reverse=True) if (VAULT / k / area).is_dir()), None)
+ACTIVITY_PATH = re.compile(r'^40-Action/activity/(\d{4}-\d{2}-\d{2})\.md$')
 JOURNAL_PATH = re.compile(r'^10-Me/journal/(\d{4})/(\d{4}-\d{2})/(\d{4}-\d{2}-\d{2})\.md$')
 def journal_errors(r, meta, areas):   # one entry per day, filed as 10-Me/journal/YYYY/YYYY-MM/YYYY-MM-DD.md
     e, m, d = [], JOURNAL_PATH.match(r), str(meta.get('date', ''))
@@ -92,6 +99,8 @@ def check():
     errs, warns = [], []
     all_files = list(files())
     by_rel = {rel(p).lower(): p for p in all_files}
+    arch = VAULT / '99-Archive'   # archived versions are not checked, but a full-path link to one ("Older version: [[99-Archive/…]]") resolves
+    if arch.exists(): by_rel.update({rel(p).lower(): p for p in arch.rglob('*.md')})
     by_stem = {}
     for p in all_files:
         by_stem.setdefault(p.stem.lower(), []).append(p); by_stem.setdefault(p.name.lower(), []).append(p)
@@ -152,6 +161,14 @@ def check():
                 if meta.get('area') not in (None, '') and meta.get('area') not in AREAS:
                     errs.append(f'{r}: area "{meta.get("area")}" is not a business folder (use one of: {", ".join(sorted(AREAS))})')
                 if meta.get('type') in ('task', 'project', 'decision') and not meta.get('area'): warns.append(f'{r}: {meta.get("type")} has no area')
+                if meta.get('type') in KIND_DIRS and meta.get('area') in AREAS:
+                    want = home_dir(KIND_DIRS[meta['type']], meta['area'])
+                    if want and Path(r).parent.as_posix() != want:
+                        errs.append(f'{r}: a {meta["type"]} for {meta["area"]} belongs in {want}/ (business work lives in its own folder)')
+                if meta.get('type') == 'activity':
+                    m = ACTIVITY_PATH.match(r)
+                    if not m: errs.append(f'{r}: an activity log must be 40-Action/activity/YYYY-MM-DD.md')
+                    elif str(meta.get('date', '')) != m.group(1): errs.append(f'{r}: activity date {meta.get("date")} does not match the file name')
                 if meta.get('type') == 'journal': errs.extend(journal_errors(r, meta, AREAS)); warns.extend(journal_warns(r, meta))
                 if meta.get('type') == 'pattern': errs.extend(pattern_errors(r, meta))
                 if meta.get('type') == 'course' and meta.get('course_state') not in COURSE_STATES:
@@ -197,6 +214,10 @@ def check():
         sys.path.insert(0, str(Path(__file__).parent)); import learning
         errs += learning.problems()
     except Exception as _e: warns.append(f'learning links not checked: {_e}')
+    try:   # every link goes both ways (links.py, Parth 2026-12-14)
+        import links
+        errs += links.problems()
+    except Exception as _e: warns.append(f'two-way links not checked: {_e}')
     for w in warns: print('WARN ', w)
     for e in errs: print('ERROR', e)
     print(f'checked {sum(1 for p in all_files if p.suffix == ".md")} notes · {len(errs)} errors · {len(warns)} warnings')

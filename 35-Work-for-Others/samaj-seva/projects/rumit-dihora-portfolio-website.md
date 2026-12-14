@@ -7,12 +7,13 @@ state: doing
 owner: Parth Shingala
 area: samaj-seva
 completion: "The site is live at a public address with Rumit's real videos, and Rumit has approved the content."
+up: "[[Samaj Seva projects|Samaj Seva projects]]"
 status: active
 created: "2026-11-30"
 updated: "2026-12-13"
 visibility: private
 ---
-Up: [[40-Action/projects/Projects|Projects]]
+Up: [[Samaj Seva projects|Samaj Seva projects]]
 
 # Rumit Dihora portfolio website
 
@@ -78,3 +79,8 @@ Up: [[40-Action/projects/Projects|Projects]]
 
 ## Tasks
 Tasks with `project` = this note show on the business page and in the Tasks table.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[portfolio-website|Rumit portfolio website — Samaj Seva note]]
+<!-- /links.py -->

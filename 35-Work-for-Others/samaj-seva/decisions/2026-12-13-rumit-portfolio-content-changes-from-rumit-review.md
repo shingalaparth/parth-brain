@@ -8,18 +8,18 @@ reason: ""
 sources: []
 approved_by: Parth Shingala
 effective: "2026-12-13"
-up: "[[Decisions|Decisions]]"
+up: "[[Samaj Seva decisions|Samaj Seva decisions]]"
 status: active
 created: "2026-12-13"
 updated: "2026-12-13"
 visibility: private
 ---
-Up: [[Decisions|Decisions]]
+Up: [[Samaj Seva decisions|Samaj Seva decisions]]
 
 # Rumit portfolio - content changes from Rumit review
 
 ## Decision
-Apply Rumit's review to [[40-Action/projects/rumit-dihora-portfolio-website|the portfolio]], and change nothing else (owner-confirmed 2026-12-13).
+Apply Rumit's review to [[35-Work-for-Others/samaj-seva/projects/rumit-dihora-portfolio-website|the portfolio]], and change nothing else (owner-confirmed 2026-12-13).
 
 - **About:** only Rumit's own text; experience, skills, education and volunteer work removed.
 - **No wedding content anywhere** in the portfolio. "Weddings & Events" became "Events"; the "Wedding documentary" became a "Real estate" video in a new "Real Estate" category.
@@ -52,3 +52,8 @@ Rumit's review of the live site, passed on by Parth with marked screenshots and 
 
 ## Check later
 When Rumit replies to the change list.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[portfolio-website|Rumit portfolio website — Samaj Seva note]]
+<!-- /links.py -->
