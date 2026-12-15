@@ -22,7 +22,7 @@ Up: [[30-Ventures/Ventures|Ventures]]
 
 **Parth's own business.** Live state: [[30-Ventures/mlabs-growth/MLabs Growth hot|hot]] · Videos made: [[30-Ventures/mlabs-growth/execution/motion-edits|motion edits]] · Sister brand: [[30-Ventures/hivebundles/HiveBundles|HiveBundles]]
 
-**Everything for MLabs lives in this folder** (Parth 2026-12-14). Sections: [[MLabs Growth strategy|Strategy]] · [[MLabs Growth scripts|Scripts]] · [[MLabs Growth execution|Execution]] · [[MLabs Growth evidence|Evidence]] · [[MLabs Growth tasks|Tasks]] · [[MLabs Growth projects|Projects]] · [[MLabs Growth decisions|Decisions]] · [[MLabs Growth learning used|Learning used]]
+**Everything for MLabs lives in this folder** (Parth 2026-12-14). Sections: [[MLabs Growth strategy|Strategy]] · [[MLabs Growth scripts|Scripts]] · [[MLabs Growth execution|Execution]] · [[MLabs Growth evidence|Evidence]] · [[MLabs Growth tasks|Tasks]] · [[MLabs Growth projects|Projects]] · [[MLabs Growth decisions|Decisions]] · [[MLabs Growth learning used|Learning used]] · **[[MLabs Growth clients|Clients]]** (one full folder per client)
 
 ## Founders
 | Person | Works on (reported — Mehul's brain team notes, 2026-10-22) | Basis for founder |
@@ -41,6 +41,7 @@ Mehul's brain (`06-MLabs/`, read 2026-11-03) calls MLabs "Mehul-led", with Mehul
   - **Solent Maritime:** agreed in principle 2026-10-12 (SEO + GBP + blogging), not signed.
   - **Argoned:** draft growth approach.
   - **New SEO leads 2026-10-14:** JK Industries, Awqaf Dubai.
+  - **Pardewale (Hardik), started 2026-12-15:** curtain maker, marketing plan in progress. Everything is in its own folder: [[Pardewale]].
   - Mehul's records: `E:\Business\Brains\mehul_brain\03-Clients\`.
 - **Meta ads:** account `4439803522998384`, WhatsApp-chat leads. National campaign lifetime ₹2,766.99 for 25 chats. Paused 22 Oct. Details: [[30-Ventures/mlabs-growth/MLabs Growth hot|hot]].
 - **Look:** a bee theme with yellow `#FACC15` and ink `#131313`. The video style rules are in the `mlabs-motion-edit` skill.
@@ -56,14 +57,15 @@ Mehul's brain (`06-MLabs/`, read 2026-11-03) calls MLabs "Mehul-led", with Mehul
 filters:
   and:
     - 'type == "task"'
-    - 'area == "mlabs-growth"'
+    - file.inFolder("30-Ventures/mlabs-growth")
     - 'state != "done"'
     - 'state != "canceled"'
 views:
   - type: table
-    name: MLabs tasks
+    name: MLabs and client tasks
     order:
       - file.name
+      - area
       - state
       - due
       - summary
@@ -74,12 +76,13 @@ views:
 filters:
   and:
     - 'type == "decision"'
-    - 'area == "mlabs-growth"'
+    - file.inFolder("30-Ventures/mlabs-growth")
 views:
   - type: table
-    name: MLabs decisions
+    name: MLabs and client decisions
     order:
       - file.name
+      - area
       - summary
     sort:
       - property: file.name

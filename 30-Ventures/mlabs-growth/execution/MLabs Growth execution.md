@@ -16,14 +16,21 @@ Up: [[MLabs Growth|MLabs Growth]]
 ```base
 filters:
   and:
-    - file.inFolder("30-Ventures/mlabs-growth/execution")
     - 'type != "index"'
+    - or:
+        - file.inFolder("30-Ventures/mlabs-growth/execution")
+        - and:
+            - file.inFolder("30-Ventures/mlabs-growth")
+            - 'type == "execution"'
+            - not:
+                - file.inFolder("30-Ventures/mlabs-growth/clients")
 views:
   - type: table
-    name: In this folder
+    name: All execution
     order:
       - title
       - summary
+      - file.folder
       - updated
     sort:
       - property: updated

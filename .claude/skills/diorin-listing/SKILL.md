@@ -1,81 +1,115 @@
 ---
 name: diorin-listing
-description: List a new batch of Diorin mangalsutras (or other jewellery) from supplier photo zips. Use when Parth gives a folder of zips (e.g. D:\Downloads\6764931865604946361 with 1_listing.zip ...) or says listing / upload products / SKU / CSV for Meesho, Amazon, Flipkart, Myntra, Eternz, Ajio. Gives Shopify drafts, SKU photo folders, an image-to-SKU map and the team's listing CSV.
+description: List new Diorin mangalsutras or other jewellery from supplier photo zips - photo and duplicate checks, SKUs, goddess names, Shopify drafts, photo folders by SKU, image-to-SKU map, the team's listing CSV and Myntra/Eternz image copies. Use whenever Parth says listing / list these / upload products / SKU / CSV for Meesho, Amazon, Flipkart, Myntra, Eternz or Ajio, or gives a folder of zips (like D:\Downloads\6764931865604946361).
 ---
 
 # Diorin product listing
 
-Adapted on 2026-12-14 from Parth Bhanderi's `diorin-listing` skill (his brain, read-only; reported) and the first full run by Parth Shingala. Diorin is Mehul's store: check you are on **diorin.com** before any write.
+Diorin is Mehul's store; Parth lists for it (work-for). First full run: 2026-12-14 (SKU 118-124). Built from that run, the team's records and Parth Bhanderi's older `diorin-listing` skill (read-only source, reported).
 
-## What Parth gets (in `<zip folder>\Listing\`)
+**Parth's words (2026-12-14):** the person listing on another platform must know which image goes in which SKU. Check twice before making anything. If in doubt, ask.
+
+**Before you start:** read `references/warnings.md`. **While working:** tick `references/checklist.md`.
+
+| Read | When |
+|---|---|
+| `references/warnings.md` | always, before any write |
+| `references/checklist.md` | every batch |
+| `references/naming-and-copy.md` | naming, descriptions, claim words |
+| `references/platforms.md` | Shopify shape, Myntra, Eternz, Amazon, others |
+| `references/workflow-and-team.md` | who does what, team sheets, after listing |
+| `references/sanskruti.md` | copying to Sanskruti by Diorin (CSV + message for another AI, or the connector) |
+
+## Six rules that never bend
+
+1. **Check the photos twice** (script and your own eyes) before creating anything.
+2. **Never guess** SKU, price, stock, metal, plating, weight or HSN. Ask, or write "To confirm".
+3. **Drafts first.** Going live, Sanskruti and marketplaces each need Parth's OK.
+4. **One SKU = one design = one folder**, and every file name carries the SKU.
+5. **A listed piece is never listed again.** Skip it and say so.
+6. **Confirm the store is diorin.com** before any write.
+
+## What Parth gets (in `<zips>\Listing\`)
 
 | File | For |
 |---|---|
-| `Mangalsutra_NNN\Mangalsutra_NNN_1.jpg …` | the photos of each SKU (copies; zips stay) |
-| `Diorin_Image_to_SKU_Map.csv` | every zip and old image name → SKU and new image name |
-| `Diorin_SKU_Picture_Sheet.jpg` | one picture, SKU beside its photos |
-| `Diorin_Mangalsutra_A-B_Listing.csv` | the team's marketplace master columns first, then image files, image links and website text |
-| `Diorin_Mangalsutra_A-B_for_listing.zip` | photos + the three files above, to hand to whoever lists on other platforms |
+| `Mangalsutra_NNN\Mangalsutra_NNN_1.jpg …` | photos of each SKU (copies; zips stay) |
+| `Diorin_Image_to_SKU_Map.csv` | zip + old image name → SKU + new image name |
+| `Diorin_SKU_Picture_Sheet.jpg` | one picture: SKU beside its photos |
+| `Diorin_Mangalsutra_A-B_Listing.csv` | team marketplace columns first, then image files, image links, website text |
+| `Diorin_Mangalsutra_A-B_for_listing.zip` | photos + the three files, to hand over |
+| `Platform_Myntra_1080x1440\`, `Platform_Eternz_webp\` | only when listing on those |
 
-**Parth's rule (2026-12-14):** the person listing must never have to guess which image goes with which SKU. Check twice before making anything.
+## Workflow
 
-Script: `scripts/listing.py` (needs Python, ffmpeg, curl). Last batch's input: `example-batch.json`. Don't rewrite the script; write a new batch.json. `<work>` = a temporary folder, `<zips>` = Parth's folder, `<skill>` = this folder.
+`L` = `python -I <skill>/scripts/listing.py`, `<zips>` = Parth's folder, `<work>` = a new temporary folder.
 
-## 1. Check before anything
+| # | Step | Command / action | Do not continue until |
+|---|---|---|---|
+| 0 | Set up | read the brain rules, confirm the store (`store_info`), ask which platforms | store is diorin.com |
+| 1 | Unzip | `L unzip <zips> <work>` | every `CHECK` line is explained |
+| 2 | Store list | run the store query below, then `L storelist <saved reply> <work>` | all pages read, drafts included |
+| 3 | Duplicates | `L dupcheck <work>` | you know which zips are already listed |
+| 4 | Look | `L closeups <work>`, open `closeups_new.jpg` and every `closeups_store_N.jpg` | one design per zip; no old design re-photographed |
+| 5 | Ask Parth | price, MRP, stock, drafts or live, specs, platforms (only what you cannot find) | answered |
+| 6 | Write `batch.json` | copy `example-batch.json`; names and text by `references/naming-and-copy.md` | |
+| 7 | Build | `L build batch.json <zips> <work>` | prints `all checks passed` |
+| 8 | Upload | `stagedUploadsCreate` (below), then `L upload <saved reply> <work>` | `uploaded N` |
+| 9 | Create | `L vars <work>`, paste into one `productSet` mutation (aliases p1, p2 …) | no `userErrors` |
+| 10 | Collection | `collectionUpdate` (below) | `inCollection` true for each |
+| 11 | Verify | read every product **by ID** | SKU, price, stock, photos `READY`, collections |
+| 12 | Files | `L outputs <work>` (stops if an online photo is not the intended file) | `wrong: none` |
+| 13 | Platform copies | `L platform-images <work>` (Myntra / Eternz only) | you looked at the crops |
+| 14 | Send | look at the picture sheet, send the zip, say what is still "To confirm" | |
+| 15 | Record | brain notes and decisions for Parth's picks, all with `add.py … --project mangalsutra-listings` (one thing, one folder), `Diorin hot.md`, `add.py log`, `links.py fix`, `brain.py check` | 0 errors |
+| 16 | Only on Parth's OK | go live, Sanskruti, tell the team (stock sheet, platforms) | |
 
-1. `python -I <skill>/scripts/listing.py unzip <zips> <work>`.
-2. **SKU number:** highest `Mangalsutra_NNN` in Shopify **including drafts** (`productVariants(query:"sku:Mangalsutra_1*")`), then look at the team records below. Continue from the highest.
-3. **Duplicates:** write `<work>/store.tsv` (`SKU<TAB>image url`, every photo of every mangalsutra):
-   `products(first:50, after:$after, query:"sku:Mangalsutra*"){pageInfo{hasNextPage endCursor} nodes{variants(first:1){nodes{sku}} media(first:4){nodes{preview{image{url}}}}}}`
-   then `listing.py dupcheck <work> <work>/store.tsv`. Score 0.90+ = already listed.
-4. **Look at every photo** close up (a contact sheet of all pendants): one design per zip, and a second by-eye check against the store pictures. The score only catches resent photos, not a new photo of an old design.
-5. Same pendant with another chain (spaced / full beads) is its own SKU (Bhanderi's brain, reported).
+The script stops with `STOP:` on: a zip not in `batch.json`, a set already listed, an existing SKU or name, a banned name, an unconfirmed claim word, a SKU gap, meta over 160 characters, a wrong online photo. Fix the cause; never edit the script to get past a stop.
 
-## 2. Ask Parth (every batch)
+## Store calls
 
-Price and MRP, stock, website drafts or live, and the missing specs (base metal, plating, chain length, size, weight, HSN, GST). His answers on 2026-12-14: **₹699 / MRP ₹1,099, stock 25, drafts, specs written "To confirm"**. Note: the team's marketplace sheet of 2026-10-31 used ₹1,999. Never invent a spec.
+Load the Shopify connector's admin guide if it offers one; otherwise look up each mutation's schema once before writing.
 
-## 3. Names and words
+**Store list** (ask for 100 so the big reply is saved to a file; page with `after` if `hasNextPage`):
+```graphql
+query($first:Int,$after:String){ products(first:$first, after:$after, query:"sku:Mangalsutra*"){
+  pageInfo{hasNextPage endCursor}
+  nodes{ title variants(first:1){nodes{sku}} media(first:4){nodes{preview{image{url}}}} } } }
+```
 
-- Title = **goddess name + "Mangalsutra"** only. SEO title = name + design words + "Mangalsutra". No "| Diorin".
-- **Never use** (owner rules, Mehul's brain `01-Diorin/Diorin/ads-research/analysis/2026-10-31-mangalsutra-goddess-names.md`; reported): Sita / Vaidehi / Janaki, Radha / Radhika, Sati, Draupadi / Panchali, Dhumavati, Kali, Chamunda, Kalaratri, Chhinnamasta, Swaha, Kushmanda, Indira, Padmini, Rati, Santoshi.
-- No name twice and no second name for a goddess already used (Indrani = Shachi; Tulsi = Vrinda). Check all titles in Shopify first. Avoid Urmila and others known for long separation (interpretation).
-- Copy says only what the photo shows: "gold-tone", "black bead-style", "clear accents", "pavé". Never diamond, CZ, real gold, silver, brass, 18K, anti-tarnish or waterproof unless Parth confirms it for these pieces.
-- SEO description ≤160 characters.
+**Upload slots:** `stagedUploadsCreate(input:[{filename:"Mangalsutra_NNN_1.jpg", mimeType:"image/jpeg", resource:IMAGE, httpMethod:POST}, …])` → `stagedTargets{url resourceUrl parameters{name value}} userErrors{field message}`. One input per photo.
 
-## 4. Build and create
+**Create:** `p1: productSet(input:$p1, synchronous:true){ product{id title status} userErrors{field message} }` for each. Status is DRAFT. If the reply is unclear, **read the store before sending again**.
 
-1. Write `batch.json` like `example-batch.json` (`chain` is `full` or `spaced`; a design that is already listed goes in `skip` with its live image links).
-2. `listing.py build batch.json <zips> <work>`.
-3. Shopify connector, load the `admin-graphql` skill (with `references/inventory.md`). `stagedUploadsCreate` with one input per photo file name (`resource: IMAGE`, `httpMethod: POST`, `mimeType: image/jpeg`), asking `stagedTargets{url resourceUrl parameters{name value}}`. The big reply is saved to a file by itself.
-4. `listing.py upload <that file> <zips> <work>`.
-5. `listing.py vars <work>` → paste into one `productSet` mutation with aliases p1, p2 … (status DRAFT).
-6. Add the new products to the Mangalsutra collection (see Store IDs). Verify with `nodes(ids:[…])`: SKU, price, stock, 4 photos `READY`, in the collection. Search by tag lags a few minutes, so verify by ID.
-7. `listing.py outputs <work>`: stops if any online photo is not the intended file. Look at the picture sheet before sending.
+**Mangalsutra collection** (hand-picked list):
+```graphql
+mutation($collection:CollectionUpdateInput){ collectionUpdate(collection:$collection){ collection{id} userErrors{field message} } }
+# {"collection":{"id":"gid://shopify/Collection/475603173733","sourcesToUpdate":[{"condition":{
+#   "id":"gid://shopify/CollectionConditionsSource/3728671077","inclusion":{"selectionsToAdd":[{"productId":"…"}]}}}]}}
+```
 
-## 5. Only when Parth says so
+**Verify:** `nodes(ids:[…]){ ... on Product{ title status variants(first:1){nodes{sku price compareAtPrice inventoryQuantity}} media(first:8){nodes{status alt}} collections(first:8){nodes{handle}} } }` — expect `mangalsutra`, `jewelry-box-offer`, `mangalsutra-pack-offer`.
 
-- **Make live:** status ACTIVE **and** `publishablePublish` to Online Store and Facebook & Instagram (`productSet` alone does not publish). Then check the any-2 offer in the cart.
-- **Sanskruti by Diorin:** `switch-shop`, same SKUs, swap every "Diorin" for the brand name. On 2026-12-14 its public store stopped at SKU 078.
+**Go live (only on OK):** set status ACTIVE **and** `publishablePublish` to Online Store and Facebook & Instagram. Then open the product on diorin.com and check the any-2 offer in the cart.
 
-## 6. Record
-
-`add.py new note "…" --business diorin --section execution`, the decision note for Parth's picks, `Diorin hot.md`, `brain.py check`.
-
-## Store IDs (Diorin)
-
-| What | ID |
+| Store ID | Value |
 |---|---|
-| Location Avirat Jewellers Sarthana | `gid://shopify/Location/96710623589` |
+| Location (Avirat Jewellers Sarthana) | `gid://shopify/Location/96710623589` |
 | Category Necklaces | `gid://shopify/TaxonomyCategory/aa-6-8` |
 | Online Store | `gid://shopify/Publication/250867253605` |
 | Facebook & Instagram | `gid://shopify/Publication/257143538021` |
 
-**The Mangalsutra collection is a hand-picked list, so add every new product to it** (first run, 2026-12-14: the drafts were not in it until added). `collectionUpdate(collection:{id:"gid://shopify/Collection/475603173733", sourcesToUpdate:[{condition:{id:"gid://shopify/CollectionConditionsSource/3728671077", inclusion:{selectionsToAdd:[{productId:…}]}}}]})`, then check `inCollection`. The two offer collections are built from other collections (sources); check that the new products show in them too. Never say a collection fills itself without reading its `sources`.
+## batch.json
 
-## Team records (Drive, read-only)
+| Field | Meaning |
+|---|---|
+| `date` | batch date; becomes tag `Mangalsutra-New-YYYY-MM-DD` |
+| `price`, `mrp`, `stock`, `location` | website values Parth confirmed |
+| `items[]` | `zip`, `sku`, `name`, `design`, `chain` (`full`/`spaced`), `motif`, `desc`, `tags`, `stones`, `meta` |
+| `skip[]` | already listed: `zip`, `sku`, `title`, `reason`, `urls` (live photo links) |
+| `specs` (optional) | CSV column → confirmed value, e.g. `{"Base Material":"…"}`; only values Parth confirmed for these pieces |
+| `confirmed_words` (optional) | claim words Parth confirmed, e.g. `["18k"]` |
 
-- Stock and SKU sheet "Mangalsutra Final stock India": `14mwYqyqwo36mpqWhHZ9X731Cet-8Kq9QjBF4jD11dvk`
-- Marketplace master sheet (the CSV columns) "Diorin_Mangalsutra_Merged_All_Listings": `1p1umHBCFLAbdRVI_Yjf2yPip35Geof4i1ta34X6QMp0`
-- Team photo folders named by SKU, under folder `1i6Nzjt-zIEsIlrHJ6RCT8YKU1q-piBOB`
-- "All platforms" = Ajio, Eternz, Myntra, Meesho, Flipkart and our store (Mehul's task, 2026-10-23, reported); Amazon is listed too.
+**Parth's answers on 2026-12-14** (ask again each batch): ₹699, MRP ₹1,099, stock 25, drafts, specs "To confirm".
+
+Older version (2026-12-14): `99-Archive/skills/diorin-listing-2026-12-15/`.

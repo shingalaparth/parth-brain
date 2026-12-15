@@ -5,7 +5,7 @@ type: index
 summary: Every AI skill Claude and Codex use in this brain — what it does, which business it is for, where it came from, and how to add or update one.
 status: active
 created: 2026-11-03
-updated: 2026-12-14
+updated: 2026-12-15
 visibility: private
 ---
 Up: [[50-How-To/How-To|How-To]]
@@ -20,14 +20,14 @@ Up: [[50-How-To/How-To|How-To]]
 | Skill | For | From | State | What it does | Recorded |
 |---|---|---|---|---|---|
 | `creative-lanes-roadmap` | all | Mehul's brain | changed by Parth | Build the creative testing roadmap — define avatars on the six psychographic variables, build the avatar x angle lane matrix, prioritise lanes by market share, audit the account for missing ad formats, and run the bi-weekly retro that decides pivot-or-drop. | 2026-12-14 |
-| `diorin-listing` | diorin | Parth (own) | Parth's own | List a new batch of Diorin mangalsutras (or other jewellery) from supplier photo zips. | 2026-12-14 |
+| `diorin-listing` | diorin | Parth (own) | Parth's own | List new Diorin mangalsutras or other jewellery from supplier photo zips - photo and duplicate checks, SKUs, goddess names, Shopify drafts, photo folders by SKU, image-to-SKU map, the team's listing CSV and Myntra/Eternz image copies. | 2026-12-15 |
 | `diorin-quality-bar` | diorin | Mehul's brain | changed by Parth | Use before creating or reviewing ANY Diorin-facing output - Reels, ad creative, product photography, website copy, packaging, landing pages, social posts, creative briefs, content review, "is this good enough", brand check. | 2026-12-14 |
-| `diorin-video-editing` | diorin | Mehul's brain | changed by Parth | Make or change any Diorin video fast and right the first time - avatar videos with AI voice (HyperFrames avatar kit, one folder and one spec per video), lip sync of an AI voice on a person, cinematic captions, split-screen making videos, and 9:16 product ads with text cards. | 2026-12-14 |
+| `diorin-video-editing` | diorin | Mehul's brain | changed by Parth | Make or change any Diorin video fast and right the first time - avatar videos with AI voice (HyperFrames avatar kit, one folder and one spec per video), lip sync of an AI voice on a person, cinematic captions, split-screen making videos, and 9:16 product ads with text cards. | 2026-12-15 |
 | `meta-audit` | all | Mehul's brain | changed by Parth | Audit a Meta (Facebook/Instagram) ad account and return scale / hold / stop verdicts per ad, adset and campaign, plus a breakeven ROAS guard, account structure drift and creative fatigue flags. | 2026-12-14 |
 | `meta-research` | all | Mehul's brain | changed by Parth | Research and write Meta (Facebook/Instagram) ad creative briefs for a new campaign or a creative refresh. | 2026-12-14 |
-| `mlabs-analytics` | mlabs-growth | Mehul's brain | changed by Parth | Fetch MLabs performance from Instagram AND YouTube, pair the same video across both platforms, append a dated snapshot, refresh the per-script performance blocks, and rebuild "what is working". | 2026-12-14 |
+| `mlabs-analytics` | mlabs-growth | Mehul's brain | changed by Parth | Fetch MLabs performance from Instagram AND YouTube, pair the same video across both platforms, append a dated snapshot, refresh the per-script performance blocks, and rebuild "what is working". | 2026-12-15 |
 | `mlabs-motion-edit` | mlabs-growth | Parth (own) | Parth's own | Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and Meta-ad creatives in the approved "yellow 3D" style. | 2026-12-14 |
-| `mlabs-revenue` | mlabs-growth | Mehul's brain | changed by Parth | Review mlabs leads, product revenue, brand-service pipeline and customer feedback; write a dated weekly decision note. | 2026-12-14 |
+| `mlabs-revenue` | mlabs-growth | Mehul's brain | changed by Parth | Review mlabs leads, product revenue, brand-service pipeline and customer feedback; write a dated weekly decision note. | 2026-12-15 |
 | `verification-before-shipping` | all | Mehul's brain | changed by Parth | Use before delivering ANY output containing facts, numbers, claims, or recommendations - final check, verify, fact-check, before sending, before shipping, is this accurate, review my work, QA, sanity check. | 2026-12-14 |
 | `watch` | all | Parth (own) | Parth's own | Use ONLY when Parth explicitly says "use watch" or types /watch (Parth 2026-12-04); for any other video, watch it manually (yt-dlp download, ffmpeg frames, ffmpeg audio + transcription) without this skill. | 2026-12-04 |
 

@@ -10,16 +10,33 @@
 
 Options: --area <business|me|all>  --business <folder>  --section context|evidence|strategy|scripts|execution
          --due YYYY-MM-DD  --summary "one line"  --mentor <folder>  --relationship own|work-for|client  --role "..."
+         --of <venture>|me   (with --relationship client: whose client it is)
+         --project <project folder>   put a note, task, decision or sub-project inside that project's folder (it also sets the area)
+         --match "avatar-5"   (with new project: words in a file name that mean "this is about it")
+         --group friends|family|community   (with new friend)
 
 A task, project or decision for a business goes in that business's own folder (Parth 2026-12-14):
   30-Ventures/<b>/tasks|projects|decisions/  (or 35-Work-for-Others/...). Only area me / all stays in 40-Action.
+
+A client is a module of its own, inside whoever serves it (Parth 2026-12-15):
+  30-Ventures/<venture>/clients/<client>/    a client of MLabs Growth, HiveBundles ... (--of mlabs-growth)
+  35-Work-for-Others/clients/<client>/       Parth's own personal freelance client (--of me)
+  It has the same parts as a business: <Client>.md, <Client> hot.md, context/ strategy/ scripts/ execution/ evidence/ tasks/ projects/ decisions/.
+  After that use its folder name like any business:  --business pardewale   --area pardewale
+
+One thing, one folder (Parth 2026-12-15): a project with its own name (one avatar's videos, one reel, a listing run, an app, a website) is a module too:
+  <business>/projects/<project>/<project>.md  +  decisions/ execution/ scripts/ tasks/ evidence/ ... (me, all: 40-Action/projects/<project>/)
+  add.py new project "Avatar 5 bride" --area diorin --match avatar-5      then   add.py new decision "..." --project avatar-5-bride
+  add.py new note "..." --project avatar-5-bride --section execution
+  add.py new friend "Full Name" --group friends      a person I help for free: 35-Work-for-Others/samaj-seva/friends/<full-name>/
 
 Examples:
   add.py new task "Cut V3 alternates" --area mlabs-growth --due 2026-11-10 --summary "MLabs task: ..."   -> 30-Ventures/mlabs-growth/tasks/
   add.py new note "Hiring trap reel" --business mlabs-growth --section scripts                          -> 30-Ventures/mlabs-growth/scripts/
   add.py new business "Acme Store" --relationship own --role "Co-founder"          -> 30-Ventures/acme-store/
   add.py new business "Acme Corp" --relationship work-for --role "Content head"     -> 35-Work-for-Others/acme-corp/
-  add.py new business "Pavan Website" --relationship client --role "Web build"   -> 35-Work-for-Others/clients/pavan-website/
+  add.py new business "Pardewale" --relationship client --of mlabs-growth --role "Marketing"  -> 30-Ventures/mlabs-growth/clients/pardewale/
+  add.py new business "Pavan Website" --relationship client --of me --role "Web build"        -> 35-Work-for-Others/clients/pavan-website/
   add.py new note "Q4 sales numbers" --business mlabs-growth --section evidence
 Rules behind this tool: 90-System/how-to-add-data.md. This tool only writes inside the vault and never runs git.
 """
@@ -30,8 +47,13 @@ VAULT = Path(os.environ.get('BRAIN_VAULT') or Path(__file__).resolve().parents[2
 TPL = VAULT / '90-System' / 'templates'
 VENTURES = VAULT / '30-Ventures'   # relationship own: Parth's own ventures
 WORK = VAULT / '35-Work-for-Others'       # relationship work-for: other people's businesses Parth works in
-CLIENTS = WORK / 'clients'                # relationship client: paid client jobs
-BIZ_ROOTS = (VENTURES, WORK, CLIENTS)
+CLIENTS = WORK / 'clients'                # relationship client: Parth's own personal freelance clients
+# a venture's clients: 30-Ventures/<venture>/clients/<client>/, each one a full module (Parth 2026-12-15)
+VENTURE_CLIENTS = tuple(sorted(p for p in VENTURES.glob('*/clients') if p.is_dir() and not p.parent.name.startswith('_')))
+# Samaj Seva: one folder per person I help for free
+SEVA, SEVA_NAMES = WORK / 'samaj-seva', ('friends', 'family', 'community')
+SEVA_GROUPS = tuple(SEVA / g for g in SEVA_NAMES if (SEVA / g).is_dir())
+BIZ_ROOTS = (VENTURES, WORK, CLIENTS) + VENTURE_CLIENTS + SEVA_GROUPS
 ROOT_OF = {'own': VENTURES, 'work-for': WORK, 'client': CLIENTS}
 UP_OF = {'own': '[[30-Ventures/Ventures|Ventures]]', 'work-for': '[[35-Work-for-Others/Work for Others|Work for Others]]',
          'client': '[[35-Work-for-Others/clients/Clients|Clients]]'}
@@ -56,6 +78,7 @@ KINDS = {
     'course':         ('course',         '60-Learning/courses/<provider>/<slug>', '{title}', None, False),
     'pattern':        ('pattern',        '10-Me/patterns/<kind dir>', '<as>-{slug}', None,      False),
     'journal':        ('journal',        '10-Me/journal/YYYY/YYYY-MM', 'YYYY-MM-DD', None,   False),
+    'friend':         ('folder-note',    '35-Work-for-Others/samaj-seva/{group}/{slug}', '{title}', None, False),
     'note':           ('business-note',  '{bizroot}/{business}/{section}', '{dated}{slug}', '{btitle} {section}', False),
     'business':       ('business',       '30-Ventures|35-Work-for-Others[/clients]/{slug}', '{title}', None,  False),
 }
@@ -71,6 +94,14 @@ def slugify(title):
     return s[:60].rstrip('-') or 'note'
 
 
+def slugify_full(text):
+    return re.sub(r'[^a-z0-9]+', '-', re.sub(r"['’]", '', text.lower())).strip('-')
+
+
+def safe(title):   # a title used as a file name
+    return re.sub(r'[\\/:*?"<>|#^\[\]]', '', title).strip()
+
+
 def frontmatter(p):
     t = p.read_text(encoding='utf-8')
     m = re.match(r'---\n(.*?)\n---', t.replace('\r\n', '\n'), re.S)
@@ -83,7 +114,8 @@ def field(fm, key):
 
 
 def folder_note(folder):
-    """The folder's own note: the .md file in it whose type is index or business."""
+    """The folder's own note: the .md file in it whose type is index or business; for a project folder the note with the folder's name."""
+    if folder.parent.name == 'projects': return folder / f'{folder.name}.md' if (folder / f'{folder.name}.md').exists() else None
     for p in sorted(folder.glob('*.md')):
         if field(frontmatter(p)[1], 'type') in ('index', 'business', 'mentor', 'journal-period', 'course'): return p
     return None
@@ -94,6 +126,18 @@ def biz_dir(slug):
     for root in BIZ_ROOTS:
         if slug and slug not in NOT_A_BUSINESS and (root / slug).is_dir(): return root / slug
     return None
+
+
+def project_dirs(home=None):
+    """{name: folder} of every project that has its own folder (in one home, or everywhere)."""
+    homes = [home] if home else [p for r in BIZ_ROOTS if r.exists() for p in r.iterdir() if p.is_dir()] + [VAULT / '40-Action']
+    return {n.stem: n.parent for h in homes for n in sorted((h / 'projects').rglob('*.md'))
+            if n.stem == n.parent.name and n.parent.parent.name == 'projects'}
+
+
+def project_words(folder):
+    """Words in a file name that mean "this is about that project": its `match` property, else the folder name."""
+    return [slugify_full(w) for w in (field(frontmatter(folder_note(folder))[1], 'match') or folder.name).split(',') if w.strip()]
 
 
 def areas():
@@ -143,14 +187,26 @@ def set_up(text, up):
     return text.replace('\nstatus: ', '\n' + prop + '\nstatus: ', 1)
 
 
+def section_query(text, folder):
+    """A section page lists its own notes AND the same kind of note inside the project folders, so nothing is hidden by a project."""
+    sec, root = folder.name, folder.parent.relative_to(VAULT).as_posix()
+    kind = {'tasks': 'task', 'projects': 'project', 'decisions': 'decision', 'scripts': 'script'}.get(sec, sec)
+    old = f"""    - file.inFolder("{root}/{sec}")\n    - 'type != "index"'\n"""
+    if sec not in (*SECTIONS, *BIZ_KIND_DIRS.values()) or sec == 'context' or folder.parent.name == '40-Action' or old not in text: return text
+    skip = f"""            - not:\n                - file.inFolder("{root}/clients")\n""" if folder.parent.parent == VENTURES else ''
+    here = '' if sec == 'projects' else f"""        - file.inFolder("{root}/{sec}")\n"""
+    new = f"""    - 'type != "index"'\n    - or:\n{here}        - and:\n            - file.inFolder("{root}")\n            - 'type == "{kind}"'\n{skip}"""
+    return text.replace(old, new).replace('name: In this folder', f'name: All {sec}').replace('      - summary\n      - updated\n', '      - summary\n      - file.folder\n      - updated\n')
+
+
 def make_folder_note(folder, title, up):
     """Create a folder with its folder note (auto-listing table) the first time something goes in it."""
     folder.mkdir(parents=True, exist_ok=True)
-    note = folder / f'{title}.md'
+    note = folder / f'{safe(title)}.md'
     rel = folder.relative_to(VAULT).as_posix()
-    note.write_text(set_up(render('folder-note', title, {
+    note.write_text(section_query(set_up(render('folder-note', title, {
         'summary': q(f'{title}: every note in {rel}, listed automatically.'),
-    }).replace('FOLDER-PATH', rel), up), encoding='utf-8')
+    }).replace('FOLDER-PATH', rel), up), folder), encoding='utf-8')
     print(f'created folder note {note.relative_to(VAULT).as_posix()}')
     return note
 
@@ -164,12 +220,18 @@ def new(kind, title, o):
     if kind == 'journal': return new_journal(title, o)
     if kind == 'course': return new_course(title, slugify(title), o)
     if kind == 'pattern': return new_pattern(title, slugify(title), o)
+    if kind == 'friend': return new_friend(title, slugify(title), o)
     template, folder_pat, name_pat, fn_title, needs_area = KINDS[kind]
     slug = slugify(title)
-    area = o.get('area')
+    area, pdir = o.get('area'), None
+    if o.get('project'):     # everything about a project lives in the project's folder (Parth 2026-12-15)
+        if kind != 'note' and kind not in BIZ_KIND_DIRS: sys.exit('--project works with note, task, decision and project only')
+        pdir = project_dirs().get(o['project'])
+        if not pdir: sys.exit(f'--project must be one of {sorted(project_dirs())}; make it first: add.py new project "..." --area <business>')
+        area = field(frontmatter(folder_note(pdir))[1], 'area')
     if kind == 'note':
-        b, sec = o.get('business'), o.get('section')
-        if b not in areas()[:-2]: sys.exit(f'--business must be one of {areas()[:-2]}')
+        b, sec = area if pdir else o.get('business'), o.get('section')
+        if not pdir and b not in areas()[:-2]: sys.exit(f'--business must be one of {areas()[:-2]}')
         if sec not in SECTIONS: sys.exit(f'--section must be one of {list(SECTIONS)}')
         area = b
     if needs_area and not area: sys.exit(f'{kind} needs --area (one of {areas()})')
@@ -177,12 +239,18 @@ def new(kind, title, o):
     if kind == 'business':
         if biz_dir(slug): sys.exit(f'{biz_dir(slug).relative_to(VAULT).as_posix()} already exists')
         return new_business(title, slug, o)
-    biz = biz_dir(o['business']) if kind == 'note' else biz_dir(area) if kind in BIZ_KIND_DIRS and area not in ('me', 'all') else None
+    biz = pdir or (biz_dir(o['business']) if kind == 'note' else biz_dir(area) if kind in BIZ_KIND_DIRS and area not in ('me', 'all') else None)
+    if not pdir and (kind == 'note' or kind in BIZ_KIND_DIRS):     # is there already a folder for this thing?
+        import modules
+        own = modules.owner(slugify_full(title), biz or VAULT / '40-Action')
+        if own:
+            flag = f'--project {own.name}' if own.parent.name == 'projects' else f'--business {own.name} (note) or --area {own.name} (task, decision, project)'
+            sys.exit(f'STOP: "{title}" is about {own.name}, which has its own folder {own.relative_to(VAULT).as_posix()}/. Use {flag}.')
     btitle = ''
     if biz:
         bn = folder_note(biz); btitle = field(frontmatter(bn)[1], 'title') if bn else biz.name
     mentor = o.get('mentor', 'mehul')
-    if kind == 'note': folder = biz / o['section']
+    if kind == 'note': folder = biz / sec
     elif biz: folder = biz / BIZ_KIND_DIRS[kind]
     else: folder = VAULT / folder_pat.format(mentor=mentor)
     up = folder_note(folder) if folder.exists() else None
@@ -198,13 +266,17 @@ def new(kind, title, o):
     if asked:   # "Week 49" written on the Monday of week 50 is still week 49
         week_no = int(asked.group(1))
         week_year = iso.year - 1 if week_no > iso.week + 1 else iso.year
+    if kind == 'project':     # every new project gets its own folder
+        if slug in project_dirs(): sys.exit(f'{project_dirs()[slug].relative_to(VAULT).as_posix()}/ already exists')
+        folder = folder / slug; folder.mkdir()
     name = name_pat.format(date=DAILY_FMT, slug=slug, title=title, week=f'{week_year}-W{week_no:02d}', month=TODAY.strftime('%Y-%m'),
                            dated=(DAILY_FMT + '-') if kind == 'note' and SECTIONS[o['section']] else '')
     path = folder / f'{name}.md'
     if path.exists(): sys.exit(f'{path.relative_to(VAULT).as_posix()} already exists: update it instead of making a second one')
     extra = {'summary': q(o['summary']) if o.get('summary') else None, 'area': area, 'due': o.get('due')}
     if kind == 'note': extra['type'] = SECTION_TYPE.get(o['section'], o['section'])
-    text = render(template, title, extra)
+    if kind == 'project': extra['match'] = q(o.get('match') or slug)
+    text = render(template, title, extra).replace('FOLDER-PATH', folder.relative_to(VAULT).as_posix())
     text = set_up(text, up)
     path.write_text(text, encoding='utf-8')
     print(f'created {path.relative_to(VAULT).as_posix()}')
@@ -215,22 +287,54 @@ def new(kind, title, o):
 def new_business(title, slug, o):
     rel = o.get('relationship', 'own')
     if rel not in ('own', 'work-for', 'client'): sys.exit('--relationship must be own, work-for or client')
-    root = ROOT_OF[rel]          # own -> 30-Ventures; work-for -> 35-Work-for-Others; client -> 35-Work-for-Others/clients
+    root, up, of = ROOT_OF[rel], UP_OF[rel], o.get('of')   # own -> 30-Ventures; work-for -> 35-Work-for-Others; client -> depends on --of
+    label = rel
+    if rel == 'client':
+        own = sorted(p.name for p in VENTURES.iterdir() if p.is_dir() and not p.name.startswith('_'))
+        if of not in own + ['me']:
+            sys.exit(f'whose client is it? Add --of <venture> (one of {own}) or --of me (Parth\'s own freelance client).\n'
+                     '  --of mlabs-growth  -> 30-Ventures/mlabs-growth/clients/<client>/\n'
+                     '  --of me            -> 35-Work-for-Others/clients/<client>/\n'
+                     '  Parth named a venture in his request? Then it is that venture. Not clear? Ask him.')
+        if of != 'me':
+            venture = VENTURES / of; vnote = folder_note(venture); vtitle = field(frontmatter(vnote)[1], 'title')
+            root = venture / 'clients'
+            cnote = folder_note(root) if root.is_dir() else None
+            if cnote is None:
+                cnote = make_folder_note(root, f'{vtitle} clients', vnote)
+                cnote.write_text(cnote.read_text(encoding='utf-8')      # list the clients themselves, not every note inside them
+                                 .replace("- 'type != \"index\"'", "- 'type == \"business\"'").replace('name: In this folder', f'name: Clients of {vtitle}')
+                                 .replace(f'every note in {root.relative_to(VAULT).as_posix()}, listed automatically', f'every client of {vtitle}, one folder each, listed automatically')
+                                 .replace('      - summary\n      - updated\n', '      - stage\n      - next_step\n      - summary\n', 1), encoding='utf-8')
+            up, label = link(cnote, f'{vtitle} clients'), f'client of {vtitle}'
+    elif of: sys.exit('--of goes with --relationship client only')
     folder = root / slug; folder.mkdir(parents=True)
     note = folder / f'{title}.md'
     note.write_text(render('business', title, {
         'summary': q(o.get('summary') or f'{title}: one line about what this business is.'),
         'relationship': rel, 'my_role': q(o.get('role', '')), 'area': slug,
-    }).replace('CHANGE-ME', slug).replace('[[30-Ventures/Ventures|Ventures]]', UP_OF[rel]), encoding='utf-8')
+    }).replace('CHANGE-ME', slug).replace('[[30-Ventures/Ventures|Ventures]]', up), encoding='utf-8')
     hot = folder / f'{title} hot.md'
     hot.write_text(set_up(render('hot', f'{title} hot', {'summary': q(f'What is live at {title} right now.')}), note),
                    encoding='utf-8')
     reg = VAULT / '90-System' / 'module-registry.md'
     t = reg.read_text(encoding='utf-8'); marker = '<!-- add.py: new modules go above this line -->'
-    row = f'| {title} ({rel}) | `{root.relative_to(VAULT).as_posix()}/{slug}/` | active | {DAILY_FMT} |\n'
+    row = f'| {title} ({label}) | `{root.relative_to(VAULT).as_posix()}/{slug}/` | active | {DAILY_FMT} |\n'
     reg.write_text(t.replace(marker, row + marker) if marker in t else t + '\n' + row, encoding='utf-8')
     print(f'created {note.relative_to(VAULT).as_posix()}\ncreated {hot.relative_to(VAULT).as_posix()}\nadded to module registry')
     print(f'  -> tasks for it use  --area {slug};  add a column to 20-Goals/money-scoreboard.md once it earns')
+    return note
+
+
+def new_friend(title, slug, o):
+    """Someone I help for free (Samaj Seva): their own folder; every job is a project inside it."""
+    group = o.get('group', 'friends')
+    if group not in SEVA_NAMES: sys.exit(f'--group must be one of {list(SEVA_NAMES)}')
+    if biz_dir(slug): sys.exit(f'{biz_dir(slug).relative_to(VAULT).as_posix()} already exists')
+    up = folder_note(SEVA / group) if (SEVA / group).is_dir() else None
+    if up is None: up = make_folder_note(SEVA / group, f'Samaj Seva {group}', folder_note(SEVA))
+    note = make_folder_note(SEVA / group / slug, title, up)
+    print(f'  -> a job for them:  add.py new project "..." --area {slug}')
     return note
 
 

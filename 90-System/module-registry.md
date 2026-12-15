@@ -30,6 +30,7 @@ Up: [[90-System/System|System]]
 | MenuMeets (own) | `30-Ventures/menumeets/` | active | 2026-11-18 |
 | Trivara (client) | `35-Work-for-Others/clients/trivara/` | active | 2026-11-18 |
 | Samaj Seva (work-for) | `35-Work-for-Others/samaj-seva/` | active | 2026-12-04 |
+| Pardewale (client of MLabs Growth) | `30-Ventures/mlabs-growth/clients/pardewale/` | active | 2026-12-15 |
 <!-- add.py: new modules go above this line -->
 
 A paused module contributes no active tasks or jobs.

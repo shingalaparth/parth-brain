@@ -7,6 +7,7 @@ views:
     filters:
       and:
         - file.inFolder("30-Ventures")
+        - 'relationship == "own"'
     order:
       - title
       - my_role
@@ -31,6 +32,18 @@ views:
     filters:
       and:
         - file.inFolder("35-Work-for-Others/clients")
+    order:
+      - title
+      - my_role
+      - stage
+      - next_step
+      - summary
+  - type: table
+    name: Venture clients
+    filters:
+      and:
+        - file.inFolder("30-Ventures")
+        - 'relationship == "client"'
     order:
       - title
       - my_role

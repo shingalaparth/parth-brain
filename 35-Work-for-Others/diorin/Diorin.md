@@ -56,7 +56,7 @@ views:
 ```
 
 ## Decisions (Parth's picks about Diorin work)
-Latest: [[35-Work-for-Others/diorin/decisions/2026-12-11-avatar-3-outfit-girl-mansi-voice-and-final-videos|2026-12-11 Avatar 3 outfit girl (Mansi): final videos and voice]]
+Latest: [[35-Work-for-Others/diorin/projects/avatar-3-mansi/decisions/2026-12-11-avatar-3-outfit-girl-mansi-voice-and-final-videos|2026-12-11 Avatar 3 outfit girl (Mansi): final videos and voice]]
 ```base
 filters:
   and:

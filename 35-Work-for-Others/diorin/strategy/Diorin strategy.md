@@ -19,14 +19,19 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 ```base
 filters:
   and:
-    - file.inFolder("35-Work-for-Others/diorin/strategy")
     - 'type != "index"'
+    - or:
+        - file.inFolder("35-Work-for-Others/diorin/strategy")
+        - and:
+            - file.inFolder("35-Work-for-Others/diorin")
+            - 'type == "strategy"'
 views:
   - type: table
-    name: In this folder
+    name: All strategy
     order:
       - title
       - summary
+      - file.folder
       - updated
     sort:
       - property: updated

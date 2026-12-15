@@ -12,7 +12,7 @@ Up: [[40-Action/Action|Action]]
 
 # Projects
 
-Bigger outcomes made of many tasks, from every business folder and from here (`me`/`all`). Add one: `add.py new project "Title" --area <business>`; it goes into that business's `projects/`.
+Bigger outcomes made of many tasks, from every business folder and from here (`me`/`all`). Add one: `add.py new project "Title" --area <business>`; it gets its own folder in that business's `projects/`, and everything about it goes inside (`--project <project>`).
 
 ```base
 filters:

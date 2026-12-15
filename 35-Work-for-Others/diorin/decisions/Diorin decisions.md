@@ -16,14 +16,19 @@ Up: [[Diorin|Diorin]]
 ```base
 filters:
   and:
-    - file.inFolder("35-Work-for-Others/diorin/decisions")
     - 'type != "index"'
+    - or:
+        - file.inFolder("35-Work-for-Others/diorin/decisions")
+        - and:
+            - file.inFolder("35-Work-for-Others/diorin")
+            - 'type == "decision"'
 views:
   - type: table
-    name: In this folder
+    name: All decisions
     order:
       - title
       - summary
+      - file.folder
       - updated
     sort:
       - property: updated

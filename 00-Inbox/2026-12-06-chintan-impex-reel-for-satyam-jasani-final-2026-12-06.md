@@ -25,5 +25,6 @@ Up: [[Inbox|Inbox]]
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-15-one-thing-one-folder-in-the-whole-brain|One thing one folder in the whole brain]]
 - [[2026-W49-weekly-review|Week 49]]
 <!-- /links.py -->

@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: 2026-11-27
-updated: 2026-12-09
+updated: 2026-12-15
 visibility: private
 ---
 Up: [[60-Learning/courses/sam-piliero/creative-overhaul/Creative Overhaul|Creative Overhaul]]
@@ -83,4 +83,5 @@ Rows are added by `learning.py use`. An empty table means not used yet.
 | 2026-11-30 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P1, P4 | [[30-Ventures/mlabs-growth/scripts/mlabs-brain-demo-ad-scripts\|MLabs brain demo ad scripts]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 | 2026-12-01 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P2 | [[30-Ventures/mlabs-growth/scripts/mlabs-brain-demo-ad-scripts\|MLabs brain demo ad scripts]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 | 2026-12-07 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P1, P2 | [[35-Work-for-Others/diorin/strategy/status-girl-and-outfit-change-creative-plan\|Status girl and outfit change creative plan]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
-| 2026-12-09 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P2 | [[35-Work-for-Others/diorin/evidence/2026-12-09-avatar-ads-meta-results\|Avatar ads Meta results]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
+| 2026-12-09 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P2 | [[35-Work-for-Others/diorin/projects/avatar-1-2-married-and-burned/evidence/2026-12-09-avatar-ads-meta-results\|Avatar ads Meta results]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
+| 2026-12-15 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P1, P4 | [[30-Ventures/mlabs-growth/scripts/business-brain-ad-script-ask-chatgpt-who-your-customer-is\|Business Brain ad script - ask ChatGPT who your customer is]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |

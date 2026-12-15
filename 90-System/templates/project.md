@@ -18,5 +18,23 @@ Up: [[40-Action/projects/Projects|Projects]]
 
 **Done when:** (same as `completion` above)
 
-## Tasks
-Tasks with `project` = this note show on the business page and in the Tasks table.
+## Everything in this project
+All its notes are in this folder: decisions, execution, scripts, tasks, evidence.
+```base
+filters:
+  and:
+    - file.inFolder("FOLDER-PATH")
+    - 'type != "index"'
+views:
+  - type: table
+    name: In this project
+    order:
+      - title
+      - type
+      - state
+      - summary
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+```

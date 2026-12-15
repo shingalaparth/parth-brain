@@ -17,14 +17,14 @@ Common: `id, title, type, status, created, updated, visibility` + `summary` (one
 | type | extra properties |
 |---|---|
 | task | `state, owner, project, area (business folder name or me), due?, waiting_on?, completion, evidence, verification` |
-| project | `state, owner, area, completion` |
+| project (`<home>/projects/<project>/<project>.md`) | `state, owner, area, completion`, `match` (words in a file name that mean "about this project", comma between them) |
 | goal | `outcome, measure, projects` |
 | decision | `reason, sources, approved_by, effective` |
 | learning | `source, interpretation, application, result` |
 | source | `origin, captured, classification, review` |
 | content | `content_state (draft|ready|published), url, proof` |
 | mentor-session | `mentor, date` |
-| business (`30-Ventures/<business>/<Business>.md` if own, `35-Work-for-Others/<business>/<Business>.md` if work-for, `35-Work-for-Others/clients/<client>/<Client>.md` if client; the folder note) | `relationship` (own / work-for / client), `business_owner`, `my_role`, `stage` (idea / testing / building / scaling / paused / closed), `area`, `website?`, `monthly_revenue?`, `next_step?` |
+| business (`30-Ventures/<business>/<Business>.md` if own, `35-Work-for-Others/<business>/<Business>.md` if work-for, `30-Ventures/<venture>/clients/<client>/<Client>.md` if a venture's client, `35-Work-for-Others/clients/<client>/<Client>.md` if Parth's own client; the folder note) | `relationship` (own / work-for / client), `business_owner`, `my_role`, `stage` (idea / testing / building / scaling / paused / closed), `area`, `website?`, `monthly_revenue?`, `next_step?` |
 | idea (`30-Ventures/_ideas/`) | `stage`, `score_money/market/fit/effort/total` (1–5 each), `partners`, `next_test` |
 | scoreboard | common only (monthly money table in the body) |
 | person (`15-People/`) | `aliases`, `relationship`; body: "My notes" + `from-mehul` blocks (`people-sources.csv`) |

@@ -16,14 +16,18 @@ Up: [[Samaj Seva|Samaj Seva]]
 ```base
 filters:
   and:
-    - file.inFolder("35-Work-for-Others/samaj-seva/projects")
     - 'type != "index"'
+    - or:
+        - and:
+            - file.inFolder("35-Work-for-Others/samaj-seva")
+            - 'type == "project"'
 views:
   - type: table
-    name: In this folder
+    name: All projects
     order:
       - title
       - summary
+      - file.folder
       - updated
     sort:
       - property: updated

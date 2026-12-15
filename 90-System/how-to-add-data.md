@@ -41,8 +41,10 @@ Up: [[90-System/System|System]]
 | A money number (income, savings, net worth) | — add a row | `20-Goals/money-scoreboard.md` | — |
 | A new business **I own** (venture) | `business --relationship own --role "…"` | `30-Ventures/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
 | A business **someone else owns** that I work for | `business --relationship work-for --role "…"` | `35-Work-for-Others/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
-| A **client** job (freelance, paid delivery) | `business --relationship client --role "…"` | `35-Work-for-Others/clients/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
-| **Free** work for a friend, their family or the community (a website, tech help) | `project --area samaj-seva` (small job: `note --business samaj-seva --section execution`) | `40-Action/projects/` → shows on [[35-Work-for-Others/samaj-seva/Samaj Seva\|Samaj Seva]]; **also** a new note in `35-Work-for-Others/samaj-seva/friends/<full-name>/` (or `family/`, `community/`) linking to it — never move the original | `short-title.md` |
+| A **client or company of one of my ventures** (Pardewale in MLabs Growth; a company served through HiveBundles) | `business --relationship client --of <venture> --role "…"` | `30-Ventures/<venture>/clients/<client>/` + `<Client>.md` + `<Client> hot.md`, with the same sections as a business | folder `lowercase-dashes` |
+| My **own personal** freelance client (not through a venture) | `business --relationship client --of me --role "…"` | `35-Work-for-Others/clients/<name>/` + `<Name>.md` + `<Name> hot.md` | folder `lowercase-dashes` |
+| A person I help for **free** (friend, family, community) | `friend "Full Name" [--group friends\|family\|community]` | `35-Work-for-Others/samaj-seva/friends/<full-name>/` → shows on [[35-Work-for-Others/samaj-seva/Samaj Seva\|Samaj Seva]] | folder `full-name` |
+| A free job for that person (website, tech help) | `project --area <full-name>` | `…/friends/<full-name>/projects/<job>/` | folder `short-title` |
 | Facts about a business (brand, offer, customers, team) | `note --business <b> --section context` | `<b's folder>/context/` | `short-title.md` |
 | Numbers, reports, checks, research about a business | `note --business <b> --section evidence` | `<b's folder>/evidence/` | `2026-11-03-short-title.md` |
 | A plan, backlog, avatar map or content idea for a business | `note --business <b> --section strategy` | `<b's folder>/strategy/` | `short-title.md` |
@@ -50,7 +52,8 @@ Up: [[90-System/System|System]]
 | What was made or done (a video batch, creatives, a launch, an edit record) | `note --business <b> --section execution` | `<b's folder>/execution/` | `2026-11-03-short-title.md` |
 | What is live right now in a business | — edit it | `<b's folder>/<Name> hot.md` | — |
 | A new business idea | `idea` | `30-Ventures/_ideas/` | `short-title.md` |
-| A bigger outcome made of many tasks | `project --area <b>` | `<b's folder>/projects/` (`me`/`all`: `40-Action/projects/`) | `short-title.md` |
+| A **project**: anything with its own name that gets more than one note (one avatar's videos, a reel, a listing run, an app, a website) | `project --area <b> [--match "avatar-5"]` | its **own folder** `<b's folder>/projects/<project>/` (`me`/`all`: `40-Action/projects/<project>/`) with the same parts inside (Parth 2026-12-15) | `<project>.md` |
+| A note, task or decision about a project | `note --project <project> --section …` · `task --project <project>` · `decision --project <project>` | inside that project's folder | as for a business |
 | One thing to do | `task --area <b> [--due YYYY-MM-DD]` | `<b's folder>/tasks/` (`me`/`all`: `40-Action/tasks/`) | `2026-11-03-short-title.md` |
 | A decision I made (and why); **also every pick, keep or drop of a version, voice, cut or offer** - save it the moment he says it, not when he says "save brain" (2026-12-11); the business's folder note shows it (a Decisions table for `area == <b>`) | `decision --area <b>` | `<b's folder>/decisions/` (`me`/`all`: `40-Action/decisions/`) | `2026-11-03-short-title.md` |
 | **Anything done or talked about in the brain** (every turn with an AI, even a question): one line with a link to where it was saved (Parth 2026-12-14) | — `add.py log "… → [[note]]" [--area <b>]` | `40-Action/activity/` | `2026-12-14.md` (one per day) |
@@ -75,9 +78,11 @@ Up: [[90-System/System|System]]
 
 **Folders are created on first use.** For example, the first decision creates `40-Action/decisions/` with its folder note. Every folder note lists its notes automatically, so you never have to maintain a list by hand.
 
-`<b's folder>` means `30-Ventures/<b>` for my own ventures, `35-Work-for-Others/<b>` for businesses I work for, and `35-Work-for-Others/clients/<b>` for clients. The add tool finds it from the name.
+`<b's folder>` means `30-Ventures/<b>` for my own ventures, `35-Work-for-Others/<b>` for businesses I work for, and `35-Work-for-Others/clients/<b>` for Parth's own personal freelance clients. For a client of one of my ventures it means `30-Ventures/<venture>/clients/<b>`, and for a person I help for free `35-Work-for-Others/samaj-seva/friends/<b>` (Parth 2026-12-15). The add tool finds it from the name.
 
 **A business's work stays in its folder (Parth 2026-12-14).** Its only sections are `context/ strategy/ scripts/ execution/ evidence/ tasks/ projects/ decisions/`, plus `<Name>.md`, `<Name> hot.md` and `<Name> learning used.md`. Connected notes link to each other both ways (a script ↔ the video ↔ the decision ↔ the learning part). Not sure where something goes: ask Parth. `brain.py check` fails a task, project or decision that sits outside its business folder.
+
+**One thing, one folder (Parth 2026-12-15).** A client, a friend or a named project has its own folder with the same parts, and everything about it is inside. `add.py` refuses a loose note about it, `brain.py check` fails on misplaced notes and invented folders, and `modules.py status` lists every module. Earlier mistakes: [[mistakes|Don't repeat these mistakes]].
 
 ## Data from Mehul's brain (after each GitHub pull)
 | What | How |
@@ -95,11 +100,11 @@ Up: [[90-System/System|System]]
 ## Allowed values (the checker enforces these)
 | Field | Values |
 |---|---|
-| `area` (tasks, projects, decisions, lessons, notes) | a venture or client folder name (`mlabs-growth`, `hivebundles`, `menumeets`, `diorin`, …) · `me` · `all` |
+| `area` (tasks, projects, decisions, lessons, notes) | a venture, client or Samaj Seva person folder name (`mlabs-growth`, `hivebundles`, `menumeets`, `diorin`, …) · `me` · `all` |
 | `state` (tasks, projects) | `todo` · `doing` · `blocked` (fill `waiting_on`) · `verify` · `done` (needs `evidence`) · `canceled` |
 | `verification` | `none` · `reported` (someone said so) · `verified` (checked the file or data) |
 | `stage` (businesses, ideas) | `idea` · `testing` · `building` · `scaling` · `paused` · `closed` |
-| `relationship` (businesses) | `own` (lives in `30-Ventures`) · `work-for` (lives in `35-Work-for-Others`) · `client` (lives in `35-Work-for-Others/clients`) |
+| `relationship` (businesses) | `own` (lives in `30-Ventures`) · `work-for` (lives in `35-Work-for-Others`) · `client` (lives in `30-Ventures/<venture>/clients`, or `35-Work-for-Others/clients` for my own personal client) |
 | Claim labels (in the text) | owner-confirmed · measured / artifact-verified · reported · interpretation · hypothesis |
 | `status` / `visibility` | `active` · `stale` · `archived` / `private` · `shareable` |
 

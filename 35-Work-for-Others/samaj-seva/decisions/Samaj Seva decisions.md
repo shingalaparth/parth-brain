@@ -16,14 +16,19 @@ Up: [[Samaj Seva|Samaj Seva]]
 ```base
 filters:
   and:
-    - file.inFolder("35-Work-for-Others/samaj-seva/decisions")
     - 'type != "index"'
+    - or:
+        - file.inFolder("35-Work-for-Others/samaj-seva/decisions")
+        - and:
+            - file.inFolder("35-Work-for-Others/samaj-seva")
+            - 'type == "decision"'
 views:
   - type: table
-    name: In this folder
+    name: All decisions
     order:
       - title
       - summary
+      - file.folder
       - updated
     sort:
       - property: updated

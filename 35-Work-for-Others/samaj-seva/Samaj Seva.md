@@ -22,23 +22,22 @@ Up: [[35-Work-for-Others/Work for Others|Work for Others]]
 
 **Free work I do for friends, their families and others** (owner-confirmed 2026-12-04). Nobody pays for it. It sits in Work for Others because it is work for other people, not my own business.
 
-## How it is organised (owner-confirmed 2026-12-04)
-- `friends/<full-name>/` — one folder per friend: a main note named after them (`Rumit Dihora.md`) plus one note per job. See [[35-Work-for-Others/samaj-seva/friends/Friends|Friends]]. Jobs: [[Samaj Seva projects|projects]] · [[Samaj Seva decisions|decisions]].
-- Later groups follow the same pattern when needed: `family/<full-name>/`, `community/<name>/`.
-- **Never cut existing notes to fill these folders.** Add a new note here that sums up the job and links to the project and person notes.
-- Projects, tasks and decisions for these jobs live in this folder's `projects/`, `tasks/`, `decisions/` (Parth 2026-12-14: a business's work stays in its folder; they were moved here from `40-Action` with their ids, nothing was cut).
+## How it is organised (owner-confirmed 2026-12-15)
+- **One folder per person:** `friends/<full-name>/` (later `family/<full-name>/`, `community/<name>/`). Everything I do for them is inside, like a module: each job is a project in their `projects/`, with its decisions and tasks. See [[35-Work-for-Others/samaj-seva/friends/Friends|Friends]].
+- The pages [[Samaj Seva projects|projects]] and [[Samaj Seva decisions|decisions]] list every job and decision of every person automatically.
+- *Until 2026-12-15* the jobs and decisions sat in Samaj Seva's own folders, apart from the person. They were moved whole, nothing was cut ([[2026-12-15-one-thing-one-folder-in-the-whole-brain|decision]]).
 
 ## What goes here
 - A website, app, design, tech fix or any other job done **free** for a friend, a friend's family, relatives or the community.
-- One job = one project with `area: samaj-seva`; `add.py` puts it in `projects/` here and it shows in the table below. Small jobs can be a single note in `execution/`.
+- One job = one project in that person's folder; it shows in the table below.
 - The person I helped gets a note in `15-People/`.
 - Code stays outside the brain (websites in `E:\web-site\`, cloned repos in `E:\It-Project\`); the note says where.
 - Paid jobs do **not** go here: they go in [[35-Work-for-Others/clients/Clients|Clients]].
 
 ## How to add
-- New job: `python 90-System/tools/add.py new project "Name of the job" --area samaj-seva --summary "..."`
-- A task for a job: `python 90-System/tools/add.py new task "..." --area samaj-seva`
-- A small finished job: `python 90-System/tools/add.py new note "..." --business samaj-seva --section execution`
+- New person: `python 90-System/tools/add.py new friend "Full Name"` (`--group family` or `community` for others)
+- New job: `python 90-System/tools/add.py new project "Name of the job" --area <full-name> --summary "..."`
+- A task or decision for that job: `python 90-System/tools/add.py new task "..." --project <job>`
 - Or just tell the AI: "add this to Samaj Seva: …"
 
 ## Jobs
@@ -46,7 +45,7 @@ Up: [[35-Work-for-Others/Work for Others|Work for Others]]
 filters:
   and:
     - 'type == "project"'
-    - 'area == "samaj-seva"'
+    - file.inFolder("35-Work-for-Others/samaj-seva")
 views:
   - type: table
     name: Jobs
@@ -61,7 +60,7 @@ views:
 filters:
   and:
     - 'type == "task"'
-    - 'area == "samaj-seva"'
+    - file.inFolder("35-Work-for-Others/samaj-seva")
     - 'state != "done"'
     - 'state != "canceled"'
 views:

@@ -33,6 +33,9 @@ TYPES = {'index', 'hot', 'dashboard', 'business', 'idea', 'person', 'goal', 'sco
          'profile', 'history', 'registry', 'rules', 'schema', 'guide', 'journal', 'journal-period', 'course', 'pattern',
          'script', 'activity'}   # add a new type here AND in 90-System/schema.md
 BIZ_ROOTS = {'30-Ventures': 'own', '35-Work-for-Others': 'work-for', '35-Work-for-Others/clients': 'client'}   # folder -> its relationship
+BIZ_ROOTS.update({f'30-Ventures/{p.parent.name}/clients': 'client' for p in sorted((VAULT / '30-Ventures').glob('*/clients'))
+                  if p.is_dir() and not p.parent.name.startswith('_')})   # a venture's clients, one module each (Parth 2026-12-15)
+BIZ_ROOTS.update({f'35-Work-for-Others/samaj-seva/{g}': 'work-for' for g in ('friends', 'family', 'community')})   # one folder per person
 def biz_root(r):   # '35-Work-for-Others/clients/trivara/Trivara.md' -> '35-Work-for-Others/clients'
     return next((k for k in sorted(BIZ_ROOTS, key=len, reverse=True) if r.startswith(k + '/') and r.count('/') == k.count('/') + 2), None)
 def area_values():   # venture, work-for and client folder names + me + all
@@ -42,6 +45,10 @@ KIND_DIRS = {'task': 'tasks', 'project': 'projects', 'decision': 'decisions'}
 def home_dir(kind_dir, area):   # where a task/project/decision with this area must live (Parth 2026-12-14)
     if area in ('me', 'all'): return f'40-Action/{kind_dir}'
     return next((f'{k}/{area}/{kind_dir}' for k in sorted(BIZ_ROOTS, key=len, reverse=True) if (VAULT / k / area).is_dir()), None)
+def in_home(r, kind, want):   # its own section, or the same section inside a project folder; a project note may be its folder's own note
+    here, (home, section) = Path(r).parent.as_posix(), want.rsplit('/', 1)
+    inside = re.escape(home) + r'(/projects/[^/]+)+'
+    return here == want or bool(re.fullmatch(f'{inside}/{section}', here)) or (kind == 'project' and bool(re.fullmatch(inside, here)))
 ACTIVITY_PATH = re.compile(r'^40-Action/activity/(\d{4}-\d{2}-\d{2})\.md$')
 JOURNAL_PATH = re.compile(r'^10-Me/journal/(\d{4})/(\d{4}-\d{2})/(\d{4}-\d{2}-\d{2})\.md$')
 def journal_errors(r, meta, areas):   # one entry per day, filed as 10-Me/journal/YYYY/YYYY-MM/YYYY-MM-DD.md
@@ -153,8 +160,8 @@ def check():
                 if meta.get('type') in ('business', 'idea') and (meta.get('stage') or '') not in STAGES: errs.append(f'{r}: bad stage {meta.get("stage")}')
                 if meta.get('type') == 'business' and meta.get('relationship') not in RELS: errs.append(f'{r}: bad relationship')
                 if meta.get('type') == 'business' and meta.get('relationship') in RELS and biz_root(r) and BIZ_ROOTS[biz_root(r)] != meta.get('relationship'):
-                    want = next(k for k, v in BIZ_ROOTS.items() if v == meta.get('relationship'))
-                    errs.append(f'{r}: relationship "{meta.get("relationship")}" belongs in {want}/')
+                    want = ' or '.join(f'{k}/' for k, v in BIZ_ROOTS.items() if v == meta.get('relationship'))
+                    errs.append(f'{r}: relationship "{meta.get("relationship")}" belongs in {want}')
                 if not meta.get('summary') and meta.get('type') != 'source': warns.append(f'{r}: no summary (one line: what this file holds)')
                 if 'Up:' not in body and r not in ROOT_OK: warns.append(f'{r}: no Up: link')
                 if meta.get('type') not in TYPES: warns.append(f'{r}: unknown type "{meta.get("type")}" (allowed types: 90-System/schema.md)')
@@ -163,7 +170,7 @@ def check():
                 if meta.get('type') in ('task', 'project', 'decision') and not meta.get('area'): warns.append(f'{r}: {meta.get("type")} has no area')
                 if meta.get('type') in KIND_DIRS and meta.get('area') in AREAS:
                     want = home_dir(KIND_DIRS[meta['type']], meta['area'])
-                    if want and Path(r).parent.as_posix() != want:
+                    if want and not in_home(r, meta['type'], want):
                         errs.append(f'{r}: a {meta["type"]} for {meta["area"]} belongs in {want}/ (business work lives in its own folder)')
                 if meta.get('type') == 'activity':
                     m = ACTIVITY_PATH.match(r)
@@ -214,6 +221,10 @@ def check():
         sys.path.insert(0, str(Path(__file__).parent)); import learning
         errs += learning.problems()
     except Exception as _e: warns.append(f'learning links not checked: {_e}')
+    try:   # one thing, one folder (modules.py, Parth 2026-12-15)
+        import modules
+        errs += modules.problems(); warns += modules.lookalikes()
+    except Exception as _e: warns.append(f'modules not checked: {_e}')
     try:   # every link goes both ways (links.py, Parth 2026-12-14)
         import links
         errs += links.problems()

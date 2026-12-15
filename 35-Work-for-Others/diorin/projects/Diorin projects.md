@@ -16,14 +16,18 @@ Up: [[Diorin|Diorin]]
 ```base
 filters:
   and:
-    - file.inFolder("35-Work-for-Others/diorin/projects")
     - 'type != "index"'
+    - or:
+        - and:
+            - file.inFolder("35-Work-for-Others/diorin")
+            - 'type == "project"'
 views:
   - type: table
-    name: In this folder
+    name: All projects
     order:
       - title
       - summary
+      - file.folder
       - updated
     sort:
       - property: updated

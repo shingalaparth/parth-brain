@@ -26,16 +26,21 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 ```base
 filters:
   and:
-    - file.inFolder("35-Work-for-Others/diorin/evidence")
     - 'type != "index"'
+    - or:
+        - file.inFolder("35-Work-for-Others/diorin/evidence")
+        - and:
+            - file.inFolder("35-Work-for-Others/diorin")
+            - 'type == "evidence"'
     - not:
         - file.inFolder("35-Work-for-Others/diorin/evidence/sources")
 views:
   - type: table
-    name: In this folder
+    name: All evidence
     order:
       - title
       - summary
+      - file.folder
       - updated
     sort:
       - property: updated

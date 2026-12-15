@@ -25,7 +25,7 @@ Goal (Parth 2026-12-14): he gives a video, it comes out fast, with few changes. 
 3. **Ask every question once** (script, voice for a new avatar, offer, how many files) and give a time estimate. List the deliverables and their count.
 4. **One sample, about 10 s:** real voice, captions, music, 2-3 clips. Send it and wait for his yes.
 5. **Build all** (never stop after one when several were approved), check, render, run the checks in section 8, send each file as soon as it is ready.
-6. **Save** the Decision and the project note. Delete only what he names.
+6. **Save** the Decision and the project note **in that video set's own folder** (one thing, one folder): `add.py new decision "…" --project avatar-4-status-girl`; a new avatar or set first gets `add.py new project "Avatar 5 …" --area diorin --match avatar-5`. Delete only what he names.
 
 ### A change means the smallest redo
 | He changes | Redo | Never |

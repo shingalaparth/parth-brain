@@ -5,7 +5,7 @@ type: hot
 summary: What is live at MLabs right now — ads, clients, Parth's open work — read before making any MLabs video.
 status: active
 created: 2026-11-03
-updated: 2026-12-13
+updated: 2026-12-15
 visibility: private
 ---
 Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
@@ -32,6 +32,7 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
   - **Solent Maritime:** agreed in principle 2026-10-12, not signed. Signing was due by 2026-10-31.
   - **New SEO leads (2026-10-14, research done, nothing promised):** JK Industries (JK Vibratory Motors) and Awqaf Dubai.
   - **Argoned:** a draft growth approach to send.
+  - **Pardewale (client Hardik), started 2026-12-15 (owner-confirmed):** curtain maker, pardewale.in. Start at [[Pardewale]] · [[Pardewale hot|hot]] · [[pardewale-marketing-plan-v1|marketing plan v1]] · [[2026-12-15-pardewale-website-snapshot|website snapshot]]. Research done 2026-12-15 ([[pardewale-research-summary-and-key-points|summary]]); waiting on Hardik's answers.
 - **Goal "3 MLabs clients by Oct 31"** (board ML-04) was marked at risk. Whether it was met is unknown.
 
 ## Avatars (planning, 2026-11-30)
@@ -41,6 +42,9 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 - **Reported (Mehul's brain, to 2026-11-02):** the ads had 4 audits booked, 0 proposals and 0 wins, and the lead's business type was blank on almost all of them. Newer than the ad figures below.
 
 - [[mlabs-r1-ai-agents-meeting-reel|R1 AI agents meeting reel]] (2026-12-09): Parth's meeting with 4 AI agents, agent answers in ElevenLabs voices with room sound. Demo figures, not real results. 2026-12-13: continues from the simple captions version; adding a Business Brain + book-a-call ending and making it smaller ([[2026-12-13-r1-meeting-reel-continues-with-the-simple-captions-version|decision]]); v4 built (58.6 s, Business Brain + book-a-call ending), awaiting Parth's review. Full voice cleaning was too much; 60% clear is final; version 5 adds bees to the ending and fixes the first line; a trial version 6 with only a POV line 'Meeting in 2027' is built ([[2026-12-13-r1-meeting-reel-trial-version-uses-only-a-pov-line|decision]]); trial hook is now Parth's own '2027 meetings / 4 departments' line ([[2026-12-13-r1-trial-reel-pov-hook-is-meetings-in-2027-and-4-departments|decision]]); version 7 uses the real recorded voice with no pings ([[2026-12-13-r1-reel-uses-the-real-recorded-voice-and-no-ping-sounds|decision]]); only version 5 was kept at cleanup ([[2026-12-13-r1-meeting-reel-keeps-only-version-5|cleanup decision]]) ([[2026-12-13-r1-meeting-reel-voice-is-final-at-60-percent-clear|decision]]).
+
+- **Focus (2026-12-15):** sell the Business Brain; scripts must not look like AI ads ([[2026-12-15-mlabs-content-focus-is-selling-the-business-brain|decision]]). Draft script: [[business-brain-ad-script-ask-chatgpt-who-your-customer-is|ask ChatGPT who your customer is]].
+- **ChatGPT overview (2026-12-15):** paste [[mlabs-business-overview-for-chatgpt|the plain business overview]], no names, no writing instructions ([[2026-12-15-mlabs-chatgpt-overview-is-plain-business-facts-with-no-names|decision]]).
 
 ## My open work
 - [[30-Ventures/mlabs-growth/tasks/2026-10-22-mlabs-v3-alternate-videos|V3 alternate videos]]: check whether V09–V15 already cover it.
