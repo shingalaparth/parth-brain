@@ -5,7 +5,7 @@ type: hot
 summary: What is live right now across all businesses, what is overdue, and what is still unknown.
 status: active
 created: 2026-10-13
-updated: 2026-12-14
+updated: 2026-12-15
 visibility: private
 ---
 # Hot — what is live now
@@ -33,6 +33,7 @@ visibility: private
 - **[[35-Work-for-Others/samaj-seva/friends/rumit-dihora/projects/rumit-dihora-portfolio-website/rumit-dihora-portfolio-website|Rumit Dihora portfolio website]]** ([[15-People/rumit-dihora|Rumit]], friend): live at https://rumit-portfolio.vercel.app (2026-12-13). Rumit's review changes published (`d4873be`); a 2-second name opening screen and a compact dark About panel published (`e888aea`). Waiting on their OK and their videos. Code: `E:\It-Project\rumit-portfolio`, private repo `shingalaparth/rumit-portfolio`.
 
 ## Personal videos
+- **[[2026-12-15-saffron-valley-video-for-satyam-jasani|Saffron Valley video]]** for [[15-People/satyam-jasani|Satyam]] (2026-12-15): first 9:16 cut with music only built (57.5 s); not yet seen by Satyam; 4 road names still missing (none shown); the client wants it fast.
 - **[[many-hands-cinematic-reel|Many hands cinematic reel]]** (2026-12-11): version 2 delivered, a 5 s hand part in my real room like the reference (the 19 s cinematic version was not what I wanted). Waiting for my feedback.
 
 ## Cloned projects (code in `E:\It-Project`)

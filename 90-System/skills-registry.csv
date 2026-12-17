@@ -19,9 +19,12 @@ meta-launch,all,mehul,skipped,2026-11-03,727a6cd93c99a8fc,,Skipped 2026-10-13: M
 meta-research,all,mehul,modified,2026-12-14,62a9085960541d31,d23eef0b592b1e54,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
 meta-scaling-optimizer,all,mehul,skipped,2026-11-03,a23f7f8719bbda89,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 mlabs-analytics,mlabs-growth,mehul,modified,2026-12-15,266cdb76399c8923,508fd77699424263,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
-mlabs-motion-edit,mlabs-growth,own,own,2026-12-14,,94a1b1eee43f1a15,Built 2026-10-14 from Parth's MLabs edits; scripts moved to 30-Ventures/mlabs-growth/scripts (2026-12-14)
+mlabs-client-research,mlabs-growth,own,own,2026-12-16,,cd0aeb92a9ae679e,"Draft, temporary: the Pardewale client-research flow; organise later"
+mlabs-motion-edit,mlabs-growth,own,own,2026-12-17,,147085fcb64743ab,"2026-12-17: rule 22 (filmed first line + generated voice), scripts/r4 pipeline added"
 mlabs-revenue,mlabs-growth,mehul,modified,2026-12-15,ab7b763ffaed67f0,ffd4d34d94083046,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
+pc-cleanup,all,own,own,2026-12-17,,cf07204eb3aa03bb,"Parth's own PC cleanup skill (C drive, Windows). Built 2026-12-17 from the 2026-12-11 cleanup rounds. Not for any business. Scripts: scan-c, clean-tier1 (dry run by default), admin-tier2 (elevated), scan-tree. Keep-list: Chrome profiles, Zoom, /watch, CapCut 3.9.0 installer."
 project-orientation,all,mehul,skipped,2026-11-03,6341bee5b14b8155,,Skipped 2026-10-13: Mehul's own or changes ad accounts
+prompt-upgrade,all,mehul,same,2026-12-17,47d81401fe3ee226,f00c5da76dbc6ec1,
 running-ai-app-pipeline,all,mehul,skipped,2026-11-03,6602aa0076b81499,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 running-daily-ai-trend-scan,all,mehul,skipped,2026-11-03,8b9834b8f7591fe2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 running-diorin-weekly-cycle,all,mehul,skipped,2026-11-03,4a9807185a3a52c2,,Skipped 2026-10-13: Mehul's own or changes ad accounts

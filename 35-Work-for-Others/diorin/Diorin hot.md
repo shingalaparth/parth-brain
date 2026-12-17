@@ -12,6 +12,13 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
 
+## Static ads: mangalsutra (2026-12-17, prompts ready, no image made yet)
+- Rose #BC8A97 background, Phitku reference layout; paste-ready prompts for [[static-ad-prompt-mangalsutra-married-woman|married woman]] and [[static-ad-prompt-mangalsutra-burned-once|burned once]]; attach the reference + a real product photo. Offer read on diorin.com 2026-12-17: any 2 for 699. -> [[2026-12-17-diorin-static-mangalsutra-ads-use-the-brand-rose-background|decision]]
+
+- 2026-12-17: box static prompt ready (any 3 mangalsutras for 999, 1:1), box prices rechecked live: [[static-ad-prompt-mangalsutra-box-any-3-for-999]]
+
+- 2026-12-17: mangalsutra static ads made in Flow (4 new + earlier batch), waiting for Parth's pick; not downloaded or published: [[2026-12-17-2026-12-17-mangalsutra-static-creatives-in-google-flow]]
+
 ## Video editing workflow (2026-12-14)
 Use the updated `diorin-video-editing` skill for every Diorin video: `new_job.sh` intake, one 10 s sample, then all; sound changes without re-render.
 
@@ -62,6 +69,7 @@ Use the updated `diorin-video-editing` skill for every Diorin video: `new_job.sh
 - **diorin.com offer:** "Diwali Sale is live — jewellery starting at just ₹399"; product pages show compare-at strikes (most 57–86% OFF); mangalsutras "any 2, lower-priced free".
 - **54 ad videos made:** READY-25 (25), BATCH-2 (28), MOTION-01 (1) in `E:\Z temps\Diorin Creative\_edits\`. Plus 2 Mac-era tests (`V-GIFT\TEST-01.mp4`, `V-DW\V-DW-I-02-pearlbar-final.mp4`).
 - **Influencer video 1 (Sakshi), 2026-12-11:** low voice replaced by AI voice Diljit (ElevenLabs), picture untouched, `Influencer\\1\\Sakshi - AI voice.mp4`; waiting for Parth to listen. [[2026-12-11-influencer-sakshi-video-ai-voice-replaces-low-voice]]
+- **R3 endless zoom reel, 2026-12-16:** `Content diorin\\R3\\FINAL\\Diorin R3 - endless zoom.mp4`, accepted by Parth 2026-12-16. [[2026-12-16-diorin-r3-endless-zoom-reel]]
 - **Registry (source of truth):** `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv` — check before every new video. Snapshot: [[35-Work-for-Others/diorin/evidence/video-registry-snapshot-2026-10-13.csv|csv]].
 - **Footage left:** ≈30 fully-different videos ([[35-Work-for-Others/diorin/strategy/remaining-footage-backlog|backlog]]). No footage: mangalsutra, H Charm, Elegant Crystal Drop (worn), new arrivals.
 - **Waiting on owner:** see Waiting view in [[HOME|Home]].

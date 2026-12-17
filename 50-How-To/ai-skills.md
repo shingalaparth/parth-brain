@@ -5,7 +5,7 @@ type: index
 summary: Every AI skill Claude and Codex use in this brain — what it does, which business it is for, where it came from, and how to add or update one.
 status: active
 created: 2026-11-03
-updated: 2026-12-15
+updated: 2026-12-17
 visibility: private
 ---
 Up: [[50-How-To/How-To|How-To]]
@@ -26,8 +26,11 @@ Up: [[50-How-To/How-To|How-To]]
 | `meta-audit` | all | Mehul's brain | changed by Parth | Audit a Meta (Facebook/Instagram) ad account and return scale / hold / stop verdicts per ad, adset and campaign, plus a breakeven ROAS guard, account structure drift and creative fatigue flags. | 2026-12-14 |
 | `meta-research` | all | Mehul's brain | changed by Parth | Research and write Meta (Facebook/Instagram) ad creative briefs for a new campaign or a creative refresh. | 2026-12-14 |
 | `mlabs-analytics` | mlabs-growth | Mehul's brain | changed by Parth | Fetch MLabs performance from Instagram AND YouTube, pair the same video across both platforms, append a dated snapshot, refresh the per-script performance blocks, and rebuild "what is working". | 2026-12-15 |
-| `mlabs-motion-edit` | mlabs-growth | Parth (own) | Parth's own | Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and Meta-ad creatives in the approved "yellow 3D" style. | 2026-12-14 |
+| `mlabs-client-research` | mlabs-growth | Parth (own) | Parth's own | Full research for a new client or brand (temporary draft, 2026-12-16) - say back and wait for yes, read the website, find competitors, count their live Meta ads, keep only the valuable ones, customer problems and avatars, lanes and first creatives, plan and verdict, then a client-safe report and PDF. | 2026-12-16 |
+| `mlabs-motion-edit` | mlabs-growth | Parth (own) | Parth's own | Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and Meta-ad creatives in the approved "yellow 3D" style. | 2026-12-17 |
 | `mlabs-revenue` | mlabs-growth | Mehul's brain | changed by Parth | Review mlabs leads, product revenue, brand-service pipeline and customer feedback; write a dated weekly decision note. | 2026-12-15 |
+| `pc-cleanup` | all | Parth (own) | Parth's own | Free up space on Parth's Windows PC (the C drive) and tune it safely - scan what is using space, clear caches that regenerate, run admin steps (Windows temp, Update cache, DISM, pagefile), with a keep-list and a dry run before anything is deleted. | 2026-12-17 |
+| `prompt-upgrade` | all | Mehul's brain | same as Mehul | Turn Parth's rough request into a clear brief with the Prompting Master Brain, show the brief, then do the work. | 2026-12-17 |
 | `verification-before-shipping` | all | Mehul's brain | changed by Parth | Use before delivering ANY output containing facts, numbers, claims, or recommendations - final check, verify, fact-check, before sending, before shipping, is this accurate, review my work, QA, sanity check. | 2026-12-14 |
 | `watch` | all | Parth (own) | Parth's own | Use ONLY when Parth explicitly says "use watch" or types /watch (Parth 2026-12-04); for any other video, watch it manually (yt-dlp download, ffmpeg frames, ffmpeg audio + transcription) without this skill. | 2026-12-04 |
 

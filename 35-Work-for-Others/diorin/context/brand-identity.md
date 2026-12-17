@@ -40,3 +40,10 @@ The look every Diorin video/static must follow. Read from the logo files and dio
 - Hook card top band (y≈250), offer pill under it, price card top or bottom (whichever doesn't cover the product), strip `COD · Free delivery · 5-day exchange` bottom-left, cream logo bottom-right.
 - Keep the bottom ~20% clear of key text (Stories UI).
 - End card (3 s): cream background, rose logo, product still in rose frame, price + strike + % OFF badge, rose button "Shop now · diorin.com", "Trusted by 2 Lakh+ customers".
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-17-diorin-static-mangalsutra-ads-use-the-brand-rose-background|Diorin static mangalsutra ads use the brand rose background with white and the reference before-after layout]]
+- [[static-ad-prompt-mangalsutra-burned-once|Static ad prompt - mangalsutra - burned once]]
+- [[static-ad-prompt-mangalsutra-married-woman|Static ad prompt - mangalsutra - married woman]]
+<!-- /links.py -->

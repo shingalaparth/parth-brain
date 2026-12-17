@@ -17,6 +17,9 @@ Up: [[Diorin evidence|Diorin — Evidence]]
 **Source (measured, 2026-12-09):** read-only Shopify Admin query through the connector for diorin.com. Nothing was changed. How the customer picks the pieces, and whether the pages are linked in the site menu, was **not checked**. The live site blocked a direct fetch (403) the same day.
 **Correction (same day, later):** the first search of Mehul's brain missed it because the vault had been pulled only up to 8 Dec. After the pull of 9 Dec 23:26, the offer is in Mehul's brain (see "What Mehul's brain says" below).
 
+## Live check (measured, 2026-12-17, diorin.com home page)
+- Jewellery box: any 2 for 1,299; 3 for 1,799 plus one free; 5 for 2,499 plus one free. Mangalsutra box: 3/4/5 for 999/1,199/1,399. Same prices as 9 Dec.
+
 ## What Mehul's brain says (reported, read 2026-12-09 night)
 Files: `01-Diorin/Diorin/Creative/2026-12-09-week2-creative-brief.md` (the "jewellery box offer") and `.../ads-research/campaign-plans/2026-12-07-jewellery-set-builder-and-mystery-box-offer.md` (the 7 Dec brainstorm; its draft ladder Any 2 ₹999 / 3 ₹1,299 / 4 ₹1,599 is **not** what was built).
 - **Jewellery box offer:** 4 pieces ₹1,799 (any 3 + 1 free), and Any 5 ₹2,499 + 1 free (about ₹450 and ₹417 a piece, computed). This matches the Shopify Jewelry Box variants "3 Pieces + Free Jewelry" and "5 Pieces + Free Jewelry". The 2-piece ₹1,299 variant is not in the brief.
@@ -51,4 +54,5 @@ Files: `01-Diorin/Diorin/Creative/2026-12-09-week2-creative-brief.md` (the "jewe
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
 - [[2026-12-10-avatar-3-mansi-six-videos|Avatar 3 Mansi six videos]]
 - [[2026-12-11-avatar-4-status-girl-three-videos-plan|Avatar 4 status girl - three videos plan]]
+- [[static-ad-prompt-mangalsutra-box-any-3-for-999|Static ad prompt - mangalsutra box any 3 for 999]]
 <!-- /links.py -->

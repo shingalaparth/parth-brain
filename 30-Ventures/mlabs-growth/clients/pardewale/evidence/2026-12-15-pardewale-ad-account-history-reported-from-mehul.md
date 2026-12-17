@@ -39,6 +39,6 @@ The research of 2026-12-15 matches the audit: the missing piece is creative (vid
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
-- [[2026-12-15-pardewale-competitors-and-meta-ads|Pardewale competitors and Meta ads]]
+- [[pardewale-final-report|Pardewale final report]]
 - [[2026-12-15-pardewale-website-analysis|Pardewale website analysis]]
 <!-- /links.py -->

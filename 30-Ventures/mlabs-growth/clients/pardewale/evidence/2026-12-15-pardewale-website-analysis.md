@@ -58,9 +58,10 @@ Best selling 219 · Carpets and Area Rugs 74 · Linen Sheer Printed 52 · 100% P
 WhatsApp and phone on the site; Instagram @pardewale.in and Facebook pardewale.in in the footer (not opened). IndiaMART profile: https://m.indiamart.com/pardewale ("Pardecor and Furnishfab LLP", Surat; GST shown there; its mentor name differs from Hardik's, so not confirmed as his firm).
 
 ## Namesake warning (seen)
-Another business uses the same words: page "pardewale" in Lucknow, site pardewaledecor.in, ads with a Lucknow phone number. It is not Hardik's. See [[2026-12-15-pardewale-competitors-and-meta-ads|competitors and Meta ads]].
+Another business uses the same words: page "pardewale" in Lucknow, site pardewaledecor.in, ads with a Lucknow phone number. It is not Hardik's. See [[2026-12-15-pardewale-competitor-list|competitor list]].
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[pardewale-final-report|Pardewale final report]]
 - [[pardewale-research-summary-and-key-points|Pardewale research summary and key points]]
 <!-- /links.py -->

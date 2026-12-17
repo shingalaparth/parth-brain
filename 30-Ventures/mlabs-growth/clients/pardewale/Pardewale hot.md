@@ -6,7 +6,7 @@ summary: "What is live at Pardewale right now."
 up: "[[Pardewale|Pardewale]]"
 status: active
 created: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-16"
 visibility: private
 ---
 Up: [[Pardewale|Pardewale]]
@@ -14,7 +14,9 @@ Up: [[Pardewale|Pardewale]]
 # Pardewale hot
 
 ## Live now
-- **2026-12-15:** research done (website, competitors, their Meta ads, platforms) and saved: [[pardewale-research-summary-and-key-points|research summary]] · [HTML pack](evidence/2026-12-15-pardewale-research-links.html).
+- **2026-12-16, 3:00 to 3:30 PM IST:** Review Meeting 1 with Pardewale.in, [Google Meet](https://meet.google.com/iqh-tpgg-kkm) (reported: invite pasted by me on 2026-12-16; outcome not recorded yet).
+- **2026-12-15 (read this first):** [[pardewale-final-report|final report]] ([HTML](strategy/2026-12-15-pardewale-final-report.html)) ([PDF for the client](strategy/Pardewale-Competitor-Research-and-Marketing-Plan-2026-12-15.pdf), [competitors file](evidence/2026-12-15-pardewale-competitors.html); not yet sent): 12 competitors that matter, customer problems, avatars, lanes, first creatives, plan, verdict. Built from saved evidence only.
+- **2026-12-15:** [competitors only, one file](evidence/2026-12-15-pardewale-competitors.html) · [[2026-12-15-pardewale-competitor-list|note]]: 486 names, top 10 by live Meta ads read ad by ad (seen 2026-12-15). Website saved; **YouTube / Reddit / Instagram / Facebook research is still to do properly** (Parth asked for it to be said back first). Older summary (contains my guesses, being replaced):  [[pardewale-research-summary-and-key-points|research summary]] · [HTML pack](evidence/2026-12-15-pardewale-research-links.html).
 - Hardik has **0 live ads** (paused since 2026-10-05, reported). Mehul told the client first ads would start the week of 2026-12-14 (reported).
 - Heads-up: a different "pardewale" page (Lucknow, pardewaledecor.in) runs ads. Not Hardik.
 

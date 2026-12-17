@@ -14,7 +14,7 @@ Up: [[Pardewale strategy|Pardewale strategy]]
 
 # Pardewale research summary and key points
 
-**Date:** 2026-12-15. Built from: [[2026-12-15-pardewale-website-analysis|website analysis]] · [[2026-12-15-pardewale-competitors-and-meta-ads|competitors and Meta ads]] · [[2026-12-15-pardewale-platform-research|platform research]] · [[2026-12-15-pardewale-ad-account-history-reported-from-mehul|ad account history (reported)]]. One page with every link: [HTML research pack](2026-12-15-pardewale-research-links.html). This replaces the guesses in [[pardewale-marketing-plan-v1|marketing plan v1]] where they differ (see the last section).
+**Date:** 2026-12-15. Built from: [[2026-12-15-pardewale-website-analysis|website analysis]] · [[2026-12-15-pardewale-competitor-list|competitor list]] · [[2026-12-15-pardewale-platform-research|platform research]] · [[2026-12-15-pardewale-ad-account-history-reported-from-mehul|ad account history (reported)]]. One page with every link: [HTML research pack](2026-12-15-pardewale-research-links.html). This replaces the guesses in [[pardewale-marketing-plan-v1|marketing plan v1]] where they differ (see the last section).
 
 ## The business in one paragraph (reported and seen)
 Pardewale is a Surat curtain maker selling made-to-measure curtains (the volume), sheers, roller and roman blinds, hand-tufted wool rugs and wallpaper through a Shopify store, free shipping, made to order in 4 to 5 days, with WhatsApp for custom orders. 321 products. Curtains cost ₹499 to about ₹1,300 per panel. "Since 2004" and "500+ projects" are the site's own claims; the maker may be "Pardecor and Furnishfab LLP" (unconfirmed).
@@ -57,3 +57,8 @@ Sam Piliero lesson 1: P1 one avatar, P2 several angles, P4 concept plus offer, *
 - Confirmed by data: made-to-order custom size, WhatsApp as a sales path, per-panel pricing, discount-heavy store, video gap.
 - New: the namesake page, the real Apr to Oct results and structure (reported), the competitor set and their ad formats, the IndiaMART maker profile, the best-seller order (printed, embossed and sheer curtains).
 - Still unknown: goal, budget, margin, COD, returns, ratings, MLabs scope and price. See [[2026-12-15-get-answers-from-hardik-before-ads-start|questions for Hardik]].
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[pardewale-final-report|Pardewale final report]]
+<!-- /links.py -->

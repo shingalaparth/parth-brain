@@ -147,14 +147,15 @@ def areas():
 
 _STEMS = None
 def _stem_count(stem):
-    """How many notes share this file name (archive and tool folders ignored); cached per run."""
+    """How many files share this name, any type and any case, as brain.py counts them (archive and tool folders ignored); cached per run."""
     global _STEMS
     if _STEMS is None:
         _STEMS = {}
-        for f in VAULT.rglob('*.md'):
+        for f in VAULT.rglob('*'):
+            if not f.is_file(): continue
             if {'.git', '.obsidian', '99-Archive', '.claude', '.agents'} & set(f.relative_to(VAULT).parts): continue
-            _STEMS[f.stem] = _STEMS.get(f.stem, 0) + 1
-    return _STEMS.get(stem, 0)
+            _STEMS[f.stem.lower()] = _STEMS.get(f.stem.lower(), 0) + 1
+    return _STEMS.get(stem.lower(), 0)
 
 
 def link(p, label=None):

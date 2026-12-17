@@ -5,7 +5,7 @@
 This vault holds Parth's personal life, goals (millionaire goal), learning, businesses (own: MLabs Growth, HiveBundles; work-for: Diorin), projects and future ventures. Plain Markdown + YAML properties, viewed in Obsidian.
 
 ## Read before any task
-1. This file → `90-System/how-to-add-data.md` (where every kind of data goes) → `90-System/operating-rules.md` (full rules) → `90-System/mistakes.md` (what went wrong before) → root `HOT.md` (what is live) → the folder note of the area you work in (named after the folder, e.g. `30-Ventures/mlabs-growth/MLabs Growth.md`). Humans start at `HOME.md`; folder map: `MAP.md`; Parth's routine (daily → yearly) and the phrases he uses: `HOW TO USE.md`.
+1. This file → `90-System/how-to-add-data.md` (where every kind of data goes) → `90-System/operating-rules.md` (full rules) → `90-System/mistakes.md` (what went wrong before; includes the research rule) → root `HOT.md` (what is live) → the folder note of the area you work in (named after the folder, e.g. `30-Ventures/mlabs-growth/MLabs Growth.md`). Humans start at `HOME.md`; folder map: `MAP.md`; Parth's routine (daily → yearly) and the phrases he uses: `HOW TO USE.md`.
 2. Work on Diorin videos? Also read `35-Work-for-Others/diorin/Diorin hot.md` and the live registry `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv`. MLabs videos? Read `30-Ventures/mlabs-growth/MLabs Growth hot.md`. Journal ("journal: today I …")? Read `10-Me/journal/Journal.md` and follow its rules.
 
 ## Don't repeat the same mistake (Parth 2026-12-15, owner-confirmed)
@@ -15,6 +15,15 @@ When Parth corrects something, the job is not only that one thing. In the same t
 3. **Change the rule or the tool** that allowed it. If a check can catch it, add the check (`brain.py`, `modules.py`, `add.py`).
 4. **Add a line to [[mistakes|Don't repeat these mistakes]]** (`90-System/mistakes.md`). Read that list before creating, moving or restructuring anything.
 5. **His words beat an existing rule.** If a rule does not fit what he describes, the rule is what changes. Never use a rule as the reason to do something else.
+
+## Research rule (Parth 2026-12-15, owner-confirmed)
+For **all research**, in this order:
+1. **Say back first.** Before any research I write what I understand: what he wants, what I will open and look at, what I will not do, what I may not be able to see, and the questions I need answered. Then I **wait for his "yes"**. Only after yes do I start.
+2. **Evidence only.** A research report has only what was **seen, read, watched or measured**. Every statement has a source link, a date and how it was seen (seen / read / watched / measured / reported by someone else, named). **Links alone are not research:** open the page, watch the video, read the thread, then write what it says.
+3. **No assumptions, no AI guesses.** What could not be seen (blocked page, no access, not found) is written as "not seen" with the reason. Never fill the gap.
+4. **Ideas come last and separate** ("what we can do"). Each idea points to the evidence for it; an idea with no evidence is dropped.
+5. **Numbers from another brain** (for example Mehul's audits) are labelled "reported by Mehul" with the source path, unless re-checked at the source.
+Why: the first Pardewale research (2026-12-15) was links plus my own guesses ([[mistakes|mistakes list]]).
 
 ## The save transaction (every AI, every time)
 1. Resolve whose information and authority this is (Parth? which company: his own ventures are in `30-Ventures/<company>/` (`relationship: own`); businesses he works for are in `35-Work-for-Others/<company>/` (`work-for`, e.g. Diorin); a client of a venture is in `30-Ventures/<venture>/clients/<client>/` (`client`, e.g. Pardewale in MLabs Growth); Parth's own personal freelance clients are in `35-Work-for-Others/clients/<client>/` (`client`, e.g. Trivara). **If Parth names a venture ("in MLabs", "for HiveBundles"), it goes in that venture.**).
@@ -87,6 +96,7 @@ When Parth replaces or changes something (a script version, a plan, a fact, an o
 - **Git: no commits and no push** unless Parth asks in that request (Parth 2026-11-03). Backup remote: private repo `shingalaparth/parth-brain`; never make it public. Never write in or push Mehul's brain (it has a GitHub remote).
 - Sharing, publishing, messaging, spending, account changes: need Parth's explicit OK for that action.
 - **Money data is private (Parth 2026-11-24, `40-Action/decisions/2026-11-24-money-data-stays-private.md`):** bank statements, Money Manager exports, balances, income, money reports and who owes whom are never shared, sent, published (no Artifact or link), uploaded or made `shareable`. Raw files and full reports stay outside the brain in `D:\App data\Money\`; the brain keeps only summaries (no account, card, IFSC or UPI numbers, no references and no transaction lists; amounts and totals are fine). Parth sends any money message himself.
+- **No real business data in public content (Parth 2026-12-15, `40-Action/decisions/2026-12-15-no-real-business-data-in-public-videos-or-scripts-blur-numbe.md`):** a script or video meant for the public never carries real spend, sales, orders, ROAS, cost per purchase, account IDs, or client and contact names. Spoken and written numbers are published offers or are labelled demo. In a screen recording every number and name is blurred, cropped or cut (popups and notifications too), and the rendered frames are read back before sending. Each script note has a "Show, blur, cut" list.
 - Archive, never delete (`99-Archive/`). Large media stays outside the vault; notes point to it.
 - One note per task, in its home (the business's or project's `tasks/`, or `40-Action/tasks/` for `me`/`all`); `40-Action/tasks/Tasks.md` lists them all. No second editable task list anywhere (not Notion, not paper).
 - People: `15-People/<name>.md`. Never edit inside `<!-- from-mehul:... -->` blocks; after a pull of Mehul's brain run `python 90-System/tools/people.py refresh`. Never copy Mehul's `04-Me/`.

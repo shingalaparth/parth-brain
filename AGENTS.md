@@ -5,7 +5,7 @@
 This vault holds Parth's personal life, goals (millionaire goal), learning, businesses (own: MLabs Growth, HiveBundles; work-for: Diorin), projects and future ventures. Plain Markdown + YAML properties, viewed in Obsidian.
 
 ## Read before any task
-1. This file → `90-System/how-to-add-data.md` (where every kind of data goes) → `90-System/operating-rules.md` (full rules) → `90-System/mistakes.md` (what went wrong before) → root `HOT.md` (what is live) → the folder note of the area you work in (named after the folder, e.g. `30-Ventures/mlabs-growth/MLabs Growth.md`). Humans start at `HOME.md`; folder map: `MAP.md`; Parth's routine (daily → yearly) and the phrases he uses: `HOW TO USE.md`.
+1. This file → `90-System/how-to-add-data.md` (where every kind of data goes) → `90-System/operating-rules.md` (full rules) → `90-System/mistakes.md` (what went wrong before; includes the research rule) → root `HOT.md` (what is live) → the folder note of the area you work in (named after the folder, e.g. `30-Ventures/mlabs-growth/MLabs Growth.md`). Humans start at `HOME.md`; folder map: `MAP.md`; Parth's routine (daily → yearly) and the phrases he uses: `HOW TO USE.md`.
 2. Work on Diorin videos? Also read `35-Work-for-Others/diorin/Diorin hot.md` and the live registry `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv`. MLabs videos? Read `30-Ventures/mlabs-growth/MLabs Growth hot.md`. Journal ("journal: today I …")? Read `10-Me/journal/Journal.md` and follow its rules.
 
 ## Don't repeat the same mistake (Parth 2026-12-15, owner-confirmed)
@@ -15,6 +15,15 @@ When Parth corrects something, the job is not only that one thing. In the same t
 3. **Change the rule or the tool** that allowed it. If a check can catch it, add the check (`brain.py`, `modules.py`, `add.py`).
 4. **Add a line to [[mistakes|Don't repeat these mistakes]]** (`90-System/mistakes.md`). Read that list before creating, moving or restructuring anything.
 5. **His words beat an existing rule.** If a rule does not fit what he describes, the rule is what changes. Never use a rule as the reason to do something else.
+
+## Research rule (Parth 2026-12-15, owner-confirmed)
+For **all research**, in this order:
+1. **Say back first.** Before any research I write what I understand: what he wants, what I will open and look at, what I will not do, what I may not be able to see, and the questions I need answered. Then I **wait for his "yes"**. Only after yes do I start.
+2. **Evidence only.** A research report has only what was **seen, read, watched or measured**. Every statement has a source link, a date and how it was seen (seen / read / watched / measured / reported by someone else, named). **Links alone are not research:** open the page, watch the video, read the thread, then write what it says.
+3. **No assumptions, no AI guesses.** What could not be seen (blocked page, no access, not found) is written as "not seen" with the reason. Never fill the gap.
+4. **Ideas come last and separate** ("what we can do"). Each idea points to the evidence for it; an idea with no evidence is dropped.
+5. **Numbers from another brain** (for example Mehul's audits) are labelled "reported by Mehul" with the source path, unless re-checked at the source.
+Why: the first Pardewale research (2026-12-15) was links plus my own guesses ([[mistakes|mistakes list]]).
 
 ## The save transaction (every AI, every time)
 1. Resolve whose information and authority this is (Parth? which company: his own ventures are in `30-Ventures/<company>/` (`relationship: own`); businesses he works for are in `35-Work-for-Others/<company>/` (`work-for`, e.g. Diorin); a client of a venture is in `30-Ventures/<venture>/clients/<client>/` (`client`, e.g. Pardewale in MLabs Growth); Parth's own personal freelance clients are in `35-Work-for-Others/clients/<client>/` (`client`, e.g. Trivara). **If Parth names a venture ("in MLabs", "for HiveBundles"), it goes in that venture.**).

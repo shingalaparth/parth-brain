@@ -29,7 +29,7 @@ A curtain maker "since 2004" selling curtains, sheers, rugs and blinds online on
 ## Start here
 - Everything for this client is in this folder: `30-Ventures/mlabs-growth/clients/pardewale/`
 - **Research (2026-12-15), start here:** [[pardewale-research-summary-and-key-points|Research summary and key points]] · [HTML pack with every link](evidence/2026-12-15-pardewale-research-links.html)
-- Evidence: [[2026-12-15-pardewale-website-analysis|website analysis]] · [[2026-12-15-pardewale-competitors-and-meta-ads|competitors and Meta ads]] · [[2026-12-15-pardewale-platform-research|platform research]] · [[2026-12-15-pardewale-ad-account-history-reported-from-mehul|ad account history (reported from Mehul's brain)]]
+- Evidence: [[2026-12-15-pardewale-website-analysis|website analysis]] · [[2026-12-15-pardewale-competitor-list|competitor list]] · [[2026-12-15-pardewale-platform-research|platform research]] · [[2026-12-15-pardewale-ad-account-history-reported-from-mehul|ad account history (reported from Mehul's brain)]]
 - Plan: [[pardewale-marketing-plan-v1|Marketing plan v1]] (first guesses; the research summary overrides it)
 - Open questions for Hardik: [[2026-12-15-get-answers-from-hardik-before-ads-start]]
 

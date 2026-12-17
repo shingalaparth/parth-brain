@@ -49,4 +49,5 @@ At every monthly money check:
 - [[money-manager|Money Manager app]]
 - [[web-app-money-manager-on-my-pc|Money Manager web app on my PC]]
 - [[money-scoreboard|Money scoreboard]]
+- [[2026-12-15-no-real-business-data-in-public-videos-or-scripts-blur-numbe|No real business data in public videos or scripts; blur numbers on screen]]
 <!-- /links.py -->

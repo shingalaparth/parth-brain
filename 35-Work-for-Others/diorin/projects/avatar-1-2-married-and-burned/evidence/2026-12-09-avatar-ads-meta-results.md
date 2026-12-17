@@ -109,5 +109,6 @@ All eight end on the "Any 2 @ ₹699" offer. The Married scripts say "18K gold p
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-17-avatar-ads-hook-rate-and-results-by-creative-17-dec|Avatar ads hook rate and results by creative 17 Dec]]
 - [[2026-12-09-married-1-iteration-scripts|Married 1 iteration scripts]]
 <!-- /links.py -->
