@@ -42,3 +42,10 @@ views:
       - property: updated
         direction: DESC
 ```
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-19-mlabs-ads-first-day-check-r4-reels|MLabs ads first-day check, R4 reels]]
+- [[2026-12-22-mlabs-creative-performance-18-to-22-december|MLabs creative performance, 18 to 22 December]]
+- [[mlabs-video-machine-automate-reel-editing|MLabs video machine - automate reel editing]]
+<!-- /links.py -->

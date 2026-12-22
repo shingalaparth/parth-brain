@@ -83,10 +83,12 @@ When Parth replaces or changes something (a script version, a plan, a fact, an o
 
 ## Hard rules
 - **Fix the rule, not just the output (Parth 2026-12-04).** If a process fails or I make a mistake, update the instruction (this file, the guide, a skill or a tool) in the same turn, then fix the output, everywhere it happened (see "Don't repeat the same mistake").
+- **Never change Parth's script (Parth 2026-12-22, owner-confirmed):** a script he gives is voiced, captioned and built word for word, in every venture and client. If something seems to need a change, tell him "your line -> my suggestion -> why" and wait for his answer on that line; a general yes to a plan is not enough. Check: `script_check.py` in the `diorin-video-editing` skill.
 - **Newer statements override older ones.** When Parth's new statement conflicts with an older note, the new one wins; keep the conflict as a dated note (what changed, when), never silently overwrite.
 - **Live numbers are dated snapshots** (`2026-12-04: 1,200 followers`), never a bare number. Save permanent IDs and links, not expiring ones (signed, temporary or session URLs).
 - **Never delete; move to `99-Archive/`. Nothing new in the vault root** (root holds only `CLAUDE.md`, `AGENTS.md`, `MAP.md`, `HOT.md`, `HOME.md`, `HOW TO USE.md`).
 - **Note format (Parth 2026-12-04):** every note starts with properties (`type`, `up`, `status`, and `area` or `relationship` where they apply), has an `Up:` line, is linked from its hub so it is never an orphan, and links by **plain note name** (`[[Diorin]]`); use the full path only when two notes share a name.
+- **Malware rule (Parth 2026-12-21, owner-confirmed):** never save malware code anywhere (brain, notes, chat summaries, backups); describe it in words. Before pulling, running or building any outside or old repo, run `python 90-System/tools/malware_scan.py <folder>`; clean files and Git history together and keep every repo (never delete a repo). Steps: [[50-How-To/code-injection-malware-in-repos-check-and-clean|how-to]]. Never write in `mehul_brain` or `My-Brain` even to clean them.
 - **Never write in `E:\Business\Brains\mehul_brain`** — read-only source.
 - **Never write in `E:\Business\Brains\My-Brain`** (Parth Bhanderi's brain, has its own GitHub remote) — read-only source; facts taken from it are labelled **reported**.
 - Parth Shingala ≠ Parth Patel. "Parth Patel" in Mehul's vault = **Parth Bhanderi**, co-founder (owner-confirmed 2026-11-03). Unclear matches go to `90-System/imports/unresolved-identity.md`, never into Parth's facts.

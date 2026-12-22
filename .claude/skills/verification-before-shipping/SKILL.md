@@ -3,11 +3,11 @@ name: verification-before-shipping
 description: Use before delivering ANY output containing facts, numbers, claims, or recommendations - final check, verify, fact-check, before sending, before shipping, is this accurate, review my work, QA, sanity check.
 ---
 
-> **Copied into Parth Shingala's brain on 2026-10-13 from Mehul's vault (read-only source). Paths on this Windows PC:**
+> **Copied into Parth Shingala's brain on 2026-12-17 from Mehul's vault (read-only source). Paths on this Windows PC:**
 > - Mehul's notes (`01-Diorin/`, `00-Shared/`, `06-MLabs/`…) → read them in Mehul's live brain `E:\Business\Brains\mehul_brain\` at the same path (read-only; updated by GitHub pull).
 > - `/Users/mehulkalathiya/Downloads/Diorin Creative/` → `E:\Z temps\Diorin Creative\` · logos `D:\Editing Project\Diorin\Logo\` · Mac-only paths (CoWork, HyperFrames plugin cache, Mangasutra Edit) are not on this PC.
-> - Write new Diorin work into `35-Work-for-Others/diorin/` (Parth's brain), its tasks, projects and decisions into `35-Work-for-Others/diorin/tasks/`, `projects/`, `decisions/` (`add.py` does it); log every activity with `add.py log`. **Never write into `E:\Business\Brains\mehul_brain`.** Live Meta account changes need Mehul's OK.
-
+> - Write new work into Parth's brain (`30-Ventures/<venture>/` for own ventures, `35-Work-for-Others/<business>/` for Diorin, `30-Ventures/<venture>/clients/<client>/` for a venture's clients, `35-Work-for-Others/clients/<client>/` for Parth's own clients), tasks, projects and decisions into that business's own `tasks/`, `projects/`, `decisions/` (`add.py` does it); log every activity with `add.py log`. **Never write into `E:\Business\Brains\mehul_brain`.** Live ad-account changes need the owner's OK.
+> - **Reading vs writing:** read Mehul's files where they are (read-only). When this skill says to append to or update a file in Mehul's brain, write that row or note into Parth's brain instead, using Parth's folders: `06-MLabs/...` → `30-Ventures/mlabs-growth/` (HiveBundles products → `30-Ventures/hivebundles/`), `01-Diorin/...` → `35-Work-for-Others/diorin/`. Data and scans go in `evidence/`, plans and reviews in `strategy/`, decisions in `decisions/` (`add.py new decision`). Create the folder with its folder note (named after the folder) if it is missing.
 
 # Verification Before Anything Ships
 
@@ -23,14 +23,14 @@ description: Use before delivering ANY output containing facts, numbers, claims,
 - ATC-to-purchase = purchases / adds-to-cart (Q2 2026 baseline: 713/5,608 = 12.7%)
 - Weekly vs monthly: Rs X L/wk x 4.33 = monthly. A past error to avoid repeating: a "Rs 1.75L/wk" target coexisting with an incompatible "Rs 12L/mo" target until a critique pass caught it
 
-**3. Check for contradictions against the canon.** Canon order: 01-Diorin/context/priorities.md > goal.md; scoring-rubric v2 > any older description; 01-Diorin/context/ files > root files where they conflict (01-Diorin/context/ is newer and interview-verified). Grep the folder for the key claim before asserting "we never tried X" (see failure-archaeology).
+**3. Check for contradictions against the canon.** Canon order: 01-Diorin/Diorin/context/priorities.md > goal.md; scoring-rubric v2 > any older description; 01-Diorin/Diorin/context/ files > root files where they conflict (01-Diorin/Diorin/context/ is newer and interview-verified). Grep the folder for the key claim before asserting "we never tried X" (see failure-archaeology).
 
-**4. Check staleness.** Anything dated 2026-07 (competitor revenues, funding rounds, benchmarks, tool pricing) is a snapshot. If a decision hinges on it, re-search the web first. Metrics in 01-Diorin/context/economics.md are updated monthly at best — for live numbers ask for fresh exports.
+**4. Check staleness.** Anything dated 2026-07 (competitor revenues, funding rounds, benchmarks, tool pricing) is a snapshot. If a decision hinges on it, re-search the web first. Metrics in 01-Diorin/Diorin/context/economics.md are updated monthly at best — for live numbers ask for fresh exports.
 
 ## Known data honesty notes (important)
 
 - 01-Diorin/system/example-cycle-2026-07-10.md and 02-AI-App/example-cycle-2026-07-10.md contain REAL Q2 figures mixed with ILLUSTRATIVE filler (e.g., team lines like "dispatch 96%", "RTO 8.5%", and the trend-scan wave list were plausible examples, not measurements). The files say so — never quote their illustrative parts as history.
-- Competitor figures (GIVA Rs 523Cr FY25, Palmonas Rs 39Cr FY25 etc.) were web-sourced 2026-07-10 with links in 01-Diorin/context/competitors-diorin.md — cite forward from there.
+- Competitor figures (GIVA Rs 523Cr FY25, Palmonas Rs 39Cr FY25 etc.) were web-sourced 2026-07-10 with links in 01-Diorin/Diorin/context/competitors-diorin.md — cite forward from there.
 
 ## Shipping checklist
 

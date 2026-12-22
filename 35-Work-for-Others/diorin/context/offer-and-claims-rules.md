@@ -41,6 +41,7 @@ Film/pop songs (replace music) · third-party logos (Audi, Gucci, Marshall, Cano
 - [[2026-11-25-courtroom-drama-ai-video-cast-timeline-image-prompts|Courtroom Drama AI video - cast, timeline, image prompts]]
 - [[diorin-avatar-map|Diorin avatar map]]
 - [[2026-12-09-diorin-box-offers-shopify-9-dec|Diorin box offers (Shopify, 9 Dec)]]
+- [[mangalsutra-statics-4-plans-with-15-pinterest-designs|Mangalsutra statics 4 plans with 15 Pinterest designs]]
 - [[static-ad-prompt-mangalsutra-burned-once|Static ad prompt - mangalsutra - burned once]]
 - [[static-ad-prompt-mangalsutra-married-woman|Static ad prompt - mangalsutra - married woman]]
 - [[static-ad-prompt-mangalsutra-box-5-vs-2-comparison|Static ad prompt - mangalsutra box 5 vs 2 comparison]]

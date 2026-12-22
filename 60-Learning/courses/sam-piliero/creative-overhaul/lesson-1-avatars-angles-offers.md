@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: 2026-11-27
-updated: 2026-12-15
+updated: 2026-12-19
 visibility: private
 ---
 Up: [[60-Learning/courses/sam-piliero/creative-overhaul/Creative Overhaul|Creative Overhaul]]
@@ -85,3 +85,4 @@ Rows are added by `learning.py use`. An empty table means not used yet.
 | 2026-12-07 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P1, P2 | [[35-Work-for-Others/diorin/strategy/status-girl-and-outfit-change-creative-plan\|Status girl and outfit change creative plan]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 | 2026-12-09 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P2 | [[35-Work-for-Others/diorin/projects/avatar-1-2-married-and-burned/evidence/2026-12-09-avatar-ads-meta-results\|Avatar ads Meta results]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 | 2026-12-15 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P1, P4 | [[30-Ventures/mlabs-growth/scripts/business-brain-ad-script-ask-chatgpt-who-your-customer-is\|Business Brain ad script - ask ChatGPT who your customer is]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-12-19 | [[30-Ventures/mlabs-growth/clients/pardewale/Pardewale\|Pardewale]] | P1 | [[30-Ventures/mlabs-growth/clients/pardewale/projects/pardewale-round-2-videos/execution/2026-12-19-pardewale-round-2-final-videos-2026-12-19\|Pardewale round 2 final videos 2026-12-19]] | [[30-Ventures/mlabs-growth/clients/pardewale/Pardewale learning used\|log]] |

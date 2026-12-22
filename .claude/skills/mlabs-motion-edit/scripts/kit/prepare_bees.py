@@ -1,5 +1,5 @@
 """Crop + resize the website's bee mascots for a reel: python prepare_bees.py <project>/public/bees
-Source: E:\Business\Mehul_labs\Labs\asset\individual-bees (the PNGs used on mlabsgrowth.com, transparent).
+Source: E:\Business\1 Mehul_labs\Labs\asset\individual-bees (the PNGs used on mlabsgrowth.com, transparent).
 Output names: marketing (megaphone), seo (magnifier), social (tablet), shopify (bag + gift), calling (headset),
 queen (crown + book = Brand Brain), throne (queen on a flower: end cards). 720 px on the long side.
 """
@@ -8,7 +8,7 @@ from pathlib import Path
 
 from PIL import Image
 
-SRC = Path(r"E:\Business\Mehul_labs\Labs\asset\individual-bees")
+SRC = Path(r"E:\Business\1 Mehul_labs\Labs\asset\individual-bees")
 NAMES = {"01-marketing-brain-no-name.png": "marketing", "02-seo-automation-no-name.png": "seo", "03-social-media-analyser-no-name.png": "social",
          "04-shopify-sales-agent-no-name.png": "shopify", "05-calling-agent-no-name.png": "calling", "06-brand-second-brain-no-name.png": "queen",
          "queen-flower-throne-v1.png": "throne"}

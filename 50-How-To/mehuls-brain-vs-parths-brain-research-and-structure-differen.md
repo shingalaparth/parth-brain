@@ -6,7 +6,7 @@ summary: "What Mehul's brain does for research and structure that Parth's brain 
 up: "[[ai-skills|AI skills — what each one does]]"
 status: active
 created: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-17"
 visibility: private
 ---
 Up: [[ai-skills|AI skills — what each one does]]
@@ -15,6 +15,10 @@ Up: [[ai-skills|AI skills — what each one does]]
 
 **Use it for:** deciding which of Mehul's research habits and skills Parth's brain should copy.
 **Proven in:** not a tested method. A read-only comparison. Source: `E:\Business\Brains\mehul_brain` read on 2026-12-15 (last sync commit 2026-12-14). Everything below is **reported** (read from his files) unless marked *interpretation*. His brain changes daily, so re-read before relying on a number.
+
+## Update 2026-12-17 (measured)
+- Since this comparison, Parth's brain copied `prompt-upgrade`, `youtube-creator-research`, `ecom-brand-audit`, `d2c-ads-plan`, `diorin-m4-ads-check` and `gmail-filter`, and took Mehul's newer `diorin-quality-bar` and `verification-before-shipping`. The skill lines below are older than this; [[ai-skills]] has the live list.
+- Markdown notes outside `99-Archive`: Parth 417, Mehul 6,006.
 
 ## What is different
 

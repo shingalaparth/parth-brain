@@ -68,3 +68,10 @@ python plan_report.py                                                           
 - Clips of this job: `"job:<file name>"` (index written by `scripts/kit/intake.py`); seconds where someone talks are avoided (`"speech_ok": true` on a shot overrides).
 - No sound effects unless the spec has `"sfx": true`.
 - Music is read from `_Project Analysis\shared-assets\Mangalsutra-TOFU-music` (the old `Mangalsutra TOFU\_music` folder is gone).
+
+## Added 2026-12-22 (Married Iteration 1-6)
+- Clips made in Google Flow go in `source-ai-clips\` with a `probe.json` (list of `file, path, duration_s, display_w, display_h, hdr`) and are used as `"ai:<file name without .mp4>"`.
+- When `voice/<id>.words.json` exists, the build skips Whisper (`voice_prep.py --no-words`): saves minutes per video and the ElevenLabs times are exact.
+- Many specs at once: write them from one small Python file (`specs/make_iterations.py`), with helpers for a shot, a split screen, a crop and the offer line.
+- `plan_report.py` also checks every split-screen panel. A crop that only changes colour (`pop`, `dull`) no longer counts as cropping a person out.
+- Flow: "Frames" mode takes a start and an end picture. Shiny to dull was made from one picture and its tarnished edit. The picker list changes order after each send, so look before sending. Download at most 4 clips per tab, then open a new tab (Chrome stops the fifth without a message).

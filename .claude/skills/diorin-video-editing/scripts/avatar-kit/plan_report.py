@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 AV = HERE.parent
 PA = AV.parent / "_Project Analysis" / "footage"
 SETS = {"t5": PA / "track-5-avatars", "t6": PA / "track-6", "6th": PA / "6th-shoot"}
-ORDER = ["married-1", "married-2", "married-3", "burned-1", "burned-2", "burned-3", "married-5", "married-6"]
+ORDER = ["married-1", "married-2", "married-3", "burned-1", "burned-2", "burned-3", "married-5", "married-6"] + [f"married-i{n}" for n in range(6, 12)]
 
 
 def load():
@@ -36,12 +36,18 @@ def main():
     for i, s in specs.items():
         chunks = [{"t": c} if isinstance(c, str) else c for c in s["chunks"]]
         out += [f"## {s['name']}  (`{i}`, avatar {s['avatar']})", "", "| # | clip | ss | from caption | what it shows | check |", "|---|---|---|---|---|---|"]
-        for n, sh in enumerate(s["shots"]):
+        flat = []  # split-screen panels and the end card are checked like any other shot
+        for sh in s["shots"]:
+            flat += [dict(sh, **{k: p.get(k) for k in ("clip", "ss", "crop")}, note=f"panel {j + 1}") for j, p in enumerate(sh["panels"])] if sh.get("panels") else [sh]
+        for n, sh in enumerate(flat):
             ref = sh["clip"]
+            cropped = (sh.get("crop") or {}).get("s", 1) < 0.95  # a colour-only crop (pop/dull) hides nobody
             r = A.get(ref)
             use[ref].append(i)
             chk = []
-            if r is None:
+            if ref.startswith("ai:"):
+                chk.append("AI clip, look at it")
+            elif r is None:
                 chk.append("NOT IN ANALYSIS")
             else:
                 who = r["person"]
@@ -49,8 +55,13 @@ def main():
                     chk.append(f"WRONG AVATAR ({who})")
                 if ref.startswith(("6th:", "t6:")) and r["face_free_cut"] == "no":
                     chk.append("FOREIGN FACE")
-                if ref.startswith(("6th:", "t6:")) and r["face_free_cut"] == "crop" and not sh.get("crop"):
+                if ref.startswith(("6th:", "t6:")) and r["face_free_cut"] == "crop" and not cropped:
                     chk.append("needs crop")
+                # One person per avatar (Parth 2026-12-22): no half face of anyone else, not even a chin or lips
+                if ref.startswith(("6th:", "t6:")) and r["face_visible"] == "jaw-only" and r["face_free_cut"] == "yes" and not cropped:
+                    chk.append("needs crop (chin or lips of another woman)")
+                if ref.startswith("t5:") and who in ("A", "B") and who != s["avatar"] and sh.get("avatar_ok") and r["face_visible"] != "none" and not cropped:
+                    chk.append("needs crop (other avatar's face)")
                 chk.append(f"face {r['face_visible']}, cut-no-face {r['face_free_cut']}")
             ch = sh["chunk"]
             if isinstance(ch, int):

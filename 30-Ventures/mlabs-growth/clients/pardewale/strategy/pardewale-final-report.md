@@ -27,6 +27,8 @@ Sell confidence first (it will fit, the full price for your window, we make it) 
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-18-pardewale-top-10-competitors-video-creatives-seen-2026-12-18|Pardewale top 10 competitors: video creatives seen 2026-12-18]]
+- [[pardewale-video-ideas-for-a2-and-a3|Pardewale video ideas for A2 and A3]]
 - [[2026-12-15-pardewale-keep-only-competitors-that-run-ads-and-have-presen|Pardewale: keep only competitors that run ads and have presence; no more research for the final report]]
 - [[2026-12-16-save-the-pardewale-research-flow-as-a-temporary-skill-organi|Save the Pardewale research flow as a temporary skill; organise later]]
 <!-- /links.py -->

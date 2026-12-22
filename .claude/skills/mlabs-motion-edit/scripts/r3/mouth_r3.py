@@ -2,7 +2,7 @@ import sys, json, subprocess, cv2, numpy as np
 from google.protobuf import symbol_database, message_factory
 symbol_database.SymbolDatabase.GetPrototype = lambda self, d: message_factory.GetMessageClass(d)
 import mediapipe as mp
-SRC = r"D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3\IMG_3457.MOV"
+SRC = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R3\IMG_3457.MOV"
 det = mp.solutions.face_detection.FaceDetection(model_selection=1, min_detection_confidence=.4)
 mesh = mp.solutions.face_mesh.FaceMesh(static_image_mode=True, max_num_faces=1, refine_landmarks=True, min_detection_confidence=.3)
 # decode to 1080x1920 raw at 60 fps through ffmpeg (HEVC 4K -> smaller)

@@ -43,5 +43,6 @@ views:
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[mlabs-video-machine-automate-reel-editing|MLabs video machine - automate reel editing]]
 - [[r3-script-same-prompt-normal-ai-vs-business-brain|R3 script - same prompt, normal AI vs Business Brain]]
 <!-- /links.py -->

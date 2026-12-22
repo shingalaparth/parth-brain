@@ -53,3 +53,8 @@ Surat agencies seen: ProDigiMonk Media, Abox Agency, Socialee, Sassy Infotech, M
 
 ## Open
 Parth has not decided anything from this research yet (no pick of a directory, competitor or angle recorded).
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-21-find-15-20-ai-automation-video-advertisers-for-the-next-mlab|Find 15-20 AI-automation video advertisers for the next MLabs ad]]
+<!-- /links.py -->

@@ -7,7 +7,7 @@ import json, subprocess, sys, os
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 
-R3 = r"D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3"
+R3 = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R3"
 WORK = R3 + r"\work"; OUT = R3 + r"\out"
 SCREEN = R3 + r"\Screen Recording 2026-12-15 123132.mp4"
 PERSON = R3 + r"\IMG_3457.MOV"; BRAINCLIP = R3 + r"\IMG_3445.MOV"; ENDCARD = WORK + r"\end_r1.mp4"

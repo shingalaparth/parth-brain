@@ -69,3 +69,8 @@ Length about 20 s. Reason (interpretation): under 1% reached the end of Married 
 
 ## Learning used
 - 2026-12-09: [[lesson-2-concepts-iterations|Lesson 2 - Concepts and iterations]], parts P3, P5, P7 (Iteration by message (headline, hook, emotion, promise); Iteration by avatar (another user identity or awareness stage); Iteration by offer (incentive, bonus, risk reversal, framing)). Three Married 1 iterations: new hook (message), working-wife version (avatar), offer-first short cut (offer); one change per script (scripts only, not run) Log: [[Diorin learning used|Diorin learning used]]
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[locker-and-sone-jaisa-iteration-plan-10-creatives|Locker and Sone Jaisa iteration plan 10 creatives]]
+<!-- /links.py -->

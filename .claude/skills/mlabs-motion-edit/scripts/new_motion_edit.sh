@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Scaffold a new MLabs motion edit from the approved template, then prepare the voiceover.
 # usage: bash new_motion_edit.sh "<Folder Name>" ["<voiceover.mp3|wav>"] [script.txt]
-#   - creates  D:\Exported video from capcut\Mehul_labs\Ai edits\<Folder Name>\  or fills a folder Parth already made with only
+#   - creates  D:\Exported video from capcut\1 Mehul_labs\Ai edits\<Folder Name>\  or fills a folder Parth already made with only
 #     the MP3 in it (with no voiceover argument it takes the one audio file in that folder)
 #   - copies the template code (this skill) + fonts/three.js/gsap (from the last approved project)
 #   - adds the shared kit (kit/: light worlds, website bees, honeycomb wipe, Surat map, cue-based 3D props, sfxlib, two-pass finish)
@@ -9,8 +9,8 @@
 # After this: write the scenes (index.html text + scene3d.mjs props) from the printed speech chunks + analysis/words-check.json.
 set -euo pipefail
 SKILL="$(cd "$(dirname "$0")" && pwd)"
-EDITS="${MLABS_EDITS:-D:/Exported video from capcut/Mehul_labs/Ai edits}"
-ASSETS="D:/Exported video from capcut/Mehul_labs/Ai edits/_mlabs_shared/assets"   # vendor (three.js, gsap) + fonts live here, not in the vault (moved 2026-10-26 when the old edit projects were cleaned up)
+EDITS="${MLABS_EDITS:-D:/Exported video from capcut/1 Mehul_labs/Ai edits}"
+ASSETS="D:/Exported video from capcut/1 Mehul_labs/Ai edits/_mlabs_shared/assets"   # vendor (three.js, gsap) + fonts live here, not in the vault (moved 2026-10-26 when the old edit projects were cleaned up)
 NAME="$1"; VO="${2:-}"; SCRIPT_TXT="${3:-}"
 P="$EDITS/$NAME"
 [ -e "$P/index.html" ] && { echo "already has an edit: $P"; exit 1; }

@@ -23,6 +23,7 @@ Goal (Parth 2026-12-14): he gives a video, it comes out fast, with few changes. 
 1. **Intake:** `bash scripts/kit/new_job.sh "<Job name>" <footage file or folder>`. Read `analysis\INTAKE.md` (what is said, with times; length; HDR; real frame rate) and the frame strips. Do not re-watch or re-guess the footage. Older footage may already be indexed in `Ai edits\_Project Analysis\footage\`.
 2. **Look up what is decided:** the voice sheet below, `35-Work-for-Others/diorin/Diorin hot.md`, the avatar's Decision notes.
 3. **Ask every question once** (script, voice for a new avatar, offer, how many files) and give a time estimate. List the deliverables and their count.
+   **His script is used word for word (Parth 2026-12-22).** Never add, drop, swap or "correct" a word or a line, not even for grammar, a price or a claim. Save his text as `voice\<id>.parth-script.txt`. If something should change, write it to him as "your line -> my suggestion -> why" and wait for his answer to that line; a yes to the whole plan does not cover it unless every change was listed next to his own words. Before making the voice: `python scripts/kit/script_check.py voice\<id>.parth-script.txt voice\<id>.txt` must say "changed places: 0" (or only the changes he approved).
 4. **One sample, about 10 s:** real voice, captions, music, 2-3 clips. Send it and wait for his yes.
 5. **Build all** (never stop after one when several were approved), check, render, run the checks in section 8, send each file as soon as it is ready.
 6. **Save** the Decision and the project note **in that video set's own folder** (one thing, one folder): `add.py new decision "…" --project avatar-4-status-girl`; a new avatar or set first gets `add.py new project "Avatar 5 …" --area diorin --match avatar-5`. Delete only what he names.
@@ -79,6 +80,9 @@ A new avatar: 2-3 numbered options, he picks by ear; add the row here and record
 4. Never let a source clip show someone talking over our voiceover: cut those moments.
 
 ## 6. Picture rules he has given
+- **No AI maker's mark, ever (Parth 2026-12-22):** generated clips (Google Flow: Gemini star + "Veo", bottom right) are zoomed so the mark is out of frame. The kit does it for `ai:` clips (`MARKS` in `build_video.py`); for a new generator look at its corners and add its set there. Before any render run `python ai_marks.py "<projects>\<name>*"` and look at the sheet.
+- **One person per avatar (Parth 2026-12-22):** only the avatar's own face is ever shown. Any other woman (6th shoot, the other avatar) is hands or neck only: zoom in until no chin or lips are in frame, and never use her smiling with the parcel at the end. Crop out other brands' names on clothes (Valentino blouse in IMG_3285-3287). Check the avatar's own face shots too: no half-closed eyes, no odd mouth.
+- **First clip must be special:** no wide plain shot or basic palm shot as the opening; use a very close shot, a split screen or an unboxing.
 - Avatar's face at second 0 and again mid-video (about 3 s, eyes down, no smile, no speech) so people remember the character.
 - First line spoken within 3-4 s; hook readable on frame 0. No clip over 3 s; slight smooth zoom, alternating in and out.
 - No silent music-only break. No repeated shot or design in a video; give each video its own clips; use 2-3 panel split screens when the footage allows.
@@ -87,6 +91,9 @@ A new avatar: 2-3 numbered options, he picks by ear; add the row here and record
 - Skin: light clean-up only (version B), real wardrobe and background colours, warm and not dark.
 - No flicker or wobble: no moving cut-out masks, check real frame rate before slowing, still background for flat-lays, tone-map HDR.
 - 1080p, not 4K. A reference video = copy only the part he names, keep his footage.
+
+### Influencer videos (Parth 2026-12-18)
+Their voice and music are never touched (copy the audio). First 3-4 s: no overlays. B-roll only of the same design the creator shows; locker clip cropped to the locker only. Captions: main words only, small clean white sans, one key word in another style, one fixed place (reference `References\\earlier - pin 958422364469848570`). Plan first, start only after his yes. Caption look chosen: bold white Montserrat, dark outline, gold key word (Option 1). Finals keep the creator's file name (no suffix). Run the speech check in the language spoken (Pragati: English mode worked, Hindi mode was garbled). Tool: `scripts/influencer/inf_build.py` (cutaways + captions, audio copied); a render takes about 1-3 minutes per video.
 
 ## 7. Speed (this PC: 8 GB RAM, Intel Iris Xe)
 | Step | Measured | When |
@@ -104,11 +111,17 @@ So six 40-second videos render in about 30 minutes: the rest of the time goes on
 - Say the time before starting. Send finished files at once; keep updates to a line.
 
 ## 8. Checks before he sees a file
+0. Generated clips used? `scripts/avatar-kit/ai_marks.py` sheet looked at: no star, no "Veo", no logo in any corner.
 1. `python scripts/kit/check_video.py FINAL\<file>.mp4` (size, loudness, black, frozen, silent gaps, long shots; add `--captions caps.ass --clean <no-text.mp4>` for text on a person).
 2. Look at every 2-per-second sheet in `_qa`, and each split panel on its own (hands or product visible, no feet).
 3. Captions against the words actually spoken; transcribe the final voice.
 4. After a mix change, confirm which files went into the mix (a reused variable once brought back old noise and echo without anyone asking).
 5. Say plainly what could not be judged: nothing is checked by ear.
+6. **Before any render, look at three frames of every prepared shot (start, middle, end)** straight from `projects\<name>\public\clips`: about 25 s per video. Look for: half-closed eyes, a smile or pout on a problem line, the pink DIORIN box behind a problem line, another brand's name on clothes (VALENTINO top in IMG_3285 to 3287), an empty first half, two similar designs next to each other.
+7. `python spec_order.py <ids>` first: a caption word used twice ("Apne", "Lekin") puts a shot on the wrong line and stops the build.
+8. Split screens: set `jy` (height of the pendant in the 1920 px picture) for every panel, and bring in panel 2 within 0.3 s when the caption box sits at y 905.
+9. **One frame per caption before rendering:** `npx hyperframes snapshot --at <caption times>` in the project, then `sheet_captions.py <n>`. This found 9 problems on 2026-12-22 that the clip sheet did not show: text or the price box on a pendant, a soft-focus opening shot, a locker brand name. `sheet_clips.py <n>` (add `SHOTS=4,7`) makes the clip sheet of step 6.
+10. **Each clip against its line (Parth 2026-12-22):** the mangalsutra must be large and clear in any clip that talks about it; the action must match the words (a woman busy at a mirror does not say "roz pehenne ke liye kya?"); a face keeps one calm expression for the whole clip (no look down, up and away).
 
 ## 9. What cost hours before
 | What happened | Rule now |
@@ -122,6 +135,11 @@ So six 40-second videos render in about 30 minutes: the rest of the time goes on
 | Whole video re-rendered for a sound change | `swap_audio.py` |
 | Built a whole new look from a reference | smallest faithful version first |
 | Hours passed with no estimate | time first, early sample |
+| AI clips went out with the Veo text and Gemini star visible, two in the hook | kit zooms the mark out; `ai_marks.py` sheet before render |
+| Browser snapshots and 4K reads beside a build: memory full, builds 4 times slower (2026-12-22) | one heavy job at a time; read prepared clips and the old `sheets\` instead |
 
 ## Working with Parth
 Simple and short. Answer what he asks, then act. Ask before starting, then finish without stopping (he leaves). Never write in `E:\Business\Brains\mehul_brain`. Posting, spending and live ad changes need his (and for Meta, Mehul's) OK.
+
+## Matching products to footage (Parth 2026-12-21)
+For a product video, a match is the same pendant AND the same bead layout (many vs few). Compare the real pendant at full size for every candidate clip run, never from the notes alone. For each match record how it is shown: **worn on the neck**, **palm / in hand**, or **card / dish only**, with seconds of each. A product video should show the piece worn; palm-only counts as weaker. Example output: `Ai edits\Web-videos\Diorin-Mangalsutra-Pending-Videos.html`.

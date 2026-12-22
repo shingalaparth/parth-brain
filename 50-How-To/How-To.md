@@ -16,6 +16,7 @@ A method goes here once it has worked in one business and is written without tha
 
 - [[50-How-To/ai-skills|AI skills]]: every skill Claude and Codex use, what each does, and how to add or update one
 - [[50-How-To/video-ads-method|Video Ads Method]] — hook + double hook, 7 ad formats, QA rules (proven on Diorin, Oct 2026)
+- [[50-How-To/code-injection-malware-in-repos-check-and-clean|Code-injection malware: check and clean]] — scanner `malware_scan.py`, steps for files, Git history, GitHub and keys (proven 2026-12-21)
 - [[mehuls-brain-vs-parths-brain-research-and-structure-differen|Mehul's brain vs Parth's brain]] — research, skills, automation and save-rule differences (read 2026-12-15, reported)
 
 ## Everything in this folder (automatic)

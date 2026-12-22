@@ -26,6 +26,7 @@ Shopify: `/products.json?limit=250`, `/collections.json`, best-selling sort, pol
 - **Web search in groups:** online brands, national brands, marketplace brands, category specialists, local makers, showrooms, Instagram-first sellers. Keep the source URL of every name.
 - Helper agents are fine for page IDs and web discovery (write JSON to the scratchpad).
 - Keep same-name pages and foreign pages apart. Do not pad the list.
+- **MLabs' own competitor or advertiser searches (Parth 2026-12-21):** first read `30-Ventures/mlabs-growth/context/mlabs-competitor-review-good-and-scrap-list.md` and skip every page id marked Scrap; never list a scrapped advertiser again. Put new finds in that table as "not reviewed".
 
 ## 4. Count their live ads
 Page view: `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&view_all_page_id=<PAGE_ID>&media_type=all`
@@ -76,3 +77,4 @@ Reviews on the client's and competitors' stores, review sites, forums. Reddit wa
 - Guessed Instagram handles were wrong for three brands.
 - The first client files still said "for Parth" and "evidence folder".
 - The big list took long; agree on size and time in the say-back.
+- Meta insights only reach back 37 months (error 3018). "All ads ever" needs the ad list (`get_ads`, follow paging) not the results; say the data window every time. Creatives in the client's design folders are not proof they ran as ads: match by image hash or ad name first.

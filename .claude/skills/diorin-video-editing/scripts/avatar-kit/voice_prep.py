@@ -24,6 +24,9 @@ def main():
     af = ("silenceremove=start_periods=1:start_threshold=-48dB:start_silence=0.05,"
           "areverse,silenceremove=start_periods=1:start_threshold=-48dB:start_silence=0.05,areverse")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", af, "-ar", "48000", "-ac", "1", str(out)], check=True)
+    if "--no-words" in sys.argv:   # exact word times exist already (ElevenLabs): skip Whisper, it takes minutes and is not used
+        print("voice ready (word times from the voice tool)")
+        return
     cmd = ["python", TW, str(out), str(proj / "analysis" / "words.json")] + ([txt] if txt else [])
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
     (proj / "analysis" / "words.txt").write_text(r.stdout, encoding="utf-8")

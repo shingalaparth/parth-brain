@@ -1,6 +1,6 @@
 import json, re, subprocess, wave
 import numpy as np
-W = r"D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3\work"
+W = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R3\work"
 MUSIC = r"D:\Downloads\vidssave.com Timeless (Instrumental) 256kbps.webm"
 SR = 48000; VO0 = 4.9; HOOK_CUT = 0.5; MSTART = 19.5
 M = json.load(open(W + r"\voice\vo2_map.json"))

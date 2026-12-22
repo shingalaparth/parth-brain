@@ -3,15 +3,15 @@ name: diorin-quality-bar
 description: Use before creating or reviewing ANY Diorin-facing output - Reels, ad creative, product photography, website copy, packaging, landing pages, social posts, creative briefs, content review, "is this good enough", brand check.
 ---
 
-> **Copied into Parth Shingala's brain on 2026-10-13 from Mehul's vault (read-only source). Paths on this Windows PC:**
+> **Copied into Parth Shingala's brain on 2026-12-17 from Mehul's vault (read-only source). Paths on this Windows PC:**
 > - Mehul's notes (`01-Diorin/`, `00-Shared/`, `06-MLabs/`…) → read them in Mehul's live brain `E:\Business\Brains\mehul_brain\` at the same path (read-only; updated by GitHub pull).
 > - `/Users/mehulkalathiya/Downloads/Diorin Creative/` → `E:\Z temps\Diorin Creative\` · logos `D:\Editing Project\Diorin\Logo\` · Mac-only paths (CoWork, HyperFrames plugin cache, Mangasutra Edit) are not on this PC.
-> - Write new Diorin work into `35-Work-for-Others/diorin/` (Parth's brain), its tasks, projects and decisions into `35-Work-for-Others/diorin/tasks/`, `projects/`, `decisions/` (`add.py` does it); log every activity with `add.py log`. **Never write into `E:\Business\Brains\mehul_brain`.** Live Meta account changes need Mehul's OK.
-
+> - Write new work into Parth's brain (`30-Ventures/<venture>/` for own ventures, `35-Work-for-Others/<business>/` for Diorin, `30-Ventures/<venture>/clients/<client>/` for a venture's clients, `35-Work-for-Others/clients/<client>/` for Parth's own clients), tasks, projects and decisions into that business's own `tasks/`, `projects/`, `decisions/` (`add.py` does it); log every activity with `add.py log`. **Never write into `E:\Business\Brains\mehul_brain`.** Live ad-account changes need the owner's OK.
+> - **Reading vs writing:** read Mehul's files where they are (read-only). When this skill says to append to or update a file in Mehul's brain, write that row or note into Parth's brain instead, using Parth's folders: `06-MLabs/...` → `30-Ventures/mlabs-growth/` (HiveBundles products → `30-Ventures/hivebundles/`), `01-Diorin/...` → `35-Work-for-Others/diorin/`. Data and scans go in `evidence/`, plans and reviews in `strategy/`, decisions in `decisions/` (`add.py new decision`). Create the folder with its folder note (named after the folder) if it is missing.
 
 # Diorin Quality Bar
 
-> Written 2026-07-10. Sources: 01-Diorin/context/quality-bar.md (founder's own picks, interview 2026-07), 01-Diorin/context/positioning.md, 01-Diorin/context/audience.md, 01-Diorin/context/benchmarks.md.
+> Written 2026-07-10. Sources: 01-Diorin/Diorin/context/quality-bar.md (founder's own picks, interview 2026-07), 01-Diorin/Diorin/context/positioning.md, 01-Diorin/Diorin/context/audience.md, 01-Diorin/Diorin/context/benchmarks.md.
 
 ## The two-reference rule (founder's explicit choice)
 

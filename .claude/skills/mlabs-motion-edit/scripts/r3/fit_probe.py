@@ -1,6 +1,6 @@
 import subprocess, numpy as np
 from scipy.ndimage import gaussian_filter1d
-R3 = r"D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3"
+R3 = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R3"
 SR = 16000; HOP = 160   # 10 ms
 def dec(p):
     raw = subprocess.run(["ffmpeg","-v","error","-i",p,"-map","0:a:0","-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout

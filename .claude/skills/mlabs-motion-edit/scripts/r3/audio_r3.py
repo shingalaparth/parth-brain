@@ -2,7 +2,7 @@ import json, subprocess, wave, sys
 import numpy as np
 from scipy.signal import stft, istft
 from scipy.ndimage import gaussian_filter1d
-R3 = r"D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3"
+R3 = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R3"
 W = R3 + r"\work\voice"
 SR = 48000
 S = 0.60   # 60% clean, Parth's pick for this voice (2026-12-13)

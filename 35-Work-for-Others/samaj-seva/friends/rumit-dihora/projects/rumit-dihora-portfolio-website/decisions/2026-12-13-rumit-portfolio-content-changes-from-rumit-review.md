@@ -47,6 +47,12 @@ Done by the AI and not marked by Rumit (to confirm with them): the form's "Send 
 
 **Third review round (2026-12-14, owner-confirmed request):** shorter cut line on "too complex"; "must-watch" without the dot; "Fashion" replaces "and more."; chrome shape removed; contact card keeps only "Reach me directly" and the form; budget in rupees starting at ₹2,000; Instagram, Email and LinkedIn buttons replaced by one "Reach me directly" button to the form; first screen also shows Fashion, Events, Real estate. Budget ranges above ₹5,000 are the AI's choice, to confirm with Rumit. This ends the earlier plan to show Instagram and LinkedIn as contact buttons.
 
+**Fourth review round (2026-12-21, reported from Rumit, passed on by Parth):**
+- The "Explore my video editing work and projects" cards slide on their own (every 4 s; no longer paused by the mouse resting on it, and it also runs on phones with "remove animations").
+- Form: the "kind of video" drop-down is a custom drawer that blends with the form (glass, orange highlight); the budget price buttons are replaced by one written line with an underline, hint "(Please write in ₹ INR.)", as in the sample Rumit shared. Budget is optional.
+- Footer name "Rumit Dihora" is orange, only R and D capital, and floats letter by letter like the Cosmolyst footer (each letter bobs up and down, 0.2 s behind the one before, 6 s loop). Made from reading its code in `E:\It-Project\cosmolyst_site_html_frontend.zip`, nothing copied.
+- Made locally and tested (slider, form, footer, 48 earlier checks); pushed and live 2026-12-21 (commit `db41689`, artifact-verified: Vercel success, live tests 22/22).
+
 ## Why
 Rumit's review of the live site, passed on by Parth with marked screenshots and their own About text (reported).
 

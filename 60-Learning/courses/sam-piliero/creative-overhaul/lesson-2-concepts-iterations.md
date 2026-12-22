@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: 2026-11-27
-updated: 2026-12-17
+updated: 2026-12-22
 visibility: private
 ---
 Up: [[60-Learning/courses/sam-piliero/creative-overhaul/Creative Overhaul|Creative Overhaul]]
@@ -106,3 +106,9 @@ Rows are added by `learning.py use`. An empty table means not used yet.
 | 2026-12-07 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P8 | [[30-Ventures/mlabs-growth/strategy/mlabs-story-pillar-reel-ideas\|MLabs story pillar reel ideas]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 | 2026-12-09 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P3, P5, P7 | [[35-Work-for-Others/diorin/projects/avatar-1-2-married-and-burned/execution/2026-12-09-married-1-iteration-scripts\|Married 1 iteration scripts]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 | 2026-12-17 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P8 | [[35-Work-for-Others/diorin/projects/avatar-1-2-married-and-burned/scripts/static-ad-prompt-mangalsutra-married-woman\|Static ad prompt - mangalsutra - married woman]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
+| 2026-12-22 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P2, P7, P10 | [[30-Ventures/mlabs-growth/strategy/mlabs-plan-to-lower-cost-per-whatsapp-chat\|MLabs plan to lower cost per WhatsApp chat]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[locker-and-sone-jaisa-iteration-plan-10-creatives|Locker and Sone Jaisa iteration plan 10 creatives]]
+<!-- /links.py -->

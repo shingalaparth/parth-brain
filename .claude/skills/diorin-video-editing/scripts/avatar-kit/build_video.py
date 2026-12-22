@@ -28,7 +28,7 @@ AE = AV.parent
 if not (AE / "_Project Analysis").exists():          # a job made outside "Ai edits" still finds the shared index and music
     AE = Path(r"D:\Exported video from capcut\Mehul_labs\Ai edits")
 PA = AE / "_Project Analysis" / "footage"
-SETS = {"t5": PA / "track-5-avatars", "t6": PA / "track-6", "6th": PA / "6th-shoot", "job": AV / "analysis"}   # "job:<clip>" = this job's own footage (intake.py)
+SETS = {"t5": PA / "track-5-avatars", "t6": PA / "track-6", "6th": PA / "6th-shoot", "job": AV / "analysis", "ai": AV / "source-ai-clips"}   # "job:<clip>" = this job's own footage (intake.py)
 MUSICDIR = AE / "_Project Analysis" / "shared-assets" / "Mangalsutra-TOFU-music"      # moved (found missing 2026-12-14)
 if not MUSICDIR.exists():
     MUSICDIR = AE / "Mangalsutra TOFU" / "_music"
@@ -108,6 +108,11 @@ def avoid_speech(ref, ss, dur, speed, total):
     return best[1], best[2]
 
 
+# Generated clips carry the maker's marks in a corner (Google Flow: Gemini star + "Veo" text, bottom right). That corner never enters the picture:
+# (x, y) as fractions of the clip = the marks sit right of x AND below y. A new generator = look at its corners, add its set here. (Parth 2026-12-22)
+MARKS = {"ai": (0.77, 0.87)}
+
+
 def prep_shot(proj, ref, ss, dur, speed=1.0, crop=None, speech_ok=False):
     info = clip_info(ref)
     total = info["duration_s"] - 0.06
@@ -124,7 +129,8 @@ def prep_shot(proj, ref, ss, dur, speed=1.0, crop=None, speech_ok=False):
         print(f"  note {ref}: window moved ss {ss0}->{ss:.2f}, speed {sp0}->{speed:.2f} to fit {dur:.2f}s")
     if not speech_ok and any(ss < b - 0.01 and ss + dur * speed > a + 0.01 for a, b in speech_windows(ref)):
         print(f"  WARNING {ref}: final window {ss:.2f}-{ss + dur * speed:.2f}s overlaps speech {speech_windows(ref)}")
-    key = hashlib.md5(f"{ref}|{ss:.3f}|{dur:.3f}|{speed}|{crop}".encode()).hexdigest()[:8]
+    mark = MARKS.get(ref.split(":")[0])
+    key = hashlib.md5((f"{ref}|{ss:.3f}|{dur:.3f}|{speed}|{crop}" + (f"|nomark{mark}" if mark else "")).encode()).hexdigest()[:8]
     name = f"{ref.replace(':', '_')}_{key}.mp4"
     out = proj / "public" / "clips" / name
     if out.exists():
@@ -136,6 +142,14 @@ def prep_shot(proj, ref, ss, dur, speed=1.0, crop=None, speech_ok=False):
     cw, ch = int(w0 * cs) // 2 * 2, int(w0 * cs * 16 / 9) // 2 * 2
     X = int(min(max(cx * w - cw / 2, 0), w - cw))
     Y = int(min(max(cy * h - ch / 2, 0), h - ch))
+    if mark and X + cw > mark[0] * w and Y + ch > mark[1] * h:   # the crop would show the marks: zoom in a little if needed, then move the window up
+        if ch > int(mark[1] * h):
+            cs = mark[1] * h / (w0 * 16 / 9)
+            cw, ch = int(w0 * cs) // 2 * 2, int(w0 * cs * 16 / 9) // 2 * 2
+            X = int(min(max(cx * w - cw / 2, 0), w - cw))
+        Y = max(0, min(Y, int(mark[1] * h) - ch))
+        if Y + ch > mark[1] * h + 1:
+            raise SystemExit(f"{ref}: cannot keep the maker's mark out of this crop")
     vf = []
     if speed != 1.0:
         vf.append(f"setpts=PTS/{speed}")
@@ -246,10 +260,10 @@ def build(spec_path, voice=None, do_prep=True, do_mix=True):
     spoken = " ".join(tokens)
     (AV / "voice").mkdir(exist_ok=True)
     (AV / "voice" / f"{spec['id']}.txt").write_text(spoken + "\n", encoding="utf-8")
-    if voice:
-        subprocess.run(["python", str(HERE / "voice_prep.py"), str(proj), voice, str(AV / "voice" / f"{spec['id']}.txt")], check=True)
     wfile = proj / "analysis" / "words.json"
-    exact = AV / "voice" / f"{spec['id']}.words.json"  # exact word times from the voice tool, used when whisper matches too few words
+    exact = AV / "voice" / f"{spec['id']}.words.json"  # exact word times from the voice tool: used instead of Whisper
+    if voice:
+        subprocess.run(["python", str(HERE / "voice_prep.py"), str(proj), voice, str(AV / "voice" / f"{spec['id']}.txt")] + (["--no-words"] if exact.exists() else []), check=True)
     if voice and exact.exists():
         shutil.copy(exact, wfile)
     if not wfile.exists():

@@ -1,15 +1,17 @@
 skill,business,origin,state,recorded,mehul_hash,local_hash,note
 creative-lanes-roadmap,all,mehul,modified,2026-12-14,ac27300eb6bcd4b4,0ae2b36a17d52cab,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
 d2c-ads-launch,all,mehul,skipped,2026-11-03,bd0a9f16bee885a4,,Skipped 2026-10-13: Mehul's own or changes ad accounts
-d2c-ads-plan,all,mehul,skipped,2026-11-03,1b134ceed7f0d3a2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
+d2c-ads-plan,all,mehul,same,2026-12-17,1b134ceed7f0d3a2,71f4329efe50907c,Skipped 2026-10-13: Mehul's own or changes ad accounts
 daily-ads-check,all,mehul,skipped,2026-11-03,c14315503f155cb2,,Skipped 2026-11-03: Mehul's AI runs the daily ads checks; Parth reads the results. Copy later with skills.py copy if needed
 decision-rules,all,mehul,skipped,2026-11-03,ac1163e34d343dd6,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 diorin-listing,diorin,own,own,2026-12-15,,e53c27b40d27b611,"From Parth Bhanderi's diorin-listing (read-only, reported) + first full run 2026-12-14"
-diorin-quality-bar,diorin,mehul,modified,2026-12-14,0405bc9ca04c31b0,a504396a77b5a644,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
-diorin-video-editing,diorin,mehul,modified,2026-12-15,77ade59a99054eff,86370db5e8d94fcd,Rewritten by Parth 2026-10-13 (PREMIUM + FAST methods); no longer follows Mehul's copy
-ecom-brand-audit,all,mehul,skipped,2026-11-03,5ac0e4042206169f,,Skipped 2026-10-13: Mehul's own or changes ad accounts
+diorin-m4-ads-check,all,mehul,same,2026-12-17,31339451d4d22a81,d3a19ebb50911205,
+diorin-quality-bar,diorin,mehul,same,2026-12-17,833679002f4b06b4,a3e59ed0a9120b9b,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
+diorin-video-editing,diorin,mehul,modified,2026-12-22,77ade59a99054eff,8eaa3771dba7829f,Rewritten by Parth 2026-10-13 (PREMIUM + FAST methods); no longer follows Mehul's copy
+ecom-brand-audit,all,mehul,same,2026-12-17,5ac0e4042206169f,bc95c3593279e2ce,Skipped 2026-10-13: Mehul's own or changes ad accounts
 ecom-profit-engine,all,mehul,skipped,2026-11-03,eeb34058618440e1,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 failure-archaeology,all,mehul,skipped,2026-11-03,c2bd218167c36cd1,,Skipped 2026-10-13: Mehul's own or changes ad accounts
+gmail-filter,all,mehul,same,2026-12-17,35a27893a12bf769,a09fdaa3b01f8d37,
 hardest-open-problem,all,mehul,skipped,2026-11-03,b80741ee56aef775,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 mehul-voice-and-style,all,mehul,skipped,2026-11-03,186826ba5a45335f,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 meta-ads-stairway,all,mehul,skipped,2026-11-03,b502f4e560fcfcbd,,Skipped 2026-10-13: Mehul's own or changes ad accounts
@@ -19,14 +21,17 @@ meta-launch,all,mehul,skipped,2026-11-03,727a6cd93c99a8fc,,Skipped 2026-10-13: M
 meta-research,all,mehul,modified,2026-12-14,62a9085960541d31,d23eef0b592b1e54,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
 meta-scaling-optimizer,all,mehul,skipped,2026-11-03,a23f7f8719bbda89,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 mlabs-analytics,mlabs-growth,mehul,modified,2026-12-15,266cdb76399c8923,508fd77699424263,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
-mlabs-client-research,mlabs-growth,own,own,2026-12-16,,cd0aeb92a9ae679e,"Draft, temporary: the Pardewale client-research flow; organise later"
-mlabs-motion-edit,mlabs-growth,own,own,2026-12-17,,147085fcb64743ab,"2026-12-17: rule 22 (filmed first line + generated voice), scripts/r4 pipeline added"
+mlabs-client-research,mlabs-growth,own,own,2026-12-21,,ef658bf968bf7307,"Draft, temporary: the Pardewale client-research flow; organise later"
+mlabs-motion-edit,mlabs-growth,own,own,2026-12-22,,37a379f7b360fae2,"2026-12-17: rule 22 (filmed first line + generated voice), scripts/r4 pipeline added"
 mlabs-revenue,mlabs-growth,mehul,modified,2026-12-15,ab7b763ffaed67f0,ffd4d34d94083046,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
+pardewale-ad-creatives,mlabs-growth,own,own,2026-12-22,,d5103416089e50e8,"2026-12-19: Pardewale videos, Flow b-roll and static ads; made after Parth approved round 2"
 pc-cleanup,all,own,own,2026-12-17,,cf07204eb3aa03bb,"Parth's own PC cleanup skill (C drive, Windows). Built 2026-12-17 from the 2026-12-11 cleanup rounds. Not for any business. Scripts: scan-c, clean-tier1 (dry run by default), admin-tier2 (elevated), scan-tree. Keep-list: Chrome profiles, Zoom, /watch, CapCut 3.9.0 installer."
 project-orientation,all,mehul,skipped,2026-11-03,6341bee5b14b8155,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 prompt-upgrade,all,mehul,same,2026-12-17,47d81401fe3ee226,f00c5da76dbc6ec1,
 running-ai-app-pipeline,all,mehul,skipped,2026-11-03,6602aa0076b81499,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 running-daily-ai-trend-scan,all,mehul,skipped,2026-11-03,8b9834b8f7591fe2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
 running-diorin-weekly-cycle,all,mehul,skipped,2026-11-03,4a9807185a3a52c2,,Skipped 2026-10-13: Mehul's own or changes ad accounts
-verification-before-shipping,all,mehul,modified,2026-12-14,4f50a9f8fe89e793,1505f952dfe52fd2,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
+static-ad-creatives,mlabs-growth,own,own,2026-12-22,,eebbdf3e4ed0338b,
+verification-before-shipping,all,mehul,same,2026-12-17,0a631031f84f39b1,8b9676e6b4ac1f69,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
 watch,all,own,own,2026-12-04,,b02bf7fb2a352cb1,"Third-party (not Parth's or Mehul's): github.com/bradautomates/claude-video v0.3.2, commit 03ceb42, MIT, installed 2026-11-27 from skills/watch; plugin SessionStart hook not installed. Same version as Mehul's Mac plugin."
+youtube-creator-research,all,mehul,same,2026-12-17,b9d1b01d340c0016,9d715da102390f0a,

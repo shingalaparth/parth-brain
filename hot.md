@@ -5,7 +5,7 @@ type: hot
 summary: What is live right now across all businesses, what is overdue, and what is still unknown.
 status: active
 created: 2026-10-13
-updated: 2026-12-15
+updated: 2026-12-21
 visibility: private
 ---
 # Hot — what is live now
@@ -15,6 +15,8 @@ visibility: private
 **How the brain works from 2026-12-14 (owner-confirmed):** all of a business's work lives in its own folder (tasks, scripts and decisions too), links go both ways, every talk with an AI is saved and logged in the [[Activity log]], old versions go to `99-Archive`. Why and what moved: [[2026-12-14-business-work-lives-in-its-folder-every-activity-is-logged-o|decision]].
 
 **My job now (owner-confirmed 2026-11-27):** creatives in all three live businesses: Diorin, MLabs Growth and HiveBundles. That means ad videos, static creatives, scripts, reels, and social pages (Instagram, Facebook, YouTube).
+
+**Malware cleanup (2026-12-21, owner-confirmed):** hidden injected code was removed from 14 GitHub repos and 12 local repos, history included; none found in the brain. Still open: change keys, second PC, GitHub Support for old pull requests, Mehul's repos. Record: [[2026-12-21-malware-cleanup-2026-12-21-what-was-done-what-is-clean-what|decision]] · how-to: [[50-How-To/code-injection-malware-in-repos-check-and-clean|check and clean]] · task: [[2026-12-21-after-the-malware-cleanup-change-keys-check-second-pc-github|open items]].
 
 ## My ventures
 - **[[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]** (co-founder): 25 motion-graphics videos delivered (Hindi + English Meta ads V09–V15, older edits 1–11). My side: Insta reels, YouTube videos, the Facebook account, and research on the agency's social presence.

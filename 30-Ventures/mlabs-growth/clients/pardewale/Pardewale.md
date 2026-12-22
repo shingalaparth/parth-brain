@@ -68,3 +68,5 @@ views:
 
 ## Older versions
 First saved in the wrong places on 2026-12-15, then moved here on Parth's correction ([[2026-12-15-each-venture-keeps-its-clients-in-its-own-clients-folder|decision]]): [[99-Archive/35-Work-for-Others/clients/pardewale/Pardewale-2026-12-15|separate client folder]] · [[99-Archive/30-Ventures/mlabs-growth/context/pardewale-client-card-2026-12-15|loose notes inside MLabs]].
+
+**How creatives are made:** skill `pardewale-ad-creatives` (videos, AI b-roll, static ads), from 2026-12-19.

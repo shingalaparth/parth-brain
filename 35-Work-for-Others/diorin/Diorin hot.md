@@ -5,12 +5,27 @@ type: hot
 summary: "What is live at Diorin — video batches, offers, registry, Meta relaunch facts, lessons; read before any Diorin video."
 status: active
 created: 2026-10-13
-updated: 2026-12-14
+updated: 2026-12-22
 visibility: private
 ---
 Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
+
+## 6 new married videos (2026-12-22: version 3 is FINAL: his exact script words, new clips in 1, 2, 5, 6, AI marks zoomed out (all six re-rendered and checked 2026-12-22 20:10); open: trim video 3, "2 din" line in video 6)
+3 Locker + 3 Sone Jaisa in `FINAL\Married iteration variations\` (Avatar 1,2 job folder); not posted, not in Meta. -> [[2026-12-22-married-iteration-1-to-6-videos-locker-and-sone-jaisa]]
+
+## Static ads: Locker and Sone Jaisa (2026-12-22: all 4 approved and in the `FINAL` folder with new names (Mangalsutra 1 to 4); before running: check whose design the hearts photo is)
+Not posted, not in Meta. -> [[2026-12-22-mangalsutra-statics-round-2-buy-1-get-1-free]]
+
+## Mangalsutra product videos (2026-12-21, coverage checked, no video made)
+46 live products vs all 399 raw clips (full check): 10 ready, 5 thin, 31 need a shoot; HTML in `Ai edits\Web-videos\`. -> [[2026-12-21-mangalsutra-product-videos-which-products-the-current-shoots]]
+
+## Static ads: earrings and hard bracelets (2026-12-19, six made, waiting for review)
+Outfit girl 3 earrings + salary girl 3 cuffs. -> [[2026-12-19-earring-and-bracelet-statics-round-1-six-images-made]]
+
+## Static ads: necklaces (2026-12-19, six made, waiting for review)
+Outfit girl 3 + salary girl 3, 1080x1350, not posted. -> [[2026-12-19-necklace-statics-round-1-six-images-made]]
 
 ## Static ads: mangalsutra (2026-12-17, prompts ready, no image made yet)
 - Rose #BC8A97 background, Phitku reference layout; paste-ready prompts for [[static-ad-prompt-mangalsutra-married-woman|married woman]] and [[static-ad-prompt-mangalsutra-burned-once|burned once]]; attach the reference + a real product photo. Offer read on diorin.com 2026-12-17: any 2 for 699. -> [[2026-12-17-diorin-static-mangalsutra-ads-use-the-brand-rose-background|decision]]
@@ -18,6 +33,9 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 - 2026-12-17: box static prompt ready (any 3 mangalsutras for 999, 1:1), box prices rechecked live: [[static-ad-prompt-mangalsutra-box-any-3-for-999]]
 
 - 2026-12-17: mangalsutra static ads made in Flow (4 new + earlier batch), waiting for Parth's pick; not downloaded or published: [[2026-12-17-2026-12-17-mangalsutra-static-creatives-in-google-flow]]
+
+## Influencer videos (2026-12-18)
+Five influencer mangalsutra videos watched; per-video edit plan saved, nothing edited yet. [[2026-12-18-influencer-videos-16-dec-what-to-edit-in-each|Influencer videos 16 Dec]]. Note: `Mehul_labs` was renamed `1 Mehul_labs` (skills updated).
 
 ## Video editing workflow (2026-12-14)
 Use the updated `diorin-video-editing` skill for every Diorin video: `new_job.sh` intake, one 10 s sample, then all; sound changes without re-render.
@@ -32,7 +50,8 @@ Use the updated `diorin-video-editing` skill for every Diorin video: `new_job.sh
 - 13 videos (Avatar 3 ×3, Avatar 4 ×3, Avatar 5 ×4, Diorin 2 making, Married 4-5) staged in the local **Diorin Meta Uploader** (`D:\Diorin Meta Uploader`, localhost:8768, `Meta-Uploads\`) for Diorin `25809647898640333` only. Meta's upload tool is still being rolled out, so nothing is in Meta yet. → [[2026-12-12-diorin-meta-uploader-local-page|record]]
 
 ## Making videos: 5 script videos (2026-12-12, all 5 made, not posted)
-- **5 videos from Parth's own 5 scripts** in `...\Ai edits\Making videos Diorin\FINAL\`: 1 Har Festival (offer, 49.9 s), 2 Kitne Haathon Se (Build Your Box, Diorin logo, 54.8 s), 3 Rakhi Mein Kitna Pyaar (37.1 s), 4 Har Raakhi Ki Kahaani (42.3 s), 5 Miliye Haathon Se (33.3 s); 1/3/4/5 end on the Sanskruti outro. **v2 same day:** silent break and SFX removed, split screens (2-3 clips at once), fewer repeated clips; 48.2 / 52.5 / 35.3 / 40.7 / 30.8 s; waiting for Parth's review. Voice Geet M (not yet heard by Parth; `voice\new\brand words check.mp3`). The first 4 videos of 11 Dec moved to `_old versions\`. Open: BOGO (expired on Shopify 28 May), 2-piece box has no free gift, mangalsutra + box offer in one ad (Mehul's rule), women's OK. → [[2026-12-11-making-videos-mangalsutra-rakhi-quality-check-mix-plan|record]] · [[2026-12-12-making-videos-redo-5-new-scripts-replace-the-first-4-videos|decision]]
+- **5 videos from Parth's own 5 scripts** in `...\Ai edits\Making videos Diorin\FINAL\`: 1 Har Festival (offer, 49.9 s), 2 Kitne Haathon Se (Build Your Box, Diorin logo, 54.8 s), 3 Rakhi Mein Kitna Pyaar (37.1 s), 4 Har Raakhi Ki Kahaani (42.3 s), 5 Miliye Haathon Se (33.3 s); 1/3/4/5 end on the Sanskruti outro. **v2 same day:** silent break and SFX removed, split screens (2-3 clips at once), fewer repeated clips; 48.2 / 52.5 / 35.3 / 40.7 / 30.8 s; waiting for Parth's review. Voice Geet M (not yet heard by Parth; `voice
+ew\brand words check.mp3`). The first 4 videos of 11 Dec moved to `_old versions\`. Open: BOGO (expired on Shopify 28 May), 2-piece box has no free gift, mangalsutra + box offer in one ad (Mehul's rule), women's OK. → [[2026-12-11-making-videos-mangalsutra-rakhi-quality-check-mix-plan|record]] · [[2026-12-12-making-videos-redo-5-new-scripts-replace-the-first-4-videos|decision]]
 
 ## Avatar 4 status girl (3 videos DONE 2026-12-12, not posted)
 - 3 finals in `...\Ai edits\Avatar 4 status girl\FINAL\` (+ NO MUSIC): `Photo Group Mein Bheji` (chat banners), `Friend Meet Cafe` (lip-fitted voices), `Show-off Nahi Karna Chahiye` (her own cleaned voice). Claude chose Tara as her voice and no price on screen; waiting for Parth's ear check, voice (clone or library), offer line (Pack 04 Status Girl parked by Mehul), claim wording. 2026-12-12: Parth wants AI voices (two) with word-exact lip sync in the cafe and WhatsApp-style popups in the group chat; built the same day: popups + AI-voice cafe in FINAL, lip sync approved, voices rejected as AI-sounding; Parth picked Geet and cinematic captions; 2 cafe videos (film colour + natural) made, waiting for his review ([[2026-12-12-avatar-4-voice-is-geet-with-small-cinematic-captions-and-a-f|decision]]); earlier: ([[2026-12-12-avatar-4-lip-sync-approved-voices-sound-ai-captions-go-on-to|decision]]); not posted ([[2026-12-12-avatar-4-cafe-gets-ai-voices-and-group-chat-gets-whatsapp-st|decision]]). → [[2026-12-11-avatar-4-status-girl-three-videos-plan|plan]] **2026-12-12 latest:** cafe cuts at 6 s straight to Mansi (friend in black) saying "badhiya, badhiya"; 39.0 s; finals renamed `Diorin - Show-off Girl - ...`; waiting for Parth's review. Later the same day all cafe voices were re-made (voice catching); waiting for review. **Done (Parth 2026-12-12):** `Avatar 4 - SF Cafe / SF Group Chat / SF  Selfie`; older names and "waiting for review" above are history.

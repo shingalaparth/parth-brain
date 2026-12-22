@@ -1,6 +1,6 @@
 import json, re, subprocess, wave
 import numpy as np
-W = r"D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3\work"
+W = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R3\work"
 SR = 48000; TOTAL = 56.7; VO0 = 5.5
 def rd(p):
     w = wave.open(p); a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768

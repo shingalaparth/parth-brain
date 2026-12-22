@@ -7,7 +7,7 @@ description: Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and 
 
 Brand before ads and Motion Edit 1 were approved by Parth (2026-10-13/14): "I think this is the best", "I want the result exactly the same". He liked Edits 1 and 2 and **disliked Edit 3** (2026-10-15: "the third video is black, so black things are annoying and look messy; the first video is on a white BG, so it looks good"). Edits 4–10 (2026-10-15, Meta-ad batch, 4 of them for Surat) use the shared **kit** below: light worlds only, the website bees in every reel, three concepts that stay close to Edits 1–2.
 
-| Edit | Folder (`D:\Exported video from capcut\Mehul_labs\Ai edits\`) | Voice | Length |
+| Edit | Folder (`D:\Exported video from capcut\1 Mehul_labs\Ai edits\`) | Voice | Length |
 |---|---|---|---|
 | Brand before ads | `Mlabsgrowth-motion-clarity\` | Kokoro `hf_beta` (Indian female), Claude's script | 34.6 s |
 | Motion Edit of MLabs 1 (D2C infrastructure) | `Motion Edit of MLabs 1\` | Parth's ElevenLabs VO ("MehulBhai" voice), Parth's Hinglish script | 34.6 s |
@@ -27,7 +27,7 @@ Edits 2 and 3 show two different ways to keep the series fresh. Edits 4–10 sho
 Style source: the Klickpin "Solution Wagon" reel, saved in each project's `references\motion-reference.mp4`. Its look is grey 3D props and blur transitions. We recolour it to MLabs yellow and ink.
 
 ## Parth's rules (owner-confirmed)
-1. **Script.** If Claude writes it, show it as a table first: voiceover / on-screen text / prop. **Do not build until Parth approves.** If Parth gives the script and voiceover, build straight away and save the script in the folder.
+1. **Script.** If Claude writes it, show it as a table first: voiceover / on-screen text / prop. **Do not build until Parth approves.** If Parth gives the script and voiceover, build straight away and save the script in the folder. **Parth's script is used word for word (Parth 2026-12-22).** Never add, drop, swap or "correct" a word or line. If something should change, tell him "your line -> my suggestion -> why" and wait for his answer on that line. Check before the voice: `python .claude/skills/diorin-video-editing/scripts/kit/script_check.py <his script> <voice text>`.
 2. **Voice.** Use Parth's ElevenLabs file when he gives one. Otherwise use Kokoro `hf_beta`, `-l en-us`, speed 0.95 (`npx hyperframes tts`). He rejected US/UK male voices. Never use `-l hi` for English text, because it adds stray "he/and" sounds.
 3. **Cut the silences.** Pauses become 0.11–0.16 s (`tighten_voice.py`). The script prints the *loudest removed frame* and fails if it is above −30 dB, which proves that only silence was cut (Edit 2: −35 dB, 4.3 s removed). Re-transcribing the voiceover is only a rough cross-check, because Whisper randomly skips or translates Hinglish lines.
 4. **Wordmark only at the start and end.** Show the MlabsGrowth pill for the first ~3.3 s and on the end screen. Never put it on every frame; Parth said it "does not look good".
@@ -200,7 +200,7 @@ Instead of one prop per line, build ONE hero object that stays on screen and let
 ## Where things are
 | What | Path |
 |---|---|
-| Edit folders | `D:\Exported video from capcut\Mehul_labs\Ai edits\<Folder>\` |
+| Edit folders | `D:\Exported video from capcut\1 Mehul_labs\Ai edits\<Folder>\` |
 | three.js 0.181.2, GSAP 3.15, fonts | `...\Ai edits\_mlabs_shared\assets\vendor\`, `...\assets\fonts\` (also in Windows user fonts) |
 | Shared kit for fast batches (Edits 12-18 + English re-voices) | `...\Ai edits\_mlabs_shared\`: skeleton + assemble.py, kitx (black, flicker, glitch, kinetic hook, WhatsApp CTA), sfxlib2 (stereo mix, premium samples, low ducked music), hookpatch.py, mken.py (English re-voice through time-warp anchors), render_all.sh |
 | Delivered videos | `...\Ai edits\FINAL - MLabs Videos\` (Hindi, English, older). The old project folders (Edits 1-11, ad-1, ad-4, motion-clarity) were removed on 2026-10-26; their code examples stay in this skill's `scripts/props-*` |

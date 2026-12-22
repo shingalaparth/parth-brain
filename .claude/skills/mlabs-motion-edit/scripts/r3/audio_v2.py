@@ -1,7 +1,7 @@
 import json, subprocess, wave
 import numpy as np
 from scipy.ndimage import gaussian_filter1d
-W = r"D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3\work\voice"
+W = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R3\work\voice"
 SR = 48000; TEMPO = 1.06
 def rd(p):
     w = wave.open(p); a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768

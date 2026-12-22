@@ -46,5 +46,6 @@ views:
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[mlabs-video-machine-automate-reel-editing|MLabs video machine - automate reel editing]]
 - [[2026-12-15-one-thing-one-folder-in-the-whole-brain|One thing one folder in the whole brain]]
 <!-- /links.py -->

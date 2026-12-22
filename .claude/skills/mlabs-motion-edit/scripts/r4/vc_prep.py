@@ -18,6 +18,6 @@ for r,(a,b) in SEG.items():
     out += [s, np.zeros(SR, np.float32)]; t += len(s)/SR + 1.0
 y = np.concatenate(out)
 y *= 0.7/np.abs(y).max()
-subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar",str(SR),"-ac","1","-i","-","-c:a","libmp3lame","-b:a","192k",r"D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R4\PICK THIS FILE - four opening lines.mp3"], input=y.astype(np.float32).tobytes(), check=True)
+subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar",str(SR),"-ac","1","-i","-","-c:a","libmp3lame","-b:a","192k",r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R4\PICK THIS FILE - four opening lines.mp3"], input=y.astype(np.float32).tobytes(), check=True)
 json.dump(offs, open(__file__.replace("vc_prep.py","offsets.json"),"w"))
 print("total", round(len(y)/SR,2), "s", offs)

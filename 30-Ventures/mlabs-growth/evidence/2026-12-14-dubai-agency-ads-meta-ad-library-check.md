@@ -68,5 +68,7 @@ Ad copy and creative, prices, results, who runs each agency, whether Meta target
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-21-20-ai-automation-and-marketing-advertisers-on-meta-ad-librar|20 AI automation and marketing advertisers on Meta Ad Library]]
+- [[2026-12-21-find-15-20-ai-automation-video-advertisers-for-the-next-mlab|Find 15-20 AI-automation video advertisers for the next MLabs ad]]
 - [[2026-11-02-similar-agencies-to-mlabs-and-nas-com|Similar agencies to MLabs and nas.com]]
 <!-- /links.py -->
