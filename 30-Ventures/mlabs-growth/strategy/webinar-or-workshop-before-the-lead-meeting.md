@@ -24,3 +24,6 @@ Parth got it while researching MLabs competitors. When a lead comes through Meta
 
 ## Where it came from
 Research on 2026-12-21: [[2026-12-21-30-more-ai-automation-and-marketing-advertisers-and-the-10-c|similar advertisers and the 10 check]]. Task done in Parth's Notion: "MLabs: plan and research, find competitors and what they run".
+
+## What the research found (2026-12-22)
+Paid ₹47 to ₹299 workshops in India brought back only 16% to 60% of the ad money in published cases (sellers' claims, none for business owners), so new ads for a workshop are not a cheap start. A free live session for the leads we already have costs no new ad money; 5 of 63 recent leads asked for a course. Details: [[2026-12-22-can-mlabs-get-quality-leads-at-3-research]].

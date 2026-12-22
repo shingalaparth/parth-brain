@@ -1,0 +1,3 @@
+# One line per transcript file in sources/:   id | note title | source file name starts with
+# Example:   01 | Guest name — Title of the video | tactiq-free-transcript-abc123
+# Two files that belong in one note: use 07a and 07b with the same title.

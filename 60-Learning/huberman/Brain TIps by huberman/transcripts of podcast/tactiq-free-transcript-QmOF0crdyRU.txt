@@ -1,0 +1,3262 @@
+# tactiq.io free youtube transcript
+# Controlling Your Dopamine For Motivation, Focus & Satisfaction | Huberman Lab Podcast #39
+# https://www.youtube.com/watch/QmOF0crdyRU
+
+00:00:00.053 Welcome to the Huberman Lab Podcast,
+00:00:02.300 where we discuss scienceand science-based tools
+00:00:04.930 for everyday life.
+00:00:06.131 [energetic music]
+00:00:09.530 I'm Andrew Huberman,
+00:00:10.500 and I'm a professor ofneurobiology and ophthalmology
+00:00:13.350 at Stanford School of Medicine.
+00:00:15.420 Today, we are going totalk all about dopamine
+00:00:17.630 and what drives you to dothe things that you do.
+00:00:21.190 We're going to talk aboutmotivation and desire and craving,
+00:00:25.530 but also how dopaminerelates to satisfaction
+00:00:29.210 and our feelings of wellbeing.
+00:00:31.110 And of course, anydiscussion about dopamine
+00:00:33.630 has to include a discussionabout the potential
+00:00:36.360 for dopamine induced addiction.
+00:00:39.480 Indeed, dopamine lies atthe heart of addiction
+00:00:42.030 to all things.
+00:00:43.660 But today we are mainly going to focus on,
+00:00:46.000 how what we do and how we do it,
+00:00:49.370 and how we conceptualize those things
+00:00:52.210 leads to changes in this amazing molecule
+00:00:55.250 in our brain and bodiesthat we call dopamine.
+00:00:58.200 I'm going to teach you whatdopamine is and what it is not.
+00:01:01.660 There are a lot of mythsabout the molecule dopamine.
+00:01:04.069 We often hear aboutso-called dopamine hits.
+00:01:06.580 Today, we are going todispel many common myths
+00:01:08.870 about dopamine,
+00:01:10.030 and we are going to talk abouthow dopamine actually works.
+00:01:13.210 We're going to discussthe biology of dopamine,
+00:01:15.820 the psychology.
+00:01:16.860 We will discuss some neural circuits
+00:01:18.720 and a really excitingaspect of dopamine biology
+00:01:21.640 or so-called dopamine schedules.
+00:01:23.910 In other words, we are going to discuss
+00:01:25.330 how things like food, drugs,caffeine, pornography,
+00:01:28.970 even some plant-based compounds can change
+00:01:31.840 our baseline levels ofdopamine and in doing so,
+00:01:34.910 they change how much dopaminewe are capable of experiencing
+00:01:38.720 from what could be very satisfying events,
+00:01:42.070 or events that make us feel not so good
+00:01:44.220 because of things thatwe did or took prior.
+00:01:47.100 So I promise you it's goingto be a vast discussion,
+00:01:50.860 but I will structure it for you,
+00:01:52.380 and you'll come awaywith a deep understanding
+00:01:54.630 of really what drives you.
+00:01:56.130 You will also come awaywith a lot of tools,
+00:01:58.580 how to leverage dopamine sothat you can sustain energy,
+00:02:02.330 drive and motivation for the things
+00:02:03.800 that are important to youover long periods of time.
+00:02:06.720 Before we dive into themeat of today's discussion,
+00:02:09.750 I'd like to share withyou a fascinating result
+00:02:13.230 that really underscores what dopamine
+00:02:15.160 is capable of in our brains and bodies,
+00:02:17.160 and underscores the factthat just through behaviors,
+00:02:20.970 no drugs, nothing of that sort,
+00:02:22.900 just through behaviors,
+00:02:24.070 we can achieve terrificallyhigh increases in dopamine
+00:02:28.000 that are very long andsustained in ways that serve us.
+00:02:32.250 This is a result that was published
+00:02:33.440 in the European Journal of Physiology.
+00:02:35.540 I'll go into it in more detail later,
+00:02:37.180 but essentially what it involvedis having human subjects
+00:02:40.750 get into water of different temperatures.
+00:02:43.920 So it was warm water,
+00:02:45.490 moderately cool waterand cold, cold water.
+00:02:49.240 Had them stay in thatwater for up to an hour,
+00:02:52.160 and they measured by way of blood draw
+00:02:55.040 things like cortisol,norepinephrine and dopamine.
+00:03:00.090 What was fascinating isthat cold water exposure
+00:03:03.570 led to very rapidincreases in norepinephrine
+00:03:07.270 and epinephrine,
+00:03:08.410 which is also just called adrenaline.
+00:03:10.720 It also led to increases in dopamine.
+00:03:13.500 And these increases indopamine were very significant.
+00:03:16.890 They kicked in around 10 or15 minutes after submersion
+00:03:20.270 into the cold water.
+00:03:21.470 And I should mention thehead wasn't below water
+00:03:23.140 is just up to the neck.
+00:03:24.900 And the dopamine release continued to rise
+00:03:29.520 and rise and rise,
+00:03:30.510 and eventually reached250% above baseline.
+00:03:33.830 Now, what was interestingis after subjects got out
+00:03:36.930 of this cold water,
+00:03:38.400 that dopamine increase was sustained.
+00:03:40.940 And I know nowadays manypeople are interested
+00:03:43.020 in using cold water therapy asa way to increase metabolism
+00:03:47.050 and fat loss,
+00:03:48.280 but also to improve sense of well-being,
+00:03:51.440 improve cognition,improve clarity of mind.
+00:03:54.660 There's something reallyspecial about this very alert,
+00:03:57.880 but calm state of mind
+00:03:59.340 that seems to be the one that's optimal
+00:04:01.500 for pretty much everything except sleep,
+00:04:04.010 but for all aspects of workand for social engagement
+00:04:07.650 and for sport that highly alert,
+00:04:10.020 but calm state of mindreally is the sweet spot
+00:04:13.370 that I believe most ofus would like to achieve.
+00:04:15.570 And this cold waterexposure done correctly
+00:04:18.490 really can help peopleachieve that state of mind
+00:04:21.440 through these increases in dopamine
+00:04:23.330 that lasts a very long time.
+00:04:25.150 So I will later detail thespecifics of that study,
+00:04:28.470 what it entailed in terms of how long,
+00:04:31.030 the variations, the differentsubjects experienced,
+00:04:33.730 as well as how to limit theamount of stress hormone,
+00:04:36.330 cortisol, that's released as a consequence
+00:04:38.810 of the cold water.
+00:04:40.230 And we will also talk aboutcompounds, supplements
+00:04:42.620 that people can take in order to increase
+00:04:44.830 their levels of dopamineshould they choose.
+00:04:47.530 Before we begin, I'd like to emphasize
+00:04:49.150 that this podcast isseparate from my teaching
+00:04:51.060 and research roles at Stanford.
+00:04:52.860 It is however, part ofmy desire and effort
+00:04:55.100 to bring zero cost to consumerinformation about science
+00:04:57.890 and science related toolsto the general public.
+00:05:00.620 In keeping with that theme,
+00:05:01.760 I'd like to thank thesponsors of today's podcast.
+00:05:04.700 Our first sponsor is Roka.
+00:05:06.850 Roka makes sunglasses and eyeglasses
+00:05:08.730 that are of the absolute highest quality.
+00:05:11.290 I've spent a lifetimeworking on the visual system.
+00:05:13.437 And I can tell you that the visual system
+00:05:14.880 has to go through a lot of work
+00:05:16.090 in order to main clarity of what you see
+00:05:18.790 when there are shadows,
+00:05:20.200 when you go into differenttypes of indoor lighting,
+00:05:22.040 and so on.
+00:05:22.873 And a lot of glasses don't work well
+00:05:24.500 because you put them on,
+00:05:26.170 and then you're in brightlight and you can see fine,
+00:05:28.370 but then you move into a shadow
+00:05:29.470 and then you have to take themoff and they don't adjust,
+00:05:31.480 or they don't adjust quickly enough.
+00:05:33.230 With Roka their eyeglassesand sunglasses are designed
+00:05:36.160 with the visual system biology in mind.
+00:05:38.800 So you always see thingswith perfect clarity.
+00:05:40.720 The glasses are also terrific
+00:05:42.030 because they're very lightweight,
+00:05:43.360 and they won't slip off yourface if you're exercising,
+00:05:45.720 if you're running or biking.
+00:05:46.760 In fact, they weredesigned for the purpose
+00:05:48.440 of being able to be wornwhile you're engaging
+00:05:50.870 in those sorts of activitiesor simply working at your desk.
+00:05:53.860 I happen to wear readers at night
+00:05:55.840 or when I drive or when I work,
+00:05:57.800 and I love their sunglassescause I can wear them anywhere.
+00:06:00.730 And also the aesthetics oftheir sunglasses and eyeglasses
+00:06:03.630 are terrific.
+00:06:04.463 Unlike a lot of other performance glasses
+00:06:06.200 that frankly make peoplelook like cyborgs.
+00:06:08.610 The aesthetics on Roka'sare really terrific.
+00:06:10.430 You could wear themanywhere you'd like to go.
+00:06:12.620 If you'd like to try Roka glasses,
+00:06:14.130 you can go to www.roka.com.
+00:06:15.750 That's R-O-K-A.com andenter the code Huberman
+00:06:19.150 to save 20% off your first order.
+00:06:21.010 That's Roka, www.R-O-K-A.com.
+00:06:23.130 Enter the code Huberman at checkout.
+00:06:25.500 Today's podcast is alsobrought to us by InsideTracker.
+00:06:29.197 InsideTracker is apersonalized nutrition platform
+00:06:31.390 that analyzes data from your blood and DNA
+00:06:33.780 to help you better understand your body
+00:06:35.800 and help you reach your health goals.
+00:06:37.750 I'm a big believer in gettingregular blood work done.
+00:06:40.800 And now with the adventof modern DNA tests,
+00:06:43.060 you can also analyze your DNA to see
+00:06:45.380 what you ought to bedoing for your immediate
+00:06:47.840 and long-term health.
+00:06:49.350 We hear a lot thesedays about optimization,
+00:06:51.200 optimizing hormones,optimizing your metabolism,
+00:06:53.400 optimizing this, optimizing that,
+00:06:54.840 but unless you know themeasurements of metabolic factors,
+00:06:57.890 hormones and other things thatare in your blood and DNA,
+00:07:01.400 you don't know what to optimize.
+00:07:03.150 With InsideTracker it makesall of that very easy.
+00:07:05.940 They can come to your house totake the blood and DNA test,
+00:07:08.170 or you can go to a nearby clinic.
+00:07:10.260 They send you the informationand you take those results.
+00:07:13.100 And unlike a lot of laboratoriesdoing blood work out there
+00:07:16.360 and DNA tests,
+00:07:17.480 they have a simple platform, a dashboard
+00:07:19.610 that walks you through your results
+00:07:21.560 and helps you identifywhat sorts of nutritional
+00:07:24.010 or behavioral or other types of practices
+00:07:26.330 you might want toincorporate into your life
+00:07:28.040 in order to positivelyimpact your immediate
+00:07:30.590 and long-term health.
+00:07:31.930 It's a very easy system to use,
+00:07:33.620 and you will gain a ton of information
+00:07:35.210 simply by doing that test.
+00:07:36.370 Whether or not you end up making changes
+00:07:37.770 to what you're doing or not.
+00:07:39.540 If you'd like to try InsideTracker,
+00:07:41.360 you can go towww.insidetracker.com/huberman
+00:07:44.380 to get 25% off any ofInsideTracker's plans.
+00:07:47.360 Just use the code Huberman at checkout.
+00:07:50.040 Today's episode is alsobrought to us by Headspace.
+00:07:52.800 Headspace is a meditation appbacked by 25 published studies
+00:07:56.260 and has over 600,005 star reviews.
+00:07:59.530 I've been meditating for a long time,
+00:08:01.130 but I confess sometimes I meditate
+00:08:03.730 and sometimes I'm veryinconsistent about my meditation.
+00:08:07.030 Ideally, I would meditateevery day for 20 or 30 minutes,
+00:08:10.550 but what I found over the years is that,
+00:08:12.630 I'll start a meditation practice
+00:08:14.140 and then as life getsmore stressful or busier,
+00:08:17.640 which is exactly when Ineed to meditate more,
+00:08:19.700 I tend to meditate less often.
+00:08:22.020 Switching over to Headspaceas a meditation app
+00:08:24.140 really helped me stay consistent
+00:08:25.720 with my meditation practice.
+00:08:27.300 And that's because they havea huge range of meditations
+00:08:30.350 to select from.
+00:08:31.183 Some are short, some are longer.
+00:08:33.220 And in general, I try andget 20 minutes of meditation
+00:08:36.200 in every day,
+00:08:37.033 but some days it's just five minutes
+00:08:38.320 and they have some terrificjust five minute meditations.
+00:08:40.940 The science says that evena five minute meditation
+00:08:43.580 can be beneficial fordifferent aspects of our brain
+00:08:46.450 and body.
+00:08:47.800 If you want to try Headspace,
+00:08:48.870 you can go towww.headspace.com/specialoffer.
+00:08:52.020 And if you do that,
+00:08:52.870 you'll get one month as a free trial
+00:08:54.640 with full library of meditations
+00:08:57.220 that you can use in any situation.
+00:09:00.030 This is the best deal offeredby Headspace right now.
+00:09:02.180 So if you're interested,
+00:09:03.310 go to www.headspace.com/specialoffer
+00:09:05.600 to get one free one monthtrial with Headspace's
+00:09:08.780 full library of meditations.
+00:09:10.830 I'd like to announce that there's an event
+00:09:12.410 that some of you may find very useful.
+00:09:14.740 This is an event put on by Logitech
+00:09:16.730 that I will be speaking at.
+00:09:18.410 It's called Rethink Education,
+00:09:20.700 the Biology of LearningReimagining Learning
+00:09:23.400 through Neuroscience.
+00:09:24.360 And at this event, I will be speaking,
+00:09:26.210 there will be other speakers as well,
+00:09:27.820 and I will be talkingabout neuroplasticity
+00:09:30.130 and its applications forteaching and for learning.
+00:09:33.170 I will describe what I callthe plasticity super protocol
+00:09:36.040 that incorporates all of whatwe know about rapid learning,
+00:09:39.860 efficient learning and thebest ways to teach and learn.
+00:09:42.890 It's geared towardseducators of all kinds.
+00:09:45.200 It is zero cost.
+00:09:46.660 So please feel free to sign up.
+00:09:48.500 The event is September 30th,2021 at 3:00 p.m Eastern.
+00:09:54.070 You can find the registrationlink in the caption
+00:09:56.840 for this episode.
+00:09:58.300 So let's talk about dopamine.
+00:10:00.030 Most people have heard of dopamine,
+00:10:01.600 and we hear all the timenow about dopamine hits.
+00:10:04.310 But actually there's no suchthing as a dopamine hit.
+00:10:08.300 And actually the way thatyour body uses dopamine
+00:10:12.260 is to have a baseline level of dopamine.
+00:10:15.580 Meaning an amount ofdopamine that's circulating
+00:10:17.930 in your brain and body all the time.
+00:10:20.370 And that turns out to beimportant for how you feel
+00:10:22.940 generally, whether or notyou're in a good mood,
+00:10:24.960 motivated, et cetera.
+00:10:26.790 And you also can experiencepeaks in dopamine
+00:10:29.890 above baseline.
+00:10:31.540 Now, this has a very specific name
+00:10:33.320 in the neurobiology literature,
+00:10:34.973 so-called tonic and phasicrelease of dopamine.
+00:10:39.400 And I'll explain what thatmeans in a couple of minutes.
+00:10:41.460 But if you remember nothingelse from this episode,
+00:10:44.420 please remember this,
+00:10:46.080 that when you experiencesomething or you crave something
+00:10:50.420 really desirable, really excitingto you, very pleasurable.
+00:10:55.340 What happens afterwardsis your baseline level
+00:10:58.430 of dopamine drops.
+00:11:00.540 Okay?
+00:11:01.373 So these peaks in dopamine,
+00:11:03.360 they influence how much dopamine
+00:11:05.150 will generally be circulating afterward.
+00:11:07.420 And you might think, oh, a bigpeak in dopamine after that,
+00:11:10.230 I'm going to feel even better
+00:11:11.360 because I just had this great event.
+00:11:13.430 Not the case.
+00:11:14.360 What actually happens isthat your baseline level
+00:11:17.010 of dopamine drops.
+00:11:18.260 And I will explain theprecise mechanism for that.
+00:11:21.210 Okay?
+00:11:22.043 In the neuroscience literature,
+00:11:23.400 we refer to this as tonic andphasic release of dopamine.
+00:11:29.200 Tonic being the low level baseline
+00:11:32.290 that's always there circulating,
+00:11:34.950 released into your brain all the time.
+00:11:37.250 And then phasic these peaksthat ride above that baseline.
+00:11:41.470 And those two things interact.
+00:11:43.200 And this is really important.
+00:11:45.000 I'm going to teach you theunderlying neurobiology,
+00:11:46.530 but even if you have nobackground in biology,
+00:11:48.450 I promise to make it all clear.
+00:11:49.700 I'll explain the terms and what they mean.
+00:11:52.060 And I'm excited to teachyou about dopamine,
+00:11:54.320 because dopamine has everythingto do with how you feel
+00:11:57.160 right now as you're listening to this,
+00:11:58.880 it has everything to dowith how you will feel
+00:12:01.340 an hour from now,
+00:12:02.640 has everything to do withyour level of motivation
+00:12:04.920 and your level of desire,
+00:12:06.350 and your willingnessto push through effort.
+00:12:08.900 If ever you've interacted with somebody
+00:12:10.930 who just doesn't seem to haveany drive they've given up,
+00:12:14.680 or if you've interacted with somebody
+00:12:16.160 who seems to haveendless drive and energy,
+00:12:18.920 what you are looking at therein those two circumstances
+00:12:22.050 is without question a difference
+00:12:25.280 in the level of dopaminecirculating in their system.
+00:12:28.970 There will be other factors too,
+00:12:30.870 but the level of dopamineis the primary determinant
+00:12:34.860 of how motivated weare, how excited we are,
+00:12:37.940 how outward facing we areand how willing we are,
+00:12:40.640 to lean into life and pursue things.
+00:12:43.190 Dopamine is what we call a neuromodulator.
+00:12:45.710 Neuromodulators are differentthan neurotransmitters.
+00:12:48.090 Neurotransmitters areinvolved in the dialogue
+00:12:50.640 between neurons nerve cells.
+00:12:52.720 And neurotransmitters tend tomediate local communication.
+00:12:55.910 Just imagine two people talkingto one another at a concert,
+00:12:59.270 that communicationbetween them is analogous
+00:13:01.860 to the communication carriedout by neurotransmitters,
+00:13:05.170 whereas neuromodulatorsinfluence the communication
+00:13:08.590 of many neurons.
+00:13:09.640 Imagine a bunch of people dancing
+00:13:11.270 where it's a coordinateddance involving 10 or 20
+00:13:13.750 or hundreds of people.
+00:13:15.540 Neuromodulators arecoordinating that dance.
+00:13:18.470 In the nervous systemwhat this means is that,
+00:13:20.430 dopamine release changes the probability
+00:13:23.280 that certain neuralcircuits will be active
+00:13:26.320 and that other neuralcircuits will be inactive.
+00:13:29.610 Okay?
+00:13:30.443 So it modulates a bunchof things all at once,
+00:13:33.080 and that's why it's sopowerful at shifting
+00:13:35.000 not just our levels of energy,
+00:13:36.290 but also our mindset,
+00:13:37.990 also our feelings ofwhether or not we can,
+00:13:41.760 or cannot accomplish something.
+00:13:44.400 So how does dopaminework and what does it do?
+00:13:46.750 Well, first of all, it is notjust responsible for pleasure,
+00:13:50.130 it is responsible formotivation and drive.
+00:13:52.550 Primarily, at the psychological level,
+00:13:54.560 also for craving.
+00:13:55.960 Those three things are sort of the same.
+00:13:57.610 Motivation, drive and craving.
+00:13:59.240 It also controls time perception,
+00:14:01.200 and we will get deep into how dopamine
+00:14:03.970 can modulate time perception,
+00:14:05.570 and how important it isthat everybody be able
+00:14:09.210 to access increases in dopamineat different timescales.
+00:14:13.540 This turns out to be importantto not end up addicted
+00:14:16.100 to substances,
+00:14:16.933 but it also turns out to bevery important to sustain effort
+00:14:20.280 and be a happy personover long periods of time.
+00:14:22.440 Which I think most everybody wants.
+00:14:24.740 It certainly is adaptive inlife to be able to do that.
+00:14:27.930 Dopamine is also vitallyimportant for movement.
+00:14:31.300 I'll explain the neural circuitsfor dopamine and mindset,
+00:14:35.020 and dopamine in movement in a moment,
+00:14:37.570 but in diseases like Parkinson'sor Lewy bodies dementia,
+00:14:43.400 which is similar toParkinson's in many ways.
+00:14:45.453 There's a depletion ordeath of dopamine neurons
+00:14:48.270 at a particular location in the brain
+00:14:50.200 which leads to shaky movements,
+00:14:53.260 challenges and speaking,
+00:14:54.460 challenges in particularin initiating movement.
+00:14:57.620 And because dopamine is depleted elsewhere
+00:15:00.630 to people with Parkinson's and Lew's bod,
+00:15:04.010 excuse me, Lewy body dementiaalso experience drops
+00:15:07.340 in motivation and affect, meaning mood.
+00:15:10.180 They tend to get depressed and so on.
+00:15:12.820 When those people are properly treated,
+00:15:15.420 they can, not always,
+00:15:17.340 but they can recover somefluidity of movement,
+00:15:20.390 some ability to initiate movement.
+00:15:22.160 And almost without question,
+00:15:24.010 those people feel better psychologically,
+00:15:26.860 not just because they can move,
+00:15:28.070 but also because dopamineimpacts mood and motivation.
+00:15:31.680 So what are the underlyingneural circuits?
+00:15:35.430 For those of you that arenot interested in biology
+00:15:38.060 and specific nomenclature,
+00:15:39.130 you can tune out now if you want,
+00:15:40.900 but it's actually pretty straightforward.
+00:15:42.640 You have two main neuralcircuits in the brain
+00:15:45.630 that dopamine uses in orderto exert all its effects.
+00:15:50.760 The first one is a pathwaythat goes from this area
+00:15:54.610 in the what's calledthe ventral tegmentum.
+00:15:57.095 That's a fancy, butventral just means bottom,
+00:15:59.010 and tegmentum actually means floor.
+00:16:01.090 So it's at the bottom of the brain,
+00:16:02.880 and it's the ventral part of the floor.
+00:16:04.580 So it's really low inthe back of the brain,
+00:16:06.360 the ventral tegmentum.
+00:16:07.820 And it goes from the ventral tegmentum
+00:16:11.570 to what's called the ventral striatum
+00:16:14.150 and the prefrontal cortex.
+00:16:15.400 Now, that's a lot of language,
+00:16:16.550 but basically what we call this is the,
+00:16:18.760 mesocorticolimbic pathway.
+00:16:20.310 This is the pathway by whichdopamine influences motivation,
+00:16:25.280 drive and craving.
+00:16:27.260 It involves structures thatsome of you may have heard
+00:16:29.150 of before.
+00:16:29.983 Things like nucleus accumbensand the prefrontal cortex.
+00:16:32.940 This is the pathway thatreally gets disrupted
+00:16:35.650 in addictions where inparticular drugs that influence
+00:16:40.210 the release of dopamine likecocaine and methamphetamine.
+00:16:42.650 We'll talk about those drugs today.
+00:16:44.100 They tap into this pathway.
+00:16:45.610 But if you are pursuing a partner,
+00:16:49.520 a boyfriend or girlfriend,
+00:16:50.460 if you're pursuing a degree in school,
+00:16:52.430 if you're pursuing afinish line in a race,
+00:16:54.830 you are tapping into this so-called
+00:16:56.300 mesecorticolimbic pathway.
+00:16:58.380 This is the classic rewardpathway in all mammals.
+00:17:03.500 The other pathway emergesfrom an area in the brain
+00:17:06.869 called the substantia nigra.
+00:17:08.720 So-called because the cellsin that area are dark,
+00:17:13.609 and the substantia nigraconnects to an area of the brain
+00:17:17.089 called the dorsal striatum.
+00:17:18.450 This is not surprisingly calledthe nigrostriatal pathway.
+00:17:22.530 For those of you who havenever done any neuroanatomy,
+00:17:24.530 I'm going to teach you alittle trick right now.
+00:17:26.369 Everything in neuroanatomy,
+00:17:27.760 the first part of a word tellsyou where the neurons are.
+00:17:32.460 And then the second part tells you
+00:17:33.610 where they are connecting to.
+00:17:34.790 So when I say nigropstriatal pathway,
+00:17:37.330 it means that the neuronsare in substantial nigra
+00:17:39.400 and they connect to thestriatum, nigrostriatal pathway.
+00:17:42.560 So while it's a lot of languagethere, some logic there.
+00:17:45.520 Okay?
+00:17:46.353 So we've got these two pathways.
+00:17:47.700 One, mainly for movement, right?
+00:17:49.900 This is the substantianigra to dorsal striatum.
+00:17:53.060 And we've got this other pathway,
+00:17:55.670 the so-called mesocorticolimbic pathway,
+00:17:57.330 that's for reward,reinforcement and motivation.
+00:18:00.983 I want you to remember thatthere are two pathways.
+00:18:03.770 If you don't remember thetwo pathways in detail,
+00:18:05.980 that's fine.
+00:18:06.813 But please remember thatthere are two pathways,
+00:18:08.780 because that turns outto be important later.
+00:18:10.640 Now, the other thing tounderstand about dopamine is that,
+00:18:13.720 the way that dopamine isreleased in the brain and body
+00:18:17.920 can differ.
+00:18:19.510 Meaning it can be very local,
+00:18:22.330 or it can be more broad.
+00:18:24.700 Now, most of you haveprobably heard of synapses.
+00:18:27.510 Synapses are the littlespaces between neurons,
+00:18:30.650 and basically neuronsnerve cells communicate
+00:18:32.760 with one another by makingeach other electrically active,
+00:18:36.350 or by making each otherless electrically active.
+00:18:39.840 So here's how this works.
+00:18:40.673 You can imagine one nervecell and another nerve cell
+00:18:43.140 with a little gap between them,
+00:18:44.240 a little synapse.
+00:18:45.680 And the way that one nerve cell causes
+00:18:48.160 the next nerve cell to fire.
+00:18:49.900 What we call fire really meansto become electrically active
+00:18:52.640 is that it vomits outthese little packets,
+00:18:55.520 what we call vesicles.
+00:18:56.470 They're little bubblesfilled with a chemical,
+00:18:58.930 when that chemical enters the synapse,
+00:19:01.510 it some of it docks orparks on the other side,
+00:19:04.990 in the other neuron.
+00:19:06.350 And by virtue ofelectrical changes in the,
+00:19:10.170 what we call the postsynaptic neuron,
+00:19:12.420 that chemical will make thatneuron more electrically active
+00:19:15.610 or less electrically active.
+00:19:17.580 Dopamine can do that likeany other neurotransmitter
+00:19:20.990 or neuromodulator.
+00:19:22.490 So it can have one neuroninfluence another neuron.
+00:19:25.990 But dopamine can also engage
+00:19:28.280 in what's called a volume metric release.
+00:19:30.490 Volumetric release is like agiant vomit that gets out to 50
+00:19:35.160 or a hundred or even thousands of cells.
+00:19:37.850 So there's local release whatwe call synaptic release,
+00:19:40.510 and then there's volumetric release.
+00:19:42.010 So volumetric release is likedumping all this dopamine out
+00:19:44.990 into the system.
+00:19:46.310 So dopamine is incrediblebecause it can change the way
+00:19:50.220 that our neural circuitswork at a local scale
+00:19:52.900 and at a very broad scale.
+00:19:54.820 And for those of you thatare only interested in tools,
+00:19:57.330 like how do I get more dopamine?
+00:19:59.150 Let me tell you thispart is really important
+00:20:01.780 because if you were totake a drug or supplement
+00:20:05.650 that increases your level of dopamine,
+00:20:07.630 you are influencing both thelocal release of dopamine
+00:20:11.730 and volumetric release.
+00:20:13.890 This relates back tothe baseline of dopamine
+00:20:16.190 and the big peak above baseline.
+00:20:18.950 And that turns out to be important.
+00:20:20.520 And I'll just alludeto why it's important.
+00:20:23.240 Many drugs and indeed many supplements
+00:20:26.740 that increase dopamine willactually make it harder
+00:20:31.110 for you to sustain dopamine release
+00:20:33.110 over long periods of time.
+00:20:34.830 And to achieve those peaksthat most of us are craving
+00:20:38.000 when we are in pursuit of things.
+00:20:39.710 Why?
+00:20:40.670 Because if you get bothvolume metric release,
+00:20:43.560 the dumping out of dopamine everywhere,
+00:20:45.390 and you're getting local release,
+00:20:47.260 what it means is that thedifference between the peak
+00:20:49.367 and baseline is likely to be smaller.
+00:20:52.870 And this is very important,
+00:20:55.120 how satisfying or exciting or pleasureful
+00:20:58.750 a given experience is,
+00:21:00.750 doesn't just depend onthe height of that peak,
+00:21:03.920 it depends on the heightof that peak relative
+00:21:06.920 to the baseline.
+00:21:08.110 So if you increase the baselineand you increase the peak,
+00:21:12.410 you're not going to achievemore and more pleasure
+00:21:14.830 from things.
+00:21:15.800 I'll talk about how toleverage this information
+00:21:18.890 in a little bit,
+00:21:20.170 but just increasing your dopamine.
+00:21:22.840 Yes, it will make youexcited for all things.
+00:21:25.260 It will make you feel very motivated,
+00:21:27.000 but it will also make thatmotivation very short-lived.
+00:21:31.270 So there's a better wayto increase your dopamine.
+00:21:34.750 There's a better way to optimize
+00:21:36.300 this peak to baseline ratio.
+00:21:38.300 For now what we've talked aboutis two main neural circuits,
+00:21:41.180 one for movement,
+00:21:42.050 and one for motivationand craving with dopamine.
+00:21:45.080 And we've talked about twomain modes of communication
+00:21:47.910 between neurons with dopamine.
+00:21:50.500 One is this local synaptic release.
+00:21:53.840 One is more volume metric release.
+00:21:56.540 And in the back of your mind,
+00:21:57.630 you can relate this back to,
+00:21:58.880 again, this baseline versuspeaks above baseline.
+00:22:02.270 So that's a descriptionof what we would call
+00:22:04.020 the spatial effects or thespatial aspects of dopamine.
+00:22:08.960 I said this connects to that,
+00:22:10.280 that connects to this.
+00:22:11.150 You can get local or morebroad volumetric release.
+00:22:13.960 What about the duration of release
+00:22:16.170 or the duration of action for dopamine?
+00:22:19.070 Well, dopamine is uniqueamong chemicals in the brain,
+00:22:23.330 because dopamine unlike alot of chemicals in the brain
+00:22:26.660 works through what are calledG protein-coupled receptors.
+00:22:29.520 And for those of you thatare about to pass out
+00:22:31.150 from the amount of detail,
+00:22:32.040 just hang in there with me.
+00:22:33.010 It's really not complicated.
+00:22:35.020 There are two ways thatneurons can communicate
+00:22:38.280 or mainly two ways.
+00:22:39.530 There are third and fourth,
+00:22:40.700 but mostly neuronscommunicate by two modes.
+00:22:45.650 One, are what we callfast electrical synapses
+00:22:49.020 ionotropic conduction.
+00:22:50.950 All right?
+00:22:51.783 You don't need to know what that means,
+00:22:52.616 but basically one neuronactivates another neuron
+00:22:56.350 and little holes open up in that neuron,
+00:22:58.920 and ions rush in.
+00:23:00.740 Sodium is the main ion salt
+00:23:03.850 by which one neuron influencesthe electrical activity
+00:23:06.740 of another neuron becausesodium ions contain a charge.
+00:23:10.020 Okay?
+00:23:11.041 There are other things likechloride and potassium.
+00:23:12.490 If you're interested in looking this up,
+00:23:13.720 just look up ionic conductancesin the action potential,
+00:23:17.220 or I could do a post on it some time
+00:23:18.730 and we could go into detail.
+00:23:20.570 But just understand that when neurons
+00:23:22.030 want to influence each other,
+00:23:23.440 they can do it by way of thisfast ionotropic conduction.
+00:23:26.560 This is a really quick way for one neuron
+00:23:29.630 to influence the next.
+00:23:31.950 Dopamine doesn't communicate that way.
+00:23:34.270 Dopamine is slower.
+00:23:35.810 It works through what arecalled G protein-coupled
+00:23:37.630 receptors.
+00:23:38.560 So what happens is dopamine is released
+00:23:40.620 in these little vesiclesthat I've mentioned before,
+00:23:42.600 get vomited out into the synapse.
+00:23:45.080 Some of that dopamine will bind
+00:23:47.340 to the so-called postsynaptic neuron,
+00:23:49.450 it'll bind to the next neuron,
+00:23:50.830 and then it sets off a cascade.
+00:23:53.340 It's kind of like a bucketbrigade of one thing,
+00:23:55.300 getting handed off to the next,
+00:23:56.590 to the next, to the next.
+00:23:58.070 It's G protein-coupled receptors.
+00:24:00.460 And anytime you hear about these GPCRs
+00:24:02.170 or G protein-coupled receptors,
+00:24:04.410 pay attention becausethey're really interesting.
+00:24:06.660 They're slow,
+00:24:07.920 but they also can havemultiple cascades of effects.
+00:24:11.160 They can impact even geneexpression at some level.
+00:24:14.370 They can change what acell actually becomes.
+00:24:17.270 They can change how wellor how poorly that cell
+00:24:20.610 will respond to the samesignal in the future.
+00:24:24.000 So dopamine works throughthe slower process.
+00:24:26.790 These G protein-coupled receptors.
+00:24:28.460 And so its effects tend totake a while in order to occur.
+00:24:34.300 This aspect of dopaminetransmission is important
+00:24:37.830 because it now underscores two things.
+00:24:39.480 One, there's two pathwaysfor dopamine to communicate.
+00:24:42.560 One for movement,
+00:24:43.393 one for motivation and craving.
+00:24:44.690 There's two spatial scalesat which dopamine can operate
+00:24:49.060 synaptically or volumetrically.
+00:24:51.250 And dopamine can have slow effects,
+00:24:55.040 really slow effects,
+00:24:56.270 or even very long lasting effects.
+00:24:58.320 And it even can control gene expression.
+00:25:00.890 It can actually changethe way that cells behave.
+00:25:03.510 One thing that's not oftendiscussed about dopamine,
+00:25:05.560 but is extremely important to know
+00:25:07.940 is that dopamine doesn't work on its own.
+00:25:11.070 Neurons that release dopamineco-release glutamate.
+00:25:15.910 Glutamate is a neurotransmitter
+00:25:18.600 and it's a neurotransmitterthat is excitatory,
+00:25:21.230 meaning it stimulates neuronsto be electrically active.
+00:25:24.810 So now even if you don'tknow any cell biology,
+00:25:28.387 you should start to gain a picture
+00:25:29.960 that dopamine is responsible for movement,
+00:25:32.600 motivation and drive.
+00:25:34.074 It does that through two pathways,
+00:25:35.770 but also the dopaminestimulates action in general,
+00:25:39.720 because it releases thisexcitatory neurotransmitter.
+00:25:42.020 It tends to make certainneurons that are nearby
+00:25:45.930 or even that are far away,
+00:25:47.080 because of volumetric release,
+00:25:48.300 it tends to make those more active.
+00:25:50.120 So dopamine is really stimulating.
+00:25:52.290 And indeed we say thatdopaminergic transmission
+00:25:56.370 or dopamine tends tostimulate sympathetic arousal.
+00:26:00.650 Sympathetic doesn't haveanything to do with sympathy.
+00:26:02.730 It's just simply means that it tends
+00:26:05.330 to increase our levels of alertness.
+00:26:07.330 It tends to bring an animal or a human
+00:26:09.730 into a state of more alertness, readiness
+00:26:13.060 and desire to pursuethings outside the confines
+00:26:16.340 of its skin.
+00:26:17.430 So if I were to just puta really simple message
+00:26:21.080 around dopamine it would be,
+00:26:22.850 there's a molecule in your brain and body
+00:26:24.930 that when released tends tomake you look outside yourself,
+00:26:30.160 pursue things outside yourself,
+00:26:32.540 and to crave things outside yourself.
+00:26:36.650 The pleasure that arrivesfrom achieving things
+00:26:39.100 also involves dopamine,
+00:26:40.500 but is mainly the consequencesof other molecules.
+00:26:43.860 But if ever you feltlethargic and like just lazy
+00:26:46.660 and you had no motivation or drive,
+00:26:48.310 that's a low dopamine state.
+00:26:50.530 If ever you felt reallyexcited, motivated,
+00:26:52.980 even if you're a littlescared to do something.
+00:26:55.710 Maybe you did your first skydive,
+00:26:57.090 or you're about to do your first skydive,
+00:26:59.040 or you're about to do some public speaking
+00:27:00.013 and you really don't want to screw it up,
+00:27:02.860 you are in a high dopamine state.
+00:27:05.650 Dopamine is a universalcurrency in all mammals,
+00:27:08.930 but especially in humansfor moving us toward goals
+00:27:13.700 and how much dopamine is inour system at any one time
+00:27:17.670 compared to how muchdopamine was in our system
+00:27:20.570 a few minutes ago,
+00:27:22.300 and how much we rememberenjoying a particular experience
+00:27:25.900 of the past.
+00:27:27.790 That dictates yourso-called quality of life
+00:27:30.780 and your desire to pursue things.
+00:27:33.290 This is really important.
+00:27:34.123 Dopamine is a currency,
+00:27:36.310 and it's the way that you track pleasure.
+00:27:38.660 It's the way that you track success.
+00:27:40.390 It's the way that you track
+00:27:42.030 whether or not you aredoing well or doing poorly.
+00:27:44.950 And that is subjective,
+00:27:47.040 but if your dopamine is too low,
+00:27:50.370 you will not feel motivated.
+00:27:52.040 If your dopamine is really high,
+00:27:54.210 you will feel motivated.
+00:27:55.410 And if your dopamine issomewhere in the middle,
+00:27:57.810 how you feel depends on whether or not
+00:27:59.720 you had higher dopamine a fewminutes ago or lower dopamine.
+00:28:04.290 This is important,
+00:28:05.800 your experience of life andyour level of motivation
+00:28:08.830 and drive depends on how muchdopamine you have relative
+00:28:14.570 to your recent experience.
+00:28:17.130 This is again, somethingthat's just not accounted
+00:28:20.330 for in the simplelanguage of dopamine hits.
+00:28:23.410 Okay?
+00:28:24.243 A simple way to envision dopamine hits
+00:28:26.910 is every time you do something you like,
+00:28:28.380 you to piece of chocolate,
+00:28:29.250 dopamine hit.
+00:28:30.083 You look at your Instagram,
+00:28:30.990 dopamine hit.
+00:28:31.823 You see someone you like,
+00:28:32.656 dopamine hit.
+00:28:34.340 All these thingsdescribed as dopamine hits
+00:28:37.570 neglect the fact that ifyou scroll social media
+00:28:40.680 and you see something you really like,
+00:28:42.930 dopamine hit.
+00:28:43.770 Sure there's an increase in dopamine,
+00:28:45.840 but then you get tosomething else and you go,
+00:28:48.430 hmm, not that interesting.
+00:28:49.720 However, had you arrivedat that second thing first,
+00:28:53.560 you might think that itwas really interesting.
+00:28:56.820 If you had arrived tothat second Instagram post
+00:28:59.580 three days later or four days later,
+00:29:01.600 you might find it extremely interesting.
+00:29:03.990 Again, how much dopamine youexperience from something
+00:29:07.290 depends on your baseline level of dopamine
+00:29:09.350 when you arrive there,
+00:29:10.840 and your previous dopamine peaks.
+00:29:14.180 Okay?
+00:29:15.013 That's super important to understand,
+00:29:16.650 and it's completely neglectedby the general language
+00:29:19.230 of dopamine hits.
+00:29:20.230 This is why when yourepeatedly engage in something
+00:29:23.730 that you enjoy,
+00:29:25.340 your threshold for enjoymentgoes up and up and up.
+00:29:29.090 So I want to talk about that process.
+00:29:30.990 And I want to explainhow that process works,
+00:29:32.563 because if you understand that process,
+00:29:34.880 and you understand some ofthese schedules and kinetics
+00:29:37.790 as we call them around dopamine,
+00:29:38.623 you will be in a terrific position
+00:29:40.860 to use any dopamine enhancingtools that you decide to use.
+00:29:44.580 You'll be in an excellentposition to modulate
+00:29:46.980 and control your own dopamine release
+00:29:48.800 for optimal motivation and drive.
+00:29:51.000 I realized that was a lot of information
+00:29:53.390 about the biology of dopamine,
+00:29:55.030 sort of like trying to make you drink
+00:29:56.510 from the fire hose of dopamine biology.
+00:29:59.320 However, I realized that some people
+00:30:00.600 probably want even more information
+00:30:02.660 about the biology ofdopamine transmission.
+00:30:05.750 If you're interested in that,
+00:30:07.290 I'll post a link to aabsolutely stellar review
+00:30:09.890 that was published inNature Reviews Neuroscience
+00:30:12.400 called spatial and temporalscales of dopamine transmission.
+00:30:15.510 It is quite detailed,
+00:30:16.650 but they have beautiful diagrams
+00:30:18.270 and can walk you through all the things
+00:30:20.310 that I just described andget into even more detail.
+00:30:22.730 We'll put a link to thatin the caption on YouTube.
+00:30:26.280 Right now, I want to sharewith you two anecdotes,
+00:30:29.400 one from my own life,
+00:30:30.670 and one from some fairly recent history
+00:30:34.260 that illustrate some of thecore biology of dopamine
+00:30:38.170 and how profoundly itcan shape our experience.
+00:30:41.600 The first one is a reallytragic situation that occurred.
+00:30:47.200 This was in the 80s,
+00:30:49.340 there was a outbreak of whatlooked like Parkinsonian
+00:30:54.240 symptoms in a young population.
+00:30:56.330 So many of you heardof Parkinson's disease.
+00:30:58.240 Parkinson's disease is a diseasein which people initially
+00:31:02.010 start to quake, can'tgenerate smooth movements,
+00:31:05.120 they'll have issues with speech,
+00:31:06.350 sometimes cognition as well.
+00:31:08.590 There are examples like Michael J. Fox,
+00:31:10.980 which are kind of early onset.
+00:31:12.970 Parkinson's typically it hits people
+00:31:15.300 a little bit later in life.
+00:31:16.710 There's a genetic component.
+00:31:19.660 But there is this question,
+00:31:22.100 and there's always been this question
+00:31:23.200 whether or not certain lifestyle factors
+00:31:25.280 can also create Parkinson's?
+00:31:27.620 And some years ago there was a situation
+00:31:31.786 where street laboratories,
+00:31:35.320 illicit laboratories weretrying to make a drug
+00:31:38.390 called MPPP, which is anopioid light compound.
+00:31:41.800 It's a bit like heroin,
+00:31:44.170 and heroin addicts seekingheroin went out and bought
+00:31:48.104 what they thought was MPPP.
+00:31:51.680 Unfortunately, it was not MPPP.
+00:31:56.160 I mean, it would have beentragic if it was anyway
+00:31:58.040 because they were drug addicts,
+00:31:59.230 but what they ended up takingturned out to be a lot worse.
+00:32:02.320 What they ended up taking was MPTP,
+00:32:05.750 and MPTP can arise inthe synthesis of MPPP.
+00:32:10.790 So someone in a lab someplace,
+00:32:12.730 this was mainly in theCentral Valley in California,
+00:32:14.700 but elsewhere as well.
+00:32:16.880 Somebody created MPTP,
+00:32:20.190 and what ended up happeningwas a large number
+00:32:23.860 of young people who were opioid addicts
+00:32:26.830 became completely boxed in paralyzed.
+00:32:30.270 Couldn't speak, couldn't blink,
+00:32:32.780 couldn't do anything.
+00:32:34.270 Couldn't function, couldn't move.
+00:32:35.830 So both aspects of dopaminetransmission were disrupted.
+00:32:40.970 They had no motivation and drive.
+00:32:43.330 They couldn't generateany movement of any kind.
+00:32:45.760 They were literally locked in frozen.
+00:32:48.760 And sadly, this is irreversible.
+00:32:51.570 It's irreversible,
+00:32:52.770 because what MPTP does is itkills the dopaminergic neurons
+00:32:58.210 of the substantia nigrathat nigrostriatal pathway
+00:33:00.940 that's involved in generating movement.
+00:33:02.830 And it kills the dopaminergic neurons
+00:33:05.230 of the so-calledmesocorticolimbic pathway.
+00:33:08.010 I was in college when thiswhole MPTP thing happened.
+00:33:11.020 And I remember hearing this story.
+00:33:13.140 At the time, I had no understanding
+00:33:15.410 of what it is to have veryhigh levels of dopamine
+00:33:18.440 or extremely depleted levels of dopamine.
+00:33:20.710 There was no reason why Ishould have that understanding.
+00:33:22.590 I mean, of course I hadexperienced different pleasures
+00:33:24.740 of different kinds andI've had lows in my life,
+00:33:27.690 but nothing to the extremethat I'm about to discuss.
+00:33:33.810 I got Giardia.
+00:33:35.600 And Giardia is a stomach bugthat if any of you ever had it,
+00:33:39.790 it is terrible.
+00:33:40.790 It's terrible diarrhea.
+00:33:42.010 You end up very dehydrated very quickly.
+00:33:43.970 You drop a ton of weight andit is extremely unpleasant.
+00:33:48.990 I ended up going to the emergency room,
+00:33:51.700 and in the emergency room,
+00:33:53.830 I begged them for somethingto stop up my guts.
+00:33:56.130 And they gave it to me.
+00:33:57.380 They put a saline line into rehydrate me
+00:33:59.530 and they injected somethinginto the saline bag.
+00:34:02.700 And within minutes I felt more sadness,
+00:34:08.739 more overwhelming sense of depression,
+00:34:13.360 basically, lower than I'dever felt in my entire life.
+00:34:16.630 It was absolutely profound.
+00:34:19.199 I was crying endlessly withoutknowing why I was crying.
+00:34:23.719 I was miserable.
+00:34:24.800 And I asked them, what did you inject?
+00:34:26.780 And they said, "We injected Thorazine."
+00:34:29.060 Thorazine is an antipsychotic drug.
+00:34:31.570 It's actually used toblock dopamine receptors.
+00:34:34.159 It's what's given to peoplewho have schizophrenia.
+00:34:37.420 Often is given to peoplewho have schizophrenia,
+00:34:39.480 because schizophreniainvolves among other things
+00:34:42.889 elevated levels of dopamine.
+00:34:45.510 It was horrible.
+00:34:47.900 The experience of it was miserable,
+00:34:50.659 unlike anything I'd ever experienced.
+00:34:53.190 And so I actually said to them,
+00:34:55.827 "What did you give me?"
+00:34:56.659 They said, "Thorazine."
+00:34:57.840 And I said, "You have to give me l-DOPA.
+00:35:00.657 "You have to give me somethingto get my dopamine levels
+00:35:03.357 "back up again."
+00:35:04.190 And they did.
+00:35:05.023 They gave me an injectionof l-DOPA into the bag,
+00:35:07.360 went straight to my bloodstream.
+00:35:08.550 And within minutes I felt fine again.
+00:35:12.260 It was incredible.
+00:35:13.093 And it really opened upmy mind and my experience
+00:35:16.300 to what it is to haveabsolutely plummeted levels
+00:35:19.890 of dopamine.
+00:35:20.723 And there's nothing moremiserable than that I'll tell you.
+00:35:23.160 And these poor souls whohad this MPTP experience,
+00:35:27.870 unfortunately, they couldn'trecover those cells.
+00:35:29.850 People who have severe Parkinson's
+00:35:32.030 are struggling with this as well,
+00:35:33.400 because in Parkinson'sand in Lewy body dementia,
+00:35:35.540 the dopaminergic neurons often die.
+00:35:37.830 It's not just a problem with those neurons
+00:35:39.440 releasing enough dopamine.
+00:35:40.980 Later, we're going totalk about some approaches
+00:35:43.250 to maintaining dopaminergic neuron health
+00:35:46.080 and things that we can all do for that.
+00:35:47.830 But I will tell you these dopamine neurons
+00:35:50.010 that we all have are veryprecious for movement
+00:35:52.560 and mood and motivation.
+00:35:54.280 Having experienced what it isto have very, very low levels
+00:35:58.200 of dopamine or in this caseto have my dopamine receptors
+00:36:00.790 blocked from Thorazine waseye-opening to say the least,
+00:36:06.820 and has given me tremendoussensitivity to the fact
+00:36:09.670 that dopamine is perhaps oneof the most powerful molecules
+00:36:13.940 that any of us has inside of us.
+00:36:16.480 And the one that we ought toall think very carefully about
+00:36:19.320 how we leverage,
+00:36:20.153 because while mostexperiences and most things
+00:36:24.410 that we do, and take and eat and cetera,
+00:36:27.290 won't create enormous highsand enormous lows in dopamine.
+00:36:31.750 Even subtle fluctuationsin dopamine really shape
+00:36:34.410 our perception of lifeand what we're capable of,
+00:36:36.880 and how we feel.
+00:36:38.120 And so we want to guard thoseand we want to understand them.
+00:36:40.620 So let's lean into thatunderstanding about dopamine.
+00:36:42.700 And then let's talk about some tools
+00:36:44.050 that we can all use to leverage dopamine
+00:36:46.510 in order to keep thatbaseline in the appropriate,
+00:36:49.610 healthy place,
+00:36:50.560 and still be able to accessthose peaks in dopamine.
+00:36:53.840 Because those, after all aresome of what makes life rich
+00:36:57.210 and worth living.
+00:36:58.420 So let's talk about thebaseline of dopamine
+00:37:00.660 that we all have and the peaks in dopamine
+00:37:03.670 that we all can achievethrough different activities
+00:37:07.080 and things that we ingest.
+00:37:10.770 All of us have differentbaseline levels of dopamine.
+00:37:13.780 Some of this is sure to be genetic.
+00:37:17.040 Some people just simply rideat a level a little bit higher.
+00:37:21.270 They're a little bit more excited,
+00:37:22.540 they're a little bit more motivated,
+00:37:24.660 or maybe they're a lot moreexcited or a lot more motivated.
+00:37:28.900 Some people are a little mellower,
+00:37:30.400 some people are a little less excitable.
+00:37:32.500 And some of that has to do with the fact
+00:37:34.530 that dopamine doesn't act alone.
+00:37:36.890 Dopamine has close cousins orfriends in the nervous system.
+00:37:41.330 And I'll just name off afew of those close cousins
+00:37:43.340 and friends.
+00:37:45.860 Epinephrin also called adrenaline
+00:37:48.660 is the main chemical driver of energy.
+00:37:52.040 We can't do anything, anything at all,
+00:37:55.130 unless we have some level of epinephrin
+00:37:57.020 in our brain and body.
+00:37:58.650 It's released from the adrenal glands
+00:38:00.070 which right on top our kidneys.
+00:38:01.220 It's released from anarea of the brainstem
+00:38:03.470 called locus coeruleus.
+00:38:05.460 And its release tends towake up neural circuits
+00:38:08.293 in the brain and wake up various aspects
+00:38:11.910 of our body's physiologyand give us a readiness.
+00:38:15.810 So it should come as no surprise
+00:38:16.970 that dopamine andepinephrin aka adrenaline
+00:38:20.880 hang out together.
+00:38:22.330 In fact, epinephrin and adrenalineare actually manufactured
+00:38:26.290 from dopamine.
+00:38:28.360 There's a biochemicalpathway involving dopamine
+00:38:30.570 which is a beautiful pathway.
+00:38:32.230 If ever you want to look it up,
+00:38:33.740 you can just look upbiochemistry of dopamine.
+00:38:36.160 But what you'll find is that,
+00:38:38.270 l-DOPA is converted into dopamine.
+00:38:43.220 Dopamine is convertedto two noradrenaline.
+00:38:47.397 Norepinephrin, it's also called.
+00:38:49.530 And noredrenaline,norepinephrin is converted
+00:38:52.870 into adrenaline.
+00:38:54.500 So not only are dopamine andepinephrin aka adrenaline
+00:38:58.850 close cousins,
+00:39:00.060 they are actually family members.
+00:39:02.290 Okay?
+00:39:03.123 They're closely related.
+00:39:04.110 I'm not going to get toodeep into epinephrin today.
+00:39:06.300 I'm not going to talk toomuch about those pathways,
+00:39:08.420 but anytime I'm talking aboutdopaminergic transmission
+00:39:11.060 or that you have a peak in dopamine,
+00:39:13.080 inevitably, that meansthat you have a peak
+00:39:15.140 and release of epinephrin as well.
+00:39:17.700 What dopamine does isdopamine really colors
+00:39:21.600 the subjective experience of an activity
+00:39:24.380 to make it more pleasureful,
+00:39:26.370 to make it somethingthat you want more of.
+00:39:28.730 Epinephrin is more about energy.
+00:39:30.850 Epinephrin alone can befear, paralysis, trauma.
+00:39:35.810 Not physical paralysis,but mental paralysis,
+00:39:38.280 you know, frozen in fear orbeing traumatized or scared.
+00:39:43.060 But the addition of dopamineto that chemical cocktail,
+00:39:46.030 if dopamine is released in the brain,
+00:39:48.410 well, then that epinephrinbecomes one of excitement.
+00:39:53.100 Okay?
+00:39:53.933 I'm using a broad brush here,
+00:39:54.900 but essentially what youneed to know is that,
+00:39:56.930 dopamine and epinephrin akaadrenaline are family members.
+00:40:00.860 And they tend to worktogether like a little gang
+00:40:03.200 to make you seek out certain things.
+00:40:06.070 So what sorts of activities?
+00:40:08.150 What sorts of things increase dopamine?
+00:40:11.240 And how much do they increase dopamine?
+00:40:14.020 Well, let's take a lookat some typical things
+00:40:17.740 that people do out thereor ingest out there
+00:40:21.370 that are known to increase dopamine.
+00:40:23.890 So let's recall that you havea baseline level of dopamine
+00:40:26.610 and that everybody does.
+00:40:28.220 And even within a family,
+00:40:29.400 you might have family memberswho are very excitable,
+00:40:31.950 happy and motivated,
+00:40:33.180 and others who are lessexcitable, happy and motivated.
+00:40:36.140 But your level of dopamine has everything
+00:40:40.390 to do with those genetics,
+00:40:41.840 but also with what you'veexperienced in the previous days
+00:40:44.680 and the previous months and so on.
+00:40:48.220 When you do or ingest certain things,
+00:40:50.470 your levels of dopaminewill rise above baseline
+00:40:53.530 transiently.
+00:40:55.730 And depending on what you do or ingest,
+00:40:58.040 it will rise either more or less,
+00:41:00.820 and it will be very briefor a last a long time.
+00:41:03.730 So let's take a look atsome of the typical things
+00:41:05.570 that people take and do and eat.
+00:41:08.870 Some are good for us,
+00:41:09.730 some are not good for us.
+00:41:12.360 And let's ask how much dopamineis increased above baseline?
+00:41:15.760 Now, of course, these are averages,
+00:41:16.970 but these are averagesthat have been measured
+00:41:19.150 in so-called micro dialysisstudies in animals.
+00:41:21.900 So actually extractingfrom particular brain areas
+00:41:24.050 how much dopamine is released?
+00:41:25.460 Or from measuring the serum,
+00:41:27.380 the circulating levelsof dopamine in humans.
+00:41:32.100 Chocolate.
+00:41:34.010 They didn't look at milkversus dark chocolate.
+00:41:35.860 But chocolate will increaseyour baseline level of dopamine
+00:41:39.233 1.5 times.
+00:41:41.730 Okay?
+00:41:42.563 So it's a pretty substantialincrease in dopamine.
+00:41:44.450 It's transient.
+00:41:45.730 It goes away after a fewminutes or even a few seconds.
+00:41:50.350 I'll explain what determinesthe duration in a minute.
+00:41:53.320 But 1.5 times for chocolate.
+00:41:56.650 Sex.
+00:41:57.990 Both the pursuit of sex and the act of sex
+00:42:02.350 increases dopamine two times.
+00:42:06.350 So it's a doubling above baseline.
+00:42:09.020 Now, of course, there'sgoing to be variation there,
+00:42:11.330 but that's the averageincrease in baseline dopamine
+00:42:16.260 caused by sex.
+00:42:18.610 Later, I will talk abouthow the different aspects
+00:42:22.330 of the so-called arousal art,
+00:42:23.980 the different aspects of sex,
+00:42:25.310 believe it or not have adifferential impact on dopamine.
+00:42:28.940 But for now as a generaltheme or activity,
+00:42:33.100 sex doubles the amountof dopamine circulating
+00:42:36.520 in your blood.
+00:42:39.110 Nicotine.
+00:42:40.520 In particular, nicotine that is smoked
+00:42:43.390 like cigarettes and so forth,
+00:42:45.980 increases dopamine two anda half times above baseline.
+00:42:49.950 So there's a peak thatgoes up above baseline
+00:42:53.290 two and a half times higher.
+00:42:57.230 It is very short-lived.
+00:42:59.200 Anyone who's ever been a chain smoker
+00:43:01.520 or observed a chain smoker understands
+00:43:03.490 that the increase indopamine from nicotine
+00:43:06.630 is very short-lived.
+00:43:09.890 Cocaine will increasethe level of dopamine
+00:43:12.320 in the bloodstream two anda half times above baseline.
+00:43:16.670 And amphetamine anotherdrug that increases dopamine
+00:43:21.360 will increase the amount ofdopamine in the bloodstream
+00:43:25.030 10 times above baseline.
+00:43:27.460 A tremendous increase in dopamine.
+00:43:30.250 Exercise.
+00:43:31.810 Now, exercise will have a different impact
+00:43:34.490 on the levels of dopamine,
+00:43:35.700 depending on how muchsomebody subjectively enjoys
+00:43:38.890 that exercise.
+00:43:40.620 So if you're somebody who loves running,
+00:43:43.350 chances are it's going toincrease your levels of dopamine
+00:43:47.770 two times above your baseline,
+00:43:49.990 not unlike sex.
+00:43:53.180 People who dislike exercise will achieve
+00:43:55.880 less dopamine increase orno increase in dopamine
+00:43:59.800 from exercise.
+00:44:01.040 And if you like otherforms of exercise like yoga
+00:44:03.160 or weightlifting orswimming or what have you.
+00:44:05.960 Again, it's going to vary byyour subjective experience
+00:44:08.350 of whether or not you enjoy that activity.
+00:44:11.410 This is important.
+00:44:12.750 And it brings us back to something
+00:44:14.150 that we talked about earlier.
+00:44:15.320 Remember that mesocorticolimbic pathway?
+00:44:19.340 Well, the cortical part is important.
+00:44:21.610 The cortical part actuallyhas a very specific part,
+00:44:25.260 which is your prefrontal cortex.
+00:44:27.010 The area of your forebrainthat's involved in thinking
+00:44:30.110 and planning and involved in assigning
+00:44:34.070 a rational explanation to something,
+00:44:36.610 and involved in assigninga subjective experience
+00:44:39.830 to something, right?
+00:44:41.150 So for instance, the penthat I'm holding right now,
+00:44:43.290 it's one of these Pilot V5s.
+00:44:44.620 I love these Pilot V5s.
+00:44:45.730 They don't sponsor the podcast.
+00:44:46.660 I just happen to like them.
+00:44:47.530 I liked the way that they write,
+00:44:48.870 how they feel.
+00:44:50.960 If I spent enough time thinking about it,
+00:44:52.510 or talking about it,
+00:44:53.343 I could probably get a dopamine increase
+00:44:54.730 just talking about this Pilot V5.
+00:44:56.270 And that's not becauseI have the propensity
+00:44:58.880 to release dopamine easily,
+00:45:00.300 it's that as we startto engage with something
+00:45:02.830 more and more and what we say about it,
+00:45:05.070 and what we encourageourselves to think about it,
+00:45:08.030 has a profound impact on its rewarding
+00:45:11.120 or non rewarding properties.
+00:45:13.330 Now, it's not simply the casethat you can lie to yourself,
+00:45:15.810 and you can tell yourself I love something
+00:45:17.300 and when you don't really love it,
+00:45:18.630 and it will increase dopamine.
+00:45:20.920 But what's been found over and over again,
+00:45:22.790 is that if people journal about something
+00:45:24.610 or they practice some form ofappreciation for something,
+00:45:27.810 or they think of some aspectof something that they enjoy,
+00:45:31.580 the amount of dopamine thatthat behavior will evoke
+00:45:35.610 tends to go up.
+00:45:37.190 So for people that hate exercise,
+00:45:38.710 you can think aboutsome aspect of exercise
+00:45:41.610 that you really enjoy.
+00:45:42.690 However, I will caution youagainst saying to yourself,
+00:45:48.010 I hate exercise or I hatestudying or I hate this person,
+00:45:52.730 but I love the reward Igive myself afterward.
+00:45:55.960 Later, we're going to talk abouthow rewards given afterward
+00:45:59.320 actually make the situation worse.
+00:46:01.690 They won't make you likeexercise more or study more,
+00:46:04.640 they actually will underminethe dopamine release
+00:46:07.120 that would otherwiseoccur for that activity.
+00:46:09.490 So certain things chemicalshave a universal effect.
+00:46:13.610 They make everybody's dopamine go up.
+00:46:16.090 So some people like chocolate,
+00:46:17.570 some people don't of course,
+00:46:19.420 but in general, it make has causes
+00:46:21.410 this increase in dopamine.
+00:46:22.910 But sex, nicotine, cocaine, amphetamine,
+00:46:25.406 those things cause increases in dopamine
+00:46:28.070 and everybody that takes them.
+00:46:30.980 Things like exercise, studying, hard work,
+00:46:33.430 working through achallenge in a relationship
+00:46:35.350 or working throughsomething hard of any kind
+00:46:38.160 that is going to be subjective
+00:46:40.320 as to how much dopamine will be released.
+00:46:42.780 And we will return tothat subjective component
+00:46:45.370 in a little bit.
+00:46:46.840 But now you have a senseof how much dopamine
+00:46:50.940 can be evoked by different activities
+00:46:53.110 and by different substances.
+00:46:55.020 One that you might bewondering about is caffeine.
+00:46:57.460 I'm certainly drinking my caffeine today,
+00:46:59.360 and I do enjoy caffeinein limited quantities.
+00:47:03.540 I drink yerba mate and Idrink coffee and I love it.
+00:47:08.460 Does it increase dopamine?
+00:47:10.140 Well, a little bit.
+00:47:11.860 Caffeine will increasedopamine to some extent,
+00:47:14.420 but it is pretty modestcompared to the other things
+00:47:17.630 that I described.
+00:47:18.840 Chocolate, sex, nicotine,cocaine, amphetamine and so on.
+00:47:22.580 However, there's areally interesting paper
+00:47:25.430 published in 2015.
+00:47:26.910 This is Volkow et al.
+00:47:27.870 You can look up it's very easy to find.
+00:47:30.610 That showed that regularingestion of caffeine,
+00:47:33.640 whether or not it's fromcoffee or otherwise,
+00:47:36.150 increases up regulation ofcertain dopamine receptors.
+00:47:40.980 So caffeine actually makesyou able to experience
+00:47:46.190 more of dopamines effects.
+00:47:47.960 Because as I mentioned before,
+00:47:49.100 dopamine is vomited out into the synapse
+00:47:51.310 or it's released volumetrically,
+00:47:52.600 but then it has to bind someplace
+00:47:54.000 and trigger those Gprotein-coupled receptors.
+00:47:56.880 And caffeine increases the number,
+00:47:59.750 the density of those Gprotein-coupled receptors.
+00:48:03.440 Now, sitting back and thinking about that,
+00:48:06.060 you might think, oh yeah, you know,
+00:48:07.440 sometimes I'll notice people,
+00:48:09.350 at least in the old daysthat used to be a cigarette
+00:48:11.940 and a cup of coffee.
+00:48:13.150 Or when people drink alcohol,
+00:48:14.700 oftentimes they'll smoke.
+00:48:16.310 And it's well-knownthat different compounds
+00:48:19.020 like alcohol and nicotineor caffeine and nicotine
+00:48:23.070 or certain behaviors andcertain drugs can synergize
+00:48:26.700 to give bigger dopamine increases.
+00:48:28.800 And this is not terribly uncommon.
+00:48:30.630 There are a lot of people nowadays
+00:48:32.190 who for instance takepre-workout energy drinks.
+00:48:34.790 They'll drink,
+00:48:35.760 I won't name names,
+00:48:36.593 but they'll drink a canned energy drink
+00:48:38.690 or they'll drink a pre-workout
+00:48:40.530 and they'll try and getthat big stimulation
+00:48:42.940 that stimulant effect for the dopamine,
+00:48:44.710 the norepinephrin, thatfamily of molecules
+00:48:47.060 that works together to make you motivated.
+00:48:48.810 And then they'll also exerciseto try and get even more
+00:48:51.760 of a dopaminergic experienceout of that workout.
+00:48:54.980 Sometimes it's also to performbetter as well, of course,
+00:48:59.130 but as we'll talk about in a few minutes,
+00:49:01.880 that aspect or that approach rather
+00:49:04.180 of trying to just get your dopamine
+00:49:05.600 as high as you possibly can,
+00:49:07.080 in order to get themost out of experience,
+00:49:09.580 turns out to not be the best approach.
+00:49:11.870 And what you'll find as wetalk about dopamine schedules
+00:49:16.030 is that layering together multiple things,
+00:49:19.690 substances and activities
+00:49:21.750 that lead to big increases in dopamine,
+00:49:24.070 actually can create pretty severe issues
+00:49:27.020 with motivation and energyright after those experiences
+00:49:30.500 and even a couple of days later.
+00:49:32.210 So I'm not saying thatpeople shouldn't take
+00:49:34.000 the occasional pre-workoutif that's your thing,
+00:49:35.830 or drink a cup of coffeeor two before working out
+00:49:38.630 now and again.
+00:49:39.463 Some people really enjoy that.
+00:49:40.720 I certainly do that every once in a while,
+00:49:42.770 but if you do it too often,
+00:49:44.290 what you'll find is that yourcapacity to release dopamine
+00:49:48.400 and your level of motivationand drive and energy overall
+00:49:51.520 will take a serious hit.
+00:49:53.410 Now, I've been alludingto this dopamine peaks
+00:49:55.800 versus dopamine baseline things
+00:49:57.580 since the beginning of the episode.
+00:49:58.890 I talked about tonic andphasic release and so forth.
+00:50:02.000 But now let's really drillinto what this means,
+00:50:04.340 and how to leverage itfor our own purposes.
+00:50:08.010 In order to do that, let'stake a step back and ask,
+00:50:10.240 why would we have adopamine system like this?
+00:50:12.827 Why would we have adopamine system at all?
+00:50:15.150 Well, we have to rememberwhat our species primary
+00:50:19.660 interest is?
+00:50:20.940 Our species like allspecies has a main interest,
+00:50:25.030 and that's to make more of itself.
+00:50:26.780 And it's just about sex and reproduction.
+00:50:28.620 It's about forging for resources.
+00:50:31.350 Resources can be food,
+00:50:32.600 it can be water can be salt,
+00:50:34.210 it can be shelter,
+00:50:36.140 it can be social connection.
+00:50:39.090 Dopamine is the universalcurrency of forging and seeking,
+00:50:44.260 right?
+00:50:45.216 We call sometimes talk aboutmotivation and craving,
+00:50:46.820 but what we mean in theevolutionary adaptive context,
+00:50:49.630 what we mean is forging and seeking.
+00:50:51.200 Seeking water, seekingfood, seeking mates.
+00:50:54.820 Seeking things that make us feel good
+00:50:56.350 and avoiding things thatdon't make us feel good.
+00:50:58.310 But in particular seeking things
+00:50:59.760 that will provide sustenanceand pleasure in the short-term
+00:51:03.800 and will extend thespecies in the long-term.
+00:51:07.390 Once we understand thatdopamine is a driver for us
+00:51:10.460 to seek things,
+00:51:12.280 it makes perfect sense as to why
+00:51:14.290 it would have a baselinelevel and it would have peaks.
+00:51:17.440 And that the baseline andpeaks would be related
+00:51:19.920 in some sort of direct way.
+00:51:21.960 Here's what I mean by that.
+00:51:23.850 Let's say that you were not alive now,
+00:51:26.130 but you were alive 10,000 years ago.
+00:51:28.950 And you woke up and youlooked and you realized
+00:51:31.680 you had minimal water andyou had minimal food left.
+00:51:36.170 Maybe you have a child,
+00:51:37.180 maybe you have a partner,
+00:51:38.590 maybe you're in an entire village,
+00:51:39.980 but you realize that you need things.
+00:51:42.660 Okay?
+00:51:45.100 You need to be able to generate the energy
+00:51:47.290 to go seek those things.
+00:51:49.070 And chances are there weredangers in seeking those things.
+00:51:52.140 Yes, it could be saber-tooth tigers
+00:51:53.910 and things of that sort,
+00:51:55.190 but there are other dangers too.
+00:51:56.880 There's the danger of a cut to your skin
+00:51:58.490 that could lead to infection.
+00:51:59.530 There's the danger of storms,
+00:52:00.810 there's the danger of cold,
+00:52:01.940 there's the danger of leavingyour loved ones behind.
+00:52:04.720 So you go out and forage, right?
+00:52:07.510 You could be hunting,you could be gathering,
+00:52:08.970 or you could be doing both.
+00:52:10.950 The going out and foraging process
+00:52:13.517 was we are certain driven by dopamine.
+00:52:17.050 I mean, there's no fossilrecord of the brain,
+00:52:18.770 but the circuits have existed.
+00:52:20.040 We know for tens of thousands,
+00:52:21.790 if not hundreds of thousands of years.
+00:52:23.860 And they are present in everyanimal, not just mammals,
+00:52:27.040 but even in little worms like C. elegans,
+00:52:28.880 it's the same process.
+00:52:29.970 It's mediated by dopamine.
+00:52:32.310 So dopamine drives you togo out and look for things.
+00:52:35.130 And then let's say youfind a couple berries,
+00:52:37.540 and these ones are rotten,
+00:52:38.420 these ones are good.
+00:52:39.540 Maybe you hunt an animal and kill it,
+00:52:41.700 or you find an animalthat was recently killed
+00:52:43.710 and you decide to take the meat.
+00:52:46.320 You are going to achieve,
+00:52:48.010 or I should say, experiencesome sort of dopamine release.
+00:52:51.600 You found the reward.
+00:52:52.860 That's great.
+00:52:54.020 But then it needs toreturn to some lower level.
+00:52:57.520 Why?
+00:52:58.353 Well, because if you just stayed there,
+00:53:00.430 you would never continueto forage for more.
+00:53:03.600 It doesn't just increase yourbaseline and then stay there.
+00:53:06.770 It goes back down.
+00:53:08.270 And what's very important to understand
+00:53:09.900 is that it doesn't just go back down
+00:53:11.500 to the level it was before,
+00:53:13.560 it goes down to a level below
+00:53:16.130 what it was before you wentout seeking that thing.
+00:53:19.060 Now, this is counter-intuitive.
+00:53:20.990 We often think,
+00:53:21.823 Oh, okay, I'm going topursue the win, right?
+00:53:24.370 Let's move this to modern day.
+00:53:27.330 I'm going to run this marathon,
+00:53:28.540 I'm going to train for this marathon.
+00:53:29.730 Then you run the marathon and you finish,
+00:53:32.240 you cross the finish line,
+00:53:33.300 you feel great.
+00:53:34.480 And you would think, okay, nowI'm set for the entire year,
+00:53:37.230 I'm going to feel so much better,
+00:53:38.240 I'm going to feel thisaccomplishment in my body,
+00:53:40.170 it's going to be so great.
+00:53:41.500 That's not what happens.
+00:53:42.930 You might feel some of those things,
+00:53:44.360 but your level of dopaminehas actually dropped
+00:53:46.830 below baseline.
+00:53:48.480 Now, eventually it will ratchet back up.
+00:53:51.360 But two things are really important.
+00:53:52.740 First of all, the extent towhich it drops below baseline
+00:53:55.840 is proportional to how high the peak was.
+00:53:59.050 So if you cross thefinish line pretty happy,
+00:54:02.750 it won't drop that muchbelow baseline afterward.
+00:54:06.030 If you cross the finish line ecstatic,
+00:54:08.980 well, a day or two later,
+00:54:10.160 you're going to feel quite a bit lower
+00:54:12.400 than you would otherwise.
+00:54:13.410 You might not be depressed,
+00:54:14.510 because it depends on wherethat baseline was to begin with.
+00:54:17.220 But the so-called postpartum depression
+00:54:19.100 that people experience after giving birth
+00:54:22.730 or after some big win a graduation
+00:54:25.670 or any kind of celebrationthat postpartum drop
+00:54:29.810 in mood and affect andmotivation is the drop
+00:54:33.210 in baseline dopamine.
+00:54:35.090 This is very important to understand,
+00:54:36.440 because this happens onvery rapid timescales
+00:54:38.780 and it can last quite a long time.
+00:54:41.530 It also explains thebehavior that most of us
+00:54:45.360 are familiar with,
+00:54:46.193 of engaging in somethingthat we really enjoy.
+00:54:48.270 Going to a restaurantthat we absolutely love,
+00:54:51.100 or engaging in some way with some person
+00:54:53.180 that we really, really enjoy.
+00:54:55.260 But if we continue toengage in that behavior
+00:54:57.340 over and over again,
+00:54:59.370 it kind of loses its edge.
+00:55:01.230 It starts to kind offeel less exciting to us.
+00:55:06.280 Some of us experienced thatdrop in excitement more quickly
+00:55:10.940 and more severely than others,
+00:55:12.900 but everyone experiencesthat to some extent.
+00:55:16.390 And this has direct rootsin these evolutionarily
+00:55:20.320 conserved circuits.
+00:55:22.220 Some of you may be hearing this and think,
+00:55:23.417 no, no, no, no that'snot how it works for me.
+00:55:25.530 I'm just riding higherand higher all the time.
+00:55:27.580 I love my kids,
+00:55:28.550 I love my job,
+00:55:29.460 I love school,
+00:55:30.293 I love wins,
+00:55:31.140 I don't want losses.
+00:55:33.060 I agree.
+00:55:35.350 We all feel good whenwe are achieving things,
+00:55:37.510 but oftentimes we are feeling good
+00:55:40.150 because we are layering indifferent aspects of life,
+00:55:43.900 consuming things and doing things
+00:55:44.983 that increase our dopamine.
+00:55:46.500 We're getting those peaks,
+00:55:48.300 but afterward the drop in baseline occurs,
+00:55:52.740 and it always takes alittle while to get back
+00:55:55.860 to our stable baseline.
+00:55:58.190 We really all have a sortof dopamine set point.
+00:56:01.540 And if we continue toindulge in the same behaviors
+00:56:04.820 or even different behaviorsthat increase our dopamine
+00:56:07.460 in these big peaks overand over and over again,
+00:56:10.040 we won't experience the same level of joy
+00:56:12.600 from those behaviors orfrom anything at all.
+00:56:16.380 Now, that has a name.
+00:56:17.300 It's called addiction.
+00:56:18.620 But even for people who aren't addicted,
+00:56:22.020 even for people don't an attachment
+00:56:24.020 to any specific substance or behavior,
+00:56:26.400 this drop in bay below baselineafter any peak in dopamine
+00:56:30.210 is substantial.
+00:56:31.800 And it governs whether or notwe are going to feel motivated
+00:56:34.360 to continue to pursue other things.
+00:56:37.010 Fortunately, there's away to work with this,
+00:56:39.930 such that we canconstantly stay motivated,
+00:56:42.150 but also keep that baseline of dopamine
+00:56:44.250 at an appropriate, healthy level.
+00:56:46.430 A previous guest on theHuberman Lab Podcast
+00:56:48.740 was Dr. Anna Lembke.
+00:56:49.920 She's head of the AddictionDual Diagnosis Clinic
+00:56:52.700 at Stanford.
+00:56:53.650 Has this amazing book,
+00:56:54.597 "Dopamine Nation: Finding Balancein the Age of Indulgence".
+00:56:58.050 If you haven't read the book,
+00:56:59.100 I highly encourage you to check it out.
+00:57:01.220 It's fantastic.
+00:57:02.053 The other terrific book about dopamine
+00:57:04.010 is the "Molecule of More",
+00:57:05.550 which is a similar in some regard,
+00:57:08.040 but isn't so much about addiction,
+00:57:09.480 it's more about other types of behaviors.
+00:57:11.880 Both books really focus onthese dopamine schedules
+00:57:15.550 and the relationship between these peaks
+00:57:16.937 and baselines of dopamine.
+00:57:20.410 In Dr. Lembke's book,
+00:57:21.520 and when she was on theHuberman Lab Podcast
+00:57:23.370 and other podcasts,
+00:57:24.203 she's talked about thispleasure pain balance
+00:57:26.070 that when we seek somethingthat we really like,
+00:57:28.820 or we indulge in it,
+00:57:29.653 like eating a little piece of chocolate,
+00:57:31.210 if we really liked chocolate,
+00:57:32.160 there's some pleasure.
+00:57:33.570 But then there's a little bit of pain
+00:57:37.120 that exceeds the amount of pleasure,
+00:57:38.740 and it's subtle,
+00:57:40.270 and we experience it aswanting more of that thing.
+00:57:43.740 Okay?
+00:57:44.759 So there's a pleasure pain balance,
+00:57:45.810 and I'm telling you thatthe pleasure and the pain
+00:57:48.670 are governed by dopamine to some extent.
+00:57:50.700 Well, how could that be?
+00:57:51.880 Right?
+00:57:52.713 I said before, when youengage in an activity
+00:57:54.930 or when you ingest somethingthat increases dopamine,
+00:57:56.957 the dopamine levels go up,
+00:57:58.880 you know, to substantial degree
+00:58:00.350 with all the things I listed off.
+00:58:04.170 Where's the pain coming from?
+00:58:06.100 Well, the pain is comingfrom the lack of dopamine
+00:58:09.120 that follows.
+00:58:10.970 And you now know what thatlack of dopamine reflects.
+00:58:16.010 How do you know?
+00:58:17.110 Well, earlier we weretalking about how dopamine
+00:58:19.710 is released between neurons.
+00:58:22.050 And I mentioned two ways.
+00:58:23.140 One, is into the synapsewhere it can activate
+00:58:25.670 the postsynaptic neuron.
+00:58:26.760 And the other was what Icalled volumetric release
+00:58:28.810 where it is distributed more broadly.
+00:58:31.040 It's released out over a bunch of neurons.
+00:58:35.270 In both cases it'sreleased from these things
+00:58:37.990 we call synaptic vesicles,
+00:58:39.210 literally little bubbles,tiny, tiny little bubbles
+00:58:42.210 that contain dopamine.
+00:58:43.300 Prrr! They get vomited out into the area
+00:58:45.820 or into the synapse.
+00:58:47.600 Well, those vesicles get depleted.
+00:58:52.120 For the synaptic physiologists out there,
+00:58:54.440 we call this the readilyreleasable pool of dopamine.
+00:58:58.930 We can only deploy dopaminethat is ready to be deployed.
+00:59:03.130 That's packaged in those littlevesicles and ready to go.
+00:59:05.470 It's like when you order aproduct and they say out of stock
+00:59:08.550 until two months from now.
+00:59:10.570 Well, it's not ready to be released.
+00:59:12.350 Same thing with dopamine.
+00:59:13.250 There's a pool ofdopamine that synthesized,
+00:59:16.480 and you can only release the dopamine
+00:59:20.050 that's been synthesized.
+00:59:20.970 It's the readily releasable pool.
+00:59:23.750 The pleasure pain balancedoesn't only hinge
+00:59:27.030 on the readily releasablepool of dopamine,
+00:59:29.430 but a big part of thepleasure pain balance
+00:59:33.200 hinges on how much dopamine is there?
+00:59:36.680 And how much is ready andcapable of being released
+00:59:39.420 into the system?
+00:59:41.220 So now we've given some meat to this thing
+00:59:45.010 that we call the pleasure pain balance,
+00:59:47.270 and now it should make perfect sense
+00:59:49.720 why if you take something or do something
+00:59:52.660 that leads to huge increases in dopamine,
+00:59:55.810 afterward your baseline should drop
+00:59:58.260 because there isn't alot of dopamine around
+01:00:01.010 to keep your baseline going.
+01:00:04.320 Fortunately, most people do not experience
+01:00:07.290 or pursue enormous increases in dopamine
+01:00:10.160 leading to the severe drops in baseline.
+01:00:14.070 Many people do, however,
+01:00:15.560 and that's what we call addiction.
+01:00:17.930 When somebody pursuesa drug or an activity
+01:00:20.440 that leads to huge increases in dopamine.
+01:00:22.840 And now you understand that afterward
+01:00:24.350 the baseline of dopamine drops
+01:00:26.476 because of depletion of dopamine,
+01:00:28.393 that readily releasable pool.
+01:00:30.560 The dopamine is literallynot around to be released,
+01:00:33.097 and so people feel pretty lousy
+01:00:35.670 and many people make the mistakeof then going and pursuing
+01:00:39.390 the dopamine evoking thedopamine releasing activity
+01:00:42.740 or substance again thinking mistakenly
+01:00:46.350 that it's going tobring up their baseline.
+01:00:48.130 It's going to give them that peak again.
+01:00:50.370 Not only does it not give them a peak,
+01:00:52.060 their baseline gets lower and lower
+01:00:54.230 because they're depletingdopamine more and more and more.
+01:00:57.310 And we've seen this over and over again
+01:00:59.520 when people get addicted to something
+01:01:01.690 then they're not achievingmuch pleasure at all.
+01:01:05.778 You can even see this with video games.
+01:01:08.280 People will play a video game,
+01:01:09.860 they love it,
+01:01:10.970 it's super exciting to them,
+01:01:12.640 and then they'll keep playingand playing and playing,
+01:01:15.240 and either one of two thingshappens typically both.
+01:01:19.580 First of all,
+01:01:20.790 I always say addiction isa progressive narrowing
+01:01:23.750 of the things that bring you pleasure.
+01:01:25.160 So oftentimes what willhappen is the person
+01:01:27.150 only has excitement and canachieve dopamine release
+01:01:31.650 to the same extent doing that behavior
+01:01:33.730 and not other behaviors.
+01:01:35.190 And so they start losinginterest in school,
+01:01:37.600 they start losinginterest in relationships.
+01:01:39.940 they start losing interestin fitness and wellbeing
+01:01:42.350 and depletes their life.
+01:01:44.614 And eventually what typically happens is,
+01:01:47.990 they will stop getting dopamine release
+01:01:50.260 from that activity as well,
+01:01:52.260 and then they drop into apretty serious depression
+01:01:55.160 and this can get very severe and people
+01:01:57.030 have committed suicide fromthese sorts of patterns
+01:02:00.260 of activity.
+01:02:01.730 But what about the more typical scenario?
+01:02:04.250 What about the scenario of somebody
+01:02:06.690 who is really good atworking during the week,
+01:02:10.130 they exercise during the week,
+01:02:11.840 they drink on the weekends?
+01:02:13.700 Well, that person isonly consuming alcohol
+01:02:16.250 maybe one or two nights a week,
+01:02:18.030 but oftentimes that sameperson will be spiking
+01:02:22.540 their dopamine with foodduring the middle of the week.
+01:02:25.400 Now, we all have to eatand it's nice to eat foods
+01:02:27.550 that we enjoy.
+01:02:28.383 I certainly do that.
+01:02:29.490 I love food in fact.
+01:02:31.410 But let's say they're eating foods
+01:02:34.340 that really evoke alot of dopamine release
+01:02:36.210 in the middle of the week,
+01:02:37.180 they're drinking one ortwo days on the weekend,
+01:02:39.800 they are one of thesework, hard play hard type.
+01:02:42.570 So they're swimming acouple miles in the ocean
+01:02:45.370 in the middle of the week as well.
+01:02:47.759 They're going out dancingonce on the weekend.
+01:02:49.960 Sounds like a pretty balancedlife as I describe it.
+01:02:53.390 Well, here's the problem.
+01:02:56.110 The problem is thatdopamine is not just evoked
+01:03:00.350 by one of these activities,
+01:03:01.560 dopamine is evoked byall of these activities.
+01:03:04.330 And dopamine is one currencyof craving motivation
+01:03:08.930 and desire and pleasure.
+01:03:11.280 There's only one currency.
+01:03:13.500 So even though if youlook at the activities,
+01:03:16.780 you'd say, well, it's just on the weekends
+01:03:18.520 so this thing is only acouple of times a week.
+01:03:20.883 If you looked at dopaminesimply as a function,
+01:03:23.900 as a chemical functionof peaks and baseline,
+01:03:26.970 it might make sense why this person
+01:03:28.520 after several years ofwork hard, play hard
+01:03:31.500 would say, yeah, you know I'mfeeling kind of burnt out.
+01:03:34.070 I'm just not feeling likeI have the same energy
+01:03:35.890 that I did a few years ago.
+01:03:37.380 And of course thereare age-related reasons
+01:03:39.310 why people can experience drops in energy,
+01:03:42.450 but oftentimes what's happening
+01:03:45.250 is not some sort of depletionand cellar metabolism
+01:03:48.140 that's related to aging.
+01:03:49.120 What's happening is they'respiking their dopamine
+01:03:51.460 through so many differentactivities throughout the week,
+01:03:54.810 that their baseline isprogressively dropping.
+01:03:57.260 And in this case it can be very subtle.
+01:03:59.570 It can be very, very subtle.
+01:04:00.930 And that's actually a verysinister function of dopamine
+01:04:06.360 we could say.
+01:04:07.193 Which is that it can oftendrop in imperceptible ways,
+01:04:10.780 but then at once it reachesa threshold of low dopamine,
+01:04:15.370 we just feel like,
+01:04:16.310 hmm, we can't really getpleasure from anything anymore.
+01:04:18.640 What used to work doesn't work anymore.
+01:04:20.490 So it starts to look a lotlike the more severe addictions
+01:04:23.120 or the more acute addictionsto things like cocaine
+01:04:26.030 and amphetamine which leadto these big increases,
+01:04:28.420 these big spikes in dopamine,
+01:04:29.650 and then these very severedrops in the baseline.
+01:04:33.410 Now, of course, we allshould engage in activities
+01:04:37.030 that we enjoy.
+01:04:38.290 I certainly do,
+01:04:39.130 everybody should.
+01:04:39.963 A huge part of life ispursuing activities and things
+01:04:42.763 that we enjoy.
+01:04:44.720 The key thing is tounderstand this relationship
+01:04:47.260 between the peaks and the baseline,
+01:04:48.670 and to understand how theyinfluence one another.
+01:04:50.970 Because once you do that,
+01:04:52.340 you can start to make reallygood choices in the short run
+01:04:55.360 and in the long run tomaintain your level of dopamine
+01:04:58.660 baseline.
+01:04:59.890 Maybe even raise thatlevel of dopamine baseline
+01:05:02.900 and still get those peaks andstill achieve those feelings
+01:05:06.290 of elevated motivation,elevated desire and craving.
+01:05:10.040 Because again, those peaksand having a sufficiently
+01:05:15.030 healthy high level of dopamine baseline
+01:05:17.740 are what drove theevolution of our species,
+01:05:19.468 and they're really what drivethe evolution of anyone's life
+01:05:21.900 progression too.
+01:05:22.800 So they're a good thing.
+01:05:23.633 Dopamine is a good thing.
+01:05:25.430 Just very briefly, becauseit was also covered
+01:05:27.550 in the interview episodeI did with Anna Lembke
+01:05:31.010 about addiction.
+01:05:32.500 Some of you might be asking,
+01:05:34.190 what should I do if I experience a drop
+01:05:36.660 in my baseline level of dopamine
+01:05:38.850 because of engagement withsome activity or some substance
+01:05:42.880 that led to big peaks?
+01:05:45.240 Just to put some colorand example on this,
+01:05:48.130 a few episodes ago I talked about a friend
+01:05:50.980 who I've known a long time.
+01:05:52.400 So it actually the child of a friend
+01:05:53.940 who has basically becomeaddicted to video games,
+01:05:57.560 he decided actually afterseeing that episode with Anna
+01:06:00.240 to do a 30-day complete fast from phone,
+01:06:04.430 from video games and fromsocial media of all kinds.
+01:06:07.500 He's now at day 29 hasreally accomplished this,
+01:06:11.060 not incidentally, hislevels of concentration,
+01:06:13.430 his overall mood are up.
+01:06:14.570 He's doing far far better.
+01:06:16.920 What he did is hard.
+01:06:18.130 In particular first 14days is really hard,
+01:06:20.640 but the way that youreplenish the releasable pool
+01:06:23.960 of dopamine is to notengage in these dopaminergic
+01:06:27.640 seeking behaviors.
+01:06:29.120 Because remember typicallypeople arrive at a place
+01:06:31.880 where they want to stopengaging in these behaviors
+01:06:34.120 or ingesting substances whenthat dopamine is depleted,
+01:06:37.170 when they're not getting the same lift.
+01:06:38.700 In his case, he was feeling depressed.
+01:06:40.270 He thought he had ADHD.
+01:06:41.580 They were starting to treat it as ADHD.
+01:06:44.460 And certainly there are peopleout there who have ADHD,
+01:06:47.200 but what he found was thathis levels of concentration
+01:06:49.360 are back.
+01:06:50.193 He does not need to be treated for ADHD.
+01:06:52.377 And actually the psychiatristwondered if he did prior
+01:06:55.140 to this video game, social media fast.
+01:06:58.070 He's feeling good.
+01:06:58.920 He's exercising again.
+01:07:00.530 I'm not making this up.
+01:07:01.610 This is really a very specific,
+01:07:04.900 but very relevant exampleof how the dopamine system
+01:07:08.470 can replenish itself.
+01:07:10.690 Of course, if there's a clinicalneed for ADHD treatment,
+01:07:13.220 by all means pursue that.
+01:07:14.740 But I think a lot ofADHD does go misdiagnosed
+01:07:19.340 because of this depletion in dopamine
+01:07:21.410 that occurs because ofoverindulgence in other activities
+01:07:24.020 in the drop in baseline.
+01:07:25.700 So for anyone that's experienceda real drop in baseline
+01:07:28.740 who has addictive tendencies,
+01:07:31.210 whether or not theirbehaviors or substances,
+01:07:32.870 that is always goingto be the path forward.
+01:07:37.030 Is going to be either cold turkey
+01:07:38.920 or through some sort oftapering to limit interactions
+01:07:42.810 with the, what would otherwisebe the dopamine evoking
+01:07:45.830 behavior or substance.
+01:07:47.440 So let's talk about the optimalway to engage in activities
+01:07:51.960 or to consume things that evoke dopamine.
+01:07:55.720 And by no means am Iencouraging people to take drugs
+01:07:57.940 of abuse.
+01:07:58.773 I would not do that,
+01:07:59.606 I am not doing that.
+01:08:00.570 But some of the things on these lists
+01:08:03.230 of dopamine evoking activitiesare things like chocolate,
+01:08:07.200 coffee, even if it's indirect.
+01:08:10.940 Sex and reproduction,
+01:08:11.980 provided it's healthyconsensual context appropriate,
+01:08:15.130 age appropriate, speciesappropriate of course,
+01:08:17.510 is central to our evolutionand progression as a species.
+01:08:21.859 So certain things likecocaine, amphetamine,
+01:08:24.800 I will put in the classification of bad.
+01:08:26.899 I'm willing to do that.
+01:08:27.760 And other things are part of life,
+01:08:29.729 food, exercise if thatevokes your dopamine.
+01:08:32.609 How are we supposed to engagewith these dopamine evoking
+01:08:35.649 activities in ways that arehealthy and beneficial for us?
+01:08:38.560 How do we achieve these peaks,
+01:08:40.279 which are so central to ourwellbeing and experience of life
+01:08:43.060 without dropping our baseline?
+01:08:45.069 And the key lies in intermittentrelease of dopamine.
+01:08:50.290 The real key is to notexpect or chase high levels
+01:08:56.029 of dopamine release every time we engage
+01:08:58.800 in these activities.
+01:09:01.870 Intermittent reward schedulesare the central schedule
+01:09:05.210 by which casinos keep you gambling.
+01:09:08.830 The central schedule bywhich elusive partners
+01:09:12.380 or potential partners keepyou texting and pursuing
+01:09:16.250 on either side of the relationship.
+01:09:18.830 Intermittent schedules arethe way that the internet
+01:09:22.080 and social media and allhighly engaging activities
+01:09:27.080 keep you motivated and pursuing.
+01:09:31.420 And we can take this backto our evolutionary adaptive
+01:09:35.380 scenario where you are outthere looking for water,
+01:09:38.410 looking for food,
+01:09:40.040 not every trail, not everypursuit, not every hunch
+01:09:44.330 about where the animals will be?
+01:09:46.700 Where the food will be?
+01:09:47.840 Where the berries will be?
+01:09:49.819 Not every single one of those played out.
+01:09:54.170 There's something calleddopamine reward prediction error.
+01:09:56.600 When we expect something to happen,
+01:09:58.920 we are highly motivated to pursue it.
+01:10:01.930 If it happens great, we get the reward.
+01:10:04.750 The reward comes in various chemical forms
+01:10:06.680 including dopamine,
+01:10:07.897 and we are more likely toengage in that behavior again.
+01:10:11.060 This is the basis of casino gambling.
+01:10:13.610 This is how they keep you going back
+01:10:14.870 again and again and again,
+01:10:15.980 even though on averagethe house really does win.
+01:10:20.740 You can transplant thatexample to any number
+01:10:23.270 of different pleasureful activities.
+01:10:24.700 If you're not a gambler andthat doesn't appeal to you,
+01:10:27.170 I have to imagine there'ssomething that appeals to you,
+01:10:29.380 something that you dorepeatedly because you enjoy it.
+01:10:31.970 And almost inevitably it'sbecause there's an intermittent
+01:10:35.450 schedule.
+01:10:37.180 There's a intermittentschedule by which dopamine
+01:10:40.040 sometimes arrives,
+01:10:41.250 sometimes a little bit, sometimes a lot,
+01:10:43.370 sometimes a medium amount.
+01:10:44.960 Okay?
+01:10:45.920 That intermittent reinforcement schedule
+01:10:48.250 is actually the best scheduleto export to other activities.
+01:10:53.640 How do you do that?
+01:10:54.970 Well, first of all, if youare engaged in activities
+01:10:59.510 school, sport, relationship, et cetera,
+01:11:01.800 where you experience a win,
+01:11:04.150 you should be very carefulabout allowing yourself
+01:11:06.870 to experience huge peaks in dopamine,
+01:11:09.140 unless you're willing tosuffer the crash that follows
+01:11:13.410 and waiting a period oftime for it to come back up.
+01:11:17.090 What would this look likein the practical sense?
+01:11:19.010 Well, let's say you are somebody
+01:11:20.240 who really does enjoy exercise,
+01:11:22.400 or let's say you're somebodywho kind of likes exercise,
+01:11:24.680 but forces yourself to do it,
+01:11:26.310 but you make it pleasurefulby giving yourself
+01:11:28.560 your favorite cup of coffee first,
+01:11:30.500 or maybe taking a pre-workout drink
+01:11:32.550 or taking an energy drink
+01:11:34.160 or listening to your favorite music.
+01:11:35.690 And then you're in the gym
+01:11:36.610 and you're listening to your music.
+01:11:37.480 That all sounds great, right?
+01:11:39.120 Well, it is great exceptthat by layering together
+01:11:42.300 all these things to try andachieve that dopamine release,
+01:11:44.840 and by getting a big peak in dopamine,
+01:11:46.820 you're actually increasing thenumber of conditions required
+01:11:50.950 to achieve pleasure fromthat activity again.
+01:11:53.590 And so there is a formof this where sometimes
+01:11:56.730 you do all the things that you love
+01:11:58.240 to get the optimal workout.
+01:11:59.380 You listen to your favorite music,
+01:12:00.900 you got your favorite time of day,
+01:12:02.640 you have your pre-workout drink,
+01:12:03.860 if that's your thing.
+01:12:04.693 You do all the things thatgive you that best experience
+01:12:08.310 of the workout for you.
+01:12:10.955 But there's also a versionof this where sometimes
+01:12:13.730 you don't do the dopamineenhancing activities.
+01:12:17.220 You don't ingest anythingto increase your dopamine.
+01:12:19.890 You just do the exercise.
+01:12:22.830 You don't do the exerciseand expect dopamine to arrive
+01:12:27.420 through some what we callexogenous source as well.
+01:12:30.277 You might think, well, that sounds lame.
+01:12:31.900 I want to continue to enjoy exercising.
+01:12:35.030 Ah, well, that's exactly the point.
+01:12:37.870 If you want to maintainmotivation for school, exercise,
+01:12:40.630 relationships or pursuitsof any duration in kind,
+01:12:44.160 the key thing is to make surethat the peak in dopamine,
+01:12:47.770 if it's very high,doesn't occur too often.
+01:12:51.300 And if something does occur very often
+01:12:54.420 that you vary how muchdopamine you experience
+01:12:57.910 with each engagement in that activity.
+01:13:00.300 Now, some activities naturallyhave this intermittent
+01:13:03.370 property woven into them, right?
+01:13:05.290 We sometimes have classes that we like
+01:13:07.717 and other classes we don't like.
+01:13:09.410 We don't always get straight A's,
+01:13:11.410 sometimes we don't getrewarded with the outcome
+01:13:13.860 that we would like.
+01:13:14.760 We don't always have theperfect relationship outcome,
+01:13:18.030 but understand that yourability to experience motivation
+01:13:21.470 and pleasure for what comes next
+01:13:23.550 is dictated by how muchmotivation and pleasure
+01:13:26.000 and dopamine you experienced prior.
+01:13:29.690 The reason I can't givea very specific protocol
+01:13:32.450 like delete dopamine or lowerdopamine every third time,
+01:13:36.070 is that that wouldn't be intermittent.
+01:13:38.240 The whole basis ofintermittent reinforcement
+01:13:40.740 is that you don't reallyhave a specific schedule
+01:13:44.500 of when dopamine is going to be high,
+01:13:46.640 and when dopamine is going to be low
+01:13:48.050 and when dopamine is going to be medium.
+01:13:49.880 That's a predictable schedule,
+01:13:51.360 not a random intermittent schedule.
+01:13:53.950 So do like the casinos docertainly works for them
+01:13:57.200 and for activities that youwould like to continue to engage
+01:14:00.640 in over time,
+01:14:01.840 whatever those happen to be.
+01:14:04.010 Start paying attentionto the amount of dopamine
+01:14:07.150 and excitement and pleasurethat you achieve with those,
+01:14:09.370 and start modulatingthat somewhat at random.
+01:14:12.010 That might be removingsome of the dopamine
+01:14:15.090 releasing chemicals thatyou might take prior.
+01:14:18.130 Maybe you remove them every time,
+01:14:21.060 but then every once in awhile you introduce them,.
+01:14:23.590 Maybe it involves sometimesdoing things socially
+01:14:27.490 that you enjoy doing socially,
+01:14:28.620 sometimes doing the same thing, but alone.
+01:14:31.920 There are a lot ofdifferent ways to do this.
+01:14:34.230 There are a lot of differentways to approach this,
+01:14:36.270 but now knowing what you knowabout peaks and baselines
+01:14:39.610 in dopamine andunderstanding how important
+01:14:42.380 it is not just to achieve peaks,
+01:14:43.980 but to maintain thatbaseline at a healthy level,
+01:14:46.410 it should be straightforwardfor you to implement
+01:14:48.520 these intermittent schedules.
+01:14:50.940 For those of you that arebegging for more specificity,
+01:14:54.360 we can give you a tool.
+01:14:55.760 One would be, you can flipa coin before engaging
+01:14:59.300 in any of these types of activities
+01:15:00.780 and decide whether or notyou are going to allow
+01:15:03.797 other dopamine supportive elements
+01:15:07.600 to go for instance, into the gym with you.
+01:15:09.560 Are you going to listen to music or not?
+01:15:11.030 If you enjoy listening to music,
+01:15:12.630 well then flip a coin,
+01:15:13.650 and if it comes up heads,
+01:15:14.720 bring the music in,
+01:15:15.553 if it comes up tails, don't.
+01:15:17.120 Okay?
+01:15:17.953 It sounds like you'reundercutting your own progress,
+01:15:19.980 but actually you areserving your own progress
+01:15:23.080 both short-term andlong-term by doing that.
+01:15:25.780 Now, the smartphone isa very interesting tool
+01:15:28.622 for dopamine in light of all this.
+01:15:32.020 It's extremely commonnowadays to see people texting
+01:15:35.200 and doing selfies andcommunicating in various ways,
+01:15:39.240 listening to podcasts, listening to music,
+01:15:41.700 doing all sorts ofthings while they engage
+01:15:43.650 in other activities or going to dinner
+01:15:45.300 and texting other people or making plans,
+01:15:47.870 sharing information.
+01:15:48.830 That's all wonderful,
+01:15:49.690 it gives depth andrichness and color to life,
+01:15:52.600 but it isn't just aboutour distracted nature
+01:15:56.940 when we're engaging with the phone,
+01:15:59.480 it's also a way of layering in dopamine.
+01:16:02.350 And it's no surprisethat levels of depression
+01:16:06.700 and lack of motivation arereally on the increase.
+01:16:11.210 Everything that we'vetalked about until now
+01:16:14.420 sets up an explanation or interpretation
+01:16:17.590 of why interacting with digital technology
+01:16:21.250 can potentially lead to disruptions
+01:16:23.460 or lowering in baselinelevels of dopamine.
+01:16:28.890 I can use a personal example for this.
+01:16:30.650 I happen to really enjoy working out,
+01:16:32.250 I've always really enjoyed it.
+01:16:33.950 But in recent years I noticed that,
+01:16:37.440 if I was bringing my phone to my workouts,
+01:16:39.820 then not only was I alittle bit more distracted
+01:16:42.020 and not focusing on what I was doing
+01:16:43.620 as much as I could have or should have,
+01:16:45.840 but also I started to loseinterest in what I was doing.
+01:16:49.430 It wasn't as pleasureful,
+01:16:50.870 I would feel like itjust didn't have the same
+01:16:53.100 kind of oomph.
+01:16:53.933 And I was beginning toquestion my motivation.
+01:16:56.890 As I started learning moreabout this relationship
+01:16:59.680 between the peaks and thebass lines in dopamine.
+01:17:02.050 What I realized was that some time ago
+01:17:04.420 I probably experienceda incredible increase
+01:17:07.600 in the amount of dopamineduring one of my workouts,
+01:17:09.940 because I enjoy working outand I enjoy listening to music.
+01:17:13.810 I also enjoy listening to podcasts,
+01:17:15.320 I also enjoy communicating with people.
+01:17:17.400 Those are all wonderful pursuits,
+01:17:18.730 but I had layered in toomany of them too many times.
+01:17:22.410 And then it essentiallywasn't working for me anymore.
+01:17:25.960 Much in the same way a drugwouldn't work for somebody
+01:17:28.170 who takes it repeatedly becausetheir baseline of dopamine
+01:17:30.490 is dropping.
+01:17:31.560 So at least for this calendar year,
+01:17:33.890 I've made a rule for myself,
+01:17:35.430 which is I don't allow myphone into my workouts at all.
+01:17:40.440 No music, at least not from the phone.
+01:17:42.610 It can be in the room.
+01:17:44.640 I might listen to a podcast in the room,
+01:17:46.960 but I don't listen to anything
+01:17:49.100 or engage in anything on my phone.
+01:17:50.560 No texting whatsoever.
+01:17:51.490 And most of the time I justdon't even bring it with me
+01:17:53.490 for that period of time.
+01:17:54.520 It's only a short period of time.
+01:17:56.380 I'm not training that often.
+01:17:59.870 This is something that Ithink has been misinterpreted
+01:18:03.980 as people can't be alone now.
+01:18:06.430 People talk about, oh, you know,
+01:18:07.920 they can't walk across thestreet or they can't go anywhere,
+01:18:12.000 ride the bus,
+01:18:13.360 can't be on the planewithout being in contact.
+01:18:15.760 They can't handle just their thoughts.
+01:18:17.410 I don't think that'sreally what's going on.
+01:18:19.160 I think what's happenedis that we achieved
+01:18:22.400 the great dopamine increase
+01:18:23.820 that comes from this incredible thing
+01:18:25.560 which I personally enjoy beingable to communicate by phone,
+01:18:29.160 by text and exchangepictures and send links
+01:18:31.410 and these kinds of things, social media.
+01:18:33.540 But then what happens isit doesn't have that same
+01:18:36.720 fulfilling aspect to it.
+01:18:38.660 And it tends to remove the excitement
+01:18:41.290 and the pleasure of the very activities
+01:18:43.000 that we are engaged in.
+01:18:44.690 So I know this is a hardone for many people,
+01:18:46.900 but I do invite you totry removing multiple
+01:18:51.130 sources of dopamine release
+01:18:52.870 or what used to be multiplesources of dopamine release
+01:18:56.140 from activities that youwant to continue to enjoy,
+01:18:58.980 or that you want to enjoy more.
+01:19:00.850 And now you understandthe biological mechanisms
+01:19:03.040 that would underlie a statement like that.
+01:19:05.437 It takes a little bit of working with,
+01:19:07.850 I know it can be challengingin the first week
+01:19:10.370 or so of not engaging with the phone
+01:19:12.760 during any kind of workout.
+01:19:14.200 That actually was really tough,
+01:19:16.060 but now I'm back to a placewhere I enjoy it that much more.
+01:19:19.000 I also feel as if I conquered something
+01:19:20.590 in terms of the circuitryrelated to dopamine.
+01:19:23.330 I now understand why something
+01:19:25.790 that I enjoyed so much hadbecome less pleasureful for me.
+01:19:29.450 And there's a deep, deep satisfaction
+01:19:31.610 that comes from understanding,
+01:19:32.590 okay, there wasn't anything wrong with me
+01:19:34.670 or what I was doing or anything at all.
+01:19:38.470 It was just there was somethingwrong with the approach
+01:19:40.760 I was taking,
+01:19:41.593 which was layering in allthese sources of dopamine
+01:19:43.680 and dropping my baseline.
+01:19:45.270 For this very same reason,
+01:19:46.640 I caution people againstusing stimulants every time
+01:19:50.980 they study or every time they work out
+01:19:54.950 or every time that they do anything
+01:19:57.410 that they would like to continue to enjoy
+01:19:59.090 and be motivated at.
+01:20:00.940 There's one exception which is caffeine,
+01:20:02.700 because as I mentioned before,
+01:20:04.800 if you like caffeine,
+01:20:06.710 that actually could be a good thing
+01:20:07.760 for your dopamine system,
+01:20:08.690 because it does upregulatethese D2, D3 receptors.
+01:20:11.790 So it actually makes whatever dopamine
+01:20:13.880 is released by that activity,
+01:20:16.200 more accessible or morefunctional within the biochemistry
+01:20:19.900 and the pathways of your brain and body.
+01:20:23.520 However, a number of energy drinks
+01:20:25.940 and particular pre-workouts contain things
+01:20:28.450 that are precursors to dopamine,
+01:20:30.450 and on their own, even if youdidn't engage in the activity
+01:20:33.830 would cause the release ofdopamine to a substantial degree.
+01:20:36.750 They do cause the release of dopamine
+01:20:38.490 to a substantial degree.
+01:20:40.110 And over time that willdeplete your dopamine.
+01:20:44.120 So energy drinks, pre-workout drinks,
+01:20:48.340 drugs of various kindsthat people take to study
+01:20:51.320 and pay attention.
+01:20:52.153 We talked about some ofthese for the ADHD episode,
+01:20:54.090 things like Adderall, Ritalin,armodafinil or modafinil
+01:20:58.330 taken repeatedly over time will reduce
+01:21:01.646 the level of satisfaction and joy
+01:21:03.670 that you get from the activities
+01:21:05.190 you engage in while under theinfluence of those compounds.
+01:21:10.070 I'm not trying to demonize those compounds
+01:21:11.870 for their clinical use.
+01:21:13.050 What I'm saying is taking stimulants
+01:21:14.930 and then engaging in activities
+01:21:16.660 that you would like tocontinue to feel pleasureful
+01:21:19.250 is undercutting the process.
+01:21:20.960 And inevitably might not happen tomorrow,
+01:21:23.710 might not happen in a month,
+01:21:24.940 but inevitably you will havechallenges with motivation
+01:21:27.970 and drive related to those activities.
+01:21:30.510 Now, some people cankeep it right in check.
+01:21:32.260 They can just do the onecan have the energy drink
+01:21:34.760 or they only do their pre-workoutbefore really hard days,
+01:21:38.410 for instance.
+01:21:39.960 More power to you.
+01:21:42.410 I actually do that sometimes, frankly.
+01:21:44.770 But people who are tryingto get into that peak
+01:21:47.450 super motivated, driven, driven state,
+01:21:49.680 really focused every timethey engage in an activity,
+01:21:52.910 you are absolutelyundercutting the process
+01:21:55.320 and you are undermining yourability to stay motivated
+01:21:57.800 and focused.
+01:21:58.930 So just as we talked aboutintermittent reward schedules
+01:22:03.000 a moment ago,
+01:22:05.210 intermittent spiking ofdopamine if you do it at all
+01:22:09.000 is definitely the way to go,
+01:22:10.310 and chronically tryingto spike your dopamine
+01:22:13.030 in order to enhance yourmotivation, focus and drive
+01:22:15.950 will absolutely undermine yourmotivation focus and drive
+01:22:19.430 in the long run.
+01:22:20.500 Ingestion of caffeine issomewhat of an exception
+01:22:24.800 among the other examples of things
+01:22:26.540 I've mentioned to avoid before
+01:22:29.010 what would otherwise bedopamine increasing activities.
+01:22:32.290 Because again, caffeinecan increase the density
+01:22:37.580 and the efficacy ofthese dopamine receptors.
+01:22:41.715 It turns out that the sourceof caffeine could also matter
+01:22:45.180 while coffee or tea orother forms of caffeine
+01:22:48.910 will have this effect ofincreasing dopamine receptors.
+01:22:52.700 Yerba mate somethingI've talked about before
+01:22:55.400 on this podcast has someinteresting properties.
+01:22:58.210 First of all, it contains caffeine.
+01:22:59.940 It's also high in antioxidants.
+01:23:02.040 It also contains something called GLP-1
+01:23:04.690 which is favorable formanagement of blood sugar levels.
+01:23:10.230 Yerba mate turns out has also been shown
+01:23:13.030 to be neuroprotective specificallyfor dopaminergic neurons.
+01:23:17.980 Now, I should mention thisis just a couple of studies,
+01:23:20.150 so we don't want to concludetoo much from these studies
+01:23:23.060 more needs to be done.
+01:23:24.500 But they showed that in a model of damage
+01:23:27.830 to dopamine neurons,ingestion of yerba mate,
+01:23:31.331 and some of the compoundswithin yerba mate
+01:23:33.330 can actually serve topreserve the survival
+01:23:35.820 of dopamine neurons in boththe movement related pathway
+01:23:38.927 and the motivation pathway.
+01:23:41.290 So perhaps you need that incentive
+01:23:44.150 in order to ingest your yerba mate,
+01:23:46.200 perhaps you don't need any incentive.
+01:23:48.260 In my case, I don't need any incentive.
+01:23:49.770 I already enjoy yerba mate as my principle
+01:23:52.170 source of caffeine,
+01:23:53.260 although I do drink coffee as well.
+01:23:55.140 But if one were going to consume caffeine,
+01:23:57.900 you might consider consuming that caffeine
+01:24:00.170 in the form of yerba mateboth for sake of upregulating
+01:24:02.870 dopamine receptors and gettingmore of a dopamine increase.
+01:24:07.840 And of course, for thesimilar properties of caffeine
+01:24:10.430 if that's what you're seeking.
+01:24:12.550 And in addition to that,
+01:24:14.020 because your yerba mate does appear
+01:24:16.190 to have some sort of neuroprotective
+01:24:18.560 and a particular dopamineneuron protective properties.
+01:24:22.130 Now, that doesn't mean thatcaffeine is always beneficial.
+01:24:24.580 And actually there's oneinstance related to dopamine
+01:24:27.580 where caffeine can beparticularly dangerous.
+01:24:30.760 And this relates toMDMA so-called ecstasy.
+01:24:33.370 MDMA is under investigationin various clinical trials
+01:24:37.490 for its potential to treattrauma and depression.
+01:24:41.940 It's also of course, a drugthat's used recreationally.
+01:24:44.790 It's still illegal atleast in the United States.
+01:24:50.030 Whether or not MDMA is neurotoxic
+01:24:52.640 has been very controversial.
+01:24:53.860 Early on it was thoughtthat it is neurotoxic
+01:24:56.280 that it can destroy serotonergic neurons.
+01:24:59.980 There were other papers that came out
+01:25:01.720 which argued that's not the case.
+01:25:04.570 And that's in particularbecause one of the early papers
+01:25:07.700 published in science magazine claiming
+01:25:10.490 that MDMA was neurotoxic.
+01:25:13.420 That paper was retracted.
+01:25:14.740 It turns out that thatstudy had mistakenly
+01:25:17.450 used methamphetamine instead,
+01:25:19.530 and methamphetamine isknown to be neurotoxic.
+01:25:23.460 I think most of the data point to the idea
+01:25:25.470 that MDMA might not be neurotoxic,
+01:25:28.030 but in any case, caffeinehas been shown to increase
+01:25:32.310 the toxicity of MDMA receptors.
+01:25:34.630 And you might say, "Well,how could that be?"
+01:25:36.470 Well, now you understandwhy that could be.
+01:25:39.090 Caffeine increases thedensity and efficacy
+01:25:42.500 of these dopamine receptors,D2 and D3 receptors.
+01:25:45.320 MDMA is a potent drug forincreasing concentrations
+01:25:50.460 of dopamine as well as serotoninand other neuromodulators.
+01:25:53.850 And it appears that caffeineingestion by upregulating
+01:25:57.200 these receptors,
+01:25:58.270 can lead to more toxicity of MDMA.
+01:26:02.450 So caffeine can be a beneficialsubstance in one context,
+01:26:06.770 and actually can be a detrimental
+01:26:08.850 if not dangerous substancein another context.
+01:26:11.970 Two substances thatgreatly increase dopamine,
+01:26:14.710 namely amphetamine and cocainecan cause long-term problems
+01:26:20.010 with the dopaminergic pathways.
+01:26:22.580 And this is largely based on a study
+01:26:24.850 that was published some years ago, 2003,
+01:26:27.880 but still holds a lot of merit.
+01:26:29.850 This is a paper published in proceeds
+01:26:31.850 in the National Academy of Sciences,
+01:26:33.280 a very high tier stringent journal.
+01:26:36.970 First author is Kolb, K-O-L-B.
+01:26:38.940 And the title of the paperpretty much tells the story.
+01:26:42.430 Amphetamine or cocaine limits the ability
+01:26:45.160 of later experience topromote structural plasticity
+01:26:47.890 in the neocortex and nucleus accumbens.
+01:26:49.430 Neocortex is the outer shellof the brain more or less.
+01:26:54.120 And the nucleus accumbens is part of that,
+01:26:56.220 mesolimbic dopamine pathwayfor motivation drive
+01:26:59.950 and reinforcement.
+01:27:01.440 Neuroplasticity of course, isthe brain's ability to change
+01:27:04.220 in response to experience.
+01:27:05.250 And neuroplasticity is thebasis of learning and memory
+01:27:09.640 and essentially remodelingof our neural circuitry
+01:27:13.430 in positive ways of all kinds.
+01:27:15.450 And this study was reallyone of the first to show
+01:27:18.830 that ingesting amphetamine and cocaine
+01:27:21.770 because of the high peak in dopamine
+01:27:25.420 that it creates andthe low dopamine state,
+01:27:28.030 the baseline drop thatit creates afterwards,
+01:27:31.770 limits plasticity and learning subsequent
+01:27:34.250 to taking amphetamine and cocaine.
+01:27:36.370 It was at least in this study shown
+01:27:38.880 to be a long lasting effect.
+01:27:40.410 I doubt it's a permanent effect,
+01:27:41.890 but this should serve asa serious cautionary note
+01:27:45.300 that amphetamine and cocainenot only can cause a drop
+01:27:48.630 in baseline dopamine,
+01:27:49.680 but can actually putthe brain into a state
+01:27:51.980 in which it cannot learn andmodify itself to get better
+01:27:55.330 at least for some period of time.
+01:27:57.330 In a previous episode on ADHD,
+01:28:00.260 I talked about the widespread use of drugs
+01:28:02.790 like Adderall, Ritalin,modafinil and armodafinil,
+01:28:05.410 all of which lead to verylarge increases in dopamine,
+01:28:07.890 and for people with ADHD canreally improve their symptoms.
+01:28:12.720 But of course there's alot of non-prescription,
+01:28:15.340 non-clinical use ofthose compounds as well.
+01:28:18.020 And it stands to reason thatthe use of those substances
+01:28:21.260 to increase dopaminecould very well provide
+01:28:25.020 the same sort of blockadeof neuroplasticity
+01:28:27.170 that cocaine and amphetamine do.
+01:28:28.660 Because when you look at theamount of dopamine increase
+01:28:32.000 that's triggered by those compounds,
+01:28:33.700 it's really comparable.
+01:28:35.360 So again, a cautionary noteagainst spiking one's dopamine
+01:28:39.620 too much on a regular basis,
+01:28:41.560 unless there's a validclinical need for doing that.
+01:28:45.550 So we've been focusing alot for the last few minutes
+01:28:48.190 on the kind of darker side of dopamine
+01:28:50.900 and how getting big peaks indopamine can be detrimental,
+01:28:54.570 but I want to acknowledge the truth,
+01:28:56.500 which is that dopamine feels great.
+01:28:59.100 Being in pursuit andmotivated and craving things
+01:29:01.870 feels wonderful.
+01:29:03.350 And I don't want to demonize dopamine.
+01:29:05.440 What I'm trying to dotoday is to illustrate
+01:29:07.470 how dopamine works in your brain
+01:29:09.310 so that you can continue to engage
+01:29:12.150 in dopamine evoking activities.
+01:29:15.790 And certainly there is aplace for ingesting things
+01:29:18.172 that can increase dopamineprovided that they are safe
+01:29:21.090 for us in the short and long-term.
+01:29:25.320 There are activities thatwe can do that will give us
+01:29:28.930 healthy, sustained increases in dopamine,
+01:29:31.640 both the peaks when theyhappen and to maintain
+01:29:35.470 or even increase ourbaseline levels of dopamine.
+01:29:37.750 So how do we do that?
+01:29:39.140 What are some of these activities?
+01:29:41.030 Well, in recent years,
+01:29:43.240 there's been a trend toward more people
+01:29:45.660 doing so-called cold exposure.
+01:29:47.670 In part, this was popularized by Wim Hof,
+01:29:51.160 the so-called 'Iceman'getting into cold showers,
+01:29:54.010 taking ice baths, exposingoneself to cold water
+01:29:57.400 of various kinds can in factincrease our levels of dopamine
+01:30:01.640 as well as the neuromodulatornorepinephrine.
+01:30:05.550 This is not a new phenomenon.
+01:30:08.500 In the 1920s, a guy by thename of Vincent Priessnitz
+01:30:12.090 was one of the first peopleto popularize and formalize
+01:30:15.660 cold water therapies.
+01:30:17.360 He was an advocate of cold water exposure
+01:30:20.245 in order to boost the immune system
+01:30:22.910 and increase feelings of wellbeing.
+01:30:24.600 And actually this practice dates back long
+01:30:26.540 before Vincent's popularized it.
+01:30:30.120 And Wim Hof is the morerecent iteration of this.
+01:30:33.370 First of all, some ofthe safety parameters.
+01:30:35.260 Let's establish those first.
+01:30:36.640 Getting to very, very cold water.
+01:30:38.220 You know, 30 degree Fahrenheit
+01:30:39.860 or even low 40 degree Fahrenheit
+01:30:42.150 can put somebody into astate of cold water shock.
+01:30:44.680 I mean, people can die doing that.
+01:30:46.500 So obviously you want toapproach this with some caution,
+01:30:49.600 but for most people gettinginto 60 degree water
+01:30:52.970 or 50 degree water,
+01:30:54.140 or if you're acclimatedand comfortable with it,
+01:30:57.122 you know, 40 degreewater or 45 degree water
+01:30:59.734 can have tremendously beneficial results
+01:31:03.340 on your neuromodulatorsystems, including dopamine.
+01:31:07.650 What temperature of water you can tolerate
+01:31:09.740 will depend on how coldwater adapted you are,
+01:31:12.910 and how familiar youare with the experience
+01:31:15.550 of getting into cold water.
+01:31:17.040 And when I say comfortable with,
+01:31:18.700 I should mention, there is never a case
+01:31:21.130 in which getting intocold water does not evoke
+01:31:25.542 a release of epinephrin.
+01:31:27.650 So the quickening of the breath,the widening of the eyes,
+01:31:30.304 the feeling as if youcan't catch your breath
+01:31:32.920 and even some physical painat the level of the skin
+01:31:35.460 that happens almost every time,
+01:31:37.290 or every time that youget into cold water,
+01:31:39.390 even if your cold water adapted.
+01:31:41.180 What almost everybody knowsand understands is that,
+01:31:44.500 that wall, as I like torefer to it is coming.
+01:31:47.040 That's always the first experience
+01:31:48.810 of getting into cold water.
+01:31:50.120 There's no real way around that.
+01:31:52.470 Now, this study that I mentioned earlier,
+01:31:55.380 human physiological responsesto immersion into water
+01:31:58.330 of different temperatures,
+01:31:59.240 really interesting studythat was done and published
+01:32:02.260 in the university of, excuse me,
+01:32:04.010 the European Journalof Applied Physiology.
+01:32:06.240 I can provide a link to thatstudy in the show caption.
+01:32:09.730 It's a really interesting study.
+01:32:11.020 They looked at peoplegetting exposed to water
+01:32:14.500 that was warm, moderatelycold or very cold.
+01:32:16.820 It was 32 degrees Celsius,20 degrees Celsius,
+01:32:19.060 or 14 degrees Celsius.
+01:32:21.150 You can just put thoseonline and do the conversion,
+01:32:23.430 or you can do the conversionto Fahrenheit if you like.
+01:32:25.780 But in any case, what theylooked at were the concentrations
+01:32:29.870 of things like epinephrinand dopamine and so on.
+01:32:34.170 And what they foundwas really interesting.
+01:32:36.410 First of all, upongetting into cold water,
+01:32:42.200 the changes in adrenalineand noradrenaline,
+01:32:46.000 epinephrin and norepinephrinewere immediate and fast,
+01:32:49.770 and these were huge increases.
+01:32:52.060 So that's the getting into the cold water
+01:32:53.870 that everybody experiences
+01:32:55.210 these huge increases in adrenaline.
+01:32:57.320 But then what wasinteresting is they observed
+01:32:59.188 that dopamine levels startedto rise somewhat slowly
+01:33:03.210 and then continued torise and reach levels
+01:33:06.490 as high as 2.5 times above baseline.
+01:33:10.790 That's a remarkably high increase.
+01:33:12.790 Remember if we go back to ourexamples of chocolate, sex,
+01:33:17.780 a doubling above baseline,
+01:33:19.210 nicotine two and a half timesabove baseline, cocaine.
+01:33:23.040 The increase in dopaminefrom a cold water exposure
+01:33:27.090 of this kind was comparableto what one sees from cocaine,
+01:33:31.120 except, except in this case,
+01:33:33.950 it wasn't a rise and crash.
+01:33:36.640 It was actually asustained rise in dopamine
+01:33:40.050 that took a very longtime up to three hours
+01:33:42.540 to come back down to baseline.
+01:33:44.320 Which is really remarkable,
+01:33:46.120 and I think this explainssome of the positive,
+01:33:49.720 mental and physical effectsthat people report subjectively
+01:33:52.969 after doing cold water exposure.
+01:33:55.370 One question that many ofyou are probably asking
+01:33:57.350 is just how cold should the water be?
+01:33:59.990 Well, you could mimic whatwas done in this study
+01:34:01.710 and do 14 degrees Celsius.
+01:34:03.250 But for some people thatwon't be cold enough,
+01:34:05.300 for some people that will be too cold.
+01:34:07.620 They did look at therelease of stress hormones
+01:34:10.100 like cortisol in additionto the release of things
+01:34:12.200 like epinephrin and adrenaline.
+01:34:13.660 And it's interesting thatthey noted that in all cases,
+01:34:17.320 but especially at thatcoldest temperature,
+01:34:19.210 there was an increase in cortisol,
+01:34:20.670 but that it was transient,
+01:34:22.200 That eventually people's cortisol,
+01:34:23.947 the stress hormone subsided a bit.
+01:34:26.820 There are basically twodifferent approaches
+01:34:28.780 to remaining in the coldwhen it's uncomfortable.
+01:34:31.720 One is to try and relax yourself.
+01:34:34.230 Two, try and practice slow breathing,
+01:34:36.830 to try and dilate your gaze.
+01:34:38.270 I've talked about thisbefore in previous podcasts,
+01:34:40.140 you go into panoramicvision to essentially try
+01:34:41.810 and calm yourself so thatit's not as stressful
+01:34:45.380 in the cold.
+01:34:46.690 Other people however, take theapproach of trying to ramp up
+01:34:51.120 their level of internal autonomic arousal,
+01:34:53.810 meaning to get really energized
+01:34:55.750 and kind of lean intothe friction of the cold.
+01:34:58.340 And they find that easier.
+01:34:59.770 Other people distract themselves,
+01:35:01.230 they recite the alphabet,
+01:35:02.330 or they do something, anything to try
+01:35:05.160 and distract themselvesfrom the discomfort.
+01:35:08.100 To be totally honest,
+01:35:09.110 it does not matter forsake of dopamine release.
+01:35:12.070 Because the dopamine release is triggered
+01:35:14.110 and then continues even afteryou get out of the cold water.
+01:35:17.940 Now, in this study, it waslong exposure to cold water.
+01:35:22.440 It was an hour.
+01:35:23.516 That's a long period of time.
+01:35:25.610 And I do warn you againstgetting into cold water
+01:35:28.897 that's so cold that it willmake your temperature drop
+01:35:32.210 and make you hyperthermic for an hour.
+01:35:33.830 That actually could bedangerous for a lot of people.
+01:35:35.540 You might have a hard time reheating,
+01:35:37.000 and hypothermia is not a good thing.
+01:35:39.570 They had people monitoringsubjects in these studies
+01:35:43.010 and paying attention totheir core body temperature.
+01:35:45.280 They were able to reheat them afterwards.
+01:35:47.870 It's well-established nowthat getting into cold water,
+01:35:51.250 whether or not it's a shower,
+01:35:52.240 an ice bath circulating coldwater, a stream, et cetera,
+01:35:56.500 that can evoke the norepinephrinerelease immediately,
+01:35:59.410 and the long arc of that dopamine release.
+01:36:01.620 Why would that be good?
+01:36:02.720 Up until now, I've basicallysaid getting increases
+01:36:05.630 in dopamine are detrimentalto your baseline.
+01:36:09.370 Well, this does appear toraise the baseline of dopamine
+01:36:12.440 for substantial periods of time.
+01:36:13.980 And most people report feelinga heightened level of calm
+01:36:18.920 and focus after getting out of cold water.
+01:36:22.100 So cold water exposure turns out
+01:36:23.530 to be a very potent stimulus for shifting
+01:36:26.250 the entire milieu,
+01:36:27.360 the entire environmentof our brain and body
+01:36:30.560 and allowing many peopleto feel much, much better
+01:36:34.709 for a substantial period of time
+01:36:36.800 after getting out of the icebath or cold water of any kind
+01:36:40.600 than they did before.
+01:36:42.180 Now, you might ask how often to do this?
+01:36:44.370 Some people do this every day.
+01:36:46.020 It can be very stimulating.
+01:36:47.300 So typically doing it early in the day,
+01:36:50.010 it's going to be better.
+01:36:50.843 I don't necessarily recommenddoing it right before sleep,
+01:36:53.730 but some people do it in the afternoon.
+01:36:55.630 And some people will indeeddo that seven days a week,
+01:36:58.530 other people three days a week,
+01:36:59.680 other people every once in a while.
+01:37:01.250 What I can say is once youbecome cold water adapted,
+01:37:05.330 once it no longer has thesame impact of novelty
+01:37:09.150 and feeling a bit like a,
+01:37:10.950 I don't want to say ashock to your system,
+01:37:12.280 'cause you don't want togo into cold water shock,
+01:37:13.790 but once it is comfortable for you,
+01:37:17.990 then it will no longer evoke this release.
+01:37:20.280 There really does seem tobe something in the pathway
+01:37:22.380 from cold water exposure throughthe norepinephrine pathway
+01:37:25.500 and into the mesolimbic brainstem
+01:37:27.290 that causes this release in dopamine.
+01:37:29.400 But nonetheless, it'sa basically zero cost.
+01:37:32.600 I mean, you need accessto water of some sort,
+01:37:34.420 cold water shower, et cetera,
+01:37:35.620 but basically zero cost wayof triggering a long lasting
+01:37:39.010 increase in dopaminewithout ingesting anything,
+01:37:41.050 no pharmacology whatsoever.
+01:37:42.810 Please again, approach it witha safety and caution in mind,
+01:37:46.030 but it is a very potent stimulus.
+01:37:47.950 Again, 250% of a rise in baseline,
+01:37:51.383 two and a half timesrise in baseline rivals
+01:37:53.930 that of cocaine whichis really remarkable.
+01:37:56.800 Now, I'd like to talkabout the positive aspects
+01:37:58.980 of rewards for our behavior,
+01:38:00.460 and the negative aspects ofrewards for our behavior.
+01:38:03.050 And from that, I will suggest a protocol
+01:38:06.090 by which you can achievea better relationship
+01:38:09.240 to your activities andto your dopamine system.
+01:38:12.090 In fact, it will help tuneup your dopamine system
+01:38:14.530 for discipline, hard work and motivation.
+01:38:20.390 Hard work is hard.
+01:38:22.600 Generally, most peopledon't like working hard.
+01:38:26.050 Some people do,
+01:38:27.060 but most people work hard inorder to achieve some end goal.
+01:38:32.760 End goals are terrificand rewards are terrific
+01:38:34.950 whether or not they aremonetary social or any kind.
+01:38:39.910 However, because of theway that dopamine relates
+01:38:43.870 to our perception of time,
+01:38:46.468 working hard at somethingfor sake of a reward
+01:38:50.550 that comes afterward,
+01:38:52.350 can make the hard workmuch more challenging
+01:38:55.740 and make us much less likelyto lean into hard work
+01:38:58.880 in the future.
+01:38:59.870 Let me give you a coupleexamples by way of data
+01:39:02.490 and experiments.
+01:39:03.870 There's a classic experimentdone actually at Stanford
+01:39:07.670 many years ago in whichchildren in nursery school
+01:39:12.020 and kindergarten drew pictures,
+01:39:14.870 and they drew picturescause they like to draw.
+01:39:17.730 The researchers tookkids that liked to draw
+01:39:20.690 and they started givingthem a reward for drawing.
+01:39:23.580 The reward generally was a gold star
+01:39:25.610 or some thing that a youngchild would find rewarding.
+01:39:30.230 Then they stopped givingthem the gold star.
+01:39:33.520 And what they found is the children
+01:39:35.700 had a much lower tendencyto draw on their own.
+01:39:41.150 No reward.
+01:39:42.150 Now, remember this was an activity
+01:39:44.330 that prior to receiving a reward,
+01:39:46.490 the children intrinsicallyenjoyed and selected to do.
+01:39:50.503 No one was telling them to draw.
+01:39:52.529 What this relates tois so-called intrinsic
+01:39:54.560 versus extrinsic reinforcement.
+01:39:57.290 When we receive rewards,
+01:39:58.840 even if we give ourselvesrewards for something,
+01:40:02.010 we tend to associate lesspleasure with the actual activity
+01:40:05.520 itself that evoked the reward.
+01:40:07.990 Now, that might seem counterintuitive,
+01:40:09.470 but that's just way that the way
+01:40:10.700 that these dopaminergic circuits work.
+01:40:13.290 And now understanding thesepeaks in baselines in dopamine
+01:40:16.670 which I won't review again,
+01:40:18.670 this should make sense.
+01:40:20.340 If you get a peak indopamine from a reward,
+01:40:24.310 it's going to lower your baseline
+01:40:25.780 and the cognitive interpretation
+01:40:29.090 is that you didn't really do the activity
+01:40:31.570 because you enjoyed the activity.
+01:40:32.810 You did it for the reward.
+01:40:34.450 Now, this doesn't mean allrewards of all kinds are bad,
+01:40:37.360 but it's also important to understand
+01:40:39.790 that dopamine controlsour perception of time.
+01:40:42.820 When and how much dopamine we experience
+01:40:46.240 is the way that we carve up
+01:40:48.200 what we call our experience of time.
+01:40:50.580 When we engage in an activity,
+01:40:52.170 let's say school or hard work of any kind
+01:40:55.030 or exercise because of the reward
+01:40:58.240 we are going to give ourselvesa receive at the end,
+01:41:00.310 the trophy, the sundae, themeal, whatever it happens to be.
+01:41:06.900 We actually are extending the time bin
+01:41:10.540 over which we are analyzingor perceiving that experience.
+01:41:16.040 And because the reward comes at the end,
+01:41:19.400 we start to dissociate the neural circuits
+01:41:22.860 for dopamine reward that wouldhave normally been active
+01:41:26.390 during the activity.
+01:41:28.620 And because it all arrivesat the end over time,
+01:41:32.920 we have the experienceof less and less pleasure
+01:41:35.840 from that particular activitywhile we're doing it.
+01:41:39.220 Now, this is the antithesisof growth mindset.
+01:41:43.160 My colleague at Stanford, CarolDweck, as many of you know,
+01:41:45.830 has come up with thisincredible theory and principle,
+01:41:49.080 and actually goes beyondtheory and principle
+01:41:50.970 called "Growth Mindset",
+01:41:52.020 which is this striving to bebetter to be in this mindset
+01:41:55.170 of I'm not there yet,
+01:41:56.790 but striving itself is the end goal.
+01:42:00.930 And that of course deliversyou to tremendous performance.
+01:42:03.360 It's been observed overand over and over again,
+01:42:05.190 that people that have growth mindset,
+01:42:06.610 kids that have growth mindsetend up performing very well
+01:42:09.470 because they're focusedon the effort itself.
+01:42:11.690 And all of us cancultivate growth mindset.
+01:42:15.570 The neural mechanism ofcultivating growth mindset
+01:42:18.200 involves learning to accessthe rewards from effort
+01:42:22.650 and doing.
+01:42:23.810 And that's hard to dobecause you have to engage
+01:42:27.910 this prefrontal componentof the mesolimbic circuit.
+01:42:30.390 You have to tell yourself,okay, this effort is great,
+01:42:33.700 this effort is pleasureful.
+01:42:35.220 Even though you mightactually be in a state
+01:42:36.800 of physical pain from the exercise,
+01:42:38.460 or I can recall this from college,
+01:42:40.140 just feeling like I wantedto get up from my desk,
+01:42:42.280 but forcing myself to study,
+01:42:43.690 forcing myself and forcing myself.
+01:42:45.180 What you find over time isthat you can start to associate
+01:42:48.450 a dopamine release.
+01:42:49.410 You can evoke dopaminerelease from the friction
+01:42:53.070 and the challenge thatyou happen to be in.
+01:42:55.850 You completely eliminatethe ability to generate
+01:42:59.610 those circuits and therewarding process of being able
+01:43:02.850 to reward friction while in effort,
+01:43:06.080 if you are focused only on thegoal that comes at the end.
+01:43:09.580 Because of the way thatdopamine marks time.
+01:43:12.540 So if you say, oh, I'm goingto do this very hard thing,
+01:43:15.460 and I'm going to push andpush and push and push
+01:43:17.380 for that end goal that comes later.
+01:43:20.310 Not only do you enjoy the processof what you're doing less,
+01:43:25.020 you actually make it more painful
+01:43:27.090 while you're engaging in it.
+01:43:28.560 You make yourself less efficient at it,
+01:43:30.320 because if you were able toaccess dopamine while in effort,
+01:43:33.540 dopamine has all theseincredible properties
+01:43:35.390 of increasing the amountof energy in our body,
+01:43:37.980 and in our mind, our ability to focus
+01:43:39.910 by way of dopaminesconversion into epinephrin.
+01:43:43.250 But also you're underminingyour ability to lean back
+01:43:47.290 into that activity the next time.
+01:43:48.580 The next time you needtwice as much coffee
+01:43:51.520 and three times as much loud music,
+01:43:53.720 and four times as much energy drink
+01:43:55.750 and the social connectionjust to get out the door
+01:43:58.400 in order to do the run or to study.
+01:44:00.770 So what's more beneficialin fact can serve
+01:44:04.830 as a tremendous amplifier on all endeavors
+01:44:07.680 that you engage in.
+01:44:09.400 Especially hard endeavors is to A,
+01:44:12.760 not start layering inother sources of dopamine
+01:44:15.690 in order to get to the starting line,
+01:44:17.530 not layering in other sources of dopamine
+01:44:19.990 in order to be able to continue,
+01:44:21.250 but rather to subjectively start to attach
+01:44:24.640 the feeling of friction and effort
+01:44:27.550 to an internally generated reward system.
+01:44:30.360 And this is not meant to be vague,
+01:44:32.410 this is a system that exists in your mind,
+01:44:35.160 that exists in the minds of humans
+01:44:37.040 for hundreds of thousands of years,
+01:44:38.940 by which you're notjust pursuing the things
+01:44:41.780 that are innately pleasureful,
+01:44:43.770 food, sex, warmth, waterwhen you're thirsty.
+01:44:47.900 But the beauty of thismesolimbic reward pathway
+01:44:51.220 that I talked about earlier is that,
+01:44:53.240 it includes the forebrain.
+01:44:54.420 So you can tell yourself theeffort part is the good part.
+01:44:59.270 I know it's painful,
+01:45:00.110 I know this doesn't feel good,
+01:45:01.300 but I'm focused on this.
+01:45:02.430 I'm going to start to access the reward.
+01:45:04.990 You will find the rewards,
+01:45:07.041 meaning the dopaminerelease inside of effort
+01:45:10.090 if you repeat this over and over again.
+01:45:11.788 And what's beautiful about it is that,
+01:45:14.040 it starts to become reflexivefor all types of effort.
+01:45:17.470 When we focus only on the trophy,
+01:45:19.320 only on the grade,
+01:45:20.320 only on the win as the reward,
+01:45:23.000 you undermine that entire process.
+01:45:25.550 So how do you do this?
+01:45:27.440 You do this in those momentsof the most intense friction.
+01:45:31.470 You tell yourself this is very painful
+01:45:34.670 and because it's painful,
+01:45:36.950 it will evoke an increasein dopamine release later,
+01:45:40.630 meaning it will increasemy baseline in dopamine,
+01:45:43.950 but you also have to tell yourself
+01:45:46.580 that in that moment youare doing it by choice
+01:45:50.490 and you're doing it because you love it.
+01:45:53.680 And I know that soundslike lying to yourself,
+01:45:56.120 and in some ways it is lying to yourself,
+01:45:58.430 but it's lying to yourselfin the context of a truth
+01:46:01.310 which is that you want it to feel better.
+01:46:05.070 You want it to feel even pleasureful.
+01:46:07.820 Now, this is very far and away different
+01:46:10.850 from thinking about thereward that comes at the end,
+01:46:14.330 the hot fudge sundae for afteryou cross the finish line
+01:46:17.040 and you can replace hot fudge sundae
+01:46:18.370 with whatever reward happensto be appealing to you.
+01:46:22.030 We revere people who are capable of doing
+01:46:24.010 what I'm describing.
+01:46:25.840 David Goggins comes to mindis a really good example.
+01:46:28.090 Many of you are probablyfamiliar with David Goggins,
+01:46:30.220 former Navy SEAL who essentially
+01:46:32.670 has made a post-militarycareer out of explaining
+01:46:38.210 and sharing his processof turning the effort
+01:46:40.950 into the reward.
+01:46:42.670 There are many other examplesof this too, of course.
+01:46:46.850 Throughout evolutionary history,
+01:46:48.770 there's no question that we revered people
+01:46:50.630 who were willing to go outand forage and hunt and gather
+01:46:53.970 and caretake in ways that other members
+01:46:57.940 of our species probably found exhausting
+01:47:00.290 and probably would have preferredto just put their feet up
+01:47:02.770 or soaked them in a cool stream
+01:47:04.060 rather than continue to forage.
+01:47:06.100 The ability to accessthis pleasure from effort
+01:47:10.890 aspect of our dopaminergic circuitry
+01:47:13.360 is without question the mostpowerful aspect of dopamine
+01:47:17.407 and our biology of dopamine.
+01:47:19.570 And the beautiful thing isit's accessible to all of us.
+01:47:23.070 But just to highlight thethings that can interfere with,
+01:47:25.990 and prevent you fromgetting dopamine release
+01:47:29.940 from effort itself,
+01:47:32.170 don't spike dopamine priorto engaging in effort.
+01:47:35.559 And don't spike dopamineafter engaging in effort,
+01:47:39.470 learn to spike yourdopamine from effort itself.
+01:47:43.020 One straightforward exampleof learning to attach dopamine
+01:47:47.510 to effort and strainas opposed to a process
+01:47:51.870 or a reward that naturallyevokes dopamine release
+01:47:55.290 is so-called intermittent fasting.
+01:47:57.150 I know this is very popular nowadays.
+01:47:59.540 Some people like to dointermittent fasting,
+01:48:01.190 some people don't.
+01:48:02.350 Some people have a 12 hourfeeding window every 24 hours,
+01:48:05.200 some people do long fastsof two to three days even.
+01:48:08.300 I personally don'tmonitor a feeding window
+01:48:11.600 with a lot of precision.
+01:48:12.690 I tend to skip one meal a day,
+01:48:14.080 either breakfast or lunch,
+01:48:15.400 and then I eat the othertwo meals of the day
+01:48:16.890 depending on which meal I skipped.
+01:48:18.160 So it's either breakfast, lunch
+01:48:19.780 and maybe a littlesomething in the evening,
+01:48:22.320 or I'll skip breakfast and dolunch and dinner and so on.
+01:48:25.730 Many people are noweating this way in part,
+01:48:28.800 because many people findit easier to not eat at all
+01:48:32.950 than to eat a smallerportion of some food.
+01:48:36.020 And that has everything todo with the dopamine reward
+01:48:39.380 evoking properties of food.
+01:48:42.050 When we ingest food or whenwe are about to ingest food,
+01:48:45.980 our dopamine levels go up.
+01:48:47.210 And typically when we ingest food,
+01:48:49.350 if it evokes some dopamine release,
+01:48:51.040 then we tend to want even more food.
+01:48:52.730 Remember dopamine's mainrole is one of motivation
+01:48:56.010 and seeking.
+01:48:56.843 And what dopamine always wantsmore of is more dopamine.
+01:49:01.080 More activity or thing thatevokes more dopamine release.
+01:49:05.220 Well, let's just look at fasting
+01:49:07.980 from the perspective of dopamine schedules
+01:49:10.427 and dopamine releaseand peaks and baselines.
+01:49:14.800 Typically, when we eatwe get dopamine release,
+01:49:18.850 especially when we eatafter being very hungry.
+01:49:21.550 If you've ever gone camping,
+01:49:22.610 or you're very, very hungry,
+01:49:24.220 the food tastes that much better.
+01:49:26.110 And that's actually because of the way
+01:49:28.110 that deprivation states increase the way
+01:49:32.840 that dopaminergic circuits work.
+01:49:35.110 Our perception of dopamine is heightened
+01:49:38.580 when the receptors for dopamine
+01:49:40.360 have not seen much dopamine lately,
+01:49:42.470 they haven't bound much dopamine.
+01:49:43.890 So when you fast, fast, fast, fast, fast,
+01:49:45.800 and then you finally eat,
+01:49:47.910 it evokes more dopamine release.
+01:49:49.690 So this is the big rewardthat comes at the end.
+01:49:52.900 Even bigger because you deprived yourself.
+01:49:56.250 This is true for all rewardingbehaviors and activities
+01:49:59.040 by the way.
+01:50:00.250 The longer you restrictyourself from that activity,
+01:50:03.000 the greater the dopamineexperience when the dopamine
+01:50:06.020 is finally released,
+01:50:06.853 because of an upregulation ofthe receptors for dopamine.
+01:50:10.850 but I just spent fiveminutes or more telling you
+01:50:13.470 that you should avoid toomuch reward at the end,
+01:50:16.470 and you should actuallyfocus on the dopamine
+01:50:19.830 that you can consciously evokefrom the deprivation strain
+01:50:24.190 and effort.
+01:50:25.023 And in fact, this is whathappens for many people
+01:50:28.110 that start doing fastingand take a liking to it.
+01:50:31.190 Many people say that their state of mind
+01:50:34.010 when they fast is clearer,
+01:50:35.950 that they actually start toenjoy the period of fasting.
+01:50:39.110 In fact, some people startpushing out their eating window
+01:50:41.870 or skipping entire daysof eating more and more
+01:50:44.250 in order to get deeperinto that state of mind
+01:50:47.605 where surely it's not just dopamine,
+01:50:50.530 but dopamine is released.
+01:50:51.950 They will track their clock.
+01:50:53.390 Oh, I've been fasting 12hours, 16 hours, et cetera.
+01:50:56.040 They are starting toattach dopamine release
+01:50:58.470 or create dopamine releasefrom the deprivation,
+01:51:01.480 not from the food reward itself.
+01:51:03.460 And this I think makes itan interesting practice.
+01:51:06.270 And one that certainly hasbeen practiced by for centuries
+01:51:10.260 in different culturesand different religions
+01:51:12.250 of deliberately restricting food,
+01:51:14.290 not just to increasethe rewarding properties
+01:51:16.560 of food itself,
+01:51:18.020 but also to increasethe rewarding properties
+01:51:20.550 of deprivation.
+01:51:22.090 And I should emphasize that alot of the subjective aspects
+01:51:25.080 of the knowledge ofthe benefits of fasting
+01:51:27.510 serve as reinforcing dopamineamplifying aspects to fasting,
+01:51:33.160 meaning if somebody doesintermittent fasting
+01:51:36.610 and they are deep into their fast
+01:51:38.380 and they're telling themselves,
+01:51:39.280 oh, my blood lipid profilesare probably improving.
+01:51:41.920 And my glucose managementis probably improving.
+01:51:44.500 My insulin sensitivity is going up,
+01:51:46.310 and I'm going to live longer.
+01:51:47.210 All these things that havesome basis from animal studies
+01:51:51.010 and some basis or not from human studies,
+01:51:53.770 it's all kind of stillan emerging literature,
+01:51:55.810 but it does seem to bepointing in that direction
+01:51:57.650 that fasting can encouragethings like autophagy,
+01:52:01.507 the engulfment of dead cellsand things of that sort.
+01:52:04.560 Well, as people tellthemselves these things,
+01:52:07.800 they are enhancing therewarding properties
+01:52:10.980 of the behavior of fasting.
+01:52:12.880 And so this is a salient example
+01:52:15.000 of where knowledge ofknowledge can actually help us
+01:52:18.860 change these deep primitivecircuits related to dopamine.
+01:52:23.060 And this illustrates how the forebrain,
+01:52:25.490 which carries knowledgeand carries interpretation
+01:52:28.290 and rational thought can beused to shape the very circuits
+01:52:32.720 that are involved in generating reward
+01:52:35.300 for what would otherwisejust be kind of primitive
+01:52:37.440 behaviors, hardwired behaviors.
+01:52:39.110 And that's the beauty ofthese dopamine circuits.
+01:52:41.380 That's the beauty of dopamine.
+01:52:42.570 It's not just attached to themore primitive of food, sex,
+01:52:47.280 heat, et cetera.
+01:52:49.520 It's also attached to the things
+01:52:51.530 that we decide are good forus and are important for us.
+01:52:54.710 So telling yourselfthat exercise or fasting
+01:52:57.380 or studying or listening better
+01:53:00.210 or any kind of behavior is good for you
+01:53:01.820 will actually reinforce the extent
+01:53:04.680 to which it is good foryou at a chemical level.
+01:53:08.050 And a somewhat eerie exampleof what I just mentioned
+01:53:11.690 was a study that was published last year
+01:53:13.790 in the journal Neuron, Cell Press journal,
+01:53:15.480 excellent journal.
+01:53:16.780 That showed that hearing something
+01:53:20.220 that reinforces one's prior beliefs
+01:53:22.960 actually can evoke dopamine release.
+01:53:25.430 So the dopamine pathway is so vulnerable
+01:53:28.490 to subjective interpretation
+01:53:30.690 that it actually makes it suchthat when we see something
+01:53:33.620 or hear something that validates a belief
+01:53:35.740 that we already have,
+01:53:36.880 that itself can increase dopamine release.
+01:53:40.600 Along the lines of howdopamine and dopamine schedules
+01:53:44.180 and our perception ofthings can shape the way
+01:53:46.660 that we experience thingsas pleasureful or not.
+01:53:49.701 There are beautiful studiesmainly looking at sugar appetite
+01:53:53.370 and our sense of pleasurefrom sweet things,
+01:53:55.900 but also for savory foods, et cetera.
+01:53:58.690 And essentially the results that come out
+01:54:00.320 of this are the following.
+01:54:01.580 If you ingest something that you like,
+01:54:03.850 it tastes good to you,
+01:54:05.120 but then you ingestsomething that's even sweeter
+01:54:07.930 or even more savory.
+01:54:09.670 And then you go back to thefood that you ate previously.
+01:54:13.570 Well, you don't like it as much,
+01:54:15.610 and that might seem like a duh, obviously.
+01:54:18.350 But that shift inperception can be blocked
+01:54:22.600 by blocking the shift in dopamine.
+01:54:25.180 And so this really speaksto these peaks and valleys
+01:54:28.190 in dopamine that I mentioned before
+01:54:29.530 and how your experience ofanything is going to depend
+01:54:33.080 on your prior experience of other things
+01:54:35.920 that evoke dopamine.
+01:54:36.880 Big dopamine releasemakes it more challenging
+01:54:39.870 to experience more big dopamine release.
+01:54:43.020 So dopamine is one of those things
+01:54:44.313 that you don't want too highor too low for too long.
+01:54:47.860 It's all about stayingin that dynamic range
+01:54:50.140 and that's going to bedifferent for everybody.
+01:54:52.510 So for the very savory foodsthat are now everywhere,
+01:54:57.950 those highly savory foods
+01:54:59.583 or I think they call themhighly palatable foods
+01:55:02.190 are making more bland foods, whole foods,
+01:55:06.040 meaning foods that aren't processed.
+01:55:07.440 It's making those tastes lessgood at least for a while.
+01:55:10.180 And all it takes is a shortperiod of time, even just days,
+01:55:13.530 two days or so of not consumingany highly palatable foods
+01:55:17.950 and suddenly broccoli withjust a little bit of seasoning
+01:55:22.450 tastes delicious to you.
+01:55:23.850 All right?
+01:55:24.683 So again, this just speaksto the fact that dopamine
+01:55:27.220 is this universal currency.
+01:55:29.170 It establishes value based on,
+01:55:31.600 not just what you'reexperiencing in the moment,
+01:55:33.230 but what you experienced inthe days and minutes before.
+01:55:36.630 Now, that you understandhow your previous level
+01:55:39.620 of dopamine relates to yourcurrent level of dopamine,
+01:55:42.710 and how your current levelof dopamine will influence
+01:55:46.100 your future level of dopamine,
+01:55:48.510 it should become obviouswhy things like pornography,
+01:55:52.590 not just the accessibility of pornography,
+01:55:54.700 but the intensity ofpornography can negatively shape
+01:55:59.670 real world romantic andsexual interactions.
+01:56:02.720 This is a serious concern.
+01:56:04.050 The discussion is happening now.
+01:56:06.210 The underlying neurobiological mechanisms
+01:56:08.300 you now understand.
+01:56:09.840 And this isn't to pass judgment on whether
+01:56:11.890 or not people like ordon't like pornography,
+01:56:14.780 that's an ethical discussion,
+01:56:15.940 and it's a moral discussionthat has to be decided
+01:56:18.050 for each individual byvirtue of age, et cetera.
+01:56:22.530 But again, any activity that evokes
+01:56:26.170 a lot of dopamine releasewill make it harder
+01:56:29.860 to achieve the same level andcertainly the greater level
+01:56:33.750 of dopamine through asubsequent interaction.
+01:56:36.890 So yes, indeed many peopleare addicted to pornography
+01:56:40.440 and yes, indeed many peoplewho regularly indulge
+01:56:44.530 in pornography experienced challenges
+01:56:46.840 in real-world romantic interactions.
+01:56:49.140 You now understand the mechanisms behind
+01:56:50.910 what I'm telling you.
+01:56:52.300 Now, there are circumstancesin which increasing levels
+01:56:55.080 of dopamine is desirable and advantageous
+01:56:57.870 and clinically helpful.
+01:56:59.410 Good example of this wouldbe the drug Welbutrin
+01:57:01.770 also called bupropionwhich increases dopamine
+01:57:04.610 and norepinephrine.
+01:57:06.160 Wellbutrin bupropion was developed
+01:57:07.840 as an alternative treatment for depression
+01:57:10.220 because some people whotake the so-called SSRI,
+01:57:12.880 selective serotonin reuptake inhibitors
+01:57:15.610 which as the name suggestsincreased serotonin
+01:57:17.860 suffer from serotoninrelated side effects.
+01:57:21.380 Things like decreasedappetite, decreased libido,
+01:57:24.780 or sometimes increasedappetite or other side effects
+01:57:28.850 that they don't want.
+01:57:30.400 And Wellbutrin seems to avoidthe sexual side effects.
+01:57:34.240 It can blunt at appetiteand these sorts of things
+01:57:38.500 because of the increase innorepinephrine and dopamine
+01:57:41.880 increases levels ofmotivation and craving,
+01:57:44.530 but also can create astate of elevated alertness
+01:57:49.160 that can sometimes get inthe way of healthy eating
+01:57:52.160 and things of that sort.
+01:57:52.993 So one has to work with theirclinician as psychiatrist.
+01:57:56.680 It is a prescription drug in order
+01:57:58.280 to find the dosage of Welbutrinthat's correct for them.
+01:58:01.860 In addition, thingslike Welbutrin bupropion
+01:58:04.440 can increase anxiety becauseof the way that dopamine
+01:58:06.977 and norepinephrine are stimulating
+01:58:09.080 and tend to place peopleinto heightened levels
+01:58:10.960 of alertness.
+01:58:11.793 Nonetheless, many peoplehave gained terrific relief
+01:58:14.680 from depression from Wellbutrin bupropion,
+01:58:17.378 and many of those samepeople had serious trouble
+01:58:19.810 with some of the SSRI.
+01:58:21.090 So it does seem to be a very useful drug
+01:58:23.210 in certain contexts,
+01:58:24.043 both for depression and forthe treatment of smoking
+01:58:26.850 for people desiring to quit smoking.
+01:58:29.180 And of course there area lot of people out there
+01:58:31.250 who are seeking to increasetheir baseline levels
+01:58:33.550 of dopamine withouttaking any prescription
+01:58:36.810 pharmaceutical compounds.
+01:58:38.700 And nowadays there exist alot of supplements to do that.
+01:58:42.440 The two most common ones that are directly
+01:58:44.790 within the dopaminepathway are Macuna Pruriens
+01:58:48.450 which is actually a velvetybean whose contents are l-DOPA.
+01:58:54.370 Believe it or not, thecontent of this being
+01:58:56.320 is the precursor to dopamine.
+01:58:58.630 So Macuna Pruriens issold over the counter
+01:59:01.520 at least in the United States.
+01:59:03.210 And it literally is theprecursor to dopamine.
+01:59:07.110 Meaning if you take it,
+01:59:08.210 you will experience verylarge increases in dopamine.
+01:59:11.190 Those increases are transientand very, very intense.
+01:59:14.110 And in fact, if you look atthe constellation of effects
+01:59:17.810 of Macuna Pruriens,
+01:59:19.630 what you find is thatthey're pretty striking
+01:59:21.510 and they look a lot likeif not identical to l-DOPA.
+01:59:25.680 The most obvious ofthose is in the context
+01:59:28.400 of Parkinson's disease.
+01:59:29.690 There are at least fivestudies that have shown
+01:59:31.780 that Macuna Prurienscan reduce the symptoms
+01:59:35.190 of Parkinson's disease,
+01:59:36.250 much in the same waythat l-DOPA can reduce
+01:59:39.220 the symptoms of Parkinson's disease.
+01:59:41.320 And that shouldn't come as any surprise
+01:59:42.960 given what I just told youthat is essentially l-DOPA.
+01:59:46.850 It also can reduce a particularhormone called prolactin.
+01:59:50.280 Dopamine and prolactintend to be in somewhat
+01:59:52.860 push pull fashion.
+01:59:53.910 When dopamine is up,
+01:59:54.770 prolactin is down and vice versa.
+01:59:57.290 Prolactin is involved inmilk letdown in women.
+01:59:59.630 It's involved in settingthe refractory period
+02:00:02.330 for sex after ejaculation in males.
+02:00:06.040 The reason mating canoccur and then not occur
+02:00:08.590 after a ejaculation is becauseof an increase in prolactin.
+02:00:11.120 Macuna Pruriens is oftenused a blunt prolactin,
+02:00:14.950 and they're actually acouple of studies showing
+02:00:17.060 that it can indeed do that.
+02:00:19.017 Macuna Pruriens has anumber of other effects
+02:00:21.800 that lie in the sex andreproduction pathway
+02:00:24.930 that are worth noting.
+02:00:27.040 Sperm concentration, sperm quality
+02:00:29.690 is actually greatlyincreased by Macuna Pruriens.
+02:00:32.560 These are kind of curiouseffects until you understand
+02:00:34.672 a little bit more aboutthe biology of dopamine
+02:00:36.450 which I'll mention in a moment,
+02:00:37.940 but there are several studies,
+02:00:40.340 four in fact that describehow Macuna Pruriens
+02:00:45.390 can increase sperm count, sperm quality,
+02:00:48.190 and sperm motility.
+02:00:49.680 So for those of you seekingto conceive children,
+02:00:51.970 Macuna Pruriens mightbe an interesting choice
+02:00:54.980 if you're interested in exploring
+02:00:56.510 non-prescription compounds.
+02:00:58.140 However, I should mention that any time
+02:01:01.930 you consume a substancethat increases dopamine
+02:01:06.080 by mimicking dopamine oracting as a direct precursor
+02:01:09.520 to dopamine,
+02:01:10.650 there's almost inevitablya crash or a reduction
+02:01:15.080 in the baseline in dopaminethat we referred to previously.
+02:01:18.690 So many people who take Macuna Pruriens
+02:01:20.810 feel really elevated, reallymotivated, really alert,
+02:01:24.890 all the sorts of thingsthat one would expect
+02:01:26.660 from a dopaminergic drugwhich Macuna Pruriens is.
+02:01:30.440 And then they feel a lowor a reduction in drive
+02:01:34.537 and excitement and enthusiasmafter the drug wears off.
+02:01:38.190 Just like they would with other dopamine
+02:01:40.740 increasing compound.
+02:01:42.000 For that reason, many people have turned
+02:01:45.370 to the use of L-tyrosine.
+02:01:47.390 L-tyrosine is an aminoacid precursor to l-DOPA.
+02:01:50.800 So it lies further up thedopamine synthesis pathway.
+02:01:54.200 And nowadays it's verycommon because all L-tyrosine
+02:01:57.570 is sold over the counterin the United States
+02:02:00.090 that people will take L-tyrosine as a way
+02:02:02.890 to get more energized alert and focused.
+02:02:06.310 Indeed, there are data thatL-tyrosine will accomplish that.
+02:02:10.500 L-tyrosine is typicallytaken in capsule form
+02:02:13.200 or powder form anywhere from 500 to 750
+02:02:16.537 to a 1000 milligrams.
+02:02:18.540 It is a potent stimulusfor increasing dopamine.
+02:02:21.880 And the timescale for increasing dopamine
+02:02:23.730 is about 30 to 45 minutes after ingestion.
+02:02:26.530 Dopamine levels start to peak.
+02:02:28.380 The classic study that really nailed down
+02:02:31.310 the fact that tyrosine has this effect
+02:02:34.040 was published way back in 1983,
+02:02:36.770 Journal of ClinicalEndocrinology and Metabolism
+02:02:39.560 that directly comparedL-tyrosine supplementation
+02:02:42.950 with tryptophan ingestion onplasma dopamine and serotonin.
+02:02:48.440 Tryptophan being a precursor to serotonin.
+02:02:51.360 And indeed what they found isthat ingestion of L-tyrosine
+02:02:55.030 can increase the amount ofdopamine circulating in the blood
+02:02:58.830 and in the brain too, of course.
+02:03:02.117 The L-tyrosine ingestion induced dopamine
+02:03:04.190 increases within 45 minutesand they were short-lasting
+02:03:07.670 after about 30 minutesthe effect had dissipated,
+02:03:10.990 meaning the levels of dopaminehad dropped down to baseline.
+02:03:13.970 And even though they didn't look at levels
+02:03:16.100 of baseline dopamine past that time point,
+02:03:19.190 the expectation basedon everything we know
+02:03:21.640 about dopamine biology isthat it would then drop
+02:03:24.190 below baseline due to the depletion
+02:03:27.280 of the readily reservablepool of dopamine vesicles
+02:03:29.930 that we talked about wayback at the beginning
+02:03:31.710 of this episode.
+02:03:33.360 The nice thing about this studyis it does show specificity
+02:03:35.800 of effect because ingestion of tryptophan
+02:03:38.320 did not increase dopamineinstead it increased serotonin.
+02:03:42.350 So there's reallyspecificity of these pathways
+02:03:44.300 that rule out any placebo type effects.
+02:03:48.210 I'm not suggesting that anybody, everybody
+02:03:51.160 increase their dopaminelevels by way of tyrosine
+02:03:53.617 or Macuna Pruriens.
+02:03:55.617 For those of you thatare seeking to increase
+02:03:57.500 your dopamine levelswithout prescription drugs,
+02:03:59.820 those are the most direct route to that.
+02:04:01.950 Of course, if you have a pre-existing
+02:04:04.140 dopaminergic condition,
+02:04:05.480 so schizophrenia or psychosis of any kind,
+02:04:08.680 bipolar, anxiety,
+02:04:11.610 things like Macuna Pruriens and L-tyrosine
+02:04:14.120 will not be good for you.
+02:04:15.910 And if you don't, you shouldjust understand and expect
+02:04:19.990 that it's going to lead toan increase in dopamine.
+02:04:23.380 You'll certainly feel an elevated state
+02:04:25.190 for some of you that might be agitating,
+02:04:27.860 for some of you that mightbe really pleasureful,
+02:04:29.630 and then you will feel a crash afterwards.
+02:04:31.920 How deep is that crash willreally depend on your biology
+02:04:35.160 and where your dopamine baseline began.
+02:04:38.350 So I personally am nota fan of using things
+02:04:41.070 like Macuna Pruriens at all for myself
+02:04:43.660 for the reasons I mentioned earlier,
+02:04:45.720 just too intense and too much of a crash.
+02:04:48.330 I do use L-tyrosine from time to time
+02:04:50.730 for enhancing focus and motivation,
+02:04:52.500 but I want to emphasize from time to time.
+02:04:55.230 So I might use it once a week,occasionally twice a week,
+02:04:58.520 but I've never been one totake L-tyrosine regularly
+02:05:01.370 in order to focus or train ordo any kind of mental work.
+02:05:04.930 I just don't want to relyon any exogenous substance
+02:05:08.970 in order to get my dopaminecircuits activated.
+02:05:12.360 And I don't want to experiencethe drop in dopamine
+02:05:15.160 that inevitably occurs someperiod of time afterwards.
+02:05:18.470 I should also mentionthings that can reduce
+02:05:21.378 your levels of baseline dopamine.
+02:05:23.980 One that is rarely discussed is melatonin.
+02:05:27.640 I have talked before on thispodcast about melatonin,
+02:05:30.510 why I am not a fan of using melatonin
+02:05:33.250 in order to enhance sleep.
+02:05:35.140 It can help one get to sleep,
+02:05:36.460 but not stay asleep.
+02:05:37.690 Dr. Matt Walker sleep expert
+02:05:39.330 from University of California, Berkeley.
+02:05:41.430 I think I don't want toput words in his mouth,
+02:05:43.890 but in our discussion aboutmelatonin on this podcast
+02:05:48.650 when Matt was a guest in hisbook and on other podcasts,
+02:05:51.430 Matt has generally statedthat the use of melatonin
+02:05:54.690 except for treatment of jet lag
+02:05:56.620 is generally not a good idea.
+02:05:58.290 And I agree.
+02:05:59.770 I think that melatonin isnot often thought about
+02:06:03.210 as impacting the dopamine pathway,
+02:06:04.840 but there's at least onestudy published in 2001
+02:06:08.720 first author is Nishiyamajust as it sounds.
+02:06:12.550 It's spelled just as it sounds.
+02:06:14.510 Acute effects of melatonin administration
+02:06:16.470 on cardiovascular autonomicregulation in healthy men.
+02:06:19.050 So the study wasn'tspecifically about dopamine,
+02:06:21.840 but they looked at norepinephrineand dopamine levels,
+02:06:24.200 and they found a statisticallysignificant decrease
+02:06:28.750 in dopamine 60 minutes aftermelatonin administration.
+02:06:32.730 I've talked before abouthow viewing bright lights
+02:06:36.090 between the hours of10:00 p.m and 4:00 a.m
+02:06:38.210 has been shown in studiesby Dr. Samer Hattar,
+02:06:40.540 David Bersin, excellentcircadian scientists
+02:06:44.310 to reduce levels ofdopamine for several days
+02:06:47.030 after that light exposure.
+02:06:48.320 So dim the lights at night,
+02:06:50.460 if you can avoid exogenous melatonin,
+02:06:53.720 meaning if you don'thave to take melatonin
+02:06:56.290 and you can find a better alternative
+02:06:58.120 that would be a good idea
+02:06:58.980 if you want to maintainhealthy levels of dopamine.
+02:07:01.730 Now, there is one compoundthat you are all familiar with,
+02:07:04.510 and you've probably actuallytaken without realizing it,
+02:07:07.580 that increases dopamine.
+02:07:08.810 And that's something calledPEA for phenethylamine,
+02:07:13.020 technically beta phenethylamine.
+02:07:16.110 And PEA is found in various foods.
+02:07:19.210 Chocolate just happens tobe one in enriched in PEA
+02:07:23.050 and can increase synapticlevels of dopamine.
+02:07:26.750 I personally take PEA from time to time
+02:07:29.650 as a focus and work aidin order to do intense
+02:07:34.440 bouts of work.
+02:07:35.430 Again, I don't do that too often.
+02:07:36.890 This might be once a weekor once every two weeks.
+02:07:39.330 I might use it for training,
+02:07:40.420 but typically I don't,
+02:07:41.720 it's usually for mental work.
+02:07:43.080 And I will take 500 milligrams of PEA
+02:07:46.210 and I'll take 300 milligrams of Alpha-GPC.
+02:07:49.260 That's something that I personally do.
+02:07:50.840 That's what's right for me,
+02:07:51.880 it's within my marginsof safety for my health.
+02:07:54.370 Again, you have to checkwith your doctor and decide
+02:07:56.520 what's right for you.
+02:07:57.960 It leads to a sharp but verytransient increase in dopamine
+02:08:02.540 that lasts about 30 to 45 minutes.
+02:08:05.530 And at least in my systemI've found to be much more
+02:08:09.410 regulated and kind of eventhan something like L-tyrosine
+02:08:13.310 and certainly much more regulated and even
+02:08:15.640 and lower dopamine release than something
+02:08:18.010 like Macuna Pruriens.
+02:08:20.240 One of the lesser talked aboutcompounds that's out there,
+02:08:22.870 but that's gaining popularityfor increasing dopamine
+02:08:26.560 and as a so-called nootropic is something
+02:08:28.760 called huperzine A.
+02:08:30.260 Huperzine A is a compoundsold over the counter
+02:08:33.820 at least in the United States
+02:08:35.210 that can increaseacetylcholine transmission,
+02:08:38.130 a different neuromodulator entirely.
+02:08:40.410 But what's interesting isthat huperzine A somehow
+02:08:43.700 by way of interactionsbetween the cholinergic system
+02:08:46.680 and the dopaminergic systemleads to increases in dopamine
+02:08:51.060 in the medial prefrontalcortex and hippocampus.
+02:08:53.690 Hippocampus, of course,being an area of the brain
+02:08:55.650 associated with learning and memory.
+02:08:57.200 And prefrontal cortex being associated
+02:08:59.010 with the mesolimbic pathway,decision-making focus,
+02:09:01.480 et cetera.
+02:09:02.313 And so I think the reasonwhy we're seeing an increase
+02:09:04.630 in popularity of companiesincluding huperzine A
+02:09:07.847 and nootropic compounds isboth for the cholinergic
+02:09:11.220 stimulating properties,
+02:09:12.170 but also for stimulating dopamine release.
+02:09:15.560 I personally have never tried huperzine A.
+02:09:17.550 You can go to www.examine.comor put huperzine A
+02:09:20.650 into PubMed if you'd like to search around
+02:09:22.710 and see some of the science behind it.
+02:09:24.400 Again, I'm not recommendinganyone take these things.
+02:09:26.340 In fact, I recommend againstanyone just diving in,
+02:09:28.510 and starting to consume thingswithout gaining knowledge
+02:09:31.210 about how they function,
+02:09:32.490 whether or not they're right for you.
+02:09:33.970 But nonetheless, I thinkin the years to come,
+02:09:36.110 we are going to see alot more of L-tyrosine,
+02:09:39.350 PEA phenethylamine andhuperzine as a way of tapping
+02:09:43.330 into the dopaminergicand cholinergic circuits
+02:09:46.010 certainly along with things like Alpha-GPC
+02:09:48.390 as non-prescription, short-lived
+02:09:50.900 somewhat milder alternatives to things
+02:09:54.250 that really spike dopamine,
+02:09:56.380 things like Adderall, Ritalin,modafinil, armodafinil
+02:09:59.510 and similar.
+02:10:00.650 And I can't help but sharewith you one more result.
+02:10:02.940 It's not related to pharmacology.
+02:10:04.950 It's related to behaviorsand social interactions.
+02:10:08.580 And that's the very interesting
+02:10:10.270 and I would say important finding
+02:10:12.360 that was made a few years agoby my colleague, Rob Malenka,
+02:10:15.403 who's in our departmentof psychiatry at Stanford,
+02:10:17.560 showing that oxytocinand social connection
+02:10:20.850 is actually directly stimulatingthe dopamine pathway.
+02:10:24.800 I think for many years,
+02:10:26.410 all of us including mewould hear and thought
+02:10:30.320 that oxytocin was inthe serotonergic pathway
+02:10:33.810 that it was about pair bonding,
+02:10:35.340 and it was about someof these neuromodulators
+02:10:37.430 that were more associatedwith things related
+02:10:40.120 to feeling good with what wehave in the present moment.
+02:10:43.530 That's typically what wethink of when we think
+02:10:45.020 of the opioid system orthe serotonergic system.
+02:10:48.110 The dopamine system is reallyabout seeking and reward,
+02:10:50.960 but in a paper published in2017 in the journal Science,
+02:10:53.840 excellent journal.
+02:10:56.270 The papers titled gaining ofsocial reward by oxytocin,
+02:11:00.070 excuse me, in the ventral tegmental area.
+02:11:02.610 You now know what theventral tegmental area,
+02:11:04.170 it's that area of the mesolimbic pathway.
+02:11:06.320 What this paperessentially showed is that,
+02:11:08.580 oxytocin social connectionand pair bonding itself
+02:11:13.160 triggers dopamine release.
+02:11:15.030 And as everyone read thisresult, we all realized,
+02:11:18.440 ah, this makes total sensethat for the evolution
+02:11:21.920 of our species,
+02:11:22.753 indeed for any specieswhere social connections
+02:11:25.180 are important,
+02:11:26.680 it's also important to goseek social connections.
+02:11:29.270 And so, while it's fun tothink about pharmacology
+02:11:31.610 and underlying neurocircuitryand cold water baths
+02:11:34.940 and all these different thingsrelated to dopamine schedules
+02:11:38.530 and reward mechanisms andattaching reward to effort
+02:11:41.350 and all the various thingsthat we've talked about today
+02:11:43.390 in terms of science andtools and protocols,
+02:11:46.730 I'd be remiss if I didn't includedescription of this result
+02:11:49.750 and just emphasize thatsocial connections,
+02:11:53.780 close social connections in particular
+02:11:55.900 that evoke oxytocin release.
+02:11:57.380 So those are romantic type,
+02:11:59.210 those are parent-child type,
+02:12:01.250 those are friendship related,
+02:12:02.770 and those can even be justfriends at a distance related,
+02:12:06.410 right?
+02:12:07.362 It doesn't actually require skin contact
+02:12:08.770 to get oxytocin release,
+02:12:11.370 but oxytocin release iscentral to stimulating
+02:12:14.110 the dopamine pathways.
+02:12:15.950 So the take home messagethere is quite simple,
+02:12:19.610 engage in pursue quality,healthy social interactions.
+02:12:24.110 I know I've covered alot of material today.
+02:12:26.330 I've really tried hard to focus on things
+02:12:28.150 that lie directly withinthe dopamine pathway
+02:12:31.300 and circuitries,
+02:12:32.720 as well as things that directly stimulate
+02:12:34.700 those pathways and circuitries.
+02:12:37.000 What I haven't talkedabout are all the things
+02:12:39.600 that indirectly servethe dopamine pathways.
+02:12:42.920 And out there on the internet
+02:12:44.370 and indeed in the scientific literature,
+02:12:46.400 you will find for instance,
+02:12:47.670 that things like Maca rootcan increase dopamine.
+02:12:50.250 Things like the gut microbiomecan influence dopamine.
+02:12:53.550 And indeed they can,
+02:12:54.950 but they do that throughindirect mechanisms.
+02:12:57.070 By creating a environment,
+02:12:59.040 a milieu in which dopamineand dopamine circuits
+02:13:02.200 can flourish.
+02:13:03.470 Maca is a good example of that.
+02:13:04.840 It will reduce cortisol andthrough some indirect pathways
+02:13:08.200 related to cortisol can increase dopamine.
+02:13:10.890 But it's not a directincrease in dopamine.
+02:13:13.100 And so as a consequence,it's rather subtle
+02:13:15.210 compared to the variouscompounds and behaviors
+02:13:17.430 that I talked about today.
+02:13:18.780 Indeed cold water exposureleads to huge increases
+02:13:23.270 in dopamine as we talked about before,
+02:13:25.600 and very sustained ones at that.
+02:13:28.520 I realize in giving you a lotof information about science
+02:13:31.750 and mechanism all the wayfrom psychological biological
+02:13:34.700 to circuitry and synaptic transmission,
+02:13:36.540 volumetric transmission and so forth,
+02:13:38.827 that it might seem overwhelming.
+02:13:40.770 The most important thing is to understand,
+02:13:42.590 or that these dopamine pathways
+02:13:43.840 really are under your control.
+02:13:45.930 And the locus of controlresides in the fact
+02:13:49.070 that your previous levels of dopamine
+02:13:51.330 are influencing your levelsof dopamine right now.
+02:13:54.100 And your current levels of dopamine
+02:13:55.600 and where you take them next,
+02:13:57.010 will influence your dopaminelevels in the next days
+02:13:59.320 and weeks to come.
+02:14:00.350 So I hope both with the mechanismsthat you now have in hand
+02:14:04.030 plus some of the tools to tapinto the dopaminergic system,
+02:14:06.760 both behavioral,pharmacologic prescription,
+02:14:09.170 and non-prescription, et cetera,
+02:14:10.800 that you'll feel thatyou have more control
+02:14:12.220 over your dopamine system.
+02:14:13.490 And certainly that youhave a better understanding
+02:14:15.530 of your dopamine systemso that you can modulate
+02:14:18.430 and adjust your levelsof dopamine in the ways
+02:14:20.340 that serve you best.
+02:14:22.110 If you're learning from andor enjoying this podcast,
+02:14:25.890 please subscribe to our YouTube channel.
+02:14:27.630 That's a terrific way to support us.
+02:14:29.510 In addition, please leaveus a comment or a suggestion
+02:14:32.540 for a guest you'd like us to interview
+02:14:34.930 or a topic you'd like us to cover.
+02:14:36.840 In addition, please subscribeto us on Apple and Spotify.
+02:14:40.990 And on Apple, you have the opportunity
+02:14:42.560 to leave us up to a five-star review
+02:14:44.550 and to leave us a comment there as well.
+02:14:47.130 Please also check outthe sponsors mentioned
+02:14:49.000 at the beginning of today's podcast.
+02:14:50.910 That's a terrific way to support us.
+02:14:52.970 In addition, if you'd liketo support the Huberman Lab
+02:14:55.120 and research at Stanford onstress, stress mitigation
+02:14:58.350 and human performance,
+02:14:59.510 you can do that by going to,
+02:15:00.810 www.hubermanlab.stanford.edu/giving.
+02:15:04.860 And there you can make atax deductible donation
+02:15:07.460 to the research in my laboratory.
+02:15:09.710 In addition, we have a Patreon.
+02:15:11.530 It's www.patreon.com/andrewhuberman.
+02:15:14.550 And there you can supportthe podcast at any level
+02:15:17.100 that you like.
+02:15:18.350 Today and on previous podcast episodes
+02:15:20.500 we talked a bit about supplements.
+02:15:22.400 Supplements certainly aren't necessary,
+02:15:24.350 but many people find them beneficial
+02:15:25.980 for things like adjustingtheir levels of dopamine
+02:15:27.970 or for other purposes.
+02:15:29.950 If you're going to use supplements,
+02:15:31.130 it's very important thatthe supplements you use
+02:15:33.320 be of very high quality,
+02:15:34.690 and that the quantity of ingredients
+02:15:36.760 that are on the label match
+02:15:38.320 what's actually in those bottles.
+02:15:39.610 For that reason, we'vepartnered with Thorne.
+02:15:41.300 T-H-O-R-N-E because Thornehas the highest levels
+02:15:44.410 of stringency with respect to quality
+02:15:46.610 and how much of each supplementthey put in the products
+02:15:50.450 that they sell.
+02:15:51.283 If you'd like to see thesupplements that I take,
+02:15:52.870 you can go to Thorne,
+02:15:53.703 www.T-H-O-R-N-E.com/u/huberman.
+02:15:58.030 And there, you can see what I take.
+02:15:59.300 You can get 20% off anyof those supplements.
+02:16:02.040 And if you navigate into the Thorne site
+02:16:04.080 through that portal,
+02:16:05.314 then you can get 20% offany of the supplements
+02:16:08.070 that Thorne makes.
+02:16:09.100 If you're not alreadyfollowing us on Instagram
+02:16:11.210 at Huberman Lab, please do so.
+02:16:12.770 There I teach neurosciencetools and information.
+02:16:16.010 Oftentimes, it's tools and information
+02:16:17.620 that I don't cover on the podcast.
+02:16:19.700 We're also on Twitter,also at Huberman Lab.
+02:16:22.310 And last but certainly not least,
+02:16:24.540 thank you for your interest in science.
+02:16:26.260 [energetic music]

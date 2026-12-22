@@ -5,7 +5,7 @@ type: index
 summary: "Learning: mentors, courses, books and applied lessons."
 status: active
 created: 2026-10-13
-updated: 2026-11-27
+updated: 2026-12-22
 visibility: private
 ---
 Up: [[MAP|Map]]
@@ -14,6 +14,7 @@ Up: [[MAP|Map]]
 
 - [[60-Learning/mentors/mehul/Mentor Mehul|Mentor: Mehul Kalathiya]]
 - [[60-Learning/courses/Courses|Courses]]: one folder per provider and course. Now: [[60-Learning/courses/landmark/Landmark|Landmark]] → [[60-Learning/courses/landmark/forum/The Landmark Forum|the Forum]] (Oct 2026) and its [[60-Learning/courses/landmark/forum/distinctions|distinctions]]
+- [[2026-12-22-huberman-knowledge-base|Huberman knowledge base]]: ask anything from 31 Huberman Lab episodes
 - Topics and applied lessons: add with [[90-System/templates/learning|the learning template]] (source → interpretation → application → observed result).
 
 ## How learning gets used
@@ -29,6 +30,7 @@ filters:
   and:
     - file.inFolder("60-Learning")
     - 'type != "index"'
+    - '!file.inFolder("60-Learning/huberman")'
 views:
   - type: table
     name: In this folder

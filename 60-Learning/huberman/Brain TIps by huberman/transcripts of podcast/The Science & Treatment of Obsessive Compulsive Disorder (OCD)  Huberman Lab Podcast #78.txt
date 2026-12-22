@@ -1,0 +1,4218 @@
+00:00 welcome to the huberman Lab podcast
+00:02 where we discuss science and
+00:04 science-based tools for everyday
+00:08 life I'm Andrew huberman and I'm a
+00:11 professor of neurobiology and
+00:12 Opthalmology at Stanford school of
+00:14 medicine today we are talking about
+00:16 obsessive compulsive disorder or OCD we
+00:20 are also going to talk about obsessive
+00:21 compulsive personality disorder which as
+00:24 you will soon learn is distinct from
+00:26 obsessive compulsive disorder in fact
+00:28 many people that refer to themselves are
+00:30 others as obsessive or compulsive or
+00:33 quote unquote having OCD or OCD about
+00:35 this or OCD about that do not have
+00:38 clinically diagnosable OCD rather many
+00:41 people have obsessive compulsive
+00:43 personality disorder however there are
+00:46 many people in the world that have
+00:48 actual OCD and for those people there is
+00:51 a tremendous amount of suffering in fact
+00:53 OCD turns out to be number seven on the
+00:56 list of most debilitating illnesses not
+00:59 just psychiatric illnesses but of all
+01:01 illnesses which is remarkable and
+01:04 somewhat frightening the good news is
+01:06 thanks to the fields of Psychiatry
+01:09 psychology and Science in general there
+01:11 are now excellent treatments for OCD and
+01:14 we're going to talk about those
+01:15 treatments today those treatments range
+01:17 from behavioral therapies to drug
+01:20 therapies and brain stimulation and even
+01:23 some of the more holistic or natural
+01:25 therapies as you'll soon learn for
+01:27 certain people they may want to focus
+01:29 more on the behavioral therapies whereas
+01:31 for others more on the drug based
+01:33 therapies and so on and so forth one
+01:36 extremely interesting and important
+01:37 thing I learned from this episode is
+01:39 that the particular sequence that
+01:41 behavioral Andor drug Andor holistic
+01:43 therapies are applied is extremely
+01:46 important in fact the outcomes of
+01:48 studies often depend on whether or not
+01:50 people start on drug treatment and then
+01:51 follow with cognitive behavioral
+01:53 treatment or vice versa we're going to
+01:55 go into all those details and how they
+01:57 relate to different types of OCD because
+01:59 it turns out there are indeed different
+02:01 types of obsessions and compulsions and
+02:03 the age of onset for OCD and so on and
+02:06 so forth what I can assure you is by the
+02:08 end of this episode you'll have a much
+02:10 greater understanding of what OCD is and
+02:13 what it isn't and what obsessive
+02:15 compulsive personality disorder is and
+02:17 what it is not and you'll have a rich
+02:20 array of different therapy options to
+02:22 explore in yourself or in others that
+02:25 are suffering from OCD and if neither
+02:27 you or others that you know suffer from
+02:29 OCD or obsessive compulsive personality
+02:31 disorder the information covered in
+02:33 today's episode will also provide
+02:35 insight into how the brain and nervous
+02:37 system translate thought into action
+02:39 generally and also you're going to learn
+02:42 a lot about goal directed Behavior
+02:44 generally my hope is that by the end of
+02:46 the episode you will both understand a
+02:47 lot about this disease state that we
+02:49 call OCD you will have access to
+02:52 information that will allow you to
+02:53 direct treatments to yourself or others
+02:55 in better ways and that you will gain
+02:58 greater insight into how you function
+02:60 and how human beings function in general
+03:02 the ubberman Lab podcast is proud to
+03:04 announce that we've partnered with
+03:05 momentous supplements we've done that
+03:07 for several reasons first of all the
+03:08 quality of their supplements is
+03:10 exceedingly High second of all we wanted
+03:12 to have a location where you could find
+03:14 all of the supplements discussed on the
+03:15 hubman Lab podcast in one easy to find
+03:18 place you can now find that place at Liv
+03:20 mous.com
+03:22 huberman in addition momentus
+03:24 supplements ship internationally
+03:26 something that a lot of other supplement
+03:28 companies simply do not do so that's
+03:30 true iic whether or not you live in the
+03:31 US or you live abroad right now not all
+03:33 of the supplements that we discuss on
+03:35 the hubman Lab podcast are listed but
+03:37 that catalog of supplements is being
+03:39 expanded very rapidly and a good number
+03:41 of them that we've talked about some of
+03:42 the more prominent ones for sleep and
+03:44 focus and other aspects of mental and
+03:46 physical health are already there again
+03:48 you can find them at
+03:49 live.com huberman before we begin I'd
+03:51 like to emphasize that this podcast is
+03:53 separate for my teaching and research
+03:54 roles at Stanford it is however part of
+03:56 my desire and effort to bring zero cost
+03:58 to Consumer information about science
+03:60 science related tools to the general
+04:02 public in keeping with that theme I'd
+04:04 like to thank the sponsors of today's
+04:05 podcast our first sponsor is athletic
+04:08 greens athletic greens is an all-in-one
+04:10 vitamin mineral probiotic drink that
+04:12 also has adaptogens and digestive
+04:14 enzymes I started taking athletic Greens
+04:16 Way back in 2012 and I've taken it every
+04:18 day since so I'm delighted that they're
+04:19 sponsoring the podcast the reason I
+04:21 started taking athletic greens and the
+04:23 reason I still take athletic greens once
+04:25 or twice a day is that it covers all of
+04:27 my foundational nutritional needs in
+04:28 fact when people ask me what's the one
+04:30 supplement I should take I always say
+04:32 athletic greens because by taking
+04:33 athletic greens you give support to your
+04:35 immune system to your endocrine system
+04:37 to your nervous system and to the
+04:38 so-called gut brain axis and the gut
+04:40 microbiome as many of you probably heard
+04:43 our gut meaning everywhere from our
+04:45 mouth down all the way through our
+04:46 intestine is populated by trillions of
+04:48 little microbacteria that support the
+04:51 different systems of our body athletic
+04:53 greens has the probiotics that support
+04:54 the microbiome and in turn support
+04:56 things like mood endocrine function
+04:58 immune system and so on if you'd like to
+05:00 try athletic greens you can go to
+05:02 athletic greens.com huberman and claim
+05:04 their special offer they'll give you
+05:05 five free travel packs plus a year
+05:07 supply of vitamin D3 K2 many people are
+05:10 deficient in vitamin D3 and in general
+05:12 vitamin D3 and K2 support a huge number
+05:15 of factors in your brain and body that
+05:17 support your immediate and long-term
+05:18 Health again that's athletic greens.com
+05:20 huberman to claim their special offer
+05:23 today's episode is also brought To Us by
+05:25 thesis thesis makes custom neut tropics
+05:28 and frankly I'm not a big fan of the
+05:29 word neut Tropics I've said that on
+05:31 various podcasts and on social media
+05:33 posts and the reason I'm not a fan of
+05:34 the word neut tropics is it means smart
+05:36 drugs but as a neuroscientists I know
+05:39 that we don't have circuits in the brain
+05:41 or chemicals in the brain for being
+05:43 smart we have circuits in the brain for
+05:45 focus and for task switching and for
+05:47 creativity and often times those
+05:49 circuits differ from one another
+05:50 although they collaborate to create
+05:51 things that we think of as intelligence
+05:53 or Focus or creativity Etc thesis
+05:56 understands this and for that reason has
+05:58 developed custom neut Tropics that are
+05:60 match to your particular goals and to
+06:02 your particular biology they give you
+06:04 the opportunity to try several different
+06:05 blends over the course of a month and
+06:07 discover which ones work best for you
+06:09 and which ones don't in addition to that
+06:11 personalization they take it a step
+06:12 further by offering free consultations
+06:14 with a coach to help you optimize your
+06:16 experience and dial in your perfect
+06:18 formulas I've been using thesis for
+06:20 about eight months now and I can
+06:22 confidently say that their New Tropics
+06:23 are the best that I've ever used my
+06:25 go-to formula is the clarity formula or
+06:28 the motivation formula when I'm going to
+06:29 work or workout meaning I'm going to do
+06:32 Focus cognitive work or I'm going to
+06:33 exercise I also like their energy
+06:35 formula prior to exercise to get your
+06:37 own personalized neut Tropic starter kit
+06:38 go online to taketh thesis. huberman you
+06:42 can take a three-minute quiz that will
+06:43 help match you to the best custom neut
+06:45 Tropics to start with and thesis will
+06:47 send you four different formulas to try
+06:49 in that first month again that's take
+06:51 thesis. huberman and use the code
+06:53 huberman at checkout to get 10% off your
+06:55 first order today's episode is also
+06:58 brought To Us by eight sleep eight sleep
+06:60 makes Smart mattress covers that have
+07:02 cooling Heating and sleep tracking
+07:03 capacity I've talked many times on this
+07:05 podcast and on another podcasts and on
+07:07 social media about the critical
+07:09 relationship between temperature and
+07:12 sleep generally speaking your body
+07:14 temperature has to drop by about 1 to3
+07:16 degrees in order to get into and to stay
+07:18 in deep sleep and waking up has a lot to
+07:21 do with an increase in body temperature
+07:22 of about 1 to 3 degrees so for many
+07:24 people like myself who run warm during
+07:26 the night I find myself waking up in the
+07:27 middle of the night however recently I
+07:29 started using using an eight- Sleep
+07:30 mattress cover and by programming in the
+07:32 specific temperatures that work for me
+07:34 across the night I'm staying asleep
+07:36 through the whole night and as a
+07:37 consequence I'm feeling far better
+07:38 during the day much more Focus alertness
+07:40 Etc all the great things that come from
+07:42 getting excellent sleep consistently the
+07:45 propod cover by eight sleep is their
+07:47 most advanced Solution on the market for
+07:48 thermal regulation during sleep that's
+07:50 the one I use it pairs Dynamic cooling
+07:52 and heating with biometric tracking it
+07:54 also has this really nice feature where
+07:55 the your mattress basically vibrates a
+07:57 little bit right upon waking I like that
+07:59 as well you can cover any mattress with
+08:01 it you can start sleeping as cool as 55°
+08:03 Fahrenheit or as warm as 110° Fahrenheit
+08:06 and that range is available to you
+08:07 simply because eight sleep understands
+08:09 that people have a tremendous range in
+08:11 natural body temperatures and sleeping
+08:13 environments if you want to try eight
+08:15 sleep you can go to 8sleep.com huberman
+08:17 and check out their propod cover and
+08:18 save $150 at checkout eight sleep
+08:21 currently ships within the USA Canada
+08:23 and in the United Kingdom again that's
+08:25 8sleep.com
+08:26 huberman to save $150 at checkout let's
+08:29 talk about OCD or obsessive compulsive
+08:32 disorder first of all as the name
+08:34 suggests OCD includes thoughts or
+08:37 obsessions and compulsions which are
+08:39 actions the obsessions and the
+08:41 compulsions are often linked in fact
+08:44 most of the time the obsessions and the
+08:46 compulsions are linked such that the
+08:48 compulsion the behavior is designed to
+08:51 relieve the obsession however one of the
+08:54 Hallmark themes of obsessive compulsive
+08:56 disorder is that the obsessions are
+08:58 intrusive people don't want to have them
+09:01 they don't enjoy having them they just
+09:02 seem to pop into people's minds and they
+09:04 seem to pop into their mind recurrently
+09:07 and the compulsions unlike other sorts
+09:10 of behaviors provide brief relief to the
+09:14 obsession but then very quickly
+09:16 reinforce or strengthen the obsession
+09:19 this is a very key theme to realize
+09:21 about obsessive compulsive disorder so
+09:23 I'm just going to repeat it again these
+09:24 two features first the fact that the
+09:26 obsessions are intrusive and recurrent
+09:30 as well as the fact that the compulsions
+09:32 the behaviors provide if anything only
+09:35 brief relief for the obsessions but in
+09:37 most cases simply serve to make the
+09:39 obsession stronger are the Hallmark
+09:41 features of obsessive compulsive
+09:43 disorder it turns out to be very
+09:45 important to keep these in mind as we go
+09:47 forward not just because they define
+09:49 obsessive compulsive disorder but they
+09:51 also Define the sorts of treatments that
+09:52 will and will not work for obsessive
+09:54 compulsive disorder and then once you
+09:57 understand a little bit about the neural
+09:58 circuitry underlying obsessive
+09:59 compulsive disorder which we'll talk
+10:01 about in a few moments then you will
+10:03 clearly understand why being a quote
+10:05 unquote obssessive person or having
+10:06 obsessive compulsive personality is not
+10:09 the same as OCD in fact we can leap
+10:12 ahead a little bit and compare and
+10:14 contrast OCD with obsessive compulsive
+10:16 personality disorder along one very
+10:18 particular set of features again I'll go
+10:21 into this in more detail later but it's
+10:23 fair to say that OCD is characterized by
+10:26 these recurrent and intrusive obsessions
+10:28 and as I mentioned before or the fact
+10:30 that those obsessions get stronger as a
+10:32 function of people performing certain
+10:34 behaviors so unlike an itch that you
+10:36 feel and then you scratch it and it
+10:38 feels better OCD is more like an itch
+10:39 that you feel you scratch it and the
+10:41 itch
+10:42 intensifies that Contour or that pattern
+10:45 of behaviors and thoughts interacting is
+10:47 very different than obsessive compulsive
+10:49 personality disorder which mainly
+10:52 involves a sense of delayed
+10:53 gratification that people want and
+10:55 somewhat enjoy because it allows them to
+10:57 function better or more in line with how
+10:59 they would like to show up in the world
+11:01 so again OCD has mainly to do with
+11:04 obsessions that are intrusive and
+11:05 recurrent whereas obsessive compulsive
+11:07 personality disorder does not have that
+11:09 intrusive feature to it people do not
+11:11 mind or in fact often invite or like the
+11:14 particular patterns of thought that lead
+11:16 them to be compulsive along certain
+11:18 Dimensions so leaving aside obsessive
+11:20 compulsive personality disorder for the
+11:22 moment let's focus a bit more on OCD and
+11:24 Define how it tends to show up in the
+11:26 world first of all OCD is Extreme L
+11:30 common in fact current estimates are
+11:33 that anywhere from 2.5% to as high as
+11:36 three or even 4% of people suffer from
+11:40 True OCD that is an astonishingly High
+11:43 number now the reason the range is so
+11:45 big 2.5% all the way up to three or
+11:48 maybe even 4% is that a lot of the
+11:51 features of OCD go unnoticed both in the
+11:55 clinician's office and simply because
+11:57 people don't report it and don't talk
+11:60 about it in fact it is possible to have
+12:02 recurrent and intrusive obsessions and
+12:04 not engage in the sorts of behaviors
+12:06 that would ever allow people to notice
+12:08 that somebody has OCD that can be
+12:10 because some of the intrusive thoughts
+12:12 don't actually lead to overt behaviors
+12:14 like handwashing or checking that other
+12:16 people would notice it can also be
+12:18 because people learn to disguise or hide
+12:21 their obsessions and their compulsions
+12:24 out of shame or fear of looking strange
+12:26 or whatever it might be such that they
+12:29 have these exessive and intrusive
+12:30 thoughts and they do little micro
+12:32 behaviors like they might tap their
+12:33 fingers on their thigh as a way to avoid
+12:36 at least in their own mind something
+12:38 catastrophic happening that might seem
+12:40 crazy to you it might seem bizarre but
+12:42 this is the sort of thing that operates
+12:44 in a lot of people and I really want to
+12:46 emphasize this because the clinical
+12:48 literature that are out there really
+12:50 point to the fact that many people have
+12:53 OCD full-blown OCD and never report it
+12:56 because of the kind of Shame and hiding
+12:58 associated with it another thing to
+13:00 point out is that OCD is extremely
+13:04 debilitating I mentioned this a few
+13:05 minutes ago but OCD is currently listed
+13:08 as number seven in terms of the most
+13:10 debilitating illnesses not just mental
+13:13 illnesses or disorders but all types of
+13:16 illnesses including things like asthma
+13:18 and cancer Etc so you can imagine with
+13:21 that standing at number seven that it is
+13:24 both extremely common and extremely
+13:26 debilitating and as a consequence it's
+13:29 now real realized that many hours days
+13:32 weeks months or even years of work
+13:34 performance or showing up at work of
+13:38 relational interactions really suffer as
+13:40 a consequence of people having OCD so
+13:42 this is a vital problem that the
+13:43 scientific and psychiatric and
+13:45 psychological communities understand and
+13:47 it's one of the reasons that I'm doing
+13:49 this podcast and of course I received a
+13:51 ton of interest in OCD because of this
+13:53 incredibly High incidence of OCD and how
+13:56 debilitating it is we could go really
+13:58 deep into why it's so debilitating I
+14:00 don't want to spend too much time on
+14:01 that because I think most of that is
+14:02 pretty obvious but some of it is not for
+14:05 instance one of the things that makes
+14:06 OCD so debilitating is of course the
+14:08 shame that we talked about before but
+14:10 it's also the fact that when people are
+14:13 focusing on their obsessions and their
+14:14 compulsions they're not able to focus on
+14:16 other things that's simply the way that
+14:17 the brain works we're not able to focus
+14:19 on too many things at once the other
+14:21 thing is that OCD takes a lot of time
+14:24 out of people's lives with recurrent
+14:26 intrusive thoughts happening at very
+14:28 high frequency or even moderate
+14:30 frequency people are spending a lot of
+14:31 time thinking about this stuff and
+14:33 they're thinking about the behaviors
+14:35 they need to engage in and then engaging
+14:36 in the behaviors which as I mentioned
+14:38 before just serve to strengthen the
+14:39 compulsions and so they're not actually
+14:41 doing the other things that make us
+14:42 functional human beings like commuting
+14:44 to work or doing homework or doing work
+14:46 or listening when people are talking or
+14:48 interacting or sports or working out all
+14:50 the things that make for a rich quality
+14:52 life are taken over by OCD in many cases
+14:56 so while that might be obvious to some
+14:58 I'm not sure that it's obvious to every
+14:59 everybody just how much time OCD can
+15:02 occupy another thing you'll soon learn
+15:04 is that sadly a lot of the obsessions
+15:06 and compulsions in OCD often relate to
+15:09 Taboo topics and that's because the
+15:11 general categories of OCD fall into
+15:14 three different bins checking obsessions
+15:17 and compulsions repetition obsessions
+15:19 and compulsions and Order obsessions and
+15:22 compulsions the checking ones are
+15:23 somewhat obvious checking the stove or
+15:25 checking the locks which I think we all
+15:27 tend to do I'm somebody typically I'll
+15:29 heading off to the car to you know
+15:31 commute to work and I'll think I lock
+15:33 the front door and I'll go back once but
+15:35 I won't go back twice or 50 times people
+15:37 with OCD will often go back 20 or 30
+15:40 times before they'll actually allow
+15:41 themselves to drive off and then it's a
+15:44 real challenge for them to continue to
+15:45 drive off and discard with the idea that
+15:48 they didn't check the stove or they
+15:49 didn't check the locks or they didn't
+15:50 check something else critical repetition
+15:53 obsessions and compulsions obviously can
+15:55 dovetail with the the checking ones but
+15:58 those tend to be things like counting
+15:60 off of a certain number of numbers like
+16:02 1 2 3 4 5 6 7 7654 3 21 people perform
+16:06 that repeatedly repeatedly repeatedly or
+16:08 feel that they have to I remember years
+16:11 ago watching a documentary about the
+16:14 band The Ramones right most people heard
+16:15 of The Ramones right jeans t-shirts
+16:17 aviator glasses everyone had to change
+16:19 their last name to Ramone they weren't
+16:20 actually all related to one another by
+16:22 the way you had to change your last name
+16:23 to Ramon The Ramones had one band member
+16:26 who was admittedly and known to others
+16:28 as having o CD and during that
+16:30 documentary which I forget the name I
+16:32 think it was called can't remember
+16:34 anyway can't remember uh hippocampo laps
+16:37 there but in this documentary the band
+16:39 members describe Joey raone as leaving
+16:43 hotels walking down the stairs to the
+16:45 parking lot but then having to walk up
+16:46 and down them seven or eight times and
+16:48 sometimes getting out of the van again
+16:49 and walking up down them seven or eight
+16:51 times and it always had to be a certain
+16:52 number of times given a certain number
+16:54 of stairs this appears quote unquote
+16:56 crazy but of course we don't want to
+16:58 think of this as crazy this is somebody
+16:60 who very likely had full-blown OCD now
+17:03 that particular example believe it or
+17:05 not is not all that
+17:07 uncommon it just so happens that that
+17:09 example entailed certain compulsions and
+17:11 behaviors that were overt and that other
+17:14 people could see and you can imagine how
+17:16 that would prevent somebody from moving
+17:17 about their daily life easily a lot of
+17:19 people as I mentioned before have
+17:20 obsessions and compulsions that they
+17:22 hide and they do these little micro
+17:24 behaviors or they'll just count off in
+17:25 their head as opposed to generating some
+17:28 sort of walking up and down stairs or
+17:29 tapping or things of that sort so we
+17:32 have checking we have repetition and
+17:33 then there's order order often times is
+17:36 thought of as putting cleanliness or
+17:40 making sure everything is aligned and
+17:42 perfect and orderly and often times that
+17:45 is the case but there are other forms of
+17:46 order that people with OCD can focus on
+17:49 in a obsessive and compulsive way things
+17:52 like incompleteness the idea that one
+17:55 can't walk away from something or stop
+17:57 doing something because something's not
+17:58 right or complete in that picture it
+18:01 could be the way the table is set it
+18:03 could be the way that something's
+18:04 written on a page it could be an email
+18:07 again now we're still talking about OCD
+18:09 the disorder we're not talking about
+18:11 obsessive compulsive personality
+18:13 disorder I'm aware of well I'll just be
+18:16 direct several colleagues of mine it's
+18:17 just remarkable the order in their
+18:20 emails every email is perfect punctuated
+18:23 perfect grammar perfect everything
+18:25 spaced perfect are do they have OCD well
+18:27 they might they might not how would I
+18:28 know uh unless they disclose that to me
+18:31 but they might have obsessive compulsive
+18:34 personality disorder or they just might
+18:36 be able to generate a lot of order and
+18:38 they have a lot of discipline around the
+18:39 way they write and the way they present
+18:41 any communication with anybody at all so
+18:44 if somebody has a OCD that's in the
+18:47 domain of order it could be
+18:48 incompleteness and the constant feeling
+18:51 of something not being completed and a
+18:53 need to complete it it can also be in
+18:55 terms of symmetry that everything be
+18:57 aligned and symmetric in some way that
+18:59 could be uh seen perhaps in young kids
+19:02 this is one example that I read in the
+19:03 literature of children that need to
+19:05 arrange their stuffed animals in exact
+19:08 same order every day and in a particular
+19:11 order uh to the point where if you were
+19:13 to move the little stuffed frog over
+19:15 next to the stuffed rabbit that the
+19:16 child would have a an anxiety reaction
+19:19 to that and feel literally compelled
+19:22 driven to fix that maybe even multiple
+19:24 times over and over again we'll talk
+19:27 about OCD and children versus adults and
+19:29 a little bit and then the other aspect
+19:31 of order which is a little bit less than
+19:33 intuitive is this notion of disgust this
+19:36 idea that something is contaminated so
+19:38 we often think about OCD and handwashing
+19:40 behavior in response to people feeling
+19:43 that something is contaminated a space a
+19:45 towel Etc or even simply somebody else's
+19:48 hand and so they're unwilling to shake
+19:49 somebody's hand you can imagine how
+19:52 these different bins of obsessions and
+19:54 compulsions checking repetition and
+19:56 order could be extremely debilitating
+19:58 depending on how severe they are and how
+19:60 many different domains of life they show
+20:02 up in because often times in movies and
+20:05 even the way I'm describing it now it
+20:07 sounds as if okay well somebody has to
+20:09 check the locks but they don't have to
+20:10 also check the stove or somebody has the
+20:12 need to count a seven back and forth up
+20:15 to seven and down to seven seven times
+20:17 seven times a day or something of that
+20:19 sort or they need symmetry in very
+20:22 specific domains of life but it turns
+20:24 out that this recurrent and intrusive
+20:26 aspect of obsessions leads people with
+20:28 OCD
+20:29 to have checking repetition Andor order
+20:34 compulsions everywhere so whether or not
+20:36 somebody is at work or in school or
+20:38 trying to engage in sport or trying to
+20:40 engage in relationship or just something
+20:41 simple like walking down the street the
+20:44 obsessions are so intrusive that they
+20:45 show up and they compel people to do
+20:47 things in that domain independent of
+20:50 whether or not they happen to be in one
+20:52 location or another in other words the
+20:55 thought patterns and the behaviors take
+20:57 over the environment as opposed to the
+20:58 Environ enironment driving the thought
+21:00 patterns and behaviors so it therefore
+21:02 becomes impossible to ever find a room
+21:04 that's clean enough to find a bed that's
+21:06 made well enough to find anything that's
+21:10 done well enough to remove the obsession
+21:13 and I know I've said it multiple times
+21:15 now but I'm going to say it many times
+21:17 throughout this episode in a somewhat
+21:19 obsessive but I believe Justified way
+21:22 that every time that one engages in the
+21:25 compulsion related to the obsession the
+21:27 obsession simply becomes stronger so you
+21:29 can imagine what a what a powerful and
+21:31 debilitating Loop that really is so
+21:33 let's drill a little bit deeper into how
+21:35 the obsessions and compulsions relate to
+21:37 one another if we were to draw a line
+21:39 between the obsessions and the
+21:40 compulsions that line could be described
+21:44 as anxiety now we need to Define what
+21:47 anxiety is and to be quite honest most
+21:50 of psychology and science can't agree on
+21:53 exactly what anxiety is typically the
+21:55 way we think about fear is that it's a
+21:57 heightened state of autonomic Aral
+21:59 so increase heart rate increase
+22:00 breathing sweating Etc in response to an
+22:03 immediate and present threat or
+22:05 perceived threat whereas anxiety
+22:08 generally speaking in the scientific
+22:09 literature relates to the same sorts of
+22:13 thought patterns and somatic bodily
+22:15 responses heart rate breathing Etc but
+22:18 without a clear and present danger being
+22:21 in the environment or right there so
+22:23 that's the way that we're going to talk
+22:24 about anxiety now and anxiety is really
+22:27 what binds the obsessions and compulsion
+22:29 such that someone will have an intrusive
+22:31 thought so for instance someone will
+22:33 have the thought that if they turn left
+22:36 on any street that something bad will
+22:38 happen Okay that's an obsession it's
+22:40 actually not all that uncommon now how
+22:42 bad and what the specificity of that bad
+22:44 thing really is will vary some people
+22:46 will think if I turn left something
+22:48 generally bad will happen it just makes
+22:49 me feel anxious so they always insist on
+22:51 going right whereas other people will
+22:53 think if I turn left so and so will die
+22:57 or I will die or something terrible will
+22:60 happen I'll get a disease or someone
+23:02 else will get a disease or I'll be
+23:03 cursing myself or somebody else in some
+23:05 very specific way this is unfortunately
+23:08 quite common in people with OCD so they
+23:12 have this feeling and the feeling can be
+23:14 generally or specifically related to a
+23:16 particular outcome but beneath that is a
+23:18 feeling of anxiety a quickening of the
+23:21 heartbeat a quickening of breathing a
+23:24 narrowing of one's visual Focus I've
+23:26 talked about this before on another
+23:28 podcast the master stress and other
+23:29 podcasts but if you haven't heard those
+23:31 let me just briefly describe that when
+23:33 we are in a state of increased so-called
+23:35 autonomic arousal alertness stress Etc
+23:38 our visual field literally Narrows the
+23:41 aperture of our visual field gets
+23:42 smaller and that's because of the
+23:44 relationship between the autonomic
+23:45 nervous system and your visual system so
+23:47 you start seeing the world through sort
+23:50 of soda straw view or through binocular
+23:52 like view as opposed to seeing the big
+23:53 picture why is that important well it
+23:56 literally sharpens and narrows your
+23:58 focused toward the very thing that the
+24:00 obsessions and the compulsions are
+24:02 focused on so the person walking down
+24:03 the street who sees the opportunity to
+24:05 go left or right will only see the bad
+24:09 decision their visual field Narrows very
+24:12 tightly along that possibility of taking
+24:14 a left turn and I know as I describe
+24:16 this seems totally irrational but I want
+24:18 to emphasize that the person with OCD
+24:21 knows it's irrational they might feel
+24:24 crazy because they're having these
+24:26 thoughts but they know it makes no sense
+24:27 whatsoever that left somehow would be
+24:30 different than right in terms of
+24:31 outcomes in this particular case and yet
+24:34 it feels as if it would in fact in some
+24:37 cases it feels as if they went left they
+24:39 would have a full-blown panic attack so
+24:42 the idea here is that the obsessions and
+24:43 compulsions are bound by anxiety but
+24:46 then by taking a right-hand turn again
+24:48 in this one particular example by taking
+24:51 a right-and turn there's a very brief I
+24:54 should mention very brief relief of that
+24:57 anxiety at the time of the decision to
+24:60 go right not left and there's an
+25:02 additional drop in anxiety while one
+25:06 takes the right hand turn as opposed to
+25:08 the leftand turn and then as I alluded
+25:11 to before there's a reinforcement of the
+25:13 compulsion in other words by going right
+25:16 it doesn't create a situation in the
+25:18 brain and psychology of the person that
+25:21 oh you know what I'm not anxious anymore
+25:23 left would have probably been okay it
+25:25 reinforces the idea that right made me
+25:28 feel better or turning right made me
+25:29 feel better and going left would have
+25:31 been that much worse again it reinforces
+25:34 the obsession even further and again we
+25:37 could swap out right turns and left
+25:39 turns with something like handwashing
+25:42 the feeling that something is
+25:43 contaminated and the need to wash one's
+25:45 hands even though one already washed
+25:47 their hands 20 30 50 times prior we're
+25:50 actually going to go back to that
+25:51 example a little bit later when we talk
+25:53 about one particular category of
+25:55 therapies that are very effective in
+25:57 many people for o CD which are the
+25:59 cognitive behavioral and exposure
+26:01 therapies I think some of you have heard
+26:03 of cognitive behavioral and exposure
+26:04 therapies but the way they are used to
+26:06 treat OCD is very much different than
+26:09 the way they're used to treat other
+26:10 sorts of anxiety disorders and other
+26:13 sorts of disorders generally so it's
+26:15 fair to say that up to 70% of people
+26:18 with OCD have some sort of anxiety or
+26:22 elevated anxiety either directly related
+26:24 to the OCD or indirectly related to the
+26:26 OCD and it's really hard to tease those
+26:28 apart because OCD can create its own
+26:31 anxiety as I mentioned before it can
+26:33 even increase its own anxiety and
+26:36 there's also an issue of depression
+26:38 having OCD can be very depressing right
+26:41 especially if some of these OCD thoughts
+26:43 and behaviors start to really impede
+26:45 people's ability to function in life at
+26:46 work in school and relationship they can
+26:48 start feeling less optimistic about life
+26:50 and in fact some people can become
+26:51 suicidally depressed that's how bad OCD
+26:54 can be for us so we have to be careful
+26:57 when saying that 70% % of people with
+26:59 OCD also have anxiety or X number of
+27:01 people with OCD are also depressed
+27:03 because we don't know whether or not the
+27:04 depression led the OCD or the other way
+27:06 around or whether or not they're
+27:07 operating as we say in science in
+27:09 parallel some of the drug treatments for
+27:11 OCD and depression and anxiety can tease
+27:13 some of that apart and we'll talk about
+27:15 that but I think it's fair to say that
+27:17 what binds the obsessions and
+27:19 compulsions is anxiety that there's a
+27:22 feeling of a or I should say an urgent
+27:24 feeling of a need to get rid of the
+27:26 obsession and the person feels as if the
+27:29 only way they can do that is to engage
+27:30 in a particular compulsive Behavior some
+27:32 people are probably wondering if there's
+27:34 a genetic component to OCD and indeed
+27:37 there is although the nature of it isn't
+27:40 exactly clear and often times when
+27:42 people hear that something has a genetic
+27:44 component they think it's always
+27:46 directly inherited from a parent and
+27:48 that's not always the case there can be
+27:50 genes that surface in siblings or genes
+27:53 that surface in children that are not
+27:56 readily apparent in terms of what we
+27:57 call a phenotypes you genotype the Gene
+27:59 and then you have a phenotype the way it
+28:01 shows up as a body form or like eye
+28:04 color or how it shows up in terms of a
+28:06 behavior or behavioral pattern based on
+28:09 twin studies where researchers have
+28:12 examined identical twins fraternal twins
+28:14 even identical twins that share the same
+28:17 sack in utero the what we call
+28:19 monochorionic so sitting in the same
+28:20 little bag during pregnancy or in
+28:23 different little bags you can see
+28:24 different levels of what's called
+28:25 genetic concordance but if we were to
+28:28 just sort of cut cut a broad swath
+28:29 through all of the genetic data it's
+28:31 fair to say that about 40 to 50% of OCD
+28:35 cases are have some genetic component
+28:37 some mutation or some inherited aspect
+28:39 that's genetic and that one could point
+28:41 to if they got their genome mapped now
+28:43 while that's interesting I don't think
+28:45 it's terribly useful for most people
+28:47 first of all you can't really control
+28:48 your genes at least at this point in
+28:50 history even though there are things
+28:51 like epigenetic control and people are
+28:54 very excited about Technologies like
+28:55 crisper for modifying the genome in
+28:58 humans at some point most people can't
+29:01 control their genetics right you can't
+29:03 pick who your parents were as they say
+29:05 so just know that there is a genetic
+29:07 component in about half of people with
+29:09 OCD but not always now as is typical for
+29:13 this podcast I want to focus on some of
+29:14 the neural mechanisms and chemical
+29:17 systems in the brain and body that
+29:18 generate obsessive compulsive disorder
+29:21 in fact if you've watched this podcast
+29:23 before listen to this podcast before
+29:25 this is always how I structure things
+29:26 first we introduce a topic
+29:29 and we explore that topic in detail
+29:30 really Define what it is and what it
+29:32 isn't and then it's very important that
+29:34 we focus on what is known and what is
+29:36 not known about the biological
+29:38 mechanisms that generate whatever that
+29:41 thing happens to be in this case OCD and
+29:42 obsessive compulsive personality
+29:44 disorder now I want to emphasize that
+29:46 even if you don't have a background in
+29:48 biology I will make this information
+29:50 accessible to you and I also want to
+29:52 emphasize that for those of you that are
+29:53 interested in treatments and are
+29:56 anxiously awaiting the description of
+29:58 things that can help with OCD I
+30:01 encourage you if you will to please try
+30:04 and digest some of the material about
+30:05 the underlying mechanisms because
+30:07 understanding even just a little bit of
+30:09 those biological mechanisms can really
+30:11 help shed light on why particular drug
+30:14 and behavioral treatments and other
+30:16 sorts of treatments work and don't work
+30:18 this is especially important in the case
+30:20 of OCD where it turns out that the order
+30:23 and type of treatment can really vary
+30:24 according to individual and that's
+30:26 something really special and important
+30:28 about OCD that we really can't save for
+30:30 a number of the other sorts of disorders
+30:32 that we've described on previous
+30:33 podcasts so let's take a step back and
+30:36 look at the neural circuitry what's
+30:38 going on in the brain and body of people
+30:40 with OCD why the intrusive recurrent
+30:43 thoughts why the compulsions why is that
+30:45 whole system Bound by anxiety and in
+30:49 some ways in thinking about that I want
+30:51 you to keep in mind that the brain has
+30:54 two main
+30:55 functions the brain's main function are
+30:59 to take care of all the housekeeping
+31:00 stuff make sure digestion Works make
+31:02 sure the heart beats make sure you keep
+31:04 breathing no matter what make sure that
+31:07 you can see you can hear you can smell
+31:09 Etc the basic stuff and then there's an
+31:11 enormous amount of brain real estate
+31:13 that's designed to allow you to predict
+31:16 what's going to happen next either in
+31:17 the immediate future or in the long-term
+31:19 future and largely that's done based on
+31:22 your knowledge of the past so you also
+31:23 have memory systems and of course you
+31:25 have systems in the brain and body that
+31:27 are designed to bind what's happening at
+31:30 the housekeeping level like your heart
+31:31 rate to your anticipation of what's
+31:34 going to happen next so if you're
+31:35 thinking about something very fearful
+31:36 your body will have one type of reaction
+31:38 if you're thinking about something very
+31:39 pleasant and relaxing your body will
+31:40 have another type of reaction so
+31:42 whenever I hear about the brain body
+31:44 distinction I have to just remind
+31:46 everybody that there really is no
+31:48 distinction between brain and body when
+31:50 you think about it through the nervous
+31:51 system the nervous system is the brain
+31:52 the eyes the spinal cord but of course
+31:55 all their connections with all the
+31:56 organs of the body and the connections
+31:57 of all the organs of the body with the
+31:58 brain the spinal cord Etc so as I
+32:01 describe these neural circuits I don't
+32:03 want you to think of them as just things
+32:04 happening in the head they are certainly
+32:07 happening in the head in fact the
+32:08 circuits I'll describe most in detail do
+32:11 exist within the confines of your
+32:12 cranial Vault that's nerd speak for
+32:14 skull but those circuits are driving
+32:18 particular predictions and therefore
+32:20 particular biases towards particular
+32:22 actions in your body they're creating a
+32:24 state of Readiness or a state of desire
+32:27 to check or desire to count or desire to
+32:30 avoid etc etc so what are these circuits
+32:34 well there's been a lot of wonderful
+32:36 research exploring the neural circuits
+32:38 underlying obsessive compulsive disorder
+32:41 and that's mainly been accomplished
+32:42 through a couple of methods most of
+32:44 those methods when applied in humans
+32:46 involve getting some look into which
+32:50 brain areas are active when people are
+32:52 having obsessions and when people are
+32:54 engaging in compulsions now that might
+32:56 seem simple to do but of course of
+32:58 course your brain is housed inside the
+32:60 cranial Vault and in order to look
+33:01 inside it you have to use things like
+33:03 magnetic resonance imaging which is just
+33:05 fancy technology for looking at blood
+33:07 flow which relates to activation of
+33:10 neurons nerve cells or things like pet
+33:13 pet Imaging which has nothing to do with
+33:15 the verb pet and has nothing to do with
+33:17 your house pet has everything to do with
+33:19 positron emission tomography which is
+33:21 just another way of seeing which brain
+33:23 areas are active and then you can also
+33:24 use pet to figure out what sorts of
+33:26 neurochemicals are active like dopamine
+33:28 Etc many studies we can fairly say
+33:32 dozens if not hundreds of Studies have
+33:34 now identified a particular circuit or
+33:37 Loop of brain areas that are
+33:39 interconnected and very active in
+33:42 obsessive compulsive
+33:44 disorder that Loop includes the cortex
+33:47 which is kind of the outer shell of the
+33:49 the human brain the lumpy stuff as it
+33:53 sometimes appears if the skull is
+33:54 removed and it involves an area called
+33:57 the striatum which is involved in action
+33:59 selection and holding back action the
+34:01 striatum is involved in what's commonly
+34:03 called go and NOCO types of behaviors so
+34:05 every type of behavior like picking up a
+34:07 pen or a mug of coffee involves a go
+34:11 type function it involves generating an
+34:13 action but every time I resist an action
+34:16 my nervous system is also doing that
+34:18 using this brain structure the striatum
+34:21 which includes among other things the
+34:22 basil ganglia talked about that before
+34:25 I'm not trying to overload you with
+34:26 terminology here but I know some people
+34:28 people are interested in terminology so
+34:30 you have go behaviors and you have no-o
+34:31 resisting of behaviors not going toward
+34:35 Behavior the cortex and the striatum are
+34:38 in this intricate back and forth talk
+34:40 it's really Loops of connections the
+34:41 cortex doesn't tell the striatum what to
+34:43 do the strium doesn't tell the cortex
+34:44 what to do they're in a cross talk like
+34:46 any good relationship there's a lot of
+34:47 back and forth
+34:49 communication there's a third element in
+34:51 this cortico strial loop as it's called
+34:55 and that's the thalamus now the thalamus
+34:57 is not a structure I've talked a lot
+34:58 about before on this podcast but it's
+34:60 one of my favorite structures to think
+35:02 about and teach about in neur anatomy
+35:04 which I teach uh back at Stanford and
+35:05 have taught for many years elsewhere
+35:07 because the thalamus is this incredible
+35:09 egg-like structure in the center of your
+35:11 brain that has different channels
+35:14 through it channels for relaying visual
+35:17 information or auditory information or
+35:19 touch information from your environment
+35:22 up into your cortex and as a consequence
+35:25 making certain things that are happening
+35:27 to you and around you apparent to you
+35:29 makinging you aware of them making you
+35:31 perceive them and suppressing others so
+35:35 for instance right now if you're hearing
+35:36 me say this your Thalamus has what are
+35:39 called auditory nuclei those are just
+35:41 collections of neurons that respond to
+35:44 soundwaves that are of course coming in
+35:46 through your ears and your Thalamus is
+35:49 active in a way that those particular
+35:51 regions of your Thalamus are allowed
+35:54 literally permitted to pass the
+35:55 information coming from your ears
+35:57 through some other steps but then to
+35:59 your Thalamus your auditory Thalamus
+36:01 then up to your cortex and you can hear
+36:02 what I'm saying right now at the same
+36:05 time your Thalamus is surrounded by a
+36:07 kind of a shell something called the
+36:08 thalamic reticular nucleus again you
+36:10 don't have to remember the names but
+36:12 this thalamic reticular nucleus also
+36:14 sometimes called the reticular thalamic
+36:15 nucleus this is Believe It or Not a
+36:17 subject of debate in science there are
+36:18 people that literally hated each other
+36:20 probably still hate each other even
+36:21 though one of them's dead for decades
+36:23 because they would argue it was thalamic
+36:24 reticular nucleus the other was
+36:26 reticular thalamic nucleus anyway these
+36:28 are scientists they're people they tend
+36:30 to debate but the the lamic reticular
+36:32 nucleus as I'm going to call it serves
+36:35 as a sort of gate as to which
+36:37 information is allowed to pass through
+36:39 up to your conscious experience and
+36:40 which is not and that gating mechanism
+36:43 is strongly regulated by the chemical
+36:45 Gaba Gaba is a neurotransmitter that is
+36:49 inhibitory as we say it serves to shut
+36:52 down or suppress the activity of other
+36:54 neurons so the phic reticular nucleus is
+36:58 really saying no touch information
+37:01 cannot come in right now you should not
+37:03 be thinking about the contact of the
+37:05 back of your legs with the chair that
+37:07 you're sitting on Andrew you should be
+37:08 thinking about what you're trying to say
+37:09 and what you're hearing and how your
+37:11 voice sounds and what you see in front
+37:12 of you
+37:13 Etc whereas if I'm about to get an
+37:16 injection from a doctor or I'm in pain
+37:18 or I'm in pleasure I'm going to think
+37:20 about my sematic sensation at the level
+37:23 of touch and I'm probably going to think
+37:25 less about smells in the room although I
+37:27 might also think about smells in the
+37:28 room or what I'm seeing and what I'm
+37:30 hearing we can combine all these
+37:32 different sensory modalities but the the
+37:34 lamic reticular nucleus really allows us
+37:36 to funnel to direct particular
+37:38 categories of sensory experience into
+37:40 our conscious awareness and suppress
+37:42 other categories of SE sensory
+37:45 experience in addition the thalamic
+37:47 reticular nucleus plays a critical role
+37:50 in which thoughts are allowed to pass up
+37:53 to our conscious perception and which
+37:55 ones are not so much so that
+37:58 some neuroscientists and indeed some
+38:00 neuro philosophers if you want to call
+38:02 them that have theorized or
+38:04 philosophized that the thalamic
+38:06 reticular nucleus is actually involved
+38:08 in our Consciousness now Consciousness
+38:10 is in a topic that I really want to talk
+38:11 about this episode and it's a very kind
+38:13 of mushy murky as we say in science it's
+38:16 a shoy term because it doesn't really
+38:18 have clear definition so arguments about
+38:20 it often get lost in the fact that
+38:21 people are arguing about different
+38:22 things but when I say Consciousness what
+38:24 I mean is conscious awareness so let's
+38:27 Zoom out and take a look at the circuit
+38:29 that we've got and that we now know
+38:30 based on neuroimaging studies is
+38:33 intimately involved in generating
+38:35 obsessions and compulsions in OCD we
+38:37 have a cortex or neocortex which is
+38:40 involved in perception and understanding
+38:41 of what's Happening we have the striatum
+38:44 and basil ganglia which are involved in
+38:45 generating behaviors go and suppressing
+38:48 behaviors no go and we have the thalamus
+38:51 which collects all of our sensory
+38:53 experience in parallel hearing touch
+38:55 smell Etc not so much smell through the
+38:57 the thalamus I should mention but the
+38:59 other sensor senses that is and then
+39:02 that Thalamus is encased by the thalamic
+39:05 reticular nucleus which serves as a kind
+39:07 of a a guard saying you can pass through
+39:09 and you can pass through but you you you
+39:11 can't pass through up to conscious
+39:14 understanding and perception so that
+39:16 Loop this
+39:17 corticothalamic loop corticothalamic
+39:20 loop is the circuit thought to underly
+39:24 OCD and dysfunction in that circuit is
+39:27 what's thought to underly by OCD now
+39:28 again this circuit exists in all of us
+39:30 and it can operate in healthy ways or it
+39:31 can operate in ways that make us feel
+39:33 unhealthy or even suffer from full-blown
+39:35 OCD how do we know that this circuit is
+39:38 involved in OCD well there we can look
+39:40 to some really interesting studies that
+39:44 involved bringing human subjects into
+39:45 the laboratory and generating their
+39:48 obsessions and compulsions and then
+39:49 Imaging their brain using any variety of
+39:51 techniques that we talked about before
+39:54 what would such an experiment look like
+39:55 well in order to do that sort of
+39:57 experiment first of all you need people
+39:59 who have OCD and of course you need
+40:01 control subjects that don't and you need
+40:03 to be able to reliably evoke the
+40:05 obsessions and the compulsions now it
+40:07 turns out this is most easily or I
+40:09 should say most simply done because it
+40:11 can't be easy for the people with OCD
+40:13 but this is most straightforward that's
+40:15 the word I was looking for most
+40:17 straightforward when looking at the
+40:19 category of obsessions and compulsions
+40:21 that relate to order and cleanliness so
+40:25 what they do typically is bring subjects
+40:27 into the laboratory who have a Obsession
+40:30 about germs and contamination and a
+40:33 compulsion to handwash and they give
+40:36 these people believe it or not a sweaty
+40:38 towel that contains the sweat and the
+40:41 odor and the liquid basically from
+40:45 somebody else's hands in fact they'll
+40:47 sometimes have someone wipe their own
+40:49 sweat off the back of their neck and put
+40:51 it on the towel and then they'll put it
+40:53 in front of the person which as you can
+40:54 imagine for someone with OCD is
+40:56 incredibly anxiety Prov
+40:58 and almost always evokes these
+41:00 obsessions about oh this is really uh
+41:03 this is really bad this is really bad I
+41:05 need to I need to clean I need to clean
+41:07 I need to clean now they're doing all
+41:08 this while someone is in a brain scanner
+41:10 or while they're being imaged for
+41:12 patronous and tomography and then they
+41:14 can also look at the patterns of
+41:15 activation in the brain while the person
+41:18 is doing handwashing although sometimes
+41:20 the apparat associated with these
+41:21 Imaging studies make it hard to do a lot
+41:23 of movement they can do these sorts of
+41:24 studies they have done these sorts of
+41:27 studies in many subjects using different
+41:30 variations of what I just described and
+41:32 lo and behold what lights up and when I
+41:34 say lights up what what sorts of brain
+41:37 regions are more metabolically active
+41:39 more blood flow more neural activity
+41:41 well it's this particular cortico strial
+41:43 thalamic Loop in addition to that some
+41:46 of the drug treatments that are
+41:48 effective in some and I want to
+41:50 emphasize some individuals at
+41:52 suppressing obsessions Andor compulsions
+41:54 such as the selective serotonin reuptake
+41:57 inhibitor or ssris which we'll talk
+41:59 about in a little
+42:00 bit when people take those drugs they
+42:03 see not just a suppression of the
+42:06 obsession and compulsion but also a
+42:09 suppression of these particular neural
+42:12 circuits they become less active now I
+42:14 want to emphasize and Telegraph a little
+42:16 bit of what's coming
+42:17 later these drugs like ssris do not work
+42:20 for everybody with OCD and as many of
+42:23 you know they carry other certain
+42:24 problems and side effects for many but
+42:26 not all individuals
+42:28 but nonetheless what we have now is an
+42:30 observation that this circuit the
+42:32 cortical statamic Loop is active in OCD
+42:35 we have a manipulation that when people
+42:37 take a drug that at least in those
+42:39 individuals is effective in suppressing
+42:41 or eliminating the obsessions and
+42:42 compulsions there's less activity in
+42:44 this Loop and thanks to some very good
+42:47 animal model studies that at least at
+42:49 this point in time you really couldn't
+42:50 do in humans although soon that may
+42:52 change we now know in a causal way that
+42:55 the equivalent circuitry a exists in
+42:58 other animals such as mice such as cats
+43:01 such as monkeys and that activation of
+43:05 those particular corticostriatal
+43:07 thalamic circuits in animal models can
+43:10 indeed evoke OCD in an individual that
+43:14 prior to that did not have OCD so I'm
+43:16 just going to briefly describe One S
+43:18 study this is a now classic study
+43:20 published in the journal science one of
+43:22 the three Apex journals in
+43:24 2013 the first author on this paper is
+43:27 uh suzan Mari ah m a r i I will provide
+43:31 a link to this in the show notes as a
+43:32 truly Landmark paper done in Rene hens
+43:35 Lab at Columbia University and the title
+43:38 of the paper is repeated cortico stal
+43:40 stimulation generates that's the key
+43:42 word here generates persistent OCD like
+43:44 Behavior what they did is they took mice
+43:47 mice do mouse things they move around
+43:50 they play with toys they eat they pee
+43:52 they mate they do various things in
+43:53 their cage but they also groom humans
+43:57 groom animals with fur groom well you
+43:60 hope most people groom some people overg
+44:01 Grom some people underg Grom but most
+44:04 people groom they'll comb their hair
+44:05 they'll clean etc those are normal
+44:06 behaviors that humans engage in I'm not
+44:09 aware that mice comb their hair but mice
+44:10 adjust their hair so they'll kind of pet
+44:12 their hair and they'll do this so
+44:13 sometimes even do it to each other we
+44:15 used to have mice in the lab now we only
+44:16 do human studies but the the mice will
+44:19 groom themselves and typical what we
+44:21 call Wild type mice not because they're
+44:23 wild but because they're typical will
+44:25 groom themselves at a particular
+44:27 frequency
+44:28 but not to the point where their hair is
+44:29 falling out not constantly they are
+44:32 grooming some of the time and they're
+44:33 doing other Mouse things other Mouse
+44:36 times so in this particular study what
+44:38 they did is they used some technology
+44:41 which actually was discussed on a
+44:43 previous episode of The hubman Lab
+44:44 podcast this is technology that was
+44:46 developed by a psychiatrist and
+44:47 bioengineer by the name of Carl daero
+44:49 one of my colleagues at Stanford school
+44:51 of medicine this is a technology that
+44:53 allows researchers to use the
+44:55 presentation of light to control neural
+44:58 activity in particular brain areas in a
+45:01 very high fidelity way you control the
+45:04 activity in the cortex or the striatum
+45:06 or the thalmus when you want and how you
+45:07 want it's really a beautiful technology
+45:10 in any event what they did in this study
+45:12 is or I should say what Susan Amari and
+45:14 colleagues did in this study was to
+45:16 stimulate the
+45:18 corticostriatal circuitry in animals
+45:21 that did not have any OCD like behavior
+45:23 and when they did that those animals
+45:25 started grooming incessantly to the
+45:27 point where their hair was falling out
+45:28 or they even you know they didn't take
+45:30 the experiments this far fortunately but
+45:31 the animals would have a tendency to
+45:33 almost rub themselves raw in the same
+45:35 way that somebody who has a compulsion
+45:37 to handwash would sadly people will hand
+45:40 wash to the point where their hands are
+45:41 actually bleeding and raw it's really
+45:43 that bad I know that's tough imagery to
+45:45 imagine and you can't even imagine why
+45:46 someone would self harm in that way but
+45:48 again that's that incredible anxiety
+45:51 relationship between the compulsion
+45:53 excuse me the obsession and the
+45:54 compulsion and the fact that engaging
+45:57 the compulsion simply strengthens the
+45:59 obsession and therefore the anxiety so
+46:02 that collection of studies of data fmri
+46:05 pet scanning in humans the treatment
+46:07 with ssris and these experiments where
+46:11 researchers have actively triggered
+46:14 these particular circuits in animal
+46:17 models that previously did not have too
+46:19 much activity in these circuits and then
+46:20 they observe OCD emerging really points
+46:24 squarely to the fact that the
+46:26 corticothalamic loop
+46:27 is likely to be the basis of OCD now of
+46:31 course other circuits could also be
+46:32 involved but the cortical strial
+46:35 thalamic circuit seems to be the main
+46:37 circuit generating OCD like Behavior
+46:39 that's a lot of mechanism hopefully it
+46:42 was described in a way that you can
+46:43 digest and understand and some of you
+46:45 might be thinking well so what why why
+46:47 does that help me I mean I can't reach
+46:48 into my brain and turn off my cortex I
+46:50 can't reach into my brain and turn off
+46:52 my Thalamus and indeed on the one hand
+46:54 that's true but as you'll next learn
+46:57 when thinking about the various
+46:59 behavioral treatments and drug
+47:00 treatments and holistic treatments for
+47:03 OCD what you'll notice is that each one
+47:05 Taps into a different component of this
+47:07 corticostriatal thalamic Loop and by
+47:11 understanding that you can start to see
+47:13 why certain treatments might work at one
+47:15 stage of the illness versus others you
+47:17 will also start to understand why
+47:19 obsessive compulsive personality
+47:21 disorder does not have the same sorts of
+47:24 engagements of these neural loops and
+47:26 yet relies on other aspects of brain and
+47:30 body and therefore responds best to
+47:32 other sorts of treatments or in some
+47:35 cases people with obsessive compulsive
+47:37 personality disorder are not even
+47:38 seeking treatment as I alluded to before
+47:40 the point here is that by understanding
+47:42 the underlying mechanism why certain
+47:44 drugs and behavioral treatments work and
+47:46 don't work will become immediately
+47:48 apparent and in thinking about that in
+47:50 knowing that you'll be able to make
+47:52 excellent choices I believe in terms of
+47:54 what sorts of treatments you pursue what
+47:56 sorts of treatments you abandon and most
+47:59 importantly the order the sequence that
+48:02 you pursue and apply those treatments
+48:04 before we go any further I'd like to
+48:06 give people a little bit of a window
+48:07 into what a diagnosis for OCD would look
+48:10 like give you a sense of the sorts of
+48:12 questions that a clinician would ask to
+48:15 determine whether or not somebody has
+48:17 OCD or not now I want to be clear I'm
+48:19 not going to do this in an exhaustive
+48:20 way I wouldn't want anyone to self
+48:22 diagnose although I'm hoping that by
+48:24 sharing some of this that some of you
+48:25 might get insight into whether or not
+48:27 you do have obsessions and compulsions
+48:29 that might qualify for OCD and perhaps
+48:32 even to seek out help the most commonly
+48:35 used test of OCD or for OCD I should say
+48:39 is called the Yale Brown obsessive
+48:41 compulsive scale and this is uh you know
+48:43 scientists love acronyms as do the
+48:45 military and it's the Y box the
+48:49 y-bocs the ybx so typically someone will
+48:53 go into the clinic either because a
+48:54 family member encouraged them to or
+48:56 because they that they're suffering from
+48:58 obsessions and compulsions and before
+49:01 the clinician would proceed with any
+49:03 kind of direct questions they would very
+49:04 clearly Define what obsessions and
+49:06 compulsions are and here I'm actually
+49:07 reading from the Y box so quote
+49:10 obsessions are unwelcome and distressing
+49:11 ideas thoughts images or impulses that
+49:13 repeatedly enter your mind they may seem
+49:15 to occur against your will they may be
+49:17 repugnant to you you may recognize them
+49:19 as senseless and they may not fit your
+49:21 personality then there are compulsions
+49:24 quote compulsions on the other hand are
+49:26 behaviors or acts that you feel driven
+49:27 to perform although you may recognize
+49:29 them as senseless or excessive at times
+49:31 you may try to resist doing them but
+49:33 this may prove difficult you may
+49:34 experience anxiety that does not
+49:36 diminish until the behavior is completed
+49:38 and as I mentioned before in many cases
+49:41 immediately after the behavior is
+49:42 completed the anxiety doesn't just
+49:44 return it indeed can strengthen now
+49:46 there are tremendous number of questions
+49:47 on the Y box so I'm just going to
+49:49 highlight a few of the general
+49:51 categories typically the person will
+49:54 fill out a checklist so they will
+49:56 designate whether or not currently or in
+49:58 the past they have for instance
+50:01 aggressive obsessions fear that one
+50:03 might harm themselves fear that one
+50:05 might harm others fear that they'll
+50:06 steal things fear that they will act on
+50:08 unwanted impulses currently or in the
+50:11 past or both that's one category the
+50:13 other one are contamination Obsession so
+50:15 concerned with dirt or germs bothered by
+50:17 sticky substances or residues etc etc so
+50:20 there a bunch of different categories
+50:21 that include for instance sexual
+50:23 obsessions what are called saving
+50:25 obsessions even moral obsessions right
+50:28 excess concern with right or wrong or
+50:30 morality concerned with sacrilege and
+50:33 blasphemy obsession with need for
+50:35 Symmetry and exactness again all these
+50:37 questions being answered as either
+50:38 present in the past or not present in
+50:40 the past present currently or not
+50:42 present currently and then the the test
+50:45 generally transitions over to questions
+50:48 about Target symptoms they really trying
+50:50 to get people to identify if they have
+50:52 obsessions what are their exact
+50:54 obsessions now this turns out to be
+50:55 really important because as we talk
+50:57 about some of the therapies that really
+50:59 work I'll just give away a little bit of
+51:02 why they work best in certain cases and
+51:04 why they don't work as well in other
+51:06 cases it turns out that it becomes very
+51:09 important for the clinician and the
+51:11 patient to not just identify the
+51:13 obsessions and the compulsions generally
+51:15 in a kind of a generic or top Contour
+51:17 way but to really encourage or even
+51:20 Force the patient to Define very
+51:23 precisely what the biggest most
+51:25 catastrophic Fe is what the obsession
+51:28 really relates to that turns out to be
+51:30 very important in disrupting this
+51:32 cortico strio thalamic Loop and getting
+51:35 relief from symptoms one way or the
+51:37 other so the Y Brown obsessive
+51:39 compulsive scale this y box again is
+51:42 very extensive it goes on for dozens of
+51:44 pages actually and has all these
+51:46 different categories not so much
+51:49 designed to just pinpoint what people
+51:51 obsess about or what they feel compelled
+51:54 to do but to also try and identify what
+51:57 is the fear that's driving all this
+51:60 right in the way that we've set this up
+52:01 thus far we've been talking about
+52:03 obsessions and compulsions as kind of
+52:05 existing in a vacuum you're obsessed
+52:06 about germs and you're compelled to wash
+52:09 your hands obsessed about germs
+52:10 compelled to wash your hands or obsessed
+52:11 about symmetry compelled to put right
+52:13 angles on everything or obsessed about
+52:15 counting and therefore counting Etc but
+52:18 beneath that is a cognitive component
+52:21 that is not at all Apparent from someone
+52:24 describing their Obsession and from from
+52:27 someone describing or displaying their
+52:29 compulsion the deeper layer to all that
+52:31 is what is the fear exactly if one were
+52:35 to not perform the compulsion meaning
+52:38 what is the fear that's driving the
+52:40 obsession so that brings us to a very
+52:43 powerful category of treatments that I
+52:46 should say does not work in everybody
+52:48 with OCD but works in many people with
+52:51 OCD and really speaks to the underlying
+52:55 neural circuitry that generates OCD and
+52:58 how to interrupt it and that is the
+52:59 treatment of cognitive behavioral
+53:01 therapy and in particular exposure based
+53:04 cognitive behavioral therapy so we're
+53:07 going to talk about cognitive behavioral
+53:08 therapy and exposure therapy now but
+53:11 right at the outset I wanted distinguish
+53:13 the kinds of cognitive behavioral
+53:14 therapy and exposure therapies that are
+53:15 done for obsessive compulsive disorder
+53:17 the sorts of cognitive behavioral
+53:19 therapies that are done for other types
+53:21 of mental challenges and
+53:23 disorders because cognitive behavioral
+53:26 therapy for OCD really has everything to
+53:29 do with identifying the utmost fear in
+53:33 some sense we can think of fears as kind
+53:34 of along a hierarchy right in the
+53:36 example earlier of somebody being afraid
+53:38 to turn left and therefore feeling
+53:40 compelled to turn right you would want
+53:42 to take that person and really
+53:44 understand what do they fear most about
+53:47 turning left now they might not be aware
+53:49 of it they might not be conscious to
+53:50 what that really is but if you were to
+53:52 probe them in a clinical setting you
+53:54 would eventually get to an answer that
+53:55 answer could be at first I don't know
+53:58 just it's just bad I I don't know why
+54:00 it's bad it makes no sense but I it's
+54:02 just bad I do not want to go left I
+54:03 don't know why I don't know why but if
+54:05 you were to push that person a little
+54:06 bit in a respectful and kind and caring
+54:10 way aimed at their treatment if you were
+54:11 to push them and say well what do you
+54:12 mean my bad if you turn left you think
+54:15 um the world would end they might say no
+54:17 the world's not going to end but you
+54:19 know someone is going to die suddenly I
+54:21 know that sounds crazy but somebody's
+54:22 going to die suddenly it almost this
+54:24 almost sounds like Superstition we'll
+54:26 talk about supers later but indeed it is
+54:28 somewhat superstitious so for instance
+54:30 you would say who's going to die and
+54:32 they'd say I don't know and you'd say no
+54:34 really who's going to die if you think
+54:36 about this are you going to die is so
+54:38 and so going to die and very often very
+54:41 often what you find is that people will
+54:44 start to reveal the underlying Obsession
+54:48 at a level of detail that both to the
+54:51 clinician and to them can be somewhat
+54:53 astonishing even though they've been
+54:54 living with that detail in their mind
+54:56 for a long time now how could somebody
+54:58 start to reveal detail about something
+54:60 that's existed in their mind for a very
+55:01 long time but not known about it right
+55:04 not been aware of it now some of you
+55:06 might think oh it's repressed or
+55:07 something that's not at all what's
+55:09 happening if you think about the
+55:11 architecture of OCD typically people
+55:13 will have an obsession and then they'll
+55:15 engage in the compulsion as quickly as
+55:17 they can to relieve that Obsession so in
+55:19 many ways the disease itself prevents
+55:21 people from Ever Getting to the bottom
+55:23 of that trough ever getting to the point
+55:25 where they really clear clearly
+55:27 articulate to themselves exactly what it
+55:29 is that they fear but it becomes so
+55:32 essential to articulate exactly what it
+55:34 is that they fear for a somewhat
+55:37 counterintuitive reason you might think
+55:38 oh the moment they realize exactly what
+55:41 they fear everything lifts the circuit
+55:43 turns off and they just feel better
+55:44 because they realized it I wish I could
+55:46 tell you that's the case but it turns
+55:47 out it's the opposite what the clinician
+55:50 is actually trying to do is get people
+55:52 to feel more anxiety not less what
+55:55 they're trying to get them to do is to
+55:57 Short Circuit no pun intended to
+55:60 intervene in their own neural circuit I
+56:02 should say with that relief of anxiety
+56:06 however brief brought on by engaging in
+56:09 the compulsion related to the obsession
+56:11 so whereas typically someone would feel
+56:14 the obsession with oh I don't want to
+56:16 turn left because something bad's going
+56:17 to happen someone's going to die and
+56:18 then they turn right they never get the
+56:21 option or the opportunity to really
+56:23 explore what would happen were they to
+56:26 turn left or to not be able to turn
+56:28 right by forcing them down the path of
+56:30 inquiry that leads them to the place
+56:32 where they very clearly identify the
+56:35 fear the anxiety it raises the anxiety
+56:39 in them and that's actually what the
+56:42 clinician is after cognitive behavioral
+56:45 therapy and exposure therapy in the
+56:47 context of OCD most often involves
+56:50 trying to get people to tolerate not
+56:53 relieve their anxiety this is extremely
+56:56 important and I realize there's
+56:57 variation to this depending on the style
+56:60 of cognitive behavioral therapy the
+57:02 style of exposure therapy but almost
+57:04 across the board the goal again is to
+57:07 get people to feel the anxiety that
+57:10 normally they are able to at least
+57:11 partially relieve however briefly by
+57:14 engaging in the compulsion so if we
+57:17 think back to that circuit of
+57:18 corticostriatal thalamic what's going on
+57:21 here where is CBT intervening what part
+57:24 of the circuit is getting interrupted
+57:26 well as you recall the cortex is
+57:28 involved in conscious perception the
+57:29 thalamus and that thalamic reticular
+57:31 nucleus are involved in the passage of
+57:34 certain types of experience up to our
+57:37 conscious perception not others and the
+57:38 strium is involved in this go noo type
+57:41 behavior when OCD is really expressing
+57:45 itself in its fullness people feel an
+57:48 anxiety around a particular thought and
+57:51 they either have a go for instance wash
+57:54 hands or a no-o do not turn left type
+57:59 reaction by having people progressively
+58:02 in a kind of hierarchical way reveal
+58:04 their precise source of anxiety their
+58:07 utmost fear in this
+58:09 context what happens is they feel
+58:11 enormous amounts of autonomic arousal
+58:14 now in the context of anxiety treatment
+58:16 or other types of treatments the goal
+58:18 would be to teach people to dampen to
+58:20 lessen their anxiety through breathing
+58:22 techniques or through visualization
+58:24 techniques or through selft talk or
+58:26 through through social support any of
+58:27 the number of things that are well known
+58:29 to help people self-regulate their own
+58:31 anxiety here it's the opposite what
+58:33 they're trying to get the patient to do
+58:35 is to really feel the anxiety at its
+58:37 maximum but then do the exact opposite
+58:40 of whatever the normal compulsion is so
+58:42 if normally the compulsion is to wash
+58:44 one's hands then the idea is to suppress
+58:46 handwashing while being in the
+58:48 experience of the utmost anxiety or in
+58:50 the case of not turning left the person
+58:54 is expected to or would hope be able to
+58:58 actually turn
+58:60 left and as you can imagine that would
+59:03 evoke tremendous anxiety and yet to
+59:04 tolerate that anxiety now I want to be
+59:06 very clear this is not the sort of thing
+59:08 you want to do on your own this is not
+59:09 the sort of thing you want to do for a
+59:10 friend this is done by trained licensed
+59:14 psychologists and
+59:15 psychiatrists but nonetheless it really
+59:18 points to the fact that as a anxiety
+59:21 related disorder OCD is distinct from
+59:24 other types of anxiety and anxiet
+59:26 Related Disorders things like PTSD and
+59:29 panic disorder Etc because the goal
+59:31 again is to bring the person right up
+59:34 close to the thing that they fear the
+59:36 most and then to interrupt the circuit
+59:39 and now you should be able to know just
+59:42 intuitively because you understand the
+59:44 mechanisms that the circuit you're
+59:45 trying to disrupt is the pattern of
+59:48 information flow from the thinking part
+59:50 of the brain the perception part of the
+59:52 brain which is the the cortex to the
+59:54 striatum right the striatum has these
+59:57 neurons which are active that
+59:59 essentially are know it sounds a little
+60:01 bit like a discussion about free will
+60:02 but they're trying to get some the
+60:03 person to generate a certain Behavior or
+60:05 suppress a certain behavior and as
+60:07 anxiety ramps up it's sort of a
+60:09 hydraulic pressure to do that very thing
+60:12 that they've done for so long and they
+60:13 suffer from so much we talked about
+60:15 hydraulic pressure in the context of
+60:17 aggression in the aggression episode
+60:19 this is very similar right there's a
+60:21 kind of a now when I say hydraulic
+60:23 pressure it's not actual hydraulic
+60:25 pressure it's the Confluence of a lot of
+60:26 different systems it's neurochemical as
+60:28 we'll soon learn it's hormonal it's
+60:30 electrical it's it's a lot of different
+60:32 things operating in parallel so we can't
+60:33 point to one chemical or transmitter
+60:35 what's happening is the person is
+60:37 feeling compelled to act act act to
+60:38 relieve the anxiety and through a
+60:41 progressive type of exposure right you
+60:43 don't throw people in the deep end in
+60:45 this kind of therapy right off the bat
+60:47 you gradually ratchet them toward or
+60:49 move them toward the discussion of
+60:51 exactly what they fear the most and then
+60:53 eventually move them toward the
+60:54 interruption of the compulsion as
+60:56 they're feeling this extremely elevated
+60:58 anxiety of course within the context of
+60:60 a supportive clinical setting but in
+61:03 doing that what you are teaching people
+61:05 is that the anxiety can exist without
+61:08 the need to engage in the compulsion now
+61:10 some of this might sound to people like
+61:13 oh this is a lot of kind of fancy
+61:14 psychological Neuroscience speak around
+61:16 something that's kind of intuitive but I
+61:18 think for most people this is not
+61:20 intuitive and for people with
+61:22 OCD the there's no really other way to
+61:25 put it the impulse the the compulsion to
+61:28 avoid anxiety is such a powerful driving
+61:31 force that it should now make sense to
+61:33 you as to why being able to tolerate
+61:35 anxiety and really sit with it and do
+61:37 the exact opposite of what you're
+61:38 normally compelled to do is going to be
+61:40 the path to treatment and indeed CBT has
+61:43 been shown to be enormously effective
+61:45 again for a large number of people with
+61:47 OCD but not all of them and oftentimes
+61:50 it requires that it also be used in
+61:52 concert with certain drug treatments
+61:54 which we're going to talk about in a
+61:55 moment next let's talk about some of the
+61:58 really unique features of cognitive
+61:59 behavioral therapy and exposure therapy
+62:01 in the context of OCD that you often
+62:03 don't see in the use of CBT that is
+62:07 cognitive behavioral therapy for other
+62:09 types of psychiatric challenges and
+62:11 disorders the first element is one of
+62:15 staircasing and I already mentioned this
+62:17 before but this gradual and Progressive
+62:20 increase in the anxiety that you're
+62:22 trying to evoke from the patient from
+62:25 the person suffering from OCD
+62:27 that's done in the context of the office
+62:29 or the laboratory Again by a trained and
+62:33 licensed
+62:34 clinician but then the person leaves
+62:37 right they leave the office they leave
+62:38 the the laboratory and a very vital
+62:41 component of CBT and exposure therapy
+62:44 for people with OCD is that they have
+62:46 and perform what's called homework it's
+62:49 literally what they call this might be
+62:51 seen in other sorts of treatments but
+62:52 for OCD homework is extremely important
+62:55 because within the context of a
+62:57 laboratory experiment or the clinic
+62:59 patients often feel so much support that
+63:01 they can tolerate those heightened
+63:02 levels of anxiety and interrupt their
+63:04 compulsions whereas when they get home
+63:06 often times the familiarity of the
+63:07 environment brings them to a place where
+63:09 all of a sudden those obsessions and
+63:11 compulsions start interacting the same
+63:13 way and they have a very hard time
+63:14 suppressing the
+63:16 behaviors why would that be well in
+63:18 Neuroscience we have a phrase It's
+63:20 called condition Place preference and
+63:22 condition Place avoidance there's some
+63:24 other phrases too but basically it all
+63:25 has to do
+63:26 with a simple thing which is when you
+63:29 feel something repeatedly in a given
+63:31 environment or sometimes even once
+63:33 within a given environment you tend to
+63:34 feel that same thing again when you
+63:37 return to that or similar environments
+63:39 okay so condition Place Blank or
+63:40 condition place that is simply fancy
+63:42 nerd speak for the fact that when you're
+63:44 in a place and something good happens
+63:46 you tend to feel good if you return to
+63:48 that place or a place like it or if
+63:50 something bad happens in a given place
+63:51 you tend to feel bad when you return to
+63:53 that place or a place like it I think
+63:55 that most Alan example that leaps to
+63:57 mind is in unfortunately the category of
+63:59 bad but I had some friends years ago uh
+64:01 visit San Francisco there's been a
+64:03 ongoing it seems like it's been
+64:05 happening forever but this is really in
+64:06 the last decade of of daytime break-ins
+64:08 and nighttime break-ins into cars to
+64:11 steal anything from computers to what
+64:13 seems to be like a box of tissues and
+64:15 there are numerous reasons for this I
+64:16 don't want to get into it's not the
+64:18 topic of today's podcast but I will use
+64:19 this as an opportunity to say if you're
+64:20 visiting anywhere in the Bay Area do not
+64:22 leave anything in your car because the
+64:24 window will get broken into sometimes in
+64:25 Broad day daylight some good friends of
+64:27 mine were visiting the Bay Area and I
+64:29 texted them and said um hey by the way
+64:32 when you're headed to dinner guys make
+64:33 sure you bring in all your luggage and
+64:36 computers however con inconvenient that
+64:38 might be they wrote back too late
+64:40 everything got stolen so was some years
+64:42 ago now I think five six years ago this
+64:43 happened uh sadly all everything got
+64:46 stolen most of it could be replaced but
+64:48 some of it was very sentimental to them
+64:50 every time we talk every time we
+64:52 consider having a meeting in a
+64:53 particular City this comes up as I don't
+64:55 want I don't want to be there I don't
+64:57 like that City anymore Etc and of course
+64:59 San Francisco has some wonderful
+64:60 redeeming features but it only takes one
+65:02 bad incident in one location to kind of
+65:04 color the whole um picture dark so to
+65:07 speak the brain works that way the brain
+65:10 generalizes it it's not a very specific
+65:12 organ again it's a prediction machine in
+65:14 addition to other things so in the case
+65:16 of CBT therapy the reason there's
+65:18 homework is that when people go home
+65:21 often times that's when they relapse if
+65:23 you want to call it that back into their
+65:25 obsessions and compulsions and that
+65:28 location that conditioned place is where
+65:31 it becomes most important to challenge
+65:33 the anxiety and to deal with the anxiety
+65:35 to not try and suppress the anxiety
+65:36 through compulsions or other means and
+65:39 when I say other means I want to
+65:40 highlight something we'll come up again
+65:42 a little bit later in the podcast that
+65:45 substance abuse is very common in people
+65:46 with OCD because of the anxiety
+65:48 component and also because of people's
+65:50 feelings that they just can't escape
+65:52 from the thoughts or behavioral patterns
+65:54 that are so characteristic of OCD so
+65:57 alcohol abuse or cannabis abuse or other
+65:60 forms of Narcotics abuse are very common
+66:03 in
+66:04 OCD later we'll talk about whether or
+66:06 not cannabis can or cannot help with OCD
+66:10 but needless to say suppressing anxiety
+66:13 is exactly the wrong direction that one
+66:16 should take if the goal is to ultimately
+66:19 relieve or eliminate the OCD so we now
+66:23 have two characteristics of CBT exposure
+66:25 therapy that are extremely important for
+66:26 OCD and somewhat unique to the treatment
+66:29 of OCD and that's the staircasing up
+66:30 towards the really bad fear the really
+66:33 severe and specific articulation and
+66:35 understanding and feeling of how bad
+66:37 things really would be if someone
+66:39 engaged in a particular Behavior or
+66:41 avoided a particular Behavior then
+66:42 there's the component of homework given
+66:44 by the clinician for the person to be
+66:46 able to create a broader set of contexts
+66:50 in which they can deal with the anxiety
+66:53 not engage in the compulsions and then a
+66:55 very unique feature of treatment of OCD
+66:58 That You Don't See in many other
+66:59 psychiatric disorders are home visits I
+67:02 find this fascinating I think that the
+67:04 field of Psychiatry and psychology
+67:06 traditionally doesn't allow for or
+67:09 invite home visits but this component of
+67:13 context location and context being so
+67:16 vital to the treatment and relief of OCD
+67:20 has inspired many psychiatrists and
+67:23 psychologists to get permission to do
+67:26 home visits where they actually go visit
+67:27 their patients in their native setting
+67:29 in their home cages right they're not
+67:30 mice but in their home home cages right
+67:33 I'm being factious here but people mice
+67:35 live in cages at least in the laboratory
+67:36 and um humans generally live in houses
+67:38 or elsewhere so they visit them in their
+67:42 home in order to see how they're
+67:44 interacting and the particular locations
+67:46 that evoke the most anxiety and the
+67:48 least anxiety some of the I don't want
+67:50 to call them crutches but some of the
+67:51 tools that that people are using to
+67:54 confront and deal with the obsessions
+67:56 and compulsions and in particular to try
+67:58 and identify some of the tools and
+68:01 tricks that people are using to try and
+68:04 avoid that heightened anxiety because
+68:06 once again and I know I'm repeating
+68:07 myself but I think this is just so vital
+68:09 and so unique about OCD and the
+68:11 treatment of OCD the critical need for
+68:14 the patient to be able to tolerate
+68:15 extremely elevated levels of anxiety is
+68:18 so crucial so if people are avoiding
+68:22 certain rooms in the house or if people
+68:24 are avoiding certain Foods or certain
+68:26 locations in the kitchen the clinician
+68:28 can start to identify that by mere
+68:30 observation and I should mention here
+68:33 that patients are not always aware of
+68:36 how they are interacting with their home
+68:37 environment some of these patterns are
+68:39 so deeply ingrained in people that they
+68:41 don't even realize that they're
+68:43 constantly turning to the left or they
+68:44 don't even realize that they're only
+68:46 washing their hands on one side of the
+68:47 sink and so the clinician by visiting
+68:49 the home can start to interrogate a bit
+68:52 in a polite way in a friendly in a
+68:53 supportive way as to hey do you ever
+68:56 think about why you always you know flip
+68:58 the faucet to the left or flip the
+68:59 faucet to the right Etc now we all do a
+69:04 lot of things that are habitual we all
+69:06 do things that are somewhat regular from
+69:10 dayto day in fact I would invite you to
+69:12 ask yourself do you always put your
+69:14 toothbrush in the same location do you
+69:17 always cap the toothbrush before or
+69:18 after you use it what sorts of things do
+69:20 you do you wipe the the little um
+69:22 threading on the toothpaste or not I'm
+69:24 somebody I I confess that um I have well
+69:26 I have about 3500 pet peeves but one of
+69:29 my pet peeves is is toothpaste kind of
+69:31 on the thread of the the toothpaste it
+69:33 really bothers me I don't know why
+69:34 almost as much as trying to wipe it off
+69:36 bothers me which creates a certain
+69:38 Challenge and if I talk about this any
+69:39 further then I think I would qualify for
+69:41 obsessive compulsive personality
+69:43 disorder but I have to say I don't
+69:44 experience a ton of anxiety about it it
+69:46 doesn't govern my life in fact I realize
+69:48 that right now there are tubes of
+69:50 toothpaste that have toothpaste along
+69:52 the thread everywhere in the world and
+69:53 doesn't really bother me I can still sit
+69:55 here
+69:56 and um provide some information about
+69:58 OCD to you it's not intrusive at least
+70:01 not to my awareness so by the home visit
+70:04 the therapist can really start to
+70:05 explore through direct questioning and
+70:08 can allow the patient to explore through
+70:10 direct questioning of themselves the
+70:12 things that they might be conscious of
+70:13 and the things that they might not be
+70:14 conscious of that would qualify for OCD
+70:18 so I'd like to just Briefly summarize
+70:19 the key elements of cognitive behavioral
+70:22 therapy and exposure therapy and how
+70:24 they can be combined with drug
+70:26 treatments that are very
+70:27 effective much of what I'm going to talk
+70:29 about next relates to the data and
+70:32 indeed the practice of an incredible
+70:36 research scientist and clinician so this
+70:39 is Helen Blair Simpson or I should say
+70:41 Dr Helen Blair Simpson because she is
+70:43 indeed an MD medical doctor and a PhD
+70:45 research scientist at Columbia
+70:46 University School of Medicine and one of
+70:50 the world's foremost experts if not the
+70:53 expert I would put her in a category of
+70:55 maybe just one to three people who is
+70:59 most knowledgeable about the mechanisms
+71:01 of OCD is actively researching OCD in
+71:04 humans trying to find new treatments
+71:06 trying to unveil new mechanisms and
+71:09 expand on our current understanding and
+71:11 who also treats OCD quite actively in
+71:14 her own
+71:15 Clinic Dr Simpson gave a beautiful
+71:19 presentation which she summarized some
+71:21 of the core elements of CBT and exposure
+71:23 therapy for the treatment of obsessive
+71:25 compulsive disorders she describes that
+71:27 the key procedures are exposures of
+71:29 course done in person and with the
+71:33 actual thing that evokes the obsessions
+71:35 and compulsions so this could be the
+71:37 sweaty towel as described earlier or
+71:40 could be any number of different
+71:42 triggers done with the patient in real
+71:45 time so in Vivo as we say and it could
+71:48 also be things that are imaginal sitting
+71:51 somebody down in a chair in an office
+71:53 and saying okay I want you to imagine
+71:55 the the thing that triggers the
+71:56 intrusive thought or let's just focus on
+71:59 the intrusive thought as it arises and
+72:01 then to explore and expose the patient
+72:03 to their obsessions and compulsions that
+72:05 way so it can be real or it can be
+72:06 imaginal and the goal of course then is
+72:09 to gradually and progressively increase
+72:11 the level of anxiety but then to
+72:13 intervene in so-called ritual prevention
+72:15 to prevent the person from engaging in
+72:17 the compulsion the goals again I'm
+72:19 paraphrasing here are to as she states
+72:23 disconfirm fears and challenge the
+72:26 beliefs about the obsessions and
+72:29 compulsions to they intervene in the
+72:31 thoughts and the behaviors and to break
+72:32 the habit of ritualizing and avoiding
+72:34 now how is this typically done what what
+72:36 are the nuts and bolts of this procedure
+72:38 typically this is done through two
+72:41 planning sessions with the patient so
+72:43 describing to the patient what will
+72:45 happen and when it will happen and how
+72:47 long it will happen so they're not just
+72:48 thrown into this out of the blue and
+72:51 then 15 exposure sessions done twice a
+72:55 week or more
+72:56 so the one thing to really understand
+72:57 about cognitive behavioral therapy is
+72:59 that it can take some period of time
+73:00 several or more weeks as many as 10 or
+73:02 12 weeks however as you'll soon learn
+73:05 many of the drug treatments that are
+73:06 effective in treating OCD either alone
+73:09 or in combination with behavioral
+73:10 therapies also can take 8 10 12 weeks or
+73:14 longer and many of those never work at
+73:15 all so even though 10 to 12 weeks seems
+73:18 like a long period of time it's actually
+73:19 pretty standard if you'd like to see
+73:21 more complete description of the
+73:23 protocols for cognitive behavioral
+73:24 therapy and exposure therapy for OCD
+73:27 I'll provide links to two papers kak and
+73:29 fo foa which is published in 1997 which
+73:32 might seem like a long time ago but
+73:34 nonetheless the the protocols are still
+73:36 very useful and then the second paper is
+73:38 by that last author fo fo at all in 2012
+73:41 and we'll provide links to both of those
+73:43 in addition Dr Blair Simpson and others
+73:46 have explored what are the best
+73:48 treatments for patients with OCD by
+73:51 comparing cognitive behavioral therapy
+73:53 alone Placebo so no intervention or
+73:57 something that takes an equivalent
+73:58 amount of time but is not thought to be
+74:01 effective in treatment as well as
+74:05 selective serotonin reuptake Inhibitors
+74:07 so what is an SSRI an SSRI is a drug
+74:11 that prevents the re-uptake of Serotonin
+74:14 at the synapse what are synapses they're
+74:16 the little spaces between neurons where
+74:18 neurons communicate with one another by
+74:20 vomiting little bits of chemical into
+74:22 the space the synapse and then those
+74:25 chemicals either evoke or suppress the
+74:27 electrical activity of the next neuron
+74:29 across the synapse and in this case the
+74:32 neurotransmitter the chemical that we're
+74:33 referring to is serotonin SSRI selective
+74:37 serotonin reuptake inhibitors prevent
+74:40 the reuptake of the chemical that's left
+74:43 in this case the serotonin that's left
+74:44 in the synapse after that I called it
+74:47 vomiting to be dramatic but it's not
+74:48 actually a vomiting the Extrusion of the
+74:51 chemical into the synapse and as a
+74:53 consequence there's more serotonin
+74:55 around ground to have more of an effect
+74:57 over time the net effect being more
+74:59 serotonergic transmission more serotonin
+75:02 overall so not more serotonin being made
+75:04 more serotonin being available for use
+75:07 that's what an SSRI does so they
+75:10 compared cognitive behavioral therapy
+75:12 ssris they also had the placebo group
+75:15 and they had cognitive behavioral
+75:16 therapy
+75:17 plus the selective serotonin reuptake
+75:19 inhibitor this was a 12-week study done
+75:22 as described before two times a week
+75:24 over the course of 12 weeks first of all
+75:26 the most important thing of course
+75:28 Placebo did nothing it did not relieve
+75:32 the OCD to any significant degree right
+75:35 how did they know that they gave them
+75:36 the ybox test that we talked about
+75:37 before the W the Yale Brown test with
+75:41 all those questions of which I read a
+75:42 few so the OCD severity that one has to
+75:46 have on the Y box is measured in terms
+75:48 of an index that goes from any here from
+75:51 eight all the way up to 28 that
+75:53 shouldn't mean anything so the number
+75:55 eight is kind of meaningless here it's
+75:56 in terms of an index that's only only
+75:58 meaningful for the ybx but if somebody
+76:00 has a threshold of 16 or higher it means
+76:03 that they're still having somewhat
+76:04 debilitating symptoms or very
+76:06 debilitating symptoms Placebo did not
+76:08 reduce the obsessions or compulsions to
+76:10 any significant degree however and I
+76:13 think quite excitingly cognitive
+76:15 behavioral therapy had a
+76:18 dramatic effect in reducing the
+76:21 obsessions and compulsions such that by
+76:23 four weeks that score that in this case
+76:26 ranged from 8 to 28 dropped all the way
+76:28 from 25 down to about 11 so it's a huge
+76:32 drop in the severity of the symptoms now
+76:35 what's really interesting is that when
+76:37 you look at the effects of ssris in the
+76:40 treatment of OCD symptoms they had a
+76:43 significant effect in reducing the
+76:45 symptoms of OCD that showed up first at
+76:48 four weeks and then continued to eight
+76:51 weeks in fact there was a progressive
+76:53 and further reduction in OCD symptoms
+76:56 from the 4 to 8 we period again these
+76:57 are the people just taking the SSRI and
+77:00 then it sort of flattened out a little
+77:01 bit such that by 12 Weeks there was
+77:03 still a significant reduction in OCD
+77:05 symptoms for people taking ssris as
+77:08 compared to Placebo but the severity
+77:11 their symptoms was still much greater
+77:13 than those receiving cognitive
+77:15 behavioral therapy alone so at least in
+77:18 this study and I should tell you which
+77:19 study it is this is faux lioet at all
+77:21 2005 in the American Journal of
+77:23 Psychiatry we also provide a link to
+77:25 this so you can peruse the data if you
+77:26 like but at least in this study
+77:28 cognitive behavioral therapy was the
+77:30 most effective selective serotonin
+77:32 reuptake Inhibitors less effective so
+77:35 what happens when you combine them well
+77:37 they explored that as well and the
+77:39 combination of cognitive behavioral
+77:40 therapy and the ssris together did not
+77:44 lead to any further decrease in OCD
+77:47 symptoms this points to the idea that
+77:50 cognitive behavioral therapy is the most
+77:52 effective treatment and again when I say
+77:53 cognitive behavioral therapy now I'm
+77:55 still referring to cognitive behavioral
+77:57 SL exposure therapy done in the way that
+77:59 I detailed before twice a week for 12
+78:01 weeks or more so all of the data at
+78:03 least in this study point to the fact
+78:04 that cognitive behavioral therapy is
+78:06 really effective and the most effective
+78:08 does it alleviate OCD symptoms for
+78:11 everybody no is it very timec consuming
+78:14 yes twice a week for um you know two
+78:16 sessions or more of 15 minutes sometimes
+78:18 in the office plus there's homework plus
+78:20 there can in an ideal case there's also
+78:22 home visits from the psychiatrist or
+78:23 psychologist that's a lot of investment
+78:26 a lot of time investment to say nothing
+78:29 of the potential Financial investment
+78:32 now Dr Blair Simpson has given some
+78:34 beautiful talks where she describes
+78:36 these data and also emphasizes the fact
+78:39 that despite the demonstrated power of
+78:42 cognitive behavioral therapy for the
+78:44 treatment of OCD most people are given
+78:46 drug treatments simply because of the
+78:47 availability of those drug treatments
+78:49 now when I say most people I want to
+78:50 emphasize that I'm referring to most
+78:53 people who actually go seek treatment
+78:55 because a really important thing to
+78:56 realize is that most people with OCD do
+78:59 not actually go seek evidence-based
+79:01 treatment I want to repeat that most
+79:03 people with OCD do not seek
+79:04 evidence-based treatment which is a
+79:06 tragic thing one of the motivations for
+79:08 doing this podcast episode is to try and
+79:10 encourage people who think they may have
+79:12 persistent obsessions and compulsions to
+79:15 seek treatment but most people don't for
+79:19 a variety of reasons we spelled out
+79:20 earlier shame Etc of those that do the
+79:24 first line of attack is typically a
+79:27 prescription most often an SSRI although
+79:30 not always just ssris because soon we'll
+79:32 talk about um the somewhat common use of
+79:36 also prescribing a low dose of a
+79:39 neuroleptic or an
+79:40 antipsychotic not always but often so
+79:43 the important thing to understand here
+79:45 is that excellent researchers like Dr
+79:47 Simpson understand that while there are
+79:49 treatments that we could say are best or
+79:52 are ideal based on the data that doesn't
+79:54 necessarily mean that's what's being
+79:56 deployed most often in the general
+79:58 public as a consequence Dr Simpson and
+80:01 others have explored in a very practical
+80:04 way whether or not it matters if
+80:06 somebody is getting SSRI treatment and
+80:10 is experiencing that reduction in OCD
+80:14 symptoms that as you may recall is more
+80:17 than what they would experience with
+80:19 Placebo alone but not as dramatic a
+80:21 reduction in OCD symptoms as they would
+80:23 get with cognitive behavioral therapy
+80:25 and as I mentioned before there was this
+80:27 exploration of combining drug treatment
+80:29 cognitive behavioral therapy from the
+80:31 outset but they also quite impressively
+80:34 explored what happens when people who
+80:35 are already taking ssris initiate
+80:38 cognitive behavioral therapy this is a
+80:40 really wonderful thing that they've done
+80:42 this because in doing that first of all
+80:44 they're acknowledging that there are
+80:46 many people out there who have sought
+80:47 treatment and are getting some relief
+80:48 from those ssris but it perhaps is not
+80:51 as much relief as they could get and
+80:53 they are actively acknowledging that
+80:56 many people are getting these drug
+80:57 treatments first in fact most often
+80:59 people are getting these drug treatments
+81:00 first so what happens when you add in
+81:03 cognitive behavioral therapy well the
+81:05 good news is when you add cognitive
+81:06 behavioral therapy to someone who's
+81:09 already taking ssris that further
+81:12 improves their symptoms now that's
+81:14 different than the results that I
+81:17 described before from the same
+81:19 laboratory in fact that if you combine
+81:22 cognitive behavioral therapy with ssis
+81:25 from the outset there's no additional
+81:27 benefit of
+81:29 SSRI however as I just described if
+81:31 someone is already taking an SSR and
+81:33 they're experiencing a reduction in
+81:36 their OCD symptoms by adding in
+81:38 cognitive behavioral therapy there is a
+81:41 further reduction in the symptoms of OCD
+81:44 so it's very important so for those of
+81:46 you that have sought treatment and
+81:47 you're taking a SSRI or if you're
+81:49 thinking about treatment and you're
+81:51 prescribed an SSRI the ideal scenario
+81:53 really would be to combine the drug
+81:55 treatment with cognitive behavioral
+81:56 therapy or in some cases maybe cognitive
+81:58 behavioral therapy alone although that's
+81:59 a decision that you really have to make
+82:01 with the
+82:02 close advice and oversight of of a
+82:05 licensed uh physician because of course
+82:07 these are prescription drugs and anytime
+82:09 you're going to add or remove a
+82:11 prescription drug or change dosage you
+82:12 really want to do that in close
+82:14 discussion with and on the advice of
+82:16 your physician I don't just say that to
+82:17 protect me I say that to protect you and
+82:19 because it's just the right thing to do
+82:21 so again cognitive behavioral therapy is
+82:23 extremely powerful drug treatments seem
+82:25 less powerful though if you're already
+82:26 on a drug treatment adding cognitive
+82:28 behavioral therapy can really help so
+82:30 I've been talking about ssris and I
+82:31 described a little bit about how they
+82:32 work at a kind of superficial level of
+82:35 keeping more serotonin in the synapse so
+82:37 that more serotonin can be in action as
+82:40 opposed to gobbled back up by those
+82:41 neurons I should just mention what some
+82:43 of the selective serotonin rupic
+82:45 Inhibitors are so things like um
+82:48 clomipramine um which is not entirely
+82:52 selective I should say that that one in
+82:54 general falls into a category of less
+82:56 selective so it can impair or or can
+83:01 enhance some of the other
+83:02 neurotransmitter neuromodulator systems
+83:04 like epinephrine Etc The Selective
+83:06 serotonin retic Inhibitors are at least
+83:10 the classic ones are fluoxitine proac
+83:12 fluvoxamine fluox perotin ceraline
+83:16 Citalopram etc
+83:18 etc there are about six or classic ssris
+83:22 some of them like Citalopram are used in
+83:25 children and are available in pediatric
+83:27 doses some like Prozac may or may not be
+83:30 used in children the details of which
+83:32 ssris um Etc is a very extensive
+83:35 literature and discussion and I think
+83:37 it's safe to say that which drugs to use
+83:40 and which dosage and whether or not to
+83:43 cont continue excuse me the same dosage
+83:45 over time depends a lot on the
+83:46 individual variation that people Express
+83:49 and the responses that they have all of
+83:51 these drugs in fact I think we can say
+83:53 all drugs have side effects the question
+83:55 is how detrimental those side effects
+83:58 are to daily life the ssris are well
+84:00 known to have effects on appetite in
+84:03 some cases they abolish appetite in some
+84:05 cases they just reduce it a little bit
+84:07 in some cases they increase appetite
+84:09 really is highly individual they can
+84:11 have effects on libido for instance they
+84:13 can reduce sex drive depend sometimes in
+84:16 a dose dependent way sometimes in a way
+84:18 that's more like a step function where
+84:20 people are fine at say 5 or 10
+84:21 milligrams but then they get to 15
+84:24 milligrams and there's a cliff uh for
+84:27 their libido um that can happen it
+84:30 really depends please don't take those
+84:31 dosages as exact values because this is
+84:33 going to depend on the what they're
+84:35 being used for depression or anxiety or
+84:37 OCD and it's also going to depend on the
+84:39 drug Etc I just throughout those numbers
+84:40 as a way to um illustrate what a kind of
+84:43 a step function would look like it's not
+84:44 gradual it's immediate at a given dose
+84:46 is what that means the other thing is
+84:49 that some of these drugs will have
+84:52 transient effects so side effects that
+84:53 show up and then disappear here or sadly
+84:56 people will sometimes take these drugs
+84:57 for a while and then side effects will
+84:58 surface later that weren't there uh
+85:00 previously depending on life factors
+85:02 nutrition Factor so it's a very
+85:04 complicated landscape overall and that's
+85:06 why it's really important to explore any
+85:08 kind of drug treatment SSRI or otherwise
+85:10 really in close communication with a
+85:12 psychiatrist who really understands the
+85:13 pharmakinetics and has a lot of patient
+85:15 history and experience with them so what
+85:17 I'm about to tell you next is most
+85:19 certainly going to come as a big
+85:20 surprise which is that despite the fact
+85:23 that the selective serotonin reuptake
+85:24 Inhibitors can be effective in reducing
+85:27 the symptoms of OCD at least somewhat
+85:29 and certainly more than Placebo there is
+85:32 very little if any evidence that the
+85:34 serotonin system is disrupted in OCD and
+85:37 I have to point out that this is a
+85:39 somewhat consistent theme in the field
+85:41 of Psychiatry that is a given drug can
+85:44 be very effective or even partially
+85:46 effective in reducing symptoms or in
+85:49 changing the overall landscape of a
+85:51 psychiatric disorder or illness and yet
+85:55 there is very little if any evidence
+85:57 that that particular system is what's
+85:59 causal for OCD or anxiety or depression
+86:03 Etc this is just the landscape that
+86:05 we're living in in terms of our
+86:06 understanding of the brain and
+86:07 Psychiatry and the ways of treating
+86:08 brain disorders so as a consequence
+86:10 there are a huge number of academic
+86:13 reviews that clinicians and research
+86:15 scientists have generated and read and
+86:17 share one of the more I think uh
+86:22 thorough ones in recent years was
+86:23 published in 2021 I'll provide a link to
+86:25 this this is by an excellent truly
+86:28 excellent researcher from Yale
+86:30 University School of Medicine I should
+86:31 say not just a researcher but a
+86:33 clinician scientist again an mdphd this
+86:35 is um Christopher pittinger and the
+86:37 title of the review is
+86:39 Pho pharmacotherapeutic strategies and
+86:42 new Targets in OCD and again we'll Pro
+86:45 provide a link to it as this is a just
+86:48 gorgeous review describing as I just
+86:50 told you that the serotonin system isn't
+86:52 really disrupted in OCD and yet ssris
+86:55 can be very effective the review goes on
+86:57 to to explore even what sorts of
+86:59 receptors for serotonin might be
+87:01 involved if it's in fact the case that
+87:04 serotonin is uh a culprit in the
+87:08 creation of OCD symptoms um talk about
+87:12 the serotonin 2A receptor and the
+87:14 serotonin 1A receptor why am I
+87:16 mentioning all that detail if uh in fact
+87:18 it's not clear serotonin is involved
+87:19 because I'll just tell you right now
+87:22 there is currently a lot of interest in
+87:23 whether or not some of the psychedelics
+87:25 in particular psilocybin can be
+87:27 effective in the treatment of OCD
+87:29 psilocybin has been shown in various
+87:32 clinical trials in particular the
+87:33 clinical trials done at John's Hopkins
+87:35 School of Medicine by Matthew Johnson
+87:37 and others Matthew was on the hubman Lab
+87:39 podcast he's been on the Tim Faris
+87:40 podcast he's been on the Lex Friedman
+87:42 podcast he's a world-class researcher on
+87:44 the use of psychedelics for depression
+87:47 and other psychiatric challenges and
+87:50 there psilocybin treatment has been seen
+87:53 at least in those trials to be very
+87:54 effective in the treatment of certain
+87:55 kinds of major
+87:57 depression currently the exploration of
+87:60 psilocybin for the treatment of OCD has
+88:02 not yielded similar results although the
+88:04 studies are ongoing again has not
+88:06 yielded similar Effectiveness but the
+88:08 studies are ongoing and the serotonin 2A
+88:11 receptor and the serotonin 1A receptors
+88:13 are primary targets for the drug
+88:15 psilocybin so I figured there were going
+88:17 to be some questions about whether not
+88:18 psychedelics help with OCD um thus far
+88:21 it's inconclusive if any of you have
+88:24 been part of clinical trials or have
+88:26 knowledge or intuition about this uh
+88:28 relationship or potential relationship I
+88:30 should say between psilocybin or other
+88:31 psychedelics and OCD please put them in
+88:33 the comment section we love to love to
+88:35 hear uh from you um one thing I should
+88:38 point out is that even though seratonin
+88:40 has not been directly implicated in OCD
+88:43 serotonin and the general systems of
+88:45 Serotonin the circuits in the brain that
+88:47 carry serotonin and depend on it have
+88:49 been shown to impact cognitive
+88:52 flexibility and inflexibility which are
+88:54 kind of Hallmark themes of OCD so in
+88:57 animals that have their serotonin
+88:59 depleted or in humans that have very low
+89:00 levels of Serotonin you can see evidence
+89:04 of cognitive inflexibility challenges in
+89:07 task switching challenges in switching
+89:08 the rules by which one performs a game
+89:11 challenges in any kind of sort of
+89:13 cognitive domain switching and so that
+89:16 does indirectly implicate uh serotonin
+89:18 in some of the aspects of OCD again when
+89:21 one starts to explore the different
+89:22 transmitter systems that have been
+89:24 explored in animal models and in humans
+89:26 it's a vast vast landscape but
+89:28 serotonergic drugs do seem to be the
+89:31 most effective drugs in treating OCD
+89:33 despite the fact again despite the fact
+89:36 that there's no direct evidence that
+89:37 serotonin systems are the problem in OCD
+89:42 if you recall the cortico strio thalamic
+89:45 loop that is so Central to the ideology
+89:49 the presence and the the patterns of
+89:51 symptoms in OCD of course serotonin is
+89:54 impacting that system serotonin is
+89:55 impacting just about every system in the
+89:57 brain but there's no evidence that
+89:59 tinkering with serotonin levels
+90:01 specifically in that network is what's
+90:03 leading to the improvements in OCD
+90:07 however if people go into a fmri scanner
+90:10 and those people have OCD and they evoke
+90:12 the obsessions and compulsions you see
+90:14 activity in that cortico stri oamic Loop
+90:17 treatments like ssris that reduce the
+90:20 symptoms of OCD equate to a situation
+90:23 where there is less activity in that
+90:25 Loop and I should point out cognitive
+90:27 behavioral therapy which we have no
+90:30 reason to believe only Taps into the
+90:32 serotonin system I think it would be an
+90:34 extreme stretch it would be false
+90:35 actually to say that that cognitive
+90:37 behavioral therapy Taps only into the
+90:39 serotonin system clearly it's going to
+90:40 affect a huge number of circuits and
+90:42 neurochemical systems well people who do
+90:44 cognitive behavioral therapy and find
+90:46 some relief for OCD they also show
+90:48 reductions in those cortico strial
+90:50 thalamic Loops so basically we have a
+90:53 situation where we a behavioral therapy
+90:55 that works in many people not all and we
+90:58 have a pretty good understanding about
+90:59 why it works it increases anxiety
+91:01 tolerance and interference with pattern
+91:06 execution getting people to not engage
+91:09 in the same sorts of behaviors that are
+91:11 detrimental to them and we have drug
+91:13 treatments that work at least to some
+91:15 degree but we don't know how they work
+91:16 or where they work in the brain one of
+91:18 the things that really unifies the
+91:21 behavioral treatments and the drug
+91:23 treatments is that they take some period
+91:24 of time some relief from symptoms seems
+91:27 to show up around four weeks and
+91:28 certainly by 8 weeks for both cognitive
+91:30 behavioral therapy and the ssris but
+91:33 it's really at the 10 to 12 week stage
+91:36 when someone's been doing these twice a
+91:38 week cognitive behavioral sessions where
+91:40 they've been taking a SSRI for 10 to 12
+91:43 weeks that the really significant
+91:45 reduction in OCD symptoms starts to
+91:48 really show up now up until now I've
+91:50 been talking about the fact that people
+91:52 are getting relief from these treatments
+91:54 but sadly in the case of OCD there is a
+91:59 significant population that simply does
+92:01 not respond to CBT or to ssris or to
+92:06 their combination which is why
+92:08 psychiatrists also explore the
+92:10 combination of ssris and neuroleptics or
+92:14 drugs that tap into the so-call dopamine
+92:16 system or the glutamate system these are
+92:18 other neurotransmitters and
+92:19 neuromodulators that impact different
+92:21 circuits in the brain and just to really
+92:22 remind you what neurotransmitter and
+92:24 neuromodulators do because this is
+92:26 important to contextualize all this
+92:28 neurotransmitters are typically involved
+92:30 in the rapid communication between
+92:32 neurons and the two most common
+92:34 neurotransmitters for that are the
+92:35 neurotransmitter
+92:36 glutamate which we say is excitatory
+92:38 meaning when it's released into the
+92:40 synapse it causes the next neuron to be
+92:41 more active or active and Gaba which is
+92:45 a neurotransmitter that is inhibitory
+92:47 meaning when it's released into the
+92:48 synapse typically not always but
+92:50 typically that Gaba is going to
+92:52 encourage the next neuron to be less
+92:54 elect electric Al active or even silence
+92:55 its
+92:56 activity the
+92:58 neuromodulators by contrast so not
+92:60 neurotransmitters but neuromodulators
+93:02 like dopamine serotonin epinephrine and
+93:04 acetylcholine and
+93:06 others operate a little bit differently
+93:08 they tend to act a little bit more
+93:10 broadly they can act within the synapse
+93:12 but they can also change the general
+93:15 patterns of activity in the brain making
+93:17 certain circuits more likely to be
+93:18 active and other circuits less likely to
+93:20 be active so when we say you know
+93:23 dopamine does X or dopamine does y or
+93:25 serotonin does X or serotonin does y
+93:26 they don't really do one thing they
+93:28 change the sort of overall tonality they
+93:31 make it more likely or less likely that
+93:32 certain circuits will be active you can
+93:34 think of them as kind of activating
+93:36 playlists or genres of activity in the
+93:38 brain uh rather than being involved in
+93:41 the specific communication or specific
+93:43 songs if you will in this analogy or
+93:45 discussions between particular neurons
+93:47 so when we hear that ssris increase
+93:51 serotonin and reduce the symptoms of OCD
+93:53 or neuroleptic reduces the amount of
+93:56 dopamine and makes people feel calmer
+93:58 for instance or can remove some um
+94:02 stereotype repetitive Mo motor Behavior
+94:05 Uh which they can either generate or
+94:08 reduce motor Behavior it turns out so
+94:10 when I say that what I'm referring to is
+94:11 the fact that these neurom modulators
+94:13 are of turning up the volume on certain
+94:15 circuits and turning down the volume on
+94:17 other circuits I say that because if you
+94:21 are going to explore drug treatments
+94:23 again with a a licensed physician if
+94:25 you're going to explore drug treatments
+94:27 for OCD and in particular if you are not
+94:31 getting results from ssris or you're not
+94:34 getting results from cognitive
+94:35 behavioral therapy or the side effect
+94:37 profiles of the drugs that you're taking
+94:38 for
+94:39 OCD are causing problems that you don't
+94:42 want to take them well then it's
+94:44 important to understand that anytime you
+94:46 take one of these drugs they're not
+94:47 acting specifically on the
+94:50 corticostriatal thalamic circuit that
+94:52 would be wonderful that's the future of
+94:54 Psychiatry but as now when you take a
+94:56 drug it acts systemically so it's
+94:59 impacting serotonin in your gut it's
+95:01 also impacting serotonin in other areas
+95:02 of the brain hence the effects on things
+95:05 like digestion or libido or any number
+95:08 of different things that serotonin is
+95:10 involved in likewise if you take a
+95:12 neuroleptic like haloperidol or
+95:14 something that reduces dopamine
+95:17 transmission well then it's going to
+95:18 have some motor effects because dopamine
+95:20 is involved in the generation of motor
+95:22 sequences and smooth limb movement
+95:24 that's why people with Parkinson's who
+95:25 don't have much dopamine will get a
+95:26 resting Tremor have a hard time
+95:27 generating smooth movement and so the
+95:30 the side effects start to make sense
+95:31 given the huge number of different
+95:33 neural circuits that these different
+95:34 neurom modulators are involved in I
+95:36 don't say that to be discouraging I say
+95:38 that to encourage patience and careful
+95:42 systematic exploration of different drug
+95:44 treatments for OCD always again with the
+95:48 careful and close guidance and oversight
+95:51 of a psychiatrist because psychiatrists
+95:53 really understand which side effect
+95:55 profiles make it likely that you can or
+95:58 cannot or will never or maybe someday
+96:01 will be able to take a given drug at a
+96:03 given dose they are the ones that really
+96:04 have that knowledge this is not the sort
+96:06 of thing that you want to Cowboy and go
+96:08 try and figure out yourself now I also
+96:11 want to acknowledge that there are other
+96:12 forms of drug treatments we touched on
+96:14 silus ibin briefly but there are other
+96:16 forms of drug treatments that have been
+96:17 explored for OCD earlier we talked a
+96:20 little bit about cannabis why would
+96:22 cannabis be a
+96:24 place of exploration at all well first
+96:26 of all a number of people try and
+96:27 self-medicate for OCD there is some
+96:30 clinical evidence right I'm not talking
+96:32 about recreational use I'm talking about
+96:33 clinical evidence that cannabis can
+96:34 reduce anxiety now earlier we were
+96:36 talking about not reducing anxiety but
+96:39 learning anxiety tolerance in order to
+96:42 deal with and treat OCD in the context
+96:45 of cognitive behavioral
+96:47 therapies that doesn't necessarily rule
+96:49 out cannabis as a candidate for the
+96:52 treatment of OCD and in fact this is
+96:54 been explored a study from Dr Blair
+96:57 Simpson herself looked at this this was
+96:59 a fairly small scale study so first of
+97:01 all I'll give you the title and again
+97:03 we'll provide a link this is entitled
+97:04 acute effects of cannabinoids on
+97:06 symptoms of obsessive compulsive
+97:07 disorder a human laboratory study very
+97:10 briefly this was 14 adults with OCD they
+97:12 had prior experience with cannabis this
+97:14 was randomized Placebo controlled the
+97:17 Cannabis was smoked um they had
+97:19 different varietal as they're called
+97:21 they had a placebo so this is basically
+97:24 a um a condition in which certain
+97:26 subjects um consumed a cigarette that
+97:29 had 0% THC others had 7% THC other
+97:32 groups that is or um some had 4% CBD and
+97:37 THC so they looked at CBD I know a lot
+97:39 of people out there are interested in
+97:40 CBD this one of the few studies I could
+97:42 find where uh they explored different
+97:44 percentages of th and CBD in these um uh
+97:48 cannabis or marijuana cigarettes
+97:50 basically uh the total amount that they
+97:52 consumed I believe was 800 mgrs these
+97:55 again are not suggestions uh these are
+97:57 just simply reporting what's in this
+97:58 study you can again I'll provide a link
+98:01 um they looked at OCD symptoms ratings
+98:05 they looked at cardiovascular effects
+98:07 they had a a large number of different
+98:08 things that they explored and I should
+98:10 say this study was done in 2020 and it
+98:12 was the first Placebo controlled
+98:14 investigation of cannabis in adults with
+98:16 obsessive compulsive disorder pretty
+98:18 interesting and I'm just reading from
+98:21 their conclusions here the data suggest
+98:22 that smoked cannabis whether containing
+98:24 primarily THC or CBD remember they
+98:27 looked at different concentrations of
+98:28 those has little acute impact meaning
+98:31 immediate impact on OCD
+98:33 symptoms and yield smaller reductions in
+98:35 anxiety compared to Placebo so they did
+98:38 not see a a when I say A positive effect
+98:40 I mean a um ative effect an effect in
+98:44 reducing symptoms of OCD from Cannabis
+98:46 or or CBD which um you know it's
+98:49 unfortunate I think it's unfortunate
+98:50 anytime a treatment doesn't work but
+98:52 nonetheless those are the data I'm sure
+98:53 they're going to be other studies I'm
+98:55 sure there are also going to be people
+98:56 in the YouTube comments section saying
+98:58 that cannabis and CBD helps their um OCD
+99:01 symptoms at least I anticipate they
+99:03 probably will almost everything I say
+99:05 here somebody will contradict it with
+99:06 something from their experience which I
+99:08 encourage by the way I want to hear
+99:10 about your experience with certain
+99:11 things even if it's not from randomized
+99:13 Placebo controlled studies I still find
+99:15 it very interesting to know what people
+99:16 are doing and what they're experiencing
+99:18 I think that's one of the better uses of
+99:20 social media comment sections is to be
+99:21 able to share some of that not in an
+99:23 viice giving way or prescriptive way but
+99:25 simply as a way to share and encourage
+99:27 different types of exploration there are
+99:29 other sorts of drug treatments that are
+99:30 gaining popularity for OCD at least in
+99:33 the research realm one treatment that is
+99:36 a legal L G right sometimes when I say
+99:39 legal sometimes people think I say
+99:40 illegal but that is legal at least by
+99:42 prescription in the United States is
+99:45 ketamine uh the actions of ketamine are
+99:48 somewhat complex although we know for
+99:50 instance that ketamine acts on the
+99:52 glutamate system it tends to disrupt the
+99:55 transmission or the relationship I
+99:58 should say between glutamate all right
+100:00 not glutamine not the amino acid but
+100:02 glutamate the neurotransmitter and the
+100:05 so-called nmda the n-methylaspartate
+100:07 receptor which is a receptor that's very
+100:10 special in the nervous system because
+100:12 when glutamate binds to the nmda
+100:13 receptor it tends to offer the
+100:17 opportunity for that particular synapse
+100:18 to get stronger so-call neuroplasticity
+100:21 and ketamine is a essentially an
+100:24 antagonist although it works through a
+100:25 complicated mechanism it tends to block
+100:27 that binding of glutamate to the nmda
+100:31 receptor or the effectiveness of that
+100:33 ketamine therapy is now being used quite
+100:35 extensively for the treatment of trauma
+100:37 and for depression it leads to a
+100:38 dissociative State it's a so-called
+100:40 dissociative
+100:42 analgesic and there are a variety of
+100:44 ways in which that happens we did an
+100:45 episode on depression we're going to do
+100:46 another entire episode all about
+100:48 ketamine describing the networks that
+100:50 ketamine impacts Etc ketamine therapies
+100:52 are being explored for OCD
+100:54 as of now the data look somewhat
+100:57 promising but there's still a lot more
+100:59 work that's needs to be done my read of
+101:01 the data are that the more extensive
+101:04 clinical trials have not happened yet
+101:06 the smaller studies that have happened
+101:09 reveal that some patients do get some
+101:11 relief from ketamine therapy for OCD but
+101:14 there was nothing overwhelmingly
+101:16 pointing to the fact that ketamine is a
+101:19 Magic Bullet for OCD treatment so
+101:22 cannabis CB at least now even though
+101:25 it's one smaller study there's no real
+101:27 evidence that it can alleviate OCD
+101:31 symptoms if there are new studies
+101:33 published soon I'll be sure to update
+101:34 you and if you see those studies please
+101:36 send them to me ketamine therapy the
+101:38 jury is still out psilocybin the jury is
+101:40 still out these are early days another
+101:43 treatment that's becoming somewhat
+101:45 common or at least people are commonly
+101:47 excited about is transcranial magnetic
+101:49 stimulation so this is the use of a
+101:51 magnetic coil this is completely nonin
+101:53 invasive placed on one portion of the
+101:56 skull and one can direct magnetic energy
+102:01 toward particular areas of the brain to
+102:03 either suppress or nowadays you can also
+102:06 activate particular brain regions there
+102:07 are some interesting data showing that
+102:09 if TMS is applied to areas of the brain
+102:11 involved in the generation of motor
+102:14 action so the so-called motor areas or
+102:16 supplementary motor areas as they're
+102:18 called while people think about or have
+102:21 intrusive thoughts we know that the TMS
+102:24 coil can interrupt the motor behaviors
+102:27 the compulsive behaviors and at least in
+102:30 a small cohort of studies and a small
+102:33 number of patients within those studies
+102:35 this has been shown to be effective not
+102:38 just while the coil is on the head of
+102:39 course but act after the study has been
+102:41 performed or the treatment's been
+102:43 performed in reducing OCD symptoms by
+102:46 disrupting the tendency for the
+102:49 compulsive Behavior to be so automatic
+102:52 one of the key features of obsess and
+102:54 compulsive disorder is that you know
+102:56 especially if it's been around for a
+102:58 while the person's been dealing with it
+102:60 for a while there isn't a pattern in
+103:02 which the person thinks oh I have this
+103:04 you know contamination fear or I need
+103:06 symmetry or I'm kind of obsessed to
+103:08 count to the number seven and then they
+103:10 pause and they go and then they do it no
+103:13 typically there's a very close uh
+103:16 pairing of the obsession and the
+103:17 compulsion in time so that somebody's
+103:19 walking down the street thinking 1 2 3 4
+103:21 5 6 7 1 2 3 4 5 6 7 7 they're do and
+103:24 they're doing this in such rapid
+103:26 succession because the obsessions are
+103:28 coming up so quickly right thoughts can
+103:30 be generated very quickly and then
+103:32 they're generating the compulsions as a
+103:33 way to beat down or to try and suppress
+103:36 that anxiety and then it comes right
+103:37 back up again at even stronger as I
+103:39 described earlier so transcranial
+103:41 magnetic stimulation seems to intervene
+103:43 in these very fast
+103:45 processes right now I don't think it's
+103:48 fair to say that TMS is a Magic Bullet
+103:50 either I think there's a lot of
+103:51 excitement about TMS and in particular
+103:54 I really want to nail this point home in
+103:56 particular there's excitement about the
+103:59 combination of TMS with drug treatments
+104:02 or the combination of TMS with cognitive
+104:05 behavioral therapy and this is a really
+104:07 important Point not just for sake of
+104:08 discussion about obsessive compulsive
+104:10 disorder but also depression uh ADHD uh
+104:14 schizophrenia any number of different
+104:16 psych psychiatric challenges and
+104:19 disorders in most cases are going to
+104:21 respond best to a combination of
+104:22 Behavioral treat that's ongoing that
+104:24 occurs in the laboratory and clinical
+104:26 setting but also in the home setting
+104:28 where there's homework maybe even home
+104:30 visits drug treatments often not always
+104:34 are a terrific augment to those
+104:35 cognitive behavioral therapies or other
+104:37 behavioral therapies and then now we are
+104:39 living in the age of brain machine
+104:41 interface you have companies like like
+104:42 neurolink that I think it's fair to say
+104:44 are going to enter the brain machine
+104:46 interface world first through the
+104:50 treatment of certain syndromes Right
+104:52 Movement syndromes or Psych atric
+104:53 syndroms probably before they start
+104:55 putting electrodes into the brain to
+104:57 stimulate enhanced memory or enhanced
+104:59 cognition who knows I don't know exactly
+105:01 what they're doing Behind the Walls of
+105:03 neurolink but I have to imagine in fact
+105:05 I would wager maybe not both arms but
+105:07 I'll wager my left arm that the first
+105:10 set of FDA approved Technologies to come
+105:14 out of companies like neurolink are
+105:16 going to be those for the treatment of
+105:17 things like Parkinson's and movement
+105:19 disorders and cognitive disorders rather
+105:21 than uh shall we say kind of recreation
+105:24 um cognitive enhancement or things of
+105:25 that sort so trans cranial magnetic
+105:27 stimulation is non-invasive it doesn't
+105:29 involve going down Bel below the skull
+105:31 can have some effect but most
+105:33 Laboratories that I'm aware of at
+105:34 Stanford and elsewhere are com that are
+105:36 exploring TMS for things like OCD and
+105:38 other types of psychiatric challenges
+105:41 are using TMs in combination with drug
+105:44 therapies are using in some cases for
+105:46 instance a laboratory at Stanford hope
+105:48 to get them on the podcast uh
+105:50 psychiatrist Nolan Williams is exploring
+105:52 TMS and in combination with psychedelic
+105:55 therapies not necessarily at the same
+105:56 time but nonetheless combining them or
+105:58 exploring how they impact brain
+105:60 circuitry so if you have OCD should you
+106:02 run out and get TMS or should you try
+106:04 ketamine therapy of course with a
+106:05 licensed physician I think it's too
+106:07 early uh to say yes I think the the
+106:09 answer is yet we need to wait and see I
+106:11 think cognitive behavioral therapy the
+106:13 ssris and some other drug treatments
+106:15 like neuroleptics combined with ssris
+106:18 and cognitive behavioral therapy are
+106:20 where the real bulk of the data are I
+106:22 want to make one additional point about
+106:24 cannabis CBD as it relates to obsessive
+106:26 compulsive disorder to me it's not at
+106:29 all surprising that cannabis CBD did not
+106:33 improve symptoms of OCD because in my
+106:35 discussion with Dr Paul kti a few weeks
+106:37 ago and I you mentioned Dr kti is indeed
+106:40 a medical doctor
+106:42 psychiatrist we were talking about
+106:44 cannabis and its various uses because it
+106:46 does have some clinical applications and
+106:49 he mentioned that one of the main
+106:50 effects of cannabis is to tighten focus
+106:55 and to enhance concentration on and
+106:58 thoughts about one particular thing and
+107:01 in some cases that can be clinically
+107:02 beneficial and in other cases that can
+107:04 be clinically detrimental if you accept
+107:08 the idea that canabus increases focus
+107:12 and you think about OCD and the networks
+107:15 involved and you think about the anxiety
+107:17 and the relationship between the
+107:19 obsession and compulsion well then it
+107:21 shouldn't come as any surprise that
+107:24 cannabis did not improve the symptoms of
+107:26 OCD because if anything it would
+107:27 increase focus on the obsessions and the
+107:30 compulsions now that's not what they
+107:32 observed they did not see an
+107:33 exacerbation or a worsening of the
+107:36 symptoms of OCD with cannabis at least
+107:38 that's not my read of the data but they
+107:39 did not see an improvement in OCD
+107:42 symptoms with cannabis or CBD and to me
+107:45 that's not surprising given that
+107:47 cannabis CBD seems to increase Focus
+107:50 next I'd like to talk about some of the
+107:51 research on and the roles of of hormones
+107:54 in OCD because it turns out to be a very
+107:56 interesting relationship there but
+107:58 before I do I want to point out
+107:59 something that I realize I probably
+108:01 should have said earlier which is one of
+108:03 the key things for someone with OCD to
+108:06 come to understand if they're going to
+108:08 experience any relief of their symptoms
+108:10 whether or not they're doing drug
+108:11 treatments or behavioral treatments or
+108:12 otherwise is that thoughts are not as
+108:16 bad as
+108:17 actions right thoughts are not as bad as
+108:20 actions one of the kind of rules that
+108:23 people with OCD seem to adopt for
+108:25 themselves is that thoughts are really
+108:28 truly the equivalent of actions so
+108:30 they'll have an intrusive thought and we
+108:33 haven't spent too much time on this
+108:34 today but earlier I touched on the fact
+108:36 that some of the intrusive thoughts that
+108:38 people have in OCD are really disturbing
+108:40 they can be really gross or at least
+108:42 gross to that person they can evoke
+108:46 imagery that is you know toxic or
+108:48 infectious or is highly sexualized in a
+108:51 way that is disturbing to them can be
+108:53 very taboo this is not uncommon when you
+108:56 start talking to people with OCD and you
+108:58 start pulling on the thread again this
+109:00 would be a psychiatrist who would train
+109:02 to ask the right questions and gain the
+109:04 comfort and Trust of a patient they
+109:06 start to reveal that these these
+109:07 thoughts are really intrusive and kind
+109:09 of disturbing which is why they feel so
+109:11 compelled to try and suppress them with
+109:12 behaviors one of the powerful elements
+109:15 of treatment for OCD is to really
+109:19 support the patient and make them
+109:22 realize that thoughts are just thoughts
+109:24 and that everyone has disturbing
+109:26 thoughts and that often times those
+109:28 disturbing thoughts Arise at the most
+109:30 inconvenient and sometimes what seems
+109:32 like the most inappropriate
+109:34 circumstances and this relates to a
+109:36 whole larger discussion that we could
+109:38 have about what are thoughts and why do
+109:40 they surface and how come when you stand
+109:42 at the edge of a bridge even if you do
+109:44 not want to jump off you think about
+109:46 jumping off and you know this has to do
+109:48 with the fact that your nervous system
+109:49 as a prediction machine is oftentimes
+109:51 testing possibilities and sometimes that
+109:53 testing goes way off into the um
+109:57 Netherlands of the thought patterns and
+110:01 emotional patterns that we all have
+110:02 inside of us the big difference between
+110:05 a thought and an action is that of
+110:07 course the nervous system is one case
+110:10 not translating those patterns of
+110:12 thinking into motor
+110:14 sequences that nerdy way of saying
+110:17 thoughts aren't actions believe it or
+110:19 not can be helpful for people if they
+110:21 really think about that and use is an
+110:23 opportunity to realize that first of all
+110:25 they're not crazy they're not thinking
+110:29 and feeling this stuff because they're
+110:31 bad or evil and of course sometimes this
+110:33 can cross over with other other elements
+110:35 of life where we place moral judgment on
+110:37 people for certain behaviors I think
+110:39 that's part of a healthy Society of
+110:40 course that's why we have laws and
+110:42 punishments and and rewards for that
+110:44 matter for certain types of behaviors
+110:46 but this idea that thoughts are not as
+110:47 bad as actions and that thoughts can be
+110:49 tolerated and the anxiety around
+110:51 thoughts can be tolerated and over time
+110:53 can diminish that's a very powerful
+110:55 Hallmark theme of the treatment of OCD
+110:57 so I'd be remiss if I didn't mention it
+110:60 thoughts are not actions actions can
+111:03 harm us they can harm other people they
+111:05 can soak up enormous amounts of time
+111:09 thoughts can soak soak up enormous
+111:10 amounts of time they can be very
+111:11 troubling they can be very detrimental
+111:13 we of course want to be sensitive to
+111:15 that but when it really comes down to it
+111:19 the first step in treatment for OCD is
+111:21 this realization or the approach to the
+111:24 realization that thoughts are not as bad
+111:26 as actions so what about hormones in OCD
+111:29 well this has been explored albeit not
+111:31 as extensively as I would have liked uh
+111:33 to find but when I went into the
+111:34 literature I found um one particularly
+111:37 interesting study entitled neurosteroid
+111:39 levels in patients with obsessive
+111:41 compulsive disorder for Sor Erb and as
+111:43 always we'll provide a link to the
+111:46 study the objective of the study was to
+111:48 explore serum within blood neurosteroid
+111:51 levels in people with OCD why well
+111:55 because of the relationship between OCD
+111:57 and anxiety and the fact that in stress
+111:59 related disorders such as anxiety and
+112:01 depression the hormones have been
+112:03 extensively explored but not so much in
+112:05 OCD at least until this study so they
+112:07 compared serum levels of a number of
+112:09 different hormones progesterone
+112:10 pregnanolone
+112:12 DHEA um cortisol and testosterone this
+112:15 was done in 30 patients with OCD and 30
+112:18 healthy controls so it's not a huge
+112:21 study but it's enough to draw some some
+112:23 pretty nice conclusions these subjects
+112:25 were 18 to 49 years old and the controls
+112:28 were age and sex matched um healthy
+112:31 volunteers again no OCD what was the
+112:33 basic takeaway from the study the basic
+112:35 takeaway from the study was that in
+112:36 females with OCD there was evidence for
+112:40 significantly elevated cortisol and DHEA
+112:44 now that's interesting because cortisol
+112:45 is well known to be associated with the
+112:48 stress system although every day should
+112:50 mention we all male or female
+112:53 everybody experiences an increase in
+112:55 cortisol shortly after Awakening that's
+112:57 a healthy increase in cortisol late
+112:59 shifted I mean late late in the day
+113:01 peaks in cortisol or a shift in that
+113:04 cortisol Peak to later in the day is a
+113:08 known correlate of depression and
+113:10 anxiety
+113:12 disorders so the fact that cortisol is
+113:14 elevated in DHE are elevated in uh
+113:18 female patients with OCD suggests that
+113:21 the cortisol is either reflective of or
+113:24 causal for the increase in anxiety we
+113:27 don't know the direction of that effect
+113:29 now in the male patients with OCD there
+113:32 was evidence for increased cortisol
+113:34 again not surprising given the role of
+113:35 anxiety and cortisol or I should say
+113:38 given the role of cortisol in anxiety
+113:40 and the increasing anxiety seen in OCD
+113:43 but there are also significant
+113:44 reductions in testosterone which should
+113:47 also not surprise us because cortisol
+113:50 and testosterone more or less compete in
+113:52 some fashion for uh their own production
+113:55 both are derived from the molecule
+113:57 cholesterol and there are certain
+113:59 biochemical Pathways that can either
+114:00 direct that cholesterol molecule toward
+114:03 cortisol synthesis or testosterone
+114:05 synthesis but not both so they compete
+114:07 so when cortisol goes up in general not
+114:09 always but in general testosterone goes
+114:11 down and vice versa if you want to learn
+114:13 more about the relationship between
+114:14 cortisol and testosterone and there even
+114:16 some tools to try and optimize those
+114:18 ratios in both males and females you can
+114:21 find that in our episode on optimizing
+114:22 testosterone and estrogen that's at
+114:24 huberman lab.com
+114:26 now I would say the most interesting
+114:28 aspect of this study is not that dhaa
+114:31 and cortisol are elevated in females
+114:33 with OCD or that cortisol and
+114:35 testosterone have this opposite effect
+114:37 cortisol up and testosterone down in
+114:38 males with OCD but rather the
+114:41 relationship between all of those DHEA
+114:44 cortisol and
+114:46 testosterone in terms of Gaba Gaba again
+114:49 being this inhibitory
+114:51 neurotransmitter that tends to quiet
+114:54 certain neuronal Pathways it's does
+114:57 different things at different synapses
+114:59 but in general the more Gaba that's
+115:01 present the more inhibition that's
+115:02 present and therefore the more
+115:03 suppression of neural activity and
+115:07 DHEA is known to be a potent antagonist
+115:11 of the Gaba system okay so here we have
+115:15 elevated
+115:17 DHEA in females and I should also
+115:19 mention that testosterone is also known
+115:22 to tap into the Gaba system typically
+115:24 when testosterone is elevated Gaba
+115:27 transmission at least is slightly
+115:29 elevated so here we have a a situation
+115:31 in which the pattern of hormones in
+115:34 females and males with OCD are are
+115:37 different from those in people without
+115:40 OCD such that Gaba transmission is
+115:43 altered and the net effect would be an
+115:45 overall reduction in Gaba now Gaba as an
+115:49 inhibitory neurotransmitter and broadly
+115:52 speaking is associated with lower levels
+115:55 of anxiety and it tends to create
+115:57 balance within various neural circuits
+115:59 now that's a very broad statement but we
+116:01 know for instance in epilepsy that Gaba
+116:04 levels are reduced and therefore you get
+116:06 runaway excitation of certain circuits
+116:08 in the brain and therefore seizures
+116:10 either petite Mall mini seizures or
+116:12 Grand Mall massive seizures or even drop
+116:14 seizures where people completely
+116:15 collapse to the floor in seizure you may
+116:17 have seen this before um I certainly
+116:19 have it's very dramatic and it actually
+116:20 is quite um debilitating for people
+116:23 because obviously they don't know when
+116:24 these seizures are coming on most often
+116:26 and then they you know they can fall
+116:27 into a stove or while driving Etc so the
+116:31 situation with OCD is one in which for
+116:34 whatever reason we don't know the
+116:35 direction of
+116:36 effect certain hormones are elevated in
+116:39 females and certain hormones are
+116:40 elevated in males and those hormones
+116:42 differ between males and females and yet
+116:47 they both funnel into a system where
+116:48 Gaba ergic or Gaba Transmission in the
+116:51 brain is reduced because of this ability
+116:53 for those particular hormones to be
+116:56 antagonists to Gaba and as a consequence
+116:59 there's likely to be overall levels of
+117:02 increased excitation in certain networks
+117:04 in the brain and that brings us back to
+117:07 this corticostriatal thalamic Loop this
+117:10 repetitive Loop that seems to reinforce
+117:12 or we can say
+117:14 reinforces Obsession leads to anxiety
+117:16 leads to compulsion leads to transient
+117:19 relief of anxiety but then increase in
+117:21 anxiety increase Obsession anxiety
+117:24 compulsion anxiety compulsion anxiety
+117:26 compulsion and so on and so forth so I
+117:29 have not found studies that have
+117:31 explored adjusting testosterone levels
+117:34 through exogenous Administration cream
+117:36 or injection or otherwise or that have
+117:38 focused on reducing DHEA in females if
+117:42 anyone is aware of such studies please
+117:45 put them in the comment section on
+117:46 YouTube or send them to us we have a
+117:48 contact site at the website at hubman
+117:50 lab.com but the comment section on
+117:51 YouTube would be um best but because we
+117:54 know that hormones impact
+117:55 neuromodulators and neurotransmitters as
+117:57 I just described and that those
+117:59 neuromodulators and neurotransmitters
+118:00 play an intimate role in the generation
+118:02 and the treatment of things like OCD it
+118:05 stands to reason that manipulations of
+118:08 those hormone systems however subtle or
+118:11 dramatic might I want to highlight might
+118:13 prove useful in adjusting the symptoms
+118:16 of OCD and I hope that this is an area
+118:18 that uh researchers are going to pursue
+118:20 in the very near future because many of
+118:22 the treatments for reducing DHEA or
+118:25 increasing testosterone or reducing
+118:26 cortisol have already made it through
+118:29 FDA approval they're out there um
+118:31 they're readily prescribed many of them
+118:33 are already in generic form which means
+118:34 that the patents have already lapsed on
+118:37 the uh on the first versions of those
+118:39 drugs so when they're available as
+118:41 generic drugs very often they're
+118:42 available at significantly lower cost
+118:44 right there's a whole discussion to be
+118:46 had there about patent laws and and um
+118:48 prescription drugs but because these
+118:50 drugs are largely available
+118:53 in prescription yet generic form I think
+118:56 there's a great opportunity to explore
+118:58 how hormones not just cortisol
+119:01 testosterone and DHA but the hor a huge
+119:03 category of hormones might impact the
+119:05 symptoms of OCD especially since many of
+119:08 the symptoms of OCD show up right around
+119:10 the time of puberty we haven't talked a
+119:12 lot about childhood OCD because we're
+119:13 going to do an entire series on
+119:15 childhood psychiatric disorders and
+119:17 challenges
+119:18 but many children develop OCD early as
+119:22 as young as you know three or four
+119:24 believe it or not or even six or seven
+119:25 and 10 and in adolescence and certainly
+119:28 around puberty and in young adulthood it
+119:31 is rare although it does happen that
+119:33 people will develop OCD very late in
+119:35 life around 40 or older just kind of
+119:37 spontaneously most often when you look
+119:39 at their clinical history you find that
+119:40 either they were hiding it or was being
+119:42 suppressed in some way or if it does
+119:44 spontaneously show up late in life like
+119:47 mid-30s or in 40 On's
+119:49 40s typically there's a traumatic brain
+119:52 injury iny could be due to stroke or um
+119:54 physical injury to the head or something
+119:56 of that sort
+119:58 nonetheless there is a interesting
+120:00 correlation between the onset of puberty
+120:02 in certain forms of OCD there's certain
+120:04 forms of or I should say there's certain
+120:06 aspects of menopause that can relate to
+120:07 OCD you can find all these things in the
+120:09 literature all this to say that hormones
+120:12 impact neurotransmitters and neurom
+120:13 modulators which clearly impact the
+120:15 kinds of circuits that are involved in
+120:16 OCD and it makes sense that and I would
+120:20 hope that there would be an exploration
+120:22 of how these hormones impact OCD in the
+120:24 not too distant future now there is an
+120:25 extensive literature exploring how
+120:27 testosterone therapy both in males and
+120:29 females can be effective in some cases
+120:33 in the treatment of anxiety Related
+120:36 Disorders but not at least to my
+120:38 knowledge and OCD in particular so this
+120:41 whole area of the use of testosterone
+120:43 and estrogen therapies DHEA cortisol
+120:46 suppression or maybe even enhancement
+120:48 for the treatment of OCD is essentially
+120:51 a big black box that very soon I believe
+120:54 will be lit I realized that a number of
+120:57 listeners of this podcast are probably
+120:59 interested in the non-typical OR
+121:03 holistic treatments for
+121:04 OCD Dr Blair Simpson's lab has at least
+121:07 one study exploring the role of
+121:10 mindfulness meditation for the treatment
+121:13 of OCD there the data are a little bit
+121:16 um complicated and I should mention that
+121:20 good things are happening at least in
+121:22 the the United States probably elsewhere
+121:23 as well but good things are happening in
+121:26 terms of the exploration of things like
+121:28 meditation and other let's call them
+121:30 non-traditional or holistic forms of of
+121:32 treatment for psychiatric disorders
+121:35 because of the division of compliment
+121:37 Health that's now been launched by the
+121:38 National Institutes of Health so whereas
+121:40 before people would think about uh
+121:43 meditation or Yoga Nidra or even CBD
+121:47 supplementation for that matter as kind
+121:49 of Fringe maybe or kind of woo or non
+121:52 traditional at the very least the
+121:54 National Institutes of Health in the
+121:55 United States has now devoted an entire
+121:58 division right an entire Institute
+122:01 purely for the exploration of things
+122:03 like breathing practices meditation Etc
+122:05 so there's a cancer institute there's a
+122:06 hearing and deafness institute there's a
+122:08 Vision Institute and now there's this
+122:10 complimentary Health Institute which I
+122:12 think is a wonderful um addition to the
+122:15 more traditional um aspects of medicine
+122:18 I think uh no possible useful treatment
+122:21 should be overlooked or unresearched in
+122:23 my opinion provided that can be done
+122:25 safely and as I mentioned Dr Blair
+122:28 Simpsons lab has looked at the role of
+122:31 mindfulness meditation and the treatment
+122:32 of OCD now we should all keep in mind no
+122:36 pun intended that most of the data on
+122:38 mindfulness meditation shows that it
+122:41 increases the ability to focus now this
+122:44 brings us back to a kind of repeating
+122:46 theme today which is that increased
+122:48 Focus may not be the best thing for
+122:49 somebody with OCD
+122:52 because it might increase focus on the
+122:55 obsession Andor compulsion turns out
+122:57 that mindfulness meditation can be
+122:59 useful in the treatment of OCD but
+123:01 mainly by way of how it impacts the
+123:05 focus on and the ability to engage in
+123:08 cognitive behavioral therapies so it's
+123:10 very unlikely at least by my read of the
+123:12 data to be a direct effect of meditation
+123:15 on relieving the symptoms rather it
+123:17 seems that meditation is increasing
+123:19 focus on things like cognitive
+123:21 behavioral therapy homework and to not
+123:24 focus on other things and therefore
+123:26 indirectly improving the symptoms of OCD
+123:28 now somewhat surprisingly at least to me
+123:30 there have also been a fairly large
+123:32 number of studies exploring how
+123:34 neutraceutical as they're sometimes
+123:36 called supplements that are available
+123:38 over the counter can impact the
+123:40 treatment of obessive compulsive
+123:41 disorder now there's such an extensive
+123:43 number of different compounds and
+123:45 supplements that fall under the category
+123:47 of neutrals and that have been explored
+123:49 in the treatment of OCD that I'd like to
+123:51 point you to a review
+123:53 that is entitled neutraceuticals in the
+123:55 treatment of obsessive compulsive
+123:56 disorder a a review excuse me of
+123:58 mechanistic and clinical evidence this
+124:01 was published in 2011 so it's over 10
+124:03 years old and so by now I have to
+124:06 imagine that there are an enormous
+124:08 number of additional substances that
+124:10 could be explored but there's just one
+124:12 or two here that I want to focus on here
+124:15 in this review they describe effects of
+124:17 5htp and tryptophan so things that in
+124:19 the serotonin pathway which would make
+124:21 sense given what we know about the ssris
+124:24 that people would explore how different
+124:25 supplements that increase serotoninergic
+124:27 transmission might impact OCD what you
+124:31 find is that they do have significant
+124:33 effects in improving or reducing the
+124:35 symptoms of OCD in somewhat similar way
+124:38 to some of the ssris but you of course
+124:40 have to be
+124:41 careful anything that's going to tap
+124:43 into a given neurochemical system to the
+124:46 same degree may very likely have the
+124:49 same sorts of side effects that a
+124:50 prescription drug would one compound
+124:52 that I like to focus on in a little more
+124:54 depth however because it's exciting and
+124:56 interesting to me is inositol inositol
+124:60 is a compound that we are going to talk
+125:01 about in several future podcasts because
+125:04 well first of all it seems it can have
+125:06 pretty impressive effects on reducing
+125:08 anxiety it also can have pretty
+125:10 impressive effects in improving
+125:11 fertility in particular in women with
+125:14 polycystic ovarian syndrome and here I'm
+125:16 referring specifically to myoinositol
+125:18 because it comes in several forms and it
+125:21 does appear that 900 milligrams of
+125:23 inositol can improve sleep and can
+125:26 reduce anxiety perhaps when taken at
+125:28 that dosage or higher dosages I will
+125:31 just confess first of all I don't have
+125:33 OCD although I will also confess that
+125:35 when I was a child I had a transient
+125:37 tick I've talked about this on podcast
+125:38 before it was a grunting tick so when I
+125:40 was about six or seven I recall a trip
+125:42 to Washington DC with my family where I
+125:46 was feeling a strong desire or need even
+125:50 as I recall to to Grunt in order to
+125:53 clear something in my throat but I
+125:54 didn't have anything in my throat it was
+125:56 I didn't have a cold or any postnasal
+125:58 drip it was really just the feeling that
+125:59 I needed to do that to release some sort
+126:01 of tension and I remember my dad at the
+126:05 time telling me don't do that you know
+126:06 don't do that it's not not good to grunt
+126:08 or something like that I think he saw
+126:09 that it was It was kind of compulsive
+126:11 behavior and so I would actually hide in
+126:12 the backseat of the rental car and do it
+126:14 or I'd hide in my room fortunately for
+126:16 me it was transient I think about 6
+126:18 months or a year later it disappeared
+126:20 although I did notice actually an
+126:22 ex-girlfriend of mine pointed out that
+126:23 when I get very tired and I've been
+126:25 working very long hours sometimes that
+126:27 grunting tick will reappear what does
+126:29 that mean do I have Tourette's I don't
+126:31 know maybe I was never diagnosed with
+126:32 tourettes do I have OCD maybe um I
+126:36 certainly could be accused of having
+126:37 obsessive compulsive personality
+126:39 disorder which we'll um talk about still
+126:41 in a few minutes but the point here is
+126:44 that many children transiently Express
+126:46 ticks or low-level tourettes or OCD and
+126:50 again transiently and it disappears over
+126:52 time so inositol has been explored in a
+126:55 bunch of different contexts including
+126:57 for tick and OCD Etc uh going back to to
+127:01 inositol and its current use or I should
+127:04 say my current use I've been taking 900
+127:05 milligrams of inositol as an addition to
+127:08 my existing toolkit for Sleep which I've
+127:11 talked about many times on this podcast
+127:13 and other podcasts consists of magnesium
+127:16 3 and8 appenine and theanine if you want
+127:18 to know more about that kit you can go
+127:20 to our newsletter neural Network
+127:22 newsletter at hubman lab.com the toolkit
+127:24 for sleep is there you don't even have
+127:25 to sign up for the newsletter but it'll
+127:27 give you a flavor of the sorts of things
+127:28 that are in the newsletter in any case
+127:30 I've been um experimenting a bit uh with
+127:33 taking 900 milligrams of myoinositol
+127:35 either alone or combination with that
+127:37 sleep kit and I must say the sleep I've
+127:39 been getting on in ocl is extremely deep
+127:42 um and does seem to lead to enhanced
+127:44 levels of focus and alertness during the
+127:46 day and perhaps you're noticing that
+127:47 because I'm talking more quickly on this
+127:48 podcast than in previous podcast no I'm
+127:50 just kidding I don't think the two
+127:51 things related any kind of causal way
+127:53 the point here is that inositol is known
+127:56 to be pretty effective in reducing
+127:58 anxiety but when taken at very high
+128:01 dosages can it do the same at low
+128:03 dosages we don't know I would consider
+128:04 900 milligrams a low dose most of this
+128:07 given the fact that most of the studies
+128:10 of
+128:11 vosol have explored very high dosages
+128:13 like even 10 or 12 grams per day which I
+128:17 must say seems exceedingly high and they
+128:19 do report that some of the subjects in
+128:21 those EXP expent actually sto taking the
+128:23 inositol because of gastric discomfort
+128:25 or gastric distress as it's called so
+128:28 I've reported my results with sleep in a
+128:30 kind of anecdotal way um they certainly
+128:33 aren't peer-reviewed studies that I
+128:34 described about my own experience in an
+128:36 anecdotal way but nonetheless it's been
+128:38 explored that um you know things like
+128:41 glycine which is another uh which is an
+128:43 amino acid which also acts as an
+128:45 inhibitory neurotransmitter in the brain
+128:46 taking at very high dosages 60 grams per
+128:49 day that is a absolutely astonishing
+128:52 high amount of glycine I would not
+128:54 recommend taking that much glycine
+128:55 unless you're part of a study where they
+128:57 tell you to and you know it's safe um 18
+128:59 Mill 18 gram excuse me of inositol these
+129:02 are very very high dosages used in these
+129:04 studies nonetheless there's some
+129:06 interesting data about inositol leading
+129:09 to um some Al alleviation of OCD
+129:13 symptoms or partial alleviation of OCD
+129:16 symptoms in as little as 2 weeks after
+129:19 initiating um the supplement protoc so I
+129:22 think there's a great future for these
+129:23 neutrals meaning I think more systematic
+129:25 exploration in particular of lower
+129:27 dosages in the context of of OCD
+129:29 treatment and as we saw before for the
+129:33 ssris and other prescription drug
+129:35 treatments I think there really needs to
+129:37 be an exploration of these
+129:38 neutraceuticals in combination with
+129:40 behavioral therapies and who knows maybe
+129:41 with brain machine interface like trans
+129:43 cranial magnetic stimulation as well now
+129:45 way back at the beginning of the episode
+129:47 I alluded to the fact that OCD is one
+129:50 thing obsessive compulsive disorder and
+129:52 it's truly a disorder and it's truly
+129:53 debilitating and it's extremely
+129:56 common and then there's this other thing
+129:58 called obsessive compulsive personality
+129:60 disorder which is distinct from that
+130:02 does not have the intrusive component so
+130:05 people don't feel overwhelmed or
+130:07 overtaken by these thoughts rather they
+130:11 find that the obsessions can sometimes
+130:13 serve them or they even welcome them I
+130:16 think many of us know people like this I
+130:18 perhaps even could be accused or who
+130:20 knows maybe have been accused of having
+130:22 an obsessive compulsive personality at
+130:24 times why do I draw this distinction
+130:26 well first of all we've come to a point
+130:28 in human history I think in large part
+130:31 because of social media but also in
+130:33 large part because there are a number of
+130:35 discussions being held about mental
+130:37 health that have brought terms like
+130:40 trauma depression OCD Etc into the
+130:45 common vernacular so that people will
+130:47 say ah you're so OCD or someone will say
+130:50 I was traumatized by that or I was
+130:51 traumatized by this we should be very
+130:54 careful right I'm certainly not the word
+130:56 police but we should be very careful in
+130:59 the use of certain types of language
+131:02 especially language that has real
+131:04 psychiatric and psychological
+131:07 definitions because it can really draw
+131:09 us off course in providing relief for
+131:11 some of these syndromes for
+131:13 instance the word trauma is thrown
+131:15 around left and right nowadays I was
+131:17 traumatized by this or that caused
+131:18 trauma or you're giving me trauma listen
+131:21 realize that many people are traumatized
+131:24 by certain events including things that
+131:26 are said to them I absolutely
+131:27 acknowledge that hence our episodes on
+131:30 trauma and Trauma treatment several of
+131:31 them in fact Dr kti Dr uh David Spiegel
+131:36 and then dedicated solo episodes with
+131:38 just me blabbing about trauma and Trauma
+131:41 treatment but as Dr Ki so appropriately
+131:44 pointed
+131:45 out trauma is really something that
+131:48 changes our neural circuitry and
+131:51 therefore for our thoughts and our
+131:52 behaviors in a very persistent way that
+131:54 is detrimental to us not every bad event
+131:57 is traumatizing not everything that we
+131:58 dislike or even that we hate or that
+132:00 feels terrible to us is traumatizing for
+132:02 something to reach the level of trauma
+132:05 it really needs to change our neural
+132:07 circuitry and therefore our thoughts and
+132:09 our behaviors in a persistent way that
+132:11 is maladaptive for us similarly just
+132:14 calling someone obsessive is one thing
+132:17 saying that someone has OCD or assuming
+132:19 one has OCD simply because they have a
+132:21 personality or a phenotype as we say
+132:24 where they need things in perfect order
+132:25 like I find myself correcting these pens
+132:27 making sure that the Caps are F facing
+132:29 in the same direction for instance right
+132:32 now that is not the same as OCD if for
+132:36 instance I can tolerate these pens being
+132:37 at different orientation or even throw
+132:39 the cap on the floor or something it
+132:40 doesn't create a lot of anxiety for me I
+132:42 confess it creates a little bit in the
+132:44 moment but then I can forget about it in
+132:45 move on that's one of the key
+132:47 distinctions between obsessive
+132:48 compulsive personality disorder and
+132:51 obsess compulsive disorder in its
+132:54 strictest form now once one hears that
+132:56 OCD is different than obsessive
+132:58 compulsive personality disorder because
+133:00 of this difference in how intrusive the
+133:02 thoughts are or not then that's useful
+133:05 but it really doesn't tell us anything
+133:07 about what is happening mechanistically
+133:09 in one situation or another fortunately
+133:12 there are beautiful data again from Dr
+133:15 Blair Simpson's lab and you can tell
+133:17 based on the number of studies that I've
+133:18 referred to from her laboratory that
+133:20 she's truly one of the luminaries in
+133:22 this field that there really are some
+133:25 fundamental wiring differences and
+133:27 behavioral differences and psychological
+133:29 differences between people who have
+133:31 obsessive compulsive disorder and those
+133:33 who have obsessive compulsive
+133:34 Personality Disorder so this is a study
+133:37 first author Pinto p i n t o entitled
+133:40 capacity to delay reward differentiates
+133:43 obsessive compulsive disorder and
+133:44 obsessive compulsive personality
+133:46 disorder and the methods in this study
+133:49 were to take 25 people with OCD and 25
+133:51 people with obsessive compulsive
+133:54 personality disorder and 25 people who
+133:56 have both because it is possible to have
+133:59 both and that's important to point out
+133:60 and 25 so-called healthy controls people
+134:02 that don't have obsessive compulsive
+134:04 personality disorder or obsessive
+134:06 compulsive disorder they take clinical
+134:08 assessments and then they took a number
+134:10 of tests that probed their ability to
+134:14 defer gratification something called in
+134:16 the laboratory we call it delayed
+134:18 discounting so their ability to defer
+134:21 gratification ation through a task where
+134:23 they can either accept reward right away
+134:25 or accept reward later some of you may
+134:27 have heard of the two marshmallow task
+134:29 this is a based on a study that was
+134:30 performed years ago on young children at
+134:33 Stanford and elsewhere where they take
+134:34 young children into a room they offer
+134:37 them a marshmallow kids like
+134:40 marshmallows generally and you say you
+134:43 can eat the marshmallow right now or you
+134:45 can wait some period of time and if you
+134:47 are able to wait and not eat the
+134:48 marshmallow you can have two
+134:50 marshmallows and in general children
+134:52 want two marshmallows more than they
+134:54 want one marshmallow so really what
+134:55 you're probing is their ability to
+134:57 access delayed gratification and they're
+134:60 very entertaining um even truly um
+135:04 amusing uh videos of this on the
+135:06 internet so if you just do two
+135:08 marshmallow task video and you go into
+135:10 YouTube what you'll find is that the
+135:12 children will use all sorts of
+135:13 strategies to delay
+135:15 gratification some of the kids will
+135:17 cover the marshmallow others will talk
+135:19 to the marshmallow and say I know you're
+135:21 not that delicious you look delicious
+135:22 but no you're not delicious they'll
+135:24 engage with the marshmallow in all sorts
+135:25 of cute ways they'll turn around and try
+135:27 you know avoidance which actually speaks
+135:29 to a whole category of behaviors that
+135:31 people with OCD also use I'm not saying
+135:33 these kids at OCD but avoidance
+135:35 behaviors are very much a component of
+135:38 OCD people really trying to avoid the
+135:40 thing that evokes the uh the obsession
+135:43 well some kids are able to delay
+135:46 gratification some aren't and it's
+135:47 debatable as to whether or not the kids
+135:49 that are able to delay gratification go
+135:51 on to have more successful lives or not
+135:52 initially that was the conclusion of
+135:54 those studies there's still a lot of
+135:55 debate about it we'll bring an expert on
+135:57 to give us the final conclusion on this
+135:58 because there is one and it's very
+135:59 interesting and not intuitive
+136:01 nonetheless adults are also faced with
+136:04 decisions every day all day as to
+136:06 whether or not they can delay
+136:08 gratification and this study used a not
+136:12 a two marshmallow task but a game that
+136:15 involved rewards where people could
+136:17 delay in order to get greater rewards
+136:19 later what is the conclusion well first
+136:21 of all obsessive compulsive and
+136:23 obsessive compulsive personality
+136:25 disorder subjects both showed
+136:27 impairments in their psychosocial
+136:30 functioning and quality of life they had
+136:32 compulsive
+136:33 Behavior so these are people that are
+136:35 suffering in their life because their
+136:37 compulsions are really strong so it's
+136:39 not just being really nitpicky or really
+136:42 orderly in one case and having
+136:43 full-blown OCD in the other both sets of
+136:45 subjects are challenged in life because
+136:48 they're having relationship issues or
+136:49 job related issues ETC because they are
+136:51 that
+136:52 compulsive however the individuals with
+136:55 obsessive compulsive personality
+136:58 disorder they discounted the value of
+137:01 delayed gratification significantly less
+137:03 than those with obsessive compulsive
+137:05 disorder what do I mean they are both
+137:08 impairing disorders that are marked by
+137:10 compulsive behaviors here I'm I'm
+137:11 paraphrasing but they can be
+137:13 differentiated by the presence of
+137:14 obsessions in OCD so obsessions in OCD
+137:17 people with OCD are absolutely fixing
+137:22 on certain ideas and those ideas are
+137:24 intrusive again that's the Hallmark
+137:25 theme and by an excessive capacity to
+137:28 delay reward in obsessive compulsive
+137:30 personality disorder that is people who
+137:32 have obsessive compulsive personality
+137:34 disorder are really good at delaying
+137:37 gratification so they are able to
+137:40 concentrate very intensely and perform
+137:43 very intensely in ways that allow them
+137:45 to instill
+137:46 order such that they can delay rewards
+137:49 now you can see why this
+137:51 Contour of
+137:54 symptoms meaning that the people with
+137:57 OCD are experiencing intrusive thoughts
+138:01 whereas the people with obsessive
+138:03 compulsive personality disorder show an
+138:05 enhanced ability to defer
+138:09 gratification you could see how that
+138:11 would lead to very different outcomes
+138:13 people with obsessive compulsive
+138:14 personality disorder can actually
+138:16 leverage that personality disorder to
+138:19 perform better in certain domains of
+138:21 life life not all domains of life
+138:22 because remember again these people are
+138:24 in this study and they're showing up as
+138:27 experiencing challenges in life because
+138:28 of their obsessive compulsive
+138:30 personality disorder nonetheless people
+138:33 with obsessive compulsive personality
+138:34 disorder you could imagine would be very
+138:36 good at say architecture or anything
+138:40 that involves instilling a ton of order
+138:42 Maybe sushi chef for instance maybe a
+138:44 chef in general I know chefs that just
+138:46 kind of throw things around like the um
+138:48 like the chef on The Muppets and just
+138:49 like throw things everywhere and still
+138:51 amazing food and then there are some
+138:52 people that are incredibly exacting
+138:54 they're just incredibly precise I think
+138:56 that movie what is it hero Dreams of
+138:58 Sushi that movie is incredible certainly
+139:01 not saying he has obsessive compulsive
+139:02 personality disorder but I think it's
+139:03 fair to say that he is obsessive or
+139:07 extremely meticulous and orderly about
+139:09 everything from start to finish you can
+139:11 imagine a huge array of different
+139:13 occupations and life endeavors where
+139:15 this would be beneficial science being
+139:17 one of them where data collection and
+139:19 Analysis is exceedingly important that
+139:21 want to be precise or mathematics or
+139:24 physics or engineering anything where
+139:26 Precision has a payoff and gaining
+139:30 Precision takes time and delay of
+139:32 immediate
+139:33 gratification you can imagine that
+139:35 obsessive compulsive personality
+139:36 disorder would synergize well with those
+139:39 sorts of activities and professions
+139:40 whereas obsessive compulsive disorder is
+139:42 really intrusive it's preventing
+139:44 functionality in many different domains
+139:47 of life so the key takeaway here is that
+139:51 when we use the words obsessive
+139:53 compulsive or we call someone obsessive
+139:55 compulsive or we are trying to evaluate
+139:57 whether or not we are obsessive
+139:58 compulsive it's very important that we
+140:01 highlight that obsessive compulsive
+140:03 disorder is very intrusive it involves
+140:06 intrusive thoughts and it interrupts
+140:08 with normal functioning in life whereas
+140:10 obsessive compulsive personality
+140:11 disorder while it can interrupt normal
+140:13 functioning in life it also can be
+140:16 productive it can enhance functioning in
+140:18 life not just in work but perhaps at
+140:20 home as well if you are somebody and you
+140:22 have family members that really Place
+140:24 enormous value on having a beautiful and
+140:26 highly organized home well then it could
+140:28 lend itself well to that it's going to
+140:30 be a matter of degrees of course none of
+140:32 these things is an absolute it's going
+140:33 to be on a Continuum but I think it is
+140:35 fair to say that obsessive compulsive
+140:37 disorder whether or not in mild moderate
+140:39 or severe form is impairing normal
+140:43 functioning whereas obsessive compulsive
+140:44 personality disorder there's a range of
+140:47 expressions of that some of which can be
+140:49 adaptive some of which can be
+140:50 maladaptive captive and again it's all
+140:52 going to depend on context before we
+140:54 conclude I do want to touch on something
+140:57 that I think a lot of people experience
+140:58 and that's
+140:60 superstitions superstitions are
+141:01 fascinating and there's some fascinating
+141:03 research on
+141:05 superstitions one particular study that
+141:07 I'm a big fan of is the work of Beno lki
+141:11 at Harvard he studies motor sequences
+141:13 and motor learning and he has beautiful
+141:16 data on how people learn for instance a
+141:19 tennis swing and the patterns that they
+141:22 engage in early on and then the patterns
+141:24 of swinging that they swinging the
+141:26 racket that is that they engage in later
+141:28 as they acquire more skill and basically
+141:30 the takeaway is that the amount of error
+141:33 or variation from swing to swing is
+141:36 dramatically reduced as they acquire
+141:38 skill that's all fine and good and
+141:41 there's some beautiful mechanistic data
+141:44 that he and others have discovered um to
+141:46 support how that comes to be but they
+141:49 also explore animal models in particular
+141:52 rats pressing sequences of buttons and
+141:55 levers to obtain a reward Believe It or
+141:58 Not rats are pretty smart I've seen this
+141:60 with my own eyes you can teach a rat to
+142:02 press a lever for a pellet of food rats
+142:05 can also learn to press levers in a
+142:08 particular sequence in order to gain a
+142:10 piece of food and they can actually
+142:12 learn to press an enormous number of
+142:15 levers in very particular sequences in
+142:17 order to obtain pellets of food you can
+142:19 also give them little butt buttons to
+142:21 press or um even a paddle to or I should
+142:24 say a pedal excuse me to stomp on with
+142:27 their foot in order to obtain a petal of
+142:29 food basically rats can learn exactly
+142:31 what they need to do in order to obtain
+142:34 a piece of food especially if they're
+142:35 made a little bit hungry first B's lab
+142:39 has published beautiful data showing
+142:41 that as animals and humans come to learn
+142:44 a particular motor sequence very often
+142:46 they will introduce motor patterns in
+142:49 that sequence that are irrelevant to the
+142:52 outcome and yet that persist if you've
+142:55 ever watched a game of baseball you've
+142:56 seen this before oftentimes the pitcher
+142:59 up on the mound will bring the ball to
+143:03 their chin they'll look over their
+143:05 shoulder they'll look back over the
+143:06 other shoulder and then they will of
+143:09 course reel back and pitch the ball but
+143:12 if you watch closely often times there
+143:14 are components in the motor sequence
+143:15 which are completely unrelated to the
+143:17 pitch they're not looking necessarily to
+143:19 see if someone's stealing a b
+143:21 they're not necessarily looking down at
+143:24 home plate where the batter is they're
+143:26 also doing things like touching the back
+143:28 of their ear before they bring the ball
+143:30 to their chin or adjusting their hat and
+143:32 if you watch individual pictures what
+143:33 you'll find is that they'll do the same
+143:35 sequence of completely irrelevant motor
+143:37 patterns before each and every single
+143:40 pitch similarly rats that have been
+143:42 trained to for instance hit two levers
+143:45 and step on a pedal with their left hind
+143:48 foot and then Tap a button up above that
+143:52 is the red button will do that to gain a
+143:55 piece of food but sometimes they'll also
+143:57 introduce a pattern into that motor
+143:58 sequence where they will shake their
+144:01 tail a little bit or they'll turn their
+144:02 head a little bit or they'll move their
+144:03 ears a little bit Etc motor patterns
+144:06 that have nothing to do with obtaining
+144:09 the particular outcome in mind in other
+144:11 words you could eliminate certain
+144:13 components of the motor sequence and it
+144:15 would not matter the rat would still get
+144:16 the pellet the pitcher would still be
+144:18 able to pitch and yet that can produced
+144:21 because
+144:22 somehow because they were performed
+144:24 again and again prior to successful
+144:28 trials the rat or the human baseball
+144:32 pitcher comes to believe in some way
+144:35 that it was involved in generating the
+144:37 outcome hence Superstition right I
+144:39 confess I have a few superstitions I
+144:42 occasionally will knock on wood I'll say
+144:44 something that I want to happen and I'll
+144:45 say well knock on wood and I'll just do
+144:47 it and occasionally I'll challenge
+144:49 myself and think I don't want to knock
+144:51 don't knock on wood Andrew don't do that
+144:52 you know no one I I don't think anyone
+144:54 wants to be superstitious I certainly
+144:56 don't and so every once in a while I'll
+144:57 just challenge it and I I won't actually
+144:59 knock on wood I'm admitting this to you
+145:02 to kind of um I guess normalize some of
+145:05 this some people have superstitions that
+145:08 border on or even become
+145:11 compulsions they really come to believe
+145:13 that if they don't knock on wood that
+145:15 something terrible is going to happen
+145:16 maybe something in particular or in the
+145:19 case of the baseball pitcher they come
+145:20 to believe believe that if they don't
+145:21 touch their right ear before they reel
+145:23 back on the
+145:25 pitch that the pitch won't be any good
+145:28 or that they're going to lose the game I
+145:29 don't know what their thought process is
+145:31 now I also don't know what the rat is
+145:32 thinking but the rat is clearly doing
+145:36 something or thinking something is
+145:38 related to the final outcome I don't
+145:40 know of any studies where they've
+145:41 intervened with the particular
+145:44 Superstition like behaviors of the Rat
+145:46 to see whether or not the rat somehow
+145:48 doesn't continue to do the sequence to
+145:51 get the pellet we don't know they rats I
+145:53 don't speak rat most people don't or if
+145:54 you speak to a rat if it speaks back
+145:56 it's not in English anyway the point is
+145:59 that superstitions are beliefs that we
+146:03 on an individual scale come to believe
+146:07 are linked to the probability of an
+146:09 outcome when in fact we know we actually
+146:12 know in our rational minds they have no
+146:15 real relationship to the
+146:17 outcome superstitions can become
+146:20 full-blown compulsions and
+146:22 obsessions when we repeat them often
+146:24 enough that they become automatic and I
+146:27 think this is what we observe most of
+146:29 the time when we see a pitcher touching
+146:31 their ear or for instance in tennis you
+146:33 see this a lot you'll see someone um
+146:35 they they'll slap their shoes often I
+146:37 see this they'll like slap the their
+146:38 unders sides of their souls they may
+146:40 tell themselves that this is I don't
+146:41 know maybe moving out some of the dust
+146:43 or something in the bottoms of their
+146:44 souls that gives them more traction and
+146:46 they want that to be ready for the serve
+146:47 or something like that and maybe there's
+146:49 some truth to that but here what we're
+146:51 referring to are behaviors that really
+146:54 have no rational relationship to the
+146:56 outcome and yet we perform in a
+146:57 compulsive
+146:59 way people with OCD yes tend to have
+147:02 more superstitions people with more
+147:04 superstitions yes tend to have a
+147:07 tendency towards OCD and I should
+147:09 mention obsessive compulsive personality
+147:11 disorder if you think way back to the
+147:14 first part of this episode when I was
+147:16 just describing what the brain does
+147:18 right what does your brain do
+147:19 housekeeping functions to keep you alive
+147:21 and it's a prediction machine your
+147:23 neural circuits you have an enormous
+147:26 amount of biological investment of real
+147:29 estate literally cells and chemicals
+147:31 that are there to try and make your
+147:33 world predictable and to try and give
+147:35 you control or at least the sense of
+147:38 control over that world and that's a
+147:40 normal process low-level superstitions
+147:44 moderate superstitions represent a kind
+147:47 of a healthy range I would say of
+147:51 behaviors that are aimed at generating
+147:54 predictability that don't disrupt normal
+147:57 function obsessive compulsive
+147:58 personality disorder provided it's not
+147:60 too severe would I think represent the
+148:02 next level along that Continuum and then
+148:05 obsessive compulsive disorder as I
+148:06 pointed out earlier is really a case of
+148:09 Highly debilitating highly intrusive
+148:12 really overtake of neural circuitry over
+148:14 our thoughts and behaviors that requires
+148:17 very dedicated very persistent and
+148:21 very effective treatments in order to
+148:23 stop those obsessions and compulsions
+148:25 and the anxiety that links them somewhat
+148:28 counterintuitively by teaching people to
+148:31 tolerate that level of increased anxiety
+148:33 and interrupt those patterns and
+148:35 fortunately as we described earlier such
+148:37 treatments exist cognitive behavioral
+148:39 therapy drug treatments like ssris Al
+148:42 though also drug treatments that tap
+148:44 into the glutamate system and into
+148:47 perhaps also the dopamine system the
+148:50 so-called netics and then as we
+148:52 described there's now an extensive
+148:54 exploration of things like ketamine
+148:57 psilocybin cannabis the initial studies
+148:59 don't seem to hold much promise for
+149:01 cannabis and CBD and the treatment of
+149:02 OCD but who knows maybe more studies
+149:04 will come along that will change that
+149:06 story then of course brain machine
+149:08 interface like transcranial magnetic
+149:10 stimulation and then just to remind you
+149:11 what I already told you before
+149:13 combinations of Behavioral and drug
+149:15 treatments and brain machine interface I
+149:17 think is really where the future lies
+149:19 fortunately good treatment
+149:21 exist we cannot say that any one
+149:23 individual treatment works for everybody
+149:26 there are fairly large percentages of
+149:29 people that won't respond to one set of
+149:31 treatments or another and therefore one
+149:32 has to try different ones and then there
+149:35 are the so-called supplementation based
+149:38 or more holistic therapies today I've
+149:40 tried to cover each and all of these in
+149:43 a fairly substantial amount of detail I
+149:45 realize this is a fairly long episode
+149:48 that is
+149:49 intentional much like our episode on
+149:51 ADHD on attention deficit hyperactivity
+149:53 disorder I received an enormous number
+149:55 of requests to talk about OCD and my
+149:58 decision to make this a very long and
+150:00 detailed episode about OCD really
+150:03 doesn't stem from any desire to subject
+150:05 you to too much information or to avoid
+150:09 the opportunity to just list things off
+150:12 but what I've tried to provide is an
+150:13 opportunity to really drill deep into
+150:15 the neural circuitry and an
+150:17 understanding of where OCD comes from
+150:18 how OCD is different from things like
+150:20 like the personality disorders that I
+150:22 described and also to give you a sense
+150:25 of how the individual behavioral and
+150:27 drug treatments work and perhaps don't
+150:29 work so that you can really make the
+150:31 best informed choices again highlighting
+150:33 the fact that OCD is an extremely common
+150:37 extremely common and yet extremely
+150:39 debilitating condition and one that I
+150:41 hope that if any of you have or that you
+150:43 know people that have it that you'll
+150:44 both gain sympathy and understanding for
+150:47 what they're dealing with perhaps as a
+150:49 consequence of some of the information
+150:50 presented today and maybe help them
+150:53 direct their treatment find better
+150:55 treatment and of course apply those
+150:57 treatments for some relief if you're
+150:59 learning from and are enjoying this
+151:01 podcast please subscribe to our YouTube
+151:03 channel that's a terrific zeroc cost way
+151:04 to support us in addition please
+151:06 subscribe to the podcast on Spotify and
+151:08 apple and on both Spotify and apple you
+151:11 can also leave us up to a fstar review
+151:13 and give us feedback the best place to
+151:15 give us written feedback however is on
+151:17 the YouTube channel within the comment
+151:19 section there you can leave us feedback
+151:21 or suggestions about topics you'd like
+151:24 us to cover or guests you'd like us to
+151:26 interview here on the Hub Lab podcast in
+151:28 addition please check out the sponsors
+151:30 mentioned at the beginning of today's
+151:31 podcast that's the best way to support
+151:33 us during today's podcast and on many
+151:36 previous episodes of The hubman Lab
+151:37 podcast we talk about supplements while
+151:39 supplements aren't necessary for
+151:40 everybody many people derive tremendous
+151:42 benefit from them for things like sleep
+151:44 and focus and anxiety and so on the
+151:46 hubman Lab podcast is now partnered with
+151:48 momentous supplements because momentus
+151:50 supplements are of the very highest
+151:52 quality they ship everywhere in the
+151:54 world not just in the US and we wanted
+151:56 to have one location where people could
+151:57 go in order to access the supplements
+151:59 that we describe and detail the various
+152:01 roles of here on the hubman Lab podcast
+152:04 if you go to liv.com huberman you can
+152:06 find those supplements the catalog of
+152:08 supplements available there is going to
+152:10 be expanding quite a bit in the weeks
+152:12 and months to come but right now already
+152:13 there are a number of different
+152:14 supplements for enhancing Focus
+152:16 enhancing sleep and so on that are
+152:18 available again that's lives.com /
+152:20 huberman if you're not already following
+152:22 huberman lab on Instagram and Twitter
+152:24 please do so there I cover science and
+152:26 science related tools some of which
+152:28 overlap with the content on the huberman
+152:30 Lab podcast and some of which is
+152:31 distinct from the content on the hubman
+152:33 Lab podcast so again that's huberman lab
+152:35 on Instagram and hubman lab also on
+152:37 Twitter if you haven't already
+152:39 subscribed to our neural network
+152:40 newsletter this is a monthly newsletter
+152:42 it's completely zero cost you go to
+152:44 hubman lab.com you go into the menu you
+152:48 click on newsletter you can see some
+152:49 example new newsletters for instance a
+152:51 toolkit for sleep you can download that
+152:53 right away you don't even have to sign
+152:54 up for the newsletter you can get the
+152:55 toolkit for
+152:57 neuroplasticity for the use of cold for
+152:59 the use of heat in health and Etc all of
+153:02 that's there and if you sign up for the
+153:03 newsletter you'll get the monthly
+153:04 newsletter sent to you we don't share
+153:07 your email information with EV anybody
+153:09 and we have a very clear privacy
+153:10 policies there so again it's the neural
+153:12 network newsletter available within the
+153:15 newsletter tab under the menu at
+153:17 huberman lab.com in closing I'd like to
+153:19 thank you for this in-depth discussion
+153:22 about the mechanisms and various
+153:24 treatments for obsessive compulsive
+153:26 disorder and some of the Related
+153:27 Disorders and as always thank you for
+153:30 your interest in science

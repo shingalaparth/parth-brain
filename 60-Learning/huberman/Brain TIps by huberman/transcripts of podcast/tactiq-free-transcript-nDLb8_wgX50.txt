@@ -1,0 +1,3925 @@
+# tactiq.io free youtube transcript
+# David Goggins: How to Build Immense Inner Strength
+# https://www.youtube.com/watch/nDLb8_wgX50
+
+00:00:00.000 ANDREW HUBERMAN: Welcometo the Huberman Lab podcast
+00:00:02.167 where we discuss scienceand science-based tools
+00:00:04.820 for everyday life.
+00:00:05.600 [MUSIC PLAYING]
+00:00:08.560 
+00:00:09.060 I'm Andrew Huberman,and I'm a professor
+00:00:11.010 of neurobiologyand ophthalmology
+00:00:13.260 at Stanford School of Medicine.
+00:00:15.240 My guest today is David Goggins.
+00:00:17.670 David Goggins is aretired Navy SEAL who
+00:00:20.250 served in Iraq and Afghanistan.
+00:00:22.480 He's also a highly accomplishedultramarathon runner.
+00:00:25.740 For those of youthat don't know,
+00:00:27.300 ultramarathons aredistances longer
+00:00:29.610 than 26 miles and, inDavid's case, often longer
+00:00:32.729 than 200 miles.
+00:00:34.110 For his achievementsin athletics,
+00:00:35.610 he has been inducted intothe International Sports
+00:00:38.250 Hall of Fame.
+00:00:39.030 He also held a Guinness WorldRecord for the most pull-ups
+00:00:42.600 completed in 24 hours.
+00:00:44.460 I should mention that not onlywas David a decorated Navy
+00:00:46.980 SEAL, but he also graduatedfrom Army Ranger School.
+00:00:50.550 David is also a highlysuccessful writer,
+00:00:53.100 having authored two books, thefirst entitled "Can't Hurt Me"
+00:00:56.160 and the second entitled "NeverFinished," both of which
+00:00:58.980 are best sellers.
+00:01:00.180 David's books covermany topics, including
+00:01:02.610 his autobiographicaldescription of what can only
+00:01:05.640 be described as anincredibly challenging child
+00:01:09.390 and young adulthood.
+00:01:10.650 His home was abusive.
+00:01:12.150 His school environmentwas abusive.
+00:01:13.990 He essentially had no positiveresources directed his way and.
+00:01:17.940 In his 20s, he found himselfto be obese, that is,
+00:01:21.180 more than 300pounds working a job
+00:01:23.310 he despised for minimal pay.
+00:01:25.560 And it was at that point thatDavid began an inner dialogue
+00:01:30.150 that forced him to explorethe demons born out
+00:01:32.970 of his childhood but also theposition that he found himself
+00:01:35.910 in as a young man andthen began the journey
+00:01:39.330 to navigate that dialogue andtransform himself into the Navy
+00:01:42.810 SEAL, the ultramarathonrunner, the bestselling author,
+00:01:45.510 and the extraordinarilypositive and influential man
+00:01:48.300 that he is today.
+00:01:49.760 As some of you mayknow, David has
+00:01:51.960 done various public lectures.
+00:01:53.400 He's a familiar faceonline because there are so
+00:01:56.370 many clips of him on YouTube.
+00:01:58.590 And he has done podcasts before.
+00:02:00.460 However, I'm certain thatyou'll find today's discussion
+00:02:03.570 to be very differentthan previous podcasts
+00:02:06.390 that David has been featured on.
+00:02:08.500 The reason isthat-- of course, we
+00:02:10.380 get into his accomplishments.
+00:02:11.600 We talk about themindset that allowed
+00:02:13.780 him to achieve those things.
+00:02:15.320 But, today, David reallylets us under the hood.
+00:02:17.890 He lets us into theform of inner dialogue
+00:02:21.070 that he has toembrace, indeed that he
+00:02:23.350 has to grapple with on a dailybasis, sometimes multiple times
+00:02:26.770 throughout the dayand night in order
+00:02:29.080 to impose the sortof self-discipline
+00:02:31.480 that he is so well known for.
+00:02:33.220 We also get into some ofthe scientific mechanisms
+00:02:35.560 underlying willpower.
+00:02:36.820 And we talk aboutDavid's current endeavors
+00:02:39.310 that include, for instance,his own exploration of science
+00:02:43.180 and medicine for which hehas become an intense scholar
+00:02:46.360 and practitioner.
+00:02:47.470 I should mention that multipletimes throughout today's
+00:02:50.440 discussion you willhear curse words.
+00:02:53.500 Now David and I bothacknowledge that cursing
+00:02:55.630 isn't for everybodyand that cursing
+00:02:58.270 itself is different thancursing at somebody.
+00:03:01.630 Nonetheless, we do realizethat many people, parents
+00:03:05.800 perhaps especially, mightnot want to hear cursing.
+00:03:09.400 If you don't wantto hear cursing,
+00:03:11.020 well, then this podcast episodeis probably not for you.
+00:03:14.780 However, if you arecomfortable with cursing
+00:03:16.960 or if you can tolerateit, I assure you
+00:03:19.300 today's discussionis highly worthwhile.
+00:03:22.450 Before we begin, I'dlike to emphasize
+00:03:24.460 that this podcast is separatefrom my teaching and research
+00:03:26.920 roles at Stanford.
+00:03:28.130 It is, however, partof my desire and effort
+00:03:30.520 to bring zero cost toconsumer information
+00:03:32.410 about science andscience-related tools
+00:03:34.450 to the general public.
+00:03:35.830 In keeping withthat theme, I'd like
+00:03:37.330 to thank the sponsorsof today's podcast.
+00:03:40.010 Our first sponsoris Maui Nui Venison.
+00:03:42.640 Maui Nui Venison is the mostnutrient dense and delicious
+00:03:45.970 red meat available.
+00:03:47.290 I've spoken beforeon this podcast
+00:03:49.000 and there's general consensusthat most people should strive
+00:03:52.000 to consume approximately1 gram of protein
+00:03:54.730 per pound of body weight.
+00:03:56.750 Now when one strivesto do that, it's
+00:03:58.840 important to maximize thequality of that protein intake
+00:04:01.690 to the calorie ratiobecause you don't
+00:04:03.790 want to consume anexcess of calories
+00:04:05.800 when trying to getthat 1 gram of protein
+00:04:07.930 per pound of body weight.
+00:04:09.310 Maui Nui Venison has anextremely high quality protein
+00:04:12.040 to calorie ratio.
+00:04:13.070 So it makes getting that 1gram of protein per pound
+00:04:15.370 of body weight extremely easy.
+00:04:17.079 It's also delicious.
+00:04:18.279 Personally, I likethe ground venison.
+00:04:19.870 I also like the venison steaks.
+00:04:21.459 And then for conveniencewhen I'm on the road,
+00:04:23.920 I like the jerky.
+00:04:25.060 The jerky has a very highprotein to calorie ratio.
+00:04:28.190 So it has as much as 10 gramsof protein per jerky stick,
+00:04:31.390 and it has somethinglike only 55 calories,
+00:04:33.800 so, again, makingit very easy to get
+00:04:35.500 enough protein withoutconsuming excess calories.
+00:04:37.930 If you would like totry Maui Nui Venison,
+00:04:40.030 you can go tomauinuivenison.com/huberman
+00:04:43.570 to get 20% off your first order.
+00:04:45.590 Again, that'smauinuivenison.com/huberman
+00:04:48.910 to get 20% off.
+00:04:50.540 Today's episode is alsobrought to us by AeroPress.
+00:04:53.350 AeroPress is similar to aFrench press for making coffee,
+00:04:56.115 but it is, in fact, a muchbetter way to make coffee.
+00:04:59.530 I first learned about AeroPresswell over 10 years ago.
+00:05:02.200 And I've been usingone ever since.
+00:05:04.240 AeroPress was developedby Alan Adler, who
+00:05:07.240 was an engineer at Stanford.
+00:05:08.980 And I knew of Alanbecause he had also
+00:05:11.080 built the so-called AerobieFrisbee, which I believe
+00:05:14.260 at one time, perhapsstill now, held
+00:05:15.820 the Guinness Bookof World Records
+00:05:17.500 for furthest thrown object.
+00:05:19.690 And I used to see Alan,believe it or not,
+00:05:21.760 at parks around Palo Altotesting out different Aerobie
+00:05:25.100 Frisbees.
+00:05:25.600 So he was sort offamous in our community
+00:05:28.330 for developing thesedifferent feats of engineering
+00:05:31.300 that turned intocommercial products.
+00:05:33.100 Now I love coffee.
+00:05:34.330 I'm somebody that drinks coffeenearly every day, usually
+00:05:37.150 about 90 to 120minutes after I wake up
+00:05:39.190 in the morning,although not always.
+00:05:40.690 Sometimes if I'mgoing to exercise,
+00:05:42.220 I'll drink coffee firstthing in the morning.
+00:05:44.470 But I love, love, love coffee.
+00:05:47.110 And what I've personally foundis that by using the AeroPress,
+00:05:50.050 I can make the best possibletasting cup of coffee.
+00:05:53.030 I don't know what exactlyit is in the AeroPress that
+00:05:56.020 allows the samebeans to be prepared
+00:05:58.540 into a cup of coffee that tastesthat much better as compared
+00:06:02.290 to any other form ofbrewing that coffee, even
+00:06:04.990 the traditional French press.
+00:06:06.520 The AeroPress isextremely easy to use.
+00:06:08.870 And it's extremely compact.
+00:06:10.760 In fact, I take it withme whenever I travel.
+00:06:12.860 And I use it on the road,in hotels, even on planes.
+00:06:15.027 I'll just ask forsome hot water,
+00:06:16.402 and I'll brew my coffee ortea right there on the plane.
+00:06:18.920 If you'd like to tryAeroPress, you can go
+00:06:21.110 to aeropress.com/huberman.
+00:06:23.480 That's A-E-R-O-P-R-E-S-S dotcomslash Huberman to get 20% off
+00:06:29.570 any aeropress coffeemaker.
+00:06:31.220 AeroPress ships anywherein the USA, Canada,
+00:06:33.680 and over 60 othercountries around the world.
+00:06:35.900 Again, that'saeropress.com/huberman to get
+00:06:39.110 20% off.
+00:06:40.350 Today's episode is alsobrought to us by Eight Sleep.
+00:06:43.070 Eight Sleep makes smart mattresscovers with cooling, heating,
+00:06:45.990 and sleep tracking capacity.
+00:06:47.940 I've spoken many timesbefore on this podcast
+00:06:49.850 about the fact thatsleep is the foundation
+00:06:51.890 of mental health, physicalhealth, and performance.
+00:06:54.510 Now a key component ofgetting a great night's sleep
+00:06:57.020 is that in order to falland stay deeply asleep,
+00:06:59.720 your body temperatureactually has
+00:07:01.190 to drop by about 1 to 3 degrees.
+00:07:03.330 And in order to wake up feelingrefreshed and energized,
+00:07:06.110 your body temperatureactually has
+00:07:07.580 to increase by about1 to 3 degrees.
+00:07:09.777 One of the best ways to makesure that those temperature
+00:07:12.110 changes occur at the appropriatetimes, at the beginning
+00:07:14.990 and throughout and at the endof your night when you wake up,
+00:07:17.630 is to control the temperatureof your sleeping environment.
+00:07:20.300 And that's what EightSleep allows you to do.
+00:07:22.380 It allows you to program thetemperature of your mattress
+00:07:24.800 and sleeping environmentsuch that you fall
+00:07:26.900 and stay deeply asleepeasily and wake up
+00:07:29.750 each morning feeling incrediblyrefreshed and energized.
+00:07:32.405 I've been sleeping onan Eight Sleep mattress
+00:07:34.280 cover for almostthree years now.
+00:07:35.900 And it has dramatically improvedthe quality of my sleep.
+00:07:38.725 If you'd like totry Eight Sleep,
+00:07:40.100 you can go toeightsleep.com/huberman to get
+00:07:43.280 $150 off their Pod3 mattress cover.
+00:07:46.100 Eight Sleep currentlyships in the USA,
+00:07:48.000 Canada, UK, select countriesin the EU, and Australia.
+00:07:51.480 Again, that'seightsleep.com/huberman.
+00:07:54.680 And now for my discussionwith David Goggins.
+00:07:57.860 David Goggins, welcome.
+00:07:59.420 DAVID GOGGINS: My man.
+00:08:00.575 Good to see you again, man.
+00:08:01.700 ANDREW HUBERMAN:Great to see you.
+00:08:03.117 It was late 2016,early 2017, I believe,
+00:08:05.450 when you were inmy lab at Stanford.
+00:08:06.950 DAVID GOGGINS: Yes sir.
+00:08:07.908 ANDREW HUBERMAN: We did alittle work later that day
+00:08:10.730 down in San Jose.
+00:08:11.510 And, gosh, see you everywhere,but it's not enough.
+00:08:15.510 So great to have you here.
+00:08:16.710 DAVID GOGGINS: Thanks forhaving me on, brother.
+00:08:17.780 ANDREW HUBERMAN: Yeah.
+00:08:19.190 You embody disciplineand doing hard things.
+00:08:23.000 I think we should juststart right off with--
+00:08:24.920 DAVID GOGGINS: Yeah.
+00:08:25.535 Let's just go there.
+00:08:26.443 ANDREW HUBERMAN:--the bold truth.
+00:08:27.860 But right beforewe went hot mics,
+00:08:31.570 we were talking about learning.
+00:08:33.970 Right now, you're spending sometime learning and doing things
+00:08:37.386 that I think most peopleprobably don't typically
+00:08:39.429 associate David Goggins with.
+00:08:40.960 DAVID GOGGINS: Right.
+00:08:41.380 ANDREW HUBERMAN: Why don'tyou tell us about that?
+00:08:42.530 DAVID GOGGINS: Well,most people just
+00:08:44.072 look at me as the guy thatruns and yells as he's running.
+00:08:48.070 While I do that tomotivate people,
+00:08:51.190 but people don't understandthat my day is broken up
+00:08:54.520 into segments.
+00:08:56.320 I work out.
+00:08:57.620 I eat.
+00:08:58.120 I sleep, but I spendmost of my time studying.
+00:09:01.010 So like I'm inthe medical world.
+00:09:02.725 I'm a paramedic in Canada.
+00:09:05.950 But I spend a lotof my time trying
+00:09:08.350 to nuke every single thingabout it because I'm not
+00:09:11.740 trying to just be aparamedic, learn about veins,
+00:09:15.130 and arteries, and how the heartpumps, and stuff like that.
+00:09:17.770 I'm trying to learnto the point where
+00:09:19.660 I can save someone's life.
+00:09:21.200 And even though paramedics aredoing that all over the world,
+00:09:24.070 I'm trying to be thatparamedic that can really
+00:09:26.110 dissect exactly what's going onand figure out what medication
+00:09:29.860 goes where, just trying tolearn the algorithm of what's
+00:09:34.610 going on, man.
+00:09:35.300 So I spent a lotof time with it.
+00:09:36.675 ANDREW HUBERMAN: Ilove the word algorithm
+00:09:38.425 because when I teachbiology or try and learn
+00:09:40.610 anything that's relatedto biology and especially
+00:09:43.670 the human body, I needto know the nouns.
+00:09:46.490 But it's the verbs that matter.
+00:09:47.972 And that's really whatyou're talking about.
+00:09:49.805 Just saying that sits there,that brain part there,
+00:09:53.090 doesn't tell you howit all works together.
+00:09:55.320 So what does your processfor studying look like?
+00:09:58.190 If we dropped acamera in the room,
+00:10:02.100 brought a microphone intoyour inner dialogue--
+00:10:06.380 gosh, wouldn't we all love that.
+00:10:08.310 But if we dropped a microphoneinto your inner dialogue,
+00:10:10.700 are you waking up lookingat the books and going,
+00:10:12.742 yeah, fresh day, let's learn oris some of the same resistance
+00:10:16.880 that you've talked aboutcoming up around physical work,
+00:10:20.870 is that coming upfrom time to time?
+00:10:22.580 DAVID GOGGINS: You knowwhat, I was nervous at first.
+00:10:25.670 I'm going to keep it real.
+00:10:26.990 I'm going to keep it real.
+00:10:28.100 So I'm not a real smart guy.
+00:10:31.500 And what I mean by that isI was born with ADD, ADHD.
+00:10:35.660 Like my brain cannotretain information.
+00:10:38.810 I'm not some genetic freakwhen it comes to running,
+00:10:41.030 when it comes tolifting weights.
+00:10:42.405 I am absolutely thebottom of the barrel.
+00:10:44.510 And people willnever believe me.
+00:10:47.780 And they can just whatever.
+00:10:49.760 Believe what youwant to believe.
+00:10:51.260 So when you ask me this questionabout what does studying look
+00:10:55.130 like for me, I have to go overthe same page over, and over,
+00:11:01.400 and over, and over again, whileJennifer can look at that page
+00:11:04.940 while she's quizzing me,she'll learn it right then
+00:11:08.825 as she's-- she didn'tknow anything about it.
+00:11:10.890 She will quiz herselfor quiz me and learn it
+00:11:14.120 as she's quizzing me.
+00:11:15.500 It's the most frustratingthing in the world
+00:11:17.510 how my brain works.
+00:11:19.520 So what I do is I literallysit there with a pen and paper.
+00:11:23.270 And I have my books.
+00:11:24.980 And I go through andhave to write everything
+00:11:27.920 down every single day.
+00:11:31.220 I will study thesame page until it's
+00:11:34.280 photographic memory fromwriting the same thing down.
+00:11:38.270 And then from there, I'll goback through and relearn it
+00:11:40.670 again.
+00:11:41.300 So I'll learn the bulk of it.
+00:11:44.900 But then I'll go throughand learn the small things
+00:11:49.100 within that.
+00:11:50.160 So if it's a medication, I'lllearn what the medication does.
+00:11:54.800 First, I'll learnhow to even say
+00:11:56.240 the medication becausethese medications aren't
+00:12:00.070 like albuterol.
+00:12:01.620 No, it's very big words.
+00:12:03.503 So I'll go through, learnhow to say the name.
+00:12:05.420 Then I'll go throughlearn what the dose is.
+00:12:08.570 Then I'll go through-- andthis is like every single day.
+00:12:11.580 So it's not like, oh, I got it.
+00:12:13.310 Let's just go through--no, nothing is I got it.
+00:12:15.920 Every single thing--so I can't wait
+00:12:19.193 to get in this conversationbecause everything
+00:12:21.110 I do in life, it sucks.
+00:12:24.140 Everything I doin life, it sucks.
+00:12:26.700 That's why when I was 300pounds and 24 years old,
+00:12:30.300 it wasn't like I had somebig epiphany of let's just
+00:12:34.350 go be a Navy SEAL, andlet's lose some weight.
+00:12:36.700 No, I knew my entirelife was going
+00:12:40.140 to be a struggle, whichis why I just ignored it.
+00:12:43.590 And I said, I'm not even tryingto jump off any of this shit
+00:12:48.030 and learn how to read, howto write, how to memorize,
+00:12:51.480 how to becomesomething I am not.
+00:12:54.480 But through that process,something happened to me.
+00:12:57.900 And I realized-- this iswhy I feel sorry for no one.
+00:13:01.920 In this podcast, they'regoing to really not like me
+00:13:05.100 because peopleare going to think
+00:13:07.890 that I am maybe lying ormaybe fibbing or exaggerating.
+00:13:14.170 No, I am literally--
+00:13:16.210 I was the lowest form on Earth,no talent, no ability to learn.
+00:13:22.270 And I literally know whatit is to be rock bottom
+00:13:25.270 and to build that up.
+00:13:26.590 So that question aboutlearning is the pain in my ass.
+00:13:29.740 And I don't have to do it.
+00:13:31.577 Just think about it.
+00:13:32.410 I'm 49 years old, andI'm a multi-millionaire.
+00:13:35.590 I don't have to do anything.
+00:13:37.477 So all I thought aboutwhen I was growing up
+00:13:39.310 is, man, I can't wait toone day get to the point
+00:13:44.520 where I no longerhave to do this stuff.
+00:13:47.580 But what happenedas I got older,
+00:13:49.390 it became a way of living.
+00:13:51.010 So how I do every dayis how I do every day.
+00:13:54.390 It's a discipline.
+00:13:55.380 It's a regimen.
+00:13:57.370 It was a choice I made.
+00:13:59.460 And the choice I made was whatare you willing to sacrifice,
+00:14:04.710 and what are you willing togive up to find every bit of who
+00:14:08.340 you are as a human being?
+00:14:09.700 And I was willing to giveup everything to do that.
+00:14:11.890 So studying is no joke.
+00:14:13.755 ANDREW HUBERMAN: I lovethat you're studying.
+00:14:15.630 I recall a few years ago, Iheard some interview or podcast
+00:14:20.080 with you.
+00:14:20.580 And you just threw out like Idon't know what I'll do next.
+00:14:23.230 Maybe I'll be a scientist.
+00:14:24.660 And I went yeah.
+00:14:26.280 Because I knew-- becauseI know you a bit.
+00:14:29.268 And I see your workout there, but we
+00:14:30.810 had met before,that if you decided
+00:14:34.020 that you were going to do it--
+00:14:35.460 and learning medicine,which is what you're doing,
+00:14:38.550 learning human physiologyis so detailed.
+00:14:41.407 DAVID GOGGINS: Very.
+00:14:42.240 ANDREW HUBERMAN:And people out there
+00:14:43.913 have to understand whenyou look at a textbook
+00:14:45.830 and you see the veins and thecapillaries different colors,
+00:14:49.460 when the body is open,they're not different colors.
+00:14:51.710 DAVID GOGGINS:Right, right, right.
+00:14:53.000 ANDREW HUBERMAN: SoI mean, some things
+00:14:54.230 have different colorcontrasts, but it's not
+00:14:56.258 like it's all labeledwhen you pop it open.
+00:14:58.050 DAVID GOGGINS: Exactly.
+00:14:59.008 ANDREW HUBERMAN: And so theprocess of writing things down
+00:15:01.910 by hand is important for you.
+00:15:03.320 So you go back andread those notes.
+00:15:04.820 Do you think aboutthat stuff on your runs
+00:15:06.620 too or are yousegmenting your day
+00:15:08.037 like when you're done studying,are you heading out for a run
+00:15:11.330 and thinking about other things?
+00:15:12.890 Or are you still rehearsingthe material in your head?
+00:15:16.500 DAVID GOGGINS: So when I writeit down, I write it down,
+00:15:19.640 and I'm able to--
+00:15:21.140 I'm actually lookingdown at this table
+00:15:22.880 right now becauseI'm back to writing.
+00:15:24.938 So I'm actually there rightnow as I'm speaking to you.
+00:15:27.230 I write it down in a waythat I'm memorizing page 69.
+00:15:32.010 So I'm writing it down.
+00:15:34.380 So then writing it down and thatpage sync together in my brain.
+00:15:38.140 So I'm looking at the bookin my brain right now.
+00:15:42.630 That's just how it works for me.
+00:15:44.010 And I have to do itover and over again.
+00:15:46.420 So that page isstuck in my mind.
+00:15:48.700 So I'm literallyflipping through pages
+00:15:50.760 as I'm taking these tests.
+00:15:52.500 And I'm taking these nationaltests to become a paramedic
+00:15:55.020 or become an advancedEMT or whatever.
+00:15:57.360 I'm literally as I'm takingthat test I'm going through.
+00:16:01.170 And I'm like-- now I'mflipping pages in my head
+00:16:05.820 where that page was.
+00:16:06.810 And how I do that isjust from how I write it
+00:16:09.930 and how it's on the page.
+00:16:11.280 When I run, I can'trecall any of it.
+00:16:16.990 I cannot bring any ofthat because I'm running.
+00:16:20.440 How my mind is wired now is thateverything I do is what I do.
+00:16:25.450 Because the focus it takes forme to-- right now, I'm running.
+00:16:29.320 I'm not like a great runner.
+00:16:31.660 I'm not like injury free.
+00:16:33.680 So like my first 20 minutesof the run I'm limping.
+00:16:37.880 I'm literallylimping because I've
+00:16:39.950 had several knee surgeries.
+00:16:41.660 And my body was twisted.
+00:16:43.520 And so now it's untwisting.
+00:16:45.440 So people look at me, oh, looks,like he's limping when he runs.
+00:16:49.160 I am limping when I run.
+00:16:50.690 My body is jackedup so I'm focusing
+00:16:52.700 on how to get the bestout of a broken body.
+00:16:56.310 So everything I dois a total focus
+00:16:59.120 on what I'm doing atthat point in my life.
+00:17:01.692 ANDREW HUBERMAN: So itseems like you've really
+00:17:03.650 trained away or somehowgotten away from the ADD
+00:17:07.640 that you mentionedbecause what you described
+00:17:09.740 is like a deep trench.
+00:17:10.773 It's like a V shaped trench.
+00:17:11.941 I'm imagining likethere's a ball bearing,
+00:17:13.691 and it's like, phewp, and it canonly go forward in that trench
+00:17:16.670 or back.
+00:17:17.300 And it goes forward.
+00:17:18.300 It's not like sliding aroundat the concave at the bottom,
+00:17:21.770 zip-zip-zip, like a tension.
+00:17:23.630 So it's like youtrained that up.
+00:17:25.940 Is there a similarfeeling when you're
+00:17:27.800 in the full focus of runningversus full focus of studying?
+00:17:31.862 Does it kind offeel like, oh yeah,
+00:17:33.320 that's the same groove butdifferent thing or is it
+00:17:36.690 just completely different world?
+00:17:38.320 DAVID GOGGINS: It's acompletely different world.
+00:17:41.370 Both of them forme is suffering,
+00:17:43.350 but it's suffering awhole different way.
+00:17:45.450 Like when I was going throughschool, I never forget--
+00:17:48.480 I think I was in third grade.
+00:17:51.360 And back then, ADD, ADHD,wasn't like here's this medicine
+00:17:57.750 or here's this thing.
+00:17:58.840 They want to put youin a special school.
+00:18:00.930 So for me, I was sofar behind in learning
+00:18:04.230 that their big thingwas let's just put him
+00:18:06.780 in a special schoolbecause he'll never learn.
+00:18:09.540 And through thatprocess of like I
+00:18:12.060 don't want to be ina special school,
+00:18:14.460 I don't want to be treatedany differently, it really--
+00:18:18.450 like I never took medication.
+00:18:20.280 I've never takenmedication for this.
+00:18:22.202 That's why right now you seeme looking right in your eyes.
+00:18:24.660 What the hell is Hubermansaying right now.
+00:18:28.290 And that's why I don't feelbad for people who have ADHD,
+00:18:32.430 who have learning disabilities.
+00:18:34.260 And some are impossiblebecause you just can't.
+00:18:38.850 But a lot of them you can.
+00:18:41.040 But people don't want to gothrough the process of focus,
+00:18:45.210 of teaching yourselfhow to truly focus.
+00:18:47.460 This is where mymessage gets lost.
+00:18:49.770 It gets lost because I maysay MF or F because that's
+00:18:54.870 the passion thatcomes out of me.
+00:18:57.750 It takes everything forme to learn a sentence.
+00:19:02.240 So when I speakabout David Goggins,
+00:19:04.510 I can't speak about DavidGoggins in a way that's
+00:19:07.030 just calm and cool.
+00:19:09.160 Because when I wakeup, I know the journey
+00:19:11.230 that it takes for meto find my greatness.
+00:19:13.090 And it's hard.
+00:19:15.220 Nothing is easy.
+00:19:17.140 Nothing just like, oh, Iwake up, and I just do this
+00:19:19.810 or I do that or it just--no, I watch people every day
+00:19:23.350 go through life,and it's so easy.
+00:19:25.690 For me to be where I'm attoday, it takes every bit of me.
+00:19:30.200 So when I speak about it,and as I get going here,
+00:19:33.130 you'll start seeing me--the tempo will rise.
+00:19:35.920 The passion will come outbecause I'm back there.
+00:19:38.920 I'm doing what I do everyday to become a human being.
+00:19:41.900 And so nothing is easy.
+00:19:44.080 Like running is running.
+00:19:45.940 It sucks.
+00:19:46.870 But you have a choice to make.
+00:19:48.740 Do you want to sit down and goback to that guy you once were?
+00:19:52.300 No.
+00:19:53.230 So this is what it takes.
+00:19:55.690 It takes thatmisunderstanding of people.
+00:19:58.150 And they'll never get it becausethey were never David Goggins.
+00:20:01.210 So that is what it takesfor me to do what I do.
+00:20:03.700 It may take yousomething differently.
+00:20:05.600 So for me, everythinghas to be in the study.
+00:20:07.760 Everything has to be into this.
+00:20:08.680 Everything has tobe in-- everywhere
+00:20:10.180 I am it has to be there,me, focused where I am.
+00:20:13.330 That's why you'remy second podcast
+00:20:15.010 I've done since Rogan,since the book came out.
+00:20:17.360 I don't have time for that shitbecause if I want to be great,
+00:20:21.080 I'm not trying to maximize moneyor maximize people knowing me.
+00:20:25.750 I do these things becausemaybe someone out there will
+00:20:29.020 understand me and get it andsay, I can grow from this guy,
+00:20:33.490 and others just won't.
+00:20:35.460 ANDREW HUBERMAN: Soundslike friction is something
+00:20:37.710 you're very familiar with.
+00:20:39.300 It's a word just I feellike is like cast above us
+00:20:41.850 right now in bold face,highlighted, underlined
+00:20:44.100 letters.
+00:20:44.680 DAVID GOGGINS:Friction is growth.
+00:20:45.615 ANDREW HUBERMAN: Friction,like you're up in the morning.
+00:20:48.150 And I imagine David Gogginsgoing to the coffee maker,
+00:20:51.510 stretching out, goodmorning, sunshine.
+00:20:53.430 And you're telling me fromeyelids open there's friction.
+00:20:57.582 DAVID GOGGINS: Yes, and thatis the thing that people
+00:20:59.790 don't-- they don't fucking get.
+00:21:02.320 The biggest misunderstandingabout David Goggins
+00:21:04.630 of all time--
+00:21:05.860 it's like whether youbelieve in God or not--
+00:21:07.930 I do-- he put this lab rat,which is me, on this planet
+00:21:14.000 and said let me fuckingsee what a beat up,
+00:21:18.140 abused kid who can barelylearn, barely learn,
+00:21:23.300 who has a twisted body, messedup genetics, sickle cell, this
+00:21:28.250 and that, let megive him everything
+00:21:31.160 that pretty much disqualifiesyou from the military.
+00:21:33.950 But back then, it wasn't as--and let's put him in this
+00:21:38.030 and see what comes out of it.
+00:21:39.810 So to do that, friction--
+00:21:42.260 you don't wake upin the morning time
+00:21:43.910 and go to the coffee maker.
+00:21:45.350 Matter of fact, sometimesyou don't even sleep.
+00:21:47.670 What it requiresis when I'm at--
+00:21:50.090 2 o'clock-- it's 2o'clock in the morning.
+00:21:52.810 And my brain is thinkingabout a fucking drug.
+00:21:55.270 And I got to get upand look in my book
+00:21:57.460 to see what that drugis, how I remember it.
+00:22:00.490 And this is every dayof my fucking life.
+00:22:04.370 That's why when I train afighter or I train someone,
+00:22:06.760 I'm like, you have no fuckingidea how great you really
+00:22:09.310 are because you areusing such minimal,
+00:22:14.338 minimal of what you have.
+00:22:16.730 And if people can learn tofocus, this is what's possible.
+00:22:21.530 While it may notbe pretty-- like
+00:22:23.367 people want to do adocumentary on me.
+00:22:24.950 I go no.
+00:22:26.526 I don't want to doa documentary on me
+00:22:28.980 because I will have normaleveryday people picking me
+00:22:32.340 apart.
+00:22:33.510 Oh, his life is miserable.
+00:22:35.490 Who wants to live like that?
+00:22:38.160 It's crazy how he-- it'salmost like he's sick.
+00:22:40.620 He's psychotic.
+00:22:41.700 
+00:22:44.620 The most frustratingthing in the world for me
+00:22:46.770 is when normal peoplejudge a man like myself
+00:22:50.460 on what it really takes toextract greatness from nothing.
+00:22:57.620 It takes every bit of who youare if you choose that route.
+00:23:02.200 If you don't, Merry Christmas,do what you got to do.
+00:23:06.420 But, yeah, all thesethings for me--
+00:23:09.825 like I told you, man, I'mgoing to keep it real.
+00:23:12.180 I'm not coming here to talkabout perform without purpose
+00:23:18.150 because I go through--
+00:23:19.680 when I write thesebooks, I go through,
+00:23:22.170 I try to dumb downDavid Goggins.
+00:23:25.180 How can I give normalpeople-- and I'm normal.
+00:23:28.240 But I found something thatmost don't want to find.
+00:23:31.000 How can I speak topeople and give them
+00:23:33.190 something from this crazypsychotic brain that I've
+00:23:36.590 developed?
+00:23:37.090 How can I give them that?
+00:23:38.270 So I sit down withJennifer for years
+00:23:41.170 and write down performwithout purpose,
+00:23:44.320 callus your mind, armoryour mind, the cookie jar,
+00:23:48.940 the accountability mirror, shitthat people can fucking use
+00:23:52.150 in their lives.
+00:23:53.110 No, no, I'm glad it helps you.
+00:23:57.230 But the barbaric life that Ilive that you have to live,
+00:24:02.780 the almost obsession thatyou must have to be great,
+00:24:06.110 you can't put that shitin a fucking book, bro.
+00:24:08.900 You can't put in a book.
+00:24:10.085 You can't.
+00:24:11.310 You can't write about it.
+00:24:12.920 ANDREW HUBERMAN: Ithas to be experienced.
+00:24:13.850 DAVID GOGGINS: It hasto be experienced.
+00:24:15.517 And you can't even--
+00:24:16.640 after you experience it,to write it in the book,
+00:24:21.070 it would seem like heneeds to be locked up.
+00:24:24.157 ANDREW HUBERMAN: Too gory.
+00:24:25.240 DAVID GOGGINS: It's too gory.
+00:24:26.080 Doesn't make sense fora guy that everything,
+00:24:28.150 every second of theday he is trying
+00:24:31.840 to extract more from something.
+00:24:34.890 He's constantly thinking.
+00:24:36.450 He's constantly,constantly disciplined,
+00:24:38.460 never going off the path.
+00:24:40.050 Whatever is injured onhim, he figures away.
+00:24:43.410 It's a conquerors mindset.
+00:24:46.740 And very few people, if any, canreally understand what that is.
+00:24:52.610 Like I'm almost 50.
+00:24:55.920 And I've been this wayfor almost 30 years.
+00:24:58.830 Like what do you do for fun?
+00:25:02.520 These questions,I don't get them.
+00:25:04.460 I don't understand them.
+00:25:05.460 I don't-- so yeah.
+00:25:06.447 ANDREW HUBERMAN: I getasked that sometimes,
+00:25:08.280 what do you do for fun.
+00:25:08.860 I start listing off all thisstuff like podcasting, reading,
+00:25:11.700 working out.
+00:25:13.650 So some of that resonates.
+00:25:15.060 But I think what's sotruly unusual about what
+00:25:19.390 you're describing, your processis that from go it's hard.
+00:25:25.660 And I have to ask was being 300pounds, having essentially--
+00:25:29.953 I'm using the wordsyou've described.
+00:25:31.495 DAVID GOGGINS: No, do it.
+00:25:32.110 ANDREW HUBERMAN:You've said it before.
+00:25:33.735 You had a tendency at onepoint in your life early
+00:25:35.890 on tell lies, try andget people's approval.
+00:25:38.485 DAVID GOGGINS: Lied my ass off.
+00:25:40.120 ANDREW HUBERMAN: Crazyhaircuts, attention seeking,
+00:25:43.420 and yet all of thattriggered something
+00:25:47.980 that now is extraordinary.
+00:25:52.890 Do you think thosehardships were
+00:25:56.010 necessary to flip the switch?
+00:25:58.445 DAVID GOGGINS: I don't knowif they were necessary,
+00:26:00.570 but it was somethingthat made me feel--
+00:26:04.260 I didn't feel good.
+00:26:06.380 It was easy.
+00:26:08.880 The brain that I wasgiven as a child,
+00:26:12.310 it was easy to gohome and think about,
+00:26:14.590 how do I want tobe a freak today?
+00:26:17.150 How do I want to show up toschool today and be a freak?
+00:26:19.730 It didn't require me going homeand opening a book up saying,
+00:26:23.600 it's going to take me all yearto learn this fucking page.
+00:26:26.510 So instead oflearning that page,
+00:26:29.280 I learned how tobecome a character.
+00:26:33.300 And maybe that characterthat I created,
+00:26:36.840 that 300 pound,insecure guy that
+00:26:39.930 used to fake it tillI make it type of guy,
+00:26:43.335 let me become yourfriend, let me lie to you
+00:26:45.810 until you like me type of guy--
+00:26:48.910 when you have any manhood,womanhood, a human being,
+00:26:55.380 a soul, a spirit, any--
+00:26:58.545 I must have just this muchpride because that's exactly
+00:27:02.370 what opened the door for me.
+00:27:03.720 Because every day,you were a character.
+00:27:05.430 Every day, you were a clown.
+00:27:06.597 Every day, you opened thatSpanish book or that science
+00:27:11.400 book or English book,and you looked at it.
+00:27:13.710 It looked like aforeign language.
+00:27:17.025 And you're saying,where do I start?
+00:27:20.200 Where do I start?
+00:27:21.820 And, obviously,it was necessary.
+00:27:24.258 The more I talk about it, itwas necessary because what
+00:27:26.550 happened is I becamehaunted by the mere fact
+00:27:31.140 that this is my existence.
+00:27:33.540 And you got to live with that.
+00:27:35.895 And I lived with itfor a lot of years.
+00:27:38.050 And so I sat back andsaid, OK, all right,
+00:27:41.370 I know what this takes.
+00:27:42.600 And when you sit back,as fucked up as I was--
+00:27:46.780 and I had a laundrylist, a table
+00:27:50.650 like this of what Ihave to do to become
+00:27:53.170 just a human being thatcan make ends meet,
+00:27:57.280 that can make $1,000 a month.
+00:27:59.080 Just to get there was like,oh my god, dude, like how--
+00:28:03.850 I'm 16, 17, I can't read.
+00:28:06.440 I can't write.
+00:28:09.580 Oh my god, I'm sobehind the power curve.
+00:28:11.530 And my brain is aboutbeing depressed.
+00:28:13.810 And my dad beat--my mom's not home.
+00:28:15.490 And kids are callingme nigger at school.
+00:28:17.830 And I'm like, oh my god,man, what the fuck do I do?
+00:28:21.950 And it wasn't like someonecame around and said,
+00:28:23.950 hey, man, you can do this.
+00:28:26.890 This is all me.
+00:28:28.810 Some people want to know wheredoes this cold man come from.
+00:28:32.170 I'm not trying to be cold.
+00:28:34.690 It's the reality of my life.
+00:28:36.520 It's the reality of alot of people's lives.
+00:28:39.260 And so, yeah, that had tohappen for me to be haunted,
+00:28:43.930 to be haunted, topull out, to extract
+00:28:46.330 the guy that I am today.
+00:28:47.680 That haunting is somethingthat's still there today
+00:28:51.460 because no matterhow much you improve,
+00:28:53.500 no matter how much youchange who you are,
+00:28:57.180 it's not permanent.
+00:28:59.260 You don't just wake upand say, oh my god, man,
+00:29:03.135 you're David Goggins.
+00:29:04.410 You break records.
+00:29:05.320 You do this.
+00:29:05.820 You do that.
+00:29:06.400 People want to know, how areyou able to just be so hard?
+00:29:12.000 Because I never turnthe fucking thing off.
+00:29:14.320 Because once it turnsoff, I go right back
+00:29:17.810 to the David Goggins that is.
+00:29:19.940 And that's the guy that I'mconstantly fighting every day.
+00:29:23.150 And it's a choice.
+00:29:24.900 And that choice makesyou misunderstood.
+00:29:27.200 It makes you crazy.
+00:29:28.340 That's why I hatefucking social media.
+00:29:31.280 In 2013, people wantedme to write my book.
+00:29:35.460 I did it in 2018.
+00:29:37.230 Took five years.
+00:29:39.010 And the reason whyI didn't do it--
+00:29:40.750 I sat at the table,and Jennifer was there.
+00:29:42.780 This was before shestarted working for me,
+00:29:45.300 I started datingher or whatever.
+00:29:47.050 And all these people were there.
+00:29:48.840 And they're like, man, yougot to go on social media.
+00:29:51.600 And I was like, fuck you, man.
+00:29:54.630 It's poison.
+00:29:56.070 It's poison because I knewwhat I did to get where I am.
+00:30:00.270 And I'm going tohave these people,
+00:30:01.860 these normal, everydaypeople, fat, lazy,
+00:30:06.870 exactly who I was judging me.
+00:30:11.020 Because I know itbecause I was once them.
+00:30:13.630 All my hard work,all my dedication,
+00:30:15.610 I'm going to havesome normal dude get
+00:30:17.830 his little brownie, his littleDing Dong, Ho Ho, Twinkie,
+00:30:20.950 sit there with hiscoffee picking me apart.
+00:30:24.760 Oh, he must be unhappy.
+00:30:27.070 Do you know how hard itis to put these shoes
+00:30:29.980 on every damn morning?
+00:30:30.940 And I'm gonna haveyou pick me apart?
+00:30:33.670 So, yeah, there's somuch that goes into this
+00:30:39.970 that I was like fuck this.
+00:30:42.340 I never wantedanything to do with it.
+00:30:44.920 So anyway.
+00:30:48.620 ANDREW HUBERMAN: I'mnot a psychologist.
+00:30:50.290 But knowing your storyfrom what you've written,
+00:30:53.180 what you've saidon social media,
+00:30:54.850 and elsewhere, podcasts andhere now especially, it's
+00:30:58.450 amazing to me, and,frankly, it pulls
+00:31:00.975 at my heartstringsa little bit I
+00:31:02.350 realize that's not whatyou're trying to do
+00:31:04.142 but that in the course of yourchildhood and in your young
+00:31:07.480 adulthood that no one evergot between you and the world.
+00:31:11.350 I forget where I heard itthat if a kid has just one
+00:31:14.380 person that believes in them--
+00:31:16.060 and I had my trialsand tribulations.
+00:31:17.830 But I had greatcoaches, great mentors.
+00:31:20.260 I attached to them.
+00:31:21.440 I found them if theydidn't necessarily find me.
+00:31:23.800 But I'm realizing that yoursituation was no one's ever
+00:31:28.360 said, hey, I'm going tostand here next to you
+00:31:30.340 or get in front ofyou, put a shield up.
+00:31:33.880 And so it's almost likeyou've got these different--
+00:31:39.370 it's all you, but there'sversions of yourself--
+00:31:41.830 that like you knew socialmedia-- like I don't know
+00:31:44.500 that I have the wherewithalin 2013 '14, '15, '16,
+00:31:47.610 '17 to get in frontof myself while doing
+00:31:50.570 all this because I've alreadygot so much going on in here.
+00:31:53.030 Is that about right?
+00:31:53.952 DAVID GOGGINS: That is right.
+00:31:55.160 But I had developeda lot of anger.
+00:31:57.510 And I still have it.
+00:31:58.640 And it will never go awayfor the normal human beings
+00:32:02.660 of this world because whenyou put yourself in the sewer
+00:32:06.550 like I was in-- and please,if someone saved me,
+00:32:09.880 come out and announceit to the world.
+00:32:12.970 There was no one.
+00:32:14.820 There's no one.
+00:32:16.050 So when you know that--
+00:32:18.090 and then I'msitting at the table
+00:32:20.070 with all these smartpeople who are telling
+00:32:21.960 me what to do and shit andguiding me through my life
+00:32:24.300 now when I'm 40fucking years old.
+00:32:27.420 It's 2000-- I don't know40-something years old.
+00:32:30.160 Now I'm 49.
+00:32:31.380 And I'm looking at them all.
+00:32:32.720 And they're nowtrying to guide me
+00:32:34.590 on what's right on this poison.
+00:32:39.130 And so, yeah, whatyou say is right.
+00:32:41.640 But for me, it wasmore of I know now.
+00:32:46.400 I don't need youto guide my future.
+00:32:50.150 I know what's good forme and what's bad for me.
+00:32:53.480 And for me, it took everybit of focus I could.
+00:32:56.550 And I know social media--
+00:32:57.890 that's why people love to go onthere because they want to show
+00:33:01.160 you the good side of life.
+00:33:05.260 I'm not teachinggood side of life.
+00:33:07.905 So I had to figureout a way when
+00:33:09.280 I came on 2016 of teachingyou what life really is
+00:33:14.860 for the majority of us is hell.
+00:33:17.520 And so while people love to showyou the cars, and the house,
+00:33:22.470 and the vacations andshit, all that's good.
+00:33:25.260 All that's happy.
+00:33:27.150 I'm going to show you theside that I know most of you
+00:33:30.090 are going through.
+00:33:31.320 And people hide very well.
+00:33:33.930 I don't want to hide anymore.
+00:33:35.610 I hid it for 24 fucking years.
+00:33:38.135 So that's why nowwhen I told you
+00:33:39.510 we can talk aboutwhatever you want
+00:33:41.490 because as human beings, thefirst thing we have to learn--
+00:33:46.330 I also stutteredreal bad growing up.
+00:33:47.895 So if you hear me stutterevery now and then,
+00:33:49.770 it's because that waspart of my life also.
+00:33:53.760 So it's funny.
+00:33:55.710 Human beings want toshow you the best side.
+00:33:57.660 And they want tohide the worst side.
+00:33:59.700 For me, I'm goingto teach you how
+00:34:01.800 to be vulnerable because that'sthe only way you fix yourself.
+00:34:05.650 You don't fix yourselfby coming out here
+00:34:07.720 and me selling yousome fucking books.
+00:34:09.830 That's why I don't have them.
+00:34:11.230 I forgot them.
+00:34:13.060 I'm glad people gotsomething from the book.
+00:34:16.480 I want you to learn thatthe only way you grow
+00:34:21.300 is how to look atyourself and say, OK,
+00:34:24.150 like I did, table longer thanthis, what the fuck I have
+00:34:28.150 to do to get somewhere?
+00:34:30.190 There was nothing goodon there, nothing.
+00:34:32.985 Yeah, I lovedplaying basketball.
+00:34:34.360 I left that out.
+00:34:35.500 That's something I love to do.
+00:34:37.340 I don't care about that.
+00:34:38.409 That didn't makethe fucking list
+00:34:40.449 because the listthat I had to live by
+00:34:42.670 was the very list that wasgoing to get me at this table
+00:34:45.460 with you to talk to you tothe normal human beings, which
+00:34:50.630 I once was, about how you canget somewhere and how it looks.
+00:34:55.699 It looks very ugly.
+00:34:58.530 There's no fucking passion.
+00:35:00.450 There's no fucking motivation.
+00:35:02.250 There's no, oh mygod, man, I fucking--
+00:35:05.010 no, it's every day ofyour life just doing,
+00:35:11.110 no passion, no discipline, nomotivation, all these words.
+00:35:15.580 I hate that so many peoplefucking use these words now
+00:35:17.830 because it's watered.
+00:35:20.260 Someone sitting inthe room by themselves
+00:35:22.390 and they figure themselvesout and say, god, this
+00:35:24.490 is going to fucking suck.
+00:35:27.540 Where's passion whenyou're 300 pounds?
+00:35:31.290 Where's the motivation whenyou can't read and write?
+00:35:33.720 Where is it?
+00:35:34.860 So how did this happen?
+00:35:36.850 I just fucking did.
+00:35:38.700 I just did.
+00:35:40.123 I said maybe at theend of this journey,
+00:35:41.790 there will besomething there for me.
+00:35:43.332 If not, I can read.
+00:35:46.140 If not, I'm 185 fucking pounds.
+00:35:50.150 There was no magic potion.
+00:35:52.020 There was no, oh, let me wakeup and look at some shit.
+00:35:55.410 No.
+00:35:56.130 All those words are overused.
+00:35:58.350 They're bullshit.
+00:35:59.850 It's all bullshit.
+00:36:01.290 Just do.
+00:36:02.550 You're living.
+00:36:03.970 How do you want to live?
+00:36:05.220 How do you want to die?
+00:36:06.630 How do you want tofucking be remembered?
+00:36:09.810 That's it.
+00:36:11.040 That's it.
+00:36:12.420 Period.
+00:36:13.718 ANDREW HUBERMAN: Asmany of you know,
+00:36:15.260 I've been taking AG1daily since 2012.
+00:36:17.792 So I'm delighted that they'responsoring the podcast.
+00:36:20.000 AG1 is a vitaminmineral probiotic drink
+00:36:22.653 that's designed to meet allof your foundational nutrition
+00:36:25.070 needs.
+00:36:25.570 Now, of course, I try to getenough servings of vitamins
+00:36:28.010 and minerals through whole foodssources that include vegetables
+00:36:30.710 and fruits every day.
+00:36:31.880 But, oftentimes, I simplycan't get enough servings.
+00:36:34.550 But with AG1, I'm sure to getenough vitamins, and minerals,
+00:36:37.800 and the probiotics that I need.
+00:36:39.480 And it also contains adaptogensto help buffer stress.
+00:36:42.470 Simply put, I always feelbetter when I take AG1.
+00:36:45.380 I have more focus andenergy, and I sleep better.
+00:36:47.960 And it also happensto taste great.
+00:36:50.120 For all thesereasons, whenever I'm
+00:36:51.650 asked if you could take justone supplement what would it be,
+00:36:54.680 I answer AG1.
+00:36:56.330 If you'd like to try AG1, go todrinkag1.com/huberman to claim
+00:37:01.370 a special offer.
+00:37:02.490 They'll give youfive free travel
+00:37:04.070 packs plus a year'ssupply of vitamin D3, K2.
+00:37:07.040 Again, that'sdrinkag1.com/huberman.
+00:37:10.910 The word haunted isringing in my head.
+00:37:13.910 DAVID GOGGINS: Yep.
+00:37:15.845 ANDREW HUBERMAN: I thinkit's such a powerful word.
+00:37:17.970 DAVID GOGGINS: Yep.
+00:37:18.780 ANDREW HUBERMAN:Because I was about to m
+00:37:21.030 it seems like a huge partof your process, maybe
+00:37:24.000 the entire process, isit's all stick no carrot,
+00:37:27.540 you talk about the carrot,the positive thing.
+00:37:29.800 And then there's the stick, thething you're trying to avoid.
+00:37:32.400 I feel like it's-- the wayit's landing for me is it's all
+00:37:38.100 stick and gas pedal.
+00:37:39.068 DAVID GOGGINS: That's it.
+00:37:40.110 ANDREW HUBERMAN:There's no carrot.
+00:37:41.790 You're not imagining, oh,when I'm a paramedic, when
+00:37:44.430 the book is published.
+00:37:45.600 And, obviously, youset those goals,
+00:37:47.100 and you make those targets.
+00:37:48.480 But it's all stick.
+00:37:49.988 DAVID GOGGINS: All stick.
+00:37:51.030 ANDREW HUBERMAN: No carrot.
+00:37:52.155 DAVID GOGGINS: Think about that.
+00:37:54.260 I'm waking upright now studying.
+00:37:56.720 Like I have a test tomorrow.
+00:37:59.120 I already passedthe fucking test.
+00:38:01.730 Think about that.
+00:38:03.410 Every day in my life,that's what I must do just
+00:38:06.370 to retain what I learned.
+00:38:09.010 Four hours plus a day, Igo through and do that.
+00:38:13.430 There's no stick.
+00:38:14.480 Or there's only a stick.
+00:38:16.200 There's never beena carrot, which
+00:38:18.320 is why when I speak topeople, I have to figure out
+00:38:25.190 a way to resonate with them.
+00:38:27.950 Because all I wantto say to them
+00:38:30.020 is let me teach you thereal life, how it really is.
+00:38:35.512 The reason why you're a loserand the reason why you're not
+00:38:37.970 fucking making it andthe reason why you're
+00:38:40.220 trying to go to all these--
+00:38:41.370 I go to all thesefucking conventions,
+00:38:42.953 speak all the fucking time.
+00:38:44.808 I look in the fucking audience.
+00:38:46.100 And these peoplesign up, sign up,
+00:38:48.950 sign up fucking everyyear go to a convention,
+00:38:50.950 thinking they're going to learnsomething fucking different.
+00:38:53.450 No, you're lazy.
+00:38:55.700 You know exactly what todo, exactly what to do.
+00:38:58.850 Because even me in my stateof I can't read and write,
+00:39:03.050 I knew exactly what to do.
+00:39:06.080 It just sucks doing it.
+00:39:08.260 It sucks to do it.
+00:39:10.510 It sucks to wake up everymorning of your life
+00:39:13.000 and say, god, man,I'm not smart.
+00:39:16.580 So guess what I got to do.
+00:39:18.310 I got to study the same shitthat I got one of the highest
+00:39:21.610 scores in the nation on anddo it again, and do it again,
+00:39:26.480 and do it again.
+00:39:27.180 It's not just there.
+00:39:28.660 It's not just therepermanently for me.
+00:39:30.930 So, yeah, it's all stick.
+00:39:33.150 It's all stick.
+00:39:35.980 The only carrot you haveis like maybe, maybe.
+00:39:42.500 Because whenever I take thesetests that are real hard,
+00:39:45.770 the back of my brainis like a good chance
+00:39:48.220 you're not going tomake it, Goggins.
+00:39:50.230 This ain't you, bro.
+00:39:52.980 This ain't you.
+00:39:53.730 You weren't born like this.
+00:39:55.750 This ain't you.
+00:39:56.680 The real you, bro--
+00:39:58.230 study all you want to.
+00:39:59.160 But the second thatfucking computer
+00:40:00.720 comes on with 150 questions,this ain't you, man.
+00:40:05.560 And somehow, comes back.
+00:40:07.360 I passed.
+00:40:08.550 I passed again, passed again.
+00:40:11.010 But that real me backhere every fucking time
+00:40:14.130 is saying that ain't you, bro.
+00:40:17.925 That ain't you.
+00:40:19.170 And I have tooutwork that voice.
+00:40:22.950 When I'm takingthat test and I get
+00:40:24.600 to a question I don'tfucking know the answer,
+00:40:26.730 I'm like fuck, man.
+00:40:27.810 And then say, seeI told you, man.
+00:40:30.916 That ain't you.
+00:40:33.030 You're 300 pounds, man.
+00:40:34.170 You sit at home.
+00:40:34.837 You figure out howto do your hair.
+00:40:36.870 That's what you do,how to come to school
+00:40:38.940 with the reversebaldness when you're 16.
+00:40:42.756 That's you.
+00:40:44.400 So there is no getout of jail free card.
+00:40:49.480 This is why I say stay hard.
+00:40:51.520 Because when youweren't given the gifts,
+00:40:54.070 the only thing you cando in life is stay hard.
+00:40:58.180 And I know peoplecannot stand me.
+00:41:01.090 They can't stand this talk.
+00:41:04.500 This is all you can do.
+00:41:07.530 There's no magic pillor a magic potion.
+00:41:10.920 All you can do isoutwork the man
+00:41:14.370 that God createdor woman in you.
+00:41:17.370 And what that lookslike is unfun.
+00:41:20.940 That's why I said, do notdo a documentary on me
+00:41:24.920 because people willnot see the truth.
+00:41:27.650 They will see whatthey want to see is
+00:41:29.510 I don't want to live like that.
+00:41:31.680 Good, good.
+00:41:33.620 And you will liveexactly the way
+00:41:35.330 you live now,questioning who you are,
+00:41:38.060 wondering what ispossible, wondering
+00:41:40.670 what you are capable of doing.
+00:41:42.620 That's how that looks or youcan be me, which am I happy?
+00:41:48.090 I don't know.
+00:41:48.635 Never really thought about it.
+00:41:50.002 Don't really care aboutit because all I really
+00:41:51.960 cared about was when I lookedin that fucking mirror,
+00:41:54.168 I saw a piece of shit.
+00:41:55.650 Happiness wasn't on the mirrorat 16 or when I was 300 pounds.
+00:41:59.780 It wasn't like, I'mlooking for happiness.
+00:42:02.310 No, I'm looking at myself inthe mirror and say, all right,
+00:42:05.340 motherfucker, youdid it again today.
+00:42:08.150 You're a bad boybecause that shit sucks.
+00:42:11.920 I have about a couple of minutesof that that I got the carrot.
+00:42:16.182 The second I lay down andgo to bed, the carrots gone
+00:42:18.390 because I'm waking up allthrough the night to check
+00:42:21.520 the work I did that day.
+00:42:24.430 Did I get this drug right?
+00:42:25.835 Did I get this right?
+00:42:26.710 Did I get that right?
+00:42:28.620 What did I do?
+00:42:29.400 Oh my god, fuck, I'malready losing it.
+00:42:33.550 Stick.
+00:42:35.420 ANDREW HUBERMAN: Thatstick's haunting you.
+00:42:37.760 DAVID GOGGINS: Haunting me.
+00:42:38.090 ANDREW HUBERMAN: It'sfollowing you around.
+00:42:39.882 So no picture ofJordan on the wall.
+00:42:41.630 You're not listening toYouTube inspiration video.
+00:42:43.910 DAVID GOGGINS: No.
+00:42:44.660 ANDREW HUBERMAN: Those wouldbe all your voice anyway.
+00:42:46.910 [LAUGHTER]
+00:42:47.540 You're not listening toyour top 10 favorite songs
+00:42:50.780 just to get rolling and thenlace the shoes, hit the books.
+00:42:54.305 It's all in here.
+00:42:55.203 DAVID GOGGINS: All in there.
+00:42:56.370 I used to do thatwhen I was fat.
+00:42:58.130 Rocky, I mean,that was my thing.
+00:43:01.550 Round 14 was my thing.
+00:43:03.180 And as I got older and older andolder, that started to go away.
+00:43:09.720 And I started to create--
+00:43:13.570 I had all these peoplethat I used to watch.
+00:43:15.630 Rocky was one, Barnes,Elias from "Platoon,"
+00:43:21.360 Jack from "A Few Good Men" whenhe's on the stand going crazy.
+00:43:25.680 I saw a lot of thesecharacters that I looked at
+00:43:28.500 and I was like, man, Iain't got none of that.
+00:43:31.210 But they were characters.
+00:43:33.730 After a while, I liveda life so disciplined
+00:43:38.510 that every bodythat I once looked
+00:43:40.850 to, these fake characters,I built that as a man.
+00:43:46.260 And when I was younger, Ihad this image in my mind
+00:43:50.070 of what does a manlook like to me?
+00:43:52.900 And I got all these peoplewho are badasses, characters.
+00:43:58.120 And in my mind, I became that.
+00:44:01.820 And that's what keptme going a lot was
+00:44:04.580 I had this pipe dream ofbecoming a little bit of this
+00:44:07.010 and a little bit ofthat because when
+00:44:08.552 you have no parentsraising you and you
+00:44:11.390 have no role models growingup, it's not daydreaming.
+00:44:16.970 You start to create a realitylike, mm, maybe I can be that.
+00:44:25.920 And after becomingthis guy, that
+00:44:31.280 is the biggest thing Ican ever do in my life is
+00:44:33.280 I became that guy.
+00:44:35.170 That I once looked atall these, guys and now
+00:44:37.130 I look at myself like, god,who the fuck can do that?
+00:44:39.940 I can.
+00:44:41.410 But what it takesis a discipline
+00:44:43.750 that no one can ever even--
+00:44:48.100 they don't understand it.
+00:44:49.398 They don't understand it.
+00:44:50.440 But everybody hasthe ability to do it,
+00:44:52.770 but they just don't want to.
+00:44:53.990 They want to keepasking questions
+00:44:55.430 and keep going to seminars.
+00:44:57.540 And the greatnessis right in you.
+00:44:59.730 And that's why once again--
+00:45:00.990 I say this a million times here,I do not feel sorry for you.
+00:45:04.810 I will not sugarcoatwhat I'm going
+00:45:07.350 to say to you becauseall of you know
+00:45:09.870 what I'm saying is the truth.
+00:45:12.460 Everybody knows it's the truth.
+00:45:14.525 This is what it looks like.
+00:45:15.650 And you know it too.
+00:45:16.660 You know it too.
+00:45:18.043 If you ain't got nothing, I hateto tell you what it looks like.
+00:45:20.710 It's ugly.
+00:45:21.710 It's not a documentary.
+00:45:22.970 It's not an HBO special.
+00:45:24.310 You ain't going towatch me like, hey, man,
+00:45:25.420 you guys gotta watch this.
+00:45:26.290 No, it's like, oh, god, thislooks like a train wreck.
+00:45:28.700 It's like a nightmare.
+00:45:29.200 This looks like this guy's got--no, that's what it looks like.
+00:45:32.050 Hard work looks horrible.
+00:45:34.420 It's not motivating.
+00:45:36.040 It's not motivating at all.
+00:45:37.738 It ain't like Rocky round 14where he gets knocked down
+00:45:40.030 and goes like thisto Apollo Creed.
+00:45:42.130 Looks like a man beingstuck in a fucking dungeon.
+00:45:45.940 And there's no fucking way out.
+00:45:48.550 But you have the fucking key.
+00:45:49.855 
+00:45:52.650 But you refuse to use it.
+00:45:55.190 And that's nothingmotivating about that.
+00:45:57.520 So, yes, no documentaryon David Goggins.
+00:46:00.587 ANDREW HUBERMAN: The real life--
+00:46:01.920 DAVID GOGGINS: The real life.
+00:46:02.190 ANDREW HUBERMAN: --DavidGoggins is the documentary.
+00:46:04.965 It's already being written.
+00:46:07.280 You're it.
+00:46:08.210 DAVID GOGGINS: Right.
+00:46:08.570 ANDREW HUBERMAN: Yeah, I'm goingto share a little neuroscience
+00:46:10.820 tidbit.
+00:46:11.450 DAVID GOGGINS: Love it.
+00:46:11.690 ANDREW HUBERMAN:But I think it's one
+00:46:13.232 that you'll appreciate.
+00:46:14.630 Most people don'tknow this, but there's
+00:46:16.970 a brain structure called theanterior mid-cingulate cortex.
+00:46:20.810 As we pointed outbefore, that's a noun.
+00:46:22.590 It's a name.
+00:46:22.940 It doesn't mean anything.
+00:46:23.982 We could call itthe Cookie Monster.
+00:46:26.955 But what's interestingabout this brain
+00:46:28.580 area is there arenow a lot of data
+00:46:31.190 in humans, not some mouse study,showing that when people do
+00:46:36.570 something they don'twant to do like add three
+00:46:39.750 hours of exerciseper day or per week
+00:46:43.290 or when people who are tryingto diet and lose weight
+00:46:46.050 resist eating something,when people do anything
+00:46:49.820 that they, and thisis the important part,
+00:46:51.570 that they don't want to do,it's not about adding more work.
+00:46:54.810 It's about adding more workthat you don't want to do.
+00:46:58.200 This brain area gets bigger.
+00:47:00.055 Now here's what's especiallyinteresting about this brain
+00:47:02.430 area to me.
+00:47:03.037 And by the way, I'monly learning this
+00:47:04.620 recently because it's new data.
+00:47:07.080 But there's a lot of it.
+00:47:08.700 The anteriormid-cingulate cortex
+00:47:11.720 is smaller in obese people.
+00:47:14.850 It gets bigger when they diet.
+00:47:17.430 It's larger in athletes.
+00:47:20.610 It's especiallylarge or grows larger
+00:47:23.910 in people that seethemselves as challenged
+00:47:27.360 and overcome some challenge.
+00:47:30.630 And in people thatlive a very long time,
+00:47:35.110 this area keeps its size.
+00:47:38.620 In many ways,scientists are starting
+00:47:40.750 to think of the anteriormid-cingulate cortex not just
+00:47:43.540 as one of the seats ofwillpower but perhaps actually
+00:47:48.430 the seat of the will to live.
+00:47:50.507 DAVID GOGGINS: See,now we're talking.
+00:47:52.090 ANDREW HUBERMAN:And when I learned
+00:47:52.870 about the anteriormid-cingulate cortex,
+00:47:54.610 I was like almostout of my seat.
+00:47:55.997 And I've been in theneuroscience game
+00:47:57.580 since I was 20.
+00:47:58.585 DAVID GOGGINS:Now we're talking.
+00:47:59.140 ANDREW HUBERMAN:We're the same age.
+00:47:59.860 And I was so pumped because I'veheard of the amygdala, fear,
+00:48:02.440 prefrontal cortex.
+00:48:03.490 It's planning an action.
+00:48:04.870 I could tell you everybrain area and every--
+00:48:06.852 I teach neuroanatomyto medical students.
+00:48:08.560 But when I startedseeing the data
+00:48:11.110 on the anterior mid-cingulatecortex, I was like, whoa,
+00:48:16.160 this is interesting.
+00:48:18.110 And all the datapoint to the fact
+00:48:20.360 that we can build this area up.
+00:48:22.940 But that as quicklyas we build it up,
+00:48:25.460 if we don't continue to investin things that are hard for us,
+00:48:29.060 that we don't want todo-- that's the part that
+00:48:31.910 feels so Goggin-esque to me,that we don't want to do.
+00:48:35.942 Like if you love the ice bath--yeah, I love the ice bath--
+00:48:38.400 and you go from 1minute to 10 minutes,
+00:48:40.220 guess what, your anteriormid-cingulate cortex did not
+00:48:42.705 grow.
+00:48:43.205 DAVID GOGGINS: None.
+00:48:44.038 ANDREW HUBERMAN: But ifyou hate the cold water,
+00:48:46.340 if you're afraid of drowningand you get into water
+00:48:49.580 and put your headunder and survive,
+00:48:54.290 then the anterior mid-cingulatecortex gets bigger.
+00:48:56.820 But if you don't do it the nextday or if you do it the next
+00:48:59.780 day and you enjoy it because,hey, hey, I did it yesterday,
+00:49:02.480 woo-hoo, happy me, MerryChristmas as you would say--
+00:49:04.695 DAVID GOGGINS: Right.
+00:49:05.570 Merry Christmas.
+00:49:06.140 ANDREW HUBERMAN: --guesswhat, the anterior
+00:49:07.932 mid-cingulate cortexshrinks again.
+00:49:10.370 To me, this is one of themost important discoveries
+00:49:12.860 that neuroscience hasever made because it's
+00:49:16.390 that I don't want to dosomething but do it anyway
+00:49:19.930 that grows this area.
+00:49:21.563 And it's almost like--
+00:49:22.480 I have a friend.
+00:49:23.147 He's been sober 30years from alcohol.
+00:49:25.360 And he always says, theamazing thing about addiction
+00:49:27.790 is there's a cure.
+00:49:29.860 The problem is it onlyworks one day at a time.
+00:49:32.870 And so you have torenew it every day.
+00:49:34.800 DAVID GOGGINS: That's right.
+00:49:35.050 ANDREW HUBERMAN: So the anteriormid-cingulate cortex to me--
+00:49:37.750 when I learned about it, twothings went off in my head.
+00:49:40.300 Whoa, this is super interesting.
+00:49:41.738 And, two, I got to tellDavid Goggins about this.
+00:49:43.780 And I waited until now--
+00:49:45.100 DAVID GOGGINS: I'm glad.
+00:49:46.100 ANDREW HUBERMAN: --to tellyou because I felt like, well,
+00:49:48.503 for obvious reasonsI wanted to tell you
+00:49:50.170 and I wanted to tell you here.
+00:49:51.420 DAVID GOGGINS: Well, Ilove that because that's
+00:49:54.400 how I've lived my entire life.
+00:49:55.700 I don't knowanything about that.
+00:49:57.200 But people go, man, youhave such a strong will.
+00:50:01.590 It's something that you build.
+00:50:03.240 Like I never forget I wason a podcast one time.
+00:50:05.590 And this dude goes you wereblessed with a strong mind.
+00:50:10.930 Like the hell areyou talking about I
+00:50:15.085 was blessed with a strong mind?
+00:50:17.440 That's something thatyou have to develop.
+00:50:20.390 You develop that overyears, decades of suffering
+00:50:25.890 and going back into the suffer.
+00:50:28.260 That's why a lot of people whograduate Navy SEAL training,
+00:50:31.770 they want to know--
+00:50:32.640 
+00:50:35.990 I talk about it veryopenly all the time.
+00:50:39.250 A lot of guys don't wantto go back into that water,
+00:50:42.880 don't want to go backinto the hard stuff.
+00:50:44.790 And maybe not-- anythinghard, anything hard
+00:50:47.730 in life, once you get throughit, it's like you become a POW.
+00:50:52.650 Like how many POWs you knowwant to go back to POW camp?
+00:50:55.500 None.
+00:50:56.910 When something sucksso bad in life--
+00:50:59.220 this is on this thatwe're talking about now--
+00:51:03.130 very few people want to go back.
+00:51:05.830 They're happy they graduated.
+00:51:09.840 I realized I'm the same way.
+00:51:12.190 I don't want to go back.
+00:51:14.780 I have to go back.
+00:51:16.860 I must go back because that isexactly where all the knowledge
+00:51:21.560 of my life exists was backthere in what you're exactly
+00:51:25.197 what you're talking about.
+00:51:26.280 Well, I didn't knowanything about this.
+00:51:28.250 But how I grew a will wasconstantly doing these things
+00:51:33.140 to now it's just life.
+00:51:37.350 I wake up.
+00:51:37.940 While it still sucks,it's just life.
+00:51:40.280 You don't sit backand like, oh my god.
+00:51:42.200 Like I have days Idon't want to do.
+00:51:44.010 But I know I'm going to do it.
+00:51:46.380 I know from yearsof just doing it.
+00:51:49.120 So that's beautiful.
+00:51:51.293 And this is why I cameon here with you today.
+00:51:53.210 And I'm glad that you're talkingabout this because human beings
+00:51:56.840 need to hear this.
+00:51:58.440 They need to stop hearingthese hacks on this and that.
+00:52:03.690 There's no fucking hack, bro.
+00:52:05.400 There's no fucking hack.
+00:52:06.820 Yeah, you may this and thatand saunas and all this shit
+00:52:11.190 that they-- yeah, it's great.
+00:52:13.680 There is no fucking life hack.
+00:52:16.350 To grow that thing--how do you grow it?
+00:52:19.050 Do it, and do it,and do it, and do it.
+00:52:23.340 That's the hack.
+00:52:24.600 The hack is goingto fucking suck.
+00:52:26.580 And that's what I realized.
+00:52:28.290 That's what I realized.
+00:52:29.850 That's why I wantedto come on here today.
+00:52:31.600 I didn't want tocome on here and talk
+00:52:33.183 about no fuckingpassion and purpose
+00:52:35.550 and how to get thefuck out of bed
+00:52:37.080 and how to hit afucking alarm clock,
+00:52:39.090 all this catchphrase bullshitbecause that wasn't how
+00:52:43.370 I lived, wasn't how I lived.
+00:52:46.260 I lived, I woke up likeevery human being does
+00:52:48.240 and goes fuck, man.
+00:52:49.650 I'm a fucking pieceof shit today.
+00:52:51.423 How the hell is thisgoing to work out for me?
+00:52:53.340 And you fight that.
+00:52:55.328 And you fight that.
+00:52:56.120 You don't override it.
+00:52:57.980 There's no override button.
+00:52:59.450 It's the conversationin your head.
+00:53:02.720 So how do you do that?
+00:53:04.430 We don't have enoughof these conversations
+00:53:06.410 about the real conversation thatevery human being is having.
+00:53:10.730 And they have no ideahow to get out of it.
+00:53:12.530 But they do is thatshit right there, man.
+00:53:16.170 You got to build your will.
+00:53:18.210 How you build your will?
+00:53:20.070 Exactly what you said, man.
+00:53:21.810 Exactly what you said.
+00:53:23.350 ANDREW HUBERMAN: Well,I feel like knowing
+00:53:25.290 the name of something,anterior mid-cingulate cortex,
+00:53:27.660 doesn't fundamentally change us.
+00:53:29.010 But one thing Ilike about biology
+00:53:31.890 is that willpower, if somebodyfeels they don't have it,
+00:53:36.225 feels like this thingthat other people have.
+00:53:38.100 But everybody, unlessthey're brain-damaged,
+00:53:40.950 like a hole through theirhead, has two anterior
+00:53:45.285 mid-cingulate cortex, oneon each side of their brain.
+00:53:48.030 Everyone has one.
+00:53:49.680 They have two.
+00:53:50.640 So I feel like it's just aquestion of opening the portal.
+00:53:55.990 And the portal-- again,I'm going to say 10 times,
+00:53:59.073 and forgive me--is I think people
+00:54:00.490 go, oh, I do hard things.
+00:54:01.930 I do sets to failure.
+00:54:03.340 And then I do forced reps.
+00:54:04.990 I love training with weights.
+00:54:06.310 I love doing sets to failure.
+00:54:07.650 I even like forced reps.
+00:54:08.650 But guess what?
+00:54:09.400 I like forced reps.
+00:54:10.600 So I'll tell you,they don't build
+00:54:12.880 my anterior mid-cingulatecortex because I like to do it.
+00:54:16.360 Anything you liketo do is not going
+00:54:18.730 to enhance thisaspect of willpower.
+00:54:20.770 And it seems so obviousonce you hear it.
+00:54:22.570 You kind of go, ohyeah, of course.
+00:54:24.370 But I think you reallyclose that loop for people
+00:54:29.330 when you share whatyou're sharing today
+00:54:32.870 and what you've sharedelsewhere before as well.
+00:54:34.880 When you're trying toexplain the friction
+00:54:36.630 is the critical ingredient.
+00:54:38.780 And I think people think,oh, if it's effort, well,
+00:54:40.930 then I'm getting better.
+00:54:41.930 That's part of it, necessary,but not sufficient,
+00:54:44.690 as we say in science.
+00:54:45.800 But the suck part, the haunt,being haunted, the stick,
+00:54:52.340 they're really unpleasant terms.
+00:54:53.828 These are probably the mostunpleasant terms we've ever
+00:54:56.120 used on this podcast.
+00:54:58.220 Those are the--those are the levers.
+00:55:01.377 Those are the gears.
+00:55:02.210 And without those, this thingthat you're talking about,
+00:55:05.390 David Goggins, as a verb--
+00:55:08.930 I sometimes make thejoke, but it's not a joke.
+00:55:11.720 Goggins is a name,and it's a verb.
+00:55:15.770 People go, I'm onto Goggins that.
+00:55:17.990 But that's, I think--
+00:55:20.140 again, I'm not a psychologist.
+00:55:21.390 But I think that's whatyou're talking about,
+00:55:23.265 the stick, thefriction, being haunted.
+00:55:26.100 It's the suck part that growsthis anterior mid-cingulate
+00:55:29.850 cortex.
+00:55:30.520 DAVID GOGGINS: Sonow you know why
+00:55:32.250 there's so many peoplethat fail in this world
+00:55:35.250 to figure out their purpose,their purpose in life.
+00:55:40.050 Where do I go?
+00:55:41.190 Because to grow that, now,you may not look like me,
+00:55:48.000 how my daily life looks.
+00:55:50.890 It don't look fun.
+00:55:53.700 Don't look fun.
+00:55:56.050 So it's a choice thatpeople have to make in life.
+00:55:59.880 But what's so funny about itis even the richest of rich,
+00:56:02.970 who have everything, theyalways ask me this question.
+00:56:07.100 I feel like I'mmissing something.
+00:56:10.850 I don't feel likeI'm missing shit.
+00:56:13.700 I don't have what you all have.
+00:56:15.980 But you will never inmy life hear me tell you
+00:56:20.160 I'm missing something.
+00:56:21.650 And everybody is.
+00:56:23.240 They're missing this feeling.
+00:56:26.310 I found it a long time ago.
+00:56:29.460 And I found it right therein that willpower thing.
+00:56:32.820 When you're nothing,nothing, and change yourself
+00:56:36.870 into something, like me, youcall it happiness, peace,
+00:56:43.890 whatever the fuckyou want to call it,
+00:56:47.530 people are missing exactly whatwent on with David Goggins.
+00:56:51.460 Why don't you smile?
+00:56:52.600 I do.
+00:56:53.680 I do.
+00:56:54.520 But I figured something out.
+00:56:56.180 That's why I am never--
+00:56:58.180 you never hear me say,I'm missing something.
+00:57:00.700 I found it years ago.
+00:57:02.480 You find it in the suck.
+00:57:06.360 You find it in the suck.
+00:57:07.380 And you find it repeatedlyin the suck to the point
+00:57:10.380 where you knowexactly who you are.
+00:57:12.400 Most people aremissing something
+00:57:13.950 because they don'tknow who they are.
+00:57:17.450 They never examined themselves.
+00:57:19.805 They've never done thisexperiment on themselves.
+00:57:23.180 The lab rat.
+00:57:24.170 We're all lab rats.
+00:57:25.460 But you're also the scientist.
+00:57:28.760 You create your own self.
+00:57:30.830 Most people aremissing something
+00:57:32.300 because there's somuch trapped in there.
+00:57:35.942 I don't even wantto say potential.
+00:57:37.400 I think that's a word--it's used out too much too.
+00:57:39.680 There's so much in you thatGod or whoever the hell
+00:57:42.020 you believe in or ifyou're an atheist in you
+00:57:44.840 that you have not unlocked,that you walk around
+00:57:48.890 with this gorgeous wife or greathusband and all this money.
+00:57:51.710 You're like, god, I feellike I'm missing something.
+00:57:54.230 Yeah, because it'sabout 75% of you
+00:57:58.040 is still fucking in there, stillchained up because you just
+00:58:03.500 didn't want to findyour willpower,
+00:58:05.540 didn't want to find yoursoul, your will, your heart,
+00:58:07.970 your determination,your guts, your courage.
+00:58:10.430 And what that lookslike, it looks scary,
+00:58:12.320 like you're littlescary lab that went in.
+00:58:14.870 Scary to wake up everyday and say, I'm stupid,
+00:58:18.145 but I'm going tofigure out a way
+00:58:19.520 to be smarter versus saying,man, I just can't do that.
+00:58:24.020 So you limit this box.
+00:58:25.720 So your box becomes sosmall of things you can do.
+00:58:29.710 My box wasn't even a box.
+00:58:31.960 It was a fucking little pinhole.
+00:58:35.200 And then throughexamining myself,
+00:58:38.020 getting some willpower,some courage,
+00:58:41.050 it became biggerthan this table.
+00:58:42.550 But that's what we all do.
+00:58:43.640 That's why I wanted tocome here today and talk
+00:58:45.598 to you about real shit,not no fucking hacks.
+00:58:48.970 There's no hacks, bro.
+00:58:50.620 It's you against you.
+00:58:52.630 You against you.
+00:58:54.140 And if youmisunderstand that, you
+00:58:56.900 have a real problem,real problem.
+00:58:59.373 I can understandyou misunderstand
+00:59:00.790 me, running down the street,shirt off, fuck this, no.
+00:59:03.550 Yeah.
+00:59:04.110 I can get it.
+00:59:04.790 I get it.
+00:59:05.860 If you misunderstand whatI'm saying right now today,
+00:59:09.190 the problem is you.
+00:59:11.410 And you don't want to fix it.
+00:59:13.642 ANDREW HUBERMAN: Well, thechildren of wealthy people
+00:59:15.850 are a case study in hownot having enough friction
+00:59:20.890 can destroy a life.
+00:59:21.770 DAVID GOGGINS: True statement.
+00:59:23.020 ANDREW HUBERMAN: Imean, I could list off
+00:59:24.902 prominent names in the press.
+00:59:26.110 But those are actuallythe least interesting.
+00:59:28.180 What's probably moreinteresting, as an example,
+00:59:30.850 is all the ones we don'thear about because we never
+00:59:33.580 hear about them.
+00:59:34.630 They just dwindle and wither.
+00:59:36.970 Or I think there's thisbig category of people,
+00:59:39.610 I'm realizing, as we have thisconversation today that they're
+00:59:44.000 not super successful.
+00:59:45.290 They're not struggling.
+00:59:48.690 They're successful enoughthat they never have to--
+00:59:52.673 you can get to thepoint where you
+00:59:54.090 don't have to impose friction.
+00:59:56.070 You even said it.
+00:59:57.090 Your bank account is in aplace where you don't really
+00:59:59.790 need to do allthe things you do,
+01:00:01.380 probably not even asmall fraction of them.
+01:00:02.940 DAVID GOGGINS: Do nothing.
+01:00:03.420 ANDREW HUBERMAN: Right.
+01:00:04.378 But you realize thestick and being haunted
+01:00:06.360 is the fuel and the engine.
+01:00:09.660 And you'd be a-- you'd betruly crazy to give that up
+01:00:13.200 because you'veinternalized all that.
+01:00:15.390 But most people, they'regood enough for them.
+01:00:19.740 And so they don't actuallywant to be better badly enough
+01:00:23.940 in order to startgoing rung after rung.
+01:00:28.463 DAVID GOGGINS: Well, thinkabout when you build willpower.
+01:00:30.880 And think about howmuch I've built.
+01:00:33.670 Now that you know about this--
+01:00:35.418 I didn't know about this.
+01:00:36.460 But think about howmuch I've built.
+01:00:38.170 Everything I've ever done inmy life, I didn't want to do.
+01:00:42.220 Everything every day.
+01:00:44.470 I'm a lazy piece of shit.
+01:00:48.200 And I'm one of the hardestworking people to ever step
+01:00:50.807 foot on this planet Earth.
+01:00:51.890 And I'm saying that very proudlybecause I know what I do.
+01:00:54.500 It's not cocky.
+01:00:55.580 I'll tell you I'm stupid.
+01:00:57.410 And I'll also tell you the exactopposite of what I've done.
+01:01:01.230 It's the truth.
+01:01:03.450 It is the truth.
+01:01:04.550 So imagine how much I'vedeveloped in that time frame.
+01:01:07.680 But this is the scary thing.
+01:01:10.370 Why most people don't want todo that and build that willpower
+01:01:15.680 is because it is scary.
+01:01:18.470 It unlocks a whole bunchof things about who you are
+01:01:20.930 and who you're not.
+01:01:22.560 And a lot of people don'twant to go down that journey
+01:01:24.860 to discover who theyare and who they're not
+01:01:27.750 because it's nota pretty journey.
+01:01:30.570 I mean, I've gone down it.
+01:01:31.790 It's not like Iwent down it once.
+01:01:34.330 I go down it all the time.
+01:01:36.740 And when you unlock that-- andyou can't just turn it off.
+01:01:39.550 Like, people say, hey, howcome you haven't retired yet?
+01:01:43.360 I built all this willpower.
+01:01:47.060 Do you think it'sgoing to let me just
+01:01:50.980 retire because my knees hurt?
+01:01:53.875 It is telling me every morning--
+01:01:55.930 I wake up, and I'm like,man, my knees hurt.
+01:01:58.300 My legs hurt.
+01:01:58.960 My body hurts.
+01:01:59.920 But you can still run.
+01:02:01.950 So why aren't you running?
+01:02:04.060 If you can still run--
+01:02:05.595 there will be a time when youcan't lace them up anymore.
+01:02:07.970 But you can still run.
+01:02:10.580 So I still run.
+01:02:12.640 When the time comes I can'trun, the body will say,
+01:02:16.450 you just can't run.
+01:02:17.750 But if I can stilldo something, that
+01:02:20.650 willpower that Ihave created, it
+01:02:23.080 makes me do itevery fucking day.
+01:02:26.290 And that's what they don't get.
+01:02:27.830 What builds a human being is youstart with the small building
+01:02:31.820 blocks.
+01:02:32.320 And before you know it,man, you become something
+01:02:34.362 that it doesn't evenmake sense to most people
+01:02:36.730 because it's justwho you are now.
+01:02:38.690 That's why I can stillrun at 50 with broke--
+01:02:41.140 at 49 with broke downknees and broke down body
+01:02:43.510 because my bodyknows you still can.
+01:02:46.090 Therefore, I do.
+01:02:47.290 Second you stop, thewillpower is gone.
+01:02:50.850 And that's beautiful.
+01:02:51.960 I'm so glad you brought that tome because I always wondered,
+01:02:55.605 what's thisseparation thing now?
+01:02:58.520 At 24 years old, Istarted building something
+01:03:00.560 that I didn't evenknow was going
+01:03:01.935 to be what it is now at 49.
+01:03:03.470 And that's all it was.
+01:03:05.200 It was just that.
+01:03:07.475 ANDREW HUBERMAN: This structure,anterior mid-cingulate cortex,
+01:03:10.100 has inputs and outputsfrom a bunch of places.
+01:03:12.840 But you'll probably notbe surprised to learn
+01:03:15.860 that it's strongly activatedwhen we move our body when
+01:03:20.780 we don't want to move our body.
+01:03:23.510 I feel like it's like theDavid Goggins structure.
+01:03:25.943 DAVID GOGGINS: It really is.
+01:03:27.110 ANDREW HUBERMAN: It is.
+01:03:28.068 And it also hasstrong connections
+01:03:30.020 to the dopamine reward pathway.
+01:03:31.790 And everyone goes,yay, dopamine.
+01:03:33.470 Everyone loves dopamine.
+01:03:34.820 I'm partially responsiblefor people knowing a bit more
+01:03:38.030 about dopamine.
+01:03:39.200 But dopamine's badly understood.
+01:03:41.540 Everyone thinksdopamine, dopamine hits.
+01:03:43.370 It's about reward.
+01:03:44.630 It's about motivation and drive.
+01:03:47.310 And there are pain inputs to thedopamine centers of the brain.
+01:03:51.290 No one talks about that.
+01:03:52.400 Everyone's like, oh, you wantthe chocolate, chocolate, sex,
+01:03:55.580 cocaine.
+01:03:56.300 Yeah, that's all true.
+01:03:57.910 It'll release dopamine.
+01:03:59.090 Pain releases dopamine.
+01:04:00.890 The anteriormid-cingulate cortex
+01:04:02.960 can trigger the releaseof dopamine in response
+01:04:05.360 to this thing thatwe're calling friction.
+01:04:07.730 And that's a learned thing.
+01:04:10.010 That's something thatno animal or human being
+01:04:12.350 comes into the world learning.
+01:04:13.710 We all are averse to pain.
+01:04:16.160 And like pleasure,like sugar, fat.
+01:04:19.040 Don't like hot surfaces.
+01:04:21.680 But this is astructure that learns.
+01:04:25.140 It has neuroplasticity,the ability
+01:04:27.810 to change throughoutthe entire life span.
+01:04:29.850 And here's thepart that I think,
+01:04:31.260 again, is just neuro nerdspeak for what you already know
+01:04:34.590 and have done and exemplify,is that people say,
+01:04:38.353 oh, it has plasticity.
+01:04:39.270 You can change it.
+01:04:40.050 But guess what?
+01:04:40.675 It has plasticityin both directions.
+01:04:42.510 It can grow.
+01:04:43.600 But just as easily as it cangrow, it's like Silly Putty,
+01:04:46.350 it can shrink.
+01:04:47.700 So it requires constant upkeep.
+01:04:51.720 And that answer isn't onethat people are going to like.
+01:04:54.600 They're like, giveme the energy drink.
+01:04:56.522 Give me the supplement.
+01:04:57.480 Give me the-- give methe sauna protocol that's
+01:04:59.940 going to make my anteriormid-cingulate cortex-- there's
+01:05:02.280 someone out thereright now who's going,
+01:05:03.360 wait, if I took transcranialmagnetic stimulation
+01:05:05.623 and I stimulate-- yeah, you'dprobably-- actually, they've
+01:05:08.040 done that.
+01:05:08.540 They stuck a littlewire during neurosurgery
+01:05:10.590 into this structure.
+01:05:12.368 This was actuallydiscovered by a colleague
+01:05:14.160 of mine, Joe Parvizi.
+01:05:17.160 Stimulate.
+01:05:17.760 And the patients go, I feellike there's a storm coming.
+01:05:21.750 And they go, oh, is it scary?
+01:05:23.160 And they go, no, Iwant to go through it.
+01:05:25.210 They come off the stimulation,and people are like--
+01:05:28.350 this is the seat of whatwe're talking about.
+01:05:30.955 DAVID GOGGINS: Right.
+01:05:31.830 Exactly.
+01:05:32.310 ANDREW HUBERMAN: And it learns.
+01:05:33.602 So the fact that you'vekept this brain structure--
+01:05:36.060 I'm convinced if we imagedyour brain, it'd be large,
+01:05:40.110 and it would be largerin two years, in a year.
+01:05:44.040 But this is the no days offrationale because it can grow,
+01:05:48.510 and it can shrink.
+01:05:49.273 DAVID GOGGINS: I know.
+01:05:50.190 What you're saying right now,I didn't know any of this.
+01:05:54.090 And I never-- and Ialways talk to you.
+01:05:55.985 But I wish I couldjust put this on paper.
+01:05:59.490 And you're saying it in a waythat people can understand.
+01:06:02.800 I can never put it intowords on what I built
+01:06:06.920 and the power thatis within all of us.
+01:06:10.430 But you put it soin a scientific way.
+01:06:14.330 Most people, forme, he's just crazy.
+01:06:16.950 That's why I don't liketalking about it, man.
+01:06:19.635 I know I'm not crazy.
+01:06:21.000 I know what I had to doto get where I had to go.
+01:06:24.425 People look at it as crazybecause there are people
+01:06:26.550 that just--
+01:06:27.720 if you can't imagineyourself doing something,
+01:06:31.030 if you can't imagineyourself doing something,
+01:06:33.190 the person that'sdoing it is crazy
+01:06:36.670 because in your mind, the logicbehind it, it doesn't compute.
+01:06:41.890 Therefore, you have togive somebody a title.
+01:06:44.500 And the title for meis usually he's crazy
+01:06:47.155 or he's this, he's that.
+01:06:48.430 No.
+01:06:49.120 No.
+01:06:51.000 For some reason, mewanting to be somebody
+01:06:53.490 so fucking bad in mylife, I created that.
+01:06:57.793 And I've beentrying to figure out
+01:06:59.210 years of my life tryingto explain to people.
+01:07:02.520 But even though you'reexplaining it now,
+01:07:06.860 this is the easy fucking part.
+01:07:09.710 Them listening to this shitis the easy fucking part.
+01:07:13.500 The part that why they'realways be the ones of ones
+01:07:18.080 is because puttingthat practice,
+01:07:22.660 putting that intoactual work, no, man.
+01:07:26.430 No.
+01:07:27.270 No.
+01:07:27.820 That's where the demons come in.
+01:07:29.890 That's where you're like,I don't want to be better.
+01:07:33.427 I don't want to be better.
+01:07:34.510 If this is what ittakes to be better,
+01:07:35.810 I don't want to be better.
+01:07:36.980 So everybody's-- that's whythere's a lot of average.
+01:07:40.390 And it makes me so fucking mad.
+01:07:43.630 Every day I walk thisEarth, and I see average
+01:07:46.870 all over the fucking place.
+01:07:48.470 And they want to askme, how did you do it?
+01:07:51.313 I can't tell you how becauseyou're not going to fucking--
+01:07:53.730 you're not going to do it.
+01:07:55.140 You're not going to do it you.
+01:07:56.670 You're just going to--
+01:07:57.090 You're going to continuebeing like this every day
+01:07:58.950 you wake up.
+01:07:59.640 Like you said, it'slike, get the coffee.
+01:08:03.105 Make the pancakes.
+01:08:05.560 Kiss the girl.
+01:08:06.580 Kiss the kids.
+01:08:08.095 You wake up, right to work.
+01:08:10.660 Immediate, yourmind is in action.
+01:08:13.550 No one wants to do that.
+01:08:15.160 No one.
+01:08:15.850 And I don't blame them.
+01:08:17.170 But don't be mad whenyou're laying there
+01:08:19.966 in your fucking bed, andyou're in the fucking hospital,
+01:08:22.300 and you're 70, 80, 90 years old.
+01:08:24.490 And you're thinking,man, I feel like I
+01:08:27.359 didn't fucking do something.
+01:08:29.100 Because you did.
+01:08:30.510 You didn't do it.
+01:08:31.920 You didn't do shit.
+01:08:33.897 You may have liveda great life, man,
+01:08:35.439 but you're always goingto feel empty inside.
+01:08:37.314 I don't feel empty.
+01:08:38.350 So call me what you want.
+01:08:39.790 There's not one emptybone in my fucking body
+01:08:44.020 because I have figuredout that really--
+01:08:47.770 the magic potion,at least to my life.
+01:08:50.260 And it's very rewarding.
+01:08:52.321 ANDREW HUBERMAN: I'd liketo take a quick break
+01:08:54.279 and thank our sponsor,InsideTracker.
+01:08:56.500 InsideTracker is apersonalized nutrition platform
+01:08:59.170 that analyzes datafrom your blood and DNA
+01:09:01.689 to help me betterunderstand your body
+01:09:03.460 and help you reachyour health goals.
+01:09:05.390 I've long been a believer ingetting regular blood work done
+01:09:07.912 for the simple reason thatmany of the factors that impact
+01:09:10.330 your immediate andlong-term health
+01:09:11.920 can only be analyzed froma quality blood test.
+01:09:14.783 Now, a major problemwith a lot of blood
+01:09:16.450 tests out there, however,is that you get information
+01:09:19.060 back about metabolicfactors, lipids, and hormones
+01:09:21.580 and so forth.
+01:09:22.310 But you don't know what todo with that information
+01:09:24.435 With InsideTracker,they make it very easy,
+01:09:26.470 because they have apersonalized platform, that
+01:09:28.630 allows you to seethe levels of all
+01:09:30.609 those things, metabolic factors,lipids, hormones, et cetera.
+01:09:33.340 But it gives youspecific directives
+01:09:35.439 that you can follow thatrelate to nutrition,
+01:09:37.600 behavioral modification,supplements,
+01:09:39.350 et cetera thatcan help you bring
+01:09:40.810 those numbers into the rangesthat are optimal for you.
+01:09:43.609 If you'd like totry InsideTracker,
+01:09:45.069 you can go toinsidetracker.com/huberman
+01:09:48.160 to get 20% off any ofInsideTracker's plans.
+01:09:51.040 Again, that'sinsidetracker.com/huberman.
+01:09:55.100 People like to talk about whatthey used to be able to do.
+01:09:58.820 I hear this a lot.
+01:09:59.835 You should have seenme in high school.
+01:10:01.460 I always laugh.
+01:10:02.650 Like, yeah, OK.
+01:10:03.740 Got it.
+01:10:04.820 And it's not just guys.
+01:10:05.990 You should have seen meworking out in high school.
+01:10:08.115 I was super fit.
+01:10:09.380 People will lookback to a time where
+01:10:11.810 they felt like they werecapable of something.
+01:10:14.360 And now they're not.
+01:10:15.650 And you kind of want tojust grab them and go, wait.
+01:10:18.020 That was you then.
+01:10:18.830 It's you now.
+01:10:19.580 And but people tendto think about how
+01:10:21.650 the conditions thatwere around success
+01:10:25.760 must have been part of it.
+01:10:27.200 And you can understand why.
+01:10:28.580 It's very rational.
+01:10:30.290 I was in that situation.
+01:10:31.550 I was successful.
+01:10:32.270 I'm in this situation.
+01:10:33.300 I'm not.
+01:10:34.040 That was the past.
+01:10:35.270 This is the present.
+01:10:37.010 Ergo, capable.
+01:10:39.260 You see how peopleget into these loops.
+01:10:41.165 And as you mentioned, you spentthe first 20 years of your life
+01:10:43.790 in extremely challengedcircumstances.
+01:10:46.790 And then you can see howpeople get to a point
+01:10:48.950 where everything feels hard.
+01:10:52.080 Like, when you're 300 pounds--
+01:10:53.330 I haven't ever been 300 pounds.
+01:10:55.940 But I can't imagine it feelsgood to get up and move around.
+01:10:59.400 DAVID GOGGINS: It's defeating.
+01:11:00.650 ANDREW HUBERMAN: I got a friend.
+01:11:01.983 He's in excess of 300 pounds.
+01:11:04.340 We've been tryingon him for years.
+01:11:05.900 But no win.
+01:11:07.700 And he's got crazy psoriasison the back of his calves.
+01:11:10.460 And he actuallysmells bad sometimes
+01:11:13.160 because he can't washas well as he would.
+01:11:15.920 He's big, big.
+01:11:17.690 And it pulls all my sympathy.
+01:11:20.690 But life is very hard forhim and getting worse.
+01:11:23.135 He's a young guy witha lot of medical issues
+01:11:25.010 now, for obvious reasons.
+01:11:27.360 And so I think people like thatthink, well, it's already hard.
+01:11:31.380 Why would I make it harder?
+01:11:34.460 Your message is alittle different.
+01:11:36.290 And you have thelife experience.
+01:11:38.210 DAVID GOGGINS: It'sa lot different.
+01:11:38.960 ANDREW HUBERMAN:You've been there.
+01:11:40.418 So for me, saying, ohyeah, lose weight--
+01:11:44.465 I was a skinny guy who gotto be a less skinny guy.
+01:11:47.920 So I don't really havea foot to stand on.
+01:11:53.000 What do you say to thosepeople who are like,
+01:11:55.290 listen, getting up inthe morning is hard.
+01:11:58.620 Trying to not dissolve intoa puddle of my own tears
+01:12:00.900 and my own misery is hard.
+01:12:03.880 DAVID GOGGINS: You know whypeople connect with my books
+01:12:06.360 so well?
+01:12:06.990 For some reason, God put mein almost every fucked up
+01:12:09.270 situation on the planet Earth.
+01:12:11.410 So when I talk to people,it's not sugar-coated
+01:12:14.680 because I'm not saying it from Iwas a 175 pounds my whole life.
+01:12:21.520 I don't say muchto those people.
+01:12:24.930 Maybe you're a piece of shit.
+01:12:27.100 Maybe you want to be nobody.
+01:12:29.770 Maybe you're happy exactlywhere you are in life
+01:12:31.960 because obviously, you are.
+01:12:33.370 Maybe you don't havethe determination
+01:12:35.230 to be somebody betterthan who you are.
+01:12:37.730 And if you want to live withthat, I'll support you in that.
+01:12:42.880 If you're good with being whoyou are, that every day you
+01:12:46.210 wake up, and every day, yousmell like shit because you
+01:12:48.640 can't wash your body well,and your skin is messed up
+01:12:51.280 because your health'sso bad, and you
+01:12:53.050 can't put your clothes onright, you need help with that.
+01:12:54.820 You need help like--when I was 300 pounds,
+01:12:56.612 I needed help wiping my ass.
+01:12:59.320 That makes you feel good?
+01:13:02.070 Nothing I can say to you.
+01:13:04.090 If every day you wake up withthis-- see, people are haunted.
+01:13:08.490 But they obviouslylike horror films
+01:13:10.947 because they keep watchingthe same fucking movie.
+01:13:13.030 I don't like horror films.
+01:13:14.730 A lot of peoplelike horror films.
+01:13:16.630 So I don't say much to them.
+01:13:18.400 I say exactly what Isaid to you right there
+01:13:21.600 because I was once you.
+01:13:24.180 I didn't like horrorfilms, so I changed it.
+01:13:26.610 Some people are just--
+01:13:28.620 they become-- like yousaid, it gets real small
+01:13:31.590 when you're lazy andyou're fat, your will.
+01:13:35.790 Their will is so smallthat they don't have any.
+01:13:39.150 And you can't give it to them.
+01:13:41.050 There has to besomething-- this is
+01:13:42.870 what I'm talking about nowbecause this isn't a hack.
+01:13:47.100 This has to be in you.
+01:13:49.650 Something in you has to wake up.
+01:13:53.200 And usually, the only personthat can wake it up is you.
+01:13:56.720 Sometimes you can reada David Goggins book
+01:13:58.520 because I was all this shit andthen a lot more of fucked up.
+01:14:03.030 But if you don't have alittle flame, just barely--
+01:14:08.240 you're done.
+01:14:10.510 I can't light it for you.
+01:14:13.210 And that's the harshreality of this life
+01:14:15.910 that I want to getacross so fucking bad.
+01:14:18.700 You can watch me.
+01:14:19.930 You can watch you.
+01:14:20.710 You can watch fuckingRogan and Cameron
+01:14:22.250 Hanes, all these motherfuckers.
+01:14:23.542 You can go to TonyRobbins's fucking bullshit,
+01:14:26.470 all this shit.
+01:14:27.340 You can do all this shit.
+01:14:30.185 You're going to keepgoing back and keep
+01:14:32.510 spending money andspending money and spending
+01:14:35.030 money with no results.
+01:14:36.350 You're going to wonder, wow.
+01:14:37.580 Maybe let me go tryout David Goggins.
+01:14:39.890 He ain't going tofucking help you.
+01:14:42.660 You have to explore, examinethe insides of yourself.
+01:14:47.920 And what do you reallywant out of life?
+01:14:49.890 Your friend and a lotof people out here
+01:14:52.080 just don't fucking want it.
+01:14:54.130 So guess what?
+01:14:56.710 Have fun with your life.
+01:14:58.950 Go from 300 to 350to 400 to 450 to 500
+01:15:03.080 because you don't want it.
+01:15:07.410 And that's the harsh reality.
+01:15:09.240 I can't give you shit.
+01:15:11.310 You can't give them shit.
+01:15:12.930 We can give you ideas.
+01:15:14.510 But end of the day, whenI was losing the weight,
+01:15:18.150 I had to miserably wake upevery morning in the cold
+01:15:22.890 because it was Indiana,November, when it started.
+01:15:25.440 I was miserable.
+01:15:28.920 This is your new life.
+01:15:31.850 Take it or leave it.
+01:15:33.170 There's no happiness about it.
+01:15:35.210 There's no peace behind it.
+01:15:37.840 It sucks.
+01:15:38.800 It just fucking sucks.
+01:15:41.800 And that's the one thing, if Icould teach anybody anything,
+01:15:46.120 it just fucking sucks.
+01:15:48.985 And it's going tocontinue to suck.
+01:15:51.470 And then one day, you'll getto a special part in your life
+01:15:54.620 that it might get alittle bit better.
+01:15:56.660 But to lose the weight youhave to lose, my friend, sorry.
+01:16:02.480 It's going to suck everyfucking day because then when
+01:16:05.055 you're 300 pounds, you'regoing to go out to lose weight,
+01:16:07.430 you could probably get injured.
+01:16:09.520 So then you got towork on the injury.
+01:16:11.200 And then you geteven more depressed.
+01:16:12.460 This is what I went through.
+01:16:13.660 And then you're hungrybecause now you're depressed.
+01:16:16.550 It's just a vicious cycle.
+01:16:18.830 And if you're notstrong mentally
+01:16:21.190 and you have nowillpower, you're
+01:16:23.500 going to continuefalling back in this hole
+01:16:25.690 versus the man thatsits back and goes,
+01:16:27.350 all right, motherfucker.
+01:16:28.690 This is why I cuss becausethis is what is in me.
+01:16:31.120 This is what it tookfor me to be me.
+01:16:34.120 Sorry.
+01:16:35.050 It didn't take, hey, OK,we're going to do this today.
+01:16:37.340 No.
+01:16:37.840 This fucking really sucks.
+01:16:39.970 This is real, dude.
+01:16:41.710 This is real.
+01:16:43.060 And every day, I'm set back.
+01:16:46.210 I'm set back.
+01:16:46.930 I'm set back.
+01:16:47.590 I'm set back.
+01:16:48.430 So this is what Iwould tell your boy.
+01:16:50.440 This is exactlywhat I'd tell him.
+01:16:51.910 Every day you wake up,you're going to probably
+01:16:53.980 be set back for thefirst four weeks
+01:16:55.480 before you lose significantweight because the mind is
+01:16:58.907 going to be fuckingwith you the whole time.
+01:17:00.740 There's no dopamine.
+01:17:02.870 There's no dopamine inthere at 300 pounds.
+01:17:05.480 You got nothing.
+01:17:06.440 Your hormones are shot.
+01:17:08.700 You have to envision somethingthat is more powerful than you.
+01:17:13.880 Something has toget you out of bed.
+01:17:17.050 And you have to create it.
+01:17:18.680 It has to be falsebecause you're not it.
+01:17:21.940 You're a fat piece of shit.
+01:17:23.800 And that's the reality of it.
+01:17:25.150 So you have to create a falsereality, to live in that
+01:17:30.930 just to get to work on yourself.
+01:17:35.040 That's the reality.
+01:17:36.440 ANDREW HUBERMAN: He'llsee this, and he'll
+01:17:38.190 appreciate that message.
+01:17:39.190 We'll see what he does.
+01:17:40.680 DAVID GOGGINS: We'll see.
+01:17:41.722 ANDREW HUBERMAN: So far, last13 years, it's been no movement.
+01:17:44.880 But I have had otherfriends who were
+01:17:48.930 drug and alcohol addicts whoquit after one conversation.
+01:17:52.290 Never went back.
+01:17:53.100 DAVID GOGGINS: That's awesome.
+01:17:54.350 That means they want it.
+01:17:55.500 ANDREW HUBERMAN: Yeah, justone guy, I won't out him,
+01:17:58.320 but walked up to me at aparty in 2019, July 4th party,
+01:18:01.980 and said, I'm a pile.
+01:18:04.350 And I go, what?
+01:18:05.110 And he goes, I'm a pile.
+01:18:05.910 Look at me.
+01:18:06.240 I'm 60 pounds overweight.
+01:18:07.440 And I go, do you drink?
+01:18:08.130 He goes, every day.
+01:18:08.820 I go, how much?
+01:18:09.445 He goes, a case.
+01:18:11.330 He goes, I smoke a lot of weed.
+01:18:12.800 But he's successful inother areas of his life.
+01:18:15.900 And so I said, well,here's what I know.
+01:18:18.020 Quit alcohol and weed for you.
+01:18:20.420 I'm not tellingpeople what to do.
+01:18:22.460 Don't eat until 2:00 PM.
+01:18:24.680 Get on an exercisebike, and pedal
+01:18:27.860 in the morning like someone'schasing you with a poison dart
+01:18:31.920 until you want to puke.
+01:18:33.330 And I was kind of half-joking.
+01:18:35.580 And then two monthslater, he was, like,
+01:18:39.223 I haven't had a drink.
+01:18:40.140 I lost 30 pounds.
+01:18:41.000 He lost those 60 pounds.
+01:18:42.000 He never went back.
+01:18:42.792 Now, he's super fit.
+01:18:44.610 It's amazing.
+01:18:45.480 So some people flip the switch.
+01:18:47.310 He is veryself-critical by nature.
+01:18:50.273 DAVID GOGGINS:That's what flips--
+01:18:51.690 ANDREW HUBERMAN: He'ssuper self-critical.
+01:18:53.130 DAVID GOGGINS: Yep.
+01:18:53.922 That's what flips the switch.
+01:18:55.650 Think about it, man.
+01:18:57.000 We know what to do.
+01:18:59.500 We don't need Andrew Hubermanto tell us what to do.
+01:19:02.620 We know what to do,every one of us.
+01:19:05.620 That's why he flipped it sofast because he knew what to do.
+01:19:10.010 He didn't go byyour exact protocol.
+01:19:13.490 He didn't go by the exact--
+01:19:15.320 no.
+01:19:15.920 He knew exactly what to do.
+01:19:19.840 And you just saying some shitto him, it woke something up.
+01:19:24.430 He knew what to do.
+01:19:25.550 And that's the thing thatpeople need to get that.
+01:19:28.720 You know what to do.
+01:19:29.620 Why aren't you doing it?
+01:19:31.510 ANDREW HUBERMAN: And I'mtalking about myself now.
+01:19:34.332 Those modes of just kindof passive consumption,
+01:19:37.270 they're so easy to wash over us.
+01:19:39.440 I used to have this thing,and I'm fighting this
+01:19:41.440 now because I knew we weregoing to have this conversation
+01:19:43.390 today, where I liketo start things
+01:19:44.848 on the hour or the half hour.
+01:19:46.240 Worst practice inthe world for me
+01:19:50.690 because if I miss that halfhour, I'm like, oh, it's 12:33.
+01:19:55.550 I'll start at 12:45.
+01:19:58.130 Ah, it's 12:45.
+01:20:00.170 I'll start at 1:00.
+01:20:01.280 I just lost time.
+01:20:03.860 And so this is so stupid.
+01:20:05.848 And the other day,I was like, man, I
+01:20:07.390 got to tell David about thisbecause my new thing is I start
+01:20:10.460 no matter what time it is.
+01:20:12.262 If I wake up in themiddle of the night--
+01:20:13.970 I got a friend.
+01:20:14.400 He paints in themiddle of the night.
+01:20:15.470 I'm like, you're an insomniac?
+01:20:16.720 He's like, I don't know.
+01:20:17.808 I just do it.
+01:20:18.350 Then sometimes hegoes back to sleep.
+01:20:19.580 Sometimes he doesn't.
+01:20:20.555 Everyone's got their thing.
+01:20:21.680 But I thought about this.
+01:20:22.400 I'm like, no more am Igoing to say I'm starting
+01:20:24.470 at 1:00 because I know me.
+01:20:26.420 If I miss the 1:00 ding and thenmy pen's not hitting the paper
+01:20:30.320 or I'm not typingon the keyboard,
+01:20:32.300 I'm not going to do it.
+01:20:33.530 But That's aself-admitted weakness.
+01:20:36.260 DAVID GOGGINS: I love it, man.
+01:20:37.790 I had that for a lot of years.
+01:20:40.950 I know I'm going to do it.
+01:20:43.020 That's the haunting part isthat it's going to happen.
+01:20:48.870 It has to happen.
+01:20:51.230 And that's a fact.
+01:20:52.420 Like, there's no get outof jail free card, bro.
+01:20:55.830 None.
+01:20:56.850 Like, that is a lifethat I don't know.
+01:21:00.060 I don't have that ability.
+01:21:03.800 Or I have the ability.
+01:21:04.970 I don't have the--
+01:21:07.960 I'm not good enough,smart enough.
+01:21:11.410 I'm not talentedenough to do that.
+01:21:16.500 Some people are.
+01:21:18.190 Some people can start at 1:00.
+01:21:19.660 Some people don'thave to start at all.
+01:21:22.080 If you lack talent, youcan't sit back and say,
+01:21:27.125 I'll start in half an hour.
+01:21:30.260 I can't do that.
+01:21:31.340 I got to start now.
+01:21:32.750 And after I get back fromstarting, I got to start again.
+01:21:35.720 And then when I get done withthat run or that study session,
+01:21:38.510 if it wasn't good enough,I got to go back again
+01:21:41.070 because repetition iswhat taught me everything.
+01:21:45.270 So you can honestlyoutwork anything.
+01:21:48.220 But it's that you, obviously,are a very talented man.
+01:21:53.050 ANDREW HUBERMAN: Well, I haveworked hard at certain things
+01:21:56.020 and built up somethings that I've
+01:21:59.050 been good at most of my life.
+01:22:00.258 DAVID GOGGINS: You're amazing.
+01:22:01.508 ANDREW HUBERMAN: Gathering,organizing, and disseminating
+01:22:03.970 information'ssomething I've been
+01:22:04.870 doing since I was a little kid.
+01:22:05.740 I used to give lectures atschool on Monday about stuff
+01:22:08.140 I learned over the weekend.
+01:22:09.340 DAVID GOGGINS: See,check that out.
+01:22:10.060 ANDREW HUBERMAN: But theytook me to a psychiatrist.
+01:22:12.227 We're the same age.
+01:22:13.030 Back then, if you gotsent to a psychiatrist,
+01:22:14.960 people thought you were crazy.
+01:22:16.210 DAVID GOGGINS: I was one.
+01:22:16.930 ANDREW HUBERMAN: Yeah, exactly.
+01:22:17.620 DAVID GOGGINS: I was one.
+01:22:18.190 ANDREW HUBERMAN: Exactly.
+01:22:19.232 So I rememberfeeling like a freak.
+01:22:20.820 Also, I didn't have a stutter,but I had a grunting tic.
+01:22:23.440 It comes back when I'm tired.
+01:22:24.970 And the only thing thathelped that was hitting
+01:22:27.920 my head on something,shaking my head,
+01:22:31.262 which is why skateboardingwas good because I'd slam,
+01:22:33.470 and I'd feel like, oh.
+01:22:34.580 I feel good.
+01:22:35.480 But that's not healthy.
+01:22:37.250 That's not good.
+01:22:38.030 Or just work.
+01:22:39.240 Work is what gets it out.
+01:22:40.460 It's like an-- it'slike an RPM or high.
+01:22:42.710 [REVVING SOUND]Anyway, that's me.
+01:22:45.500 But yeah, I thinkcertain things over time,
+01:22:47.597 I feel like talent or gifts orwhatever you want to call them,
+01:22:50.180 but there are manythings that are
+01:22:51.597 exceedingly difficult for me.
+01:22:54.140 And I have learnedfrom your example.
+01:22:55.940 I know that you are veryboth humble and very clear
+01:22:59.030 that you don't have--you say, you're
+01:23:01.970 not going to get itby examining you.
+01:23:03.590 But I think the wayyou're sharing today
+01:23:06.020 and the way you've sharedit on other podcasts before,
+01:23:09.330 there are piecesthat really help
+01:23:11.990 people feel intothe process of what
+01:23:15.095 you're talking about today.
+01:23:16.220 We're elaborating on it, Ithink, a lot, this notion
+01:23:19.280 of being haunted and the stick.
+01:23:21.440 I mean, of course, of course,now it makes so much sense why
+01:23:25.070 you don't want to talk aboutsleep or rest or recovery
+01:23:27.680 because that's--
+01:23:28.790 sure, that's important.
+01:23:30.062 I've heard you say,yes, you sleep.
+01:23:31.520 Yes, you eat.
+01:23:32.210 Yes, you hydrate.
+01:23:33.050 Yes, you will stretchyour psoas or whatever.
+01:23:35.480 But it's funny how thatbecomes the viral message.
+01:23:37.980 DAVID GOGGINS: That's whyI said fuck that today.
+01:23:38.930 ANDREW HUBERMAN: Butthat's not the unique--
+01:23:40.763 that's not the uniquemessage that you carry.
+01:23:44.210 Like, anyone cantalk about that.
+01:23:46.960 So do I have that right?
+01:23:47.960 That you're acknowledgingsleep is important.
+01:23:49.550 Recovery is important.
+01:23:50.300 DAVID GOGGINS: Yes.
+01:23:50.600 ANDREW HUBERMAN: But that'snot what you're about.
+01:23:52.697 DAVID GOGGINS: You haveto forego something.
+01:23:54.530 Yes.
+01:23:55.760 Ice baths.
+01:23:57.170 Saunas.
+01:23:58.250 Sleep.
+01:23:59.220 Nutrition.
+01:24:00.380 All this shit's sofucking important, dude.
+01:24:03.380 I don't have timefor some of it.
+01:24:06.580 To extract what I had toextract, something had to give.
+01:24:10.270 Like, you talk about youwhen you were younger.
+01:24:12.280 You would give thesespeeches and stuff.
+01:24:15.310 The same age youwere giving speeches,
+01:24:17.560 I was trying to figure out howto say the without stuttering.
+01:24:21.250 And I realized, as I got older,that all these things are
+01:24:24.700 important.
+01:24:26.800 But for me to stopstuttering, I got
+01:24:28.987 to build fucking confidence.
+01:24:32.040 And speech therapydidn't help that.
+01:24:34.890 Nothing helped that.
+01:24:36.420 I have to forgo a lot ofshit to be as fucked up
+01:24:40.200 as I am to buildconfidence, for me
+01:24:43.470 to stand in a fucking room of10,000-- of one person, and not
+01:24:46.843 [STUTTERING SOUNDS] and belike, oh, and put my head down.
+01:24:49.260 Let me look around.
+01:24:51.420 Let me read theseparagraphs first.
+01:24:54.457 And then before Iread the paragraphs,
+01:24:56.040 because they'recalling me next, let
+01:24:57.540 me just leave the roombecause I'm going to stutter.
+01:25:00.080 That's a miserable life.
+01:25:02.280 And that's one of manythings I did besides lying,
+01:25:05.400 besides being insecure,besides being immature,
+01:25:07.920 besides being fat, besidesbeing one of the only Black kids
+01:25:11.128 in my school.
+01:25:11.670 There's a lot of things I hadto overcome to gain confidence.
+01:25:16.680 And in doing so, alot of that had to go.
+01:25:20.520 A lot of it.
+01:25:21.340 So I became the guy that became,once again, misunderstood.
+01:25:24.210 You only sleep four hoursa day, two hours a day?
+01:25:26.490 Sometimes youdon't sleep at all?
+01:25:28.770 Like, what's this, andwhat's this, and what's this?
+01:25:31.320 I know it's all important.
+01:25:35.010 I can't.
+01:25:35.510 Something's got to go.
+01:25:36.710 For me to get confidence,because confidence
+01:25:39.440 is the building block ofwhere I'm trying to go,
+01:25:41.720 for me to gainconfidence in myself,
+01:25:44.000 this fucked up kid has gotto do a lot of fucked up shit
+01:25:46.730 to gain confidence.
+01:25:48.350 And along the way,the stutter went away.
+01:25:51.020 And I gained confidence.
+01:25:52.640 And now, my life isa little bit more--
+01:25:56.720 there is no balance.
+01:25:59.410 There is no balance.
+01:26:01.050 It's a little bit more what itshould be for a lot of people.
+01:26:05.138 But there'll never be balancebecause confidence is something
+01:26:07.680 that you're constantly--
+01:26:09.030 confidence and beliefyou're building every day.
+01:26:13.420 And so something's got to give.
+01:26:15.692 And I'm willing toforego a lot of things
+01:26:17.400 to have that becauseI know if you
+01:26:20.940 want to givesomebody kryptonite,
+01:26:23.560 take that shit away from them.
+01:26:25.470 So yeah, I don'tsleep sometimes.
+01:26:27.480 And sometimes I don'teat the right way.
+01:26:29.290 And sometimes I don't do thisand do that and whatever, man.
+01:26:31.790 But you put me in a roomof 10,000 people any time
+01:26:34.290 of the day, and I'llwalk in there thinking
+01:26:36.300 I'm the baddestmotherfucker in here
+01:26:38.130 because I know what ittook to be on this stage.
+01:26:40.350 And a lot of peoplewould not do that.
+01:26:42.760 So that's what it takes.
+01:26:44.952 ANDREW HUBERMAN:There's a question
+01:26:46.410 I've been wanting to askyou since we started.
+01:26:48.720 And I thought aboutcoming in here.
+01:26:50.310 And I've been thinking aboutin the weeks ahead of this.
+01:26:52.390 And I'm going to just comeclean and say I don't exactly
+01:26:54.750 know how to ask the question.
+01:26:56.900 DAVID GOGGINS: Just ask it.
+01:26:58.180 ANDREW HUBERMAN: It'sabout relationships.
+01:26:59.930 DAVID GOGGINS: Oh, do it, man.
+01:27:01.180 ANDREW HUBERMAN:So I know in myself
+01:27:05.840 that my discipline is muchhigher when it's just me.
+01:27:09.110 But that's because I hadcertain things early on.
+01:27:12.853 But then I was aterrible student.
+01:27:14.270 Barely finished high school.
+01:27:15.150 But then when I gotserious, I got serious.
+01:27:16.942 But I did that by stayingaway from everybody.
+01:27:20.360 And anyone's who's ever hada relationship of any kind,
+01:27:25.250 but in particular,romantic relationships,
+01:27:27.290 knows that, yes, you can derivetremendous support from those.
+01:27:30.830 Like, you got this, baby.
+01:27:31.900 You can go.
+01:27:32.400 And you're like, yeah.
+01:27:33.317 I got this.
+01:27:34.170 She said I got this.
+01:27:35.918 Feels great to finish somethingand share with someone,
+01:27:38.210 share a meal, get the hug.
+01:27:40.730 But there's anotherside to all of that
+01:27:43.250 that I'd like to learnmore about from you,
+01:27:45.420 which is there's awarm body next to you
+01:27:48.500 in bed in the morning.
+01:27:49.550 You don't want to get up.
+01:27:50.760 They also have needs.
+01:27:52.460 You've got your missionthat people sometimes
+01:27:56.810 need things from us.
+01:27:58.130 But also, oftentimes,the people that
+01:28:00.890 love us most, that truly loveus and that want to support us,
+01:28:04.200 don't understand this thing.
+01:28:07.230 And they're the first peopleto tell us, like, listen.
+01:28:12.130 Take a day off.
+01:28:13.330 And then this whole cycle,at least in my head,
+01:28:15.490 goes off, like, youjust want a vacation.
+01:28:17.500 And then it's almostlike a paranoia.
+01:28:19.630 I'm not saying anythingnice about myself right now.
+01:28:21.970 DAVID GOGGINS: All good, man.
+01:28:22.480 ANDREW HUBERMAN:Former girlfriends
+01:28:23.110 are going to be like, yeah.
+01:28:24.235 Like, they remember that.
+01:28:25.850 And so support of peopleclose to you is critical.
+01:28:29.423 This could be friends.
+01:28:30.340 Could be romantic partners.
+01:28:31.240 Whatever.
+01:28:31.930 But they're also-- theknife cuts both ways.
+01:28:35.542 It can be the thingthat can really
+01:28:37.000 undermine this thing that you'retalking about because people
+01:28:40.480 that care about us alsowant to see us comfortable.
+01:28:42.857 They want to see us happy.
+01:28:43.940 They want to see us peaceful.
+01:28:45.160 They want to see us wake upfrom a great night's sleep.
+01:28:47.452 And they want things too.
+01:28:49.420 So how do you untanglethat whole bit?
+01:28:51.928 DAVID GOGGINS: Well,it's funny, man.
+01:28:53.470 I'm unbalanced, butI'm mostly unbalanced
+01:28:55.630 towards the family side, whichpeople don't get about me.
+01:28:58.783 I'll start being unbalanced.
+01:28:59.950 I get all my stuff in.
+01:29:01.460 But what I do is I make surethat my family has everything
+01:29:04.150 they need, everythingthey need, those who
+01:29:08.760 want to be part of my family.
+01:29:10.700 Some don't.
+01:29:11.540 Some family members don't wantto be part of David Goggins.
+01:29:14.240 I get it.
+01:29:14.750 I got it.
+01:29:15.530 That's life.
+01:29:16.910 Those who are partof my family, I
+01:29:20.000 give them everythingthey need so they
+01:29:22.100 can leave me the fuck alone.
+01:29:25.030 I make sure you're happy as fuckbecause I got to go to work.
+01:29:27.820 And I don't mean smokejumping.
+01:29:30.700 I don't mean running.
+01:29:32.770 I mean all of it.
+01:29:34.550 It takes every--
+01:29:35.930 I can't have youin my fucking shit.
+01:29:38.400 I can't.
+01:29:39.570 So I know for meto have a family,
+01:29:42.027 I gotta make sure that yourealize I'm going to give you
+01:29:44.360 everything you need.
+01:29:44.970 So when you startbitching at me,
+01:29:46.345 I'm going to say, look, hang on.
+01:29:48.990 I dedicated my life to giveyou everything you need.
+01:29:51.390 I need this timeright here for me
+01:29:54.263 to be the best I can bebecause this journey started
+01:29:56.430 without anybody.
+01:29:58.130 And I make sure everybody knowsthat who comes in my life.
+01:30:00.800 I've been left-- think about it.
+01:30:03.780 I was left alone at a youngage to figure this shit out.
+01:30:09.940 I figured it out for myselfand have been very successful
+01:30:13.710 for myself.
+01:30:14.830 No one's going to come inhere and fuck with my shit.
+01:30:17.688 That's why I make sure I willtake care of whatever you need.
+01:30:20.230 Whatever you needfrom me, you got it.
+01:30:22.180 Money, house, mylove, my support,
+01:30:25.120 I'm going to give youeverything you need.
+01:30:27.460 That said, I do it thehighest level possible.
+01:30:31.315 And I'm saying that withJennifer in the next room.
+01:30:33.440 So please come hereand say something
+01:30:34.630 if it's wrong, Jennifer.
+01:30:35.470 I don't give a fuck.
+01:30:36.303 Say what you got to say.
+01:30:37.690 So then when it's timefor me to go to work,
+01:30:40.480 I expect you todo the same for me
+01:30:43.540 because it takes every bit ofme to do what I have to do.
+01:30:48.140 So I make sure that I'm veryunbalanced from my family
+01:30:52.160 so I can be exactly thatunbalanced for myself.
+01:30:56.210 And that's how I do it.
+01:30:58.230 I let people knowright up front,
+01:31:00.880 I'm not what you want in a man.
+01:31:06.370 I guarantee that.
+01:31:07.900 There's going to bea lot of late nights,
+01:31:09.845 a lot of earlymornings, a lot of times
+01:31:11.470 where I got to be by myselfthinking about the process that
+01:31:14.740 is next in my mind.
+01:31:16.660 I can't have aggravation.
+01:31:17.950 I can't have this.
+01:31:18.430 Can't have that.
+01:31:18.850 There's a lot of things.
+01:31:19.850 But I let them know up front.
+01:31:21.700 I'm very vocal about that.
+01:31:23.650 Sometimes relationshipswork for me.
+01:31:25.480 Sometimes they didn't.
+01:31:27.260 But that's who I am.
+01:31:28.480 One thing I did wrong in my lifewas I tried for so many years
+01:31:32.170 to please people.
+01:31:35.130 And I did it at theexpense of myself.
+01:31:40.280 I was leaving a lot in the tank.
+01:31:42.780 And when you do that,you stop living.
+01:31:45.870 But the person in yourlife is happy as fuck
+01:31:48.900 because you're givingthem everything they want.
+01:31:50.970 They have their--their life is full.
+01:31:53.400 But you feel empty.
+01:31:55.500 And that's not arelationship to me.
+01:31:58.110 So for me, it'simportant that you
+01:32:00.922 know exactly who I am becausethis is what life made.
+01:32:05.130 And I'm not trying to change itbecause I just figured it out.
+01:32:10.130 So I'm not trying tocompromise David Goggins.
+01:32:13.870 I would never, evercompromise David Goggins.
+01:32:17.600 That doesn't mean I won'tgive you what you need
+01:32:19.600 and what you wantand what you desire.
+01:32:22.310 But I don't need money.
+01:32:23.710 I don't need fame.
+01:32:24.760 I don't need shit.
+01:32:25.990 So I give it all away.
+01:32:28.620 What I do need is to make surethat that willpower is worked
+01:32:33.200 on every fucking day and everynight for the rest of my life
+01:32:36.800 because that's theone thing that's
+01:32:38.345 going to keep me feeding you,keeping you where you need
+01:32:41.990 to be, because oncethat willpower is gone,
+01:32:44.570 300-pound David Goggins,he may not look like it,
+01:32:47.790 but I will walk around with it.
+01:32:51.270 So the things that areimportant to you in life,
+01:32:53.360 you must do always.
+01:32:55.610 Or you're nobody.
+01:32:57.170 And that's how Ihandle relationships.
+01:33:00.250 ANDREW HUBERMAN: Amen to that.
+01:33:01.500 Something I couldpersonally work on
+01:33:03.840 is that upfront,clear communication
+01:33:06.030 because it resonates thatfeeling of there's something
+01:33:09.240 inside that's not getting workedout that, when I'm on my own,
+01:33:13.080 it's a lot easier.
+01:33:14.700 But then, of course, wantingrelationships and family,
+01:33:17.190 I think that's a healthypart of being human too.
+01:33:19.330 And obviously,you've worked it out.
+01:33:20.830 So I appreciateyou sharing that.
+01:33:22.440 I don't think I'veever heard you
+01:33:23.815 talk about it that way before.
+01:33:25.230 DAVID GOGGINS: People arescared of that conversation
+01:33:27.438 with their wife, husband,girlfriend, boyfriend.
+01:33:30.990 But why are you scared of it?
+01:33:33.202 Why are you scared to tella motherfucker, your wife,
+01:33:36.490 your husband, who you are, whoyou are, exactly who you are?
+01:33:42.270 And that was the problemI had-- that's a problem
+01:33:44.430 that a lot of us have in life.
+01:33:46.200 No one knows who you really are.
+01:33:49.515 No one knew who I really was.
+01:33:52.540 I went to a school where therewere a lot of Black kids.
+01:33:55.290 A lot of Black kids didn'twant to be in special ops.
+01:33:58.300 I never talked aboutspecial ops to Black kids.
+01:34:01.840 Why?
+01:34:03.010 I was wondering what--
+01:34:04.780 I'm not going to fit in.
+01:34:07.130 That's not what they do.
+01:34:08.412 A lot of Black kids don'tdo that kind of shit.
+01:34:10.370 So whatever I wantedto do, no one really
+01:34:13.220 knew the real me growing upbecause I never wanted anybody
+01:34:16.490 to know the real me.
+01:34:17.990 I was always afraidof what you might say
+01:34:19.790 or how you're goingto feel or whatever.
+01:34:21.770 You got feelings.
+01:34:24.270 You have a life thatyou have to live.
+01:34:26.750 So it's important thatwhatever's on your mind,
+01:34:29.720 you let that person know.
+01:34:30.890 Therefore, you'regiving them the option
+01:34:32.557 to be with you or not.
+01:34:34.660 This is who I am.
+01:34:36.005 If you don't likeit, that's good, man.
+01:34:37.630 I got it.
+01:34:38.590 But this is David Goggins.
+01:34:40.750 So that honest conversationis very important, man,
+01:34:43.390 so everybody knowswhere they stand.
+01:34:45.940 That person may not be for you.
+01:34:48.100 And that's all good.
+01:34:49.155 ANDREW HUBERMAN:This world could
+01:34:50.530 use a lot more of that upfront,completely honest conversation.
+01:34:53.890 I feel like so much ofthe world's problems
+01:34:56.680 are because everyone'sdancing around these issues.
+01:34:59.290 DAVID GOGGINS: It takes a lot.
+01:34:59.920 ANDREW HUBERMAN:Recently in the news,
+01:35:00.820 seeing people losingtheir job because they
+01:35:02.200 won't say something publicly.
+01:35:03.340 You can tell theykind of what it.
+01:35:04.757 It's like, people just,I think, deep down really
+01:35:07.750 crave the direct message.
+01:35:08.958 Like, what are you about?
+01:35:10.000 What are you not about?
+01:35:10.958 But I think now, everyone'safraid of getting canceled.
+01:35:14.440 It's a big deal, gettingcanceled, that people think,
+01:35:17.360 oh, I can't workif I am who I am.
+01:35:19.300 Or if I'm not pretendingto be somebody else,
+01:35:23.860 then silence isconsidered agreement.
+01:35:28.390 There's all sorts ofcomplicated stuff.
+01:35:30.880 And I do feel for thegeneration coming up
+01:35:33.400 because we didn't havesocial media and all of that.
+01:35:36.675 Again, just walledoff from that.
+01:35:38.050 There's a real benefit fromjust not paying attention.
+01:35:40.990 DAVID GOGGINS:People love to lie.
+01:35:42.550 People love to lie.
+01:35:43.690 You know, I thoughtI was only a person--
+01:35:45.640 when I was growingup, I thought I
+01:35:47.057 was the only person that liedbecause I lived in a bubble.
+01:35:49.920 And people love to lieabout who they're not.
+01:35:53.160 They love to lie aboutwho they're not, dude.
+01:35:55.710 And that's, for me, thereason why I'm so vulnerable,
+01:36:00.840 and I'm so real and honest.
+01:36:04.910 Find somebody tocome out and tell me
+01:36:06.500 I'm lying about my fucking life.
+01:36:08.030 And for me to comewhere I came from
+01:36:10.550 and have the resumeI have now, you
+01:36:12.670 know the confidence you get?
+01:36:14.750 How I don't care who--you're going to-- you're
+01:36:17.155 going to judge me?
+01:36:18.168 You're going to judge me?
+01:36:19.210 What have you done in your life?
+01:36:20.570 So me, being so honest andso upfront and so truthful,
+01:36:25.540 that came with me finallyfiguring out who I was,
+01:36:30.650 but also conquering DavidGoggins, the demons of David
+01:36:34.730 Goggins.
+01:36:35.390 Therefore, now, you'rejust an open book.
+01:36:37.468 You look at somebody, lookthem right in the eye.
+01:36:39.510 Tell me exactly whothe fuck you are.
+01:36:41.052 You walk away.
+01:36:42.270 I'm good, bro, because I knowexactly what this journey took
+01:36:45.690 to get here.
+01:36:46.410 And that gives you a fireand a passion that people
+01:36:49.650 can call you nigger,they can call you--
+01:36:51.420 if you're a lesbian orgay or bise-- call me
+01:36:54.015 whatever the fuck you want.
+01:36:55.230 If you put yourself inthe fire and you come out
+01:36:59.010 every fucking day like this,brush it off, not scared
+01:37:01.710 to go back in thereagain, come on, man.
+01:37:04.470 Your truth is real.
+01:37:06.150 You come out everyday, man, with a way
+01:37:08.550 of talking to people that peopledon't have because there's
+01:37:11.460 no truth behind them.
+01:37:13.180 And the truth isthe starting line.
+01:37:14.790 When you sit down the uglymirror and say, I'm this,
+01:37:16.957 I'm this, I'm this and this,you finally started your life.
+01:37:19.950 Maybe 40 years old.
+01:37:22.300 Maybe 40 years old,five, six kids, wife.
+01:37:25.030 But the second you look in thatmirror and you say, I'm this,
+01:37:28.810 I'm this, I'm this, I'm this,I'm this, well, basically,
+01:37:31.840 I'm not this, I'm not this,I'm not this, I can't do this,
+01:37:34.460 I can't do this, I'mall these insecurities,
+01:37:37.510 your life finally started.
+01:37:39.280 And once you start thatlife, man, the truth
+01:37:41.350 comes out big time becauseyou no longer care.
+01:37:43.883 So that's the problem.
+01:37:44.800 Most people just don't wantto have that conversation
+01:37:47.400 to the point where they can goon stage and a million people
+01:37:49.900 and say, I'm all of this.
+01:37:54.150 And have a good day.
+01:37:56.340 See you.
+01:37:57.920 It's empowering.
+01:37:59.570 It's very empowering.
+01:38:00.770 ANDREW HUBERMAN: I feel like theway we're educated in school,
+01:38:04.070 but also outside of school, iswe're trained, as human being,
+01:38:07.130 as these young brains,to try and figure out
+01:38:09.140 how to get positivefeedback from other people.
+01:38:11.420 It's like we're little dogs.
+01:38:14.450 You have a bulldog.
+01:38:15.450 DAVID GOGGINS: That's right.
+01:38:15.770 ANDREW HUBERMAN:I had a bulldog.
+01:38:17.145 Saw the picture of your bulldog.
+01:38:18.680 She's great.
+01:38:19.520 DAVID GOGGINS: Charlie dog.
+01:38:20.240 ANDREW HUBERMAN: They'rean amazing species.
+01:38:21.590 DAVID GOGGINS: They are.
+01:38:22.590 ANDREW HUBERMAN: I thinkof them economy of effort
+01:38:25.220 or amazing breed, excuse me.
+01:38:26.518 They're an amazing breed.
+01:38:27.560 Economy of effort.
+01:38:28.460 They don't do anythingunless it's necessary.
+01:38:31.190 It's the exact opposite ofeverything we're talking about.
+01:38:33.808 It's kind of interesting.
+01:38:34.850 And they're kind of hedonists.
+01:38:36.440 Now, it is true thatthey'll die to protect you.
+01:38:39.340 DAVID GOGGINS: Oh, yeah.
+01:38:40.340 ANDREW HUBERMAN: Andit's an instinct.
+01:38:41.570 I saw that with Costello.
+01:38:42.590 I'm sure that--
+01:38:43.160 DAVID GOGGINS: Isaw it with Charlie.
+01:38:43.850 Yeah.
+01:38:44.220 ANDREW HUBERMAN:It's an instinct.
+01:38:45.637 But if they're notin that position,
+01:38:48.530 if there's no needto exert effort--
+01:38:50.390 DAVID GOGGINS: They're resting.
+01:38:50.990 ANDREW HUBERMAN: Yeah.
+01:38:51.907 So your bulldog'sresting for you.
+01:38:53.408 DAVID GOGGINS: Yes.
+01:38:54.200 Got it.
+01:38:54.680 ANDREW HUBERMAN: Exactly.
+01:38:55.280 So you don't needto rest because--
+01:38:56.870 DAVID GOGGINS: Activerecovery Charlie.
+01:38:58.350 ANDREW HUBERMAN: Perfect.
+01:38:58.890 DAVID GOGGINS: That's it.
+01:38:59.250 ANDREW HUBERMAN: Perfect.
+01:38:59.790 That's going to be youranswer from now on.
+01:39:01.420 People go, does he sleep?
+01:39:02.190 Does he rest?
+01:39:02.620 Go, no.
+01:39:02.970 He somehow worked it out sohis bulldog does it for him.
+01:39:05.303 DAVID GOGGINS: Right.
+01:39:06.973 ANDREW HUBERMAN:But we're sort of
+01:39:08.390 indoctrinated intothis way of being
+01:39:10.610 from a time that we'reyoung, where, of course,
+01:39:13.730 praise feels good.
+01:39:15.080 Someone tells you, hey, I likethat shirt, or good job today,
+01:39:19.130 or nicely done.
+01:39:20.060 Or for me, because growing upin a big pack of friends growing
+01:39:24.320 up, and I was never the greatestathlete, wasn't terrible,
+01:39:27.170 wasn't great, et cetera, like,a fist bump, or, like, feeling
+01:39:30.140 crewed up.
+01:39:30.920 And you're just like, yeah.
+01:39:32.390 But you've talked aboutthis before in reference
+01:39:34.910 to the SEAL Teams.
+01:39:36.050 We both know a lot ofpeople in that community.
+01:39:38.008 And the Teams component is a bigpart of it for a lot of people.
+01:39:40.880 And it's a wonderful thing.
+01:39:43.130 But there's a dangerto that dopamine hit,
+01:39:47.850 for lack of a betterway to put it,
+01:39:49.440 from we can only derive whenit's coming from the outside.
+01:39:55.050 You're talking about beingable to either say, good job,
+01:39:59.190 but also, just look to one'sown personal history and say,
+01:40:03.945 I've done hard things.
+01:40:05.040 And I can do it again and againbecause I do it again and again
+01:40:08.160 and again.
+01:40:08.670 You're talking about parentingyourself, inspiring yourself,
+01:40:15.350 scaring yourself, allof that from the inside.
+01:40:18.800 So very differentthan the way we're
+01:40:21.020 raised, which is to figureout how to get the biscuit.
+01:40:23.538 DAVID GOGGINS: It's funny, man.
+01:40:24.830 People want to know howI'm always motivated.
+01:40:29.170 It's the unseen work, which youjust said is a true statement.
+01:40:32.140 Those are false dopaminehits that people
+01:40:34.870 are giving you, man.
+01:40:36.580 There's no belief in that.
+01:40:38.290 These are teamworkdopamine-- like, I'm out
+01:40:41.717 running at 2 o'clockin the morning, 1
+01:40:43.300 o'clock in the morning in thegym, long sessions by myself.
+01:40:48.880 That's real.
+01:40:50.620 I'm able to extract dopamine,the good dopamine whenever
+01:40:54.220 I want.
+01:40:55.090 Man, I've trained99% of my life alone.
+01:41:01.180 No one patted me on the back.
+01:41:03.080 I did all of the work alone.
+01:41:07.080 And while I'm still hard onmyself, I know what I did.
+01:41:11.850 So whenever timesget bad for me,
+01:41:13.470 people are all this, who's goingto carry the boats and lo--
+01:41:16.425 that's real.
+01:41:17.640 I hate that peopleknow me for that guy
+01:41:20.340 because that guy isnot every fucking day.
+01:41:23.550 When they see me,they want that energy.
+01:41:26.090 That's not me every day.
+01:41:27.950 I can extract itimmediately when I need to
+01:41:30.230 because when you train alone--
+01:41:32.510 and I lived alone for somany years in this misery.
+01:41:35.720 And you're able toget out by yourself.
+01:41:38.120 I can take myself to sucha level of real passion
+01:41:42.920 and purpose.
+01:41:43.700 And the feeling Iget is something
+01:41:46.990 I can't even explain by mys--
+01:41:48.650 I don't need anyone.
+01:41:50.740 That's why people cometo me to motivate them.
+01:41:52.780 No one can motivate me.
+01:41:55.520 I have a resume fullof fucking motivation
+01:41:58.660 that whenever I'm down, I'mlike, oh hang on, motherfucker.
+01:42:02.050 Oh, you know the truth.
+01:42:04.840 You know the truth.
+01:42:05.770 You know the darknessof the fucking dungeons
+01:42:07.960 and the fucking demons that fly.
+01:42:09.820 And then from there,it's like, OK.
+01:42:12.310 You were there.
+01:42:13.270 You know this.
+01:42:14.020 There was no onethere to pick up
+01:42:15.910 the rucksack, to pickup the boat, to pick up
+01:42:17.860 the log, to go in there.
+01:42:19.030 It was you.
+01:42:20.176 It was you.
+01:42:20.800 There was no pat on the fuckingback at 300, at 275, at 250,
+01:42:25.180 at 220.
+01:42:25.780 No.
+01:42:26.590 That was you.
+01:42:28.140 So those thingsthat come out of me,
+01:42:30.340 that extract from mein the darkness, people
+01:42:33.298 are looking for thatpat on the back.
+01:42:34.840 Where is it?
+01:42:35.740 Oh, I don't need itbecause what I've done
+01:42:40.210 is in the fucking unseen work.
+01:42:44.490 I built Frankenstein.
+01:42:47.120 So whenever shit getsnasty, David Goggins
+01:42:50.480 goes, you had nobodyanyway, motherfucker.
+01:42:53.478 So see how I'm talkingto myself right now?
+01:42:55.270 That's me.
+01:42:57.060 That's shit firesme the fuck up.
+01:42:59.100 That shit makes me fucking nuts.
+01:43:00.990 You had nobodyanyway, motherfucker.
+01:43:03.120 Look around you.
+01:43:04.410 There was no fucking team.
+01:43:06.150 It was you.
+01:43:07.490 There was no weight loss programor mom and dad waking you up,
+01:43:11.340 saying you can do it, you can bebetter, trying to build belief.
+01:43:14.640 You built beliefwhen you had nothing.
+01:43:17.790 Rock bottom.
+01:43:20.040 You did that.
+01:43:20.910 So as times get hard forme, the truth comes out.
+01:43:26.820 And my truth ispowerful as fuck.
+01:43:29.730 It's real.
+01:43:31.150 It's tangible.
+01:43:32.820 I feel it.
+01:43:33.720 It comes out of my brainas I speak about it.
+01:43:36.240 I'm reliving every single darkmoment of my life to be here.
+01:43:43.790 So that is whatpeople don't get.
+01:43:46.720 That is what motivates DavidGoggins is the unseen work.
+01:43:50.260 But everybody needsthat pat on the back.
+01:43:53.200 They need that training partner.
+01:43:54.790 They need thataccountability coach.
+01:43:57.565 I don't need that shit.
+01:43:58.600 And neither do they.
+01:44:00.070 But it's what we'vetrained ourselves
+01:44:02.350 to believe that we need.
+01:44:03.350 ANDREW HUBERMAN: It'salmost like there's
+01:44:05.058 this pill on the shelf.
+01:44:06.430 I'm speaking in analogy.
+01:44:08.560 And we take it, andwe get jazzed up.
+01:44:11.830 And we're like, yeah.
+01:44:13.240 But there's this othermedicine cabinet behind there.
+01:44:16.090 And it's in us.
+01:44:16.960 You're saying the realmedicine cabinet is inside.
+01:44:19.062 DAVID GOGGINS: Oh, yes.
+01:44:20.020 When you continue to overcome--
+01:44:23.010 and I had so manyobstacles to overcome.
+01:44:25.740 So it's actuallya benefit to me.
+01:44:27.350 But the benefit, it's notlike a benefit like that.
+01:44:29.750 You have to have thecourage and the patience
+01:44:32.810 to overcome and overcome.
+01:44:34.520 Before you know it, man, youhave a whole medicine cabinet.
+01:44:38.200 But there's no medicinein the motherfucker.
+01:44:40.380 There's no pre-workout.
+01:44:42.300 I don't take none of that shit.
+01:44:44.520 All I got to dois flip my brain.
+01:44:48.900 Put my finger in there andsay, OK, that's a good one.
+01:44:51.540 It's all I got to do, man.
+01:44:52.800 I got the Rolodex.
+01:44:53.820 I'm just like, go fuckyourself, Goggins.
+01:44:55.650 And oh, but you won.
+01:44:58.350 Let's do that one today.
+01:44:59.670 There's nothing I need.
+01:45:02.200 And this is thething that people
+01:45:03.780 don't get about David Goggins.
+01:45:05.730 I can't teach it ina 1-minute video.
+01:45:10.350 We all have this ability tohave our own medicine cabinet.
+01:45:15.420 But unless you go in thereand put the medicine in there,
+01:45:21.708 it's always going tobe fucking empty, man.
+01:45:23.500 You're always going toneed the pre-workout.
+01:45:25.330 You're alwaysgoing to need the--
+01:45:26.140 I don't drink coffee.
+01:45:27.400 I don't do ca--
+01:45:28.030 I don't do none of that.
+01:45:28.900 I don't need it.
+01:45:29.567 I can run for 70 hours, andI have before, no caffeine.
+01:45:35.930 I got all this wonderful shitthat I overcame on my own,
+01:45:40.660 by myself, in the darkness,that, man, when it's cold,
+01:45:44.350 I'm hot.
+01:45:46.750 When it's hot--
+01:45:48.415 I can feed myself all the time.
+01:45:52.000 That's why when peoplesay, man, why aren't you
+01:45:54.040 missing anything, I can'texplain it to you, man.
+01:45:58.880 Can't explain it to you.
+01:45:59.880 You'll never understand.
+01:46:01.480 That's why I don't doall these podcasts, dude.
+01:46:04.740 I love you, man.
+01:46:05.940 That's why you-- my firstbook, you did a blurb for me.
+01:46:09.900 That's why I'm here.
+01:46:10.862 I love what you'redoing for people, man.
+01:46:12.570 But I can't explain this.
+01:46:15.090 I can't.
+01:46:15.960 I can't explain this becausepeople don't want to do this.
+01:46:18.587 They don't want to do this, man.
+01:46:19.920 But I don't know, man.
+01:46:22.290 I get jazzed up eventalking about it,
+01:46:23.940 man, because so many peoplethink my life is just so, oh
+01:46:27.630 god, his life is horrible.
+01:46:29.400 Don't follow him.
+01:46:30.240 He's crazy.
+01:46:30.900 Really?
+01:46:31.828 ANDREW HUBERMAN: But thereare a good number of people,
+01:46:34.120 I would say, and that's anunder-- that actually do.
+01:46:36.430 I think what I'm hearing today,and it's really sinking in, is
+01:46:40.240 that a great many peopleeither partially or completely
+01:46:43.870 misunderstand you.
+01:46:45.100 DAVID GOGGINS: Yes.
+01:46:46.212 ANDREW HUBERMAN: I'll put myselfin the partially category.
+01:46:48.670 DAVID GOGGINS: Big time.
+01:46:49.030 ANDREW HUBERMAN:Because I thought
+01:46:50.447 it was about just forwardcenter of mass, carrot, carrot,
+01:46:55.660 carrot, carrot.
+01:46:57.470 But it's the stick.
+01:46:58.710 DAVID GOGGINS: It's the stick.
+01:46:59.120 ANDREW HUBERMAN: Andit's being haunted.
+01:47:00.110 And you know, I do have examplesfrom my own life, which is not
+01:47:03.320 what today is about,about being really afraid
+01:47:06.230 and then turning things around.
+01:47:08.180 My biggest fear isgetting comfortable.
+01:47:10.910 I do not have as much ofa stick-oriented approach.
+01:47:14.840 But today's conversation'schanging the way I think.
+01:47:18.230 I'm not going tostep away from this
+01:47:19.730 and think, OK, there are25 neural circuits that
+01:47:22.100 can explain 10 of the thingsthat David's talking about.
+01:47:24.710 And what I'm thinkingabout is the fact
+01:47:27.050 that everybody has a brain.
+01:47:28.340 They have a mind.
+01:47:30.200 Forget the brain.
+01:47:31.110 The brain's just thephysical structure.
+01:47:32.777 But what that manifests, whatthat creates is the mind.
+01:47:37.630 And everybody has that.
+01:47:39.560 So I do believe thateveryone has the capacity
+01:47:42.070 to do what you're talkingabout at some level.
+01:47:46.530 I also will be thefirst to confess
+01:47:49.160 that I think youare highly unusual.
+01:47:51.920 Let's just say maybe even nof 1, as we say in science.
+01:47:56.510 Sample size of one.
+01:47:59.520 Somebody who has createdthis process for themselves
+01:48:01.860 and keeps them inthis-- themselves
+01:48:03.720 in this forward centerof mass with the stick
+01:48:06.030 battering the back oftheir head all the time.
+01:48:09.920 Highly unusual.
+01:48:12.480 But this internalmedicine cabinet
+01:48:14.270 that you're talkingabout building up,
+01:48:15.853 true confidence, not needinganything from the outside,
+01:48:18.800 I like to think thatpeople want that.
+01:48:23.030 They want to be known.
+01:48:24.950 They're afraid.
+01:48:26.750 But that they want to beknown for who they really are
+01:48:29.240 and that you're describingthe path to do this.
+01:48:31.820 And I will say I'm immenselygrateful that you're
+01:48:34.220 talking to us thisway today about things
+01:48:36.367 that you've talked about before.
+01:48:37.700 But we're hitting it a littledifferently, I like to think.
+01:48:40.040 DAVID GOGGINS: Very differently.
+01:48:41.373 ANDREW HUBERMAN: Becausewhat you're talking about
+01:48:45.250 is a process.
+01:48:46.030 It's verbs.
+01:48:46.780 It's all verbs.
+01:48:47.920 DAVID GOGGINS: All action.
+01:48:49.120 ANDREW HUBERMAN: Andit's not about success.
+01:48:51.670 It's more, actually,about keeping
+01:48:54.160 that friction dialed to 10.
+01:48:57.160 And no energy drink,no supplement.
+01:48:59.540 People often misunderstand me.
+01:49:00.790 They think-- like, I'm bigon people getting sunlight
+01:49:03.190 in the morning so theyset their circadian rhythm
+01:49:04.780 and get better sleep andso they can-- et cetera.
+01:49:06.710 But then people alwaysthink-- they go straight
+01:49:08.668 to the supplements.
+01:49:09.550 What should I take?
+01:49:10.510 And then, ofcourse, people think
+01:49:11.470 I'm all about supplements.
+01:49:12.370 And supplements areone piece for me.
+01:49:14.020 But it's like tiny fractioncompared to the doing,
+01:49:17.980 the do's and don'ts.
+01:49:18.940 DAVID GOGGINS:That's why I didn't
+01:49:19.360 want to talk about that today.
+01:49:20.650 That's why I'm gladwe're talking about this.
+01:49:22.525 This is it.
+01:49:23.500 This is it.
+01:49:24.220 Like, the brain is the mostpowerful weapon in the world.
+01:49:27.860 And it's crazy how a kidthat wasn't real smart,
+01:49:33.880 I was forced togo only internal.
+01:49:37.810 External had to go away.
+01:49:39.430 The external worldhad to go away.
+01:49:41.320 In living so deep insidemyself, it was me in this brain
+01:49:46.390 and figuring out howthis thing works.
+01:49:48.910 And so many people are doingexactly that, the supplements,
+01:49:54.415 the this, the that.
+01:49:55.450 And I agree, it helps.
+01:49:58.240 But once you figureout your brain,
+01:50:03.250 you become unstoppableto almost anything.
+01:50:07.600 Yeah, you can't beat death.
+01:50:09.220 You can't whatever, whatever.
+01:50:10.840 Your brain is amazing.
+01:50:12.340 Once you feed it the rightconversation, the right mental
+01:50:17.680 nutrients, the rightmental supplements,
+01:50:21.600 the right internaldialogue at the right time
+01:50:25.690 with the right hit, with theright proof of what you've
+01:50:29.410 done in the past, andyou send that right
+01:50:32.110 to the right circuit, dude,you're a fucking beast.
+01:50:36.260 A beast.
+01:50:37.540 But once again, you justcan't read about it.
+01:50:43.320 You can't sit backand be a theorist.
+01:50:46.110 You have to be afucking practitioner.
+01:50:49.050 And in that practice is wherethat becomes proof-positive
+01:50:53.255 of what I'm saying.
+01:50:54.600 It's like, god, DavidGoggins is blowing my mind.
+01:50:58.290 What is this?
+01:50:59.340 He's not crazy.
+01:51:00.810 And so many people,a lot of people,
+01:51:09.100 have listened tome the right way.
+01:51:10.630 And they come back, and they'relike, I'm totally on board.
+01:51:14.790 It happened.
+01:51:16.050 It happened.
+01:51:16.770 I'm like, it'll keep going,man, if you keep doing it.
+01:51:20.370 But that is it, man.
+01:51:21.750 There's no sun.
+01:51:24.040 There's no glory.
+01:51:25.300 There's no carrot.
+01:51:27.180 There's no victory.
+01:51:29.070 But there is all of it in one.
+01:51:30.898 I just can't explain itreal well to people, man.
+01:51:32.940 But what you get theother end is something
+01:51:36.030 that you're always found.
+01:51:39.300 You're never lost anymore.
+01:51:41.280 Doesn't mean thejourney is easy.
+01:51:43.780 Doesn't get any easier.
+01:51:44.870 But you're always found.
+01:51:46.542 ANDREW HUBERMAN: I love that.
+01:51:47.750 I just want to hoveron that for a sec
+01:51:49.490 the same way we hoveredon haunted and the stick.
+01:51:53.340 I think people feel lost.
+01:51:55.170 I've certainly felt lost attimes in my life, many times.
+01:51:59.940 And yeah, there's that thing.
+01:52:01.943 I don't think there's aneuroscience or a psychology
+01:52:04.110 term for it.
+01:52:04.710 Someone will put it in thecomments and say, oh yeah,
+01:52:06.930 that's what so-and-so said.
+01:52:08.070 But like you said, we're nottrying to be theoretical here.
+01:52:10.320 We're trying to be practical.
+01:52:11.528 The business of findingyourself and knowing, oh.
+01:52:16.660 But it's sort of like I'msafe because I'm in danger,
+01:52:20.320 and I've been in dangerbefore, and I got myself out.
+01:52:23.170 It always seems tocome back to verbs.
+01:52:25.300 Again, I don't havea language for this.
+01:52:27.520 For once, I'm lost for words.
+01:52:29.560 There's like-- it's abouta process, the algorithm.
+01:52:33.130 And the reason-- here, I'm justkind of trying to make sure
+01:52:36.892 I'm understandingthings correctly.
+01:52:38.350 One of the reasons whyit must be uncomfortable
+01:52:40.308 for you to be whoyou are publicly
+01:52:42.850 is because people want to focuson the running or the swearing.
+01:52:46.360 And by the way, theswearing is welcome.
+01:52:49.090 I'll tell you, I cameup through laboratories
+01:52:51.730 where all three people Iworked for swore a lot.
+01:52:56.930 But there was one rule.
+01:52:58.280 I couldn't swear at people.
+01:52:59.970 So my graduate advisor,brilliant woman,
+01:53:02.480 unfortunately, she diedearly, they all died early--
+01:53:05.905 I'm the common denominator.
+01:53:07.030 I had that internalizedfor a long time.
+01:53:08.950 Anyway, she said, but if youswear at people, you're out.
+01:53:12.280 But you can swearas much as you want.
+01:53:13.900 So that's the rule I have.
+01:53:15.700 It's like, you can swearas much as you want.
+01:53:16.840 Just don't swear at people.
+01:53:17.770 And if you swear at people,better be ready to fight.
+01:53:20.050 Definitely notgoing to fight you.
+01:53:21.200 So you can swear atme, get away with it.
+01:53:22.908 But the fact of thematter is that it must
+01:53:25.240 be frustrating that people--
+01:53:27.910 because I knowpeople go, oh, it's
+01:53:29.710 all about supplementsand ice baths.
+01:53:31.210 Listen, I like supplements.
+01:53:32.170 I love supplementsand ice baths.
+01:53:33.460 But that's not the full picture.
+01:53:34.810 It's just a gravitational pull.
+01:53:36.400 It's the swearing.
+01:53:37.300 It's the running.
+01:53:38.350 It's his feet thatare all messed up.
+01:53:40.450 It's the fact thathe got a Triton.
+01:53:42.970 He's a SEAL guy.
+01:53:44.620 Talk about that too.
+01:53:46.900 And there's a gravitationalpull for people.
+01:53:49.990 And they're missing-- that'sthe tip of the iceberg,
+01:53:53.063 is what I'm realizing.
+01:53:53.980 I'm realizing thattoday thanks to the way
+01:53:56.200 you're phrasing thingsbecause the bigger vessel
+01:53:58.570 is all in here.
+01:53:59.710 And as you said, how doyou put that in a book?
+01:54:01.778 DAVID GOGGINS: It's impossible.
+01:54:03.070 ANDREW HUBERMAN: Becauseit's highly individual.
+01:54:04.480 You do it your way.
+01:54:05.840 And you're saying,everyone needs
+01:54:07.280 to go figure out how todo it their way for them.
+01:54:09.818 DAVID GOGGINS: Yes.
+01:54:10.610 And the thing aboutbeing misunderstood,
+01:54:13.100 it's very frustrating, morethan I can even imagine.
+01:54:17.030 I can't even expresshow frustrating
+01:54:19.370 it is when the cussingand everything comes
+01:54:24.580 from a place of real.
+01:54:27.260 I can't explain whatI do without it.
+01:54:31.210 The passion comes out of me.
+01:54:32.570 It's almost like speaking intongues because when you put
+01:54:35.920 that much work-- andpeople go, oh yeah,
+01:54:37.900 there's been this basketballplayer, this football player,
+01:54:40.360 this--
+01:54:42.870 dude.
+01:54:44.300 No.
+01:54:45.410 No.
+01:54:46.550 Everything, everything is work.
+01:54:51.050 Everything.
+01:54:51.890 And people don't believe it.
+01:54:53.630 So when I speak, themotherfucker and the fuck
+01:54:59.520 and the shit, that iswhat it took for me,
+01:55:05.730 what it takes for me, the anger,the passion, the jaw-dropping--
+01:55:15.010 just it takes thatbecause I'm not that.
+01:55:20.760 This is how I look at it, man.
+01:55:23.540 What built this guy?
+01:55:25.070 Let's imagine beingin the coldest
+01:55:26.660 water you can possibly take.
+01:55:28.970 I always go back toHell Week with this.
+01:55:30.770 I hated that water.
+01:55:32.780 Hated it.
+01:55:34.155 You're sitting there lockedarms, and you're in the water
+01:55:36.530 all the time.
+01:55:37.400 And they're bringing youin and out of the water,
+01:55:39.560 in and out of the water.
+01:55:42.380 When you have thisdialogue in your head,
+01:55:44.690 and these people are judging meoff a freaking 1-minute video,
+01:55:49.400 and you're constantlyyour whole life,
+01:55:51.410 when you figured it outat 24, that I got to--
+01:55:54.530 I just got to, justfucking got to,
+01:55:57.000 and this is just going to suck.
+01:55:58.400 Every day it's going to suck.
+01:56:00.440 And live like that to be better.
+01:56:03.803 And I put it this way.
+01:56:04.720 I'm in the water.
+01:56:05.470 The water is going over myhead, the Pacific Ocean.
+01:56:07.720 It's freezing.
+01:56:09.280 February.
+01:56:10.210 Cold as shit.
+01:56:11.195 Been through three Hell Weeks.
+01:56:12.445 
+01:56:15.060 For you to constantlywin, win, win,
+01:56:19.600 when this voice overhere, the real you,
+01:56:22.240 is saying get the fuck outof here, go, you're nobody.
+01:56:27.670 You've always been nobody.
+01:56:29.590 And it's true.
+01:56:31.870 People don't hear that.
+01:56:33.590 That's a true voice.
+01:56:34.550 That's a real reality ofDavid Goggins at 24 years old.
+01:56:39.660 It's not a false reality.
+01:56:41.250 And then you had to createanother voice over here that
+01:56:46.670 is saying, you're betterthan that other voice.
+01:56:48.720 And you're in thefreezing cold water
+01:56:51.750 that both voices don'twant to fucking be in.
+01:56:56.940 But you win.
+01:56:59.500 Then goes from thewater to the studying
+01:57:02.230 to the running tothe losing weight
+01:57:04.180 to how you eat to howyou function as a man.
+01:57:06.730 Every day of your life,you're winning these battles.
+01:57:10.770 And then I have normal peoplewho only have one voice.
+01:57:16.090 Never created the second voice.
+01:57:18.130 The winning voiceis the second voice.
+01:57:19.900 They have one voice.
+01:57:22.160 And that's just,I'm a piece of shit.
+01:57:25.600 And that's all they hear.
+01:57:28.110 And then they judgepeople like me
+01:57:31.610 who are out heretrying to be better.
+01:57:35.320 It's something thatI can never really--
+01:57:39.300 it's a frustratingthing for me because I
+01:57:43.250 know the majority of people.
+01:57:45.862 I know what goes on in thebrain because I studied the mind
+01:57:48.320 more than almost-- more thanyou because I'm a practitioner.
+01:57:53.470 So for you to be a piece ofshit and come out of that,
+01:57:56.310 you don't just come out of it.
+01:57:58.590 You spend decades studyingyour mind and the human mind
+01:58:05.570 on how it functions in goodenvironments, bad environments,
+01:58:09.530 stressful environments,patient environments.
+01:58:12.120 You study it all becauseyou had to put all this
+01:58:14.120 together to create themind to become successful.
+01:58:18.480 So I had to-- it wasn't likeGod blessed me with this brain.
+01:58:22.410 I had to create a mind.
+01:58:24.940 And so in doingso, I figured out
+01:58:26.370 every piece of shithuman being in the world
+01:58:28.530 because that's what I wasgoing off of for myself.
+01:58:32.630 So I know why yougo on Instagram.
+01:58:34.710 I know why you-- becauseyou just have the time.
+01:58:39.740 You have the timebecause you don't
+01:58:42.410 want to put that timeinto bettering oneself.
+01:58:46.570 So I know why I'm misunderstood.
+01:58:49.840 I'm misunderstood by peoplewho have plenty of time
+01:58:53.170 on their hands to misunderstandme because they are exactly
+01:58:56.440 where I once was, which is alow-life, lazy piece of shit.
+01:59:01.495 And it's the harsh realityof people who troll you,
+01:59:04.750 who go after you.
+01:59:06.520 They have nothing betterto do with their lives.
+01:59:09.400 It's not some afterschool special.
+01:59:11.590 It's the truth.
+01:59:12.670 But I once was that way.
+01:59:15.948 I know where it all comes from.
+01:59:17.240 That's why it'sfrustrating to me
+01:59:18.340 now because I'm not sofrustrated at the fact
+01:59:20.470 that I'm being trolled.
+01:59:22.072 I'm frustrated bythe fact that you
+01:59:23.530 don't have thecourage, the courage
+01:59:26.460 to try to be somebodybetter than what you're not.
+01:59:29.670 And that's the frustrating part.
+01:59:31.865 ANDREW HUBERMAN:It's interesting
+01:59:33.240 because earlier, we weretalking about relationships.
+01:59:36.420 And you said, ina very candid way,
+01:59:39.450 and I really appreciateyou sharing that,
+01:59:41.250 that you make surethat the people close
+01:59:42.917 to you, your family,has everything they need
+01:59:44.970 and that they alsounderstand that you're
+01:59:46.678 going to take what you need tocontinue to build you period.
+01:59:49.530 DAVID GOGGINS: Period.
+01:59:50.800 ANDREW HUBERMAN:In some ways, it
+01:59:53.410 seems you've also included thegeneral public in that family.
+01:59:57.880 You're saying, listen, I'mgoing to give you what you need.
+02:00:01.450 I'm going to give you asmuch of myself as I can,
+02:00:03.510 except I'm going tostop right at the line
+02:00:06.300 that if I were tocross it is going
+02:00:08.940 to prevent me fromcontinuing to build myself.
+02:00:11.610 And by the way,this relationship
+02:00:13.500 only exists because Idon't cross that line.
+02:00:17.190 And I think as much as thereare detractors out there
+02:00:21.240 or people that try--
+02:00:23.250 I mean, whatever they're doingis pretty feeble, in my mind.
+02:00:26.400 I mean, it's like capgun fire, it that.
+02:00:29.850 DAVID GOGGINS: Very feeble.
+02:00:32.480 ANDREW HUBERMAN: So many of us,men and women, old and young,
+02:00:37.650 hear something and feelsomething in your message.
+02:00:41.800 Like, yeah, itseems kind of crazy.
+02:00:43.630 Gosh.
+02:00:44.650 Doesn't he ever just relax?
+02:00:46.150 What about his sleep?
+02:00:47.960 Look at his feet.
+02:00:48.865 He's going to-- he'sgoing to injure himself.
+02:00:50.740 Listen, I'll be very direct.
+02:00:51.907 I got friends who were in theTeams who just go, what's he
+02:00:54.410 going to do when he can't run?
+02:00:55.660 And I know the answeris keep running.
+02:00:57.313 DAVID GOGGINS: That's right.
+02:00:58.480 ANDREW HUBERMAN: Butit's more comfortable
+02:01:00.230 for people, evenhigh achievers--
+02:01:02.382 DAVID GOGGINS: Especiallyhigh achievers.
+02:01:04.090 ANDREW HUBERMAN: --tobelieve that if you
+02:01:05.798 took one thing away, thatit would all go away.
+02:01:07.790 It's absolutely clear that'snot the case with you.
+02:01:10.040 I'm 100% convinced.
+02:01:12.190 I just know that becausewe're talking about this.
+02:01:14.350 DAVID GOGGINS: Do youknow how many times
+02:01:14.860 I haven't been able to run?
+02:01:16.090 Two heart surgeries.
+02:01:17.500 Multiple knee surgeries.
+02:01:18.653 And after every kneesurgery, they said,
+02:01:20.320 you're not going to run again.
+02:01:22.270 And I'm fine with that.
+02:01:24.550 There's no running up here, bro.
+02:01:26.790 None.
+02:01:27.510 This was what it was all about.
+02:01:29.440 That's what they lost.
+02:01:30.690 What if you can't run?
+02:01:31.770 Give a fuck.
+02:01:33.960 It was never about running.
+02:01:35.700 Why do you think I run?
+02:01:37.470 It's the worst thing.
+02:01:39.645 I hate doing itmore than anything.
+02:01:43.540 Hence the willpower.
+02:01:44.373 ANDREW HUBERMAN: Right.
+02:01:45.332 Your anteriormid-cingulate cortex
+02:01:46.990 DAVID GOGGINS:Hence the willpower.
+02:01:47.695 ANDREW HUBERMAN:--would start to regress
+02:01:49.403 if you loved running.
+02:01:50.480 DAVID GOGGINS: Think about it.
+02:01:51.730 Every day, I wake up.
+02:01:53.390 I don't just runa mile, two miles.
+02:01:56.290 It's the one thing Ihate the most to do.
+02:02:00.160 And I do it like I love it.
+02:02:03.040 250, 260, 300-mileruns at one time.
+02:02:08.080 No sleep.
+02:02:09.250 And every step, when I getto the-- think about this.
+02:02:11.780 I get to the fucking startline cussing at Jennifer.
+02:02:16.630 Why the fuck am I here?
+02:02:17.890 I hate this shit.
+02:02:21.150 After 70-some hours ofrunning, every fucking
+02:02:24.390 question I ever had is answered.
+02:02:27.400 Every question Ihad is answered.
+02:02:29.170 I capped success.
+02:02:30.370 
+02:02:33.020 People go, what do youmean, you capped success?
+02:02:35.020 
+02:02:37.670 For me to be who I am--
+02:02:41.910 so when I go smokejump, I smokejump three to four months out
+02:02:47.290 of the year, sometimes five.
+02:02:48.580 ANDREW HUBERMAN: Couldyou, just for those
+02:02:50.330 that aren't educatedabout-- just
+02:02:52.360 give us a brief descriptionof what smokejumping entails.
+02:02:55.550 DAVID GOGGINS: So basically,you jump into fires.
+02:02:59.140 Not into them, but you jump byfires that people can't get to.
+02:03:02.862 ANDREW HUBERMAN: So outof planes and helicopters.
+02:03:04.945 DAVID GOGGINS:Right, out of planes.
+02:03:06.445 I parachute.
+02:03:07.160 It's all parachuting.
+02:03:08.500 So you parachuteout of airplanes.
+02:03:10.090 And then you fight the fire, youand sometimes four other guys
+02:03:13.540 or maybe eight otherguys, guys and gals.
+02:03:15.820 And you're puttingthis fire out.
+02:03:18.290 So I lose millions of dollarsevery summer to do this.
+02:03:23.630 It blows people's minds.
+02:03:24.680 Why the hell are you doing this?
+02:03:25.820 ANDREW HUBERMAN: Andyou're breathing soot.
+02:03:27.010 DAVID GOGGINS: I'mbreathing soot.
+02:03:28.427 Knees are jacked up.
+02:03:29.288 Hitting the ground.
+02:03:30.080 Hurting.
+02:03:31.190 Whatever.
+02:03:32.632 Talking to normal people,they'll never get it,
+02:03:34.590 so I don't evenexplain it to them.
+02:03:37.180 But this is why-- this iswhy I call it capped success.
+02:03:40.230 I'm talking financial success.
+02:03:42.690 For me to continue having thatwillpower, the second I just
+02:03:48.930 become a speakingmonkey and travel around
+02:03:52.290 and speaking gigs 12months out of the year,
+02:03:54.630 put camps on, do this, put onlectures, get supplement lines
+02:03:59.220 and do this and writemore books and shit,
+02:04:01.970 I've ruined the exact thingI worked on my entire life.
+02:04:08.690 And while I didn'tknow it until the day,
+02:04:10.630 but somethingalways told me, this
+02:04:13.620 is a very, very, veryperishable skill, this willpower
+02:04:17.940 that you have, because I do havea willpower that I have never
+02:04:20.970 seen in anybody in my life.
+02:04:22.470 It is a haunting forcethat just keeps me going.
+02:04:25.540 And I know thatthat is my strength.
+02:04:28.440 If you have that-- so that'sworth every dime I've ever
+02:04:33.970 made in my life is the factI can look a man in the eye
+02:04:37.810 finally and have areal conversation
+02:04:39.750 without going likethis because I'm lying,
+02:04:42.210 or I'm a piece of shit.
+02:04:43.170 Or I know-- youknow how a person--
+02:04:45.030 and so many people do this shit.
+02:04:47.100 They're talking to youon who they want to be.
+02:04:51.950 They're lying to you.
+02:04:54.290 And they walk away--
+02:04:55.220 I've done it so many times.
+02:04:56.345 You walk away like, god, man.
+02:04:57.620 If I could justtell them the truth.
+02:04:59.540 Why the hell can't Ijust tell him the truth?
+02:05:03.515 Know how good itfeels for me now
+02:05:04.890 to look at you inyour eye and every man
+02:05:08.220 I see because womenwon't get this.
+02:05:10.980 Women will not get this.
+02:05:13.080 Man to man, thatman shit, when you
+02:05:15.900 look another manin the eye, and you
+02:05:17.700 know that everything you'refucking saying is real,
+02:05:19.860 and it comes from a realworking place, something
+02:05:22.890 that you earned, it's thebest feeling in the world.
+02:05:25.793 ANDREW HUBERMAN: You cansay that actually happened.
+02:05:27.960 Like, I know with certainty whatI'm saying actually happened.
+02:05:30.510 DAVID GOGGINS:Actually happened.
+02:05:31.885 Who I am and whoI say I am, I am.
+02:05:34.950 No more lies.
+02:05:36.510 No more skirting the truth.
+02:05:38.290 No more bullshit.
+02:05:39.630 And that is worth every dimeI've ever made in my life.
+02:05:43.750 And I swear to God on that.
+02:05:47.220 Every dime I've ever made inmy life, building who I built,
+02:05:51.570 so I capped successbecause I know
+02:05:54.450 that if I ever go 12months out of the year
+02:05:58.380 and don't put several--every day, I'm going at it.
+02:06:01.140 But several monthsout of the year,
+02:06:03.010 I go right back toground zero, which means
+02:06:06.850 I'm just fucking David Goggins.
+02:06:09.400 No Goggins.
+02:06:10.510 No carry boats,fucking logs bullshit.
+02:06:13.480 It's just pick up thatfucking Pulaski and dig.
+02:06:17.960 Hey, get that fucking pump.
+02:06:20.000 Walk down a mile.
+02:06:21.710 Put it in the fucking water.
+02:06:22.940 Mosquitoes beating--you're just David Goggins.
+02:06:25.640 You're nobody becausethat's where my growth is.
+02:06:28.640 That's where mywillpower comes from.
+02:06:31.130 And that's where it stays.
+02:06:32.540 That's why when I talk toyou now-- and can't nobody
+02:06:35.030 talk like this, dude.
+02:06:36.260 People don't talk withthis kind of passion
+02:06:38.052 because it ain't there.
+02:06:39.071 It ain't there.
+02:06:40.410 They're regurgitating someshit from 30 fucking years ago.
+02:06:44.210 I'm regurgitatingshit from an hour ago.
+02:06:47.620 Hour ago.
+02:06:49.240 Come on, man.
+02:06:49.840 It's just be real.
+02:06:53.160 And I can't be onthese podcasts.
+02:06:55.250 I can't talk to anybodywithout being real.
+02:06:57.800 I'll go away.
+02:06:59.190 I'll just go awaybecause I can't give you
+02:07:02.060 what I want to give you.
+02:07:05.380 ANDREW HUBERMAN: Yousaid perishable skill.
+02:07:07.180 I think that'sanother set of words
+02:07:09.200 I want to highlight becauseskill implies behavior.
+02:07:12.650 And when we were justtalking a second ago
+02:07:14.710 about the deep, true bedrocksense of confidence that
+02:07:19.600 comes from lookingsomeone in the eye
+02:07:21.160 and telling somebodysomething that you absolutely
+02:07:23.560 know it's truebecause it happened,
+02:07:25.780 you're talking about actions.
+02:07:27.260 Not talking about perceptions.
+02:07:29.140 You're not talking aboutwhat you believe happened.
+02:07:32.020 You know it happened.
+02:07:33.693 And there's something reallyconcrete about actions.
+02:07:35.860 I mean, that's what'sso interesting is
+02:07:37.660 we're talking about the mind.
+02:07:38.930 But actions are themanifestation of the mind.
+02:07:42.730 And the stuff that just staysin here, people die with that.
+02:07:47.230 It doesn't go anywhere.
+02:07:49.120 Long ago, somebody said--
+02:07:51.220 I forget what the context was.
+02:07:52.620 It was a neuroscientist.
+02:07:53.620 He said, most emotions,they're just emotions.
+02:07:57.620 They're just in there.
+02:07:58.820 You don't have to doanything with them.
+02:08:00.510 And I think certain emotionsyou want to do something with.
+02:08:03.050 But I think people forget this.
+02:08:04.350 They feel miserable,like they're
+02:08:05.360 going to dissolve into apuddle of their own tears.
+02:08:07.485 No one ever diedfrom an emotion.
+02:08:09.530 But they feel-- they overwhelmus as if it's a tidal wave.
+02:08:13.260 It's going to pull usunder and drown us.
+02:08:15.110 It's so interesting to mebecause I think what people--
+02:08:18.560 listen, you have agravitational pull.
+02:08:20.360 People can feel the energy.
+02:08:22.560 I think, yes, you'reeither completely badly
+02:08:26.690 or partially understood.
+02:08:27.793 There's only oneguy on the planet
+02:08:29.210 that truly understands you.
+02:08:30.630 I think there's onewoman, Jennifer,
+02:08:32.130 who probably understands youas much as anyone's going to.
+02:08:34.595 And then the rest of usare kind of grasping,
+02:08:36.470 trying to figure it out.
+02:08:38.240 But you're saying, go inward.
+02:08:40.640 So first, go inward.
+02:08:43.760 And then it's actions.
+02:08:45.380 Inward and actions.
+02:08:46.513 Now, the inwardpiece is something
+02:08:47.930 I'd like to just spend a littlebit of time on because there
+02:08:50.390 are a couple of charactersfrom history, people that
+02:08:52.557 were in concentration camps.
+02:08:53.780 Nelson Mandela.
+02:08:55.010 I mean, I'm not sure hehad Instagram in there.
+02:08:57.420 I'm pretty sure he didn't.
+02:08:58.800 And I don't think therewas anyone coaching him on,
+02:09:01.030 hey, you're goingto get out someday.
+02:09:02.700 And actually, you're goingto lead an entire country.
+02:09:05.400 I'm pretty sure that'snot how it worked.
+02:09:07.380 He had to find it here.
+02:09:08.760 He had to find itbetween his ears.
+02:09:10.830 And there are other examples.
+02:09:12.660 But that's an important one.
+02:09:14.980 So the process of goinginward, does it, for you--
+02:09:19.530 and here, I willask for suggestions
+02:09:21.330 because I think people want--
+02:09:22.650 there are those of us whowant to build this skill.
+02:09:27.940 Wall yourself off.
+02:09:29.170 Phone off for big portionsof the day, perhaps.
+02:09:34.920 Texting off.
+02:09:36.600 The requests, thethis, the that.
+02:09:40.300 Anyone that knows youknows that-- we've
+02:09:42.503 communicated a fewtexts, but most of it
+02:09:44.170 comes through a filter.
+02:09:45.340 She's great.
+02:09:46.210 She knows you.
+02:09:47.920 And she knows how toprotect your time.
+02:09:49.600 DAVID GOGGINS: And thathurts people's feelings.
+02:09:50.650 People get mad about that.
+02:09:51.550 ANDREW HUBERMAN:Hey, God bless--
+02:09:52.690 God bless you, Jennifer.
+02:09:53.690 
+02:09:58.111 Cutting oneself off,when you're in there,
+02:10:01.240 you say it's just you.
+02:10:02.778 
+02:10:05.984 And the voices that comeup are not pleasant.
+02:10:10.230 And then at some point,it converts to action.
+02:10:14.960 OK.
+02:10:17.050 What is the processof picking the action?
+02:10:19.780 That's the piece thatI feel like there's,
+02:10:21.670 like, a bridge to build here,if you can, if you would.
+02:10:25.390 DAVID GOGGINS: So the actionbeing, like, what's next?
+02:10:27.640 ANDREW HUBERMAN:Yeah, so when you
+02:10:29.057 go to sleep at night,when that happens,
+02:10:32.193 you know what you'regoing to do the next day?
+02:10:34.110 It's pre-planned?
+02:10:34.950 DAVID GOGGINS: Yes.
+02:10:35.370 ANDREW HUBERMAN: OK.
+02:10:35.790 DAVID GOGGINS: Yes.
+02:10:36.660 It's always the same thing.
+02:10:37.830 ANDREW HUBERMAN: You'renot building it on the fly.
+02:10:39.150 DAVID GOGGINS: No.
+02:10:39.900 Nothing's on the fly.
+02:10:41.550 So how it worksinternally for me is I'll
+02:10:45.570 put it exactly how it is.
+02:10:47.670 I'm an artist.
+02:10:49.870 And every day, I'mpainting Mona Lisa.
+02:10:54.010 Every day.
+02:10:55.060 And but it's a different one.
+02:10:56.810 It's not the same painting.
+02:10:58.132 So every day I wake up, eventhough I'll do the same thing,
+02:11:00.590 it takes a differentway to get there.
+02:11:02.583 So every day, in my mind,I'm going through my mind.
+02:11:04.750 I'm just like-- and a goodpainter will not just paint.
+02:11:11.490 He needs to create.
+02:11:12.990 And you can't create withphones and everything
+02:11:15.900 going around you.
+02:11:16.780 So you got toblock yourself off.
+02:11:18.900 You only do twopodcasts in a year.
+02:11:21.600 You block yourself off.
+02:11:22.890 And you're paintingthis thing inside.
+02:11:25.110 And you're going throughall these different colors
+02:11:27.540 of paint and everything else.
+02:11:29.350 And you can only figureout the right painting
+02:11:32.220 if you spend the correctamount of time in your brain.
+02:11:35.020 So every singleday, I'm literally
+02:11:37.170 going through my mind,and I'm painting.
+02:11:39.600 I'm creating this masterpiece.
+02:11:42.330 And the masterpieceis always myself.
+02:11:44.820 And but to do that, youcannot have any distractions
+02:11:48.885 because if you're talking to anartist and he's trying to think
+02:11:51.510 about the nextpainting, he can't.
+02:11:54.870 It's impossible tolisten to you and listen
+02:11:57.510 to what your mind and bodyare telling you we must do.
+02:12:01.220 Because peopledon't do enough of.
+02:12:02.670 They don't do any of it.
+02:12:05.290 They don't have passion.
+02:12:06.410 They lack passion,drive, determination
+02:12:08.350 because you haven'tspent time with yourself.
+02:12:11.320 Your mind will tellyou what is next.
+02:12:14.520 But you haven'tspent the time to go,
+02:12:18.300 all right, let mejust figure this out.
+02:12:23.210 You're looking for let me Googlethis, and let me Google that,
+02:12:27.160 and let me-- you're notgoing to find it there
+02:12:29.230 because there's billionsof people in this world.
+02:12:35.800 And they're all supposedto be individuals.
+02:12:39.895 But we have a pack mentality.
+02:12:42.880 That's why you'reso fucking lost.
+02:12:44.900 Why am I so unique?
+02:12:48.200 I'm being exactly what thefuck I was supposed to be.
+02:12:50.600 I ain't follow shit.
+02:12:52.160 And when I did follow shit,I was like everybody else.
+02:12:55.830 The second I said, OK, man, hangon, dude, you don't like this,
+02:12:59.720 you don't like this, youdon't like this, who are you,
+02:13:03.540 David Goggins?
+02:13:04.320 Who are you supposed to be?
+02:13:07.510 Miraculously, allthese things just--
+02:13:10.830 I couldn't even-- the list ofshit I had to do, just, wham.
+02:13:15.523 It's like, fuck.
+02:13:16.190 OK.
+02:13:17.150 Wow.
+02:13:18.073 Once you sit down withyourself and say, OK, I
+02:13:19.990 don't want to be likeMichael Jordan or Jim Brown--
+02:13:22.495 they're both bornon my birthday.
+02:13:23.870 So I looked at their birthday.
+02:13:24.900 I said, oh, maybe Ican be one of the--
+02:13:26.525 I can't.
+02:13:27.830 I'm going to be Davidfucking Goggins.
+02:13:31.660 And that looks like this.
+02:13:34.730 It just came.
+02:13:36.010 Everything flooded.
+02:13:37.540 So every single dayof my life, there's
+02:13:41.440 a different thing thatcomes up that I have to do.
+02:13:44.470 But no one knows what to dobecause everybody else is
+02:13:46.860 following steps.
+02:13:49.000 Like the Republicanand Democratic parties.
+02:13:51.400 I'm not political--
+02:13:52.280 ANDREW HUBERMAN: Neither am I.
+02:13:53.530 DAVID GOGGINS: --atall for this reason.
+02:13:55.930 Republicans are goingto vote Republican.
+02:13:59.120 Democrats are goingto vote Democrat.
+02:14:02.410 You're not even a humanfucking being, bro.
+02:14:05.430 No way all you fuckers agreewith all the same fucking shit.
+02:14:09.190 And I know I don't.
+02:14:10.720 So once you figure outyourself and who you are,
+02:14:14.110 all the answers come.
+02:14:16.270 So every night, a differentpainting is being painted.
+02:14:20.532 And it's a beautifulpainting for myself.
+02:14:22.240 I'm like, OK.
+02:14:23.010 That's it.
+02:14:23.580 It may look the sameto most motherfuckers.
+02:14:26.340 But the end result isvery fucking different.
+02:14:29.720 That's why my-- if you lookat what I've done in 49 years,
+02:14:34.262 it's more than most peoplewill ever do in their life
+02:14:36.470 because they werea race car driver.
+02:14:39.650 And that's what they did.
+02:14:41.090 They drove a fucking car.
+02:14:42.830 It's great.
+02:14:45.560 I was all kind of shitbecause that's exactly what
+02:14:49.070 the painting was saying to do.
+02:14:50.720 It's what the mindwas saying to do.
+02:14:52.320 Wasn't saying just drive a car,so then that race car driver
+02:14:54.350 didn't know what the fuck to do.
+02:14:55.683 He retires from being a racecar driver, and they're lost.
+02:14:59.535 People go, how are you still--
+02:15:01.690 I don't get it.
+02:15:03.310 Dude, you're nevergoing to fill your list.
+02:15:06.070 But you never found yourlist because it never
+02:15:09.040 was presented in front ofyou because your head was
+02:15:11.830 cluttered with shit becauseyou never just stopped
+02:15:15.650 for lots of minutes, lotsof years, and just said,
+02:15:20.300 all right, it's me and you.
+02:15:22.490 Let it go.
+02:15:23.420 And it just-- bam.
+02:15:25.400 It's right there.
+02:15:26.760 It's right there.
+02:15:27.943 ANDREW HUBERMAN: I'mnot a psychologist,
+02:15:29.610 as I mentioned before.
+02:15:32.140 But I'm going to venturea hypothesis here.
+02:15:35.140 
+02:15:37.900 I think that you've mastered theprocess of internal dialogue.
+02:15:44.680 But when I say dialogue, Ithink most people think, oh,
+02:15:47.560 the inner voice, the chatter.
+02:15:50.435 But that's just onehalf of a dialogue.
+02:15:52.060 A dialogue is a two-way street.
+02:15:55.100 So I completely agree becauseI know from experience
+02:15:59.175 that when we go inward,oftentimes, we hear things,
+02:16:01.300 if we're really honest withourselves, it's like, oh no,
+02:16:03.633 I don't want tothink about that.
+02:16:05.090 No.
+02:16:05.590 And then we startlooking outward.
+02:16:07.007 Or we start trying to shiftour attention or distract.
+02:16:11.770 And there are amillion reasons that
+02:16:13.420 are handed to us, excuses, andseemingly good justifications
+02:16:17.440 to be able to do that.
+02:16:19.510 But dialogue isa two-way street.
+02:16:21.400 And it hit mewhile you were just
+02:16:22.833 saying what youwere saying, I was
+02:16:24.250 paying very close attention.
+02:16:25.690 And I realized David Gogginsis talking about the voice that
+02:16:31.000 comes up, including theterrible stuff that no one wants
+02:16:34.090 to hear about themselvesfrom themselves.
+02:16:36.799 But then he's also gotthe dialogue down where
+02:16:39.500 he knows the counter voice.
+02:16:41.000 He goes, yeah, you're right.
+02:16:42.350 And so I'm going to do this.
+02:16:43.520 Or maybe no, remember this.
+02:16:47.660 You're in a dialogue, atwo-way dialogue in there, not
+02:16:51.558 a one-way chatter dialogue.
+02:16:53.330 There are books writtenby famous psychologists
+02:16:55.910 about chatter, trying toshift your internal narrative.
+02:16:58.430 You're like, bringthe internal--
+02:17:00.455 the internal narrative, that'swhat going inward is about.
+02:17:03.049 But it's not one voice.
+02:17:05.120 Again, there's a hypothesis.
+02:17:06.308 And I'm not claimingto be all-knowing.
+02:17:07.933 Lord knows I'm not all-knowing.
+02:17:10.850 But you've masteredthe dialogue.
+02:17:12.900 And if there are three voices,strong, medium, and weak,
+02:17:16.549 in there, you're like,let's all come to the table.
+02:17:19.308 So you've got a symphonyof voices in there
+02:17:22.280 that are all you, thatyou know to be you.
+02:17:24.499 And you know how to havethose convers-- you're not
+02:17:27.260 afraid to be inthose conversations.
+02:17:28.940 And then you know what theoutcome of that committee
+02:17:32.090 decision is, and you putit into real-world action.
+02:17:35.790 And the world onlysees the action.
+02:17:37.709 DAVID GOGGINS: That's it.
+02:17:38.751 ANDREW HUBERMAN:And only you can
+02:17:40.230 know your internal dialogue.
+02:17:42.420 And only I can knowmy internal dialogue.
+02:17:44.700 And the only way to,quote unquote, "know it"
+02:17:46.888 is to spend a hella lot of time there.
+02:17:48.602 DAVID GOGGINS: That's right.
+02:17:49.770 ANDREW HUBERMAN: OK.
+02:17:50.430 DAVID GOGGINS: A lifetime.
+02:17:51.180 ANDREW HUBERMAN: Got it.
+02:17:51.900 DAVID GOGGINS: A lifetime.
+02:17:52.983 Like, think about it.
+02:17:55.308 For me to be sittinghere in front of you,
+02:17:58.400 you're not going tocall 300-pound Ecolab
+02:18:01.900 guy to come sit here.
+02:18:03.138 You might.
+02:18:03.638 I don't know.
+02:18:04.330 Maybe.
+02:18:04.930 ANDREW HUBERMAN: Probably not.
+02:18:05.558 DAVID GOGGINS: Probably not.
+02:18:06.726 Think about this.
+02:18:09.058 What we teach people iskind, kindness to yourself.
+02:18:16.120 Do you think if Itaught myself kindness--
+02:18:19.070 and I agree with it.
+02:18:20.129 God, so many people-- so manypeople take me out of context,
+02:18:22.629 it's ridiculous.
+02:18:24.490 Take it however the fuckyou want to take it.
+02:18:26.709 When I was 300pounds, where do you
+02:18:30.302 think that conversationwould that got me
+02:18:32.010 if I spoke kindness to myself?
+02:18:33.959 I'll tell you where it gets me.
+02:18:35.820 Right back to 7-Eleven withanother box of mini chocolate
+02:18:38.730 donuts and achocolate milkshake.
+02:18:41.580 That's the one voice.
+02:18:44.680 That's the one voicethat most of us have
+02:18:47.337 that you're talking about.
+02:18:48.420 If you don't have a conversationin there, the other voice
+02:18:51.240 that you create that says,OK, how does this look?
+02:18:56.209 Looks very ugly.
+02:18:58.270 That kind conversation forme went away a long time ago,
+02:19:02.549 which is why the dialogueis now what you see.
+02:19:05.150 A lot of action.
+02:19:07.700 Because most people haveinaction because there's
+02:19:11.200 one person talking.
+02:19:12.549 And that one personis always leading you
+02:19:14.440 down the samepath, the path that
+02:19:16.660 makes you feel very comfortableand happy with yourself.
+02:19:22.080 The second you create theother voice, there's conflict.
+02:19:25.650 Just battles.
+02:19:26.340 Just wars.
+02:19:28.200 Just defeat.
+02:19:30.209 One thing I learned, andI taught myself this,
+02:19:32.490 and people go, I don'tunderstand what you're saying,
+02:19:34.218 I'm going to try tobreak it down real quick.
+02:19:36.093 
+02:19:37.900 I didn't teachmyself victory first.
+02:19:41.250 I taught myself failure.
+02:19:43.879 I taught myself how to fail.
+02:19:47.980 And people like,that's so depressing.
+02:19:50.030 Is it?
+02:19:50.870 When you're 300 pounds andyou can't read and write
+02:19:53.330 and you're fucked up,you know how many times
+02:19:55.520 you're going to fuckingfail on that process?
+02:19:58.230 So if you don't know how tofail, there is no victory.
+02:20:02.310 I never talked aboutwinning because I
+02:20:04.740 knew the path towinning was going
+02:20:08.160 to be years of failing first.
+02:20:10.820 So I taught myselfhow to fail properly.
+02:20:14.642 No one teaches youhow to fucking fail.
+02:20:18.010 But if you're going outfor insurmountable fucking
+02:20:21.100 odds that make absolutelyno fucking sense,
+02:20:24.760 a Black kid that can'tswim, 300 pounds--
+02:20:26.830 going to be a Navy SEAL.
+02:20:28.900 OK.
+02:20:31.460 You better teach yourselfhow to fail first
+02:20:34.040 because if you sit infailure for too long,
+02:20:38.600 you will never come out of it.
+02:20:40.920 So the first partof my success was
+02:20:45.080 learning how to fail properly.
+02:20:48.680 And then eventually, I startedgetting a few victories.
+02:20:53.240 But that's whatpeople don't get.
+02:20:55.220 When you have buried yourselfin such a deep fucking hole,
+02:20:59.080 you better first talkabout the failures
+02:21:01.000 you're going to have first.
+02:21:01.720 And that's when thatother voice comes up.
+02:21:03.100 It tells you, we'vegot to do something.
+02:21:04.767 But it also tellsyou, boy, I'm not
+02:21:07.510 going to lie to you, Goggins.
+02:21:09.530 You're in for afucking climb, bro.
+02:21:12.080 You're going to getyour ass handed to you,
+02:21:14.870 made fun of, the outsidenoise, the inside noise.
+02:21:18.770 Both voices are goingto be fucking telling
+02:21:20.870 you to go fuck yourself.
+02:21:22.020 You are in for hell, bro.
+02:21:23.645 
+02:21:26.380 I am.
+02:21:27.730 So I better learn to fail.
+02:21:28.890 ANDREW HUBERMAN:So this is what you
+02:21:30.390 mean when you say thatwhatever anyone says,
+02:21:32.400 it's insignificant?
+02:21:33.228 DAVID GOGGINS:Insignificant as fuck.
+02:21:34.770 ANDREW HUBERMAN:It's the cap gun fire
+02:21:36.353 because it's just likeit-- because the voice
+02:21:38.280 in your own head is far worse.
+02:21:40.620 And I should say, sorry, oneof the voices in your head.
+02:21:44.670 I'm being very detailed,almost surgical
+02:21:46.783 about that because I thinkthis thing about inner dialogue
+02:21:49.200 we think is one voice.
+02:21:50.610 But you're making itclear it's many voices.
+02:21:53.725 DAVID GOGGINS: It is.
+02:21:54.600 And the thing about it is,you have to be really--
+02:21:59.500 and sometimes all thevoices are telling you
+02:22:01.750 the wrong shit, man.
+02:22:03.160 But through years, years, not apodcast or listening to a book
+02:22:08.620 or reading a book,years of sacrifice,
+02:22:12.130 of suffering, of diligentpinpoint fucking work
+02:22:16.990 on what you wantto do for yourself,
+02:22:18.610 not like, oh, let mejust do a bunch of shit.
+02:22:23.780 Let me-- I want to bein every task possible.
+02:22:27.980 No.
+02:22:28.970 Pinpoint what I wantto do with my life.
+02:22:33.300 What happens is you haveall these voices that
+02:22:36.925 are telling youyou're fucked up,
+02:22:38.300 and this is going to be hard.
+02:22:39.508 But for some reason, you putso much practice into you
+02:22:44.280 that you can ignoreevery one of them that
+02:22:47.670 are telling you you're notgoing to fucking make it.
+02:22:50.720 And still be ableto fucking make it
+02:22:53.420 because you have putthe practice in that you
+02:22:56.245 know this is the process.
+02:22:59.300 It's such a daunting task thatall the voices are saying no.
+02:23:04.280 But you still havethe conviction
+02:23:06.620 that I know I can do this.
+02:23:08.630 And that's what it tookfor me to get here.
+02:23:13.370 20, 30 years ago, I had this--
+02:23:15.770 35 or whatever it was,25 years ago, pipe dream.
+02:23:21.542 And ever since then, every voicewas like, you're a fucking nut.
+02:23:27.300 But when you put that practicein every day, you lace them up.
+02:23:30.510 And I mean, run.
+02:23:32.250 It's just a metaphor for life.
+02:23:34.833 When you lace themmotherfuckers up every day,
+02:23:36.750 pretty soon, you win.
+02:23:38.460 Pretty soon, you'll fucking win.
+02:23:40.110 If you have the courage andthe heart and the dedication
+02:23:42.480 and the mindset of everybodycan go fuck themselves,
+02:23:45.400 I know what I know.
+02:23:46.680 I've listened tomyself enough to know.
+02:23:49.930 I know what I know.
+02:23:51.190 None of you can hearwhat I'm hearing.
+02:23:53.860 And that's what peopledon't do enough of.
+02:23:55.610 They don't listento their journey.
+02:23:58.190 They listen toeverybody else's shit.
+02:24:00.410 Before you know it, I'm crazy.
+02:24:02.300 But if I'm so fucking crazy,why am I so successful?
+02:24:06.810 How that happen?
+02:24:09.060 But I'm so misguidedand fucked up.
+02:24:13.270 And don't listen to him.
+02:24:14.605 
+02:24:17.570 Why am I the only one todo a whole bunch of shit?
+02:24:20.600 Why am I a trailblazer?
+02:24:23.150 Why?
+02:24:23.780 How is that possible?
+02:24:24.780 How can you be fucked up andalso self-made at the same
+02:24:28.370 fucking--
+02:24:29.100 no.
+02:24:29.600 No.
+02:24:30.620 Obviously, you're not lookingat the truth in front of you.
+02:24:34.800 The truth in frontof you is it sucks.
+02:24:37.140 It's painful.
+02:24:39.430 It's fucking mind-numbing.
+02:24:41.950 And that is the truth.
+02:24:44.090 And that's why alot of people don't
+02:24:46.600 like listening to me becausethis is what it takes,
+02:24:49.870 creating another voice andsometimes going at it alone.
+02:24:53.362 All the time going at italone because no one's
+02:24:55.320 going to believe in you.
+02:24:57.060 And that's that.
+02:24:59.415 ANDREW HUBERMAN: What I'mabout to say is not conjecture.
+02:25:01.790 And I can say thatwith confidence
+02:25:04.010 because I did afour-episode guest
+02:25:05.780 series with a brilliantpsychiatrist, a guy named
+02:25:08.450 Paul Conti.
+02:25:09.020 He's from Trenton.
+02:25:10.040 He's a Stanford,Harvard-trained guy.
+02:25:12.278 He's also got a lotof street in him.
+02:25:13.820 He's had his ownhardship, real hardship.
+02:25:16.850 He's brilliant.
+02:25:17.480 And he said somethingthat I'll never forget,
+02:25:20.230 which is, we think thatthe forebrain, the part
+02:25:22.900 of our brain that createsstrategy, et cetera,
+02:25:25.810 is the supercomputer.
+02:25:26.685 He said, no, no, no,no, no, no, no, no, no.
+02:25:28.518 No, no, no.
+02:25:29.020 He's like, thesupercomputer of the brain
+02:25:31.165 is the unconscious mind.
+02:25:33.950 It's the part of our mind that'scontrolling most everything.
+02:25:38.420 And most people,unfortunately, don't
+02:25:40.580 do the work to understandhow their unconscious is
+02:25:42.710 controlling them.
+02:25:43.730 And that's a scarything, this idea,
+02:25:45.530 like your mind iscontrolling you.
+02:25:47.390 And I'm not going to getinto the free will debate.
+02:25:49.515 I believe in at least some will.
+02:25:53.120 I believe what you're describingand this internal dialogue,
+02:25:59.080 I think you have accessto your unconscious mind
+02:26:02.080 by listening to thedialogue, going inward.
+02:26:04.210 We know this is true in sleep,in dreams, in meditation,
+02:26:07.780 and just by shutting outeverything else, shutting out
+02:26:10.780 all the externalnoise, which is filled
+02:26:13.088 with things that pull us to it.
+02:26:14.380 Noise makes it sound bad, butit's the gravitational pull
+02:26:16.960 of all the things that allowus to distract ourselves
+02:26:19.360 without knowing.
+02:26:22.105 The ice cream.
+02:26:23.290 The have a cookie.
+02:26:24.190 The Merry Christmas.
+02:26:26.500 The unconsciousmind, this huge piece
+02:26:28.810 of the iceberg underneath thatPaul calls the supercomputer,
+02:26:32.870 he's saying that withknowledge as a neurobiologist,
+02:26:35.170 psychiatrist, psychologist,so he really knows,
+02:26:37.960 that's the piece that ifone does real introspection,
+02:26:41.407 he calls it the cupboards.
+02:26:42.490 You got to lookin the cupboards.
+02:26:43.510 And it's often really scarywhat you find in there.
+02:26:45.860 And most people arejust like, I don't even
+02:26:47.410 want to know thecupboards are there.
+02:26:48.952 But you're pulling allthe cupboard doors open.
+02:26:52.080 And then you're-- and you'reextremely deliberate with what
+02:26:55.740 gets put into action.
+02:26:58.020 You're not just going,oh, like, I'm pissed,
+02:26:59.880 so I'm going to act pissed.
+02:27:01.005 Or I'm tired, so I'mgoing to act tired.
+02:27:03.750 It's you're picking verycarefully what to do.
+02:27:07.840 And that's a process thatI'm guessing came to you.
+02:27:11.050 Does it come to youas a, OK, it makes
+02:27:13.630 sense why running makes sense.
+02:27:15.910 It makes sense whysmokejumping makes sense.
+02:27:20.610 So it seems like a hugeportion of your time
+02:27:25.680 is spent understanding yourselfand making sense to you.
+02:27:30.490 And so when peopledon't understand you,
+02:27:32.460 it's got to be extra frustratingbecause most people don't
+02:27:34.963 understand themselves.
+02:27:35.880 So then we're all runningaround going, you're this,
+02:27:37.860 and you're that becausemost people are just
+02:27:39.693 unwilling to look inward.
+02:27:40.860 And I'm includingmyself, by the way.
+02:27:42.660 I mean, I've done a fairamount of introspection.
+02:27:44.702 But I'm inspired today, thatword, inspired, but it's true,
+02:27:47.770 motivated to start going inwardfurther because it is scary.
+02:27:53.785 It's like, we don't knowwhat's in those cupboards,
+02:27:55.910 and it's terrifying, especiallybecause we don't know.
+02:27:59.270 DAVID GOGGINS: And those arethe first ones to open up.
+02:28:01.620 And like you talkedabout, you got
+02:28:02.850 to go through those cupboards.
+02:28:03.630 I do spring cleaningevery fucking
+02:28:05.130 day in those dark cupboards.
+02:28:08.090 Those dark cabinets are theones I start with first.
+02:28:10.590 That's the real me, man.
+02:28:13.118 That's the real me.
+02:28:13.910 That's why I'm not ashamed.
+02:28:16.780 I don't hide.
+02:28:17.910 I used to hide.
+02:28:19.020 I don't hide anymore.
+02:28:20.340 He's exactly right.
+02:28:21.600 I don't know all thefucking science behind shit.
+02:28:24.970 I know what I know.
+02:28:26.125 That's why I don't listento anybody anymore.
+02:28:28.000 I don't listen to shit.
+02:28:28.960 I think most people arefull of shit because I know.
+02:28:31.530 I know the deep, dark secretsof those fucking cupboards.
+02:28:35.830 It's ugly, man.
+02:28:36.880 And every day, I'mtalking to them.
+02:28:38.380 Every day, I'm cleaning them.
+02:28:39.100 I'm cleaning them,and I'm talking
+02:28:40.150 to the same demons that cameout of those fucking cupboards
+02:28:42.608 as I'm cleaning them.
+02:28:43.720 Sometimes they go rightback in them again.
+02:28:46.910 It's not easy.
+02:28:48.860 And this is whymost of us just--
+02:28:52.280 why I am misunderstoodbecause what comes out
+02:28:56.120 of those cabinetsthat I'm cleaning,
+02:28:59.170 sometimes they see on Instagram.
+02:29:01.527 Sometimes they'llsee it in a podcast.
+02:29:03.110 Sometimes they seeit in this one.
+02:29:04.527 I turn people off.
+02:29:05.930 Open up your own cabinets.
+02:29:10.370 And then go talk about it.
+02:29:13.400 Let me see how pretty it looks.
+02:29:15.140 Let me see how pretty you sound.
+02:29:17.060 Let me see how puttogether your words are.
+02:29:20.390 I bet you a fuck or amotherfucker comes out
+02:29:22.400 because for you to goback in there again
+02:29:24.680 to clean the same fuckingcabinet that the demon came out
+02:29:27.110 of takes some big balls, bro.
+02:29:30.090 To do it every day of your life.
+02:29:33.440 To go back in there and springclean every day, not once
+02:29:38.150 a fucking year,once every decade.
+02:29:41.300 Every day you knowit gets dusty.
+02:29:43.760 And every day, you don'tstart with the victories.
+02:29:47.900 You don't go, oh, this is nice.
+02:29:49.460 Look at my-- look atmy I love me wall.
+02:29:51.103 Let me clean up.
+02:29:51.770 This is a little dusty.
+02:29:52.550 No.
+02:29:53.090 I go right for the things thatare going to keep me buried.
+02:29:56.085 And I go right there firstbecause if I don't clean those
+02:29:58.460 out first, theday doesn't start.
+02:30:01.940 So what are yousaying to me is truth.
+02:30:06.250 And like I told youmany times today, I
+02:30:09.160 can never figure out how toexplain this shit to people
+02:30:13.570 because I'm not neuro nothing.
+02:30:16.690 I'm just a guy that said, OK,we got to start in the dungeon.
+02:30:21.700 And we got to stay herefor the rest of our lives.
+02:30:25.500 For you to becomesuccessful, the dungeon
+02:30:27.780 is a place that has to be clean.
+02:30:30.650 And it's thescariest place to be.
+02:30:33.060 That's why I'mmisunderstood because I'm
+02:30:35.360 speaking from the dungeon.
+02:30:37.010 That's why I amsuccessful because I
+02:30:40.290 go there every damn day.
+02:30:41.880 And that is thetruth, what he says.
+02:30:44.430 It's the exact truth.
+02:30:46.170 Those cabinets arefucking dusty, dirty,
+02:30:49.290 and scary as shit.
+02:30:51.330 Broken glass, fuckingdark, spiders, cobwebs.
+02:30:58.550 But most of all,your biggest fears,
+02:31:01.700 the biggest things that putyou in a fucked up place you
+02:31:04.160 are today are in there.
+02:31:05.720 That's why we all liketo keep them shut.
+02:31:07.430 You like to lock them up.
+02:31:08.712 Act like they never happened.
+02:31:09.920 That's why you never grow.
+02:31:11.750 You never improve.
+02:31:13.130 You never havereal conversations
+02:31:14.660 like we're having right now.
+02:31:15.890 Never.
+02:31:16.700 Never.
+02:31:17.630 Oh no.
+02:31:18.450 No, no, no, no, no.
+02:31:19.372 Let's not-- no, no, no.
+02:31:20.330 Let's not go there.
+02:31:21.420 I talked to so manypeople who tell me that.
+02:31:24.810 Let's talk about this.
+02:31:27.592 Because they'll tell me, butthey can only say it once.
+02:31:31.320 And they'll say it in passing.
+02:31:32.580 They won't get deepin the weeds with it.
+02:31:34.890 Like, you can't just clean it.
+02:31:37.200 Motherfucker, you got tospit shine that motherfucker.
+02:31:40.500 You got to relive it,every fucking detail of it.
+02:31:45.160 You can't just be like, ohyeah, yeah, my dad beat me.
+02:31:47.610 And it is what it is.
+02:31:51.078 It ain't is what itis, motherfucker.
+02:31:52.620 It's killing you.
+02:31:54.770 It's taken over yourwhole fucking life.
+02:31:57.408 But that's the conversation.
+02:31:58.575 Yeah, my dad beat-- butI'm fine now, though.
+02:32:00.540 I'm good.
+02:32:01.770 OK.
+02:32:03.370 All right.
+02:32:04.390 No, you ain't.
+02:32:04.990 You ain't fine.
+02:32:06.710 You ain't fine.
+02:32:07.525 This is real talk.
+02:32:08.680 People don't have that.
+02:32:09.850 So your boy's right.
+02:32:11.290 100% right.
+02:32:12.850 Scary as shit.
+02:32:14.320 It's scary as shit.
+02:32:16.810 But it makes you whoyou're supposed to be.
+02:32:20.480 And that's the test.
+02:32:22.390 We forget.
+02:32:23.440 We think we're supposed tobreathe air and have kids
+02:32:26.170 and pay the bills and shit.
+02:32:29.970 But what's this life about?
+02:32:31.890 That makes no sense.
+02:32:34.290 We're being tested, my friend.
+02:32:36.840 Tests come when youhave not studied.
+02:32:41.760 Tests come when you thinkthat you're in a great place.
+02:32:45.720 That's the test.
+02:32:46.630 The test is everyday of your life.
+02:32:48.420 And most of us failbecause we don't
+02:32:50.160 know why we're here becausewe don't go inward to say, oh.
+02:32:54.420 You gave me a lotof shit to fix, man.
+02:32:57.970 And this test sucks.
+02:33:00.070 But then you start.
+02:33:03.583 ANDREW HUBERMAN: David Goggins.
+02:33:04.875 
+02:33:07.410 I don't think Icould add to that.
+02:33:08.940 I know I can't.
+02:33:09.900 
+02:33:12.820 Thank you for sharingwhat you shared today.
+02:33:17.450 I mean, as much as yourprocess or anyone's process
+02:33:22.790 can't be completelyunderstood from the outside,
+02:33:28.000 you gave us a realwindow into this thing,
+02:33:31.810 this process that you--
+02:33:35.020 as you said, God put it on you.
+02:33:37.270 I believe in God too.
+02:33:38.320 People can believewhat they want.
+02:33:39.737 But somehow, your life, God gaveyou these challenges early on.
+02:33:45.250 And then there was a pointwhere you went internal.
+02:33:50.370 And like you said,you developed a skill.
+02:33:53.950 But it's a perishable skill.
+02:33:55.840 And you clearlylive in the process
+02:33:58.990 of opening those cupboards,reopening those cupboards,
+02:34:02.770 trying to spit shinethose cupboards,
+02:34:04.660 understanding that they'renever, ever really done,
+02:34:08.380 but that you can gain groundon them, that you can win day
+02:34:12.940 after day after day.
+02:34:14.620 And you really shared alot of concrete things
+02:34:16.990 that I know peopleare going to be
+02:34:21.010 able to apply if they choose.
+02:34:23.110 And I agree with you.
+02:34:23.990 I think most peoplewill be like, whoa.
+02:34:26.260 That was a lot.
+02:34:28.090 It's heavy.
+02:34:28.870 I think I want to just kind ofbake myself in Netflix and Chex
+02:34:34.450 Mix instead.
+02:34:37.110 But there's also thereality that there
+02:34:40.610 are men and women, boys andgirls who hear that and go, OK,
+02:34:46.000 and start crackingthe cupboards open.
+02:34:49.720 And I just knowthat for myself, I'm
+02:34:52.880 extremely grateful thatyou're willing to put it
+02:34:54.880 all out there.
+02:34:55.660 You're so brutally honest,so brutally authentic.
+02:35:00.280 That word authenticitygets thrown around so much.
+02:35:03.960 And I can tell you that for meand for everybody else, that's
+02:35:07.750 really what resonates.
+02:35:09.010 So whether or not you wantto, whether or not it's
+02:35:11.440 the purpose behind it or not,you're lighting the path.
+02:35:15.370 So thank you.
+02:35:17.025 DAVID GOGGINS:Respect Thank you.
+02:35:18.400 Thanks for having me.
+02:35:19.275 ANDREW HUBERMAN: Thankyou for joining me
+02:35:20.983 for today's discussionwith David Goggins.
+02:35:22.740 To learn more aboutDavid and to find links
+02:35:25.140 to his two fantasticbooks, "Can't Hurt Me,"
+02:35:27.690 and "Never Finished," pleasesee the show note captions.
+02:35:30.840 If you're learning fromand/or enjoying this podcast,
+02:35:33.370 please subscribe toour YouTube channel.
+02:35:35.350 That's a terrific zero-costway to support us.
+02:35:37.660 In addition, pleasesubscribe to the podcast
+02:35:39.900 on both Spotify and Apple.
+02:35:41.573 And on both Spotifyand Apple, you
+02:35:42.990 can leave us up toa five-star review.
+02:35:45.180 Please also checkout the sponsors
+02:35:46.800 mentioned at the beginning andthroughout today's episode.
+02:35:49.240 That's the best way tosupport this podcast.
+02:35:51.457 If you have questions orcomments about the Huberman Lab
+02:35:53.790 podcast, or if you havesuggestions about guests
+02:35:56.370 or topics that you'dlike me to cover, please
+02:35:58.350 put those in the commentsection on YouTube.
+02:36:00.400 I do read all the comments.
+02:36:02.190 Not on today's episode, buton many previous episodes
+02:36:04.830 of the Huberman Lab podcast,we discuss supplements.
+02:36:07.660 While supplements aren'tnecessary for everybody,
+02:36:09.850 many people derive tremendousbenefit from them for things
+02:36:12.510 like improving sleep, forhormone support, and for focus.
+02:36:15.252 If you'd like to learn moreabout the supplements discussed
+02:36:17.710 on the Huberman Lab podcast,please go to Live Momentous,
+02:36:20.500 spelled O-U-S. So that'slivemomentous.com/huberman.
+02:36:24.700 If you're not alreadyfollowing me on social media,
+02:36:27.050 I am hubermanlab on allsocial media platforms.
+02:36:29.780 So that's Instagram, Twitter,Threads, X, LinkedIn,
+02:36:32.420 and Facebook.
+02:36:33.490 And on all thoseplatforms, I discuss
+02:36:35.530 science and science-relatedtools, some of which
+02:36:37.670 overlaps with the contentof the Huberman Lab podcast,
+02:36:39.920 but much of which isdistinct from the content
+02:36:42.163 on the Huberman Lab podcast.
+02:36:43.330 So again, it's hubermanlab onall social media platforms.
+02:36:46.605 If you haven'talready subscribed
+02:36:47.980 to our NeuralNetwork newsletter,
+02:36:49.355 I encourage you to do so.
+02:36:50.750 It is completely zero cost.
+02:36:52.420 And it provides podcastsummaries and protocols
+02:36:55.030 in the form of brief PDFsof one to three pages,
+02:36:58.430 things like deliberatecold exposure,
+02:37:00.550 protocol forfoundational fitness,
+02:37:02.800 protocol for deliberateheat exposure,
+02:37:05.050 for managing dopamine,for optimizing your sleep,
+02:37:07.480 and so on and so on.
+02:37:08.510 Again, completely zero cost.
+02:37:09.740 You simply go tohubermanlab.com,
+02:37:11.770 go to the menu, scrolldown to Newsletter,
+02:37:13.990 and click on the Newsletter tab.
+02:37:15.520 And you enter youremail to sign up.
+02:37:17.368 But I should pointout that we do not
+02:37:18.910 share your email with anybody.
+02:37:20.638 Thank you, onceagain, for joining me
+02:37:22.180 for today's discussion withthe one and only David Goggins.
+02:37:26.170 And last butcertainly not least,
+02:37:28.235 thank you for yourinterest in science.
+02:37:29.860 [MUSIC PLAYING]
+02:37:33.210 

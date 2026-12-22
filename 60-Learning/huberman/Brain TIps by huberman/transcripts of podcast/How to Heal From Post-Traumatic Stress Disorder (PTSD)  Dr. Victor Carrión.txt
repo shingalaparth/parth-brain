@@ -1,0 +1,3505 @@
+00:00 welcome to the huberman Lab podcast
+00:02 where we discuss science and
+00:04 science-based tools for everyday
+00:08 life I'm Andrew huberman and I'm a
+00:11 professor of neurobiology and
+00:12 Opthalmology at Stanford School of
+00:14 Medicine my guest today is Dr Victor
+00:17 Kion Dr Victor kerion is a professor and
+00:20 the vice chair of Psychiatry and
+00:22 Behavioral Sciences at Stanford
+00:23 University School of Medicine he is one
+00:26 of the world's foremost experts on
+00:27 post-traumatic stress disorder in
+00:29 particular the treatment of
+00:30 post-traumatic stress disorder in
+00:32 children and adolescen although his
+00:34 knowledge and today's discussion
+00:36 certainly extends to adult PTSD as well
+00:39 Dr Karen is also the director of the
+00:41 Stanford early life stress and
+00:42 resilience program and today's
+00:44 discussion focuses on the psychological
+00:47 and the neurobiological underpinnings of
+00:49 PTSD and which treatments are most
+00:51 effective for PTSD we focus heavily on a
+00:54 particular therapy called Q centered
+00:56 therapy that was developed by Dr kerion
+00:58 and colleagues that has been shown to
+01:00 offset the triggering by words or events
+01:03 or memories that often are the
+01:04 precursors to PTSD episodes and this has
+01:07 been shown to be effective in both
+01:08 children and adults today's discussion
+01:11 explores the difference between anxiety
+01:13 stress and Trauma we talk about how
+01:15 those things of course are related but
+01:17 how they can be separated out to better
+01:19 understand if indeed somebody has trauma
+01:21 and how to best approach the treatment
+01:23 of that trauma as you'll soon see what
+01:25 makes Dr kion's work so unique is that
+01:27 it combines the psychological the
+01:29 neurobiological but also practical tools
+01:32 such as mindfulness it relates
+01:34 mindfulness and cognitive behavioral
+01:36 therapy to the underlying biology and
+01:39 what's known about the Psychiatry and
+01:41 psychology of PTSD at its different
+01:42 stages depending on the trauma the age
+01:44 of the person Etc today Dr Kon clearly
+01:47 explains all of that so that by the end
+01:49 of today's conversation you'll really
+01:51 understand what PTSD is and is not and
+01:54 of course the best ways to treat it
+01:56 before you begin I'd like to emphasize
+01:58 that this podcast is separate from my
+01:60 teaching and research roles at Stanford
+02:02 it is however part of my desire and
+02:03 effort to bring zero cost to Consumer
+02:05 information about science and science
+02:07 related tools to the general public in
+02:09 keeping with that theme I'd like to
+02:11 thank the sponsors of today's podcast
+02:13 our first sponsor is eight sleep eight
+02:15 sleep makes Smart mattress covers with
+02:17 cooling Heating and sleep tracking
+02:18 capacity I've spoken many times before
+02:20 on this podcast about the critical need
+02:22 for us to get adequate amounts of
+02:23 quality sleep each night that's truly
+02:25 the foundation of all mental health
+02:27 physical health and performance and one
+02:29 of the best ways to ensure that you get
+02:30 a great night's sleep is to control the
+02:32 temperature of your sleeping environment
+02:34 and that's because in order to fall and
+02:35 stay deeply asleep your body temperature
+02:37 actually has to drop by about 1 to 3°
+02:40 and in order to wake up feeling
+02:41 refreshed and energized your body
+02:43 temperature actually has to increase
+02:44 about 1 to 3° eight sleep makes it
+02:47 incredibly easy to control the
+02:48 temperature of your sleeping environment
+02:49 by allowing you to control the
+02:51 temperature of your mattress cover at
+02:52 the beginning middle and end of the
+02:54 night and it turns out the ability to do
+02:56 so allows you to get the maximum amount
+02:58 of Deep Sleep slow wave sleep and rapid
+03:00 eye movement sleep at the different
+03:02 stages of the night I've been sleeping
+03:03 on an eight Sleep mattress cover for
+03:05 nearly 4 years now and it has completely
+03:07 transformed and improve the quality of
+03:09 my sleep eight sleep has now launched
+03:10 their newest generation of the Pod cover
+03:13 the Pod 4 ultra the Pod 4 ultra has
+03:15 improved cooling and heating capacity
+03:17 higher Fidelity sleep tracking
+03:19 technology and even has snoring
+03:20 detection that will automatically lift
+03:22 your head a few degrees to improve your
+03:24 air flow and stop your snoring if you'd
+03:26 like to try an eights Sleep mattress
+03:27 cover go to 8sleep.com Huber
+03:30 to save up to $350 off their pod 4 ultra
+03:33 eight sleep currently ships in the USA
+03:35 Canada UK select countries in the EU and
+03:38 Australia again that's 8sleep.com
+03:41 huberman today's episode is also brought
+03:43 To Us by betterhelp betterhelp offers
+03:46 Professional Therapy with a licensed
+03:47 therapist carried out entirely online
+03:50 I've been doing weekly therapy for well
+03:51 over 30 years initially I didn't have a
+03:53 choice it was a condition of being
+03:55 allowed to stay in school but pretty
+03:56 soon I realized that doing regular
+03:58 quality therapy is an extreme important
+04:00 component to overall health in fact I
+04:02 consider doing regular therapy just as
+04:04 important as getting regular physical
+04:06 exercise including cardiovascular
+04:07 exercise and resistance training which
+04:09 of course I also do every single week
+04:11 there are essentially three components
+04:13 to excellent therapy first of all
+04:15 excellent therapy should provide good
+04:16 rapport with somebody that you can trust
+04:18 and talk to about all issues in your
+04:20 life second of all it should provide
+04:22 support in the form of emotional support
+04:24 or directed guidance or both and thirdly
+04:27 expert therapy should provide useful
+04:29 insights insights that can allow you to
+04:30 do better not just in your emotional
+04:32 life and relationship life but of course
+04:34 also your relationship to yourself your
+04:36 professional life and all of your career
+04:38 and life goals with better help they
+04:40 make it very easy to find an expert
+04:41 therapist with whom you can build all
+04:43 three of these effective components of
+04:45 therapy if you'd like to try betterhelp
+04:46 you can go to betterhelp.com huberman to
+04:49 get 10% off your first month again
+04:52 that's betterhelp.com
+04:53 huberman today's episode is also brought
+04:56 To Us by waking up waking up is a
+04:58 meditation app that offers hundreds of
+05:00 guided meditation programs mindfulness
+05:02 trainings yoga needra sessions and more
+05:05 I started practicing meditation when I
+05:07 was about 15 years old and it made a
+05:09 profound impact on my life and by now
+05:11 there are thousands of quality peer
+05:13 reviewed studies that emphasize how
+05:15 useful mindfulness meditation can be for
+05:17 improving our Focus managing stress and
+05:19 anxiety improving our mood and much more
+05:22 in recent years I started using the
+05:24 waking up app for my meditations because
+05:26 I find it to be a terrific resource for
+05:28 allowing me to really be consistent with
+05:29 my meditation practice many people start
+05:32 a meditation practice and experience
+05:34 some benefits but many people also have
+05:36 challenges keeping up with that practice
+05:38 what I and so many other people love
+05:39 about the waking up app is that it has a
+05:41 lot of different meditations to choose
+05:43 from and those meditations are of
+05:45 different durations so it makes it very
+05:47 easy to keep up with your meditation
+05:48 practice both from the perspective of
+05:50 novelty you never get tired of those
+05:52 meditations there's always something new
+05:53 to explore and to learn about yourself
+05:56 and about the effectiveness of
+05:57 meditation and you can always fit
+05:59 meditation into your schedule even if
+06:01 you only have two or three minutes per
+06:03 day in which to meditate if you'd like
+06:05 to try the waking up app please go to
+06:07 waking up.com huberman where you can
+06:09 access a free 30-day trial again that's
+06:11 waking up.com huberman to access a free
+06:15 30-day trial and now for my discussion
+06:17 with Dr Victor Kion Dr Victor Kion
+06:21 welcome thank you thank you so much for
+06:23 having me I'd like to talk today about
+06:26 PTSD post-traumatic stress disorder in
+06:29 particular in young people but also in
+06:31 adults but before we do that can you
+06:34 educate us on the definition of stress
+06:38 and maybe distinguish between short-term
+06:40 stress and long-term stress and then
+06:43 perhaps we can segue into PTSD that's a
+06:47 very good way of starting because in
+06:49 reality my main interest was the role of
+06:52 stress and the role of stressors and how
+06:55 stressors really would
+06:57 activate the gene makeup and make us
+06:60 vulnerable to things that we might be
+07:03 vulnerable um but at the time when I was
+07:07 training everything Psychiatry as a
+07:10 field was very diagnosis based so you
+07:13 needed an anchor and hence I use BTSD to
+07:17 communicate what I was really referring
+07:20 to but the reality is that the
+07:22 experience of stress as we now know is a
+07:26 spectrum from beneficial to not
+07:30 beneficial to traumatic so it really
+07:33 stress operates in our lives as an
+07:36 inverted ushaped curve The more stress
+07:40 we have the better we perform the better
+07:43 we do if we don't care about that exam
+07:44 that we're going to have tomorrow we'll
+07:46 probably fail so it's good to be so
+07:49 muchat stress right vaccines are a
+07:51 stress in the system so
+07:55 um we'll talk about this uh I hope but
+07:59 I'm very concerned also about the
+08:01 overprotection of kids to to protect
+08:04 them from any type of stress because it
+08:07 is through this experience of early
+08:09 stress that of us develop our problem
+08:12 solving abilities and we become aware of
+08:16 our coping mechanisms we become aware of
+08:19 our support system how can I manage that
+08:22 stress and we can we can manage stress
+08:25 because in the same way that through the
+08:28 process of homeostasis
+08:30 we process um we have a range of
+08:33 temperatures right in which we can live
+08:36 the same thing with stress we can
+08:39 actually cope up to a certain point
+08:43 after a certain point it's not
+08:45 homeostasis anymore and it turns into
+08:48 what we call allostasis when when it
+08:50 really starts having a physiological
+08:54 cost to the body so in that inverted
+08:57 U-shaped curve there's that optimal
+09:00 point where your health your happiness
+09:02 your performance everything is better
+09:04 because of the stress you've been having
+09:06 but after that optimal Point all of
+09:09 those outcomes Health performance start
+09:12 to decline happiness starts to decline
+09:15 and it is in that second part of the
+09:18 curve where we find traumatic stress
+09:21 traumatic stress being a type of stress
+09:24 that is not only something you have to
+09:26 cope with but it actually puts your
+09:29 physical Integrity in gibberty is a
+09:34 threat and and you have to manage that
+09:38 and when you experience traumatic stress
+09:41 many outcomes are possible one is that
+09:43 you're resilient and we'll talk a little
+09:45 bit about that as well I hope um but
+09:48 another one is that you may develop
+09:51 symptoms of post-traumatic stress
+09:53 disorder and the reason that I didn't
+09:56 anchor on the diagnosis right away from
+09:58 the outset and I was interest
+10:00 in uh studying stressors is because many
+10:05 kids we were seeing many kids that that
+10:10 had symptoms of PTSD without having the
+10:14 diagnosis that were demonstrating
+10:16 functional impairment so they were not
+10:19 doing well in school they were not doing
+10:21 well with their relationships they were
+10:24 experiencing distress right so their
+10:27 function was affected yet they didn't
+10:29 have have the diagnosis so the diagnosis
+10:32 is is good and that is there and and it
+10:35 it is a behavioral definition that we
+10:39 can anchor in but but there's more
+10:42 Nuance to that so then that that chose
+10:46 the whole the whole spectrum and of
+10:47 course we can come out of PTSD and we
+10:50 can go back to that optimal point so we
+10:53 don't want to get rid of stress but we
+10:56 just want to return to that optimal
+10:59 point
+10:60 and treatment is is available and and
+11:04 people can recover from PTSD and
+11:06 especially kids can recover from PTSD
+11:09 but there's one thing that really gets
+11:12 in the way and that's something that in
+11:15 my team we call uh we have a phrase that
+11:18 we say PTSD feeds on avoidance if we
+11:21 pretend that something didn't happen if
+11:23 we pretend that it will go away if we
+11:26 pretend that treatment is not necessary
+11:29 then and that that's when it gets
+11:31 complicated and he gets complicated with
+11:34 uh substance abuse he gets complicated
+11:36 with self-injurious behaviors and then
+11:38 at that point it becomes harder to treat
+11:42 is it also possible that PTSD gets worse
+11:44 if we tend to look at it um over and
+11:47 over again ruminate on it in the absence
+11:50 of any structured clinical support
+11:53 meaning if people perseverate on their
+11:57 traumas can the uh negative impact of
+11:60 those traumas actually uh root deeper
+12:03 into us it's interesting that you use
+12:05 the word perseverate because one of the
+12:07 characteristics of trauma when it
+12:10 affects children is that it robs them
+12:13 from play play is something that's
+12:16 essential in development is how we grow
+12:19 socially emotionally
+12:22 physically but when play becomes
+12:25 traumatic play it becomes non- joyful
+12:28 but it becomes pers
+12:30 and repetitive this is the attempt of
+12:32 the individual to try to make sense of
+12:36 what happened and the reason why it's
+12:39 not good to be alone with it and kind of
+12:44 perseverate on it by oneself is that
+12:48 we're probably not looking at the right
+12:51 insult so in our
+12:53 experience uh usually PTSD doesn't
+12:56 result from that one traumatic event
+12:60 we all carry a backpack and we can all
+13:03 carry all the stressors that have come
+13:06 our way like we were saying before but
+13:08 if you're five six seven years old and
+13:11 that backpack gets really heavy you can
+13:15 fall
+13:16 backwards and when you fall backwards
+13:18 that's because you don't have the tools
+13:20 really to carry that but what I'm saying
+13:23 is that that it is the
+13:25 accumulation of stressors some of which
+13:28 may be trauma atic that cuss the
+13:32 symptoms of PTSD so for
+13:35 example um some of us went to Haiti
+13:38 after an earthquake right and I was
+13:41 starting my program at that time I was
+13:42 very young already to talk about
+13:44 earthquakes and know everything about
+13:45 earthquakes it was the last thing they
+13:47 wanted to talk about they saw the
+13:49 earthquake as an opportunity to talk
+13:51 about the violence that had been
+13:53 experiencing the poverty the lack of
+13:56 education so they were talking to me
+13:58 about everything they were carrying that
+14:01 led some of them to develop symptoms of
+14:04 PTSD I see as you describe these other
+14:09 aspects of one's life that can have
+14:11 negative impact poverty violence Etc um
+14:15 I get the impression that PTSD can be
+14:18 caused by a single event or trauma but
+14:22 that there's a cumulative aspect to it
+14:25 so is it the case that in children
+14:28 because their brain is far more plastic
+14:30 we know this I mean brain circuits are
+14:32 modified even by passive experience in
+14:34 childhood whereas in adulthood it
+14:36 requires focused attention in order to
+14:38 learn unless it's a negative event for
+14:40 better or worse um that in kids it takes
+14:44 uh far fewer or less intense negative
+14:48 experiences in order to create PTSD
+14:51 because the brain is so plastic or is
+14:54 there a similarity between Youth and
+14:56 adult PTSD epidemiological study
+14:60 confirm what your assertion children we
+15:04 think we we usually you know one line
+15:06 that I really don't like is children are
+15:09 resilient because children are really
+15:11 not they're more vulnerable they have
+15:14 the opportunity to become resilient if
+15:16 we help them and we tell them what tools
+15:18 to use and how to develop and and all of
+15:21 that but they are more vulnerable to
+15:24 PTSD and part of it might be that
+15:26 neuroplasticity and and this is why we
+15:29 care for them right this is why we
+15:31 protect them and give them safety
+15:33 because they are
+15:34 vulnerable um by the same token that
+15:37 neuroplasticity can work both ways
+15:40 because if PTSD is teaching us that the
+15:43 environment can have an impact on
+15:47 biology that's the only lesson right
+15:50 environment can have an impact in
+15:51 biology in PTSD is a negative impact
+15:55 because of a negative stressor or
+15:57 accumulation of stressors
+15:60 but that also means that if the impact
+16:02 is positive as in a good supportive
+16:05 system or as in Psychotherapy that
+16:08 recovery can actually happen in an
+16:11 easier
+16:13 way before we talk about therapeutic
+16:16 interventions I'm curious about genetic
+16:18 predisposition and a topic that comes up
+16:21 a lot anytime the the letters PTSD are
+16:25 stated in that order um is transgener
+16:29 ational trauma I can imagine at least
+16:32 two forms of transgenerational trauma
+16:34 one
+16:36 is a generation of what are now
+16:39 grandparents or great-grandparents or
+16:41 parents are impacted by some trauma
+16:43 either in the family or maybe in culture
+16:46 or you know even broader
+16:48 scale and then discussions about that
+16:52 pass through generations impact the uh
+16:55 children and therefore their adult life
+16:58 I could also Imagine and I think this is
+17:00 normally what people are referring to
+17:02 when they talk about transgenerational
+17:03 trauma this idea that somehow The genome
+17:06 is modified by the trauma such that even
+17:09 if kids are raised by um parents that
+17:12 adopted them or they have no contact
+17:14 with the grandparents or
+17:15 great-grandparents that experiened the
+17:17 trauma that somehow they are more
+17:19 vulnerable to or in some cases the idea
+17:21 has been put forward carry that trauma
+17:24 put in air quotes such that their life
+17:27 is more difficult even though they never
+17:28 had a direct experience of that trauma
+17:31 what are your thoughts about
+17:33 transgenerational passage of trauma both
+17:35 forms both the narrative passage as well
+17:39 as the um potential for epigenomic or
+17:43 genomic passage of transgenerational no
+17:46 this is a very interesting uh subject
+17:49 the jury is still out if genomic changes
+17:52 that result as a consequence of stress
+17:55 can be passed from one generation to the
+17:58 other but certain certainly the genes
+17:60 that made one generation vulnerable are
+18:03 being passed to the Next Generation as
+18:05 well that we know so it can be passed
+18:09 that way um but what happens is that
+18:12 there's also this impact of learning and
+18:16 I have treated kids that come to me with
+18:19 all of the symptoms of
+18:22 PTSD and there's no trauma I cannot find
+18:25 the trauma and the parent cannot find
+18:27 the trauma and the kid doesn't reported
+18:29 trauma but when I'm talking with the
+18:32 parent the trauma becomes evident in the
+18:34 history of the parent so the parent has
+18:37 developed PTSD and behaves in a way that
+18:41 has been learned by the new generation
+18:44 ways like avoidance or
+18:49 re-experience or hyper vigilance or lack
+18:52 of trust you know things like that so
+18:55 certainly there are Pathways in which it
+18:58 can go from one generation to the other
+19:01 and and we know that the battle between
+19:04 nature and nurture is pretty much over
+19:07 right we know that that they both
+19:09 influence uh vulnerability and that they
+19:12 both interact and I imagine that's
+19:15 what's happening in in some of these
+19:19 situations in terms of stress you know I
+19:22 always think of stress as both a
+19:25 response within the brain and a response
+19:27 within the body and I'm not alone in
+19:30 that belief I I think uh we know that
+19:32 adrenaline epinephrine is released from
+19:34 the adrenals but also from areas of the
+19:36 brain like Locus culus so that there's
+19:39 this parallel effect of elevated states
+19:42 of mind more alert more focused on
+19:44 narrow locations in space and time and
+19:47 the body is also prepared for Action I
+19:50 think this is what underlies the
+19:51 increased heart rate the you know
+19:53 shaking in some cases sweating it's
+19:55 essentially a preparation for action
+20:00 with PTSD I often hear that some of the
+20:03 symptoms are more of the opposite end of
+20:06 the Spectrum in terms of autonomic
+20:08 arousal right things like
+20:10 dissociation fatigue um kind of checking
+20:13 out which I realize this dissociation
+20:17 but things that uh are more akin to kind
+20:20 of parasympathetic right for those that
+20:22 don't know the sympathetic
+20:23 parasympathetic represents the Continuum
+20:24 of autonomic interaction sympathetic
+20:26 having nothing to do with emotional
+20:27 sympathy it's all about um fight ORF
+20:30 flight type responses although at lower
+20:32 levels it's what's responsible for us
+20:34 being alert here but not in fight ORF
+20:36 flight and parasympathetic being more of
+20:38 the rest and digest even leading into
+20:41 sleep type responses so you know if
+20:45 somebody experiences a big stressor a
+20:49 trauma or chronic stress to the point
+20:52 where it becomes
+20:53 PTSD is there a tendency for them to be
+20:56 more hypervigilant and you know a start
+20:59 response um to uh have their head on a
+21:02 swivel all the time looking for danger
+21:05 or to be more dissociative or can the
+21:09 both sets of phenotypes exist in the
+21:11 same person yeah no this is very
+21:13 interesting well we're talking about the
+21:14 letters let me say that a lot of people
+21:17 call post-traumatic stress disorder
+21:19 post-traumatic stress injury not
+21:21 considering it a disorder but
+21:23 considering it something that where our
+21:27 fight or flight mechanism the autonomic
+21:29 nervous system has been
+21:32 desensitized and we need to regulate it
+21:35 again uh and it's going to hurt it's
+21:38 going to be painful it's just like when
+21:39 you break your arm and go to the
+21:41 emergency room and it hurts to be placed
+21:45 back in place but is the cure is what
+21:47 cures it so a lot of people visualize it
+21:49 I do as an injury rather than a disorder
+21:53 traumatic stress injury injury
+21:55 interesting and so what happens so these
+21:58 autonomic system gets activated we have
+22:00 our fight ORF flight reaction but what
+22:03 happens to a young kid because they're
+22:05 very little and they cannot fight
+22:07 they're also very dependent and they
+22:10 cannot
+22:11 flight so they're stuck they're stuck
+22:14 there so they freeze they freeze and
+22:17 that's dissociation it's actually during
+22:20 development a
+22:21 healthy um defense mechanism but very
+22:25 much like a white blood cell that's very
+22:28 helpful if you have too much of it you
+22:31 develop a leukemia you can develop
+22:34 dissociative disorders if that's the
+22:36 only thing you have but it does help
+22:40 children cope with some of the
+22:43 situations pretending this is not real
+22:46 or this is not happening to me is the
+22:48 only thing they have
+22:50 left um and because this arousal system
+22:55 is so key in the development of of this
+22:59 children um I thought that we should
+23:02 look at the hormone cortisol in in in
+23:05 the kids and and when I started when I
+23:07 was a fellow doing my shell Psychiatry
+23:10 Fellowship I was seeing all types of
+23:13 kids with all kinds of issues uh some
+23:17 had ADHD some had OCD some had PTSD
+23:21 symptoms but I was getting a lot of kids
+23:25 with notes uh from school saying this
+23:29 kid has ADHD please place on rolin right
+23:33 a stimulant
+23:34 medication and I'm like wow the
+23:36 diagnosis has been made there's already
+23:38 a treatment plan what am I training here
+23:41 for um but in some instances they were
+23:45 right you know the kids had ADHD but in
+23:47 most cases what happened is that that
+23:50 hypervigilance that you're talking about
+23:53 was being misinterpreted as
+23:56 hyperactivity and the dissociation was
+23:59 being
+24:00 misinterpreted as
+24:02 inattentiveness so the kids were getting
+24:05 a diagnosis that was not correct of
+24:07 course there are other very complex
+24:09 cases where you have both ADHD and pthd
+24:12 also ADHD can put you at risk to develop
+24:15 PTSD because you're not as attentive as
+24:18 to what's happening in your
+24:20 environment but there's definitely two
+24:23 different conditions and and it was that
+24:25 clinical observation that made me think
+24:28 well
+24:30 people don't know enough about PTSD and
+24:33 certainly they don't know enough about
+24:34 PTSD in children and we were having some
+24:37 research in adult around that time in
+24:40 terms of cortisol levels David Spiegel
+24:43 who you've had here raciel Yehuda the
+24:45 Bronx VA looking at PTSD in adults but I
+24:49 said but what how does PTSD look early
+24:52 on what's happening in the hypothalamic
+24:54 pituitary adrenal AIS that is
+24:57 responsible for secreting cortis
+24:59 and regulate cortisol uh when these
+25:02 children are young because this is a new
+25:05 access you know is is is it already not
+25:07 working or is it working right and so we
+25:11 did a number of studies that
+25:13 demonstrated that the normal circadian
+25:16 rhythmicity of cortisol was there it was
+25:20 higher uh early in the morning which we
+25:23 need to jump out of bed and as the day
+25:25 progresses it
+25:27 decreases uh very helpful it goes up
+25:30 when we are stressed like when we have
+25:32 lunch after we have lunch cortisol goes
+25:34 up right so that we can help manage the
+25:36 insult of digestion or or whatever uh
+25:40 and this kids were having those levels
+25:42 but something was happening uh in a
+25:45 number of studies and we noted that the
+25:48 pre-bedtime level was higher we were
+25:51 measuring it at different times uh in
+25:53 the morning pre- breakfast pre- lunch
+25:55 pre- dinner pre- bedtime but it was the
+25:59 bedtime level that wouldn't come as low
+26:02 as the healthy controls it would remain
+26:05 high and this was also important
+26:08 clinically because many of the symptoms
+26:10 these kids were having were happening at
+26:13 night anyes right bed wedding nightmares
+26:18 not sleeping deep enough not sleeping
+26:21 long enough um
+26:25 fears at that point I felt
+26:29 uh well we don't know anything other
+26:31 than the cortisol pret time is elevated
+26:34 right maybe they needed to be who knows
+26:37 uh but I was concerned about the work by
+26:41 sapolsky right and Bruce mchu and his
+26:44 mentor demonstrating the neurotoxicity
+26:48 that glucocorticoids can have in key
+26:50 areas of the brain areas in the lyic
+26:53 system and the cortical system where uh
+26:56 which interestingly enough have a lot of
+26:58 gluc coroy
+26:60 receptors so then uh we decided to look
+27:03 at brain structure and brain function in
+27:07 youth with PTSD symptoms and see how
+27:10 this cortisol would relate to that or
+27:13 not uh and we did that through MRI
+27:15 magnetic resonance imaging let's talk
+27:17 about cortisol for a moment it's a topic
+27:19 that has not received enough attention
+27:22 uh in previous episodes of the podcast
+27:25 I'm just going to summarize a little bit
+27:26 of what you said and you'll tell me
+27:27 where I'm wrong cortisol starts to rise
+27:31 just before we wake up in the morning
+27:33 assuming a good night's sleep and Peaks
+27:36 a maybe I don't know 30 to 90 minutes
+27:38 after
+27:39 waking for you slow risers like me uh
+27:43 probably a little delayed by the way the
+27:46 height of that Peak and the acceler the
+27:49 uh I would say the steepness of the
+27:50 curve can be uh increased uh by viewing
+27:53 morning sunlight we know this bright
+27:55 light increases that cortisol Peak it'll
+27:56 make you a better early riser but in any
+27:59 typically the pattern then is that it
+28:01 rises um through mid morning and into
+28:03 the early afternoon and then starts to
+28:04 taper off to lower levels and as you
+28:06 mentioned we'll see bumps in cortisol
+28:09 post meal if there's a stressor we get a
+28:11 disturbing text we get a bump in
+28:13 cortisol but these aren't huge Peaks
+28:15 unless it's a big stressor correct and
+28:18 then by evening cortisol levels in
+28:20 healthy individuals are typically low
+28:24 and that allows for transition into
+28:25 sleep among other things allow for
+28:27 transition into sleep but you said in
+28:28 these kids with
+28:31 PTSD cortisol doesn't come down to low
+28:36 levels as much as it does in healthy
+28:39 individuals um in the evening and
+28:41 nighttime and that I imagine would lead
+28:44 to perseverating on stressors from the
+28:47 day this kid was mean I have a test
+28:49 tomorrow maybe any stressor becomes more
+28:52 um intense in our mind and body as it
+28:55 were um and that perhaps could lead to
+28:57 issues with
+28:59 quality or duration of sleep which then
+29:01 could perpetuate this cycle do I have
+29:03 that correct correct okay so um has the
+29:07 direct intervention of just trying to
+29:09 suppress evening cortisol ever been done
+29:12 I mean certainly there are drugs that
+29:13 will do this um has that approach ever
+29:15 been taken I thought about that when I
+29:17 had those high levels but I I felt that
+29:20 we needed to understand better I I think
+29:23 I think yes that there were some
+29:25 attempts with some medications and I I
+29:27 don't think that led to anything uh in
+29:31 terms of of helping those kids um or
+29:34 just helping individuals in general that
+29:36 had high levels of cortisol because of
+29:38 of uh traumatic stress um but nighttime
+29:42 you're right it is a time when basically
+29:46 we fall asleep because we let it go and
+29:49 and this kid's hyper arousability does
+29:52 not allow them to Let It
+29:55 Go um so if these levels are high why as
+29:59 I was Finding you know what impact are
+30:02 they having in brain development and and
+30:07 usually the younger you are the more
+30:10 universally distributed receptors are so
+30:12 glucocorticoid receptors could be
+30:14 anywhere at that point but as as we age
+30:16 uh they become more localized and The
+30:19 glucocorticoid receptors and cortisol is
+30:22 a type of
+30:23 glucocorticoid um are more common in
+30:27 areas like the hypoc campus and the
+30:28 prefrontal cortex which I also found
+30:31 interesting because these areas relate
+30:33 to the symptoms right that that many
+30:36 individuals with PTSD have memory
+30:40 anticipation of the future problem
+30:42 solving context dependent problem
+30:45 solving so on and even those attention
+30:48 issues that make them overlap with kids
+30:50 that have ADHD as well um so this
+30:54 frontal limbic pathway the prefrontal
+30:57 cortex community ating with these
+30:59 emotional areas of the brain including
+31:01 the amydala which is very close to the
+31:03 hypoc campus um needed to be
+31:07 investigated in in in a pediatric PTSD
+31:11 and what I sometimes call Pediatric ptss
+31:15 because post-traumatic stress symptoms
+31:18 uh because as I mentioned there's a
+31:20 group of kids that have post-traumatic
+31:23 symptoms do not fulfill criteria for
+31:26 dsm5 PTSD
+31:29 but their function continues to be inair
+31:32 sometimes that's because um of
+31:34 comorbidity there's a high incidence of
+31:36 comorbidity with anxiety and depression
+31:39 so most of our studies that have look at
+31:41 PTSD symptoms also look at the impact of
+31:45 the interventions that we're doing in
+31:46 anxiety and depression as well I'd like
+31:49 to take a quick break and acknowledge
+31:50 our sponsor ag1 ag1 is a vitamin mineral
+31:54 probiotic drink that also includes
+31:56 prebiotics and adaptogens ag1 is
+31:59 designed to cover all of your
+32:00 foundational nutritional needs and it
+32:02 tastes great now I've been drinking ag1
+32:04 since 2012 and I started doing that at a
+32:07 time when my budget for supplements was
+32:08 really Limited in fact I only had enough
+32:11 money back then to purchase one
+32:12 supplement and I'm so glad that I made
+32:14 that supplement ag1 the reason for that
+32:17 is even though I strive to eat most of
+32:18 my foods from Whole Foods and minimally
+32:20 processed foods it's very difficult for
+32:23 me to get enough fruits vegetables
+32:24 vitamins and minerals micronutrients and
+32:26 adaptogens from food alone and I need to
+32:29 do that in order to ensure that I have
+32:31 enough energy throughout the day I sleep
+32:33 well at night and keep my immune system
+32:35 strong but when I take ag1 daily I find
+32:37 that all aspects of my health my
+32:39 physical health my mental health and my
+32:41 performance both cognitive and physical
+32:43 are better I know that because I've had
+32:45 lapses when I didn't take ag1 and I
+32:47 certainly felt the difference I also
+32:49 notice and this makes perfect sense
+32:50 given the relationship between the gut
+32:52 microbiome and the brain that when I
+32:54 regularly take ag1 which for me means a
+32:56 serving in the morning or midm morning
+32:57 and again late later in the afternoon or
+32:59 evening that I have more mental Clarity
+33:01 and more mental energy if you'd like to
+33:03 try ag1 you can go to drink a1.com
+33:06 huberman to claim a special offer right
+33:09 now they're giving away five free travel
+33:10 packs and a year supply of vitamin D3 K2
+33:13 again that's drink a1.com huberman to
+33:17 claim that special offer I definitely
+33:19 want to get into some of those
+33:20 interventions including some of the ones
+33:22 that you've developed that are very
+33:23 novel and are um being used to great
+33:27 success um I want to just circle back
+33:30 for a moment on this relationship
+33:31 between PTSD and in some cases
+33:36 inappropriate diagnosis of ADHD as you
+33:39 mentioned these two things can coexist
+33:41 in the same person um so we don't want
+33:43 anyone who has been told that they have
+33:46 ADHD um and PTSD or even just ADHD to
+33:50 immediately assume that that diagnosis
+33:52 is wrong based on what we're going to
+33:53 talk about but it is possible um that
+33:57 the a DHD that a child is told they have
+34:01 is reflective of PTSD and I imagine that
+34:04 if that PTSD arises through something in
+34:06 the family structure or dynamic it would
+34:08 be even harder to unmask because the
+34:11 parent perhaps would be less motivated
+34:15 to try and understand that if they
+34:17 played some sort of role in it so I
+34:19 realize this is a complex problem with a
+34:21 lot of layers but um if you were to just
+34:23 throw out a number based on your
+34:26 experience what percent percentage of
+34:29 pure ADHD
+34:31 diagnosis would you like to see explored
+34:35 for the possibility of a
+34:37 PTSD influence let's just keep it kind
+34:39 of uh diplomatic that way as opposed to
+34:41 saying what percentage of ADHD do you
+34:43 think is actually PTSD I firmly believe
+34:47 that ADHD does exist um I'm I'm going to
+34:51 say two facts that we know in the field
+34:54 one are kids getting over medicated it
+34:59 the answer is a clear yes they're
+35:01 getting more medications that they need
+35:03 for ADHD for for anything in general
+35:07 kids now in ADHD they're getting
+35:12 undermedicated so that's the second fact
+35:14 so the first one is that if we look at
+35:16 kids overall in the field of mental
+35:19 health those that manage to receive
+35:21 treatment which access is something else
+35:23 we should talk about because like 50% of
+35:25 them do not get access to Mental Health
+35:29 Services um those that manag to get it
+35:32 may end up uh
+35:36 with the appropriate treatment right a
+35:39 medication or a psychotherapy but
+35:41 there's another subset of them that will
+35:44 be medicated no matter what they present
+35:47 with because they need to be seen fast
+35:50 or is a fast solution so there's many
+35:52 reasons for that but are kids getting
+35:54 overmedicated yes but within those kids
+35:57 those the those that truly have
+35:60 attention deficit hyperactivity disorder
+36:02 are getting undermedicated and that's
+36:04 because of that access issue because
+36:07 most of them we're not identifying and
+36:10 that's a Pity because the first line of
+36:12 intervention for ADHD is stimulant
+36:15 treatment it does work and it works very
+36:19 well uh for children that have the
+36:22 correct diagnosis but the first line of
+36:24 intervention for children that have a
+36:27 history of PTSD be acute or chronic is
+36:30 psychosocial it's a psychosocial
+36:32 intervention so if you give a kid that
+36:36 has PTSD and know ADHD a stimulant
+36:40 medication not only is not taking care
+36:42 of ADHD because they don't have it but
+36:44 it adds to that hyper arousability you
+36:47 know that is manifested there from
+36:49 before by the way there are clinical
+36:51 ways of separating
+36:54 hyperactivity from this hyper oability
+36:57 and hyper vigilance hyperactivity if you
+36:60 see a kid that is not medicated and has
+37:02 ADHD and they have the hyperactive
+37:04 symptoms and the hyperactive type
+37:07 they're going to be hyperactive for most
+37:09 of the time that you're with them the
+37:11 kid that has hyper arousability it will
+37:13 be more of an on and off phenomenon the
+37:17 the hypervigilance and Hyper arability
+37:20 comes more when they're presented with a
+37:22 cue that consciously or unconsciously
+37:26 reminds their body of the traumatic
+37:28 event or the traumatic
+37:30 experiences um what happens though is
+37:34 that usually we don't know what those
+37:35 cues are right so we just see a kid that
+37:38 sporadically becomes um hyper Vigilant
+37:42 or
+37:43 hyperaroused and then the other thing is
+37:46 is hypervigilance something that needs
+37:48 to be treated you know I I learned this
+37:51 from a mother early in my career she's
+37:54 like I was giving some talk in the
+37:56 community and she came to me afterwards
+37:58 and she said listen uh we live in a
+38:01 street that's very dark and it's very
+38:04 dangerous and my kid has to pass through
+38:07 that every day I want him to be
+38:10 hypervigilant and if he has developed
+38:12 this trait of hypervigilance this is
+38:15 something that could be helpful to him
+38:17 and I said you're right I said you're
+38:20 right it's not only to him to a lot of
+38:21 people it could become very helpful to
+38:24 be hypervigilant to assess the
+38:26 environment in which they are in so the
+38:28 problem is not the hypervigilance the
+38:31 problem is knowing when to turn it on
+38:34 and when to turn it off having the
+38:37 cognitive flexibility right to be able
+38:40 to say yes this is a dangerous situation
+38:44 and I better respond this way if if I
+38:47 can give you an example of of of a kid
+38:49 right a kid that experiences domestic
+38:52 violence and has Associated that with
+38:55 noise in the in the house house learns
+38:59 that running and getting into the room
+39:01 is is a safe thing for them because
+39:03 they're out of the picture right and
+39:04 they protect themselves in the room but
+39:07 a year later they're in the classroom
+39:10 and for some reason the classroom gets
+39:12 this level of noise the body without him
+39:15 knowing right uh the body reacts by the
+39:20 response that was helpful this is
+39:22 classical conditioning right so he runs
+39:24 out of the classroom but he's missing
+39:27 the context the teacher is missing the
+39:29 context when the teacher sends him to
+39:31 the principal's office the principal
+39:33 doesn't have the context right that this
+39:36 response was actually adaptive at one
+39:39 point and helpful at one point and the
+39:41 body has had a hard time letting it go
+39:45 to ask that kid to give us the only
+39:47 response that he has is not the way to
+39:51 help him we need to help him develop new
+39:54 competitive responses so that the
+39:57 experience of the other responses then
+39:60 extinguishes that response that was
+40:03 adaptive at one point but now it's
+40:05 maladaptive by the way if they are in a
+40:07 traumatic situation again we still want
+40:09 them to use it right we still want them
+40:11 to run and get out of there it's part of
+40:13 that hyper vigilance that that's
+40:15 protecting them in a way it's so
+40:17 interesting uh you said if I understood
+40:20 correctly that in kids with genuine ADHD
+40:24 the hyperactivity is fairly persistent
+40:27 across environments and with different
+40:29 people Etc I'm sorry to interrupt but if
+40:32 I could add the in attention comes and
+40:34 goes because we all know kids that have
+40:36 ADHD that you if you give them the right
+40:38 video game all of a sudden they become
+40:40 attentive right right this is a very
+40:42 important Point uh when I did the solo
+40:44 episode on ADHD I was um frankly shocked
+40:47 to learn but it was validated by the
+40:50 literature and certainly by the
+40:51 responses from the audience that kids
+40:54 with ADHD and adults with ADHD for that
+40:56 matter absolutely have the ability to
+40:59 sharply attend to something if it's
+41:01 something that's very engaging to them
+41:03 really exciting something that they
+41:04 typically
+41:05 enjoy but their ability to direct and
+41:08 maintain attention in other environments
+41:10 that are required for normal life
+41:12 progression school work relationships
+41:14 Etc is very diminished compared to those
+41:18 without ADHD so what I have in my mind
+41:20 is a step function meaning a you know an
+41:22 increase in a steady state of
+41:25 hyperactivity in a kid with ADHD but
+41:28 then a jagged line beneath that of
+41:30 attention this is I believe the picture
+41:31 we're I'm painting here but that in
+41:34 PTSD the hyperactivity is a jagged line
+41:40 it really needs a Quee as you said um a
+41:42 loud noise or um maybe it's the presence
+41:45 of a particular voice I once attended a
+41:48 um a trauma um it wasn't trauma release
+41:50 as much as it was genuine uh trauma
+41:53 Treatment Center out in Florida a friend
+41:55 of mine runs this Center and I was out
+41:57 there learning about the practices they
+41:58 use in order to inform uh potential uh
+42:02 experiments for intervention in my lab
+42:05 back at Stanford and um and he said
+42:07 something really interesting he said you
+42:10 know when you bring people into this
+42:13 sort of environment and they they've all
+42:14 had trauma you see a pretty rich array
+42:17 of of responses um to even just the same
+42:21 conversation and then at one point
+42:24 perhaps because he said that I I noted
+42:26 that a woman raised her hand and she
+42:28 said that particular tambers of voices
+42:32 in the room were really activating her
+42:34 you know this was important it wasn't
+42:36 just what was being said it wasn't that
+42:37 people were yelling at each other or
+42:39 even the volume of the voices but that
+42:41 even just the the the frequency the the
+42:44 lowness or the highness of the voice as
+42:45 it were was triggering something in her
+42:47 brain that was giving her these bodily
+42:49 Sensations and it was a very um
+42:51 important insight for her to be able to
+42:53 then start to direct interventions so I
+42:56 guess we all hear that kind of now um
+42:59 stereotypical example of you know the
+43:01 the veteran who experiences combat comes
+43:04 back and he's a car backfire and then
+43:05 they hide that's kind we we read about
+43:07 this and hear about this but it seems
+43:09 like it's much more subtle than that
+43:10 that sometimes the cues for this uh
+43:13 hyperactivity this
+43:14 hypervigilance is um very much linked to
+43:18 something that sometimes even the person
+43:20 with PTSD doesn't recognize until they
+43:22 start to be put into that environment
+43:25 again and again and then they can
+43:26 pinpoint it my question now is if they
+43:28 can pinpoint what the queue is do they
+43:30 stand a better chance of recovery um as
+43:34 opposed to somebody that just like feels
+43:36 like I'm hyperactive then I'm exhausted
+43:38 I'm wired and tired and and now I also
+43:40 Imagine That in kids they don't have
+43:42 necessarily the verbal proficiency to be
+43:44 able to express what's going on for them
+43:46 and in fact many adults don't really
+43:47 know because we don't have a great
+43:49 language for expressing this body mind
+43:51 thing in any event a lot of questions
+43:53 there but um what are your thoughts
+43:55 about the requirement for being able to
+43:57 understand what the cues what the
+43:58 triggers are in order for a child Andor
+44:01 adult to be able to start to make
+44:04 inroads into their PTSD uh first a word
+44:07 on the Vietnam veteran because there's a
+44:09 very important study that was published
+44:11 years ago that
+44:13 demonstrated that those veterans that
+44:16 had a history of child Mal treatment and
+44:18 went to war had PTSD at higher
+44:22 prevalence than the ones that did not
+44:24 have a history of child Mal treatment so
+44:28 child maltreatment I see so they were
+44:30 traumatized before they went to combat
+44:32 and and maybe they did not develop PTSD
+44:34 but once again that point of the
+44:36 accumulation right of of the stressors
+44:39 at different times and I'm just
+44:40 mentioning that because you may have a
+44:43 veteran and you're waiting to look at
+44:46 the classical cues where in fact it
+44:50 might be more like a voice like the
+44:51 example that you were giving that
+44:53 triggers them what triggers an
+44:55 individual is very personal so cues are
+44:59 usually neutral and they're usually
+45:01 related to our senses and I know you
+45:04 like senses a lot so what we see what we
+45:06 hear you know all of these things the
+45:08 senses are really the the window to the
+45:12 central nervous system right this is how
+45:14 we get information the first time so in
+45:18 this state of hyper arousability when
+45:21 something traumatizing is happening our
+45:23 senses are really acutely aware of
+45:27 what's going on and they are making
+45:31 sense of the insult but they also are
+45:35 registering everything that's related to
+45:38 that so these cues usually are neutral
+45:43 so they're they're not like a gun for
+45:46 example because a gun is not a queue
+45:48 it's a threatening it's a threat right
+45:50 but it's usually a color so there was a
+45:53 red car part near where they were so the
+45:55 color red made may be a que maybe a
+45:58 trigger it was raining the day that that
+46:01 happened so rain may be a queue maybe a
+46:04 trigger and to answer your question
+46:07 identifying those cues are important
+46:11 because they let you know when your
+46:15 symptoms are coming they let you know
+46:18 that they're not coming out of nowhere
+46:20 they let you know that you're not a
+46:22 problem or that you're crazy or that
+46:24 you're bad which is sometimes the
+46:26 messages that kids get when they go to
+46:28 that principal's office okay but they
+46:32 let you know that they learned
+46:34 themselves this is a normal response
+46:37 right I've learned through my
+46:39 psychosocial intervention I've learned
+46:42 that this is a Quee that triggers a
+46:46 response from me triggers a response
+46:48 that was helpful at one time and through
+46:52 classical conditioning and we do teach
+46:54 classical conditioning to the kids those
+46:56 respon has then
+46:58 become uh present become conditioned
+47:02 right uh when the queue is there when
+47:05 the triggers there so yes to answer your
+47:06 question it is important to know the
+47:08 cues now what happens are we going to
+47:10 know all the cues to everything to all
+47:12 of our behaviors and this shift in mood
+47:16 that sometimes we have during the day
+47:18 and we don't know why right no the
+47:21 answer is no we're not going to we're
+47:23 not going to know all the cues but the
+47:25 beauty of this is that if we can just
+47:28 learn about one or two or three cues
+47:32 what our response is there's more of a
+47:35 forgiveness to ourselves in that when we
+47:38 respond inappropriately we can think
+47:41 well maybe I was exposed to a queue
+47:43 right because I've learned all of this
+47:45 about cues and classical conditioning
+47:47 maybe that's what What's Happening Here
+47:50 Yeah I'm thinking again about
+47:51 post-traumatic stress injury the reason
+47:54 I like that term even though I realize
+47:57 I'm using it
+47:59 non-clinically
+48:01 is that if we understand that the
+48:03 autonomic nervous system the seawing
+48:05 back and forth or this Push Pull between
+48:07 the sympathetic fight ORF flight and
+48:10 parasympathetic rest and digest Loosely
+48:13 speaking systems are always at play in
+48:16 us when we sleep more parasympathetic
+48:19 when we're alert and calm more
+48:21 sympathetic and when we're stressed or
+48:23 having a panic attack extremely
+48:25 sympathetic
+48:27 if we understand that as a biological
+48:29 system which it is that deploys hormones
+48:32 and shapes our patterns of thinking and
+48:35 what's available to us in our memory and
+48:37 Etc
+48:39 then ptsi post-traumatic stress
+48:43 injury I I feel like it liberates us a
+48:46 bit to understand that yeah this
+48:48 autonomic system has been disrupted in a
+48:51 way and if I think about the autonomic
+48:53 system as a seesaw which I often do and
+48:56 I think about
+48:57 the Seesaw having a pivot point with a
+49:00 with a hinge it's almost like the
+49:02 post-traumatic stress injury is to
+49:05 create the tendency for that hinge to be
+49:08 too
+49:09 tight and sometimes that makes it more
+49:12 like dissociative and we're exhausted
+49:14 and kind checked out and maybe it
+49:17 creates the hinge to be too tight such
+49:20 that we're more on the sympathetic
+49:22 excuse me sympathetic the way I uh for
+49:25 those listening I'm using my hands but
+49:26 you don't have to to see it to
+49:27 understand that the the the alertness
+49:30 system is locked in place it's hard to
+49:32 get out of that and I almost feel like
+49:34 the the injury that is post-traumatic
+49:36 stress injury is a tightening down of
+49:38 the hinge with the Seesaw tilted too
+49:41 much to one or the other side and I I as
+49:45 a biologist I I just wish that we
+49:47 understood what that
+49:48 disregulation uh was or is um chances
+49:52 are it's not one location in the brain
+49:53 or body it's going to be a network
+49:55 phenomenon but um I feel like the word
+49:58 disorder the D in PTSD is so critical
+50:00 because it highlights the importance and
+50:02 the pervasiveness of this thing but that
+50:06 the eye in post-traumatic stress injury
+50:10 hopefully will give people it certainly
+50:11 is giving me some some sense of um uh
+50:15 relief or Liberty and understanding that
+50:17 like these are nervous system injuries
+50:20 that um need treatment and that there
+50:23 isn't something wrong or crazy with us
+50:26 because of because of the fact that we
+50:28 you know suddenly feel like we're having
+50:30 a panic attack you know I've had people
+50:32 I know close to me in my life say I'm
+50:34 having a panic attack like what do you
+50:36 mean what what happened like nothing
+50:38 happened that's the point well how do
+50:39 you sleep well it's okay you know and
+50:41 you start doing the the curbside
+50:43 diagnosis that neither of us is
+50:45 qualified to do right but this is what
+50:48 we do as as caretakers for each other in
+50:50 our lives and it very well could be that
+50:52 their autonomic system just got that
+50:55 hinge is just locked in place for
+50:56 whatever reason reason maybe it's one
+50:58 sip too much of coffee maybe it's one
+50:60 sip too little it's probably something
+51:03 or a bunch of things does am I am I I
+51:06 realize I'm getting outside my expertise
+51:07 here because I'm not a clinician but I
+51:09 feel like this ptsi thing is is is
+51:12 sticky and important for for people to
+51:14 hear about it certainly changing the way
+51:16 that I think about
+51:17 PTSD yes no and I like the
+51:20 visualization of your seesaw and the
+51:23 example of the hinge because it it it
+51:26 reminds me of that cognitive flexibility
+51:28 right it's not there it's kind of stuck
+51:30 it's kind of tight too tight and and in
+51:34 some individuals they just experience
+51:36 the dissociation they're like stuck on
+51:38 on the bottom right sitting on the
+51:40 bottom on the seiso whereas for the
+51:42 other individuals they hyper arous all
+51:44 the time then you have everything in
+51:46 between but but no I that's a very good
+51:50 representation of it and I feel like a
+51:52 good night's
+51:54 sleep allows some recalibration of the
+51:57 tightness of that hinge put differently
+52:00 anytime we don't sleep well or long
+52:03 enough we're not good psychologically a
+52:06 good night's sleep is good for
+52:08 everything we're finally at the point in
+52:10 history where we where everyone seems to
+52:13 accept that I really have to tip my hat
+52:14 to uh Dr Matthew Walker from UC Berkeley
+52:17 for writing the book why we sleep you
+52:19 know it was only a few years ago that
+52:20 book came out and um he deserves such a
+52:26 token of praise for that
+52:29 because prior to that there was this oh
+52:31 I'll sleep when I'm dead mentality I I
+52:33 think people knew sleep was important
+52:35 but they didn't really understand and he
+52:37 had to come out as kind of the um kind
+52:40 of the downer message like listen you
+52:43 know this is serious stuff you better
+52:45 sleep you better sleep but I think we're
+52:47 there now I think in in in 2024 we're
+52:50 there I think people understand and I
+52:52 think people have their own experiences
+52:54 with sleep right we we've all felt that
+52:57 that's coming and and if we really sleep
+53:00 those eight hours we may be able to
+53:02 fight it because we've strengthened our
+53:04 immune system if we don't we will get
+53:08 sick yeah
+53:10 absolutely well let's talk about some of
+53:12 the treatments that you use and have
+53:15 developed for PTSD in young people and
+53:18 maybe we should Define young people are
+53:19 we talking about you know the 18 and
+53:22 under just because that's typically what
+53:24 we think about so in pediatric uh
+53:27 Psychiatry we have three different
+53:28 populations we have the preschoolers we
+53:31 have the school age and we have the
+53:34 teenagers and they are all very
+53:36 different they all uh have responses and
+53:40 defenses that are very different the
+53:42 projects that I'm describing happen
+53:44 mostly with the school age uh school age
+53:47 children so preschoolers are going to be
+53:49 essentially I think of kindergarten
+53:51 starting at 5 so you're talking about
+53:53 zero more to to more or less five or six
+53:55 years old as the preschoolers
+53:56 kindergartener and then transition Point
+53:58 correct um and then for the kids we're
+54:02 about to talk about we're really talking
+54:03 about what six years old until about end
+54:07 of adolescence yeah 15 and and and then
+54:11 yeah then their teenagers later on okay
+54:14 so I work mostly with the school age the
+54:16 school age kids and like I said when
+54:18 when we started doing magnetic resonance
+54:20 imaging to look at the impact of
+54:23 cortisol we have a number of studies
+54:26 really demonstrating that those kids
+54:28 with higher levels of cortisol had um
+54:32 less volume of the hypoc campus uh the
+54:35 first study that we did in that was
+54:37 cross-sectional and there was no
+54:38 difference and it gave me a lot of hope
+54:40 that there would be a window of
+54:42 opportunity there where we could
+54:43 intervene uh because what we were seeing
+54:45 in chronic PTSD in adults was that there
+54:48 was smaller volumes of the hypoc campus
+54:51 which help us process memories and have
+54:54 strong connections with the emotion
+54:57 center of the brain the amydala and also
+54:59 with the prefrontal cortex and um and
+55:04 what what we found was that
+55:07 cross-sectionally there was not this
+55:09 difference but we also follow a small
+55:11 sample longitudinally and there we saw a
+55:14 correlation between that higher preet
+55:16 time cortisol and the smaller hipocampal
+55:19 volume uh more impactful was a
+55:22 functional Imaging study uh as as many
+55:25 of your audience members now with
+55:27 magnetic resonance imaging we not only
+55:29 can look at the structure but we can
+55:31 also give tasks uh of memory for example
+55:34 or of executive function and different
+55:37 tasks that tap at the at the areas that
+55:40 we are interested in looking uh so when
+55:43 we look uh when we give a memory task
+55:45 and we looked at how children with
+55:48 post-traumatic stress symptoms were
+55:51 behaving compared to kids that do not
+55:54 have symptoms or other Psychiatry
+55:56 diagnosis
+55:57 we were seeing that the healthy kids
+55:60 were activating a lot of more voxels or
+56:03 units of the Imaging of the of the haboc
+56:07 campus so so there was concern here that
+56:10 yes that plasticity that you talked at
+56:13 the beginning was really affecting the
+56:15 development of the brain of the kids and
+56:18 then with the prefrontal cortex we saw
+56:20 something uh similar in the uh ventral
+56:24 medial area of the prefrontal Al cortex
+56:28 so but with other tasks right with tasks
+56:31 of executive function or or tasks of
+56:35 emotion
+56:37 um looking at faces for example
+56:40 emotional faces all of this to say that
+56:44 they probably have a malfunctioning
+56:47 frontal
+56:48 striatal pathway and front olymic so
+56:52 front olymic I'm sorry so um
+56:57 if we think of the amydala for
+57:01 example in close proximity to the hypoc
+57:04 campus being involved in this
+57:06 hypervigilance and we have some data to
+57:08 show that the amydala becomes active
+57:10 very quickly when you present emotional
+57:13 faces uh to young kids um and that that
+57:18 hyperactive amydala needs a a break of
+57:22 some sort that break comes from the
+57:23 prefrontal cortex but if you have a
+57:25 prefrontal c cortex that's not working
+57:28 that well either then your break is not
+57:31 working right so so then the issue came
+57:35 here well this is important information
+57:38 to know what we need to Target with
+57:40 treatment and can we target this with
+57:42 psychosocial interventions and the way
+57:45 that we provide
+57:47 treatment and we decided to begin with
+57:50 what we discussed earlier with the cues
+57:53 right and uh teaching and having kids
+57:58 understand what cues are what classical
+58:01 conditioning is
+58:03 um talking to them about the impact of
+58:07 trauma talking to them about the impact
+58:10 of treatment and how recovery is
+58:13 possible right so an educational an
+58:17 educational piece and something that I
+58:21 never thought I would end up doing was
+58:23 developing a treatment right I I felt
+58:25 I'm here to invest investigate and use
+58:27 the treatments that we have but it
+58:29 became very clear to me that there were
+58:32 a population of kids that still needed a
+58:35 form of treatment that was not out there
+58:38 so most treatments out there for trauma
+58:40 were targeting one traumatic event and
+58:44 not TR targeting that backpack that
+58:46 allostatic load also and rightfully so
+58:50 most treatments
+58:52 were
+58:53 um requiring that the parents were
+58:56 involved in treatment as well I can see
+59:00 where that might be problematic when the
+59:02 parents perhaps were the source of the
+59:04 trauma and also when there's avoidance
+59:07 right and also when there's
+59:09 practicalities that if they lose one day
+59:11 from work they're going to get fired so
+59:13 so sometimes the parents are just not
+59:15 available and the kids are totally ready
+59:17 to begin and do the work so I I wanted
+59:20 them to be able to do so so how can we
+59:22 devise a treatment that is hybrid and by
+59:26 that I mean multimodal that is not only
+59:29 cognitive behavioral therapy but that it
+59:31 brings other elements that are important
+59:35 like
+59:36 self-efficacy
+59:38 empowerment Insight oriented work and
+59:41 give it a structure that uh can be
+59:46 tested and that's how we created Q
+59:50 Center Q being cue Q centered therapy
+59:55 for kids that have PT D SD and we've had
+59:57 a number of trials with them and it it
+59:59 helps uh decrease symptoms of anxiety
+60:03 symptoms of depression and symptoms of
+60:06 PTSD and not
+60:09 only as uh scored by the student but
+60:13 also scored by observers by the parents
+60:16 and in one of the trials where we
+60:18 measure actually how the parents were
+60:19 doing parents that were not
+60:21 participating in treatment their own
+60:23 anxiety was decreasing as well and
+60:25 that's is it to understand right if your
+60:27 kid is doing better you're going to do
+60:29 better as well um so so that was very
+60:33 very good to see but then we wanted to
+60:35 see that plasticity too is this some
+60:38 doing something to the activation of the
+60:40 brain and that's when we brought
+60:42 functional near infrared spectroscopy
+60:45 into the picture because it's cheaper
+60:48 than MRI and it's more portable and it's
+60:50 easier to do it only gives you cortical
+60:53 information it doesn't get into those
+60:54 interesting lyic structure
+60:57 so it's um just to uh just highlight for
+60:59 a second the fmri fun functional
+61:02 magnetic resonance imaging is wonderful
+61:04 because it allows a lot of um uh Imaging
+61:08 both on the superficial outer parts of
+61:10 the brain but also deep into the brain
+61:12 my understanding is that and perhaps
+61:14 this has changed in in recent years that
+61:16 the um spatial resolution can be very
+61:19 good you can pinpoint very small areas
+61:22 if you have a powerful enough machine
+61:25 magnet um the temporal resolution the
+61:27 ability to see changes in the neural uh
+61:30 circuit activation and deactivation over
+61:32 time at one point was somewhat limited
+61:34 but now some of those limitations have
+61:36 been overcome but then what you're
+61:37 talking about near infrared
+61:40 spectroscopy is excellent because it can
+61:44 be taken to a school right you don't
+61:46 have to you couldn't bring an fmri
+61:48 machine to a school unless it's a
+61:50 medical school where there's the machine
+61:52 um it's much less expensive the downside
+61:55 is oh excuse me and my understanding is
+61:57 that the spatial resolution isn't quite
+61:59 as high as MRI but the temporal but the
+62:02 temporal resolution is very high which
+62:03 is a huge advantage and then there's
+62:06 this one disadvantage that you can only
+62:09 really image the outer portions of the
+62:11 brain but nonetheless there's a lot of
+62:12 information there right so a little
+62:14 technical lesson for people and these
+62:15 outside areas of the brain the cortical
+62:17 areas in the prefrontal area were
+62:20 helping predict which kids would do
+62:23 better only for those kids that were
+62:25 having Q Center therapy and another gold
+62:28 standard treatment called trauma Focus
+62:31 cognitive behavioral therapy when they
+62:34 were both compare to treatment as usual
+62:38 I'd like to take a quick break and thank
+62:40 one of our sponsors function I recently
+62:42 became a function member after searching
+62:44 for the most comprehensive approach to
+62:46 lab testing while I've long been a fan
+62:48 of blood testing I really wanted to find
+62:50 a more in-depth program for analyzing
+62:51 blood urine and saliva to get a full
+62:54 picture of my heart health my hormone
+62:56 status my immune system regulation my
+62:58 metabolic function my vitamin and
+63:00 mineral status and other critical areas
+63:03 of my overall health and vitality
+63:05 function not only provides testing of
+63:07 over 100 biomarkers key to physical and
+63:09 mental health but it also analyzes these
+63:11 results and provides insights from to
+63:13 doctors on your results for example in
+63:16 one of my first tests with function I
+63:18 learned that I had two high levels of
+63:20 mercury in my blood this was totally
+63:22 surprising to me I had no idea prior to
+63:24 taking the test function not only helped
+63:26 me detect this but offered medical
+63:28 doctor informed insights on how to best
+63:30 reduce those mercury levels which
+63:32 included limiting my tuna consumption
+63:34 because I'd been eating a lot of tuna
+63:36 while also making an effort to eat more
+63:38 leafy greens and supplementing with
+63:40 Knack and acetylcysteine both of which
+63:42 can support glutathione production and
+63:44 detoxification and worked to reduce my
+63:46 mercury levels comprehensive lab testing
+63:48 like this is so important for health and
+63:50 while I've been doing it for years I've
+63:52 always found it to be overly complicated
+63:54 and expensive I've been so impressed by
+63:56 function both at the level of ease of
+63:58 use that is getting the tests done as
+63:60 well as how comprehensive and how
+64:02 actionable the tests are that I recently
+64:05 joined their Advisory Board and I'm
+64:06 thrilled that they're sponsoring the
+64:08 podcast if you'd like to try function go
+64:10 to function health.com huberman function
+64:13 currently has a weight list of over
+64:15 250,000 people but they're offering
+64:17 Early Access to hubman lab listeners
+64:20 again that's function health.com
+64:22 huberman to get early access to function
+64:25 I want to get into the Q centered
+64:27 therapy versus cognitive behavioral uh
+64:30 versus the uh no therapy um conditions
+64:33 you just described but before we do that
+64:35 I just want to have a brief uh
+64:37 discussion about some of the
+64:37 Neuroscience you mentioned because I
+64:39 think people will find this very
+64:40 interesting and um certainly not just a
+64:43 listing off of names of
+64:44 structures you said that the
+64:47 frontolimbic pathway is important here
+64:49 the limic pathway including the amydala
+64:51 but other structures as well and my
+64:53 understanding and I think the generally
+64:55 accepted understanding about these lyic
+64:57 Pathways is that they create a response
+65:00 State a state of alertness a state of
+65:03 relaxation that they um translate
+65:06 certain information that impinges on
+65:08 them into uh a level of reactivity
+65:11 either low medium or very high when I
+65:13 say reactivity a tendency to move toward
+65:16 or away from something or stay still for
+65:19 it put in uh broadly speaking now the
+65:21 fronto piece the feed the feeding in of
+65:24 information from the frontal cortex
+65:25 where context dependent decision-making
+65:28 and as you said executive function takes
+65:30 place is so critical for all of us as we
+65:33 mature even as a I would say if you look
+65:35 at a puppy everything's a stimulus and
+65:37 then over time they're not going to pick
+65:39 up everything in the room that's without
+65:41 question largely due to the development
+65:43 of these fronto limic Pathways and in
+65:45 children and in um in humans that is
+65:48 it's the same I can imagine that the
+65:50 signals coming from the frontal Pathway
+65:51 to the lyic system are going to be
+65:52 somewhat cryptic to people that aren't
+65:54 familiar with um Psych patry and
+65:56 Neuroscience so maybe we could just um
+65:58 throw a few of those out there here's an
+65:60 example tell me if I'm wrong um but the
+66:03 way I think about this is okay uh a kid
+66:06 is in a room and they're
+66:08 hyperactive and um or maybe something
+66:11 set them off and they're particularly uh
+66:13 Vigilant and stressed they're in the
+66:15 stress response the frontal cortex is
+66:19 the pathway by which an internal
+66:23 dialogue could be de delivered to quiet
+66:26 that lyic pathway the message that would
+66:30 perhaps trigger that would be the kid
+66:32 recognizing because they learned uh this
+66:35 is okay I've had this happen
+66:38 before it passes or I'm supported
+66:43 there's Dr Kion there's my mom there's
+66:45 my dad there's my teacher there's my
+66:47 friend I'm supported because we know
+66:49 social support is important or it's
+66:52 normal to feel stress every once in a
+66:54 while so these kinds of thoughts are
+66:56 these internal dialogues that we're told
+66:58 that we should do for ourselves when
+66:59 we're
+67:00 stressed I think we can be pretty
+67:02 certain that that's the kind of
+67:03 information that would trigger this
+67:05 front to Olympic suppression and can I
+67:07 comment on that dialogue because all of
+67:09 those are examples of positive thoughts
+67:12 right positive thoughts that are good uh
+67:16 but they're not automatic thoughts they
+67:19 are thoughts that need to be practiced
+67:22 right negative thoughts unfortunately
+67:26 that reside in our reptile brain are
+67:29 automatic so that hyper response I mean
+67:33 danger type of
+67:35 situation when we evolved right is
+67:39 responsible for our survival so we learn
+67:41 the negative thoughts very well I'm in
+67:44 danger I have to run I have to get on
+67:45 top of this tree the lion might come
+67:49 whatever so only 50 million years ago
+67:52 when we developed the frontal cortex
+67:54 more uh positive thoughts came into the
+67:58 picture and they're very helpful for all
+68:01 the reasons you're mentioning but
+68:03 they're not
+68:04 automatic like the negative ones are
+68:07 hopefully they will become so what I
+68:09 tell the kids is if I if they don't play
+68:11 guitar if I give you a guitar right now
+68:13 would you be able to play me a song
+68:14 absolutely not I have absolutely zero
+68:17 minus one musical ability but I love
+68:20 music but if you if I gave you a guitar
+68:24 with guitar lessons and you practice you
+68:27 probably will be able to play a song a
+68:30 year from now well me with some degree
+68:32 of proficiency but not but everybody
+68:34 else yes a support system a support
+68:37 system that's right and with enough
+68:39 practice hours and enough deter focus
+68:41 and determination I'm I'm convinced I
+68:43 could um become at least proficient um
+68:47 even at 49 years of age so we have a
+68:49 slogan in in my team which is practice
+68:51 positive thoughts all the thoughts you
+68:53 were mentioning are good ones and we
+68:56 have to practice them right this is what
+68:58 I'm learning no I'm I'm not bad this is
+69:01 happening because of the que even when
+69:04 the lyic system is not active should do
+69:06 you encourage uh your patients to
+69:08 practice positive thinking even when
+69:10 they're not in the stress response all
+69:12 the time interesting it's like it's
+69:13 learning a tool so in this Q Center
+69:16 therapy one of the lessons is that they
+69:18 have an empty toolbox and and this
+69:21 toolbox gets filled with tools that they
+69:24 learn and practicing positive thoughts
+69:28 deep breathing mindfulness all of this
+69:31 muscle relaxations are tools that we
+69:34 teach them but they decide and here's
+69:36 where the empowerment comes in they
+69:39 decide what the cues are they decide
+69:42 what tools they're going to put into
+69:44 their toolbox or they're not going to
+69:46 put in the toolbox and by far whatever
+69:50 tools they develop that have not been
+69:53 taught by me or anybody
+69:54 else work better when they develop it
+69:58 themselves interesting and you know I I
+70:02 I had this case once and and it got
+70:05 Illustrated really well when I I was in
+70:08 in one of the sessions you teach them
+70:10 breathing exercises muscle relaxation
+70:13 things that we know help and I'll talk a
+70:15 little bit more about how we know that
+70:16 they help and um and then they have like
+70:20 a week to practice and then they come
+70:22 the next week and we see where they are
+70:23 and what's in the toolbox and things
+70:25 like that
+70:27 and the next week when when she came she
+70:29 was much much better you know and I said
+70:33 I was very proud I'm like oh you've been
+70:35 practicing the tools right that we
+70:37 discussed last week and she's like no I
+70:39 actually don't remember anything you
+70:41 said last time but I I came up with this
+70:44 thing that when I feel bad I'm I'm
+70:46 drinking a glass of orange juice every
+70:50 time and at that moment I knew I could
+70:52 go both ways I could go no no you must
+70:55 practice is my tools or I could say how
+70:58 wonderful you've identified a tool that
+71:01 helps you to drink a glass of orange
+71:03 juice which obviously is what I did and
+71:06 then she was able to have that in her in
+71:09 her toolbox and and we have multiple
+71:10 examples like this so she would drink a
+71:12 glass of orange juice in order to quell
+71:15 her anxiety yeah if she felt bad and is
+71:17 this something that she would do even
+71:19 when she wasn't feeling stressed I mean
+71:22 it's kind of interesting it suggests and
+71:24 it completely squares with everything I
+71:26 understand about prefrontal cortical
+71:28 limic Pathways which is that they're
+71:30 highly subject to contextual learning
+71:34 right if any the frontal cortex is this
+71:37 incredible feat of evolution that um
+71:39 allows us to link essentially any
+71:42 stimulus with any um non uh learned
+71:46 response in the body right I mean this
+71:48 is what allows you know soldiers to
+71:50 learn to overcome their fear of Bomb
+71:52 Blast and run toward them if if
+71:54 necessary I mean I mean it it can cut
+71:56 both ways of course um but for me and
+71:60 this still needs to be tested is is
+72:02 nothing necessarily about the glass or
+72:03 even the orange or the vitamin C or
+72:05 anything like that it's about the fact
+72:08 that she has this message she has sent a
+72:11 message to herself I can take care of
+72:14 myself because the best tool that I have
+72:18 is me it's my own body whatever these
+72:21 kids go in the future there's something
+72:23 that's always going to be there with
+72:25 them which is themselves so they as
+72:28 themselves is the best tool they can
+72:30 have you know their body the the way
+72:32 they think all of these things do you
+72:34 think this is why we hear the uh kind of
+72:37 classic anecdote about the patient who
+72:39 has anxiety attacks whose psychiatrist
+72:42 gives them a a couple of pills of
+72:45 medication that can help reduce anxiety
+72:47 and they decide to keep those pills in
+72:49 their pocket should they have an anxiety
+72:51 attack and knowing they have those pills
+72:53 in their pocket allows them to control
+72:56 their
+72:57 anxiety yes because it it gives them a
+72:59 sense of control right and and they have
+73:03 control over this and some people may
+73:04 choose to leave them in the fridge and
+73:07 some people may choose to put them
+73:08 elsewhere but is what they decide is
+73:11 that decision they're making that gives
+73:14 them uh a sense of control that's
+73:17 important it's so interesting the sense
+73:18 of agency and control over the um
+73:21 non-negotiable stress response you know
+73:24 I sometimes
+73:26 unfortunately get um in my opinion uh
+73:30 incorrectly attached
+73:32 to ice baths uh we've talked about cold
+73:35 water exposure on this podcast our
+73:36 colleague Craig heler at Stanford
+73:38 Department of biology phenomenal
+73:40 scientist was on this podcast we talked
+73:41 about some of the beneficial uses of
+73:44 deliberate cold exposure there are a lot
+73:47 of arguments does it increase metabolism
+73:49 doesn't seem like it does very much is
+73:50 it useful for inflammation perhaps um
+73:54 but the one thing that everyone agrees
+73:55 is that being in uncomfortably cold
+73:57 water makes you breathe F faster excuse
+73:60 me and stress a bit in other words it
+74:02 kind of sucks it's
+74:04 uncomfortable and I think one
+74:08 non-negotiable fact about deliberate
+74:11 cold exposure is that it gives people an
+74:13 opportunity to explore their own stress
+74:15 response if they're going to do it
+74:17 safely right you take a cold shower you
+74:19 have some control you can get out
+74:20 immediately obviously you don't want it
+74:22 so cold that you give yourself cardiac
+74:24 arrest you know you have to be care care
+74:25 f with deliberate cold exposure but the
+74:27 adrenaline response to uncomfortable
+74:29 cold is non-negotiable and I believe
+74:33 that whether or not somebody decides to
+74:35 you know recite the alphabet or think
+74:37 about how cold it is or whatever it is
+74:39 what they're doing is they are
+74:41 practicing this frontal control over the
+74:43 lyic pathways it's just sort of a
+74:46 general exercise for controlling the
+74:49 lyic system through thought but as our
+74:52 colleague David Spiegel has said to me
+74:54 many times says um you know it's not
+74:58 just the state that you're in here we're
+74:60 talking about stress as the state it's
+75:02 how you got there and in particular did
+75:05 you have any control over how you got
+75:08 there and whether or not you can get out
+75:10 and I think that the kind of stress that
+75:12 you're talking about in post-traumatic
+75:14 stress disorder or in post-traumatic
+75:16 stress injury is typically of the sort
+75:19 that people didn't have a choice
+75:21 certainly these kids didn't have a
+75:22 choice about the initial exposure to the
+75:24 trauma or stress
+75:26 but that also the stress is showing up
+75:29 when they would least want it to appear
+75:31 or when it's very inconvenient to appear
+75:33 so this this narrative is important is
+75:36 an important part of of recovery um but
+75:39 we feel that it needs to come after the
+75:42 education piece and after learning uh a
+75:47 toolbox having defenses because
+75:50 sometimes it can get very charged when
+75:53 you go through the narrative and you
+75:54 want to assess
+75:56 many things during the narrative you
+75:57 want to assess gaps of memory you want
+75:59 to assess potential cues you want to
+76:02 assess the emotions that are present so
+76:06 and and the narrative should be one that
+76:09 covers not only negative events but also
+76:12 neutral ones and also positive events
+76:15 and and it sounds like a lot right but
+76:17 when you're talking about kids that have
+76:18 10 11 12 years it is doable you know you
+76:21 can really manage it by the way with the
+76:24 cold showers I I think you're getting to
+76:26 the hinge of that seao I I think the
+76:29 cold shower probably does not the cold
+76:32 shower what do you call deliberate cold
+76:34 it could be from cold shower I always
+76:35 say that because oftentimes people think
+76:38 oh you know they're just trying to sell
+76:39 cold plunges and the truth is you don't
+76:41 need that I mean the fact of the matter
+76:43 is uh it's uh independent of income
+76:45 actually a cold shower will save you
+76:47 money on your heating bill I'm not
+76:48 saying everyone should take a cold
+76:49 shower I I love a nice warm or hot
+76:51 shower I sometimes use the cold shower
+76:54 as a stimulus and I hate it every time
+76:56 but I always learn something each time
+76:59 um by the way it feels great when you
+77:01 get out so that's nice and it does for
+77:03 many hours um especially if you end it
+77:05 with some warm water but the uh the
+77:08 learning I believe is in recognizing
+77:11 just how destabilized our patterns of
+77:13 thinking get when we have adrenaline in
+77:15 our body which is what uncomfortable
+77:17 cold does and it deploys that adrenaline
+77:20 in the brain and body and it also is a
+77:22 great learning in seeing the return to a
+77:24 BAS line just seeing how that affects
+77:26 our psychology and I I to my mind I can
+77:29 think of no other zero cost or even
+77:33 negative cost um meaning saves money
+77:36 approach that works the first time and
+77:38 every time you know that is safe enough
+77:42 right I mean I'm not interested in
+77:43 anything that has to do with snakes for
+77:45 instance I don't mind spiders I'll pick
+77:47 them up with my hands as long as it's
+77:48 not a black widow or a particularly
+77:50 large spider and I'll put it outside but
+77:52 I don't like snakes I don't like
+77:53 thinking about them I don't like being
+77:54 near them so you know there are other
+77:56 stressors that one could use but it's so
+77:59 individual whereas cold water seems to
+78:01 be uh pretty uncomfortable for everybody
+78:03 I think you need some exposure of snakes
+78:05 and you're
+78:06 cold no interest it's so interesting you
+78:09 know these things get so firmly rooted
+78:11 but I'd love to talk about this toolbox
+78:14 um because first of all it's according
+78:18 to your work and um this has been done
+78:20 repeatedly It's very effective and and I
+78:23 I love the idea that it can be
+78:24 customized so the words that come to
+78:26 mind is a customized toolbox for
+78:29 combating stress and
+78:31 PTSD and the fact that it can be
+78:34 customized and maybe even covert like we
+78:36 can have these tools inside us we don't
+78:38 need to share them with anybody if we
+78:39 don't want to but that they are very
+78:41 effective I think that those are very
+78:43 compelling reasons for exploring the uh
+78:46 the toolbox approach a bit more here so
+78:48 you mentioned one way to go about this
+78:51 is to think about or to have in mind
+78:53 some negative some neutral and some
+78:56 positive experiences and then to think
+78:58 about the different tools that one would
+79:00 deploy under those different conditions
+79:02 correct so so the exercise of the events
+79:05 is a Lifeline that we do separate from
+79:07 the toolbox we actually work on the
+79:09 toolbox first to
+79:12 identify um coping mechanisms and coping
+79:16 tools that help so what would that look
+79:18 like let's say I'm a a nine-year-old I
+79:20 come into your clinic and I meet the
+79:21 criteria for ptsi or
+79:23 PTSD um
+79:26 what sorts of questions would you ask
+79:28 yes so I the first thing I would say
+79:31 when you're
+79:32 feeling a certain way whatever way we're
+79:35 talking about right agitated anxious
+79:38 nervous uh is there anything that makes
+79:40 you feel better because the experience
+79:42 of having something and they bringing
+79:44 something is important too and sometimes
+79:47 they do they say I listen to music or
+79:50 you know I play the guitar or I go to
+79:52 play or my friends or my friends are my
+79:56 teammates mostly actually they say
+79:58 teammates teammates is pretty popular I
+80:01 love that yes there's something about
+80:02 sports and and and sports is something
+80:05 that comes up a lot when we do the
+80:07 toolbox people put in their Sports
+80:10 they're doing or talking to their coach
+80:12 or talking to their teammates or
+80:14 learning a new sport uh sports are big
+80:18 so that's an example that they give uh
+80:21 talking to
+80:23 friends um uh planning a
+80:27 sleepover uh listening to
+80:30 music uh different things like this are
+80:34 there any particular tools for um when
+80:37 kids are stuck in a stress response yes
+80:41 so because I I myself am familiar with
+80:43 um you know the toolkit that I use um
+80:47 certainly teammates is is one of them
+80:49 and I have others including long exhale
+80:51 breathing physiological size these
+80:52 things will be familiar to some of the
+80:55 listeners but certainly there are times
+80:58 when we're stressed about something and
+81:00 we don't want to be and we have a hard
+81:03 time pulling our thoughts and our
+81:06 emotions and the stress response you
+81:08 know out so the ones I just mentioned
+81:10 are are some ideas that the kids bring
+81:12 with them what we always try to do is we
+81:16 teach them uh exercises of relaxation we
+81:20 have to be very careful with this
+81:22 because like like you say it's good to
+81:24 be personalized right it's good that
+81:27 it's adapted to the kid and that's why
+81:30 we don't tell them put this in your
+81:32 toolbox we tell them learn it and if it
+81:35 helps you you decide if you put it in
+81:37 the toolbox or not so when I talk about
+81:40 the treatment being not so much about
+81:42 the what because there's many components
+81:44 here like education
+81:46 narrative uh that are common right
+81:49 exposure we we can talk about uh it's
+81:52 it's not so much about the what but it's
+81:53 about the how it's about empowering kids
+81:56 to identify those cues to say if a tool
+81:59 works or doesn't work to develop their
+82:02 own tools so but sometimes they are very
+82:05 stuck right and and they need a little
+82:06 bit of help so we teach them breathing
+82:09 exercises and we have a script for that
+82:11 we te Teach them muscle relaxation and
+82:15 we have uh something for that we teach
+82:18 them the positive thinking for example
+82:20 so that's a cognitive uh type of tool um
+82:25 and we teach them mindfulness because of
+82:28 our other work in prevention that we can
+82:31 talk about uh later in in which um
+82:36 mindfulness has been helpful and and and
+82:39 also yoga very simple yoga exercises so
+82:43 so nothing too complicated things like
+82:45 the mountain pose for example uh can be
+82:48 quite helpful for some kids if anything
+82:51 it helps them uh reassess the moment
+82:55 and and stop and if we're going to think
+82:58 about it in cognitive behavioral terms
+83:01 kind of break break that chain of
+83:04 negative thoughts that happen one after
+83:06 the other which can lead to a panic
+83:08 attack right that's many times how a
+83:10 panic attack can start well what's so
+83:13 interesting to me about the stress
+83:14 response is that while it's quick to
+83:16 start it's slow to shut off for logical
+83:19 reasons related to our evolutionary
+83:22 trajectory right um wouldn't it be one
+83:25 wonderful if you could stress when
+83:26 needed and then it would turn off when
+83:27 needed but what we're really talking
+83:29 about here is intervening in the stress
+83:31 response either before or as it's
+83:33 happening but then also making sure that
+83:35 the tail of that stress response isn't
+83:37 too long we're also talking about
+83:39 eradicating stress that causes
+83:41 discomfort right and is this causes this
+83:45 stress uh not necessarily to live a life
+83:48 without stress or to get rid completely
+83:51 of stress because that's would be
+83:53 impossible
+83:55 in certain cultures there are um
+83:57 accepted practices that adults use to
+84:01 deal with stress things like worry beads
+84:04 um and a few years back there were those
+84:06 what were those F what were the little
+84:07 spinner things that kids had um uh when
+84:10 those were popular maybe they're still
+84:12 popular Did You observe any reductions
+84:14 in stress um you know kids have a lot of
+84:17 energy like sometimes I think we confuse
+84:19 energy and stress um wouldn't we all
+84:21 love to have the kind of energy that we
+84:23 had in childhood um
+84:25 I was observing this the other day you
+84:27 know you'll see a kid sitting
+84:28 cross-legged listening in class and then
+84:30 all of a sudden it's time to move across
+84:32 the room and they'll just pop up and
+84:33 move across the room like when was the
+84:35 last time any of us like popped up out
+84:36 of our chairs unless we were
+84:37 particularly excited or scared as adults
+84:40 um just that immediacy to action um
+84:43 implies that there's a lot of energy in
+84:45 the system so I could imagine that
+84:47 having some ways to siphon off some of
+84:49 that energy through as far as I can tell
+84:52 you know um things like worry beads or
+84:55 or fidgets or whatever those are called
+84:57 I mean they might irritate some adults
+84:58 around but really they're pretty
+84:59 innocuous when you think about it I like
+85:01 that you're not calling it nervous
+85:03 energy because it is just what you said
+85:05 it's Just Energy it's extra energy uh
+85:08 that needs to be placed somewhere and
+85:10 they're trying to find out where to
+85:11 place it I mean we have colleagues that
+85:13 not all of them this is not a
+85:14 requirement for being a professor at
+85:16 Stanford but I've got colleagues that
+85:18 work 80 hours a
+85:20 week you could argue that's healthy or
+85:23 unhealthy depending on the context and
+85:24 their agreements with others but you
+85:27 know that requires a lot of energy and I
+85:29 know they are not particularly happy
+85:32 working less so you know I think
+85:34 sometimes we are dismissive or kind of
+85:36 um pejorative about you know uh physical
+85:40 energy and and shaking and moving but
+85:42 you know I I see I know someone in my
+85:44 life who bounces her knee while she
+85:46 works and it it's it kind of makes me a
+85:48 little bit nervous but boy does she have
+85:50 a lot of focus and energy you know so I
+85:53 mean I think it's wonderful in other
+85:55 words yeah yeah and and some of us you
+85:57 know choose to have meetings while
+85:59 walking rather than being in an office
+86:01 that's certainly my preference you know
+86:03 I go for a walk sometimes uh when I have
+86:05 a meeting so yes so there there is
+86:08 increased energy but there's increased
+86:10 energy that of of I feel like I need to
+86:14 do something and there's increased
+86:15 energy that causes a lot of discomfort
+86:18 so for this kid that kids that
+86:21 experience discomfort then they can look
+86:24 at their tool point and say which one
+86:27 I'm going to use and and that gives them
+86:29 also a choice which goes back to that
+86:31 sense of control again earlier meaning
+86:35 off microphone we were talking about the
+86:37 fact that some people indeed some kids
+86:40 have a different tendency to Anchor
+86:42 towards thinking or feeling or action
+86:45 when under stress and um you were
+86:47 describing the four quadrant system uh
+86:50 could you share with us this four
+86:51 quadrant system because I think it's
+86:53 both extremely valuable to children and
+86:57 to adults it's certainly something that
+86:59 I plan to incorporate into my life yes
+87:02 so we have to be careful with uh
+87:05 structured uh interventions because
+87:08 sometimes a structured interventions can
+87:12 break a little bit the
+87:14 fluidity uh of the relationship that a
+87:17 therapist and a child may have or a
+87:20 therapist on on a patient so it's it's
+87:22 better to be semi structure and to
+87:25 really be attentive to the temperament
+87:29 that the kid brings into that
+87:31 relationship or into that session and
+87:34 certainly with the toolbox as you
+87:36 mentioned we see an example of
+87:39 that we also add that in Q Center
+87:42 therapy by dissecting and examining a
+87:47 response so for example a child that
+87:52 breaks windows or child that screams or
+87:56 a child that lives the classroom running
+87:59 we try to understand what's happening at
+88:02 that moment and the way that we do that
+88:03 is by looking at a square and a square
+88:07 is composed of four corners and the Four
+88:10 Corners are what you're thinking so it's
+88:13 a cognitive side to it uh what you're
+88:17 feeling
+88:19 emotionally what you're feeling
+88:22 physically and what your are uh actually
+88:26 doing what the action is and and this is
+88:30 your classical triangle of cognitive
+88:33 behavioral therapy in terms of what
+88:35 you're thinking what you're doing and
+88:38 how you're feeling but but we felt it
+88:40 was important to add that somatic
+88:42 physiological component because for many
+88:46 children they don't have the vocabulary
+88:48 to talk about all of this they just tell
+88:50 you I have a headache or I have a
+88:52 stomach ache and and there's no other
+88:54 Medical reason that explains it right so
+88:58 depending on the kid that comes you're
+89:00 going to start examining their response
+89:03 through one of those Corners so if the
+89:06 kid is really brainy and likes to think
+89:08 about the things they think or don't
+89:09 don't think you start in the cognitive
+89:12 corner you know other kids are very
+89:14 attentive to their body and they say I
+89:16 feel my heart racing when when I engage
+89:19 in this Behavior or in this response and
+89:22 you start with that corner the beauty of
+89:24 this is that most of the time you don't
+89:26 have to work in all of the corners by
+89:28 just working in one corner all the other
+89:31 Corners change and a new response
+89:34 develops okay so if I'm thinking that
+89:37 I'm not in danger maybe I don't need to
+89:39 leave running maybe I can just tell the
+89:41 teacher I'm distressed by the amount of
+89:44 noise all of a sudden the kid has
+89:47 created a new Square that's another
+89:49 Square so hopefully we take that one
+89:51 response as a square and build a cube
+89:54 right of many potential
+89:56 responses so that when the Quee happens
+89:59 now there's an armentarium of responses
+90:04 and if I'm too distress to think what
+90:06 response to do I can bring myself there
+90:10 by using my
+90:11 toolbox so it it all kinds of starts
+90:14 tying together and then as I have more
+90:17 responses as I understand cues I can
+90:20 begin talking about this narrative that
+90:24 I have where I will fix some cognitive
+90:28 distortions hopefully like it was my
+90:31 fault I made it happen to things
+90:35 like no it wasn't my fault somebody else
+90:38 was responsible and I'm just a Survivor
+90:41 right I'm not a victim I'm a Survivor
+90:42 that's another cognitive distortion that
+90:44 can be fixed so so all of that we we've
+90:48 included all of this in a manual for
+90:51 therapist right so we have a manual for
+90:53 therapist that is called Q Center
+90:55 therapy for youth with post-traumatic
+90:58 symptoms published by
+90:60 Oxford but I believe that adults that
+91:04 want to reexamine their childhood or
+91:07 their history or want to think about
+91:10 their kids or are interested in trauma
+91:12 can get a lot from actually examining
+91:15 this manual and studying this manual and
+91:17 in fact I believe in so so strongly that
+91:21 we are um beginning the first first
+91:24 steps of adapting it not only for youth
+91:27 but also for
+91:29 adults in this four corner system and
+91:33 forgive me because I called it a four
+91:34 quadrant system but in this four uh
+91:36 corners of the square system you said
+91:38 there's thinking which is cognitive
+91:39 there are
+91:41 emotions then there's feelings which are
+91:44 somatic physical and then actions so
+91:46 actions are straightforward thinking uh
+91:49 would be for instance uh if I understand
+91:51 correctly I'm in danger um emotions
+91:55 would be I'm scared so it's a it's a a a
+91:59 a verbal label I'm depressed I'm scared
+92:02 I'm sad I'm yeah and it way is cognitive
+92:06 too right but it carries an emotion with
+92:08 it and then in terms of the physical
+92:10 feeling it's you know of the body but it
+92:13 could include of the head too like I
+92:14 have a headache or my heart is racing or
+92:17 I'm I um or something of that sort and
+92:21 then actions of course is the action
+92:22 that they an action is really fun one
+92:25 because you can imagine there are some
+92:27 kids that are not psychologically minded
+92:29 at all and they don't even want to
+92:30 engage in this with me and they're like
+92:33 okay what is it that I'm doing I'll do
+92:34 something different so they'll they'll
+92:36 immediately develop the next Square so
+92:39 they cannot things talk too much about
+92:41 their emotions or how they're feeling
+92:43 physically or look at the negative
+92:45 thought but they say oh is the problem
+92:48 that I'm running out of the classroom
+92:50 well what if I don't and they give you
+92:52 another action and and so some kids
+92:55 start with that corner so you can really
+92:57 start with any of the corners yeah I
+93:00 love that earlier you were talking about
+93:02 practicing positive thinking even when
+93:05 perhaps especially when one is not in
+93:07 the stress response or trauma response
+93:09 but also of course when one is in the
+93:10 trauma response I think that's just so
+93:13 vitally important for people to hear
+93:15 certainly for for me to hear um I'm not
+93:17 claiming to have PTSD it just but as a
+93:20 as a novel concept that I've not heard
+93:22 raised before you um around these topics
+93:26 the other is this four corner system um
+93:29 which
+93:31 immediately occurs to me is so powerful
+93:34 because it breaks down um the kind of
+93:37 reflex arc of the stress response into
+93:39 its component parts right what's of the
+93:41 body what's of the thinking what's of
+93:43 the thinking that's emotional and then
+93:44 what's the action and you said as soon
+93:46 as one um identifies one of these
+93:50 corners and starts to kind of look at it
+93:53 differently and consider some of the
+93:55 optionality that exists an alternative
+93:57 that all these other options Cascade
+93:59 from that and I believe that in doing
+94:01 that you've described what um for
+94:04 thousands of years really um but
+94:07 recently we've heard a lot about in the
+94:09 kind of mindfulness Arena as creating
+94:12 space right like like this notion of
+94:14 creating space not outer space but
+94:16 creating space within us to to uh choose
+94:19 better options is something that I think
+94:21 until right now as you've described this
+94:23 has remained unfortunately very
+94:25 mysterious you know people talk about
+94:26 okay you um you know you want to be uh
+94:31 reactive excuse me you want to be um
+94:33 responsive not reactive responsive
+94:35 implies some optionality to your
+94:37 responses reactive implies kind of a
+94:39 reflex arc of just whatever the default
+94:41 was but this notion of space is like too
+94:44 squishy for me as a biologist to really
+94:47 um to really be able to latch on to and
+94:49 I I would argue given the prevalence of
+94:51 PTSD and stress it's probably too
+94:53 squishy for me most people it hasn't
+94:55 really LED anywhere specific but I think
+94:57 what you're describing is the ability to
+94:59 become responsive as opposed to reactive
+95:02 um assuming that the word responsive
+95:04 includes like some options within it and
+95:07 so this four corner system to me is
+95:09 genius because it gives us an anchor
+95:11 point to start from so could you say
+95:13 that if a child or adult is um
+95:16 uncomfortably stressed maybe about a
+95:17 trauma but just as like caught in the
+95:19 stress response that actually pulling
+95:21 out a pen or pencil or crayon as it were
+95:23 and and write and drawing a square and
+95:26 and just really like what am I thinking
+95:28 like maybe it's just like this is
+95:31 terrible I don't like it writing down um
+95:35 I'm embarrassed like I'm not with my
+95:38 friends like I'm like not you know I'm
+95:40 flush you know my cheeks are flushing
+95:42 whatever um I'm feeling like just
+95:45 weighed down or something and then think
+95:48 well what what are the actions I want to
+95:49 remove myself from the situation at that
+95:52 point is the suggestion that one find
+95:54 what is the the point of entry that
+95:56 feels most accessible and to start there
+95:59 yes with one
+96:01 caveat we usually use um
+96:05 Wagner's um emotional thermometer to
+96:08 measure where the kid is at and it goes
+96:11 from like 0er to 10 or 1 to 10 uh with
+96:14 different levels of stress and and it's
+96:17 good to use something concrete because
+96:19 sometimes we think they are a 10 and
+96:21 they're at five or vice versa yeah we're
+96:24 very poor at assessing others internal
+96:26 states are as our colleague Carl dth
+96:28 who's also been a guest on this podcast
+96:30 I heard him once say this in a very
+96:31 large lecture he said you know we're
+96:33 terrible absolutely Dreadful at
+96:35 assessing other people's emotions in
+96:37 fact most of the time we don't even know
+96:38 how we feel yeah he he always says that
+96:41 and it's true it's true but I would say
+96:43 if the kid is at 10 at that moment the
+96:46 best thing is to use a tool from the
+96:48 toolbox and not to engage on the Square
+96:50 at that moment until they come down a
+96:52 little bit and they can pick pay
+96:54 attention and they can listen to you
+96:56 because then that they will be letting
+96:58 the information come in they're so
+97:00 emotionally charged right at the moment
+97:03 that that may not be the right
+97:05 time um which also by the way is the
+97:09 same thing as as when you need to talk
+97:11 to kids about traumas that are happening
+97:14 in our society right sometimes you just
+97:17 want to let them know that the door is
+97:20 open for communication you may want to
+97:22 talk about it at the moment with the kid
+97:24 K may not be ready but you can let them
+97:26 know Well when you're ready we can talk
+97:29 about it here the same when you're ready
+97:32 let's go over the square exercise or the
+97:36 example if the Kitt is already familiar
+97:38 with it or I have something to show you
+97:40 right and pick his C curiosity that way
+97:44 um but I would say use the thermometer
+97:47 to see if that's a good time right if if
+97:49 it's 10 98 probably not wait till it's
+97:52 like 543
+97:54 and then engage in that so the toolbox
+97:58 should be used essentially under any
+98:01 conditions um and the kid should
+98:04 generate their own tools to add to the
+98:07 toolbox customize the tools and then the
+98:10 square can be used when they are at a
+98:12 slightly lower level of stress because
+98:14 it requires a certain level of cognitive
+98:16 intervention they need to be able to
+98:18 think about and and express their own
+98:20 State correct okay and is this something
+98:23 that you suggest kids only do with their
+98:26 therapist or is this something that they
+98:27 can do on their own as well assuming
+98:29 that they're old enough to to write and
+98:31 to think about it yeah well our our hope
+98:34 is that after a kid goes through Q
+98:36 Center therapy that they can internalize
+98:38 a lot of these activities and exercises
+98:40 and like I said become their own tool
+98:43 like like take those for life and
+98:45 continue to use them yeah I'm certain
+98:48 that many many adults not just children
+98:50 can benefit from these tools I mean I
+98:52 mean I would argue that most most of the
+98:55 bad things that happen in the world are
+98:58 the consequence of disregulated
+98:60 autonomic
+99:02 function put kind of bluntly Yeah by
+99:05 directional right kind of making things
+99:07 worse once they happen they impact the
+99:10 system even further yeah I mean I think
+99:12 most homicides are homicides of of
+99:14 jealous rage from what I have read I
+99:17 don't know if that's still true but and
+99:19 of course then that it's probably also
+99:21 true for all the things that are not as
+99:23 severe as homicide but still dreadfully
+99:25 bad like assault and things like that
+99:27 yeah um and and it's interesting that
+99:29 you bring that up because I often think
+99:32 about we we've been talking about how we
+99:34 experience trauma as individuals right
+99:38 but we experience trauma in our
+99:41 civilization we experience trauma in our
+99:43 history we experience trauma in our
+99:46 nation and how those in nation heal how
+99:49 does a system heal well the steps are
+99:51 not that different perhaps this is the
+99:54 appropriate time to um give you the
+99:56 opportunity to editorialize a little bit
+99:58 about um social media and online
+100:01 behavior um setting aside really
+100:04 aggressive online Behavior bullying and
+100:06 things like that which of course exists
+100:07 and is really serious
+100:10 um do you see the behavior of kids and
+100:15 adults online the sort of um just maybe
+100:18 even the the addiction to online um
+100:21 commenting and reading of comments and
+100:22 the kind of battling of issues back and
+100:24 forth it clearly isn't going anywhere
+100:26 some of it goes someplace functional but
+100:28 most of it I would argue especially
+100:30 among the adults is going nowhere it's
+100:31 just very circular it's my side versus
+100:33 your side my side versus your side and
+100:36 emotions get really stirred on there
+100:38 yeah um do you think that is reflective
+100:40 of um a lack of tools for
+100:44 self-regulation um do you think like
+100:46 what we're seeing is the manifestation
+100:48 of of just a lot of challenges in the
+100:51 world um and or an outlet for people to
+100:54 just vent without the need to address
+100:56 their own internal State and what's
+100:58 underlying the venting I I know many
+101:01 very very intelligent adults who
+101:03 eventually just had to quit social media
+101:05 in order to have any level of
+101:07 functionality in their life it comes
+101:09 down to that space you were talking
+101:10 about and building that space and
+101:12 creating that mindfulness time that you
+101:15 need which is also going to be
+101:16 personalized it's going to be different
+101:17 for different people uh this spring I
+101:21 was in Morocco and I visited the Medina
+101:23 was staying at the Medina and I was
+101:27 overstimulated as you can be and
+101:29 enjoying it but I imagine this is the
+101:32 state that teenagers are in all the time
+101:35 when they are with social media bringing
+101:37 them information and different tid bits
+101:40 and different things that are happening
+101:42 all over the place and very much like I
+101:45 found it restful to go to my hotel for a
+101:48 couple of hours before dinner uh people
+101:52 need to build that space people need to
+101:53 create that space what I tell parents is
+101:57 that it's important to
+102:00 remember that this was also a very
+102:03 helpful tool for us when we were in the
+102:06 pandemic right the kids were interacting
+102:10 socially Academic School was happening
+102:13 uh through
+102:14 technology so how can something so good
+102:19 be at times so harmful and I remind them
+102:23 about when they brought hammers to their
+102:28 house right and they had little kids
+102:30 they had to teach them how to use them
+102:33 this is a very important tool when you
+102:35 need to nail something or when you need
+102:37 to take a nail out this can be dangerous
+102:40 right you don't run with scissors you
+102:41 you have all these rules around other
+102:44 tools we have to have these rules around
+102:47 social media as well and and I and I
+102:51 think that's what the Surgeon General is
+102:52 getting at when when he talks about we
+102:55 need some regulations around it um but
+102:59 at the family level at the family level
+103:01 I think parents need to say there are
+103:04 certain boundaries that we are going to
+103:08 have for so a dinner time for example in
+103:11 this baskets all the phones go into the
+103:14 basket and that's what we're going to do
+103:16 from now on but it is very difficult
+103:19 because when you establish rules like
+103:22 that kids watch you like a hawk so you
+103:25 have to model the behavior you are
+103:28 expecting right the moment that you as a
+103:31 parent decide oh no I need to go to the
+103:33 basket during dinner because I need to
+103:35 check this thing out then it
+103:38 breaks so that's what I think I I think
+103:40 it can be quite helpful and and I think
+103:44 that it can be dangerous we've seen
+103:45 examples of that and and it is a tool
+103:49 like any other like a knife that we need
+103:51 to learn how to use it I think what
+103:53 you're describing to my mind uh is a
+103:56 situation where the tool has become the
+103:58 terrain it's like social media has
+103:60 become the landscape in which many
+104:02 people live as opposed to the real
+104:05 world I mean my original understanding
+104:08 of social media is that one would
+104:09 experience and do things in the real
+104:11 world and then bring those to social
+104:12 media that's certainly what I do I teach
+104:14 on social media and um I do the learning
+104:17 for that teaching the drawing in some
+104:19 cases the preparation in the quote
+104:22 unquote real world and then bring it to
+104:23 social media but I feel like the it's
+104:26 almost like the the hammer has become
+104:28 the um has become the landscape the
+104:31 house or yeah or something like that the
+104:33 hammer has become the house yes that's
+104:35 much more eloquent and and and
+104:37 appropriate um yeah I feel like with
+104:39 social media the tool of social media
+104:41 has become the terrain in which people
+104:43 are living in so that just feels like a
+104:46 um a closed loop is sort of an
+104:49 engineering uh example just like it
+104:52 doesn't go anywhere like you C you can
+104:54 never actually get the relief that
+104:55 you're seeking and I think we default to
+104:57 descriptions about dopamine and dop
+104:59 dopamine hits and there's some truth to
+105:02 that but the more I look at the
+105:03 literature on brain activation during
+105:05 social media use it it doesn't really
+105:07 speak to dopamine and reward prediction
+105:09 error as much as it does just sort of a
+105:12 Mindless compulsion and um kind of just
+105:15 P passive overuse as opposed to like
+105:18 rewards like oh this is so cool and that
+105:19 so cool I mean it can be I mean I've
+105:21 been watching some of the track and
+105:22 field races of the Olympics and there's
+105:24 a I mean I was cheering out loud for a
+105:26 few of them
+105:28 but it's it's usually something quite
+105:31 different yeah I I think if if you live
+105:35 in a virtual
+105:36 world all the time then you're not
+105:39 living right you're not in the real
+105:42 world so it's like how can you use the
+105:44 virt are there ways that the virtual
+105:46 world can help you
+105:48 live the current world in a better way
+105:52 yes so that's that's why I think it's
+105:54 helpful um but if you replace your life
+105:59 with a virtual life then that's a Pity
+106:02 that's very sad I see that in a lot of
+106:04 adults as well as kids let's talk about
+106:07 risk you know up until now we've been
+106:09 envisioning a a treatment situation or a
+106:12 study that you're running where a kid
+106:14 and perhaps parents as well are brought
+106:16 into the laboratory or clinic at
+106:18 Stanford and you're talking to them
+106:20 assessing them they're developing a
+106:21 custom toolbox and that's a wonderful
+106:25 opportunity for um kids who sadly have
+106:28 PTSD or ptsi um to be assessed and to
+106:31 develop tools that can really help them
+106:34 that's been proven by the work you've
+106:36 and others have done but what about the
+106:38 many many millions of kids and adults
+106:42 who are at risk either because of lack
+106:44 of
+106:45 access it could be due to finances
+106:48 geography poverty any number of
+106:50 different things or they simply don't
+106:52 even know what PTSD and ptsi are uh
+106:56 their parents don't know um what are
+106:58 some of the tools and interventions that
+107:00 you think could be implemented at the
+107:02 level of schools families or even
+107:03 individuals that might help them so here
+107:07 we were in my program we had created Q
+107:10 Center therapy right we develop a
+107:13 training program for it we have a Q
+107:15 Center therapy training
+107:17 program and I became increasingly
+107:20 concerned about my own staff and my own
+107:24 team because this is a team as you can
+107:26 imagine that are seeing trauma every day
+107:28 and are seeing trauma in
+107:30 kids I was worried about vicarious
+107:33 trauma and the impact that this would
+107:35 have in their health so I remember that
+107:40 when I was doing my residency I took a
+107:42 course in hypnosis and I was really
+107:45 struck by how much control one has
+107:48 during hypnosis so it's nothing like
+107:50 anyone is doing to anybody else is is is
+107:53 really kind of having the control to
+107:57 relax yourself self-directed hypnosis
+107:60 self-directed uh type of hypnosis and
+108:03 and I said I would like to bring
+108:05 something like that and I met a PhD John
+108:08 redger that was a yoga instructor and
+108:11 also a mindfulness instructor and I
+108:13 brought him to the team and and he had
+108:16 other things to do but one of the main
+108:18 goals was to take care of the team and
+108:20 we started regularly practicing yoga and
+108:23 practicing mindfulness as we were seeing
+108:25 all these cases and working with trauma
+108:27 and so forth and I was able to see
+108:30 firsthand how helpful it was for me
+108:33 personally and for my team at the time
+108:36 we were doing some work in East paloalto
+108:39 in some of the schools we're doing some
+108:41 prono counseling because this another
+108:44 problem many of the schools have no
+108:45 counselors right so um and this but this
+108:49 was a while back this like 10 years ago
+108:51 yeah the East Palo School District for
+108:53 those that don't know
+108:55 paloalto I guess it could be called West
+108:57 paloalto is a separate city and county
+108:60 from East paloalto pal Alto is not
+109:02 exclusively but is known for at least
+109:05 nowadays let's just be frank fairly
+109:08 tremendous affluence relative to most
+109:10 places in the world put bluntly um East
+109:13 paloalto a separate County different
+109:15 School District police system has for as
+109:19 long as I can remember having grown up
+109:21 um in pal Alto
+109:23 um has always been stricken with far
+109:26 fewer resources and U while there have
+109:30 been tremendous efforts to improve the
+109:33 um the situation there it is still at a
+109:36 um steep disadvantage financially um but
+109:39 of course um many uh amazing people
+109:42 working there and living there and um
+109:45 you know and growing up um there was
+109:47 some exchange across uh that um east
+109:51 palto west palalo uh border as it were
+109:54 uh in the school district but they're
+109:56 pretty separate domains when it comes to
+109:58 resources and it is not now but many
+110:02 years ago it was the number one murder
+110:04 capital in the
+110:06 US um it's also the place where Facebook
+110:10 is now so so in Ikea and there there's
+110:14 people that bring some employment to the
+110:17 area but also bring some other problems
+110:21 yeah that area where Ikea is used to be
+110:23 called do you remember it was called
+110:25 whiskey Gulch they didn't know for years
+110:27 a kind of terrible name right but it was
+110:29 a stark contrast to right as you
+110:31 literally cross the train tracks heading
+110:33 towards Highway 101 um in that case that
+110:37 portion of palalo Crescent Park an
+110:38 extreme of wealth to an extreme of
+110:41 poverty yes in in literally a distance
+110:44 of 10
+110:45 meters and of course there are uh
+110:49 wonderful families there of course uh uh
+110:53 that support the kids there's a
+110:57 Ravenswood which is also the other name
+110:59 for is paloalto Family Health Center uh
+111:03 that that really provides a lot of good
+111:05 resources to the area and there's a good
+111:09 school district but at this time it was
+111:10 missing counselors so we had some
+111:12 presence there we decided to to bring
+111:16 some of the things that that we were
+111:18 learning in terms of yoga and in terms
+111:20 of mindfulness to two of the class rooms
+111:24 at the end of about 3 months I get
+111:26 called to the principal's office I have
+111:28 to go to the principal's office to
+111:30 because the principal was interested in
+111:32 finding out what was going on in there
+111:34 because none of those kids in those
+111:37 classrooms had gone to her office in all
+111:39 that time they hadn't gotten in trouble
+111:41 they had not gotten in trouble so I
+111:43 explained what it was and we decided to
+111:45 do you know a bigger scale uh study and
+111:50 and eventually we partner with a group
+111:54 called Pure power uh pure power inc.org
+111:58 uh developing a yoga and mindfulness
+112:03 curriculum for students at
+112:06 schools at that time we started bringing
+112:09 yoga instructors into the classroom but
+112:13 we we very quickly learn that the best
+112:16 approach to this would be to teach the
+112:18 teachers and have the teachers teach the
+112:20 students because the yoga instructors
+112:23 had no training on how to control a
+112:26 classroom and the teachers did and some
+112:28 of these poses were so Elemental that
+112:31 you know it was okay if they were not a
+112:33 yoga
+112:34 instructor so anyway we tested this
+112:38 curriculum and and there was a piece
+112:41 about it in the newsour I think it might
+112:44 still be there and I get this uh
+112:48 wonderful phone call by uh this family
+112:54 in New York that wants to see how they
+112:57 can help me spread this further into not
+113:01 only the classrooms that I was working
+113:03 but uh into the whole school or the
+113:06 school
+113:07 district and I knew at that point that
+113:10 two things were important not only that
+113:13 they wanted and I wanted but that the
+113:14 school district should want it and also
+113:18 that at this time we would need to do a
+113:21 very in-depth study to see what our
+113:24 intervention was and what the curriculum
+113:26 was because mindfulness can be the name
+113:29 that you give to many different things
+113:31 so we wanted to make sure that our
+113:33 intervation of yoga and mindfulness
+113:35 exercises that now pure power carries um
+113:39 is really what we're being tested so
+113:41 they were very very helpful in helping
+113:46 sponsor not only the dissemination of
+113:48 this curriculum through the school
+113:50 district but a randomized control trial
+113:53 where we actually had a whole other
+113:54 District that would also be trained but
+113:57 only after the study was over it was a
+113:59 demographically comparison School in in
+114:02 San Jose in in the city of San Jose uh
+114:06 near enough for us to conduct a study
+114:08 but far enough that were there wouldn't
+114:11 be uh too much um dissemination from one
+114:15 District to the other and it was good
+114:17 that we did a a
+114:19 districtwide control because if we would
+114:22 have done
+114:23 done it by classroom or by school it
+114:25 wouldn't have worked because there was
+114:28 so much diffusion of what the kids were
+114:31 learning into the their friends and
+114:34 their family and the other classes and
+114:37 the other people in the community that
+114:39 was beautiful to see but it would have
+114:41 ruined a control study so you needed
+114:44 literally physical and demographic
+114:47 separation so you went with uh what used
+114:49 to be called the peninsula the South Bay
+114:51 East pal Alto and then San Jose far
+114:54 enough apart that the kids weren't
+114:55 talking enough to uh blur the the
+114:59 treatment groups exactly so we
+115:01 demonstrated feasibility you know we
+115:03 were able to do it we demonstrated
+115:05 acceptability the kids liked it the kids
+115:08 would do it some schools actually had a
+115:11 a room specifically for them to to go
+115:14 and do it even if if the teachers were
+115:16 not doing it in the in the classroom and
+115:18 it ranged it was like uh twice to three
+115:23 times a week for 15 or 50 minutes of
+115:27 this curriculum in the in the classrooms
+115:31 can I sorry to interrupt but can I ask
+115:32 you a little bit more about the
+115:33 curriculum um you said five uh you you
+115:37 said or 15 to 50 5 Z minutes um two to
+115:41 three times per week and did the kids
+115:45 have to like change over to their yoga
+115:48 clothes the reason I ask is that um I
+115:51 could think of a number of real world
+115:54 barriers to getting something like this
+115:55 implemented I feel like going jogging
+115:58 usually you get a little sweaty you need
+115:59 running shoes you know there are other
+116:01 forms of exercise that require that less
+116:04 but um these days there as far as I know
+116:07 not every school requires physical
+116:09 education when I was growing up and
+116:11 through High School you had to literally
+116:12 suit up you had to go in the locker room
+116:15 put on your your PE clothes as it as it
+116:17 were and then you'd run or play
+116:20 volleyball whatever the PE teacher told
+116:22 you to do had to do if you wanted to get
+116:24 a good a decent grade um is the yoga
+116:27 being done you said it could be in the
+116:30 classroom or at a separate location but
+116:31 are the kids basically getting up out of
+116:33 their chairs and just right in their
+116:34 school clothes doing this for 15 to 50
+116:36 minutes so they they stay with the same
+116:39 clothes um but we had mats they had mats
+116:43 every student had a mat and it's
+116:44 interesting that you mentioned PE
+116:46 because the first suggestion was let's
+116:48 do it during PE class and I'm like no
+116:50 that that's you know rowing from Paul to
+116:52 to Peter
+116:54 um until I learned that PE like you said
+116:57 was not happening so sad which I
+116:58 couldn't believe and if anything I think
+117:00 the study has helped for them to bring
+117:02 PE back and the classes which are these
+117:05 lessons and yoga movements and
+117:07 mindfulness were really taking place in
+117:10 the classroom that whatever teacher
+117:13 learned it so if it was the math teacher
+117:14 she was taking 10 minutes aside to do it
+117:17 if it was the p and B was not happening
+117:19 there they may dedicate the 50 minutes
+117:21 uh to do the yoga and the
+117:24 mindfulness so
+117:27 um we we have a a number of uh
+117:31 assessments that we did and like I
+117:33 mentioned yes it was acceptable and and
+117:37 it improved mood and and all of that but
+117:40 I think the biggest finding that we
+117:42 published from that study was that it
+117:45 increased 73 minutes of
+117:48 sleep uh 73 73 minutes of sleep that's
+117:52 EX extraordinarily high on average for
+117:55 for the students and it increased the
+117:58 depth of sleep so something that we did
+117:60 in the study was that we also did
+118:02 portable
+118:03 polysomnography and it was not in a
+118:05 Sleep Center it was in their own house
+118:08 so collaborating with Ruth oara from
+118:10 from the Department we were able to
+118:13 assess their sleep and and deep sleep is
+118:16 very important that's where you process
+118:18 the events of the day so these kids were
+118:21 increasing RM
+118:23 total sleep deep sleep doing much better
+118:27 and then another thing because of our
+118:30 previous studies that we've talked about
+118:32 in terms of brain function uh this
+118:34 hasn't been published but we have some
+118:36 preliminary data demonstrating that
+118:38 those kids that went through the
+118:40 intervention before and after the
+118:43 intervention uh were able to decrease
+118:46 the activity of their amydala which was
+118:49 very powerful and also very helpful so
+118:52 many of these kids adapted this into
+118:55 their daily practices after this study
+118:58 was over we went to our control group
+119:00 and and we taught those lessons there
+119:03 and um and now it has served to
+119:08 identified even more tools that we can
+119:11 put in the toolbox of CCT so so we
+119:14 utilize some of the things there in here
+119:17 so pure power and our program have been
+119:20 collaborating a lot because it covers
+119:22 the risk group and the treatment group
+119:25 so sometimes when we go to schools and
+119:27 we do trainings we um partner with them
+119:31 so that we have the yoga and the
+119:33 mindfulness and the Q Center therapy and
+119:36 and and I by no means mean these are the
+119:39 two things that everybody should be
+119:41 using I'm saying these are two more
+119:43 Tools in fact I think we need more
+119:45 development more development of
+119:47 interventions both for treatment and for
+119:51 intervention and how do we identify who
+119:54 needs what and and how is where we're
+119:57 moving next wow what spectacular results
+120:01 I mean 73 minutes more of sleep is like
+120:06 I mean talk about effective medicine you
+120:09 know I mean we agreed at the outset that
+120:12 sleep is the foundation of mental health
+120:14 and physical health and all forms of
+120:16 cognitive and physical performance I
+120:18 mean it's just me we know this the study
+120:20 done at Stanford albe it a small one of
+120:22 having athletes just get a bit more
+120:24 sleep or even just stay in bed a bit
+120:26 longer and know not on their phones but
+120:27 just lying quietly with eyes closed and
+120:29 resting or sleeping more improved shot
+120:32 accuracy in basketball players this has
+120:34 been shown in so many domains of
+120:36 cognitive and physical it's like not
+120:37 even worth spooling off all the examples
+120:40 but that is spectacular it also makes me
+120:42 think I should start doing some yoga um
+120:45 because I I do get enough sleep but
+120:49 that's
+120:51 significant what do you think are the
+120:52 barriers to having this sort of thing
+120:54 implemented at national scale and I
+120:56 always think about this you know okay so
+120:58 the results are in maybe it's one study
+121:00 maybe it's two but you're talking about
+121:02 a basically um harmless intervention and
+121:07 actually it's a very therapeutic
+121:09 intervention sure there are some people
+121:11 that won't be able to do all the poses
+121:12 Etc but there's always something that
+121:14 somebody can do um even people that are
+121:17 immobilized there are certain forms of
+121:19 uh believe it or not um uh cognitive
+121:21 yoga and and that friend of mine who
+121:24 works with people who are uh
+121:26 quadriplegic they can do certain things
+121:28 to keep nervous system function online
+121:30 but you
+121:31 know essentially anyone can do this um
+121:35 what are the barriers from taking it
+121:37 from this East pal Alto school to a
+121:39 study to another study okay San Jose
+121:42 school now let's say you get all of
+121:44 Santa Clara or um you know neighboring
+121:47 counties um you know what does it take
+121:50 to get something implemented at National
+121:52 scale so that the work can really Ripple
+121:55 out and benefit all these kids who of
+121:57 course are going to become adults well
+121:59 we need to prioritize it right we need
+122:01 to prioritize
+122:03 education to to for starters right we
+122:06 were talking about classes not even
+122:08 having physical education or arts for
+122:12 example uh and we need to prioritize
+122:15 mental health and it needs to start
+122:17 early and I think when we work our
+122:20 national budget it needs to be
+122:23 uh there needs to be ear marks for these
+122:26 two areas and that should go to the
+122:30 Department of Education the Department
+122:31 of Education should make this a a
+122:34 priority um teachers are really really
+122:38 overwork uh they they are under
+122:42 resource and like pediatricians many
+122:46 times are responsible for doing somebody
+122:50 else's work right everybody tells them
+122:52 oh this will only take a minute or this
+122:53 will only take two minutes or if you
+122:55 make this assessment you know you can do
+122:57 that but but it the time is finite right
+123:01 and the space is finite so they need
+123:03 more space they need more time they need
+123:05 more support
+123:07 teachers
+123:09 uh and then this needs to be a priority
+123:12 from districts to really Implement
+123:14 programs like this so parents and and
+123:18 even non-parents um talk to the teachers
+123:21 in the school talk to the principles in
+123:23 the school and I've been learning about
+123:25 the power of the
+123:26 telephone um for lobbying this has been
+123:29 around some uh things I've been involved
+123:31 with with the veterans community I mean
+123:33 the ability to look up and call your
+123:36 Congressman or congresswoman and tell
+123:39 them that you are really concerned about
+123:41 or excited about a particular program
+123:44 does have impact I mean I I at first I
+123:47 didn't think this was true but I
+123:49 realized that when they start getting
+123:52 100 a thousand messages about a
+123:55 particular topic that people are
+123:57 passionate about they pay attention um
+123:60 maybe it's because they just want to get
+124:01 reelected maybe it's because they are
+124:04 genuinely um concerned about helping
+124:06 people I I like to think it's the latter
+124:08 but regardless of which they run those
+124:11 messages up the flag pole uh when they
+124:14 bring issues so so let me tell you what
+124:16 we just started doing in Puerto Rico I'm
+124:18 from Puerto Rico uh but Puerto Rico and
+124:21 Puerto Rico
+124:22 Puerto Rican students have gone through
+124:25 a number of natural disasters that
+124:27 started with hurricane Maria and
+124:29 continue with other
+124:30 hurricanes and and also with earthquakes
+124:36 and and this has led to violence and
+124:39 there's interpersonal violence so some
+124:41 of the cases in Puerto Rico have gone
+124:43 through a lot uh but also the whole
+124:46 island of Puerto Rico is one of the
+124:48 largest school districts in the US uh
+124:51 the whole island is one District meaning
+124:53 that if you do something like a program
+124:55 like the one we're talking about you can
+124:57 implement it
+124:59 islandwide um currently we are launching
+125:03 a project in Puerto Rico where all the
+125:06 teachers will be train in the yoga and
+125:09 mindfulness curriculum and all of the
+125:12 counselors will be trained in Q Center
+125:15 therapy the kids are being assessed at
+125:18 Baseline then they go through their yoga
+125:21 and curriculum and at time too when they
+125:24 get assessed to see how they're doing
+125:25 after that um we also screen those that
+125:29 have uh ptss postraumatic stress
+125:32 symptoms that cause impairment and then
+125:34 those go through the trained counselors
+125:37 and then they get assess again at the in
+125:40 the latter part so the the goal is for
+125:43 us to although we've talked about the
+125:45 two treatments we've never really uh
+125:48 have both of them happen
+125:50 simultaneously and we want to do it in a
+125:53 large scale like this because if if this
+125:55 works if if it's sustainable if it's
+125:57 feasible we can actually then bring it
+126:00 to other large school districts like New
+126:03 York like La for example and and start
+126:06 disseminating this I'd love your
+126:08 thoughts on something you know I'm so
+126:11 impressed that you were able to bring
+126:12 this from a study or set of studies to a
+126:16 much larger scale in Puerto
+126:19 Rico I could be wrong here but I feel
+126:21 like uh in the United States we have
+126:24 such a culture of Fame and popularity
+126:27 and reward around people who are extreme
+126:29 performers you know we hear about you
+126:31 know these NBA stars and right now we're
+126:34 seeing a lot about these incredible
+126:35 track stars and we're um or we have
+126:38 these Tech innovators that found huge
+126:40 companies they used to be called unicorn
+126:42 companies but all these incredible um
+126:45 successes and um I wonder sometimes if
+126:49 the hyper emphasis on these extreme
+126:52 performers has led to the conclusion in
+126:55 young people that unless you're going to
+126:57 be Michael
+126:59 Jordan or Lebron James or Mark
+127:03 Zuckerberg or uh Elon Musk or win an
+127:07 Olympic gold medal that the practices
+127:09 that feed up to becoming those sorts of
+127:11 people like mindfulness meditation or
+127:13 becoming a yogi for that matter you know
+127:16 I feel like the there's been a push
+127:17 towards hyp specialization and
+127:19 performance to the point where people
+127:22 are writing off the The Incredible
+127:24 utility of physical activity mindfulness
+127:29 um you know learning math science
+127:31 literature and the Arts you know talk
+127:33 about the Arts studies music right even
+127:35 for people like me you know I mean sure
+127:37 they always gave me the triangle cuz I
+127:38 could manage that one and I don't want
+127:39 to insult the triangle players I'm sure
+127:41 it's much more complicated than uh I'm
+127:44 giving the impression is but the point
+127:45 is that I feel like um there's been a uh
+127:49 not so gradual uh disintegration of the
+127:52 idea that there is utility indeed
+127:54 there's great benefit to doing things
+127:57 not with the intention of becoming a
+127:58 high performer but just doing them for
+128:01 sake of how it enriches us in a number
+128:03 of different ways including our mental
+128:05 health and I wonder whether or not the
+128:07 lack of PE is sort of a well if you're
+128:10 not going to run track and try and medal
+128:13 or something and you know or go to
+128:14 Championship meets then like what's the
+128:16 point but I I don't um I certainly don't
+128:19 subscribe to that I'm curious what your
+128:20 thoughts are
+128:22 um well I I think we need to redefine
+128:25 success and what it means to be
+128:27 successful uh I I think that we are
+128:30 currently describing it with the
+128:32 examples that you just gave which
+128:34 probably was not the way that we were
+128:36 describing it in the 60s or the
+128:38 70s um
+128:41 but it it is harming individuals that
+128:45 which is most of us that cannot attain
+128:49 that level of uh proficiency in an area
+128:53 and in fact the individuals that are
+128:55 choosing to have a broader belonging in
+128:59 a way are more protected I I worry about
+129:02 those other individuals too that have
+129:04 that very
+129:05 personalized um not personalized but
+129:07 very very individualized unique
+129:10 component in their life where they
+129:12 dedicate everything to that one thing
+129:14 they trust me they they often suffer in
+129:17 one or more of their other domains of
+129:19 life some don't but I would arue most do
+129:22 but the the idea of belonging right is
+129:24 that you have you belong to many
+129:28 different facets of life um you are a
+129:32 sports person you're a community person
+129:34 you're a student you're a father you're
+129:38 you know an ant you're you're different
+129:40 things um when you're only one thing and
+129:44 that fails your whole identity is gone
+129:48 it doesn't even have to fail it has you
+129:50 have to perceive that it has fail and
+129:52 that's enough to throw you of course and
+129:56 so with the current definition of
+129:58 success we're not doing a service for
+130:01 those that attain that definition and
+130:03 those that do not attain that definition
+130:05 I think it needs to be broader I think
+130:07 belonging needs to be included I think
+130:10 the way that we care not only for
+130:12 ourselves but for the rest of our
+130:14 citizens needs to be included uh
+130:17 citizenship is
+130:19 important um so
+130:22 it is dynamic so far it has been Dynamic
+130:24 how we define success and hopefully it
+130:27 will change again I I agree
+130:32 wholeheartedly let's talk about
+130:34 resilience earlier you said you know
+130:37 kids are not resilient but you also
+130:40 implied maybe you even stated it
+130:42 outright that they can become
+130:46 resilient what is resilience and what
+130:49 are some of the paths to resilience
+130:53 resilience is a physical term right it
+130:56 means you bounce the coil bounces back
+131:01 to where it was I originally I I like to
+131:06 think of the word
+131:09 adaptation because it means not only you
+131:11 bounce back but you bounce back to a
+131:14 better place like I like to think that
+131:16 we adapted during the experience of the
+131:19 pandemic other than we were resilient of
+131:23 it yes we were resilient because we
+131:26 survived it some of us did not all right
+131:30 some of us have to deal with the grief
+131:31 of what happened during that
+131:33 time um but adaptation means that not
+131:37 only we go back to where we were before
+131:40 the pandemic but that now we've learned
+131:42 from that experience to be in a better
+131:45 place now we know very little about
+131:50 resilience and we definitely know very
+131:52 little biology about resilience we know
+131:55 that having a sense of humor is good we
+131:58 know that persever perseverance is good
+132:01 we know that the presence of an adult in
+132:04 a child's life that was there to give
+132:06 them opportunity or or to talk to them
+132:09 about things they were going through
+132:11 that's probably the the best known you
+132:13 know resilient
+132:15 Factor um but what if it's not the
+132:20 presence of of that adult but there's
+132:23 something in that child that makes them
+132:25 seek and maintain that type of
+132:28 relationship right so I feel that we
+132:31 need to start looking at the biology of
+132:36 resilience and one way that we've done
+132:39 that in my program is through a
+132:42 collaboration with Alex Urban from our
+132:46 department and from genetics and
+132:48 Caroline Perman who's in his lab and one
+132:51 of his post dogs um they work with
+132:54 organoids and I don't know if you've
+132:56 mentioned organoids before to your
+132:57 audience I have not but um uh one of my
+133:02 good friends and uh uh colleagues at
+133:05 Stanford Sergio pasca is one of the
+133:07 world leaders in organoids and we hope
+133:08 to host them on this podcast soon but uh
+133:10 please um educate us on organoids they
+133:13 are oh so cool and oh so science
+133:15 fictiony but they are also real yes as
+133:18 well so so we have stem cells that can
+133:21 be converted to any type of cell under
+133:24 the appropriate nutrients and
+133:26 environments that we want to examine uh
+133:30 so for a psychiatrist of course the
+133:32 interest is to turn them into neurons
+133:35 and not only they can grow in a Petri
+133:38 dish but they grow suspended so is it's
+133:40 almost like a 3D and and Sergio uses um
+133:45 the term asem bloid for when he actually
+133:48 assembles them further to create build
+133:50 uh more organ specific mini brains mini
+133:53 brains is the term that I like yes um so
+133:58 these mini brains are this neurons that
+133:60 are
+134:00 growing uh in a in a circle like the
+134:03 brain and they communicate with each
+134:05 other and they are active with each
+134:07 other and we can study so in
+134:10 conversations with Alex and now that you
+134:12 all know my previous work with cortisol
+134:14 and all that I was telling him and
+134:17 Carolyn well why would happen if we
+134:20 expose some of organoids to
+134:24 cortisol um and of course we needed to
+134:27 come up with oh what would be the right
+134:29 amount you know that would mimic trauma
+134:33 so we also involve Robert saoli to help
+134:36 us come up with a concentration that
+134:39 would be trauma mimetic and so we expose
+134:43 a number of organoids to different
+134:45 levels of of cortisol for some of them
+134:48 it was a trauma for others they were not
+134:50 exposed then half of of that amount or
+134:52 much less of that amount was a trigger
+134:54 the Q right so some had the trauma on
+134:57 the Q some had no exposure some only had
+135:01 the queue and then we compare what was
+135:05 Associated um with really um well the
+135:10 first thing that they needed to do was
+135:12 identified that these neurons actually
+135:15 had these glucocorticoid receptors and
+135:19 that they were active and they did have
+135:21 them and they were
+135:23 active so we looked through epigenetic
+135:27 analysis I wi is the Royal Wii right is
+135:29 more Alex and Carolyn they look at the
+135:33 genes that were change that their
+135:36 activity change because of this cortisol
+135:39 exposure and through epigenetic analysis
+135:42 which is the space you know uh between
+135:45 DNA and RNA and there's like methylation
+135:48 patterns and all that and some gen
+135:51 activity
+135:52 changes some turn on some turn off so
+135:57 interestingly the majority of the genes
+135:60 that we found there were genes that have
+136:02 been addressed in the literature as
+136:05 potentially being related to post
+136:07 trumatic stress disorder things like the
+136:10 glucocorticoid receptor genes and things
+136:12 that you would think of but there was
+136:15 another subset of genes that we identify
+136:18 that were novel and I was very
+136:20 interested in those because of my
+136:22 interest in accelerated aging because of
+136:25 stress and those were genes that are
+136:27 related to collagen formation and we
+136:31 know that atherosclerosis has been
+136:33 related to stress for example and as and
+136:37 we know that accelerated aging not only
+136:39 in BTSD but in mental health conditions
+136:42 overall individuals that suffer from
+136:45 severe mental illness chronically in
+136:48 their life end up dying 25 years Young
+136:52 than the rest of the population that's
+136:54 very
+136:55 significant and um so stress and
+136:58 accelerated aging interesting okay so
+137:00 these are interesting findings in
+137:03 organoids but but when you have those
+137:05 what you do is you move on to a
+137:08 population study so these kids in Puerto
+137:12 Rico that are going through these
+137:15 interventions besides me checking on
+137:17 their PTSD their anxiety their
+137:19 depression
+137:21 they're giving me a vocal Swap and in
+137:24 the vocal swap those epithelial cells we
+137:26 can actually take them through
+137:28 epigenetic analysis and see those kids a
+137:32 time one that even though they've gone
+137:34 through all this trauma may not be
+137:37 fairing that much worse as as their
+137:41 counterparts and compare them and not
+137:44 only that we can actually also look at
+137:47 response treatment response for the
+137:49 intervention for the yoga and
+137:50 mindfulness preventive intervention and
+137:53 for the treatment for the Q Center
+137:55 therapy so that's the plan that's the
+137:58 plan in trying to bring more light into
+138:02 what is the biology of resilience and
+138:05 how can we understand resilience
+138:08 better what a spectacular study goodness
+138:12 and if any of you miss some of the
+138:13 underlying mechanics I'll just quickly
+138:16 recap these organoids are little brains
+138:20 in dish that came to be by virtue of
+138:24 taking fiber blasts or other cells so
+138:27 skin cells essentially put into dishes
+138:30 provided four what are called
+138:32 transcription factors these are the four
+138:34 transcription factors that uh yamanaka
+138:37 won the Nobel Prize for identifying that
+138:38 reverts those cells into stem cells and
+138:40 then a few other goodies molecular
+138:42 goodies that then allow them to become
+138:44 neurons in particular then they grow
+138:47 into little mini brains and then as Dr k
+138:51 was explaining are exposed to cortisol
+138:55 at appropriate concentrations to mimic
+138:57 cortisol exposure in the whole person
+139:00 and then from that the genomes of those
+139:03 cells and the epigenomes are analyzed to
+139:05 identify potential targets the results
+139:07 are brought back to these kids in Puerto
+139:09 Rico such that the genomes of all these
+139:12 kids experiencing different levels of
+139:13 stress and yoga mindfulness
+139:16 interventions or not maybe they're in
+139:17 the control
+139:19 group the outcomes can be assessed and
+139:21 then one can address hey what are the
+139:23 genes that are protective against stress
+139:26 AKA what are the genes that are
+139:28 protective against high levels of
+139:29 cortisol and a bunch of other surely to
+139:32 be very transformative and important
+139:34 facts about how stress impacts the young
+139:37 brain to either give rise to PTSD or not
+139:40 I must say as you described that study I
+139:42 had three thoughts one wow how awesome
+139:45 is this that you can Bridge across so
+139:47 many different levels of analysis I mean
+139:49 because you're talking about molecular
+139:51 genetics all the way up to yoga in
+139:54 school children in Puerto Rico and PTSD
+139:58 you know it's just a complex disorder I
+140:01 was also thinking to myself um wow what
+140:03 an incredible Place Stamford is that
+140:06 such a collaboration is possible Right
+140:08 makes me Delight in the fact that
+140:10 colleagues like you exist and Sergio and
+140:12 forgive me the names of the other
+140:13 colleagues I'm not familiar Urban and
+140:15 Caroline Perman thank you and the third
+140:18 thing is how important it is to bridge
+140:20 across these different levels of
+140:21 analysis I think this is the first time
+140:23 on this podcast where somebody has
+140:26 discussed an experiment that Bridges
+140:27 across so many levels of analysis
+140:29 literally from fiber blast skin cells in
+140:32 a dish all the way to a complex
+140:34 psychiatric condition and in an attempt
+140:37 excuse me to create novel Therapeutics
+140:40 so it's just truly spectacular so if
+140:42 people are sensing a um even further
+140:45 surge in my energy this is the kind of
+140:46 thing that gets me so excited because in
+140:49 the landscape of science we often see a
+140:50 study or we hear about organoids or we
+140:53 hear about a yoga intervention and these
+140:54 things tend to exist in silos and
+140:56 isolation but the ability to bridge
+140:58 across these levels of analysis I
+140:60 believe is uh critical and so um yeah
+141:04 kudos to you for for being a part of
+141:06 this incredible collaboration and
+141:08 collaborations are key right because the
+141:10 world is so complex now that there's no
+141:13 way that a single lab could have all
+141:16 this expertise so you're right a place
+141:19 like Stanford allows for these
+141:21 communications to happen for these
+141:23 collaborations uh to happen uh in 28
+141:26 years that I've been there I have never
+141:29 heard no I'm not interested in that how
+141:32 we say at at Stanford especially if two
+141:34 scientists um meet for more than 30
+141:36 minutes what comes out of that is a
+141:40 collaboration as a final question I'm
+141:43 going to ask you to limit it to one
+141:46 answer but I'm sure that there are many
+141:48 um the question is if you had a magic
+141:52 wand and you could get any message out
+141:57 to the whole world about PTSD and
+142:01 ptsi in particular in kids and young
+142:04 people but also in adults what is that
+142:08 message what do you want people to know
+142:10 about post-traumatic stress disorder
+142:12 stress and post-traumatic stress injury
+142:15 the first thing that comes to mind is
+142:16 the importance of of listening and
+142:20 listening to to what kids and adults
+142:22 have to say about their
+142:25 experiencing and really creating a space
+142:29 for them where they or us don't feel
+142:33 isolated uh that they feel supported and
+142:37 that they feel that they can identify
+142:39 their own uh
+142:42 strengths and their own capabilities of
+142:46 of making themselves better
+142:49 um you know every everyone knows or has
+142:53 heard about psychiatrist and everybody
+142:55 thinks oh what would your Psychiatry say
+142:58 and psychiatrist have these smart things
+143:00 to say to people that help them with
+143:02 their life but the best psychiatrist
+143:05 that I know actually say very little
+143:08 they listen uh so I would say that
+143:11 listening to the experience that people
+143:14 have is is Key Well thank you so much
+143:17 for that and Dr car on vict thank you so
+143:22 so much for the work you do thank you
+143:24 for having me here yeah it's it's
+143:26 spectacular work um at so many levels um
+143:29 it's also very bold and brave work to
+143:31 tackle such a big problem with such um
+143:34 you know focus and to really give people
+143:37 agency this notion of a custom toolbox I
+143:40 think is profound to give kids and
+143:43 adults as it were agency over their own
+143:46 interventions in an effort to really
+143:48 help themselves um I appreciate you
+143:52 coming here today more than I can
+143:54 express I know the listeners and viewers
+143:55 of this podcast appreciate it as well um
+143:58 you are involved with Stanford
+144:00 clinically you're involved running uh
+144:02 studies clinical studies of you know
+144:04 great importance so for you to take time
+144:06 to educate us with these tools is
+144:09 absolutely spectacular and is really
+144:11 appreciated um please keep us updated on
+144:13 your progress and please come back and
+144:15 tell us more about that progress uh when
+144:17 the time is right thank you so much
+144:19 thank you for joining me for today's
+144:21 discussion about post-traumatic stress
+144:23 disorder and its treatments with Dr
+144:25 Victor Kion to learn more about Dr
+144:27 kion's work please see the links in the
+144:29 show note captions if you're learning
+144:31 from and or enjoying this podcast please
+144:33 subscribe to our YouTube channel that's
+144:35 a terrific zeroc cost way to support us
+144:37 in addition please subscribe to the
+144:39 podcast on both Spotify and apple and on
+144:41 both Spotify and apple you can leave us
+144:43 up to a five-star review please check
+144:45 out the sponsors mentioned at the
+144:46 beginning and throughout today's episode
+144:48 that's the best way to support this
+144:50 podcast
+144:51 if you have questions for me or comments
+144:52 about the podcast or guests or topics
+144:54 that you'd like me to consider for the
+144:55 huberman Lab podcast please put those in
+144:58 the comment section on YouTube I do read
+144:60 all the comments for those of you that
+145:02 haven't heard I have a new book coming
+145:03 out it's my very first book it's
+145:05 entitled protocols and operating manual
+145:07 for the human body this is a book that
+145:09 I've been working on for more than 5
+145:10 years and that's based on more than 30
+145:12 years of research and experience and it
+145:15 covers protocols for everything from
+145:17 sleep to exercise to Stress Control prot
+145:20 protocols related to focus and
+145:22 motivation and of course I provide the
+145:24 scientific substantiation for the
+145:26 protocols that are included the book is
+145:28 now available by pre-sale at protocols
+145:31 book.com there you can find links to
+145:33 various vendors you can pick the one
+145:35 that you like best again the book is
+145:37 called protocols an operating manual for
+145:39 the human body if you're not already
+145:41 following me on social media I am
+145:43 huberman lab on all social media
+145:45 platforms so that's Instagram X formerly
+145:47 known as Twitter threads Facebook and
+145:49 Linkedin and on those platforms I
+145:52 discuss science and science related
+145:53 tools some of which overlaps with the
+145:55 content of the hubman Lab podcast but
+145:57 much of which is distinct from the
+145:58 content on the hubman Lab podcast again
+146:00 that's hubman lab on all social media
+146:02 channels if you haven't already
+146:03 subscribed to our neural network
+146:05 newsletter our neural network newsletter
+146:07 is a zeroc cost monthly newsletter that
+146:09 includes podcast summaries as well as
+146:11 protocols in the form of brief one to
+146:13 three page PDFs those protocol PDFs are
+146:16 on things like neuroplasticity and
+146:18 learning optimizing dopamine improving
+146:20 your sleep deliberate cold exposure
+146:22 deliberate heat exposure we have a
+146:24 foundational Fitness protocol that
+146:26 describes a template routine that
+146:28 includes cardiovascular training and
+146:29 resistance training with sets and Reps
+146:31 all backed by science and all of which
+146:33 again is completely zero cost to
+146:35 subscribe simply go to huberman lab.com
+146:37 go to the menu tab up in the upper right
+146:39 corner scroll down a newsletter and
+146:41 provide your email and I should
+146:43 emphasize that we do not share your
+146:44 email with anybody thank you once again
+146:46 for joining me for today's discussion
+146:48 with Dr Victor Kion and last but
+146:50 certainly not least thank you for your
+146:53 interest in science

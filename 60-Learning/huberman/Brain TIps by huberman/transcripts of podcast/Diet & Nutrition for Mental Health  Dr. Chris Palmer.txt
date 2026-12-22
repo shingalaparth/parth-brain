@@ -1,0 +1,4417 @@
+00:00 welcome to the huberman Lab podcast
+00:02 where we discuss science and
+00:04 science-based tools for everyday
+00:08 life I'm Andrew huberman and I'm a
+00:11 professor of neurobiology and
+00:12 Opthalmology at Stanford school of
+00:14 medicine today my guest is Dr Chris
+00:16 Palmer Dr Chris Palmer is a medical
+00:19 doctor specializing in Psychiatry at
+00:21 Harvard Medical School he is the world
+00:23 expert in the relationship between
+00:25 metabolic disorders and psychiatric
+00:27 disorders he treats a variety of
+00:29 different condition including psychosis
+00:32 including schizophrenia as well as
+00:34 attention deficit hyperactivity disorder
+00:36 obsessive compulsive disorder anxiety
+00:38 disorders and depression among others he
+00:41 is best known for understanding the
+00:43 relationship between how metabolism and
+00:45 these various disorders of the Mind
+00:47 interact and indeed today he describes
+00:50 not only his own fascinating journey
+00:52 into the field of Psychiatry but also
+00:54 his clinical and research experience
+00:56 using diet that is different forms of
+00:59 nutrition in order to to treat various
+01:01 psychiatric disorders he describes some
+01:03 remarkable case studies of individuals
+01:06 and groups of people who have achieved
+01:08 tremendous relief from the types of
+01:10 psychiatric disorders that I just
+01:12 mentioned a few moments ago as well as
+01:15 new and emerging themes as to how
+01:17 metabolism and the mind interact to
+01:19 control things like obesity indeed he
+01:22 raises the hypothesis that perhaps
+01:24 obesity in many cases is the consequence
+01:26 of a brain dysfunction as opposed to the
+01:29 consequence of a metab metabolic
+01:30 dysfunction that then impacts the brain
+01:32 during today's episode he shares with us
+01:35 his overriding hypothesis about the
+01:37 critical roles that mitochondrial
+01:39 function and dysfunction play in mental
+01:42 health and mental illness and how
+01:44 various particular types of diets
+01:46 ranging from the ketogenic diet to
+01:48 modified ketogenic diet and even just
+01:50 slight adjustments in carbohydrate
+01:52 intake can be used in order to change
+01:55 mitochondrial function and bring relief
+01:57 for various psychiatric illnesses he
+01:60 also highlights the essential and
+02:01 important theme that various diet
+02:04 interventions including the ketogenic
+02:06 diet were not first developed for sake
+02:08 of weight loss but rather were developed
+02:10 as treatments for neurologic conditions
+02:12 such as epilepsy today he shares with us
+02:15 how the foods that we eat alone and in
+02:17 combination and how fasting both
+02:19 intermittent fasting and more lengthy
+02:22 fasts can interact with the way that our
+02:24 brain functions to strongly control the
+02:26 way that we think feel and behave what's
+02:29 wonderful is that Dr Palmer Not only
+02:31 explains the science and his clinical
+02:32 expertise but also points to various
+02:35 actionable measures that people can take
+02:37 in order to improve their mental health
+02:39 I'd like to mention that Dr Palmer is
+02:40 also the author of a terrific new book
+02:43 the title is brain energy a
+02:45 revolutionary breakthrough in
+02:46 understanding mental health and
+02:47 improving treatment for anxiety
+02:49 depression OCD PTSD and more I've read
+02:53 the book and it is a terrific read I
+02:55 came away from this book with a much
+02:58 evolved understanding of how the various
+02:60 psychiatric disorders that I just
+03:01 described as well as ADHD emerge in
+03:04 people and it has completely revised my
+03:06 understanding about the possible origins
+03:08 of various psychiatric disorders and the
+03:10 best ways to treat them including both
+03:12 with medications but also with
+03:15 nutritional approaches if you'd like to
+03:17 learn more about Dr Palmer's work and
+03:19 the book please go to chrisp Palmer
+03:21 md.com we also provide links to the book
+03:24 and to his website in our show note
+03:26 captions before we begin I'd like to
+03:28 emphasize that this podcast is separate
+03:29 from my teach in and research roles at
+03:31 Stanford it is however part of my desire
+03:33 and effort to bring zero cost to
+03:35 Consumer information about science and
+03:36 science related tools for the general
+03:38 public in keeping with that theme I'd
+03:40 like to thank the sponsors of today's
+03:42 podcast our first sponsor is thesis
+03:45 thesis makes custom neut tropics and as
+03:48 I've said many times before on this
+03:49 podcast I am not a fan of the word neut
+03:52 tropics because it means smart drugs and
+03:54 frankly there are no specific neural
+03:56 circuits in the brain or body for being
+03:58 quote unquote smart thesis understands
+04:01 this and they've developed custom neut
+04:03 Tropics that are designed to bring your
+04:05 brain and body into the state that's
+04:06 ideal for what you need to accomplish
+04:09 they use the highest quality ingredients
+04:10 things like phosphido Serene Alpha GPC
+04:13 many ingredients I've talked about
+04:15 before on this podcast and that I happen
+04:16 to use myself I've been using thesis for
+04:19 over a year now and I can confidently
+04:20 say that their neut Tropics have been a
+04:22 GameChanger for me I like their neut
+04:24 Tropic for clarity I use that before
+04:26 cognitive work often and I like their
+04:29 neut Tropic for energy energy and I
+04:30 often use that before workouts in
+04:32 particular workouts that are especially
+04:34 intense to get your own personalized
+04:36 neut Tropic starter kit go online to
+04:38 taketh thesis. huberman take their
+04:40 three-minute quiz and thesis will send
+04:41 you four different formulas to try in
+04:43 your first month again that's taketh
+04:45 thesis. comom huberman and use the code
+04:47 huberman at checkout to get 10% off your
+04:50 first box today's episode is also
+04:52 brought To Us by eight sleep eight sleep
+04:54 makes Smart mattress covers with cooling
+04:56 Heating and sleep tracking capacity I've
+04:59 talked many times on this podcast about
+05:00 the critical relationship between sleep
+05:02 and body temperature that is in order to
+05:05 fall asleep and stay deeply asleep
+05:07 throughout the night our body
+05:08 temperature needs to drop by about 1 to
+05:10 3° and conversely when we wake up in the
+05:13 morning that is in large part because of
+05:16 our body heating up by 1 to 3 de now
+05:19 people have different core body
+05:20 temperatures and they tend to run colder
+05:22 or hotter throughout the night eight
+05:23 sleep allows you to adjust the
+05:25 temperature of your sleeping environment
+05:27 so that you have the optimal temperature
+05:28 that gets you the best night sleep I
+05:30 started sleeping on an eight Sleep
+05:31 mattress cover about 8 months ago and it
+05:33 has completely transformed my sleep I
+05:36 sleep so much deeper I wake up far less
+05:38 during the middle of the night if at all
+05:40 and I wake up feeling far better than I
+05:42 ever have even after the same amount of
+05:44 sleep if you want to try eight sleep you
+05:46 can go to 8sleep.com
+05:48 huberman to save up to $400 off their
+05:51 sleepfit holiday bundle which includes
+05:53 their new pod 3 cover eight sleep
+05:55 currently ships in the USA Canada United
+05:57 Kingdom select countries in the EU and a
+05:60 Australia again that's 8sleep.com
+06:02 huberman today's episode is also brought
+06:04 To Us by Roa Roa makes eyeglasses and
+06:07 sunglasses that are of the absolute
+06:09 highest quality the company was founded
+06:11 by two All-American swimmers from
+06:12 Stanford and everything about Roa
+06:14 eyeglasses and sunglasses were designed
+06:16 with performance in mind I've spent a
+06:18 lifetime working on the biology the
+06:19 visual system and I can tell you that
+06:21 your visual system has to contend with
+06:23 an enormous number of challenges in
+06:24 order for you to see clearly for
+06:26 instance when you move from a sunny area
+06:27 to a shady area and Back Again whether
+06:29 or not you're looking something up close
+06:30 or off to the distance Roa understands
+06:33 the biology of the visual system and has
+06:35 designed their eyeglasses and sunglasses
+06:36 accordingly so you always see with
+06:38 perfect clarity Roa eyeglasses and
+06:40 sunglasses were initially designed for
+06:42 activities such as running and cycling
+06:45 and indeed they are very lightweight
+06:46 most of the time I can't even remember
+06:47 that they're on my face they're so
+06:49 lightweight but the important thing to
+06:50 know about Roa eyeglasses and sunglasses
+06:52 is that while they can be used during
+06:55 sports activities they also have a
+06:57 terrific aesthetic and they can be used
+06:59 just as well for wearing to work or out
+07:01 to dinner Etc if you'd like to try Roa
+07:04 eyeglasses and sunglasses you can go to
+07:06 Roa that's
+07:07 r.com and enter the code huberman to
+07:10 save 20% off on your first order again
+07:12 that's Roa r.com and enter the code
+07:15 huberman at checkout and now for my
+07:17 discussion with Dr Chris Palmer Chris Dr
+07:20 Palmer thank you for being here thank
+07:22 you Andrew for having me I have a lot of
+07:25 questions for you and I'm really excited
+07:26 about this topic because I think most
+07:28 people know what mental illnesses or
+07:31 they have some idea what that is most
+07:33 people have some idea what nutrition is
+07:35 fewer people certainly know how closely
+07:40 those things can
+07:42 interact and I think everybody is
+07:44 familiar with the feeling of a food or
+07:48 the ingestion of a food making them feel
+07:50 good in the short term and we eat a food
+07:52 that tastes delicious to us or that we
+07:53 associate with something nice and we
+07:55 feel good mentally and physically
+07:58 whereas when we eat something that
+08:00 gives us food poisoning or maybe even
+08:02 something that just doesn't taste that
+08:03 great or that we associate with a bad
+08:05 experience we feel less good in the
+08:07 short term but I believe that very few
+08:11 people understand or are familiar with
+08:14 the fact that nutrition and our mental
+08:17 health interact in this very intimate
+08:20 maybe even causal way and that is
+08:24 something that occurs over long periods
+08:25 of time meaning what I ate yesterday the
+08:28 day before maybe even 10 years ago could
+08:30 be impacting the way that my brain and
+08:32 body are making me feel now so if you
+08:35 would I'd love for you to just tell us
+08:37 about a little bit of the the history in
+08:39 particular your history with exploring
+08:41 the relationship between nutrition and
+08:44 mental health and then we can dive into
+08:46 some of the um more particulars of
+08:49 ketogenic diets versus other diets and
+08:51 some of the truly miraculous findings
+08:54 that you and others are are coming up
+08:57 with um based on real patience and real
+09:00 experiences of people who suffer and
+09:03 then find Relief by altering their
+09:04 nutrition sure I you know I this story
+09:09 really starts with my own personal story
+09:12 and uh uh I don't need to go into great
+09:16 detail but uh to set the stage when I
+09:19 was a kid I definitely had mental
+09:22 illness started with
+09:24 OCD um a series of events happened in my
+09:27 family my mother had a horrible kind of
+09:30 psychotic break um and all sorts of
+09:33 adverse childhood events for me she and
+09:36 I were actually homeless together for a
+09:39 while um I went on to have subsequent
+09:43 depression suicidality all sorts of
+09:46 things but somehow or another I pulled
+09:48 myself together um and got through
+09:51 Medical School actually did quite well
+09:53 in medical school got an award for being
+09:56 one of the top students uh and then was
+09:58 doing my internship in residency at
+10:02 Harvard and uh and at that point in time
+10:07 I was diagnosed with metabolic
+10:09 syndrome so uh had high blood pressure
+10:13 horrible lipids uh and pre-diabetes and
+10:16 I was doing everything right supposedly
+10:19 I was on a lowfat diet and I was
+10:21 exercising regularly and year after year
+10:24 my doctor kept telling me diet and
+10:27 exercise I kept asking him what diet
+10:29 what exercise I was doing everything he
+10:32 kept telling me to do everything was
+10:34 getting worse my blood pressure kept
+10:35 going
+10:37 higher and uh and at some point he kind
+10:41 of said you're going to have to go on
+10:43 medication I need to put you on
+10:45 something for your pre-diabetes
+10:46 something for your cholesterol and
+10:48 something for your blood pressure so
+10:50 three pills out out of the gate and I'm
+10:52 like I'm only in my 20s were you
+10:54 overweight no technically no I had a I
+10:57 had a gut so you know that's a sign of
+11:01 insulin resistance I know now I didn't
+11:03 know it then but
+11:06 um uh and he actually kind of leaned in
+11:09 at one point and said you know do you do
+11:11 your parents have diabetes yeah do your
+11:15 parents have high blood pressure yeah do
+11:18 are your parents overweight yeah oh I'm
+11:21 really sorry it's
+11:23 genetic um basically you're screwed it's
+11:25 your jeans you're just going to have to
+11:27 bite the bullet and take Med
+11:31 and as a physician I knew what that
+11:33 meant I knew that I'm in my 20s if I'm
+11:36 already on three meds for metabolic
+11:39 syndrome I'm going to be screwed by the
+11:41 time I'm 40 or 50 and I'm probably going
+11:43 to be having heart attacks and uh and
+11:47 I'd heard through the rumor mill that
+11:50 the Atkins diet could somehow help
+11:54 people improve their cholesterol and
+11:56 pre-diabetes
+11:58 I actually didn't really believe it I
+12:00 was highly skeptical and I you know I
+12:02 believed everything I was taught in
+12:04 medical school why would why would my
+12:06 professors lie to me that they knew what
+12:08 they were talking about lowfat diet was
+12:10 the thing to do um and the Atkins diet
+12:13 was clearly dangerous and Reckless and
+12:16 uh but I had been trying the medical
+12:19 Dogma for years and it wasn't working
+12:21 for me and so for whatever reason I
+12:24 decided this is going to be my last
+12:27 attempt at at something different and
+12:29 then I'll just bite the bullet and go on
+12:32 meds so I tried the Atkins
+12:35 diet I did my own special version of it
+12:38 I still avoided red meat because I was
+12:40 terrified of red meat and you know I I I
+12:42 I tried to do a healthy version which is
+12:45 probably more like the South Beach Diet
+12:47 you know this was before the South Beach
+12:49 Diet was invented but um within three
+12:53 months my metabolic syndrome was
+12:54 completely gone so blood pressure
+12:57 normalized lipids normalized
+12:60 did your weight change or that you
+13:01 mentioned that you were of healthy
+13:02 weight but that you had a bit of um
+13:04 abdominal yes fat so I I lost the
+13:07 abdominal fat I probably lost about you
+13:09 know 10 pounds through this process and
+13:13 but everything got normal and when I
+13:15 went back to my doctor he was shocked he
+13:18 actually said what the hell are you
+13:19 doing during the time before you
+13:21 switched to this new diet uh how was
+13:24 your mental health if you don't mind me
+13:25 asking because it sound like you're very
+13:28 clear that there was metabol olic
+13:29 syndrome or you were headed towards more
+13:31 severe metabolic syndrome you mentioned
+13:33 OCD um I actually am familiar with this
+13:36 as a kid I had a low-level kind of
+13:38 Tourette's Grunt and
+13:40 probably obsessive still to some extent
+13:43 although not full-blown clinically
+13:45 diagnosed OCD so I can relate somewhat
+13:48 um if you're willing um what was the
+13:51 context of of all that before and after
+13:53 this uh nutritional
+13:56 switch so before the nutritional switch
+13:60 which I was still struggling with
+14:02 lowgrade
+14:04 depression and
+14:06 OCD uh I
+14:10 um again it wasn't necessarily
+14:13 interfering with my ability to function
+14:15 because I was functioning at a high
+14:17 level I mean anybody looking from the
+14:19 outside you're a top student you just
+14:22 got into one of the most competitive
+14:23 actually at that point it was the most
+14:25 competitive Residency program in the
+14:27 country for psychiatry
+14:29 so they would have looked at me and said
+14:31 you're fine but I wasn't I was actually
+14:33 on medications I was trying different
+14:36 medications trying to figure out how how
+14:39 to feel better how to stop obsessing so
+14:41 much how to not be so
+14:43 depressed um and I found that those
+14:49 medications they they actually came with
+14:51 more side effects for me than
+14:53 benefits I was on Prozac for a long time
+14:56 it totally messed up my sleep and then
+14:59 the psychiatrist was like you need pills
+15:01 to help you sleep now and I'm I I'm like
+15:04 that doesn't that's not really
+15:05 resonating very well with me and I'm now
+15:08 a psychiatrist I'm in my Psychiatry
+15:10 residency and I'm thinking you know what
+15:12 that's just not sitting well with me
+15:15 that you're going to prescribe more and
+15:17 more meds for all the side effects that
+15:19 you're
+15:19 causing and yet at the same time I
+15:21 wanted to feel better and I was learning
+15:24 chemical imbalances this is what we do
+15:26 to get rid of depression and OCD you're
+15:29 supposed to take your pills and so I was
+15:30 taking my pills I was in Psychotherapy I
+15:33 had been in Psychotherapy on and off for
+15:36 years um I had received much more
+15:39 intensive treatment when I was younger
+15:41 and that was essentially worthless for
+15:43 me uh it actually probably just caused
+15:46 harm at the end of the day
+15:49 psychoanalysis
+15:50 um various psychotherapies not
+15:53 psychoanalysis per se but some of them
+15:55 were psychoanalytically oriented
+15:58 psychotherapies has hospitalized at one
+16:00 point um uh had been put on lithium and
+16:05 uh imipramine which is a tricyclic
+16:07 anti-depressant and other things and
+16:11 they uh they were actually horrible they
+16:14 were horrible they did nothing
+16:16 beneficial for me um I gave them a
+16:19 decent amount of time to work I I really
+16:21 wanted to feel
+16:23 better um so at the time that I tried
+16:27 this
+16:28 diet I certainly wasn't impaired in the
+16:31 same way I wasn't struggling that much
+16:33 but I was still had these low-grade
+16:35 symptoms with trying to feel
+16:37 better and the thing that was the most
+16:42 striking to me after doing the diet for
+16:44 three months was not the fact that my
+16:47 metabolic syndrome was gone that was my
+16:49 goal and it was a you know seemingly
+16:53 miraculous uh achievement because I got
+16:55 rid of everything with one dietary
+16:59 change
+16:60 but the thing that I noticed was
+17:02 dramatic Improvement in my mood energy
+17:05 concentration and
+17:07 sleep I for the first time in my life I
+17:11 started waking up before my alarm went
+17:13 off and feeling rested that never
+17:16 happened to me before I I was meticulous
+17:20 about planning when my alarm went off
+17:22 and how many times I could push the
+17:24 snooze buttton in order to be on time
+17:28 for wherever I needed to be whether it
+17:30 was school or the hospital or whatever
+17:33 um I had it I had a good system I was
+17:36 never late for anything but
+17:40 uh that was shocking to me that I felt
+17:45 so good and you know one of the things
+17:47 that I've often said to people prior to
+17:50 the diet I always felt like there are
+17:53 two types of people in the world there
+17:55 are halves and Have Nots there are these
+17:57 happy peppy people
+17:59 who just are so positive and they've got
+18:02 energy and they have these the saying
+18:05 they like to work hard and play
+18:08 hard and I always understood working
+18:10 hard I totally got that because I was a
+18:13 hard worker and I understood the value
+18:14 of hard workor and you know you got to
+18:16 do something useful with
+18:18 yourself but I never understood who the
+18:22 hell wants to play hard like who's got
+18:25 energy for that like aren't you tired
+18:27 from working so hard how Earth do these
+18:30 people have energy to go and play
+18:34 hard and I assumed that they were just
+18:37 part of the halves in the world and they
+18:40 were just lucky and privileged they
+18:42 either had good genetics or maybe they
+18:45 had good good childhoods or good parents
+18:48 or something something that I didn't
+18:50 have the kids with genuine Smiles in the
+18:52 yearbooks yes exactly whereas the rest
+18:56 the rest um and by the way really
+18:60 appreciate you sharing some of your
+19:02 personal story because I think it is
+19:04 very important for people to hear and
+19:08 understand that people like yourself who
+19:09 are extremely high functioning and
+19:11 accomplished that the road
+19:15 was from everything I'm hearing and
+19:17 understanding very choppy um internally
+19:20 at times and that you've overcome a lot
+19:22 in order to get there and also have um
+19:25 been going through what sounds like a
+19:26 very long iterative process of trying to
+19:28 figure out what what works and what
+19:29 doesn't work to finally arrive at a
+19:31 solution and then make that the basis of
+19:34 much of the work that you're doing today
+19:36 for other people I think it's very
+19:37 important because I think many people
+19:40 share with you this notion that there
+19:43 are indeed two groups a happy group and
+19:46 Faded to be unhappy group um and it
+19:50 speaks to the fact that your story
+19:53 rather speaks to the fact that what we
+19:55 see is not always what's going on
+19:57 internally with people and that this
+20:00 notion of there just being two groups
+20:02 the the happy or the Haves and the Have
+20:04 Nots um can't be the way that it works
+20:07 and there are probably many more people
+20:09 suffering than we realize and that there
+20:12 is an important need for tools to
+20:14 overcome that suffering so I really just
+20:17 here even early in our discussion I just
+20:19 want to extend a genuine thanks because
+20:21 um so much of what I hear from people is
+20:24 you know questions about health and
+20:26 mental health and physical health but
+20:28 that clearly point to the fact that many
+20:30 people are struggling to varying degrees
+20:32 and even the people who are in this
+20:34 category of great childhood and and
+20:36 happiness could do far better for
+20:39 themselves and then also for other
+20:40 people so thank you for that I I want to
+20:44 know at the point where you realized
+20:48 that nutrition can play a profound role
+20:50 in how you feel and operate in a large
+20:53 number of
+20:54 domains you were still a student or a
+20:56 resident at that point I was a resident
+20:59 at that point did you decide that you
+21:00 were going to explore this in a
+21:03 professional context not yet okay so
+21:06 what was the what was the journey
+21:07 forward into the work that you're doing
+21:09 now so so the next step was that I just
+21:14 had friends and family who saw me saw
+21:18 that I had improved my health saw that I
+21:20 lost some weight pretty
+21:22 easily um in particular I remember like
+21:25 my sister and sister-in-law they were
+21:26 got really pissed at me one Thanksgiving
+21:29 because I could resist all the pumpkin
+21:31 pie and apple pie and everything else
+21:33 they were like how the hell are you
+21:34 doing that how are you resisting all of
+21:37 this food I said I don't crave it
+21:39 anymore I don't want it I'm fine I'm
+21:41 just I'm having turkey and green beans
+21:43 and and that's good enough for me so I
+21:46 got them to do the diet and they too
+21:48 noticed dramatic Improvement in their
+21:50 moods and energy and sleep and
+21:53 everything else so within a few years I
+21:56 I I I the the primary thing I noticed is
+22:01 this powerful anti-depressant
+22:04 effect and now I'm you know an attending
+22:08 physician I've got all these patients in
+22:10 my clinical practice with treatment
+22:12 resistant mental illness I'm in a
+22:13 tertiary care hospital so I almost never
+22:17 get somebody off the street with their
+22:19 first episode of depression out of the
+22:22 gate as part of my career I get
+22:24 treatment resistant mental disorders so
+22:27 I get people who've already been to six
+22:29 plus psychiatrists therapists they've
+22:31 usually tried dozens of different
+22:33 medications they've been in decades of
+22:36 psychotherapy they've often had ECT and
+22:39 other things and nothing's working and
+22:42 I'm thinking you know well we're kind of
+22:43 out of options for these other people
+22:46 and this diet is having this really
+22:47 powerful anti-depressant effect I think
+22:50 I'm going to try it and just see if any
+22:52 of my patients are game to try it to see
+22:54 if it might help them sure enough it did
+22:59 didn't help everyone and not everybody
+23:01 was interested and or able to do it but
+23:04 the but some of the ones who were able
+23:05 to do it ended up having a remarkable
+23:09 and Powerful anti-depressant Effect one
+23:12 woman actually became hypomanic within a
+23:14 month and she had been depressed pretty
+23:17 much nonstop for over 5 years
+23:20 chronically depressed suicidal in and
+23:22 out of
+23:23 hospitals and I saw her become hypomanic
+23:25 and I'm thinking wow this really is a
+23:27 powerful anti-depressant effect
+23:29 like this is amazing this is like a
+23:31 medication but better because it
+23:33 actually is working for her and um but I
+23:38 laid low at that point because at that
+23:41 point we didn't have many clinical
+23:44 trials of the safety or efficacy of
+23:46 Atkins diet for even weight loss or
+23:49 diabetes let alone any mental disorders
+23:52 and so I really actually felt like I'm
+23:54 On The Fringe here and this is not going
+23:56 to be met with with Praise by anyone so
+24:00 I'm just going to lay low I'm going to
+24:02 offer it to
+24:03 patients and uh and I I went along that
+24:07 way up until
+24:11 2016 um and may just ask about the diet
+24:14 um when you say Atkins diet so this is
+24:17 low to zero starch so low carbohydrate
+24:22 diet certainly low sugar yeah um and was
+24:26 it traditional Atkins uh were you
+24:29 tailoring it to the individual patient
+24:31 depending on their psychiatric symptoms
+24:34 whether or not they were overweight or
+24:35 not overweight um I'm assuming you're
+24:37 not a nutritionist so how did you
+24:40 prescribe a nutrition plan for your
+24:43 patients um and what was involved in
+24:45 making sure that they adhered to that um
+24:48 maybe even some of the things you
+24:49 observed in terms of who was more
+24:51 willing to try this or not try this um
+24:54 any observations or maybe even data so
+24:57 early on I was winging at and I was you
+24:59 know the the the first few patients it
+25:02 was try this Atkins diet I want to see
+25:05 ketosis so I was going for ketones so
+25:08 they were pricking their finger and they
+25:09 were doing a blood Ketone test I I I
+25:13 didn't know about blood Ketone me
+25:15 monitors if they existed back then so I
+25:17 was we were using urine strips which are
+25:19 not quite as accurate but still useful
+25:21 as a general guide from what I
+25:23 understand is that right absolutely and
+25:26 uh so so I was
+25:29 strongly recommending that
+25:31 patients achieve urinary ketosis and the
+25:35 interesting thing is I noticed a pattern
+25:37 that when they were trying the diet and
+25:39 not getting ketones they often did not
+25:41 get a clinical benefit it was once they
+25:44 got into ketosis that I began to notice
+25:47 the clinical
+25:48 benefit and uh the the powerful
+25:50 anti-depressant effect so probably
+25:54 any nutrition plan AKA diet that
+25:59 elevated ketones in the urine to the
+26:01 point where you would say this person is
+26:03 in ketosis or they would say I'm in
+26:06 ketosis that was a step in the right
+26:08 direction independent of like exactly
+26:11 what they were eating or not eating to
+26:13 get there um including fasting at that
+26:16 time probably fasting wasn't as popular
+26:18 now thanks to the incredible work I
+26:21 think it's incredible and he is a former
+26:23 colleague and I know there's a lot of
+26:24 controversy about fasting but I think
+26:25 for many people fasting is a powerful
+26:27 tool for others it's a less useful tool
+26:29 but of Sachin Panda and others um but
+26:34 fasting certainly will limit your
+26:36 carbohydrate intake and get you into
+26:38 ketosis correct it will did you have any
+26:40 patients fast or do intermittent fasting
+26:42 I did um so and and we had some I had
+26:47 some patients who did what what Atkins
+26:49 had called a fat fast where they eat
+26:52 primarily fat um so they either fast and
+26:55 or they eat primarily fats to try to get
+26:58 in into a state of ketosis so for some
+27:01 patients it was actually quite easy to
+27:02 get into ketosis especially overweight
+27:05 and obese patients they have a lot of
+27:07 fat stores on their body and actually
+27:09 limiting carbohydrates usually results
+27:12 in high levels of ketosis for them and
+27:15 they probably feel better too I imagine
+27:17 because when we limit our starch intake
+27:19 we start to excrete a lot of water
+27:21 people can um get some pretty quick
+27:23 weight loss that even though it may not
+27:25 be fat loss makes them feel literally a
+27:27 little lighter maybe a little more
+27:29 energetic is that absolutely and uh and
+27:35 as the years went on you know the field
+27:37 was advancing more research was coming
+27:40 out people were getting a little more
+27:42 sophisticated with blood Ketone
+27:44 monitoring with different versions of
+27:47 ketogenic diets and I was evolving my
+27:52 practice
+27:54 um the thing that completely upended
+27:58 everything thing that I knew as a
+27:59 psychiatrist though was when I helped a
+28:01 patient in 2016 lose weight so this was
+28:06 a patient 33-year-old man with schizo
+28:09 effective disorder he had been my
+28:11 patient for eight years now could you
+28:12 clarify for be what schizo effective
+28:14 disorder is I I'm not a clinician but as
+28:16 I recall it's it's like a low level of
+28:19 schizophrenia so there might be some
+28:21 auditory hallucinations if I met this
+28:23 person I might think they're kind of
+28:24 different quote unquote weird but they
+28:26 would not seem NE necessarily at the um
+28:31 scary to me uh and to typically to other
+28:35 people um and I mean that with with
+28:37 respect of course but oftentimes people
+28:39 with schizophrenia can seem just like
+28:40 you you don't even know how to interact
+28:42 with them because their world seems so
+28:44 altered um because they have all these
+28:46 so-called positive symptoms
+28:47 hallucinations and they're talking to
+28:49 people that no one else can see Etc is
+28:51 that skizo effective so no actually so
+28:54 schizo effective is the same as
+28:56 schizophrenia essentially the only
+28:58 difference is it's schizophrenia with
+28:60 superimposed mood episodes oh so it's
+29:02 actually more severe than it can be okay
+29:05 so I have it backwards so schizo
+29:07 affective disorder is essentially
+29:09 schizophrenia and plus some mood
+29:11 episodes maybe I'm thinking of
+29:13 schizotypal schizotypal is is the
+29:16 lowgrade kind of mild paranoia or you
+29:19 know kind of eccentric beliefs and other
+29:21 things okay so I I uh folks out there I
+29:24 have my nomenclature backwards
+29:25 schizotypal is the quote unquote lower
+29:28 low schizophrenia or schizoid like um
+29:31 schizo effective is as or full blown
+29:35 schizophrenia plus full blown usually
+29:37 bipolar Sy and now it's absolutely clear
+29:39 who the clinician in the room is thank
+29:41 you for that reminder no no worries so
+29:45 so this man had schizo effective
+29:47 disorder he had he had daily auditory
+29:51 hallucinations he had paranoid delusions
+29:54 he could not go out in public without
+29:56 being terrified he uh uh he was
+29:60 convinced that there were these powerful
+30:02 families that they had technologies that
+30:04 could control his thoughts they could
+30:05 broadcast his thoughts to other people
+30:07 they were trying to hurt him they had
+30:09 targeted him for some reason he wasn't
+30:12 quite sure why he had some suspicions
+30:14 and beliefs about maybe when he did this
+30:17 bad thing when he was 11 years old
+30:20 that's why they decided to Target
+30:22 him this man was tormented by his
+30:25 illness tormented it ruined his life he
+30:28 had already tried 17 different
+30:30 medications and none of them stopped his
+30:32 symptoms but they did cause him to gain
+30:34 a lot of weight these are the
+30:37 medications as I recall for
+30:38 schizophrenia that classical ones are
+30:40 dopamine receptor blockers cause people
+30:42 to huge increases in prolactin that's
+30:46 why sometimes men will get breast
+30:47 development and they'll put on a lot of
+30:49 weight and they'll be catatonic or
+30:51 movement disorders they make you feel
+30:53 like I have to imagine given how good
+30:57 most things that release dopamine us
+30:58 feel that blocking dopamine receptors
+31:01 with antipsychotics makes people feel
+31:03 lousy horrible and uh and and it's a
+31:07 huge challenge in our field because a
+31:09 lot of patients don't want to take them
+31:12 and uh and then you get these rebound
+31:13 effects if patients are on them for
+31:16 several months and then they stop them
+31:17 cold turkey they can get wildly
+31:19 psychotic and Ill end up aggressive or
+31:22 hospitalized or sometimes dead
+31:26 um so
+31:29 so that's him he weighs 340 lbs and for
+31:33 whatever reason he gets it in his head
+31:35 I'm never going to get a girlfriend if I
+31:37 don't lose some
+31:39 weight he also recognizes I'm never
+31:41 going to get a girlfriend because I'm a
+31:43 loser I'm schizophrenic I live with my
+31:45 father I you know I have nothing going
+31:47 for me
+31:49 but I could at least try to address one
+31:52 of these awful horrible things about
+31:54 myself and maybe I could lose some
+31:56 weight so he asked for my
+31:59 help for a variety of reasons we ended
+32:01 up deciding to try the ketogenic diet
+32:04 now at this point I have no anticipation
+32:08 that the ketogenic diet is going to do
+32:10 anything for his psychiatric symptoms
+32:13 because this man has kizo affective
+32:14 disorder that's not depression
+32:16 depression is very different they're
+32:18 totally different
+32:20 disorders
+32:22 so he decides to give it a try within
+32:25 two weeks not only does he start losing
+32:27 weight
+32:29 but I begin to notice this dramatic
+32:31 anti-depressant effect he's making
+32:33 better eye contact he's smiling more
+32:35 he's talking a lot more I'm thinking
+32:38 like what's gotten into you like you're
+32:39 coming to life like you're I've never
+32:41 heard you talk this much I've never seen
+32:43 you so excited or present or alive I
+32:47 haven't changed his meds at
+32:50 all the thing that upended everything
+32:53 that I knew as a psychiatrist was 6 to8
+32:56 weeks in he spontaneously starts
+32:59 reporting you know those voices that I
+33:01 hear all the time they're going
+33:04 away and he says you know you know how I
+33:07 always thought that there were all these
+33:09 families who were controlling my
+33:10 thoughts and out to get me and they had
+33:12 targeted me and I'm thinking oh yeah
+33:15 we've been talking about that for eight
+33:16 years we get to talk about that again he
+33:19 says you know
+33:22 what I now that I think about it I don't
+33:24 think that's
+33:25 true and now that I say it it sounds
+33:27 kind of crazy it probably never
+33:30 was I've probably had schizophrenia all
+33:33 along like everybody's been trying to
+33:35 tell
+33:36 me and I think it's going
+33:39 away that man went on he's now lost 160
+33:44 lbs and kept it off to this day wow he
+33:48 was able to do things he had not been
+33:50 able to do since the time of his
+33:51 diagnosis he was able to complete a
+33:53 certificate program he's able to go out
+33:55 in public and not be paranoid he he
+33:58 performed improv in front of a live
+34:01 audience at one point he was able to
+34:03 move out of his father's home and live
+34:07 independently
+34:09 and
+34:11 that completely blew my mind as a
+34:14 psychiatrist and I went on a scientific
+34:17 journey to understand what in the hell
+34:19 just happened that is indeed mindblowing
+34:23 I'd like to take a quick break and
+34:25 acknowledge one of our sponsors athletic
+34:27 greens a letc greens now called ag1 is a
+34:30 vitamin mineral probiotic drink that
+34:32 covers all of your foundational
+34:34 nutritional needs I've been taking
+34:36 athletic greens since 2012 so I'm
+34:38 delighted that they're sponsoring the
+34:39 podcast the reason I started taking
+34:41 athletic greens and the reason I still
+34:42 take athletic greens once or usually
+34:45 twice a day is that it gets me the
+34:47 probiotics that I need for gut health
+34:49 our gut is very important it's populated
+34:51 by gut microbiota that communicate with
+34:54 the brain the immune system and
+34:55 basically all the biological systems of
+34:57 our body to Strong impact our immediate
+34:59 and long-term health and those
+35:01 probiotics and athletic greens are
+35:03 optimal and vital for microbiotic health
+35:07 in addition athletic greens contains a
+35:08 number of adaptogens vitamins and
+35:10 minerals that make sure that all of my
+35:11 foundational nutritional needs are met
+35:13 and it tastes great if you'd like to try
+35:16 athletic greens you can go to athletic
+35:18 greens.com
+35:19 huberman and they'll give you five free
+35:21 travel packs that make it really easy to
+35:23 mix up athletic greens while you're on
+35:25 the road in the car on the plane Etc and
+35:27 they'll give you a year supply of
+35:29 vitamin D3 K2 again that's athletic
+35:31 greens.com huberman to get the five free
+35:34 travel packs and the year supply of
+35:36 vitamin D3 K2 I have a couple of
+35:38 questions um first of all did he stay on
+35:41 any kind of anticho or other
+35:44 medication if so were the dosages ad
+35:47 adjusted Excuse me while um undergoing
+35:51 this remarkable transition um because as
+35:54 we know it's not an either or medication
+35:56 or nutrition changes it can be both and
+35:60 then the other question is one of
+36:02 adherence you know I think about a
+36:04 someone with schizo effective disorder
+36:06 who's suffering from all the sorts of
+36:08 things that you
+36:09 described how does somebody like that
+36:11 organize themselves in order to stay on
+36:14 a ketogenic diet and I say this with all
+36:17 the seriousness in the world I think
+36:18 there are a lot of people who do not
+36:20 have schizotypal or schizo effective
+36:22 disorder who have trouble they claim um
+36:27 adhering to a ketogenic diet it's not
+36:30 the easiest diet in it certainly in its
+36:33 extreme form at first it's not the
+36:35 easiest diet to to stick to so how did
+36:39 he do it this sounds like a remarkable
+36:41 individual um and I'd also like to just
+36:43 know your general thoughts about um
+36:45 adherence to things when people are back
+36:49 on their heels mentally you know how do
+36:50 they how do they get motivated and stick
+36:52 to something um so the questions were
+36:55 medication yes or no if yes dosage
+36:58 adjusted yes or no and if people are
+37:02 suffering from depression or full-blown
+37:04 psychotic episodes how does one ensure
+37:07 that they continue to adhere to a diet
+37:10 so in terms of medications he has
+37:14 remained on medication so early on I
+37:17 wasn't adjusting anything I was just in
+37:20 disbelief and shocked that this was
+37:21 happening uh I didn't know what was
+37:23 going on over the years we have slowly
+37:27 but surely tried to taper him off his
+37:29 meds he has been on meds for decades he
+37:33 started medications when he was a young
+37:36 child his brain
+37:39 is has developed in response to all
+37:44 sorts of psychiatric medications and it
+37:46 has not been easy to try to get them off
+37:49 so we are we continue to try to get them
+37:52 off medication and it's challenging and
+37:56 difficult and I just want to say for any
+37:57 listener
+37:59 it is getting off your meds is very
+38:01 difficult and dangerous and you need to
+38:03 do it with supervision with a a a mental
+38:06 health professional or a
+38:09 prescriber um because it is dangerous
+38:11 when people reduce their meds too much
+38:15 they can get wildly symptomatic this is
+38:18 that true for depression as well it's
+38:20 true for any psychiatric medication the
+38:23 the brain makes adaptations in response
+38:25 to psychiatric medications and when you
+38:28 when you stop them cold turkey uh some
+38:31 people are fine but I wouldn't I
+38:34 wouldn't recommend finding out because I
+38:37 I've seen patients when they stop
+38:39 anti-depressants I've seen patients get
+38:41 fluidly depressed and suicidal within
+38:44 three months I had one patient almost
+38:46 quit her job because she keep she became
+38:49 convinced that you know well my life
+38:52 sucks and it's all because of my boss
+38:54 and I know that she's just you know a
+38:57 horrible human being and she's abusing
+38:59 me and I was like whoa whoa whoa I think
+39:02 this is related to your medication
+39:03 change we got her back on her meds
+39:06 within three days she said oh my God I
+39:10 can't believe that happened like I
+39:12 almost quit my job and that would have
+39:15 been the most illogical and irrational
+39:17 decision I've ever made in my entire
+39:19 life but somehow it seemed so
+39:23 real just several days ago and now that
+39:26 I'm back on this medication and it
+39:28 doesn't mean that she needs the meds but
+39:31 it doesn't mean that he needs the meds
+39:33 it means that meds need to be adjusted
+39:35 very safely and cautiously and
+39:38 gradually so that's the medication piece
+39:40 the adherence piece was not easy for him
+39:43 and for other
+39:45 patients it is very rare that I have a
+39:48 patient who I can say do the ketogenic
+39:51 diet come see me in three months and let
+39:52 me know how it's going that that almost
+39:56 never happens it has happened I think on
+39:59 two occasions but that is if I
+40:01 understand correctly what perhaps not
+40:03 you but many psychiatrists do with
+40:06 medication it's here's your prescription
+40:08 let's talk in in yes a month or three
+40:11 months yes um so that's a variable that
+40:14 is probably worth us exploring a little
+40:15 bit here as the conversation continues
+40:18 absolutely you know that frequent
+40:19 contact and making micro adjustments or
+40:22 macro adjustments to medication or
+40:24 nutrition could be meaningful absolutely
+40:27 so with that with this particular
+40:29 patient um you know early on he was
+40:32 actually pretty adherent I was seeing
+40:34 him once a week uh and so I could do a
+40:37 lot of Education I was weighing him I
+40:40 was checking his ketones I was checking
+40:42 his glucose levels you know at that
+40:44 point I had a blood Ketone monitor in my
+40:46 office so I knew whether he was
+40:49 compliant or not which is so beneficial
+40:52 in doing clinical work and research on
+40:55 this diet it's the only diet where
+40:58 within seconds I can have an objective
+40:60 biomarker of compliance or
+41:02 non-compliance uh such a key point and
+41:05 again brings to mind for me the parallel
+41:08 with medication I mean a patient can say
+41:11 they're taking their medication and
+41:13 unless they're in a hospital setting
+41:14 where somebody's checking under their
+41:15 tongue and you know all of this they
+41:17 they very well could not be taking it or
+41:20 or taking more and um you and I both
+41:23 know that um blood draws for
+41:25 neurotransmitter levels are complicated
+41:27 because you want to know what's in the
+41:28 brain and what's functional in the brain
+41:30 so and I have to imagine that most
+41:32 people there prescribed drugs for any
+41:35 number of different psychiatric
+41:36 conditions are not giving blood every
+41:37 time they talk to their psychiatrist or
+41:39 psychologist no no and when you and when
+41:42 we looked at you know on that front when
+41:44 we've looked at studies um of compliance
+41:47 the the majority of patients are at
+41:49 least somewhat non- compliant with
+41:52 prescription medications it's not on
+41:55 purpose it's it's forget they forgot
+41:58 they take it at night they were out late
+42:02 they were off their
+42:03 routine they forgot to brush their teeth
+42:06 because that's when they take their meds
+42:08 and so because they you know it was so
+42:11 late they just crashed when they got
+42:13 home they forgot to take their meds
+42:15 happens all the time if it's a
+42:17 medication that people take more than
+42:18 once a day the non-compliance rates are
+42:21 much higher um because it's just easy to
+42:24 forget so it's not that people are
+42:26 willfully you know disobeying their
+42:29 doctors or anything else it's just hard
+42:31 to remember to take meds consistently
+42:33 every day when you say um measuring
+42:36 ketones I um want to drill into this a
+42:38 little bit because it does seem that the
+42:41 presence of ketones and somebody being
+42:44 quote unquote in
+42:45 ketosis turns out to be the key variable
+42:47 certainly in your book that's what I one
+42:50 of the major takeaways um although there
+42:52 were many important takeaways um that
+42:54 people get into ketosis do they have to
+42:57 stay in ketosis so for instance I've
+42:59 followed the uh I don't any longer but
+43:02 I've tried in the past the so-called
+43:03 cyclic ketogenic diet where every third
+43:05 or fourth day you get some pasta or rice
+43:08 Etc um and that I it's not that was
+43:12 interesting um as an experiment um but
+43:15 to stay in ketosis uh what sort of blood
+43:19 levels of ketones do you like to see in
+43:21 your patients uh what is the range that
+43:24 you think most people could uh aspire to
+43:27 so it really depends on the patient and
+43:29 what I'm treating quite honestly
+43:33 so and I don't think every patient needs
+43:35 the ketogenic diet for some patients
+43:37 simply getting rid of junk food can make
+43:39 a huge difference in a mood disorder for
+43:41 instance so a junk food meaning highly
+43:44 processed food food that could last on
+43:45 the Shelf a very long time highly
+43:47 processed foods that are usually high in
+43:50 both sugar carbohydrate and carbs and
+43:54 fats those seem to be the worst foods
+43:58 that combination high sugar high fat um
+44:03 seems to be the worst combination for
+44:05 metabolic health and lo and behold we've
+44:08 got emerging data that suggests that
+44:11 strongly suggests it's also bad for
+44:13 mental health depression and anxiety are
+44:15 the most common mental disorders and so
+44:18 we have the best data for those
+44:19 disorders but we actually have a lot of
+44:22 data with even bipolar disorder and
+44:24 schizophrenia that insulin resistance in
+44:27 particular and Insulin signaling in the
+44:30 brain is impaired in people with chronic
+44:35 mental disorders kind of across the
+44:37 board all the way from chronic anxiety
+44:40 depression to bipolar to schizophrenia
+44:42 and even Alzheimer's disease we know
+44:45 that patients with all of those
+44:46 disorders have impaired glucose
+44:50 metabolism and that the insulin
+44:53 signaling system in the brain which is
+44:55 different than the insulin signaling in
+44:56 the periphery
+44:58 um seems to somehow possibly be playing
+45:02 a role so so to step back from that so
+45:06 for some patients I might just want to
+45:08 decrease glucose and insulin levels and
+45:10 I can do that by getting rid of
+45:12 sweets for other patients like patients
+45:16 with schizo affective disorder or
+45:17 schizophrenia or bipolar disorder
+45:19 especially if it's chronic if I'm using
+45:21 it as a brain
+45:23 treatment um then I do want a ketogenic
+45:27 diet and I usually want reasonably high
+45:30 levels of blood ketones
+45:32 usually for for depression I want to see
+45:35 at least greater than probably
+45:37 0.8 Millo for for psychotic disorders
+45:42 and bipolar disorder I usually want to
+45:45 see levels greater than 1.5 that's what
+45:48 I'm shooting for if at all
+45:51 possible um and
+45:55 uh so yeah I I I think that's what I'd
+45:58 go for yeah so um and sorry I didn't
+46:02 mean to imply that you people need to be
+46:03 in ketosis in order to see some mental
+46:06 health benefits from changing their diet
+46:09 um you make very clear in your book and
+46:11 we'll go into this in more detail that
+46:15 avoiding insulin resistance reversing
+46:17 insulin resistance and essentially
+46:20 trying to reverse what earlier described
+46:22 as you know this metabolic syndrome
+46:25 which is a bunch of different things uh
+46:27 is the Target and for some people
+46:30 getting rid of Highly processed foods
+46:32 and focusing mainly on nonprocessed or
+46:34 minimally processed foods will really
+46:36 help for others going straight to the
+46:38 full-blown ketogenic diet will be of
+46:40 most
+46:41 benefit I'd like to back up a little bit
+46:44 in history and get to something which I
+46:47 find incredibly
+46:48 interesting which is epilepsy and the
+46:51 longstanding use of ketogenic diet and
+46:55 fasting to treat epilepsy and the reason
+46:57 I want to kind of rewind to that point
+47:00 in history is that I think that for a
+47:03 lot of
+47:04 listeners and people out there who are
+47:08 familiar with how changing your diet or
+47:10 changing your exercise can positively
+47:12 impact sleep and wait and all these
+47:14 things and it Cascades into feeling
+47:16 better that makes perfect sense but for
+47:19 a lot of the world
+47:20 still the idea that changing or using
+47:24 nutrition as a dissection to tool or as
+47:28 a treatment tool to understand and treat
+47:30 mental illness is still a kind of
+47:33 heretical idea that to them it kind of
+47:35 falls in the okay well that's like a woo
+47:38 science or something like that now
+47:40 obviously you're board certified
+47:42 physician and psychiatrist arguably one
+47:44 of the finest medical schools in the
+47:47 world Harvard Medical School you know
+47:49 even though I'm on the Stanford side we
+47:51 acknowled we acknowledge our East Coast
+47:53 uh you're the Harvard of the West Coast
+47:55 we're not going to talk we're not going
+47:57 to talk we're the Stanford of the East
+47:59 Coast that argument could go back and
+48:01 forth a number of times but you know
+48:02 this is you're you're a serious
+48:04 clinician and a serious scientist and uh
+48:07 you're you're a serious thinker but for
+48:10 a lot of people out there the notion of
+48:12 using diet they immediately think ah um
+48:16 well that makes perfect sense or I think
+48:18 there's a category of people who think
+48:20 well yeah didn't Atkins die of a heart
+48:21 attack you know I hear that a lot you
+48:23 know so uh like that was crazy you know
+48:26 like people like the immediately discard
+48:28 the the Atkins diet um for that reason
+48:31 um which I do think is throwing the baby
+48:33 out with the bath water but it's an
+48:34 interesting thing nonetheless and then I
+48:36 think that the majority of people sit in
+48:38 the middle and just want to see science
+48:40 and medicine come up with treatments
+48:42 that work and I have to say I'm very uh
+48:45 relieved to hear what you said earlier
+48:47 which was you never said that people
+48:48 should come off their medication and
+48:50 just become go on a ketogenic diet and
+48:52 everything will be cured you're
+48:53 certainly not saying that no and rather
+48:56 you're saying
+48:58 if I understand correctly that nutrition
+49:00 needs to be considered one of the major
+49:02 tools in the landscape of effective
+49:05 tools and that it can be very effective
+49:07 evidenced by the the story that you
+49:08 shared and and there are many other
+49:10 stories in there as well um of truly
+49:13 miraculous Transformations so let's talk
+49:17 about epilepsy and how the ketogenic
+49:19 diet is not just used for EP epilepsy
+49:22 but is one of the oldest if not the
+49:24 oldest examples of the use of nutrition
+49:27 to treat a condition of the nervous
+49:30 system that can be incredibly
+49:31 debilitating even deadly yeah and the
+49:35 reality is that this literature and this
+49:38 clinical history and all of the research
+49:40 we have was the godsend that I needed to
+49:44 do the work that I'm doing otherwise I
+49:46 would have been discredited on day one
+49:49 Chris Palmer's claiming that a dietary
+49:52 change can influence schizophrenia or
+49:54 schizo affective disorder that's
+49:56 impossible and he's a quack um but the
+50:00 thing that immediately got me
+50:02 credibility was I didn't focus on it as
+50:06 diet I did a deep dive into the epilepsy
+50:10 literature so the ketogenic diet
+50:13 unbeknownst to most people was actually
+50:15 developed a 100 years ago
+50:19 1921 by a physician for one and only one
+50:22 purpose to treat epilepsy it wasn't
+50:26 developed as a weight loss diet it
+50:27 wasn't developed as the the diet that
+50:30 all human beings should
+50:32 follow and the reason it was developed
+50:34 is because of this longstanding
+50:38 observation since the time of
+50:40 hypocrates that fasting can stop
+50:44 seizures now fasting is not a healthy
+50:48 diet fasting is the process of no
+50:52 diet but so we now understand a
+50:56 tremendous amount of science most people
+50:58 think going without food is bad and they
+51:01 equate it with starvation but in fact
+51:05 when we go without food it causes
+51:07 tremendous shifts in metabolism both
+51:11 brain and body
+51:12 metabolism and it puts the body into a
+51:16 mode of autophagy and conservation of
+51:19 resources and all sorts of
+51:22 things that uh that are beneficial to
+51:25 human health and this is why fasting has
+51:27 been used as a therapeutic intervention
+51:29 in almost every culture and almost every
+51:32 religion for
+51:34 Millennia but but for the most part that
+51:37 was all thought to be religious folklore
+51:39 that that was just crazy talk and those
+51:41 those stupid people way back then you
+51:44 know thought God cured everything and so
+51:46 they fasted and they just assumed that
+51:48 they were getting better well in
+51:52 1921 one physician used intermittent
+51:56 fasting on a child with seizures and
+51:58 found that oh lo and behold this
+52:00 religious folklore stuff has something
+52:02 to it it actually worked the problem
+52:04 with fasting is that you can only fast
+52:06 for so long before you starve to death
+52:08 and that's not a very effective
+52:10 treatment and this child was ingesting
+52:14 water correct it was just food
+52:16 elimination fast food elimination so no
+52:18 special diet so it was but the problem
+52:22 with fasting for epilepsy is that as
+52:24 soon as people start eating a normal
+52:26 diet again there seizures usually come
+52:28 right back often times with a Vengeance
+52:31 and so it can be a good short-term
+52:33 intervention uh you know the the fasting
+52:35 can take a few days because it can take
+52:37 a few days to get
+52:39 ketosis um and then you can get some
+52:41 relief from chronic seizures but it's
+52:44 not a good long-term treatment because
+52:47 again people will starve to death as
+52:49 soon as they start eating seizures come
+52:51 back so it was actually Dr Russell
+52:53 Wilder at the Mayo Clinic who developed
+52:56 the enic diet with one and only one
+52:59 purpose he wanted to see can we mimic
+53:02 the fasting State using this special
+53:07 diet to see if it might stop seizures
+53:10 long term and lo and behold it worked it
+53:15 uh you know early results were
+53:16 extraordinarily positive 50% of patients
+53:19 who use the ketogenic diet became
+53:21 seizure-free and another 35% had a 50%
+53:26 or greater reduction in their seizure
+53:28 frequency so about 85% efficacy rate
+53:31 sorry to interrupt I I didn't mean to do
+53:33 that there the um it was it just for
+53:35 Pediatric epilepsy or for adult epilepsy
+53:38 as well so back in the 1920s we didn't
+53:40 have many anti-epilepsy treatments and a
+53:42 lot of adults were struggling as well so
+53:44 they were using it on anybody who would
+53:46 do the
+53:47 diet um by the
+53:50 1950s Pharmaceuticals were coming out
+53:52 and we had many more anti-convulsant
+53:54 treatments and there's no question they
+53:57 work for a lot of people that's great
+54:00 and taking a pill is so much easier than
+54:02 doing this diet so the diet pretty much
+54:05 fell out of favor and nobody was using
+54:07 it from the 1950s to about the 70s but
+54:10 lo and behold even to this day people
+54:14 with epilepsy about 30% don't respond to
+54:18 the current treatments that we have
+54:19 available 30% will have treatment
+54:21 resistant epilepsy which means they
+54:23 continue to have seizures no matter how
+54:25 many anti-com volants are taking even if
+54:28 they've had brain surgery it just
+54:30 doesn't stop their
+54:31 seizures and so in the 1970s the
+54:34 ketogenic diet was resurrected at John's
+54:36 Hopkins for these treatment resistant
+54:38 cases and lo and behold it works not for
+54:42 all of them but it works and about uh
+54:45 about
+54:46 onethird become seizure free and these
+54:49 are people who've tried everything and
+54:51 nothing's working so one third becomes
+54:52 seizure-free another third get a
+54:55 clinical benefit meaning a 50 % or
+54:57 greater reduction in their seizure
+54:58 frequency and the other third it doesn't
+55:00 seem to work it's not always clear if
+55:03 that's because of non-compliance or if
+55:05 that's because the the diet's just not
+55:07 working but about a third a thirdd a
+55:09 third seizure Freedom reduction in
+55:12 seizures or it just doesn't work um and
+55:16 so the reality the the godsend for me is
+55:19 that we have Decades of Neuroscience
+55:21 research on the ketogenic diet and what
+55:23 it is doing to the brain we know that
+55:26 the ketogenic diet diet is influencing
+55:28 neurotransmitter levels in particular
+55:30 glutamate Gaba adenosine it changes
+55:33 calcium channel regulation uh and
+55:36 calcium levels which is really important
+55:38 in the function of cells uh it changes
+55:41 gene expression it it reduces brain
+55:44 inflammation it changes the gut
+55:46 microbiome and there are you know gut
+55:48 microbiome is a huge topic right now and
+55:50 there are some researchers who argue
+55:52 that is the primary benefit of the
+55:53 ketogenic diet it's changing the gut
+55:55 microbiome and beneficial
+55:57 ways um so it's doing a lot of things it
+56:00 obviously improves insulin resistance uh
+56:03 lowers glucose levels lowers insulin
+56:06 levels which improves insulin
+56:09 signaling the key
+56:11 for my research that I've
+56:15 outlined the real magic is that this
+56:19 diet stimulates two processes that
+56:22 relate to mitochondria it stimulates a
+56:25 process called mitophagy
+56:27 which is getting rid of old and
+56:29 defective mitochondria and replacing
+56:31 them with new ones and it also
+56:33 stimulates a process called
+56:34 mitochondrial
+56:35 biogenesis which means that after people
+56:38 have done the ketogenic diet for a while
+56:41 months or years many of their cells in
+56:45 their bodies and brains will have more
+56:48 mitochondria and those mitochondria will
+56:51 be healthier and I believe that is the
+56:56 reason the ketogenic diet is such a
+56:58 powerful treatment not only for epilepsy
+57:01 but also for people with chronic mental
+57:04 disorders would you mind listing off a
+57:07 few of the mental disorders um and I
+57:10 know uh this is not meant to be inside
+57:12 Ball but we should distinguish between
+57:14 psychiatric disorders and
+57:16 neurological uh symptoms and diseases
+57:19 you know that the fields of Psychiatry
+57:22 and neurology hopefully someday will
+57:23 just emerge but for instance typically
+57:26 if somebody
+57:27 is presenting with something that looks
+57:29 like Alzheimer's dementia they'll talk
+57:31 to a neurologist whereas if somebody is
+57:34 presenting with symptoms like
+57:35 schizophrenia bipolar they'll talk to a
+57:36 psychiatrist but if you wouldn't mind um
+57:39 wearing a dual hat could you just
+57:41 quickly list off some of the neurologic
+57:45 and psychiatric disorders for which
+57:48 ketogenic or let's just say nutrition
+57:50 changes have been shown to improve
+57:52 symptoms significantly and then maybe we
+57:54 can dive into a couple of these as well
+57:56 as get more deeply into these two very
+57:58 interesting aspects of mitochondrial
+58:01 function and repair and turnover yeah
+58:04 the so the field you know in terms of
+58:06 nutritional Psychiatry it's a broad
+58:08 field and it's in its infancy is the
+58:11 real answer if you're looking for
+58:13 randomized controlled trials documenting
+58:15 efficacy in large numbers of patients
+58:19 with these disorders we don't have them
+58:22 they're underway now but we don't have
+58:24 them yet what we do have our um case
+58:28 studies we have a lot of
+58:32 mechanistic um science papers by some of
+58:35 the leading neuroscientists and
+58:37 psychiatrists in the world and
+58:38 neurologists in the world um kind of
+58:41 outlining this is everything we know
+58:43 that the ketogenic diet is doing these
+58:45 are the problems in the brains of people
+58:48 with these chronic mental or
+58:49 neurological disorders so we know that
+58:51 they should work but but the disorders
+58:54 range from chronic depression
+58:57 to we've got we've got a trial underway
+59:01 for
+59:03 PTSD we've got one actually decent pilot
+59:08 trial from the National Institutes of
+59:10 Health for the ketogenic diet for
+59:12 alcohol use disorder of all things and
+59:15 we can go into that a little more we've
+59:17 got a couple of pilot Trials of the
+59:19 ketogenic diet for Alzheimer's disease
+59:22 we've got and those are randomized
+59:24 controlled trials we've got case studies
+59:28 of the ketogenic diet for chronic
+59:30 depression bipolar disorder and
+59:33 schizophrenia the largest study that
+59:35 we've got in that mental health sphere
+59:38 is a pilot study of 31 patients admitted
+59:42 to a French
+59:43 hospital um
+59:47 the 28 of those patients were able to do
+59:50 the diet and stay on the diet uh so 10%
+59:54 off the bat non-compliant couldn't do
+59:57 the diet so we need to include that but
+59:59 of the 28 patients who were able to do
+60:01 and these are 28 patients with treatment
+60:03 resistant mental disorders chronic
+60:04 depression bipolar and
+60:06 schizophrenia um of the patients who
+60:09 were able to do the ketogenic diet 100%
+60:11 had at least some improvement in
+60:13 symptoms 46% had remission of illness
+60:18 remission of illness that does not
+60:20 happen with current treatments and
+60:25 64% I think were discharged on less
+60:28 medicine than they went into the
+60:30 hospital on so it wasn't that the the
+60:34 the people were prescribing more
+60:35 medicine and that's why it was they were
+60:38 being discharged on less
+60:40 medication we've got at least again a
+60:43 lot of the the hardcore scientists are
+60:45 going to say show us the randomized
+60:47 controlled trials with hundreds of
+60:49 patients and we've got five randomized
+60:52 control trials underway now uh funded
+60:56 Prim through
+60:57 philanthropy
+60:59 um I can tell you that you know we've
+61:03 talked about that one index patient but
+61:05 at this point I have now treated dozens
+61:08 of patients and I've heard from hundreds
+61:10 of patients who've been treated by other
+61:13 clinicians
+61:14 researchers or I've just heard from
+61:16 patients from around the world who have
+61:18 shared stories of complete remission of
+61:23 long chronic mental dis disorders like
+61:27 bipolar disorder and
+61:29 schizophrenia off of psychiatric meds
+61:32 some of them not all of them but some of
+61:33 them are able to get off all psychiatric
+61:35 meds and remain in
+61:39 remission again I
+61:42 think I didn't say this before but it's
+61:45 really important to mention for people
+61:47 who might be unfamiliar with the mental
+61:49 health field and its connection with
+61:52 epilepsy the reason that's it's such an
+61:55 important connection is that we use
+61:57 epilepsy treatments in psychiatric
+61:59 patients every day in tens of millions
+62:01 of people so a lot of people don't know
+62:05 this but I'm I'll list off some names
+62:08 that a lot of your listeners may have
+62:10 heard of and they probably know them as
+62:12 psychiatric drugs but in fact these are
+62:14 epilepsy drugs depote tegral lamal
+62:18 Topamax Neurontin or Gabapentin Valium
+62:21 clopin
+62:23 Xanax those are all medications that
+62:26 stop seizures and many of them were
+62:29 developed initially for seizures but we
+62:34 in the mental health field quickly steal
+62:36 them and start using them in tens of
+62:38 millions of people even if they're off
+62:40 label so that means we don't have
+62:42 research studies documenting that
+62:44 they're effective but we go ahead and
+62:46 use them anyway because the reality is
+62:49 far too many patients aren't getting
+62:51 better with the FDA approved treatments
+62:53 that we do have to offer so
+62:55 psychiatrists are just winging it in
+62:57 some cases and we're just throwing
+62:58 whatever we can at them and we
+63:01 absolutely include epilepsy treatments
+63:03 so in many ways using the ketogenic diet
+63:06 as a treatment for serious mental
+63:07 disorders is nothing new at all it's an
+63:10 established evidence-based treatment for
+63:12 epilepsy we use evidence-based
+63:14 treatments for epilepsy across the board
+63:17 for a wide range of mental disorders and
+63:20 so in many ways that's all I'm doing
+63:22 with the ketogenic diet it just happens
+63:24 to be a diet
+63:26 I love it I love it and I should say I
+63:29 love it
+63:30 because we had a guest on here early
+63:33 days of the podcast he's a colleague of
+63:35 mine at Stanford he's a bioengineer and
+63:37 a psychiatrist phenomenal scientist and
+63:40 psychiatrist um Carl dier off who won
+63:42 the Lasker prize and so so on and so
+63:44 forth and he made a a really important
+63:46 point which should have been obvious to
+63:48 me but wasn't um until he said it which
+63:51 was you know the the
+63:53 psychiatrist has tools just like the
+63:55 surgeon has tool tools but the tools are
+63:58 language and observing behavior um you
+64:01 know those are the dissection tools for
+64:03 what's going on in someone's brain and
+64:05 then as a neuroscientist you know I'm
+64:07 familiar with the neurotransmitters and
+64:08 neuromodulators and you mentioned that
+64:12 you know and there are these tools of of
+64:15 you know altering brain chemistry which
+64:18 are of the sorts of drugs you just
+64:19 listed off or anti-depressants or antis
+64:21 psychotics that fall into these major
+64:23 bins of adjusting dopamine or adjusting
+64:25 serotonin or some combination of
+64:27 dopamine serotonin epinephrine adenosine
+64:29 and on and on and on and it seems to me
+64:33 it's um it's an incredible field but
+64:35 that the field is still very much in its
+64:37 infancy that it wasn't but a hundred
+64:39 years ago that um people were measuring
+64:42 bumps on the head as a way to diagnose
+64:43 you know phenology and um that there's
+64:46 still so much to learn and so when I
+64:48 hear you say you know adjusting
+64:49 nutrition or putting people into a
+64:51 ketogenic state or even just eliminating
+64:53 highly processed food sugars Etc taking
+64:55 care of metabolic syndrome and then
+64:57 observing tremendous relief in uh
+64:60 clinical syndromes of or symptoms rather
+65:03 of psychiatric disorders it makes
+65:05 perfect sense to me it's yet another
+65:07 dissection tool and a a tool for
+65:10 altering brain chemistry I think that if
+65:13 I think about the landscape the sort of
+65:14 Sociology out there of uh again it there
+65:17 seem to be these bins like a third of
+65:19 people saying of course you know diet
+65:20 and exercise and social connection and
+65:22 limiting stress like that's the good
+65:24 stuff that's the stuff that we know
+65:26 really works and then about a third of
+65:27 people are sort of unclear and then a
+65:28 third of people think well if it's not a
+65:31 prescription drug then it just has no
+65:33 place in medicine and hopefully that's
+65:35 changing um and certainly the work that
+65:37 you're doing is is going to be important
+65:39 in in that that transition that I think
+65:42 we will see I'd like to talk about
+65:46 uh mitophagy and mitochondrial
+65:49 biogenesis I think um most people learn
+65:52 that the mitochondria are the energy um
+65:54 factories of cells and that indeed they
+65:56 are um as a neuroscientist what I know
+65:58 about them is that they are present
+65:60 everywhere in neurons not just in the
+66:02 so-called cell body but you can find
+66:03 mitochondrian in the furthest little
+66:06 bits of neurons and neurons can be quite
+66:08 big very large in fact meters long or
+66:11 more in some cases and some species
+66:13 including us depending on how tall
+66:14 somebody is it could be many meters or
+66:16 several meters rather
+66:18 um and that mitochondria do a a lot of
+66:22 stuff besides just produce energy
+66:24 because I think people hear mitochondria
+66:25 energy and they think oh so these
+66:26 patients felt better they lost weight
+66:28 they have more energy and then they're
+66:29 doing better but here we're talking
+66:31 about remission of auditory
+66:33 hallucinations people feeling uh Su you
+66:36 know suicidal and then changing their
+66:39 diet and feeling like life is something
+66:40 they can deal with and maybe even
+66:42 function extremely well and Etc so maybe
+66:45 we could just talk about mitochondria
+66:47 for a moment and then talk about these
+66:48 two major effects what are some of the
+66:50 other things that mitochondria are
+66:52 important for uh in neurons and um and
+66:55 maybe other cells of the brain because
+66:57 as a access point for all this I think
+66:60 it would be great if people could learn
+67:01 a little mitochondrial biology yeah no
+67:04 it's so I guess the first thing that
+67:06 I'll say is
+67:08 that you know this field is one of the
+67:12 most Cutting Edge fields in medicine
+67:16 right now um 20 years ago or so I think
+67:21 the majority of research scientists
+67:24 thought of mitochondria as nothing more
+67:26 than little
+67:27 batteries they they take food and oxygen
+67:31 and turn it into ATP and that's really
+67:33 important yeah we get that but they're
+67:35 they're just little batteries that's all
+67:37 they are um and so one of the reasons
+67:41 that
+67:43 this work is so important is it is
+67:47 because it combines Cutting Edge
+67:48 research in the metabolic field and the
+67:52 Aging field and we can start to par it
+67:56 with the mental health and neurological
+67:58 health field
+68:00 so mitochondria you know one one
+68:04 scientist gave me this analogy he said
+68:07 if you think of the cell as a computer a
+68:10 lot of people think of mitochondria as
+68:12 the power cord to that computer because
+68:13 they're providing the power and they are
+68:15 in fact the power cord to that
+68:18 computer but actually their real
+68:20 function is the motherboard of that
+68:22 computer so mitochondria are directing
+68:25 and alloc ating resources throughout a
+68:27 cell that is their primary function and
+68:30 then they happen to be powerhouses as
+68:32 well and so to to give some clear
+68:35 examples mitochondria play a direct role
+68:38 in the production and release and
+68:41 regulation of some really key
+68:44 neurotransmitters including serotonin
+68:47 dopamine glutamate Asal
+68:50 choline um those are pretty powerful
+68:53 neurotransmitters yeah I would call
+68:55 those I would consider those the I know
+68:57 you listed more than three but uh the
+68:59 sort of primary colors of
+69:01 neurotransmission yes you know any one
+69:03 of those in excess or deficiency is
+69:06 going to have profound negative effects
+69:09 on a nervous system or it's going to
+69:11 alter the way that people and animals
+69:13 feel think move remember Etc and so as
+69:17 part so mitochondria are providing both
+69:20 some of the building blocks if you will
+69:23 for some of those molecules they're part
+69:25 of the kreb citric acid cycle some of
+69:28 the some of the intermediate products
+69:30 actually go into making those
+69:32 neurotransmitters much more importantly
+69:34 mitochondria provide the energy for the
+69:37 production of those neurotransmitters
+69:39 and
+69:40 fascinatingly mitochondria are directly
+69:42 related to the release of
+69:45 neurotransmitters ATP alone is not
+69:48 enough there have been some research
+69:50 studies that have actually found that
+69:52 mitochondria move along the membrane
+69:56 of the synapse to release batches of
+69:60 vesicles of
+70:02 neurotransmitters and that if the
+70:03 mitochondria are removed from the
+70:06 synapse and researchers flood that cell
+70:10 with
+70:10 ATP neurotransmitters usually are not
+70:13 getting released mitochondria are doing
+70:17 other things we don't entirely even
+70:20 understand what all they're doing or how
+70:21 they're doing it but they're doing other
+70:24 things than just providing the power
+70:28 another really important example is that
+70:30 mitochondria are actually the primary
+70:33 Regulators of
+70:35 epigenetics if you look at any one
+70:37 factor so one study actually found that
+70:39 they're responsible for the expression
+70:42 of about 60% of the genes in a
+70:47 cell and so and mitochondria do this
+70:50 through a lot of ways that have been
+70:51 known for years and sometimes decades so
+70:54 mitochondria are directly related to the
+70:56 levels of reactive oxygen species in a
+70:59 Cell they are managing calcium
+71:02 regulation in cells um and we know that
+71:05 those things play a role in epigenetic
+71:08 expression we know the levels of ATP to
+71:10 ADP or also play a role um and
+71:14 mitochondria are doing those things but
+71:17 it turns out mitochondria actually doing
+71:19 much more sophisticated things than even
+71:21 those in terms of gene expression
+71:23 mitochondria at least play a role in all
+71:26 of the aspects of the human stress
+71:29 response so um when humans are stressed
+71:32 either physically or
+71:34 psychologically uh you know there are
+71:37 several things that happen um increased
+71:40 cortisol increase adrenaline
+71:43 noradrenaline uh inflammation and gene
+71:46 expression in particular in the
+71:47 hippocampus occur with the stress
+71:50 response and one group of researchers
+71:52 actually genetically modified
+71:54 mitochondria in four different different
+71:55 ways and found that all of the stress
+71:58 response all those four buckets of
+72:01 stress response were impacted in one way
+72:03 or
+72:04 another implying that mitochondria are
+72:07 somehow playing a role in those in terms
+72:11 of it their role in cortisol we know
+72:14 that mitochondria actually have the
+72:17 enzyme required for the synthesis of
+72:20 steroid hormones so that includes
+72:23 cortisol estrogen testosterone and
+72:25 progesterone some names that maybe
+72:27 everybody's heard of and uh so that
+72:31 means that if mitochondria are in short
+72:35 supply or dysfunctional the production
+72:38 of those hormones may become
+72:43 disregulated um mitochondria play a
+72:46 direct role in inflammation and they
+72:49 turn the
+72:51 inflammatory system both on or they at
+72:55 least play a and turning the
+72:56 inflammatory system both on and off I
+72:59 think I'm not going to be able to quote
+73:00 the exact study and author but one paper
+73:03 in cell actually identified mitochondria
+73:06 as the key regulator in turning certain
+73:09 inflammatory cells off and that when you
+73:11 inhibit mitochondrial function those
+73:13 cells don't turn off that mitochondrial
+73:16 levels of reactive oxygen species are a
+73:19 key
+73:20 signaling process to turn the
+73:23 inflammatory C process off
+73:26 another study found that macras is so
+73:29 macrophases are an important immune cell
+73:32 that play a role in healing so if you
+73:34 cut yourself your your body will get you
+73:37 know send inflammation that way and uh
+73:40 and send immune cells that way to try to
+73:43 heal your skin and macroasia play an
+73:46 important role in that healing one group
+73:48 of researchers tried to figure out how
+73:51 do macras know to switch between the
+73:54 different phases of wound healing
+73:57 because the macrophases do different
+73:58 things in the different phases of wound
+74:01 healing and the conclusion of all of
+74:03 their research was that it's
+74:05 mitochondria mitochondria are sending
+74:08 the essential signals that change the
+74:11 state of the macroasia to induce these
+74:15 different phases of wound healing so so
+74:18 I've just talked about
+74:21 neurotransmitters hormones epigenetic
+74:23 expression inflammation
+74:26 and for anybody familiar with the mental
+74:29 health
+74:30 field they know these are like some of
+74:34 the key variables that researchers have
+74:37 been struggling with for decades trying
+74:40 to figure out how do these fit together
+74:43 we know that all of the those
+74:45 buckets can be disrupted in people with
+74:49 mental
+74:51 disorders and our field has struggled to
+74:54 understand but how how do they fit
+74:56 together how can we make sense of this
+74:60 disruption and I believe once you
+75:03 understand the science of
+75:06 mitochondria you can actually connect
+75:08 all of the dots of the mental illness
+75:11 puzzle I'd like to take a brief break
+75:13 and thank our sponsor insid tracker
+75:16 insid tracker is a personalized
+75:18 nutrition platform that analizes data
+75:20 from your blood and DNA to help you
+75:22 better understand your body and help you
+75:23 reach your health goals I've long been a
+75:25 believer in getting regular blood work
+75:27 done for the simple reason that many of
+75:29 the factors that impact your immediate
+75:31 and long-term Health can only be
+75:32 analyzed from a quality blood test the
+75:34 problem with a lot of blood and DNA
+75:36 tests out there however is that you get
+75:38 data back about metabolic factors lipids
+75:40 and hormones and so forth but you don't
+75:42 know what to do with those data inside
+75:44 tracker solves that problem and makes it
+75:46 very easy for you to understand what
+75:48 sorts of nutritional behavioral maybe
+75:51 even supplementation based interventions
+75:53 you might want to take on in order to
+75:55 just the numbers of those metabolic
+75:57 factors hormones lipids and other things
+75:59 that impact your immediate and long-term
+76:00 Health to bring those numbers into the
+76:02 ranges that are appropriate and indeed
+76:04 optimal for you if you'd like to try
+76:06 insid tracker you can visit insid
+76:08 tracker.com huberman to get $200 off an
+76:11 ultimate plan or 34% off the entire site
+76:15 as a special Black Friday deal now
+76:17 through the end of November again that's
+76:19 insid tracker.com huberman and use the
+76:21 code huberman at checkout super
+76:24 interesting little subcellular goodies
+76:27 these mitochondria are I I um I come
+76:31 from a field where people are often
+76:33 divided into lumpers and Splitters and
+76:36 um I'm somewhere in between um for those
+76:39 of you who don't know lumpers are people
+76:40 that like to make things really simple
+76:42 lists of no more than three functions or
+76:45 dividing brain areas into no more than
+76:47 three Splitters of people that like to
+76:48 subdivide into a ton of detail um
+76:52 there's a history of scientists being
+76:53 Splitters in order to be able to name
+76:55 things after themselves because you know
+76:57 there's more territory to go around if
+76:59 you're splitting than if you're lumping
+77:01 um but we are doing neither here what
+77:03 what I'm hearing is that mitochondria in
+77:07 addition to being important sources of
+77:09 energy production and output in cells
+77:12 which of course they are um probably
+77:15 have other roles and that maybe maybe
+77:18 someday what we call mitochondria will
+77:21 actually be two or three different
+77:22 little subcellar organel like there may
+77:24 be little bits in there are controlling
+77:25 gene expression and little bits in there
+77:27 that are controlling neurotransmitter
+77:29 production at least for now that the
+77:31 name is mitochondria and thank you by
+77:33 the way for um illustrating some of the
+77:35 other things that they do because um in
+77:38 the landscape of Science Education uh
+77:40 oftentimes people will think okay energy
+77:42 production there'll be a picture or a
+77:44 cartoon of mitochondria like flexing its
+77:45 muscles people go okay energy
+77:47 mitochondria Mighty mitochondria and
+77:49 then they'll think oh you know they're
+77:50 just sort of like a dumb jock portion of
+77:52 the cell right they're not doing
+77:53 anything sophisticated and everything
+77:55 you listed off is that they are doing
+77:58 many sophisticated intricate things
+78:00 within cell so I think how things are
+78:03 cartooned and discussed actually has an
+78:05 impact and not just on the general
+78:06 public but on the medical field and on
+78:08 the science Fields anyway that's more
+78:10 science sociology but now that um
+78:13 everyone is well aware that mitochondria
+78:15 are doing a large number of very
+78:17 important things in a very regulated way
+78:21 let's talk about mitophagy you know a
+78:22 few years ago because uh a Nobel Prize
+78:24 was given for autophagy sometimes called
+78:27 autophagy look people you can say it
+78:29 either way people know hopefully what it
+78:31 means is more important which is the
+78:33 gobbling up of One's Own cells that are
+78:36 dead or injured or um and this idea of
+78:40 autophagy of cells uh being eaten up or
+78:45 within a system nervous system or other
+78:47 system um has come up again and again I
+78:50 actually wasn't aware that mitophagy
+78:53 could be such an important lever so tell
+78:55 us about mitophagy which I have to
+78:57 presume is the um intentional or not
+79:01 gobbling up of mitochondria presumably
+79:04 to replace them with newer healthier
+79:06 mitochondria is that right it is so in
+79:08 and in many ways mitophagy is a subset
+79:11 of
+79:12 autophagy um but it is it's got its own
+79:15 name because it is specific to
+79:17 mitochondria there do appear to
+79:20 be some unique Regulators of mitophagy
+79:24 compared to autophagy more broadly
+79:27 mitochondria actually are playing a a
+79:29 role in autophagy
+79:31 itself um and this makes sense because
+79:34 one of so the global picture of
+79:37 autophagy is stimulated by fasting
+79:40 States or fasting mimicking States so
+79:44 when your body senses that you don't
+79:47 have enough food it actually hunkers
+79:51 down and starts to recycle
+79:56 dead old
+79:58 Parts um in this kind of carefully
+80:01 orchestrated way and it takes them to
+80:04 lomes they get degraded and then those
+80:08 degradation products get used for either
+80:11 energy or to build new things autophagy
+80:14 is always
+80:15 occurring um at a low level but you can
+80:18 really hyper stimulate the process
+80:21 through fasting calorie restriction
+80:23 fasting mimicking diets other things and
+80:26 this is why fasting and fast you know
+80:28 calorie restriction is so kind of such
+80:30 Hot Topics in the medical field now is
+80:33 because we they've been shown to induce
+80:35 longevity and we think it's probably
+80:37 through that process that you're you're
+80:40 stimulating the body
+80:42 to um kind of become lean and
+80:48 conservative in terms of its allocation
+80:51 of
+80:52 resources and the body doesn't just
+80:55 destroy the healthiest tissue along with
+80:57 the old dead stuff it has these
+80:59 processes that identify the old and
+81:01 defective Parts first and they go first
+81:04 and that's what's beautiful about the
+81:06 whole thing and that's why fasting is so
+81:09 important so
+81:11 mitophagy um we know plays a really
+81:15 important role because
+81:18 uh so there's this term called
+81:20 mitochondrial
+81:22 dysfunction which some researchers are
+81:24 actually wanting to get rid of and move
+81:26 away from because as you just said
+81:28 mitochondria do so many different things
+81:30 and different mitochondria even within
+81:32 the same cell may very well be
+81:33 specializing in different tasks and
+81:36 mitochondria from one cell to another
+81:37 are sometimes doing very different
+81:39 things like not all mitochondria can
+81:41 produce cortisol that's specific to
+81:44 specific
+81:46 cells um where those genes are getting
+81:49 turned on so it's not like all
+81:50 mitochondria are producing cortisol just
+81:53 the ones in your adrenal GL for instance
+81:55 are producing
+81:57 cortisol um but there is this term
+82:00 mitochondrial dysfunction and it has
+82:04 long been known for
+82:06 decades that mitochondrial dysfunction
+82:09 is associated with everything that ails
+82:12 us
+82:14 essentially so um in the
+82:18 1950s we had a Theory of Aging that was
+82:22 based on reactive oxygen species
+82:25 and that essentially and that's where
+82:27 all the inflammation is bad for you
+82:29 comes from and where all the um noise
+82:33 about
+82:34 antioxidants yes like in the 90s I was
+82:37 like it contains antioxidants not to say
+82:39 antioxidants are bad but they are
+82:40 certainly not the be all end all of
+82:42 Health they are not but that's exactly
+82:44 where that research came from is that
+82:46 researchers were narrowing in on these
+82:49 reactive oxygen species are highly
+82:52 highly correlated with all of the
+82:55 diseases of aging and poor health
+82:58 outcomes turns out they're also highly
+83:00 highly correlated with all chronic
+83:03 mental disorders
+83:05 interestingly and so researchers used
+83:08 antioxidants to see if well maybe if we
+83:11 can stop somehow tame these reactive
+83:13 oxygen species will improve health
+83:15 outcomes doesn't seem to work by the
+83:18 1970s our understanding of mitochondria
+83:20 and their role in the production of
+83:22 reactive oxygen species expanded and
+83:24 that to the mitochondrial Theory of
+83:26 Aging so in the 1970s we had this
+83:29 mitochondrial Theory of Aging based
+83:31 primarily and exclusively on reactive
+83:33 oxygen
+83:35 species fast forward a couple of decades
+83:37 that was disproven because we now know
+83:39 reactive oxygen species aren't all bad
+83:42 they actually serve a signaling process
+83:44 they're a normal part of human
+83:46 functioning and cellular function so
+83:48 they're not all bad but we still know
+83:51 high levels of reactive oxygen species
+83:53 are bad for you
+83:55 fast forward to just I think maybe last
+83:58 year with this expanded role of all of
+84:01 the different things mondria are doing
+84:04 so David
+84:05 Sinclair uh published a p paper in one
+84:08 of the cell journals I think uh saying
+84:11 that oh mitochondria are actually the
+84:13 unifying link of everything that we know
+84:15 about
+84:16 aging mitochondria are the cause or
+84:20 defective mitochondria or defective
+84:22 mitochondrial function mitochondrial dis
+84:25 dysfunction is possibly the unifying
+84:28 cause of aging and all of the Aging
+84:31 Related
+84:33 Disorders um so
+84:36 mitophagy is trying to address all that
+84:39 is trying to say okay this is bad we
+84:41 don't want defective mitochondria and
+84:43 how can we get rid of old ones or
+84:45 defective ones and and replace them with
+84:48 new
+84:49 ones
+84:51 and I think the most powerful signal
+84:55 and tool that we have right now is in
+84:59 fact related to diet it's calory
+85:03 restriction that is the oldest
+85:07 truest kind of best proven way to
+85:11 prevent Aging in a wide variety of
+85:13 animal
+85:14 species fasting and intermittent fasting
+85:18 and again you can only do those things
+85:20 for so long and then fasting mimicking
+85:23 diets um can also stimulate this process
+85:27 of mitophagy before we talk about
+85:30 mitochondrial biogenesis um if and I
+85:35 certainly accept the idea that
+85:37 mitochondria are extremely important in
+85:40 physical health and mental health that's
+85:42 for me is is a straightforward uh
+85:44 conclusion at this point based on what
+85:46 you've said what I've read elsewhere
+85:50 Etc and if various diets including
+85:54 ketogen diet including fasting reducing
+85:57 sugar intake Etc can assist in
+85:59 mitochondrial function and mitophagy and
+86:02 that's at least one of the levers by
+86:04 which diet can positively impact mental
+86:07 health and physical
+86:09 health can we conclude that there's
+86:12 something special about low blood
+86:14 glucose in the brain right I mean that
+86:17 the the sort of common pathway of all of
+86:19 those things fasting ketogenesis for
+86:22 some people maybe they for maybe some
+86:24 people managed have great insulin
+86:26 management so just removing sweets you
+86:28 know refined sugars you know brings down
+86:31 their blood glucose level substantially
+86:33 they don't need to go on a ketogenic
+86:34 diet in order to relieve a low-level
+86:36 depression or something like that seems
+86:37 like the the common theme Here is that
+86:41 glucose levels in the brain need to be
+86:43 reduced which for me is surprising
+86:47 because neurons love glucose I mean
+86:51 there are some really nice studies one
+86:52 that I can think of um recently that was
+86:54 publishing neuron if you just look at
+86:55 the tuning of a neuron how well a neuron
+86:57 in the brain represents some visual
+87:00 image in the environment in terms here
+87:03 we can just generalize in saying more
+87:05 action potentials more electrical
+87:06 signals from the neuron generally
+87:07 correlates with better High Fidelity
+87:10 representation it's like sort of you if
+87:12 everyone time someone says shout and
+87:14 then someone shouts the neuron is like
+87:16 the one responding to the the order and
+87:18 these neurons just when there's high
+87:19 glucose they are faithful
+87:22 representatives of what's out there in
+87:23 the world but then when you fast an
+87:25 animal they become less faithful
+87:27 representatives of what's out there and
+87:30 yet when I've done intermittent fasting
+87:32 and I do a kind of modified version of
+87:33 it my mental Clarity is far better than
+87:35 when I've had a big bowl of pasta
+87:37 probably for other reasons related to
+87:39 serotonin and tryptophan and so I think
+87:43 um for the typical listener out there
+87:45 after to imagine it's got to be a little
+87:46 confusing right we hear neurons love
+87:48 glucose they live on glucose and here
+87:51 we're saying let's deprive them of some
+87:53 glucose or let's just bring glucose
+87:55 levels down or let's switch the fuel
+87:57 source of the brain from glucose to
+87:60 ketones and now the brain really works
+88:03 the way it's supposed to so this raises
+88:05 a little bit of a just so story question
+88:07 like why would it be the case that
+88:10 neurons love glucose and yet if there's
+88:12 too much glucose around they become sick
+88:15 um and of course with any uh why would
+88:19 it be story as I always say you know I
+88:20 wasn't consulted at the design phase and
+88:22 I'm going to presume that you weren't
+88:24 consulted the design pH either and that
+88:26 if any of us say that we are then we are
+88:27 probably the patients that need
+88:29 evaluation so um I think there's a name
+88:31 for that right there's delusion right
+88:33 okay go my first correct clinical
+88:34 assessment of myself so um how do I get
+88:39 my head around this right you've got me
+88:40 sold on mitochondria not that I needed
+88:42 to be sold but that's an easy like yes
+88:45 yes absolutely yes the idea that diet
+88:47 can impact mental health and physical
+88:48 health yes absolutely by way of
+88:50 mitochondria at least in part great but
+88:53 then neurons low glucose so what's going
+88:56 on or what do you think is going
+88:60 on
+89:02 I am not
+89:04 convinced
+89:06 that
+89:09 glucose is the real
+89:11 story
+89:13 glucose May in fact be a
+89:16 symptom so we know that we know that
+89:19 parts of the brain you know there was a
+89:21 there been a couple of studies that just
+89:23 came out in the last couple of weeks I
+89:25 think um documenting that actually
+89:29 asites in the
+89:31 hypothalamus play a key role in glucose
+89:35 regulation throughout the
+89:38 body and uh and it appears to be a
+89:41 metabolic role which in my mind implies
+89:47 that the mitochondria in those asites
+89:49 are probably playing a key role because
+89:52 we know mitochondria play a key key role
+89:55 in sensing glucose levels they play a
+89:58 key role in the release of insulin from
+90:01 the
+90:03 pancreas but mitochondria in the brain
+90:07 is also playing a role in kind of
+90:11 balancing how much glucose is
+90:14 around
+90:17 and so it's it's a difficult question
+90:21 because I think in some cases high
+90:23 glucose levels are actually a
+90:26 symptom of metabolic dysfunction
+90:29 somewhere in the body or
+90:31 brain and when I think about what does
+90:33 that
+90:36 mean in my mind most of the evidence
+90:40 currently is pointing to mitochondrial
+90:43 dysfunction somewhere in the body or
+90:47 brain that is the most likely cause of
+90:50 that disregulation of glucose
+90:53 levels um
+90:56 but we know that if you consume massive
+91:01 amounts of junk food sugar and other
+91:04 things that you can get disregulation of
+91:08 glucose
+91:12 levels the the conundrum though is that
+91:15 that's not a universal response and what
+91:18 about the typical person like I've never
+91:20 really liked junk food that much maybe
+91:21 as a kid I can recall it liking candy
+91:24 but I was a sandwich for lunch person
+91:26 for a long time and as I've changed that
+91:28 out for salad and uh maybe a small piece
+91:32 of meat with my salad or something like
+91:34 that I feel far better during the day
+91:36 far more alert but I do eat
+91:37 carbohydrates I eat starches typically
+91:39 at night but I tend to do some very hard
+91:41 training at some point during the day so
+91:43 I imagine I have some glycogen to repack
+91:45 okay that's me I only mention that
+91:47 because I'm not in ketosis as far as I
+91:50 know I haven't unless you brought the
+91:52 the strips I haven't uh done the blood
+91:54 glucose test today
+91:56 um so what about the the typical person
+91:59 who's an omnivore eating um you know
+92:02 some rice some pasta pasta salads you
+92:05 know people that are that are eating not
+92:08 junk food massive amounts of sugar but
+92:10 have blood glucose that's in kind of
+92:12 moderate range do you think and here
+92:15 feel free to speculate do you think that
+92:17 those people might feel far better or
+92:21 even a little bit better if they were in
+92:24 lower glucose State and I asked this
+92:28 because I think there are a lot of
+92:30 people out there who suffer from
+92:31 full-blown depression but there are also
+92:32 a lot of people who suffer from like
+92:34 moodiness and feeling Not So Great
+92:37 subclinical Depression yes burnout is
+92:39 what I would call it yeah and and just
+92:41 feeling like some days are great and
+92:43 then other days they feel lousy for
+92:45 reasons they don't understand yeah um
+92:48 and those make for Less dramatic case
+92:50 studies and yet I have to assume that
+92:52 that description will net some a large
+92:55 fraction of the general
+92:57 public so the the way that I kind of
+93:01 break this field and I'm probably
+93:03 getting too nerdy right now but I kind
+93:05 of break this field into
+93:07 cause what's the actual root
+93:10 cause and what are effective treatments
+93:15 and I really see them as two separate
+93:16 things simp just because the ketogenic
+93:20 diet is an effective treatment does not
+93:24 imply that the cause of the problem was
+93:27 eating
+93:28 carbohydrates and I think that's a
+93:30 really important distinction there are
+93:33 many people who disagree with me on that
+93:35 there's no doubt about it and
+93:36 everybody's heard people say sugar is
+93:38 the cause of everything that ails you or
+93:41 carbs are the cause of everything that
+93:42 ails you if everybody does a low carb
+93:44 diet or a ketogenic diet and then they
+93:47 go to so it must be sugar that was the
+93:51 cause I don't see it as clearly black
+93:54 and white is that the calorie
+93:59 restriction ketogenic diet carbohydrate
+94:03 restriction are inducing metabolic
+94:06 changes in the brain and
+94:09 body and regardless of what the person
+94:12 was
+94:13 eating they are inducing metabolic
+94:16 changes that can be really beneficial to
+94:18 brain health so let me let me just give
+94:21 a clear black and white example of this
+94:23 and then I and then I can speak to the
+94:25 broader topic that you brought up about
+94:27 just the general population the easy
+94:30 example of the ketogenic diet being an
+94:33 effective intervention for somebody who
+94:35 was not following a bad diet is an
+94:38 infant with
+94:40 epilepsy there are lots of infants who
+94:42 have uncontrollable
+94:44 seizures they are drinking breast milk
+94:47 to the best of our knowledge that is the
+94:50 primary most beneficial food source and
+94:53 imp
+94:54 could be
+94:56 consuming now some might say well maybe
+94:58 the mother's you know what whatever I I
+95:01 don't buy that the mother's breast milk
+95:04 is in fact the the the optimal food
+95:07 source for that infant and yet that
+95:08 infant is still seizing if we put that
+95:11 infant on a ketogenic diet a lot of
+95:13 those infants seizures will stop it
+95:16 doesn't mean that the cause of the
+95:18 infant seizures was a bad diet but it
+95:21 means a dietary intervention can change
+95:24 change brain metabolism and improve
+95:27 symptoms in that person so going to your
+95:31 broader question about adults modern
+95:34 day the real answer you know there was
+95:37 just this conference in London the Royal
+95:41 College of obesity medicine or something
+95:44 like that that's not the name but it's
+95:46 something along those lines the
+95:48 conclusion of
+95:50 that
+95:52 conference that invited the greatest
+95:54 Minds in obesity medicine the
+95:57 overarching conclusion of that
+95:58 conference was we don't know what causes
+96:05 obesity it's really important that we
+96:07 sit with that we don't know what causes
+96:10 obesity they don't think excess caloric
+96:13 intake Beyond one's daily metabolic
+96:16 needs is causing
+96:18 obesity some will argue that but and and
+96:21 so some will say yes it's all energy
+96:23 balance
+96:25 but why do we have an epidemic of
+96:27 obesity ah well that's a a that's the
+96:30 gazillion dollar question and and junk
+96:34 some will say it's all the junk food but
+96:35 we had junk food in the 1970s when I was
+96:38 growing up I grew up on Kool-Aid and
+96:40 twinkies and kingdong and hoos and oh
+96:44 I'm rewatching I'm rewatching the Mad
+96:46 Men series now I love that series and
+96:48 I'm rewatching it and I I happen to know
+96:50 someone who worked on that series they
+96:51 research everything for the prop and the
+96:54 costumes everything but right down to
+96:55 diet and if you look at the the diet it
+96:57 was terrible it was mostly yes there was
+96:59 a lot of excessive amounts of drinking
+97:01 and cigarette smoking but the diets were
+97:03 terrible it was prepackaged Foods it was
+97:05 frozen dinners I mean that really came
+97:07 to prominence in the 70s and 80s um but
+97:11 uh even in the 50s and uh from what I've
+97:14 been reading even in the 30s and 40s you
+97:17 know it people were not eating grass-fed
+97:20 meat and Brazil nuts with a little bit
+97:22 of broccoli RAB on the side does not the
+97:25 typical intake um so something something
+97:29 out there or maybe multiple things are
+97:31 at play to increase obesity and at the
+97:34 end of the day I
+97:37 believe some will call this speculative
+97:40 but I actually think we've got a
+97:41 tremendous amount of evidence that
+97:43 continues to point in this direction I
+97:46 believe that mitochondria are the key to
+97:48 the Obesity epidemic that there is
+97:51 something in our environment
+97:54 so that is either our food environmental
+97:58 toxins stress levels poor sleep not
+98:02 getting adequate sunlight whatever you
+98:05 want to speculate on all all of the
+98:09 above all of those things are known to
+98:11 impair mitochondrial
+98:13 function and if if if parts of your
+98:17 brain that regulate
+98:20 metabolism and that regulate eating
+98:23 behaviors are not metabolically
+98:26 healthy it means that they will not stop
+98:29 you from eating or it means that your
+98:32 metabolism will not rise to the
+98:35 challenge of 10 Donuts um because some
+98:39 people can eat 10 donuts and go on
+98:41 staying thin and healthy although I I
+98:44 totally agree although I would um just
+98:46 like to say that it seems to me that
+98:48 compared to when I was growing up and
+98:49 again I haven't run the statistics there
+98:51 are fewer and fewer of those individuals
+98:53 around now now just as when I was
+98:55 growing up it was one or two kids in
+98:58 class that were quite overweight and
+99:01 then there were some that were mildly
+99:02 overweight but most were of healthy
+99:05 weight nowadays that's dramatically
+99:08 altered the landscape is dramatically
+99:10 altered in the other direction um it is
+99:14 rare when I encounter one of those can
+99:15 eat anything type people I know one he's
+99:18 actually an employee at Stanford he's on
+99:19 our media team at Stanford and and this
+99:21 guy I when I take him to lunch it's like
+99:24 the am he's in his uh early 70s and he
+99:26 can eat and he's incredibly lean he
+99:28 exercises a little bit but he's one of
+99:30 these
+99:31 mutants that just can eat and eat and
+99:34 eat and he's lean and he's vital and
+99:36 he's it's it's wild um and he's an
+99:39 expensive lunch um uh but those people
+99:44 are seem rare and even those kids are
+99:46 now seem rare they're getting
+99:48 increasingly rare and and that that
+99:50 leads me to think it may be epigenetic
+99:53 fact factors in the womb environment so
+99:56 that kids are actually coming out
+99:58 predisposed to obesity well let me ask
+100:01 you about that because I had a note here
+100:02 to ask this later but I'm going to
+100:03 interrupt you now in order to capture
+100:05 this moment my understanding is that
+100:09 well as everyone knows we inherit DNA we
+100:11 get genes from both of our parents and
+100:12 they mix although there are incredible
+100:14 data from Katherine Duck's Lab at
+100:16 Harvard and others showing that we
+100:18 actually have entire regions of our
+100:19 brain that carry uh neurons that are of
+100:24 purely of mom's or of Dad's DNA
+100:27 depending on the brain region this is a
+100:28 wild finding and um but it's accurate
+100:31 and this has actually been known about
+100:32 in in terms of heritability of disease
+100:35 Etc maternal DNA DNA from Mom genes from
+100:39 our mother not to place blame on Mothers
+100:42 at
+100:43 all my understanding is that the
+100:45 mitochondrial DNA come exclusively
+100:47 through the maternal side is that true
+100:50 so it's a great question and I've been
+100:52 asked this before and yeah psychiatrists
+100:54 are known for blaming mothers and some
+100:57 might say that I'm like trying to redo
+100:59 that whole thing and blame mothers again
+101:02 the you know the data or the data I'm
+101:03 not trying to blame mothers here mothers
+101:05 play an essential role um in in
+101:08 everything um but if if it is true that
+101:11 mitochondria are the Lynch pin of all
+101:13 this and maternal DNA is what determines
+101:15 the mitochondrial DNA I think it's an
+101:16 important place to look it's an
+101:18 important question and the answer is
+101:20 unequivocally no that's not the way it
+101:22 works oh well then so Vindication for
+101:24 anyone that was asserting that and so
+101:26 let me explain it so mitochondria have
+101:28 36 genes unto themselves 13 of those
+101:32 genes code for some of the mitochondrial
+101:35 Machinery of making ATP and the other 36
+101:38 play roles in um epigenetic regulation
+101:42 play roles in whole body metabolism and
+101:44 other things but so that is what you're
+101:47 inheriting from your mom is the
+101:50 mitochondria and those 36 genes for the
+101:53 most part part but the majority of
+101:57 proteins that make up mitochondria over
+102:00 I think 1300 genes that make up
+102:02 mitochondria are actually encoded in the
+102:05 nuclear
+102:06 DNA and so you inherit a copy from both
+102:09 your mother and your father so the
+102:11 majority of people who have
+102:13 mitochondrial defects or M rare
+102:16 mitochondrial
+102:17 diseases actually could inherit them
+102:20 from either mom or dad because it can be
+102:23 a defect in um the nuclear genes that
+102:28 code for proteins that make up
+102:31 mitochondria the much bigger issue when
+102:34 so when I talk about mitochondrial
+102:37 dysfunction being a primary driver of
+102:41 mental illness metabolic
+102:44 illness it's not that people inherit a
+102:48 defective mitochondrian or mitochondria
+102:52 from Mom and then that just ruins their
+102:55 life forever that's actually not the way
+102:57 it works the beautiful thing about this
+103:01 theory is that it connects all of the
+103:04 risk factors that we already know play a
+103:07 role in mental health but also metabolic
+103:11 Health Sleep disruption impairs
+103:15 mitochondria and mitochondrial function
+103:18 stress high levels of stress and Trauma
+103:20 impair mitochondrial function drug and
+103:23 alcohol use Alcohol tobac Tobacco
+103:28 definitely in terms of the smoke and uh
+103:31 marijuana THC in particular all impair
+103:34 mitochondrial function THC directly or
+103:37 or the the smoke um THC directly those
+103:41 Studies have been done and they so
+103:44 mitochondria actually have CB1 receptors
+103:48 right on them and uh and various
+103:52 researchers a couple of studies from
+103:54 nature actually documented this that
+103:58 that the mitochondrial CB1 receptors are
+104:02 primary um uh kind of primary points of
+104:07 the influence of marijuana on human
+104:10 behaviors and effects so um because when
+104:14 they remove CB1 receptors and animal
+104:17 models these changes don't happen so the
+104:20 CB1
+104:22 receptors um you know we've got some
+104:24 large studies of adolescents who used a
+104:26 lot of marijuana and the areas where the
+104:29 mitochondria have the greatest number of
+104:31 CB1 receptors are areas of their brains
+104:34 that actually
+104:36 are atrophied or shrunk compared to
+104:39 normal healthy controls so that means
+104:41 their brain tissue is aging prematurely
+104:44 it's shrinking
+104:46 prematurely um but the CB1 receptors on
+104:50 mitochondria also seem to play a role in
+104:52 the memory impairment that can be
+104:54 induced from M from uh THC and they also
+104:58 play a role in uh the kind of lack of
+105:02 motivation the behavioral a motivational
+105:05 State uh from THC now again for people
+105:09 who want to chillax that's what they're
+105:12 looking for they don't want to remember
+105:14 anything they they don't want to think
+105:16 they they they want to be spaced out
+105:19 they want to relax that's
+105:21 great um but it's important that they
+105:24 know that they're actually harming the
+105:26 mitochondria in their brain
+105:29 cells and
+105:31 that although there's always an
+105:33 opportunity to repair mitochondria and
+105:36 always an opportunity to stimulate
+105:38 mitochondrial biogenesis so you can get
+105:40 it back but if you keep doing it
+105:42 chronically you're probably not helping
+105:44 your overall mental or metabolic Health
+105:47 yeah I'm glad you brought up THC we did
+105:49 an episode on canas we also did one on
+105:51 alcohol probably lost some friends uh
+105:53 from that one I mean when you look at
+105:55 the data it's very clear I mean I'm not
+105:56 arguing that people dislike the effects
+105:59 of these compounds when they take them
+106:02 um but it is clear that at least to me
+106:05 based on the data that regardless of
+106:07 what people have read about red wine
+106:08 that not drinking any alcohol is going
+106:10 to be healthier than drinking alcohol
+106:11 and that the thresholds for alcohol
+106:13 ingestion before people start to
+106:14 negatively impact their health is about
+106:16 one or two per week and then THC because
+106:19 of the very high concentrations of THC
+106:20 that are present in a lot of products
+106:22 now vaping and smoking THC and even
+106:25 Edibles that it it can be problematic
+106:28 you mentioned adolescence that you know
+106:30 predisposition of brain atrophy
+106:32 psychosis Etc in any case um because you
+106:35 mentioned alcohol and because it is a
+106:37 commonly used um substance uh I heard
+106:41 you give a talk in which I think I have
+106:43 this right in which um
+106:46 alcohol can disrupt the way that the
+106:49 brain uses fuels of all kinds which May
+106:55 disrupt one's response to alcohol make
+106:58 alcohol seem um more uh uh rewarding to
+107:03 those that drink alcohol so drinking
+107:04 alcohol makes alcohol more rewarding to
+107:06 the brains alcohol yes drinkers um but
+107:10 that it also might alter glucose
+107:12 metabolism that basically alcohol is not
+107:15 good for our brains um it do I have that
+107:17 correct you do have that correct okay um
+107:21 what happens if you take alcoholic or
+107:24 somebody that just drinks you know two
+107:26 to four nights a week a couple of drinks
+107:29 which I think is pretty common out there
+107:31 um and you put them on a ketogenic diet
+107:34 has that experiment been done that
+107:35 experiment has been done and uh by uh
+107:39 led by none other than a woman named
+107:41 Nora vula who is one of the leading
+107:44 neuroscientists um and addiction
+107:46 researchers in the world she is the
+107:49 director of the National Institute of
+107:50 drug abuse she's been hot on the trail
+107:53 of metabolic abnormalities in the brains
+107:55 of people with alcohol use disorder
+107:58 which I will just refer to as alcoholics
+108:00 because that's what everybody knows it
+108:02 as um so she's been hot on this Trail
+108:05 for many many years and uh and as you
+108:10 said it turns out that um the reward
+108:13 Pathways in particular are metabolically
+108:15 compromised in
+108:17 Alcoholics and the metabolic compromise
+108:19 essentially in a nutshell means they
+108:21 aren't getting enough fuel from glucose
+108:24 the interesting thing is that when
+108:26 people drink alcohol your liver converts
+108:29 alcohol into a molecule called acetate
+108:32 that acetate travels up to the brain and
+108:35 fuels brain cells in particular some of
+108:38 these reward pathway cells more than
+108:40 others and uh so chronic alcoholics have
+108:44 this chronic deprivation of energy in
+108:48 these cells and so norov vola and other
+108:52 researchers thatal Institutes of Health
+108:55 uh did a study in which they they set
+108:58 out to see if we can change this brain
+109:02 metabolic problem in Alcoholics will
+109:05 that affect clinical symptoms of
+109:08 alcoholism and will it do anything you
+109:11 know it's clinically useful and so they
+109:14 actually did a pilot randomized
+109:17 controlled trial admitted alcoholics to
+109:20 a detox unit half of the patients got a
+109:23 ketogenic diet the other half got the
+109:25 standard American diet then everybody
+109:28 else all of them got the same detox
+109:31 protocol the patients who got the
+109:34 ketogenic diet required fewer benzo
+109:37 aines for their detox despite that they
+109:42 had fewer withdrawal symptoms from the
+109:45 alcohol they reported fewer cravings for
+109:50 alcohol and the researchers did brain
+109:52 scans which showed improved brain
+109:55 metabolism in these key areas that they
+109:58 were looking
+109:60 at and their brains showed reduced
+110:03 levels of
+110:05 neuroinflammation which was also
+110:06 something they were really interested in
+110:09 and so that one study says to us that
+110:15 even though most people would think
+110:17 alcoholism has nothing to do with Diet
+110:20 alcohol is just drinking too much it's a
+110:22 matter of
+110:23 willpower or it's somebody who's
+110:25 addictive you know they've got an
+110:26 addictive personality and it's it's that
+110:28 simple you come out of the womb with an
+110:31 addictive personality and those people
+110:33 are you know novelty Seekers and they're
+110:37 impulsive and they have no patience they
+110:39 have no discipline they can't sustain
+110:42 you know any kind of rewarding
+110:44 experience or childhood trauma there's a
+110:47 de there's a yes story there which there
+110:50 very well may be but and there may be
+110:52 yeah and but what that research study
+110:56 strongly suggests and again yes maybe we
+110:59 need larger controlled trials but this
+111:02 is one of the leading neuroscientists in
+111:03 the world who's hot on this Trail this
+111:05 is what she believes and this is what I
+111:07 believe is that if we can correct the
+111:10 brain metabolic defects from chronic
+111:13 alcohol use we might be able to help
+111:15 people be sober um and give them a
+111:19 fighting chance or give them an edge up
+111:21 or pull a lever that we can use in their
+111:25 favor for their benefit there's one
+111:28 caution to all of this research that I
+111:30 really do want to highlight and so now
+111:32 I'm you I'm going to get hate mail from
+111:33 all the keto Community um that's okay I
+111:36 mean anytime I admire you for talking
+111:38 about nutrition at all because anytime
+111:40 uh one talks about nutrition you're
+111:42 going to get hate mail from somebody but
+111:44 um so the the caveat to all of this is
+111:48 that as part of the research that those
+111:52 um researchers were doing they actually
+111:54 wanted to see what will happen to
+111:57 alcohol
+111:59 levels if an animal consumes alcohol
+112:04 while on a ketogenic diet so they didn't
+112:07 do this in humans yet this is a fairly
+112:09 easy study to do so I'm hoping somebody
+112:11 will do this study soon but they they
+112:14 instead put rats half of them on a
+112:17 standard diet and half of them on a
+112:18 ketogenic diet and then they expose them
+112:20 to the exact same amount of alcohol the
+112:23 rats who were on the ketogenic diet had
+112:25 a fivefold increase in blood alcohol
+112:29 levels fivefold increase meaning they
+112:32 drank more or it was metabolized
+112:34 differently it was metabolized
+112:36 differently they the rats all got the
+112:38 same amount of alcohol so for um people
+112:41 out there who are ketogenic I'm
+112:43 chuckling but who are not alcoholics
+112:44 please alcoholics please do something
+112:46 about it because it's so detrimental but
+112:48 um I guess does this mean that they can
+112:50 drink less in order to get the eff of
+112:52 alcohol that people are seeking cheap
+112:54 dates cheap date is what you call that
+112:56 uh you only need a half a drink instead
+112:59 of three drinks I would think the keto
+113:00 Community would thank you for this
+113:02 unless they somehow have a stake in the
+113:04 uh the alcohol industry the the reason
+113:06 that I the reason that I put it as a
+113:09 caution is that if anybody is struggling
+113:11 with alcoholism and thinks hey I need an
+113:14 edge up I need a lever to pull because
+113:16 I'm really struggling to give this stuff
+113:18 up I just find myself going back and if
+113:20 you're telling me my brain metabolism is
+113:22 mess up and this might help
+113:25 it I'm all in favor of that and yes
+113:28 that's what the researchers are pursuing
+113:30 and that's what I'm saying with the
+113:32 following caveat that if you relapse
+113:36 while on a ketogenic diet you better not
+113:39 drink the same amount of alcohol that
+113:40 you think you can drink um could be
+113:44 deadly it it could be deadly and Andor
+113:47 it could be really yeah deadly to you or
+113:50 someone else because unfortunately a lot
+113:52 of times when people drink they get
+113:54 behind the wheel and they think that
+113:56 they can handle two drinks safely and
+113:59 they they think well you know I can go
+114:00 out for dinner and have two glasses of
+114:02 wine and drive home safely I know myself
+114:06 if you go to a ketogenic diet please
+114:09 don't drive with the same two drinks
+114:12 because it means your blood alcohol
+114:13 level if it's any if it models anything
+114:16 that we found in the rat study your
+114:18 blood alcohol levels may be five times
+114:20 higher than they would normally be and
+114:23 that means you are really wasted uh and
+114:25 you're probably not safe to be driving
+114:27 probably the same is true for drinking
+114:29 on an empty stomach right yeah yeah no
+114:31 it's a very important point and than
+114:33 thank you for raising that I mean
+114:36 I hear this uh again about mitochondria
+114:41 about blood glucose I you mentioned
+114:43 asites and for those of you um heard
+114:46 that earlier asites are a non-neuron
+114:48 cell type in the brain a gal cell type
+114:50 that um my post advisor are was um known
+114:54 for sort popularizing the modern science
+114:56 of of glea which include asites and I'd
+114:58 be remiss if I didn't say that they do
+115:01 they are considered the the cells that
+115:03 hold everything together in the brain
+115:04 and are kind of passive observers but
+115:07 they do many things actively they're
+115:09 they I think now people appreciate the
+115:11 asites as at least as important as the
+115:14 neurons um and certainly for disease
+115:16 they are often implicated in um warding
+115:19 off of disease Etc everything that
+115:21 you're telling me about the fact that
+115:23 the brain can regulate things that are
+115:25 happening in the body metabolism Etc
+115:27 organ health obesity Etc to me as a
+115:30 neuroscientist that's not surprising all
+115:32 of it just screams hypothalamus
+115:34 hypothalamus hypothalamus because here
+115:36 you're telling me it's regulating these
+115:39 basil functions like metabolism it's
+115:41 regulating how much We crave things and
+115:43 of course hypothalamus is involved in
+115:45 motivation and craving there are other
+115:46 areas too other areas of the brain too
+115:49 of course but I would imagine that
+115:51 someone ought to or has mapped
+115:55 out where the you know the receptors for
+115:59 all this business are in the brain and
+116:01 and um you know and I guess that raises
+116:03 the question of when one goes on a
+116:05 ketogenic or low blood glucose diet or
+116:09 fast has anyone observed changes in the
+116:12 brain has anyone done neuroimaging of
+116:14 humans and their brains uh under
+116:17 conditions of ingesting one diet or
+116:19 another whether or not they're
+116:20 psychiatric suffering from a psychiatric
+116:22 order or not I would think that I would
+116:24 think that's where the the gold is we do
+116:27 have some of those studies so and
+116:30 they've the you know when you do a
+116:33 neuroimaging study you can measure a lot
+116:34 of different things so one thing with a
+116:36 pet scan you can measure glucose
+116:39 metabolism so a a researcher Steven Kain
+116:42 is doing that research in particular in
+116:45 Alzheimer's disease patients um and
+116:48 Alzheimer's disease models but in humans
+116:51 um and that's because we know that
+116:55 um again a a a common finding in
+116:58 patients with Alzheimer's disease is
+116:60 this glucose hypom metabolism some
+117:03 people are attributing it to insulin
+117:06 signaling impairment and so some people
+117:08 are calling it type 3 diabetes at the
+117:10 end of the day I think the
+117:12 clearest um signal that we have is that
+117:16 cells aren't getting enough energy from
+117:18 glucose as a fuel source that is
+117:21 something that I think I can confidently
+117:23 say that's backed by numerous research
+117:26 studies there's debate in the research
+117:28 field about whether that's Prim a
+117:30 primary driver of the illness I happen
+117:32 to believe it is and I if you ask the
+117:35 question well why would cells not be
+117:37 getting enough fuel from glucose you
+117:39 have to focus on mitochondria because
+117:41 they're the ones producing the fuel from
+117:43 that glucose so you somehow you have to
+117:45 implicate mitochondria in that process
+117:47 one way or
+117:48 another um others will say no that's
+117:51 just you know a side effect of whatever
+117:53 is causing Alzheimer's disease but so
+117:56 Steven gain has done studies where he
+117:57 even gives Ketone supplements these are
+118:00 liquid Ketone Esters so yeah Ketone
+118:03 Esters or Ketone salts and it has
+118:05 actually found that these brain
+118:08 metabolism deficits can be corrected at
+118:12 least short term by giving a ketone
+118:15 supplement is this um in the context of
+118:18 people also ingesting some carbohydrate
+118:20 because I I confess I I've tried the
+118:23 ketogenic diet I probably did it wrong
+118:25 this was years ago and then the cyclic
+118:26 ketogenic diet but in the last year or
+118:29 so I've started using liquid Ketone
+118:32 Esters but I and I do eat some
+118:35 carbohydrates each day usually in
+118:37 proportion to how much high-intensity
+118:39 exercise I'm
+118:41 doing those liquid Ketone Esters for me
+118:45 at least subjectively I feel like
+118:47 greatly increase my energy levels and my
+118:49 ability to focus mentally and improve my
+118:53 sleep this is my observation tracking
+118:55 some data but just again subjectively so
+118:58 in this example are you talking about
+118:60 people taking Ketone Esters or Ketone
+119:02 salts on a backdrop of a ketogenic diet
+119:05 or on the backdrop of a more typical
+119:07 diet so he's done both so he's done um
+119:12 he's done studies where patients aren't
+119:14 doing anything special with the diet so
+119:16 they're eating whatever they normally
+119:17 eat absolutely non- ketogenic giving
+119:21 them a ketone salt or Esther and then
+119:24 noticing immediate and direct changes in
+119:27 the metabolism of these metabolically
+119:30 compromised brain cells by as measured
+119:34 by PET Imaging um these are not
+119:37 household pets by the way I'm sorry I
+119:39 you have to just pach your positron
+119:41 emission tomography not pets although
+119:43 I'm sure that there are people out there
+119:44 who have their dogs or cats or whatever
+119:46 or their you know pet kangaroos whatever
+119:48 you might own on ketogenic diets okay
+119:51 not absolutely right so he's actually
+119:53 moved further he's done a pilot trial in
+119:55 a nursing home actually where he did not
+119:58 put the patients on a ketogenic diet he
+120:01 simply reduced carbohydrate consumption
+120:04 at breakfast and lunch they still got
+120:08 the same dinner as everyone else and
+120:10 simply reducing carbohydrate consumption
+120:13 at breakfast and lunch resulted in
+120:15 cognitive Improvement in in a
+120:18 statistically significant way in some of
+120:20 those subjects I love that result I'm
+120:23 sorry I just have to highlight this I'm
+120:24 a huge believer in in directing
+120:27 carbohydrates to specific portions of
+120:29 the day when one needs to be less
+120:31 focused and alert and yet can replenish
+120:34 glycogen um limiting carbohydrates most
+120:37 of the time during the day for me has
+120:39 been a game Cher in terms of maintaining
+120:42 alertness Etc I'm not aware that I have
+120:44 you know age related cognitive decline
+120:46 but then again I would people around me
+120:48 May argue let me say you are Andrew
+120:50 huberman there is no way you have
+120:53 cognitive impairment although you didn't
+120:54 know me as aye old have cognitive
+120:56 impairment we're all screwed well I have
+120:58 plenty of flaws and impairments I'm well
+120:60 over 3,000 documented by people very
+121:02 close to me so
+121:04 um but this is very interesting I I
+121:07 think in the context of everything we've
+121:09 been talking about because could it be
+121:12 that supplementing with liquid ketones
+121:15 or prescribing liquid ketones to people
+121:19 who are challenged with um mood
+121:21 disorders or things of that sort could
+121:23 be beneficial even if they are not
+121:26 willing or able to adhere to a ketogenic
+121:28 diet that is the million-dollar question
+121:31 right now
+121:32 and we don't have good trial data to say
+121:36 yes or
+121:38 no my speculation my my hunch having
+121:42 tried that clinically with
+121:45 patients is it doesn't seem to work it's
+121:49 not the same
+121:50 thing my the bigger reason for my
+121:54 feeling confident in saying that is that
+121:57 we've had Ketone salts and Esters
+122:01 available for over a decade
+122:04 now we have tens of thousands of
+122:06 children and adolescen who are following
+122:09 a strict ridiculously strict ketogenic
+122:12 diet to control their
+122:15 epilepsy those kids would love to be off
+122:18 the ketogenic diet their parents would
+122:21 love to have them off the K birthday
+122:24 cake no ice cream there is not one case
+122:28 report of any child controlling his or
+122:32 her seizures using exogenous ketones
+122:36 without also doing the ketogenic
+122:39 diet I just find it hard to believe that
+122:42 at least some of those people haven't
+122:44 tried it out to see I do know some
+122:48 patients with bipolar disorder and even
+122:51 schizophrenia
+122:53 who are doing extraordinarily well on a
+122:56 ketogenic diet they have tried to switch
+122:59 off the ketogenic diet using exogenous
+123:02 ketones their symptoms came back and so
+123:05 they they found that it just wasn't
+123:08 effective again those are
+123:11 anecdotes my scientific speculation
+123:14 about why is is because the ketogenic
+123:17 diet is
+123:18 actually not necessarily about ketone
+123:23 themselves ketones are one of a
+123:26 multifaceted story there and so when
+123:30 people do a ketogenic diet they're also
+123:33 improving they're lowering glucose
+123:34 levels they're improving insulin
+123:38 signaling they're ramping up
+123:40 mitochondrial biogenesis in particular
+123:44 in the liver because mitochondria
+123:47 actually make ketones that's where
+123:50 they're made and they're primarily made
+123:51 in the liver mitochondria so when
+123:54 somebody's on in a fasting state or on a
+123:57 ketogenic diet their liver
+123:60 mitochondria go through the roof because
+124:03 they're being called to action it's like
+124:05 hey body's in Starvation mode get to
+124:07 work and so the mitochondria you the the
+124:10 cell senses we need more mitochondria to
+124:13 process fat to turn it into ketones so
+124:16 that those ketones can get up to the
+124:18 brain and keep the brain fueled because
+124:20 fatty acids can't fu fuel the brain only
+124:24 ketones can now so my sense is that and
+124:29 the gut microbiome changes and
+124:31 everything the changes in hormones so if
+124:33 you're eating a lot of donuts and
+124:37 drinking a bottle of ketones the donuts
+124:41 are going to prevent your body from
+124:43 lowering glucose levels you're still
+124:45 going to have the high glucose levels
+124:47 from the donuts you're still going to
+124:48 probably have the impaired insulin
+124:50 signaling you're probably still going to
+124:53 possibly have some inflammation from the
+124:56 inflammatory effects of that food um and
+124:60 and so just drinking ketones alone won't
+125:03 be enough I think I think for people who
+125:07 are metabolically healthy I'll include
+125:10 you in that I think ketones can play a
+125:12 really beneficial role no doubt I think
+125:15 exogenous
+125:17 ketones May in fact prove invaluable in
+125:22 clinical use for patients who maybe
+125:24 can't follow a super strict ketogenic
+125:26 diet but maybe could do a low carb diet
+125:29 and then given the research that's
+125:31 happening with alcohol use
+125:33 disorder I could imagine a situation
+125:36 here's the million dooll like you know
+125:39 uh tip to whoever wants to go out and
+125:41 get this if it actually turns out to be
+125:43 true I could imagine a scenario where we
+125:46 use exogenous ketones with
+125:48 alcoholics and that every time they have
+125:50 a severe craving for Al alcohol they
+125:52 drink ketones instead which sort of
+125:55 tastes like alcohol the the Ketone
+125:57 Esters I when I take them they I drink
+125:60 them straight sometimes I put them in
+126:01 Seltzer and I'm not a big drinker as I
+126:03 mentioned I might have an alcoholic
+126:04 drink every once in a while um I just
+126:06 don't ever crave it I just do it every
+126:09 maybe think I think 2020 was the last
+126:12 time I had a drink of alcohol um so
+126:14 obviously I'm not a good representative
+126:16 example um but the ketones taste good to
+126:19 me and they obviously don't get you
+126:22 drunk they just they do seem to um flick
+126:24 on my alertness pretty quickly the and I
+126:28 my understanding is that they are the
+126:31 brain's preferred fuel source meaning
+126:34 they are going to be the first fuels
+126:36 used by the brain in when there's a
+126:40 buffet of of fuels available if there's
+126:44 glucose in my bloodstream there's
+126:46 circulating liquid ketones that ketones
+126:48 would be used first or preferentially is
+126:50 that true
+126:52 I think it's a complex
+126:55 question I mean some some research that
+126:58 we have suggest that there are brain
+127:01 areas or brain cells that require
+127:05 glucose and cannot use ketones so 100%
+127:09 of the brain cannot be fueled with
+127:11 ketones as far as we can tell so there
+127:13 are some areas that require glucose and
+127:17 that's probably the reason we have
+127:18 gluconeogenesis is to keep the body
+127:21 going and keep the the brain going no
+127:22 matter what
+127:25 um but when ketones are available
+127:28 especially if ketones are
+127:30 High
+127:32 um the way I think about it is not that
+127:35 ketones are like the preferred fuel
+127:37 source and glucose goes to the
+127:40 Wayside but the way I think about it is
+127:42 that you have a range of
+127:44 cells with varying degrees of metabolic
+127:48 health and some of those cells are going
+127:50 to be extraordinarily healthy with
+127:53 appropriate healthy abundant
+127:56 mitochondria and those cells are
+127:58 probably going to continue to use
+127:60 glucose as a fuel source but if ketones
+128:03 happen to be there sure they'll use that
+128:05 too like why not but the real money is
+128:08 metabolically compromised
+128:11 tissues um whether it's brain cells or
+128:13 other tissues that but we're talking
+128:16 about the brain so if you've got
+128:17 metabolically compromised brain cells
+128:20 because it's not across the board like
+128:22 with Alzheimer's brain scans there are
+128:25 specific regions that are more
+128:26 metabolically compromised than others
+128:28 and that's why we see patterns of
+128:31 atrophy in specific brain regions is
+128:34 because those regions are dysfunctional
+128:38 metabolically for whatever reason and
+128:41 you know you we can get into why that
+128:43 might be but but my sense is that if
+128:45 you've got a metabolically compromised
+128:47 cell that cell is sending out a distress
+128:50 signal that cell is calling resources
+128:54 from the body like feed me give me
+128:58 something and if it can't use glucose
+129:01 effectively it is going to suck up those
+129:03 ketones and then start running on all
+129:06 cylinders or closer to it and and
+129:10 that that process is so critical because
+129:14 what it means is that if that if that
+129:17 cell was barely getting by on 60%
+129:22 of its real ATP
+129:24 requirement it means that it doesn't
+129:26 have enough energy for maintenance and
+129:28 repair
+129:30 functions as soon as you give that cell
+129:33 100% energy or close to it um even if
+129:36 you get it up to 90% of its you know
+129:40 preferred energy amount um it can start
+129:43 to repair itself I mean that's the
+129:47 beauty of the human body and living
+129:48 organisms is that they have a priority
+129:51 list of of what they're going to do and
+129:55 and if they if that cell senses that
+129:58 there are defective molecules defective
+130:01 proteins in this cell that need to be
+130:05 replaced um once it gets enough fuel it
+130:08 will start repairing itself and doing
+130:11 that work that makes sense thank you for
+130:14 that clarification
+130:16 um I'd like to talk about Alzheimer's
+130:19 and age related cognitive decline
+130:21 generally
+130:22 uh I know many people out there are just
+130:25 terrified of losing their memory for the
+130:28 obvious reasons memory sets context Etc
+130:32 and many people have
+130:33 relatives that suffer from Alzheimer's
+130:35 or other forms of
+130:37 dementia I've heard that the ketogenic
+130:40 diet and diets like it can be very
+130:44 effective for helping to offset some of
+130:47 the symptoms of Alzheimer's and age
+130:49 related cognitive decline in fact I even
+130:52 have a a friend I won't out him by
+130:54 institution who's the chair of
+130:56 Cardiology who contacted me of all
+130:58 people um asking whether or not I was
+131:01 aware of any studies or whether or not I
+131:04 knew of anybody who had benefited from
+131:07 ketogenic diet for Alzheimer's and I
+131:10 thought why don't you ask one of your
+131:11 colleagues in neurology but his response
+131:14 was really interesting he said there's
+131:16 there are many books out there for the
+131:18 general public there are a lot of online
+131:19 discussions about this there are a lot
+131:21 of assertions about this and some animal
+131:24 studies but the again these are his
+131:27 words there are very few if any
+131:31 controlled clinical trials exploring the
+131:33 role of the ketogenic diet for the
+131:36 treatment or reversal of Alzheimer's and
+131:38 AG relay cognitive decline I'm hoping
+131:41 that statement was incorrect or soon
+131:42 will be incorrect because those trials
+131:44 are ongoing but he said yeah you know
+131:46 the the people are most popular for
+131:49 um telling us about the important role
+131:53 and positive role of of being in ketosis
+131:55 for Alzheimer's for some reason they
+131:57 just won't do a clinical trial and
+132:00 that's been frustrating to the community
+132:02 so this is a very educated very
+132:04 accomplished person who's a physician of
+132:07 heart medicine as opposed to something
+132:10 something else um related to the brain
+132:12 but what is the story there and um and
+132:16 for goodness sake why aren't there
+132:17 clinical trials on ketogenic diet and
+132:19 Alzheimer's I I don't expect you to have
+132:22 the to be responsible for that um fact
+132:25 but goodness I I would think this would
+132:28 be like the obvious thing for NIH I'm on
+132:31 study section you know but not for these
+132:33 sorts of experiments why isn't money
+132:36 just avalanching into this area based on
+132:39 all the anecdotal evidence that people
+132:41 are talking about so we've got a couple
+132:43 of small pilot clinical trials um the
+132:47 best one was a randomized controlled
+132:50 trial I think it only included 26
+132:52 subjects something like that um
+132:54 randomized to 12 weeks of a low fat diet
+132:60 10 we wash out 12 weeks of ketogenic
+133:03 diet some of the participants got keto
+133:06 first and then lowfat other participants
+133:09 got lowfat than keto and that trial
+133:13 actually found that when patients were
+133:17 in
+133:19 ketosis they had statistically
+133:22 significant Improvement in activities of
+133:25 daily living and quality of life and
+133:29 they did have Improvement in cognitive
+133:32 function but it didn't reach statistical
+133:34 significance that Improvement did not um
+133:39 we've got other trials we've got several
+133:42 animal models showing that the ketogenic
+133:45 diet can improve biomarkers of
+133:48 Alzheimer's disease in Alzheimer's
+133:51 models so it can reduce plaques and
+133:53 Tangles can even improve cognitive
+133:56 impairment in animal models we've got um
+134:00 and we've got a couple of other small
+134:02 pilot Trials of ketogenic diet in humans
+134:06 showing that it improves biomarkers
+134:08 compared to say the lowfat diet or the
+134:11 American Heart Association diet so we've
+134:13 got
+134:14 those I think one of the biggest
+134:16 challenges that I'll just share
+134:18 openly you know and this is I'm somebody
+134:21 who's pretty passionate about this
+134:22 research and I believe it has a lot of
+134:24 potential um but you know John's Hopkins
+134:29 researchers attempted to do exactly this
+134:32 kind of a
+134:33 study uh Alzheimer's patients ketogenic
+134:38 diet versus the I think America American
+134:40 Academy of Aging or something like that
+134:42 diet as the controll diet which
+134:45 presumably has starches in there I think
+134:47 that's the key variable probably lots of
+134:48 yeah lots ofes lots of whole grain some
+134:51 potatoes um and they spent I believe
+134:56 over three
+134:57 years they screened over
+135:01 1300 partici
+135:04 1300 people who expressed
+135:07 interest the end of the day I think they
+135:09 only got 27 people to
+135:11 enroll and only 14 of those people
+135:15 completed the study wow despite that
+135:19 what they found was that the objects who
+135:22 achieved ketosis had cognitive
+135:26 Improvement but people on study section
+135:29 are going to look at a study like that
+135:32 and say even if the science is
+135:36 there if you can't get people to do this
+135:39 diet why would we spend money on
+135:43 researchers trying to get people to do
+135:45 this diet I should mention study section
+135:47 is this uh closed uh door panels of 40
+135:50 or so people they there are many of
+135:52 these panels um different uh uh
+135:55 different divisions of the National
+135:57 Institutes of Health use different
+135:58 panels and then grants are evaluated in
+136:01 in a very small um because of the size
+136:04 of the federal budget for research a
+136:06 very small um percentage usually about
+136:09 10% of these studies are funded the rest
+136:12 um don't generally don't end up
+136:14 happening um that is very informative um
+136:20 what you just described as very very
+136:21 informative because um now it makes
+136:23 sense to me that there's no conspiracy
+136:27 it's not like big Pharma I don't think
+136:29 is trying to suppress Trials of of
+136:31 ketogenic um diets on Alzheimer's
+136:34 because I would imagine the first thing
+136:35 that farmer would want to do is to see
+136:37 that study done so they didn't have to
+136:39 and then the moment they would it was
+136:40 done if it showed a positive effect
+136:41 they'd probably want to isolate the
+136:43 molecule and wrap it up in something
+136:45 that people would take right yes so I
+136:46 don't think there's any active
+136:47 suppression by Pharma I think Pharma
+136:49 would probably be cheering from the
+136:50 sidelines because they could capitalize
+136:52 on it because ultimately the studies are
+136:54 done by scientists but the treatments
+136:55 are generally doled out by
+136:57 pharmaceutical companies or and or
+136:59 Physicians so I don't believe there's a
+137:01 conspiracy there that is very
+137:02 interesting and it's kind of amazing
+137:05 given our discussion of earlier which is
+137:08 that you had a patient that was having
+137:11 schizophrenic symptoms who managed to
+137:13 stay on this diet so is there something
+137:16 special about Alzheimer's patients and
+137:18 people with age related cognitive
+137:20 decline presumably they're
+137:22 very dependent on others to to cook for
+137:24 them and shop for them I think that this
+137:27 is a almost perfect controlled
+137:29 environment for getting this study done
+137:31 I think that is the key issue so again I
+137:35 got patients I get patients with bipolar
+137:38 disorder
+137:40 schizophrenia extraordinarily impaired
+137:44 people to do this diet and stay with it
+137:47 but it's because I'm providing like a
+137:48 weekly session for them
+137:52 and uh and I imagine this study did not
+137:56 provide that kind of intensive support
+137:58 so I think you know in the pilot trial
+138:01 that I described to you they actually
+138:02 got I think over 90% compliance with the
+138:05 different dietary
+138:07 interventions so some of it is going to
+138:10 be dependent on the research group and
+138:12 does the research group understand that
+138:14 this is not you it's not like
+138:16 prescribing a pill here take this pill
+138:20 and take it every day and come back in 3
+138:23 weeks um and even then we don't know for
+138:25 sure that the patient took the pill
+138:26 every day uh we just assume they took
+138:29 the pill every day and studies say they
+138:31 probably didn't but so I think when we
+138:34 think about a dietary intervention we
+138:36 need to think about more intensive
+138:39 support and education and that support
+138:42 could be a health and wellness coach it
+138:44 could be a dietician it could be
+138:47 education of the family it might even be
+138:50 providing them with dietary like
+138:53 meals um that maybe for six months we
+138:58 actually provide them with ketogenic
+139:02 meals um once a week put them in your
+139:05 freezer you know microwave them when
+139:07 needed to make this diet as easy and
+139:11 doable as
+139:13 possible because if we can get people to
+139:16 do the diet if we can get them through
+139:18 the first couple of months most people
+139:21 can learn how to do this diet more
+139:25 importantly I didn't mention this before
+139:27 but the number one reason I am so
+139:30 successful at getting patients to stay
+139:32 on this diet for
+139:34 years is because of the consequences to
+139:37 them when they go off of
+139:39 it that is the reason I can get
+139:42 schizophrenic patients and bipolar
+139:44 patients to do this diet whereas other
+139:46 people can't get an everyday human being
+139:49 to do it for weight loss because the
+139:51 weight loss patient doesn't experience
+139:55 devastating tormenting symptoms when
+139:59 they break the diet oftentimes they're
+140:02 rewarded they they eat something they
+140:04 really enjoy and they get a little bit
+140:06 of a dopamine Rush from it and they
+140:08 they're Off to the Races they're like
+140:09 I'm going to oh I've already cheated
+140:11 I'll cheat again I'll get back on it
+140:13 someday and they never get around to it
+140:16 my patients when they go off the diet
+140:19 they start hallucinating with 48 or 24
+140:22 48 hours and they quickly realized that
+140:26 was a really stupid thing to do that
+140:29 piece of cake was not at all worth the
+140:32 torment that I'm experiencing now so
+140:35 they get back on the diet I suspect with
+140:37 Alzheimer's disease we might notice
+140:39 something
+140:40 similar these people some of these
+140:43 people have very mild symptoms so maybe
+140:46 they won't have that kind of a
+140:48 reinforcement negative reinforc kind of
+140:52 experience but I think some of them will
+140:55 some of them
+140:57 recognize that they are impaired
+140:60 cognitively and if this diet could help
+141:03 them remember better if this diet could
+141:05 help them function better and again
+141:08 that's what the pilot trial showed is
+141:09 activities of daily living that means
+141:11 these people are able to go to the
+141:12 bathroom on their own they're able to
+141:14 get themselves dressed whereas they
+141:16 needed help with those things
+141:19 before those are actually really
+141:21 important things to both the patient and
+141:24 the
+141:25 caregiver and um and if they go off the
+141:28 diet and then quickly revert into a more
+141:32 symptomatic state that might be
+141:35 reinforcing enough for them to figure
+141:38 out a way to do the diet on their own
+141:41 and if we think about you know if this
+141:43 really is an effective intervention and
+141:45 yes we need longer trials larger trials
+141:47 all of that cuz there are there are
+141:49 plenty of stories and the medical field
+141:52 where Pilot trials looked really
+141:55 spectacular and promising and then
+141:57 larger trials just failed to show the
+142:01 benefits I believe based on all the
+142:03 science of metabolism mitochondria
+142:06 glucose hypometabolism all of that I
+142:09 believe the science makes this an
+142:12 obvious treatment that has real
+142:15 potential so you know people will call
+142:18 me bias that's fine I've got my bias no
+142:21 based on clinical observation and
+142:23 extensive clinical observation at that I
+142:26 think biases that are simply because uh
+142:28 we want to feel a certain way or believe
+142:30 something are are worth uh are worth
+142:33 critiquing but um bias based on
+142:36 observation here I should mention that
+142:38 you know most of what we know about
+142:41 human memory was sparked by one patient
+142:44 the famous hm who I think was in living
+142:47 in Harvard Medical uh in one of the
+142:49 hospitals around there many hospitals on
+142:51 Longwood campus but um one patient I
+142:55 mean the reason we associate the
+142:56 hippocampus with memory is because we
+142:58 knew that hm's hippocampus was damaged
+143:01 intentionally damaged for epilepsy
+143:03 treatment right so this idea that
+143:06 everything has to be a randomized
+143:07 clinical trial to me is crazy I mean of
+143:10 course that's a gold standard and it's
+143:13 essential but there's so much
+143:15 information in textbooks medical
+143:18 textbooks in particular that are gleaned
+143:20 from single patient case studies or from
+143:22 three patient uh neuros stimulation in
+143:25 the brain or something of that sort so
+143:27 to me I I'm still perplexed as to um you
+143:30 know why the why there's this um
+143:34 insistence on only one form of evidence
+143:37 um oh clearly what you're doing uh the
+143:40 important work that you're doing
+143:41 clinically and in the research side and
+143:43 and in public communication is is
+143:44 assisting this I have a question about
+143:48 or more of a statement SL question about
+143:50 the ketogenic diet based on everything
+143:52 that we've talked about seems to me that
+143:55 the ketogenic diet for weight loss is a
+143:58 very interesting aspect of the diet as
+144:00 is intermittent fasting for weight loss
+144:03 even though it might just be by way of
+144:05 caloric restriction that occurs with
+144:07 fasting but then in some ways the the
+144:10 effects of the ketogenic diet on weight
+144:13 loss are a bit of a Decoy for most
+144:15 people that's where their mind goes this
+144:17 person lost x amount of weight maybe
+144:18 that made them feel better maybe that
+144:20 actually made them under weight I think
+144:21 you've talked about it for some people
+144:22 it can actually bring them
+144:24 underweight
+144:26 but I'm glad that we got the chance to
+144:28 dive into the description of ketogenic
+144:30 diet for epilepsy because it really is a
+144:32 medical intervention that has a side
+144:35 effect of weight loss or could be used
+144:37 to treat obesity and induce weight loss
+144:40 but it's really about far more than that
+144:44 and that raises a question for me which
+144:46 is you know we've been talking about the
+144:49 ketogenic diet as one thing but I've
+144:51 heard you discuss this before where you
+144:55 know just as a physician will prescribe
+144:57 different dose dosage ranges of a given
+144:60 drug you can prescribe different dosage
+145:03 ranges of a nutritional plant a diet
+145:05 it's not one thing it's not necessarily
+145:08 zero carbohydrates or 100 grams or 50
+145:10 grams it depends on the patient and a
+145:13 lot of other factors I've heard you list
+145:15 off various things classic keto maybe
+145:17 you could just briefly tell us what that
+145:18 typically is because I think most people
+145:20 think eatting it means eating a lot of
+145:22 meat and not
+145:24 carbohydrates but might not be that
+145:27 fasting and then some of the other you
+145:29 mentioned Atkins earlier we don't have
+145:31 to go into each of these in detail and I
+145:33 know in your book you talk about not
+145:34 just the science and clinical background
+145:36 but also some actionable steps that
+145:38 people could consider so they can refer
+145:40 there uh for more detail but for
+145:43 somebody who let's say is depressed they
+145:45 they've had some rounds of depression
+145:47 maybe they're on anti-depressants maybe
+145:48 not and they want to try something like
+145:51 this obviously this has to be done in
+145:53 concert with a a physician observing all
+145:56 this but what is the typical thing that
+145:59 you probe with first just like with a
+146:01 drug you might probe with 20 milligrams
+146:03 of a drug what's your typical Pro
+146:05 initial dietary intervention probe
+146:08 terrible languaging I realize and I'm
+146:10 I'm I'm I'm criticizing myself for that
+146:12 but I think people get the idea the the
+146:14 real answer is that I I don't have a one
+146:17 siiz fits-all recommendation for any
+146:19 person so the first thing that I'm going
+146:21 to assess with the patient is what
+146:23 symptoms are they having what is their
+146:25 current diet like and what are they
+146:27 willing to do I I try to meet them where
+146:30 they're at so um uh if somebody you know
+146:34 and I want to point out like you
+146:35 mentioned the all meat version of this
+146:38 diet which is often referred to as the
+146:40 carnivore diet very controversial diet
+146:43 there is no doubt that exists and for
+146:45 some people some people swear about it
+146:46 they swear that they've tried other
+146:47 versions of ketogenic diets and only
+146:49 when they went to a carnivore diet did
+146:51 they get benefits but there are
+146:53 vegetarian and vegan versions of the
+146:55 ketogenic diet so in my mind this is not
+146:58 at all about the diet Wars of animal
+147:01 sourced versus plant sourced Foods it's
+147:04 about inducing a state of ketosis which
+147:07 is mimicking the fasting state that is
+147:09 what it's about and you can do that by
+147:12 not eating anything by fasting and or
+147:15 intermittent fasting and you get your
+147:17 result so no diet is KET to is a
+147:20 ketogenic diet so it's not about the
+147:23 foods or the types of foods that you're
+147:25 eating it's about inducing a state of
+147:27 ketosis the first variable I'm going to
+147:30 look at when I recommend this or
+147:31 prescribe this is the person's current
+147:33 weight if if somebody's
+147:36 obese or versus somebody who's thin I'm
+147:40 going to use different dietary
+147:41 strategies for those two situations in
+147:43 the obese patient they have tons of fat
+147:46 stores on their body already usually it
+147:49 is a goal of theirs to tap into some of
+147:51 those and they'd like to lose some
+147:53 weight if they're going to try a
+147:55 ketogenic diet for brain health anyway
+147:58 and so I'm going to use that so that
+148:00 person really the diet is carbohydrate
+148:04 restriction and that usually is a
+148:06 sufficient intervention both simple
+148:08 carbohydrates meaning sugars and
+148:10 fructose also fructose definitely so no
+148:14 added sugars essentially um you can have
+148:17 added natural sweeteners like stevia or
+148:20 monk
+148:21 fruit you might use artificial
+148:23 sweeteners I'd
+148:25 probably years after of doing this I'd
+148:28 probably recommend steer away from them
+148:30 if you can because I think they tend to
+148:32 stimulate cravings for high carb foods
+148:35 um so if you can kind of get through a
+148:37 couple of weeks without um sweet things
+148:42 your cravings for those will go down and
+148:44 it'll make the diet easier and a little
+148:46 more sustainable but let's say you can
+148:48 have your artificial sweeteners if
+148:50 that's what really want um so I'm going
+148:53 to say less than 20 grams of carbs a day
+148:55 for those people they can have all the
+148:58 protein they want they can have
+149:00 vegetables and they can have all the fat
+149:02 they want but I'm not going to push fat
+149:03 on those people I'm not going to tell
+149:06 them eat a lot of fat at the same time
+149:08 because I want to use the fat on their
+149:10 body as the fat Source at least early on
+149:14 are you encouraging healthy fats like
+149:16 monounsaturated fats like olive oil or
+149:18 are you um encouraging people to
+149:21 um eat a little less butter uh Etc I I I
+149:26 tend to I tend to
+149:29 encourage again a wide range of fats and
+149:32 it's going to depend on the person a lot
+149:34 of times people come to me with very
+149:35 specific ideas but I'm going to tend to
+149:38 encourage olive oil avocados nuts which
+149:43 are usually considered even by the
+149:44 American Heart Association healthy
+149:46 sources of
+149:47 fat the more controversial thing are
+149:50 things like coconut oil or coconut cream
+149:52 which the American Heart Association
+149:54 might say is not a healthy fat I kind of
+149:57 disagree with that and don't think it's
+149:60 unhealthy at all actually and when you
+150:02 look at the epidemiological studies of
+150:05 saturated fat causing heart disease or
+150:08 causing adverse outcomes at best maybe
+150:12 increases your risk 10 to 15% at best
+150:14 how much coconut oil can people ingest
+150:16 anyway before they um either develop
+150:19 diarrhea no joke or or just sort of get
+150:22 tired of coconut oil but anyway um your
+150:26 point is taken uh but they can eat meat
+150:28 if they like meat or they could eat eggs
+150:31 or if they don't like meat and eggs they
+150:32 could eat sardines or things of that
+150:34 sort I mean I personally can't yeah I
+150:36 can't even stomach the I don't even like
+150:37 the word sardine I have nothing against
+150:39 the actual fish but um that's just me
+150:42 but obviously people have I say this
+150:44 because people have different
+150:45 preferences right yes I'll eat a steak
+150:47 but I'm not going to eat a sardine and
+150:48 I'm going to go with that and again
+150:49 there sources of protein that people can
+150:53 eat Tempe and you know other things so
+150:57 um that's the obese person is carb
+151:00 restriction is the primary initial phase
+151:05 the thin person is going to need to eat
+151:06 a lot of fat because they don't have a
+151:09 lot of fat stores on their body and if I
+151:11 want them in ketosis clinical ketosis
+151:14 I'm going to have to feed them fat so
+151:16 that's the person that I'm going to say
+151:18 make sure you get in avocados olive oil
+151:22 butter maybe cream heavy cream so heavy
+151:26 cream is delicious it's a delicious way
+151:28 to get your fats in and uh have one
+151:31 patient who just drinks it straight to
+151:32 just try to get it in other people I get
+151:34 it I like I've never had an appetite for
+151:36 sweets I um I absolutely love Savory
+151:40 fatty food and I when I was in high
+151:43 school I was I was thin so I was able to
+151:46 do this but I I used to drink half and
+151:47 half um sometimes I wake up in the
+151:49 middle of the night and drink it just
+151:50 cuz it tastes so so good it does taste
+151:52 good so so if they're on a ketogenic
+151:55 diet I'm going to push them away from
+151:57 half and half and toward heavy whipping
+151:59 cream and uh and so you can whip that up
+152:03 you can freeze it it turns into ice
+152:05 cream you can add vanilla you can add
+152:07 cocoa powder you can add all sorts of
+152:09 things and you you're off to the races
+152:10 with shakes and ice cream and mousse and
+152:14 all sorts of things that you can have
+152:17 um with any of these patients the beauty
+152:20 of this diet is I have objective
+152:23 biomarkers I'm going to have them
+152:25 measuring ketones and I'm going to
+152:27 adjust the diet based on their state of
+152:29 ketosis Andor the clinical benefits that
+152:32 I'm looking
+152:33 for if it's an average person who is not
+152:37 currently under psychiatric care not
+152:39 taking prescription medicines but is
+152:42 saying I'm burned out I'm exhausted I
+152:46 want some of that brain energy that
+152:48 Andrew huberman's talking about I I he
+152:50 he talks about feeling good I want some
+152:52 of that I'm probably actually going to
+152:54 recommend the protocol you describe
+152:57 which is let's see if we can just carb
+152:59 restrict for a while um and see if that
+153:02 produces clinical benefit I have one
+153:06 he's not even a patient just
+153:08 a somebody who read my book I didn't
+153:12 tell him anything and he came away from
+153:15 it saying he was ready to start an
+153:17 anti-press or an anti-depressant for his
+153:19 anxiety had chronic anxiety was trying
+153:22 meditation was trying all sorts of
+153:23 things nothing nothing those things
+153:26 weren't enough he was ready to go on
+153:28 prescription medicine he read an early
+153:31 copy of the book he took it upon himself
+153:34 without consulting with me to restrict
+153:35 carbohydrates alone he did not go
+153:37 ketogenic he is a
+153:40 vegetarian he restricted carbs within
+153:43 three 3 weeks said I don't need
+153:46 prescription medicine I can't believe
+153:48 how much better I feel and all I did was
+153:51 cut out some of the high carb foods in
+153:54 my diet so I think for some people it
+153:57 can be that
+153:58 simple for people with serious mental
+154:01 disorders if they are chronically
+154:03 depressed if they're on lots of
+154:05 prescription meds if they're disabled by
+154:07 their symptoms and certainly if you're
+154:10 bipolar or have schizophrenia or
+154:13 something those are the people I really
+154:15 do want them to work with a medical
+154:17 professional because meds may need to be
+154:19 adust adusted they really need a they
+154:23 need a real shot at this diet it's it's
+154:27 not like weight loss weight loss
+154:29 everybody Wings it and either you're
+154:31 successful or you aren't you look on the
+154:33 internet or you read a book or you do
+154:35 you know even the colleague that you
+154:37 mentioned he's probably just
+154:39 reading who knows whether it's credible
+154:42 information or
+154:43 not um and just winging it and seeing
+154:47 whether it works or not
+154:50 for people with serious mental disorders
+154:53 I want you to treat it like you have
+154:57 epilepsy I because you do have a serious
+154:60 brain disorder like it's impairing your
+155:02 ability to function in the world it's
+155:04 impairing your health and happiness you
+155:07 deserve a competent medical treatment
+155:10 and we have that we have a
+155:12 100-year evidence base we've got
+155:15 dietitians who know this like the back
+155:17 of their hand they can monitor your
+155:21 level of ketosis they can help they can
+155:24 help look for vitamin and nutrient
+155:26 deficiencies that can be a consequence
+155:29 of the diet and make sure that you're
+155:30 not developing those they can help tweak
+155:33 the diet if needed they can give you
+155:35 ideas if you're getting bored with eggs
+155:37 every morning they can give you ideas
+155:39 for what else you might have and you
+155:42 know if you're using it to treat a
+155:44 serious disorder I think you need
+155:46 serious
+155:47 help couple of um question questions a
+155:50 little more detailed but um I think a
+155:53 lot of people will have this on their
+155:54 mind is it ever the case that uh you'll
+155:57 prescribe somebody the ketogenic diet in
+156:00 conjunction with intermittent fasting so
+156:02 eat keto but eat between the hours of
+156:04 whatever 11:00 a.m. and 800m or
+156:07 something like that that's the first
+156:09 question absolutely so uh and I have one
+156:12 patient with type two diabetes and
+156:13 chronic depression and he will try to
+156:16 follow the ketogenic diet and sometimes
+156:20 his blood sugars are still very high and
+156:23 sometimes I will ask him to do either
+156:25 intermittent fasting or even a three or
+156:28 4 day water
+156:30 fast and it is shocking when he does a
+156:34 three or 4 day water fast you know the
+156:37 first day or two he feels like crap I'll
+156:39 just stay up front don't do it if you
+156:42 got an important meeting or business
+156:44 trip or any like don't be so this is
+156:46 just consuming water this is just
+156:47 consuming water no black coffee um um I
+156:51 usually tell him he can have plain black
+156:53 coffee or tea um but uh you have mercy
+156:57 after all I I have a tiny ounce of Mer
+156:60 Mercy but
+157:02 um but when he does it his blood sugars
+157:06 plummet in a good way like his blood
+157:09 sugars are
+157:10 normalizing but the last time he did it
+157:13 he actually got to seven days at one
+157:15 point and he said I feel great I want to
+157:18 keep going I can't believe that I'm not
+157:20 hungry but I am not hungry at all I
+157:23 don't miss food at all and at seven days
+157:26 I kind of cut the core I like no no
+157:28 we're done we're done you got to eat
+157:31 well I find it really interesting that
+157:32 the intermittent fasting of course
+157:33 controversial um at some level but um as
+157:37 to whether or not it's just beneficial
+157:39 by way of caloric restriction because it
+157:41 is one way to achieve caloric
+157:43 restriction whether or not has
+157:44 additional benefits but um I'm very
+157:47 interested in the neural side of it and
+157:49 it does seem that the fasted State can
+157:51 start to take on its own rewarding
+157:53 properties where people get dopamine
+157:56 release not from eating as most everyone
+157:59 does but from abstaining from food now
+158:01 this can be pathologic in in the sort of
+158:04 example of anorexia nervosa which is we
+158:07 both know is the most deadly psychiatric
+158:09 illness um but for non- anorexics I I
+158:13 think it's interesting to note that
+158:14 eventually not eating can have its own
+158:17 rewarding properties to it that aren't
+158:19 just related to weight loss but in the
+158:21 short term feeling in other words
+158:22 feeling really good by way of abstaining
+158:24 from eating yes yeah well and that's
+158:27 actually it it raises an important risk
+158:30 that I haven't mentioned yet but at
+158:32 least in psychiatric patients but even
+158:34 in some patients who just use the keto
+158:36 diet for weight loss I have seen
+158:38 definite
+158:40 hypomania so low so these are people
+158:42 that aren't sleeping very much they're
+158:44 um are they also getting kind of
+158:47 delusional thinking they're going to run
+158:48 for president no so so the the
+158:51 distinction between hypomania and Mania
+158:53 so Mania you might become psychotic and
+158:56 delusional Mania by definition is
+158:59 problematic it's causing a problem in
+159:01 some way or another and if you're if you
+159:03 have psychotic symptoms it's definitely
+159:04 called Mania full-blown Mania hypomania
+159:08 For Better or Worse is something every
+159:11 human being probably craves so it is it
+159:14 is feeling extraordinarily good it's
+159:18 getting by on less sleep but you don't
+159:20 need to sleep who needs sleep I've got
+159:22 things to do I am my brain is running on
+159:27 all
+159:28 cylinders I feel so
+159:31 creative there've been lots of famous
+159:34 people Through the Ages who have been
+159:37 bipolar you know probably bipolar and
+159:39 some of their most productive periods of
+159:42 time whether it's art or creating
+159:46 scientific models or what have you we
+159:48 probably during hypomanic episodes so
+159:51 what do you do in that case I mean I I'm
+159:54 obsessed with getting sufficient quality
+159:56 sleep it's a kind of a repeating theme
+159:58 in our podcasts and on all many of my
+160:00 social media posts and um I always
+160:04 recommend behavioral tools first then uh
+160:07 you know exercise viewing sunlight Etc
+160:09 the appropriate times avoiding late
+160:10 night artificial light exposure Etc um
+160:14 and occasionally uh for people who are
+160:16 doing all that and still struggle with
+160:17 sleep supplementation um one of the
+160:20 things that I've seen some data on is
+160:23 that for people who are following a low
+160:24 carbohydrate diet that inositol in
+160:27 particular can be helpful for getting
+160:30 into sleep probably because it's a bit
+160:32 of an has a bit of an anti-anxiety
+160:34 effect but presumably there are other
+160:36 things out there too the magnesiums will
+160:38 generally do that a hot bath will do
+160:39 that too for that matter but what you're
+160:41 talking about is people who are going
+160:43 what a day and a half without sleep or
+160:45 they're just you know two hours of sleep
+160:47 a night I have so the worst case I saw
+160:50 was actually a mental health
+160:51 professional who didn't recognize it
+160:53 initially he went 6 months with 2 to
+160:57 four hours of sleep every night because
+160:59 they were on a ketogenic diet he was on
+161:00 a ketogenic diet was getting by on two
+161:03 to four hours of sleep every night did
+161:05 not initially recognized that this was a
+161:07 problem he was feeling great he was
+161:12 feeling that keto
+161:14 high and he was actually waking up and
+161:18 like at 4:00 a.m. going for 10 to 20
+161:21 mile runs most days he finally stopped
+161:24 the ketogenic diet after about 6 months
+161:26 because he said I can't maintain my
+161:28 weight so what you losing too much
+161:30 weight sorry I didn't mean to drop so
+161:32 what do you I was just thinking there's
+161:33 some social media personalities that
+161:35 associated with nutrition that might be
+161:37 hypomanic um I'll let you do the
+161:40 clinical uh evaluation um so what does
+161:43 somebody do in that case so I I don't
+161:45 know that I've ever been hypo manic but
+161:48 as I mentioned earlier unless unless
+161:49 I've done a very high-intensity workout
+161:52 early in the day and I need to replenish
+161:53 carbohydrates I typically eat um meat
+161:56 fruit and vegetables throughout the day
+161:58 minimum amounts of fruit but some and
+162:01 then at night I switch over to mainly
+162:03 carbohydrate it really helps me sleep it
+162:05 replenishes glycogen stores I sleep
+162:07 really well wake up the next morning
+162:09 repeat um and of course this goes
+162:11 against a lot of the Dogma that oh
+162:13 you're not supposed to eat carbohydrates
+162:14 late in the day and this is what works
+162:16 for me um and so and so I do it
+162:20 for somebody like this um mental health
+162:22 professional who was hypomanic would
+162:25 going off the ketogenic diet entirely be
+162:27 the best idea or could it be that um
+162:31 adjusting when they eat their
+162:32 carbohydrates would be advantageous in
+162:34 order to make sure that they felt alert
+162:36 and great during the day maybe not
+162:38 hypomanic but then uh you know we're
+162:41 could have a four to 8 Hour night sleep
+162:44 as opposed to a two to four hours night
+162:46 which is really very little sleep yeah
+162:48 can't be healthy it's not healthy yeah
+162:50 even if you can do it and feel great I
+162:52 imagine that the brain is suffering it
+162:54 is yeah and and the body is suffering I
+162:56 me and your friends and family are
+162:57 suffering the body is repairing itself
+162:59 with sleep and so yeah it's uh um the
+163:04 you know if it's somebody who's isn't
+163:06 not a patient they're not a mental
+163:08 health patient they're not using the
+163:10 ketogenic diet as a mental health
+163:12 treatment they're simply doing it for
+163:14 whatever um I
+163:17 actually start with everything you've
+163:19 just outlined let's start with
+163:22 behavioral measures first and the first
+163:26 intervention is education you need at
+163:29 least 6 hours of sleep a night period
+163:32 end of story that's non-negotiable if
+163:35 you're not getting at least 6 hours of
+163:37 sleep a night we need to consider this a
+163:39 problem so figure out a way to get six
+163:42 hours of sleep for some people that's
+163:44 enough just the education they they
+163:46 don't get out of bed at 3:00 a.m. it
+163:49 might take them an hour to fall back to
+163:51 sleep they fall back to sleep for most
+163:54 people if you can get three nights of
+163:57 decent sleep in a row the hypomania goes
+163:60 away it it it it that is the way to
+164:04 extinguish it and and then they still go
+164:06 on feeling a high from it they feel
+164:09 great they they their brain feels good
+164:13 um in terms of memory concentration
+164:15 motivation all of those things but
+164:17 they're not hypomanic anymore
+164:21 um and then I might use supplements
+164:23 melatonin others the others that you
+164:26 mentioned magnesium is a big one and for
+164:30 for some I will recommend exactly what
+164:32 you're doing eat some carbohydrates in
+164:35 the evening before you're going to bed
+164:37 um either have them at dinner and then
+164:40 wait a few hours before you're going to
+164:41 go to bed or have them right before
+164:42 you're going to go to bed just to try to
+164:45 calm your body down and uh get it going
+164:49 for when I'm using this as a clinical
+164:52 intervention especially with patients
+164:54 with serious mental
+164:56 illness um I actually want them in a
+164:59 state of ketosis long term so I'm not
+165:01 going to do the carbohydrate
+165:03 intervention I'm going to try all the
+165:04 other ones but if they still can't sleep
+165:08 even with supplements over the counter
+165:10 supplements then I'm probably going to
+165:12 go with
+165:13 prescription sleeping
+165:15 medicines as a temporary stop Gap to try
+165:19 to get them 3 to seven days of decent
+165:23 sleep that usually breaks the hypomanic
+165:26 cycle and then they stay on the
+165:29 ketogenic diet because it ends up
+165:31 resulting in all of these other
+165:32 improvements that I've described they
+165:34 you know they can they're illness can
+165:36 sometimes go into to full
+165:37 remission um so is it lowd dose
+165:41 trazodone as a first first line
+165:42 prescription I would not use Trazodone I
+165:45 would actually specifically avoid
+165:46 trazodone because it's an
+165:48 anti-depressant
+165:50 and they're already hypomanic and I
+165:51 certainly don't want to push that
+165:53 further so as long as it's somebody
+165:56 without a history of addiction I'm going
+165:59 to use Azo aine um or either you know
+166:03 commonly called the Z medicines for
+166:05 Sleep um zulem or ambian or something
+166:09 like that those tap into the opioid
+166:10 pathway Gaba Gaba op Gaba Gaba so I'm
+166:13 I'm probably I usually start with
+166:15 something like Adavan or clopin or
+166:17 something like that uh probably Adavan
+166:19 cuz it's shorter acting um and again I'm
+166:21 only looking to use it short term I let
+166:23 them know that up front we're looking
+166:25 for 3 to S days of decent sleep and then
+166:28 we're going to try to get them off that
+166:30 medicine and usually people are off to
+166:33 the races and can sustain it
+166:37 well a question about hormones um many
+166:40 of uh the huin Lab podcast listeners
+166:44 will ask anytime we're talking about
+166:45 something like exercise or a drug
+166:48 treatment or or behavioral treatment
+166:49 people say what about the menstrual
+166:51 cycle how is that impacted by this and
+166:54 how does this impact how does the
+166:56 menstrual cycle impact its efficacy Etc
+166:60 um carbohydrates uh and caloric
+167:03 restriction have been implicated in
+167:05 different um interaction are known to
+167:07 interact with the endocrine system um so
+167:12 what do you do if you have a patient who
+167:15 um is depressed or could have psychotic
+167:19 symptoms but let's go with depression
+167:20 because that's probably a bit more
+167:21 familiar to most people and then they're
+167:24 on a low carbohydrate or full ketogenic
+167:27 diet but their menstrual cycles cease
+167:31 how do you deal with those adjustments
+167:34 and I guess we could expand this
+167:35 conversation and say what about male
+167:37 fertility also because um subc caloric
+167:40 diets seem to imp my understanding is
+167:43 that um sub
+167:45 maintenance um caloric diets so weight
+167:48 loss diets
+167:50 will improve testosterone estrogen
+167:52 ratios in males that are obese but for
+167:57 someone that's not obese to go on a subc
+167:59 caloric diet that it can start to impair
+168:02 testosterone levels and and probably not
+168:04 make render them infertile but um
+168:06 certainly adjust that whole axis so what
+168:09 about interactions between ketosis um
+168:13 diets Etc and the endocrine system the
+168:16 real answer is I don't think anybody
+168:18 knows and there's not a one siiz
+168:20 fits-all answer cuz I've
+168:22 seen I've seen examples and I'm I'm
+168:25 aware of science to back
+168:28 up polar opposite
+168:31 conclusions um so the first general
+168:34 observation that I'll make I know so
+168:37 many couples husbands and wives
+168:40 boyfriends and
+168:41 girlfriends heterosexual couples who
+168:45 have tried the ketogenic diet to lose
+168:47 weight together and then
+168:51 no almost universally the men have a
+168:53 much easier time with it than the
+168:56 women um it's it's not across the board
+168:59 but I know so many examples where the
+169:02 women say I couldn't tolerate that diet
+169:05 it it did not make me feel better it
+169:08 actually made me feel worse and I think
+169:11 in those cases it probably does relate
+169:13 to hormones I'm aware of animal models
+169:18 of you know mice in particular ketogenic
+169:21 diet and mouse models one researcher
+169:24 shared with me the thing that was
+169:27 striking is that the female mice never
+169:30 got pregnant on the ketogenic diet
+169:34 whereas the mice on the standard diet
+169:36 were just having babies right and left
+169:38 and it was just shocking the
+169:41 difference on the surface it makes sense
+169:45 the ketogenic diet is mimicking the
+169:47 fasting state
+169:50 women who are trying to reproduce should
+169:52 not be
+169:54 fasting if your body is in a fasting
+169:57 state it probably does not want to
+170:00 expend resources metabolic resources
+170:04 calories nutrients and other things to
+170:07 creating a baby because your very life
+170:10 is being threatened by quote unquote
+170:14 fasting or
+170:15 starvation that even though the
+170:18 ketogenic diet is a sustainable non-
+170:20 starvation diet we're really using that
+170:23 diet to trick the body into thinking
+170:25 that it is in a fasting or starvation
+170:28 State and so just from a kind of
+170:32 evolutionary stance it makes sense that
+170:34 women's bodies may actually have
+170:38 significant changes in hormonal status
+170:40 to prevent pregnancy because a woman
+170:44 should not be having a baby when she's
+170:46 starving to death um
+170:50 I know of examples of
+170:52 women who are the opposite though who
+170:56 have benefited dramatically and
+170:59 tremendously from the ketogenic diet
+171:02 have put schizophrenia bipolar disorder
+171:04 into full remission and I do actually
+171:06 know of one case at least one case a
+171:09 woman infertile she and her husband had
+171:12 been trying for three years no pregnancy
+171:15 she went keto within four months she was
+171:18 pregnant
+171:21 how do I make sense of that I don't know
+171:24 and unfortunately I don't think we
+171:26 really have good controlled data
+171:29 on what does the ketogenic diet do to
+171:33 male hormonal systems what does the
+171:35 ketogenic diet do to female hormonal
+171:38 systems
+171:40 but you know clearly I think changes are
+171:44 happening and I it I don't I don't have
+171:47 a way to predict it at least if somebody
+171:49 else has great insights I welcome them
+171:51 but I haven't seen them published it's a
+171:54 terrific answer because when things are
+171:56 all over the place and bidirectional
+171:58 depending on one circumstance or the
+171:59 other I think it it screams for
+172:02 controlled studies and and more
+172:05 descriptions of case studies and and
+172:06 anecdotal data too so I think it's a
+172:08 it's an excellent answer it also um uh
+172:11 calls to mind the important uh public
+172:13 service announcement that um because of
+172:15 these bidirectional effects that you
+172:16 described U please don't use fasting or
+172:18 the ketogenic diet as a reliable form of
+172:21 contraception yes please don't I have a
+172:25 final question um which relates to
+172:27 something that is very much um starting
+172:31 to get buzzed now and maybe more so for
+172:34 people that hang out in the Twitter
+172:35 space or the nutrition space but um
+172:38 there's a new class of drugs that I
+172:40 think initially were developed to um
+172:43 treat diabetes but are now being
+172:45 evaluated for their efficacy to treat
+172:48 obes it and um these are the
+172:52 semaglutide um drugs that are involved
+172:57 in um they tap into these glucagon
+172:60 related glp1 Pathways and as is a um a
+173:04 story that we've talked about a little
+173:05 bit on the podcast before but many
+173:07 people I imagine probably haven't heard
+173:08 that conversation I would simply like to
+173:11 know what you think about these drugs um
+173:13 they obviously adjust the way that
+173:16 glucose and Insulin are managing energy
+173:19 um both in the body and the brain and
+173:22 can produce weight loss although that to
+173:24 me when I look at the data you know it's
+173:26 impressive but um a
+173:29 good you know a good logical shift in
+173:32 diet and exercise could achieve similar
+173:34 weight loss but a lot of people just
+173:35 won't do that so the question I have is
+173:38 um what are your thoughts on semaglutide
+173:39 and um other glp I think I might have
+173:41 said GLT before excuse me
+173:43 gp1 um related compounds and do you ever
+173:48 Pres describe these in conjunction with
+173:50 these dietary shifts because um it seems
+173:52 to me they would fall right in with the
+173:55 um catalog of other approaches that you
+173:57 have
+173:58 available the real answer is I am not at
+174:01 all an expert on these medications um
+174:05 but what are your thoughts about them I
+174:07 mean they seem to be weight loss drugs
+174:08 not unlike the fenfen drugs of the 90s
+174:11 that then were banned because a few
+174:13 people didn't handle them well they are
+174:16 and um you know in uh we had fenfen and
+174:21 even before that in the 1950s and 60s
+174:23 and70s dexadrin
+174:25 amphetamine amphetamine Mother's Little
+174:28 Helper was yes was the treatment of
+174:30 choice for women across the United
+174:33 States to keep their slim
+174:35 figures and we created atcts and uh all
+174:39 sorts of problems but they were widely
+174:42 used in probably millions of women
+174:44 because they
+174:45 work um because they kill appetite they
+174:48 kill
+174:49 appetite um
+174:54 the My overall thoughts are this there
+174:57 is zero doubt in my mind that the
+174:60 Obesity
+175:02 epidemic is a threat to human health and
+175:07 potentially the human species if it
+175:09 keeps going at the rate it's going it is
+175:12 a threat to our
+175:15 species we have to figure out what on
+175:18 Earth is happening happening and what
+175:19 can we do about
+175:22 it these
+175:25 medications in early studies are highly
+175:29 effective
+175:31 over a year or
+175:33 two that's
+175:37 promising I am worried though that we're
+175:41 not attacking the root cause of
+175:44 obesity and if we're not if if the root
+175:47 cause of obesity ends up being some kind
+175:52 of poisoning of the metabolic Machinery
+175:56 in the brain or body and I would argue
+175:60 that probably relates to mitochondrial
+176:02 health and mitochondrial
+176:04 function I have every reason to believe
+176:07 that taking a medication that helps you
+176:10 lose
+176:12 weight may not be addressing that
+176:16 problem and therefore may not be
+176:20 addressing all of the negative Health
+176:23 consequences of what we call
+176:25 obesity I actually so obesity in and of
+176:29 itself we know that excess
+176:31 fat can become inflammatory and can
+176:34 cause problems in and of itself but I
+176:37 actually see obesity as a
+176:40 symptom I see obesity as a symptom of
+176:43 metabolic derangement in the body or
+176:46 brain and that is why people be become
+176:50 obese and that if we're really going to
+176:52 get anywhere we need to identify what is
+176:54 causing that metabolic
+176:57 derangement using a symptomatic
+176:59 treatment like a
+177:03 glp1 you know
+177:07 medication to the best of my knowledge
+177:09 is not addressing that core problem and
+177:13 we're just ignoring
+177:15 it maybe I'll be wrong and maybe will be
+177:19 the wonder drug that saved the human
+177:21 species and everybody will be thin and
+177:23 healthy forever and
+177:25 ever I'm not
+177:27 hopeful because we've never we've had so
+177:30 many promising drugs come along fenfen
+177:34 dexen other things we've had so many
+177:36 promising
+177:37 drugs um and at the end of the day when
+177:41 you try to muck with human metabolism
+177:43 using a single processed molecule
+177:46 man-made
+177:49 I can't think of even one example where
+177:53 it's where it's been great for large
+177:57 numbers of people I mean certainly
+177:59 manufacturing insulin is life-saving for
+178:02 people with type 1 diabetes so that
+178:04 would be an
+178:05 example but giving massive doses of
+178:08 insulin to people with type 2 diabetes
+178:10 actually is a downward
+178:13 spiral I would much rather see people
+178:15 with type two diabetes control their
+178:17 diabetes through diet and Lifest style
+178:19 and that might be a ketogenic diet or a
+178:21 low carb diet or exercise or good sleep
+178:25 or all of the other thing all of it I'd
+178:28 much rather see that because when people
+178:29 try to control their type two diabetes
+178:31 with a molecule even though it's a
+178:33 natural molecule insulin we know that
+178:36 that results in really poor health
+178:39 consequences results in higher rates of
+178:41 cardiovascular disease higher rates of
+178:43 mental disorders higher rates of
+178:45 premature
+178:46 mortality do I think GP w you know
+178:49 molecules are going to be different no I
+178:52 don't have any reason to think they are
+178:54 going to
+178:55 be so that would be my two cents but
+178:58 we'll see time will tell time will tell
+179:02 meanwhile I want to thank you for doing
+179:05 what is without question pioneering work
+179:09 I mean I I'm again I'm not a clinician
+179:12 but I've been around this space long
+179:15 enough to know that indeed there there
+179:18 are no wonder drugs right there are
+179:20 drugs that certainly can help alleviate
+179:22 symptoms and um in some
+179:24 individuals but that lifestyle and in
+179:28 the case of your work in particular in
+179:29 the discussion today diet and the
+179:32 ketogenic diet in particular um it's
+179:35 clear can have incredible effects
+179:38 miraculous effects in some individuals
+179:40 and positive effects in others that
+179:43 might not be of the same magnitude but
+179:44 nonetheless are are extremely important
+179:47 so I on behalf of myself and the
+179:50 listeners and and certainly just on
+179:52 behalf of everybody out there because
+179:54 everyone does need to be concerned about
+179:57 mental health issues whether or not they
+179:58 have them and in their family themselves
+180:00 or otherwise because they impact
+180:02 everybody just really want to thank you
+180:03 for doing the work that you're doing
+180:05 because it really is pioneering and it's
+180:08 Brave and I can see now based on our
+180:13 discussion why it would work you've
+180:16 given us a lot of hints into the
+180:18 underlying mechanisms that suggest as to
+180:20 why it would work and you've G us given
+180:23 us examples as to how it has worked in
+180:25 patients that you've worked with and
+180:27 this field is expanding fast I think
+180:29 this is an area of Psychiatry and
+180:31 Medicine in general meaning behavioral
+180:33 nutritional interventions that is
+180:35 expanding very fast so thank you for
+180:37 being brave and for taking this on and
+180:40 doing it in such a structured way and
+180:42 for communicating it here today and with
+180:44 the general public through your book and
+180:46 your online presence we will certainly
+180:47 Point people in the direction of those
+180:49 valuable resources thanks so much I
+180:52 really appreciate it thank you Andrew
+180:54 for being brave and having me on your
+180:57 show and uh a pleasure and for uh for a
+180:60 great conversation thank you for joining
+181:02 me for my discussion with Dr Chris
+181:03 Palmer I hope you found it to be as
+181:05 informative actionable and exciting in
+181:08 terms of the various treatments that we
+181:10 can now think about when considering
+181:12 treatments for psychiatric disorders
+181:14 once again if you're interested in his
+181:16 work or his new book Brain energy I
+181:18 encourage you to go to his website
+181:20 that's Chris Palmer md.com you can also
+181:22 find the book Brain energy by Chris
+181:24 Palmer on Amazon and other sites where
+181:26 books are sold and we provide links to
+181:28 the book and to Dr Palmer's website in
+181:30 the show note captions if you're
+181:31 learning from and or enjoying this
+181:33 podcast please subscribe to our YouTube
+181:35 channel that's a terrific zeroc cost way
+181:37 to support us in addition please
+181:39 subscribe to the podcast on Spotify and
+181:41 on Apple and on both Spotify and apple
+181:43 you can leave us up to a five-star
+181:45 review if you have questions or
+181:47 suggestions about topics and you'd like
+181:48 me to include on the huberman Lab
+181:50 podcast please put those in the comment
+181:52 section on YouTube I do read all the
+181:54 comments in addition please check out
+181:56 the sponsors mentioned at the beginning
+181:57 of today's episode that's the best way
+181:59 to support this podcast during today's
+182:02 episode we did not discuss supplements
+182:04 but on many previous episodes of The
+182:05 hubman Lab podcast we do discuss
+182:07 supplements because while supplements
+182:09 aren't necessary for everybody many
+182:11 people derive tremendous benefit from
+182:13 them for things like enhancing sleep and
+182:14 focus and hormone augmentation and so
+182:16 forth the ubberman Lab podcast has
+182:18 partnered with momentous supplements
+182:20 because they are of the very highest
+182:22 quality and they ship internationally in
+182:24 addition to that they have single
+182:26 ingredient formulations that allow you
+182:27 to devise the supplement regimen that's
+182:30 most effective and most costeffective
+182:32 for you if you'd like to see the
+182:33 supplements discussed on the huberman
+182:35 Lab podcast please go to Liv mous.com
+182:38 huberman the huberman lab also has a
+182:40 zeroc cost newsletter that you can
+182:42 access it includes summaries of podcast
+182:44 episodes as well as summaries of various
+182:46 protocols for mental health physical
+182:48 health and performance you can sign up
+182:50 for the newsletter by going to huberman
+182:51 lab.com going to the menu and look for
+182:53 the neural network newsletter sign up
+182:56 you just provide your email and I assure
+182:58 you we do not share your email with
+182:59 anybody and again it's completely zero
+183:01 cost again go to hubman lab.com and sign
+183:03 up for the neural network newsletter and
+183:05 if you're not already following us on
+183:06 social media we are huberman lab on
+183:09 Instagram huberman lab on Twitter and
+183:11 hubman lab on Facebook and at all of
+183:13 those sites I provide science and
+183:15 science related tools for mental health
+183:17 physical health and performance some of
+183:18 which overlap with information covered
+183:20 on the hubman Lab podcast but often
+183:23 which is distinct from information
+183:24 covered on the hubman Lab podcast so
+183:26 again that's hubman laab on Instagram
+183:27 Twitter and Facebook once again thank
+183:30 you for joining me for today's
+183:31 discussion with Dr Chris Palmer and last
+183:34 but certainly not least thank you for
+183:36 your interest in science

@@ -1,0 +1,3346 @@
+00:00 - Welcome to the Huberman Lab Podcast, where we discuss science and science-based tools for everyday life.
+00:09 I'm Andrew Huberman, and I'm a professor of
+neurobiology and ophthalmology at Stanford School of Medicine.
+00:15 Today my guest is Dr. Nolan Williams. Dr. Williams is a medical doctor and professor of psychiatry
+and behavioral sciences
+00:22 at Stanford University School of Medicine. His laboratory and clinic
+focus on depression and other mood disorders.
+00:29 They focus specifically on the use of transcranial magnetic stimulation, which is a brain stimulation technique
+00:35 that can either activate or
+quiet specific brain circuits, as well as circuits within the body,
+00:41 in order to treat depression
+and other mood disorders. Other laboratories and clinics use TMS.
+00:47 What sets apart the work of
+Nolan Williams and colleagues is that they combine TMS
+with other treatments,
+00:52 and some of those treatments
+are among the more cutting edge that you've probably
+heard about these days, including ibogaine, psilocybin,
+MDMA, cannabis, DMT,
+01:02 and other drugs that at this
+point in time are experimental in terms of clinical trials,
+01:07 but that at least the
+preliminary data show hold great promise for the
+treatment of depression and other mood disorders.
+01:13 In the course of my
+discussion with Dr. Williams, we covered things such as the history of each of these drugs,
+how they came to be,
+01:20 and their current status in
+terms of their clinical use and legality. We also talk about their safety profiles
+01:26 both in children and in adults, and we talk about what the
+future of psychedelic research and clinical use really looks like.
+01:33 For instance, we discuss
+how a number of laboratories and clinics are modifying psychedelics
+01:39 to remove some of their
+hallucinogenic properties while maintaining some
+of their antidepressant or anti trauma properties.
+01:45 You'll also learn about
+some fascinating research in Dr. Williams' laboratory
+focused on ketamine,
+01:50 which is a drug that is
+increasingly being used to treat depression. And contrary to common belief,
+01:56 the effects of ketamine in
+terms of relieving depression may not actually arise from
+its dissociative effects.
+02:02 One thing that you'll find extraordinary about Dr. Williams is
+that not only does he have vast knowledge of the various
+treatments for depression,
+02:09 but that he and his laboratory
+are really combining these treatments in the most potent way. That is, combining psychedelic treatments
+02:15 with brain-machine interface, or combining brain-machine interface with particular learning protocols. That is, neuroplasticity protocols,
+02:22 which can directly change
+the brain in specific ways. So today you're going to
+learn a tremendous amount
+02:28 about the neural circuitry
+underlying depression, as well as positive moods. You'll also learn about
+all the various drugs
+02:33 that I described, and you're really going to
+learn about the current status and future of the treatment
+of mood disorders.
+02:39 Today, you'll also learn about
+a number of ongoing studies in Dr. Williams' laboratory. I should mention that they
+are recruiting subjects
+02:45 for these studies. If you go to BSL, which stands for Brain
+Stimulation Laboratory, so that's bsl.stanford.edu,
+02:52 you have the opportunity to apply for one of these clinical trials for the treatment of depression
+and other mood disorders.
+02:58 I confess that the conversation
+with Dr. Williams was, for me, one of the more stimulating and informative
+conversations I've ever had
+03:05 about psychedelics, which is simply to say that his breadth and depth of knowledge on
+that topic is incredible,
+03:12 and his breadth and depth of knowledge in terms of the underlying brain science and how it can all be combined with clinical applications
+is also extraordinary.
+03:21 I'm sure that by the
+end of today's episode, you're going to come away with a tremendous amount of
+knowledge about the clinical and non-clinical uses of those substances,
+03:28 and you're going to understand a lot more about how the healthy
+and diseased brain work. I'm pleased to announce
+03:33 that the Huberman Lab
+Podcast has now launched a premium channel. I want to be very clear that the Huberman Lab
+Podcast will continue
+03:39 to be released every Monday
+at zero cost to consumer and there will be no change in
+the format of these podcasts.
+03:46 The premium channel is a response to the many questions we
+get about specific topics, and it will allow me to really drill deep
+03:52 into specific answers
+related to those topics. So once a month, I'm going to host an ask
+me anything, so called AMA,
+03:59 where you can ask me anything
+about specific topics covered on the Huberman Lab Podcast, and I will answer those questions.
+04:04 Those of course will be recorded. There will also be other
+premium content available to premium subscribers,
+04:09 such as transcripts and
+short videos of new tools and unique tools for mental
+health, physical health,
+04:15 and performance. If you want to check
+out the premium channel, you can go to hubermanlab.com/premium.
+04:20 There is a $10 a month
+charge or $100 per year, and I should mention that a
+large portion of the proceeds
+04:25 from the Huberman Lab
+premium channel will go to support scientific research that develops the very sorts of tools
+04:31 that we talk about on
+the Huberman Lab Podcast. The rest of the support for the Huberman Lab Podcast
+premium channel will go
+04:38 to supporting the regular
+Huberman Lab Podcast. Again, that's hubermanlab.com/premium. Before we begin,
+04:43 I'd like to emphasize that
+this podcast is separate from my teaching and
+research roles at Stanford. It is, however, part
+of my desire and effort
+04:50 to bring zero cost to consumer
+information about science and science related tools
+to the general public.
+04:55 In keeping with that theme, I'd like to thank the
+sponsors of today's podcast. Our first sponsor is InsideTracker.
+05:01 InsideTracker is a
+personalized nutrition platform that analyzes data from your blood and DNA to help you better understand your body
+05:07 and help you reach your health goals. I've long been a believer in
+getting regular blood work done for the simple reason
+that many of the factors
+05:14 that impact your immediate
+and long-term health can only be analyzed with
+a quality blood test. One problem with a lot of DNA tests
+05:21 and blood tests, however, is you get data back about
+levels of metabolic factors, levels of hormones, et cetera,
+05:27 but you don't know what to
+do with that information. InsideTracker makes interpreting your data and knowing what to do
+about it exceedingly easy.
+05:34 They have a personalized
+platform where you can go and you can see those levels
+of hormones, metabolic factors, lipids, et cetera,
+05:40 and they point to specific
+nutritional tools, behavioral tools, supplement
+based tools, et cetera,
+05:45 that can help you bring those numbers into the ranges that are optimal for you. If you'd like to try InsideTracker, you can go to InsideTracker.com/Huberman
+05:53 to get 20% off any of
+InsideTracker's plans. Again, that's InsideTracker.com/Huberman
+to get 20% off.
+06:00 Today's episode is also
+brought to us by Eight Sleep. Eight Sleep makes smart mattress covers with cooling, heating, and
+sleep tracking capacity.
+06:08 I started sleeping on an
+Eight Sleep mattress cover a few months ago, and
+it is simply incredible. In fact, I don't even
+like traveling anymore
+06:14 because they don't have
+Eight Sleep mattress covers in hotels and Airbnbs. One of the reasons
+06:19 I love my Eight Sleep mattress
+cover so much is that, as you may have heard before
+on this podcast or elsewhere,
+06:25 in order to fall and stay deeply asleep, you need your body temperature to drop by about one to three degrees.
+06:30 And I tend to run warm at night, which makes it hard to sleep and sometimes wakes me up
+in the middle of the night.
+06:35 When you sleep on an Eight
+Sleep mattress cover, you can program the temperature
+of that mattress cover for specific times in the early, middle,
+06:42 and late part of your night so
+that the mattress stays cool. And as a consequence, you
+sleep very, very deeply.
+06:48 It also tracks your sleep, so it's paying attention to
+how many times you're moving, how deep your sleep is. It gives you a sleep score,
+06:54 all wonderful data to help
+you enhance your sleep. And of course, sleep is the
+foundation of mental health, physical health, and performance,
+06:60 which makes an Eight Sleep a terrific tool for enhancing not just your sleep, but all aspects of your life really.
+07:06 If you're interested in trying
+a Eight Sleep mattress cover, you can go to EightSleep.com/Huberman to check out the Pod 3 cover,
+07:12 and you can save $150 at checkout. Eight Sleep currently ships
+to the USA, to Canada, the UK,
+07:18 and select countries in
+the EU and Australia. Again, that's EightSleep.com/Huberman to save $150 at checkout.
+07:25 Today's episode is also
+brought to us by ROKA. ROKA makes eyeglasses and sunglasses that are the absolute highest quality.
+07:32 The company was founded by
+two all American swimmers from Stanford, and everything
+about ROKA eyeglasses and sunglasses were designed
+with performance in mind.
+07:39 I've spent a lifetime
+working on the visual system, and I can tell you that your
+visual system has to contend with some pretty significant challenges
+07:45 in order to be able to see clearly as you move from one area to the next. For instance, when you go from a shady
+area to a bright area.
+07:52 ROKA understands this and
+have designed their sunglasses and eyeglasses accordingly so you always see with crystal clarity.
+07:58 In addition, because they were initially
+designed for performance, things like running and biking, they're extremely lightweight,
+08:03 but they have a terrific aesthetic. So unlike a lot of
+eyeglasses and sunglasses that were designed for sports
+08:08 and make you look like a cyborg, they have styles that make
+you look like a cyborg if you like those, but
+they also have styles
+08:13 that you'd be perfectly
+comfortable wearing to work or out to dinner, et cetera. They're really terrific glasses. I love mine because I
+can wear them anywhere
+08:21 and I also use them when
+running and going out hiking, et cetera. If you'd like to try ROKA
+eyeglasses or sunglasses,
+08:26 you can go to ROKA, that's ROKA.com, and enter the code Huberman to save 20% off your first order.
+08:32 Again, that's ROKA, ROKA.com, and enter the code Huberman at checkout. On many episodes of the
+Huberman Lab Podcast,
+08:39 we talk about supplements. While supplements aren't
+necessary for everybody, many people derive
+tremendous benefit from them.
+08:45 Things like enhancing sleep
+and the depth of sleep, or for enhancing focus
+and cognitive ability,
+08:51 or for enhancing energy or
+adjusting hormone levels to optimal range for you. The Huberman Lab Podcast is now partnered
+08:57 with Momentous supplements. To find the supplements we discussed on the Huberman Lab Podcast, you can go to livemomentous,
+spelled O-U-S,
+09:04 livemomentous.com/huberman. And I should just mention that the library of those supplements is
+constantly expanding.
+09:10 Again, that's livemomentous.com/huberman. And now for my discussion
+with Dr. Nolan Williams.
+09:16 Thanks for joining today. I'm really excited to
+have this conversation. It's been a long time coming
+09:22 and I have a lot of questions
+about different compounds, psychedelics in particular.
+09:27 - Yeah. - But before we get into that discussion, I want to ask you about
+depression, broadly speaking.
+09:34 Intractable depression. How common depression is or isn't.
+09:40 I heard you say in a
+wonderful talk that you gave, that depression is perhaps the most debilitating
+condition worldwide.
+09:49 And yet, in contrast to other medical
+conditions like cancer,
+09:54 we actually have a fairly
+limited number of tools to approach depression.
+09:59 And yet number of tools and the potency of those tools is growing. So if you could educate us on depression,
+10:05 I would really appreciate it. - Yeah, absolutely. So depression is a condition that,
+10:11 it has a lot of manifestations, you know. So you can have kind of a depression
+10:17 that's primarily loss of interest. You can have folks who feel very anxious and they're kind of overactive.
+10:23 You can have people who don't
+have any anxiety at all, and they're very underactive and they have low
+motivation to do anything.
+10:29 You know, so you have this
+huge range of symptoms that are in that umbrella of depression. And some of our work is to actually work
+10:36 with folks like Conor Liston and Cornell, and try to actually get biotypes
+based off of neuroimaging
+10:42 to see if we can kind of parse
+out the different depression kind of presentations,
+and see that clinically,
+10:49 and also see that in the brain. Depression is the most
+disabling condition worldwide.
+10:55 What's interesting about depression is it's both a risk factor
+for other illnesses,
+11:01 and it makes other medical and
+psychiatric illnesses worse, right? So recently the American Heart
+Association added depression
+11:09 as the fourth major risk factor for coronary artery disease, right? So alongside the risk
+factors that we know,
+11:17 hypertension, high blood
+pressure, hyperlipidemia, high cholesterol, and diabetes,
+you know, high blood sugar,
+11:24 those three have been on
+the list for a long time and depression ended up
+being added to the list
+11:29 as the fourth one. And you know, really interesting, right? So in addition to taking medications
+11:36 to address those other three risk factors, we really have to be thinking about how do you treat
+folks with depression
+11:42 to reduce the risk of having
+a heart attack in the future? And, you know, there's some
+of that's being worked on now,
+11:49 but we don't have a complete solution to thinking about that at this time. And then the other thing
+that's interesting is
+11:55 once you have a heart attack, in the individuals that end
+up having a heart attack,
+12:01 the risk of having depression
+after the heart attack is higher than the normal population, right?
+12:07 And so a lot of what we're
+doing in the lab actually is measuring kind of brain heart connections.
+12:13 And we can actually, with
+transcranial magnetic stimulation, a form of brain stimulation, we can actually decelerate the heart rate
+12:19 and capture that heart rate deceleration over the mood regulatory regions. And so actually a direct
+probe of that connection.
+12:27 So it's interesting. And so, you know, as you
+said a second ago, you know,
+12:32 it's a very disabling condition. Moderate depression's about as disabling as having a heart attack,
+acutely having a heart attack.
+12:39 Severe depression is disabling, is having cancer without
+treatment, you know,
+12:44 and dying from a cancer without treatment. And so, you know, it's
+kind of underappreciated
+12:51 just how disabling
+depression is in that way. And I think important as stigma is consistently
+kind of being reduced
+12:60 over the years for mental illnesses, then the idea that we can start
+really putting more funding
+13:06 and putting more focus at
+the federal level, you know, private foundation level, whatever it is, at a given university
+13:12 to thinking about developing treatments. We've been very interested
+13:17 in a very particular
+clinical set of problems around the most severe and
+the most high acuity settings
+13:26 that folks with depression
+end up being in. And that's in, you
+know, emergency settings
+13:32 where they go into inpatient units. And you know, in the rest of medicine, if it's talking about heart attacks,
+13:39 if I start having chest pain right now and you bring me to a
+primary care doctor's office,
+13:44 they're going to have a
+certain number of tests and treatments, right? But very limited cuz it's
+an outpatient facility.
+13:51 If you bring me to the
+emergency room after that, there are more tests and more treatments. If you put me in the
+ICU or in the cath lab
+13:58 where they do invasive
+procedures to the heart, there are more tests and more treatments.
+14:03 In psychiatry, as we elevate
+the acuity of an individual,
+14:08 you go from being just
+depressed to being depressed and now thinking about ending your life, the number of treatments
+actually go down on average.
+14:17 I mean, in some scenarios, they go up, but on average they go down
+and there are no tests, right? And so we've been very focused
+on that particular problem.
+14:25 Somebody that maybe was doing, you know, fairly okay with a pretty
+moderate depression
+14:30 and then their depression gets worse and then they end up in
+an emergency setting. And the field really
+hasn't developed a way
+14:38 of consistently being
+able to treat that problem and folks end up getting the same standard oral antidepressants
+14:45 that they've been getting outpatient. And I came to this because
+I, you know, dual trained
+14:51 as a neurologist and psychiatrist, went back and forth between
+neurology and psychiatry, saw that in neurology we
+have all of these ways
+14:58 of treating acute brain based problems and really wanted to
+emulate that in psychiatry
+15:04 and find ways to develop and engineer new, you know,
+brain based solutions.
+15:10 - There's a lot to unpack there. One thing that you said is, I'd like to focus on a bit
+more because I think we hear
+15:17 that the brain and the
+heart are connected, but you described, I believe,
+a direct relationship
+15:23 between areas of the brain
+associated with emotion and heart rate. - [Nolan] Yes.
+15:29 - And that makes perfect
+logical sense to me. But I think at the same time,
+15:35 many people out there probably
+think of the relationship between the heart and
+the mind as kind of woo
+15:41 or kind of a soft biology. But here you're talking about
+an actual physical connection. - [Nolan] Yep.
+15:47 - Between, what area of the brain is it? - The first place where the
+stimulation goes is called
+15:53 the dorsolateral prefrontal cortex. It's kind of the sense of control, kind of governor of the brain.
+15:58 And then what we know is
+that when you use a magnet, use kind of what we call Faraday's Law,
+16:05 this idea of using a magnetic pulse to induce an electrical current
+16:11 and electrically conducting substances. So in this case, brain tissue, but not skull or scalp
+or any of that, or hair.
+16:18 You avoid all that, just the brain tissue. Then you have a direct
+depolarization of cortical neurons,
+16:25 you know, the surface
+of the brain's neurons, in this dorsolateral prefrontal.
+16:30 And if you do that in the
+actual scanner, which we can do, you can see that that distributes down
+16:36 into the anterior cingulate and
+the insula and the amygdala. And ultimately the tract
+goes into something called
+16:43 the nucleus tractus solitarius and ultimately into the
+vagus nerve into the heart. So the heart very consistently
+seems to be the end organ
+16:53 of the dorsolateral prefrontal cortex. If you measure heart rate in standard ways
+16:59 that cardiologists measure heart rate and you stimulate over
+this left dorsolateral, you get a deceleration of the heart rate
+17:05 and it's very time locked
+to the stimulation. So it's a two second train of stimulation.
+17:11 At one second, you see the deceleration, it goes down about 10 beats per minute, and then it'll drift back
+up and there's a break
+17:17 for eight seconds on the stimulation. Drifts back up and the
+stimulation goes back in and then the heart rate goes back down.
+17:23 And so you see the
+heart rate just do this, 10 beats per minute every train. And so we know, and if you
+do that over visual cortex,
+17:31 you don't get that, or motor cortex, you don't
+get any of those findings. It's really specific to
+this kind of control region
+17:38 of the brain. And so, yeah, it seems to, you know, it's our work, other folks' work.
+17:44 Martin Arens in Europe, the Netherlands, work showing the same connections.
+17:49 I think it's been replicated
+like four or five times. - So you mentioned left
+dorsolateral prefrontal cortex.
+17:56 Anytime I hear about
+lateralization of function, I get particularly curious
+18:01 because obviously we have
+two mirror symmetric sides of the brain.
+18:07 There are, you know,
+rare exceptions to this, like the pineal and things of that sort that there is only one pineal.
+18:17 What is special about the left dorsolateral
+prefrontal cortex? Does this have anything
+to do with handedness, right hand or left hand?
+18:23 Because we know right-hand
+and left-handedness has a lot to do with lateralization
+of function for language,
+18:29 a topic for another time. But why do you think that left dorsolateral prefrontal
+cortex would be connected
+18:36 to the heart in this way? - Yeah. Yeah, I think, so left
+dorsolateral is thought
+18:44 to be the side that when you excite it, when you kind of do
+excitatory stimulation,
+18:50 potentiating sort of stimulation, that you can reduce depressive symptoms.
+18:55 And a guy by the name of Mike
+Fox at Harvard demonstrated that if you have strokes in
+the brain that cause depression
+19:02 and you put them on the human connectome, a hundred, you know, thousand patient map, and you ask the question
+19:08 what they're all
+functionally connected to? Left dorsolateral. If you take lesions that
+cause mania in individuals
+19:16 and you put those all on
+the human connectome map and ask what the one common
+area they're all connected to,
+19:22 it's the right dorsolateral. And so there seems to be
+a hemispheric, you know,
+19:29 balancing of mood between
+these two brain regions. And we know this from an
+experimental standpoint too,
+19:35 because you can take
+individuals with depression and you can excite the left
+or you can inhibit the right
+19:41 and they're both antidepressant. You can excite the right and that's anti-manic in some studies.
+19:49 And so this idea that there
+is this hemispheric balancing of mood is quite interesting, right?
+19:55 - It's incredibly interesting. And just so people know, if you're curious what the connectome is,
+20:01 connectome is a term that
+was built out of this notion of genomes being large collections
+20:07 of sequencing and mapping of genes. They're proteomes of proteins, of connectomes is so-called connectomics,
+20:14 of connections between neurons. So the Human Connectome Project is ongoing and I find that incredible
+20:21 that within the Connectome Project, they can identify these regularities of right versus left
+dorsolateral prefrontal cortex.
+20:27 Especially since I've looked
+at a fair number of brains
+20:33 from humans, certainly
+not as many as you have. And if you look at the
+architecture, the layers,
+20:40 the cell types, and
+even the neurochemicals of which cells are expressing,
+say, dopamine or serotonin
+20:46 or receiving input from areas that make dopamine or serotonin, they don't look that different
+on the right and left side.
+20:51 And yet here we're talking
+about a kind of an accelerator and a brake, if you will,
+on depression and mania
+20:59 using what, at least by my eye and I think other people's
+eye look to be basically
+21:04 the same set of of bits. The same parts list, more or less. So what gives these properties
+21:12 to the right and left
+dorsolateral prefrontal cortex? Is it the inputs they receive? Is this something that we
+learn during development
+21:18 or do you think that
+we come into the world with these hemispheric biases? - Yeah, it's a great question.
+21:24 And you know, it hasn't been worked out, which your original question was around, in a left handed individual,
+which as you know,
+21:32 25% of those folks end up
+having a right brain dominance or 1% of right-handed people
+have a right brain dominance
+21:39 if it's flipped, right? And unfortunately that
+study still hasn't been done
+21:44 at the level, 'cause that would
+be probably pretty helpful for teasing some of this out. But, you know, it's still
+being sorted out, right?
+21:53 We know enough to know
+this phenomenon exists because we can use TMS as a probe
+22:01 and do these sorts of manipulations. But to my knowledge,
+22:06 there hasn't been anybody that's
+gotten so interested in it that they've been able to get
+a mechanism of why that is.
+22:12 But, you know, it's
+kind of empirically true in the sense that you can push
+and pull on those systems,
+22:19 or in the case of strokes that folks have, and then you kind of get their
+brains and their brain images
+22:26 and look at where the strokes landed, those kind of causal
+bits of information point to this asymmetry.
+22:33 - Interesting. Well, in that case, going
+with what we do know, that stimulation of
+dorsolateral prefrontal cortex
+22:40 slows the heart rate down, transiently, but it slows it down, and seems to alleviate at least
+some symptoms of depression,
+22:47 leads me to the question of
+why would that be the case? Does it tell us anything
+fundamental about depression
+22:54 that anxiety is inherent to depression? I think a faster heart rate is, you know,
+22:59 part and parcel with anxiety.
+23:04 In my laboratory, we've studied fear a bit in animals and in humans, and we often observe bradycardia
+23:11 where somebody or an animal
+is afraid of something and rather than the
+heart rate speeding up,
+23:16 it actually slows down, something that most people
+don't think about or recognize.
+23:22 But given that stimulation of dorsolateral prefrontal
+cortex slows the heart rate down
+23:27 and can alleviate depressive symptoms and that there are other
+ways to slow the heart down, I have two questions.
+23:33 What do you think this tells us about the basic architecture of depression and its physiology at
+the level of the heart?
+23:41 And does the circuit run in
+the opposite direction too? If one were to have or find other ways to slow the heart rate down,
+say with a beta blocker,
+23:49 does that help alleviate depression? - Yeah, no, that's a great question. So I'll answer the second question first.
+23:55 So we know that in the
+ongoing trials of this, if you stimulate in the vagus nerve,
+24:03 in an implanted vagus nerve stimulator, you can actually, you know, have this, the afferent parts of the
+vagus project ultimately up
+24:13 to the DLPFC through the cingulate through these anterior
+insula, so that same, that obviously the same tract, right?
+24:19 And you can stimulate there
+and alleviate depression, which seems very unusual, right?
+24:24 You're stimulating a cranial
+nerve down on the neck. But if you can get up into the brain,
+24:29 you actually can improve
+depressive symptoms. And so, you know, more evidence that this is a kind of a
+whole track and system.
+24:38 And if you stimulate
+in part of that system, it appears that you can improve mood.
+24:44 - And what if I were somebody who did not have a stimulating
+electrode in my vagus nerve and I was dealing with minor depression
+24:51 and I decided I wanted to
+take some other approach to slow my heart rate down by the vagus?
+24:57 For instance, exhale emphasized breathing or deliberately slow cadence
+breathing, things of that sort.
+25:04 Is there any evidence that
+behavioral interventions of those kinds can alleviate depression
+25:10 or some symptoms of depression? And is there any evidence
+that it does indeed feed back to the dorsolateral prefrontal cortex
+25:17 to achieve some of that alleviation? - Absolutely, yeah. So there's a number of studies
+implicating the dorsolateral
+25:24 in, say, you know, meditation, mindfulness, that sort of thing. And they're small studies,
+25:32 but pretty well designed
+studies suggesting that behavioral interventions
+in mild depression
+25:38 actually work quite well. There seems to be a volitional
+threshold for depression
+25:43 where at some point you start losing, you go from being
+completely in total volition
+25:49 to having kind of semi-volition. You have thoughts that you really have a
+hard time controlling and that sort of thing.
+25:55 And when you go through that threshold, at some point it gets harder and harder
+26:00 for those sorts of things
+to kind of kick in and work. And the extreme form of
+that is catatonia, right?
+26:05 Where people in a very
+severe form of depression get kind of stuck motorically, right? And they obviously can't,
+they have no control
+26:14 or very limited control. And so, you know, I
+think there's a threshold
+26:19 in which these sorts of
+interventions will work. Exercise seems to really
+be a good treatment
+26:25 for mild depression and it may work through the mechanism
+you're describing, right? As we all know, you know,
+26:32 athletes hold a lower resting heart rate than folks that aren't, you
+know, if you were an athlete,
+26:38 you had a lower resting heart
+rate, you stopped exercising, and a couple years later
+your resting heart rate in many cases goes up, right?
+26:45 And so maybe that's part of the process. I'm not aware of any
+studies specifically looking
+26:53 at dorsolateral prefrontal physiology pre-post exercise, but it
+would be a great study.
+26:60 I think that would be really
+helpful to understanding this, especially if you had a
+correlation of changes
+27:06 in kind of lowering of, say, heart rate with mood improvements. There's been a lot of work
+with heart rate variability
+27:13 and depression and, you know, studies kind of point towards it.
+27:20 Not every study is positive for this, but quite a few studies say basically
+27:28 that lower heart rate
+variability is associated with, you know, moderate
+to severe depression.
+27:35 And that may be part of that mechanism of that heart brain risk.
+27:40 - So I'm both intrigued
+and a little bit perplexed by this relationship between
+heart rate and depression.
+27:46 On the face of it, I would think
+of depression as depressed. So lower heart rate might
+make somebody more depressed.
+27:51 You even mentioned catatonia or somebody that just
+doesn't seem motivated or excited to do anything.
+27:56 I think of mania as elevated
+heart rate and being excited. On the other hand, I realize that anxiety,
+28:03 which you know, brings about ideas as elevated heart rate is
+also built into depression.
+28:09 Which brings me back to
+what you said earlier, which is that when we say depression, are we really talking about
+four or five different?
+28:15 - Yeah, that's right. - Disorders, for lack of a better word. And for what percentage of
+people that have depression
+28:23 does some approach to
+reducing heart rate work?
+28:28 Whether or not it's stimulation of the left dorsolateral prefrontal cortex by way of transcranial
+magnetic stimulation
+28:35 or by taking a beta blocker
+or by stimulating the vagus. Can we throw out a number, a rough number?
+28:41 Does that help, 30%, 50%? How long lasting is that relief? - Yeah, and to be clear,
+28:47 the deceleration of the heart rate is in the moment when the
+stimulation is happening,
+28:53 but it's not something that's necessarily maintained chronically. It's more of an indicator that
+you're in the right network
+29:01 more than it appears
+to be itself, you know, central to the mechanism. The heart rate variability piece may be,
+29:09 and there's some studies
+that link the two, but the actual deceleration
+seems to be much more of a marker that you're
+in the right system.
+29:16 But you know, it very well could be that the heart rate system and the mood system just
+sit next to each other
+29:21 and the stimulation hits both. If you look at how much of
+the variance in the mood is
+29:26 explained by the heart rate deceleration, it's not a huge amount, right?
+29:32 So it only explains a small percentage. And so it's unlikely that
+simply reducing the heart rate.
+29:41 And in fact, you know, for many years, propranolol and these sorts of drugs actually were implicating
+causing depression.
+29:48 And so that's been kind of
+debunked, but it's unlikely that simply decelerating
+the heart rate's going to
+29:54 improve depression. But what it does tell you is
+that if you're in that area
+29:59 that is the mood regulatory area, there's some parasympathetic
+cortical kind of process
+30:04 that's going on that gets in
+and causes this to happen. And it's, you know, it's
+independent of mood.
+30:10 You can take a normal healthy
+individual and you can do this and they're going to
+decelerate their heart rate.
+30:17 - I'm so glad you mentioned the parasympathetic nervous system, which of course is the, most people think of
+as the rest and digest
+30:23 or the kind of calming side of
+the autonomic nervous system. As I'm hearing you say all of this, and in particular what you just told me,
+30:30 which is that it's not as if having a lower
+heart rate protects you against depression or a higher heart rate is
+associated with depression,
+30:37 although at the extremes
+that might be true, but rather it's something
+about the regulatory network,
+30:43 the ability to control
+your own nervous system to some extent.
+30:48 And when I think about the
+autonomic nervous system, I like to think about it as a seesaw of, you know, alertness and calmness,
+30:54 and when you're asleep
+it's a lot of calmness, and when you're panicking it's
+a lot of alertness to the... But that, and I don't think
+this has ever been defined,
+31:01 and when I teach the medical students at Stanford neuroanatomy, my wish is that someday I'll be able
+to explain what the hinge
+31:08 in that process would be, right? Not the ends of the seesaw. We know what the sympathetic
+nervous system is and it's to wake us up and make us panic
+31:15 or make us feel nicely alert and calm. We know what puts someone
+into sleep or a coma
+31:21 or makes them feel relaxed. But what shifts from one side
+of the seesaw to the other and the tightness of
+that hinge seems to be
+31:29 what you're describing, that depression is sort
+of a lack of control over inner state so
+that when I'm stressed,
+31:35 I can't get myself out of it. But when I'm feeling completely
+collapsed with exhaustion, I can't get out of bed and be motivated
+31:41 to do the very things that would help me get out of depression, like a workout or social
+connection or eat a quality meal,
+31:47 these kinds of things. So this is perhaps the first time that I've ever heard
+about a potential circuit
+31:54 for the hinge, as I'm referring to it. Does that make any sense at all? - [Nolan] Yeah, absolutely, absolutely. - Okay, I just want to make sure
+31:60 that I'm framing this
+correctly in my mind. - Yeah, yeah, absolutely. And in some studies, if you do the same identical stimulation
+32:05 on the right dorsolateral,
+you can get an acceleration. You know, just kind of
+further confirming this idea
+32:12 of lateralization, right? That it appears that even the
+prefrontal cortex, you know,
+32:17 cortical areas seem to be
+lateralized in this way. And, you know, it's less,
+32:25 the right finding is more variable depending upon the study. The left's very consistent in this way.
+32:31 So... - So we've talked about
+transcranial magnetic stimulation for getting into these networks
+32:36 and I also just want to take
+a brief tangent and say, 'cause I've heard you say this before, I think it's so vital what you're saying,
+32:43 that it's really not
+about stimulation of areas or any specific brain area
+32:48 or vagus nerve being important per se. It's really about a network, a connection,
+32:53 a series of connections. I think that's really important
+for people to understand and is kind of a new
+emerging theme really.
+33:00 The other thing that to me
+seems extremely important for us to consider is
+33:06 what are these lateral
+prefrontal cortices doing?
+33:11 Are they involved, for
+instance, in sensation, sensing the heart rate? Are they involved in
+thinking and planning?
+33:18 And this gets down to
+a very simple question that I know a lot of
+people have, which is, can we talk ourselves out of depression?
+33:24 If it's mild. Can we talk ourselves into a manic state
+33:30 or an excited state, a positively excited state
+that doesn't qualify as mania? You know, other areas of the brain,
+33:35 I think of is responsible for perception or for motor control. But here we are in this
+mysterious frontal cortex area,
+33:43 which people say executive
+function, planning, et cetera. Are we talking about thoughts?
+33:48 Are we talking about structured thoughts or are we talking about
+dreamlike thoughts? What in the world is going
+on in the prefrontal cortex?
+33:56 And here I spend my career in neuroscience and I still can't really
+understand what it's doing
+34:02 and maybe it's doing 50 things. - Yeah, no, it's a great question. So, you know, to...
+34:08 So one of the studies
+that we've been working on in addition to the depression
+work is actually trying to change trait hypnotizability.
+34:15 So David Spiegel and I
+have been working on this and you know, he's found and
+published this 10 years ago
+34:22 that a different part of
+the left dorsolateral is functionally connected with
+the dorsal anterior cingulate
+34:30 with a lot of functional
+connectivity in high hypnotizables and not much in low hypnotizables.
+34:36 And that's kind of a different sub-region within this bigger brain region we call left dorsolateral
+prefrontal cortex
+34:43 than the part that seems to be important for regulating mood. And so the left dorsolateral
+seems to have connections
+34:52 that are location specific within the overall kind
+of named brain region
+34:58 that connect to various
+parts of the cingulate and seem to regulate it. Right?
+35:04 And so if you knock out the left dorsolateral prefrontal cortex and you have people do the
+Stroop task, for instance,
+35:11 which is a task where you
+have, it's a simple task, you probably know this. You have people name the color of words.
+35:19 And so if I look at one of the
+cards that they'll show you,
+35:25 it'll have the word red in red and that's very easy and
+that's called a congruent.
+35:31 And then the incongruent
+is red in the color blue
+35:36 and you have to name,
+you have to say the word, you don't name the color.
+35:42 - So you have to suppress a response. - Yeah, yeah, exactly. And so, I'm sorry, you name the color
+35:48 and you see the word
+written in a different way. And so basically if you stimulate in a way
+35:55 that inhibits the left
+dorsolateral prefrontal cortex or either one, you can actually knock out
+the ability to do that well
+36:02 and it'll take longer for
+people on the incongruent cards to be able to name it.
+36:09 And so they have a kind of a time delay that's greater than they had
+before they got stimulated.
+36:15 So that's a part of the prefrontal cortex that's different than the
+part of the prefrontal cortex
+36:20 that's involved in mood regulation. The nice thing about TMS
+is that you can go through
+36:25 and you can find these areas
+that are functionally defined through brain imaging
+and you can perturb them
+36:32 and answer the question
+you're talking about. How do I understand this
+part of the prefrontal cortex and its function, this part?
+36:39 And so we were able to
+stimulate in an inhibitory way
+36:44 within the left dorsolateral
+prefrontal cortex that's involved with this sort
+of cognitive control area.
+36:52 And we were able to knock that area out and increase trait hypnotizability,
+36:58 so people had greater hypnotizability after they got active stimulation
+versus when they got sham.
+37:07 And so it suggests that that
+brain circuit is involved in the process of what therapeutic
+hypnosis ends up being.
+37:18 But it's a very different region within the left dorsolateral than, say, we do when we do these very
+intensive stimulation approaches
+37:24 to treat severe depression and we're able to get
+people out of depression. You know, with the part
+of the dorsolateral
+37:31 that seems to be lower in the, you know, kind of more lateral and
+inferior on the DLPFC
+37:41 and connected with this
+subgenual anterior cingulate, so the part of the anterior cingulate that processes emotion.
+37:47 - I'd like to take a quick break and acknowledge one of our
+sponsors, Athletic Greens. Athletic Greens, now called AG1,
+37:54 is a vitamin mineral probiotic drink that covers all of your
+foundational nutritional needs.
+37:59 I've been taking Athletic
+Greens since 2012, so I'm delighted that they're
+sponsoring the podcast. The reason I started
+taking Athletic Greens,
+38:06 and the reason I still
+take Athletic Greens once or usually twice a day is that
+it gets to me the probiotics
+38:12 that I need for gut health. Our gut is very important. It's populated by gut microbiota
+38:17 that communicate with the
+brain, the immune system, and basically all the
+biological systems of our body to strongly impact our
+immediate and long-term health.
+38:25 And those probiotics in
+Athletic Greens are optimal and vital for microbiotic health.
+38:30 In addition, Athletic
+Greens contains a number of adaptogens, vitamins,
+and minerals that make sure that all of my foundational
+nutritional needs are met
+38:37 and it tastes great. If you'd like to try Athletic Greens, you can go to AthleticGreens.com/huberman
+38:44 and they'll give you
+five free travel packs that make it really easy
+to mix up Athletic Greens while you're on the road, in the car,
+38:50 on the plane, et cetera. And they'll give you a year
+supply of vitamin D3K2. Again, that's AthleticGreens.com/huberman
+38:57 to get the five free travel packs and the year supply of vitamin D3K2. Based on what you told
+us about the Stroop task
+39:03 and the role of the prefrontal
+cortex in the Stroop task, to me the Stroop task is
+a rule switching game.
+39:10 You're saying in one moment, the rule is you read
+whatever the word says and then you switch and then you say,
+39:16 the rule now is you tell me what color the word is written in and you suppress whatever
+it is the word says, okay?
+39:23 - [Nolan] That's right. - Okay, a rule in some
+sense is, like that, is a transiently adopted belief system.
+39:31 So I could imagine that in depression, which has all sorts of backstory to it,
+39:38 that of course the
+psychiatrist or psychologist or friend can pull on that thread. Like for instance, somebody might believe that they are bad
+39:45 or that they don't deserve love. I'm trying to bring this
+into the typical language that they would talk about. Or that they will never succeed.
+39:52 Or that even if they keep succeeding, it's just going to get harder and harder and it will never feel good.
+39:58 These are sort of rules
+like the Stroop task. At some level. There are rules that are
+more pervasive over time,
+40:03 unfortunately. But I could imagine that
+if the PFC is also contains
+40:09 some sort of maps or algorithms related to rules of emotionality or self representation or
+things that we've heard,
+40:16 I think there must be data out
+there saying that, you know, whatever we heard in middle school when someone made fun of
+us, we can remember that.
+40:22 'Cause I can remember
+things that people said about a jacket I wore one day
+40:27 or something in the fourth grade, crazy, I didn't even like the jacket. Now I think it was kind
+of cool, but anyway.
+40:34 The point being that we
+have an intense memory for these things to set up a
+sort of rule or a question. Like maybe I don't really know
+how to dress, for instance.
+40:42 Maybe that's why I always
+wear the same black shirt. But in all seriousness, it seems like the dorsolateral
+prefrontal cortex is
+40:48 in this amazing position to
+access rules which are beliefs
+40:54 and beliefs are rules, and then for moments or
+longer, to switch those rules.
+40:59 And so for somebody who's depressed to just simply look
+themselves in the mirror and say, "You are great,
+you are fantastic,"
+41:05 it feels like a lie if you
+feel like garbage to say that. It doesn't fit with the rule. It's like saying that card is not red,
+41:13 that card is green, when your
+eyes tell you that it's red. And it seems like there's
+something about prefrontal cortex
+41:22 that in principle gives
+flexibility to rules based on what we know
+about the Stroop task.
+41:27 So given its connectivity, can we assume that the
+talk therapy that occurs
+41:33 in the psychiatrist
+office or with a friend or through journaling out something,
+41:39 because we do know that
+reporting things about trauma or difficult circumstances
+or the rules that we contain
+41:44 and tend to hide inside of us
+about how we feel miserable about ourselves or anything really,
+41:51 that in rescripting that, that somehow it allows us
+to do a sort of Stroop task
+41:57 on our beliefs. Is that a tremendous leap? I'm just really trying to
+frame this in the context
+42:02 of what I and most people
+think of as depression. - [Nolan] Yeah, totally. - Because the network components
+are vitally important,
+42:08 but I guess what I'm
+trying to figure out is like what are the algorithms
+that govern prefrontal cortex?
+42:15 - Yeah, absolutely. So in a kind of standard cognitive behavioral
+therapy session, right,
+42:21 what the therapist is trying
+to do is identify those beliefs and you know, kind of
+determine how fixed they are,
+42:30 you know, if they're
+flexible as you're saying, and then help folks to find
+another explanation for them
+42:38 and to kind of reintegrate that
+potential other explanation
+42:43 into their memory system, right? Where I think TMS is really
+interesting, actually,
+42:50 we had a lot of patients who've told me, like my therapist told me that
+I wasn't trying hard enough
+42:55 in therapy, and you know,
+and I really am trying hard, but these are, you know, moderate,
+43:01 pretty severe depressed patients. And as soon as we get them
+well with the TMS approaches,
+43:07 you know, kind of rapid five day approach and the next week we come in and see them and they'll say,
+43:12 "You know what I did all weekend is I looked at my therapy books
+and now I can understand it." And so, you know, I
+actually see TMS as a way
+43:19 of having kind of exogenous
+sorts of cognitive functions
+43:24 that in milder forms of depression we can pull off with psychotherapy.
+43:30 You know, this idea of being able to kind of turn that prefrontal cortex on and have it govern these deeper regions.
+43:37 In depression, the deeper regions govern
+the prefrontal cortex. They precede the prefrontal
+cortex timing-wise.
+43:45 And we've got some data in review now where we're seeing that
+in depressed individuals that are responsive to
+our rapid TMS approach,
+43:52 what we call Stanford Accelerated Intelligent
+Neuromodulation Therapy, or SNT, or SAINT, if you look at the brain
+44:01 before people get this, they
+will have a temporal delay
+44:06 where the cingulate is
+in front of the DLPFC.
+44:12 And in people that are
+normal healthy controls, no depression, the dorsolateral
+prefrontal cortex is
+44:19 temporally in front of
+the anterior cingulate. With effective treatment, we
+can flip the timing of things
+44:28 so the dorsolateral is in front
+of the anterior cingulate, just like in a normal person.
+44:34 - So you're not talking about obviously physically
+moving these structures, you're talking about in
+time, their activation. So in one case,
+44:40 it's like the coach telling
+the player what to do. And the other is like a player
+telling the coach what to do.
+44:45 And you restore order to the game. - You restore order to the game. And what it looks like is
+depression, to your point,
+44:52 is a bunch of kind of spontaneous content that's semi-volitional that's
+being kind of generated
+44:59 out of this conflict detection system. The cingulate seems to sense conflict
+45:06 and kind of feed that information, gets overactive in depression. And then in depression, it
+looks like the left dorsolateral
+45:15 does not sufficiently clamp down on it. And what therapy appears to
+do is to kind of restore that.
+45:23 What we see with TMS over that region is that we just exogenously
+do the same sort of thing.
+45:29 We restore the governance
+of the left dorsolateral over the cingulate area,
+45:35 and that is correlated
+with treatment improvement. So the degree in which you can re-time,
+45:42 re-regulate in time the left dorsolateral over the cingulate, the more of an antidepressant
+effect you have.
+45:50 - Can we therefore say in crude terms that the dorsolateral
+prefrontal cortex really is
+45:58 the governor of how we
+interpret physiological signals and spontaneous thoughts? - It places a lens
+46:06 that the rest of the
+brain sees things through. And you can do these experiments
+46:11 where you can put a normal
+healthy control person in the scanner and you can make them feel
+46:18 like they have a loss of control and then you can see that
+region come offline, right?
+46:23 So you can experimentally
+manipulate the system, and so kind of buffing it up,
+46:29 it's like TMS is almost like
+exercise for the brain, right? You're kind of exercising this
+region over and over again
+46:36 with a physiologically relevant signal and kind of turning that system on.
+46:41 And what's interesting, I think really interesting
+for this show is to, you know, we had a couple of folks, you know,
+46:48 probably five or six folks that
+have actually told me this, where if they remit
+early enough in the week, we have this very dense
+stimulation approach
+46:54 where we can stimulate
+people really rapidly over a five day block. We don't discriminate when they get better
+47:01 to when they stop. So if they get better on day one, we still give them the other four days because it's in the protocol to do that.
+47:07 And we can't, we're getting to a point where we can tell how
+long it's going to take, but we're not there yet.
+47:12 And so, you know, every time somebody gets
+better at day one or two, at the beginning when we first
+started doing this, we'd say,
+47:18 you know, we're not sure, you know, we think this is safe to keep going, but you know, what do you want to do?
+47:23 And everybody was like,
+no, I want to keep going. And so, you know, by Wednesday, they're like totally zeroed
+out on the depression scales,
+47:30 you know, even better than
+most people walking around. Like really no anxiety,
+no depression or anything.
+47:36 By Thursday, the first
+guy that told me this, he came in and he said, "You know, I was driving back to my hotel
+47:43 and I decided to go to the
+beach and I just sat there and I was totally present
+in the present moment
+47:48 for an hour." And he's like, "I read about this in
+my mindfulness books, but I experienced it last night
+47:53 and I've never experienced
+anything like this before." And I was like, hmm, that's interesting, but kind of wasn't sure.
+47:59 And then I didn't tell
+obviously any more patients about that, and then about five over the last couple of years,
+48:05 when they remit early in the week, by the end of the week they're
+like going to the beach and they're like totally
+having what people describe
+48:12 as a pretty mindful present
+moment sort of experience, which is really interesting,
+you know, what that is.
+48:18 I mean, I don't have full on
+scientific data to tell you, but it's just an
+interesting anecdote, right?
+48:26 That folks, when you push
+them through this point of feeling kind of clinically well
+48:31 that some people end up
+reporting this additional set of features. - You mentioned the cingulate
+48:37 and the anterior cingulate in particular. Because now I feel like for
+the first time in my career,
+48:42 I have some sense of
+what prefrontal cortex might actually be doing
+besides providing a bumper
+48:48 for the rest of the brain. The cingulate, it seems, is
+a more primitive structure
+48:55 in the sense that ideally
+it's under the regulation
+49:01 of this top down control
+from prefrontal cortex, but what's mapped in the cingulate? And for the non neuroscientist
+out there, when I say mapped,
+49:07 if we were to put someone in a scanner and focus in on cingulate or
+put an electrode in there, what makes the neurons in there fire?
+49:14 What sorts of things in
+the body and in the mind and out in the world light up,
+for lack of a better phrase,
+49:21 the cingulate? What does the cingulate like? - Yeah, yeah, so that Stroop task, those incongruent word color associations,
+49:28 the dorsal part of that. For obsessive compulsive
+disorder patients,
+49:34 certain kind of triggers. You'll see some of the neural
+imaging studies will point
+49:40 to anterior cingulate. In the kind of very crude
+psychosurgery world 50 years ago,
+49:45 the anterior cingulotomy was a way of treating obsessive
+compulsive disorder, right?
+49:50 'Cause that area seems to
+be overactive in people who are experiencing
+obsessive compulsive disorder.
+49:55 You can kind of walk, the
+cingulate wraps around, you know, this white matter track like
+bundles, it wraps around that.
+50:03 And so there's a part that's above that, around that, and below that, and depending upon how much
+of the conflict task has
+50:13 an emotional component, the more ventral and
+subgenual that activation is.
+50:23 So the dorsal part of the
+anterior cingulate seems to be kind of more of a pure cognitive,
+50:30 maybe obsessive compulsive
+disorder sort of area. Whereas when you start getting
+into mood sorts of triggers,
+50:37 like facial expression conflicts
+where you're supposed to,
+50:42 you know, there's an emotional Stroop task where you show the word happy and then you have a face
+of a person that looks mad,
+50:50 then that's another way
+of having the same sort of Stroop conflict. That seems to be more perigenual,
+subgenual areas, right?
+50:57 So you can kind of, you can trigger the
+cingulate based off the level of emotional valence
+from none down to a lot.
+51:05 And that seems to be how it's distributed. There are, you know, heart
+rate kind of components to it
+51:11 and autonomic components in there too. There's something called akinetic mutism, you know, I'm a board
+certified neuropsychiatrist,
+51:19 behavioral neurologist,
+and I've seen, you know, a lot of these what we call
+zebra cases in neurology
+51:24 where people have, you know, these unusual neurological presentations and one of them is akinetic mutism.
+51:31 So if you have a glioma sitting in the inner hemispheric fissure and kind of having
+pressure on the cingulate,
+51:40 people can get into an almost
+catatonic looking state where they kind of get
+stuck and they don't speak. And so that tells you something
+51:46 about how the cingulate
+works as well, right? It's like if it's not functioning,
+51:55 then people have a hard
+time kind of connecting with reality. It seems to need to be constantly online
+52:04 to be able to interact
+with the exterior world. - Is it involved in some
+of the dissociative states that sometimes people
+who are very stressed
+52:11 or depressed experience? You said catatonia being an extreme one, but I know someone for instance,
+52:17 that when they get really stressed, and it can even be if
+someone yells at them
+52:23 or even if someone's angry with them or they perceive
+someone's angry with them, there's a developmental backstory
+52:28 to why they likely feel this way, they sort of just kind of can't...
+52:34 This is a high functioning
+individual normally, and they just sort of can't function.
+52:39 They can't complete
+simple things like email or groceries or things for a short while. It's almost like a catatonia
+52:46 and they refer to it as
+a dissociative state. Do you see that in depression?
+52:52 And I mean, we're speculating here as to whether or not that
+involves a cingulate, but what you're saying holds
+a lot of salience for me
+52:58 in thinking about this example. - Yeah, yeah. There's, so you see catatonia
+as an extreme outcome
+53:04 of depression and sometimes schizophrenia and other illnesses.
+53:09 Dissociation is an extreme outcome, or even in some cases,
+a less extreme outcome of PTSD and trauma.
+53:16 And you know, and it's also a phenomenon
+that happens naturally in some people that are
+highly hypnotizable.
+53:23 And so if you ask David Spiegel,
+he'd say that, you know, some of the work that
+he's been working on is around posterior cingulate in
+the capacity to disassociate.
+53:32 But yeah, you know, with our
+stimulation approach to DLPFC,
+53:38 dorsal anterior cingulate, one of the subscales
+that moved the most was the dissociative subscale
+for hypnotizability.
+53:46 So even in a normal individual, you know, you see that change in that kind of experience
+of dissociation.
+53:55 - I am highly hypnotizable. David's hypnotized me a number of times. In fact, we have a clip of that on our Huberman Live clips channel.
+54:02 I've always, well, always. Starting at my early teens,
+I started exploring hypnosis.
+54:07 I'm extremely hypnotizable. And self hypnosis or assisted hypnosis.
+54:14 I don't know that I ever go
+into dissociative states. I'll try and avoid forcing you into running a clinical session right now,
+54:20 but to assess anything like that. But this brings about something
+really interesting, I think,
+54:26 which is I'm aware that some of the more popular emerging
+treatments for depression
+54:33 include things like ketamine, which is a dissociative anesthetic. Is that right?
+- Yep.
+54:38 - And my assumption is that
+as a dissociative anesthetic, that it leads to dissociative states
+54:44 where people can sort of
+third person themselves and feel somewhat distanced
+from their emotions.
+54:51 I've also been hearing that
+there are emerging treatments,
+54:57 psilocybin being one of them,
+but some other treatments, MDMA, et cetera, that we'll
+parse each of these in detail,
+55:03 that lead to the exact opposite state during the effect of the drug, which is a highly engaged emotionality
+55:11 and heart rate and sense of self. And can also lead to relief of depression.
+55:17 Now, whether or not this, again, reflects that depression
+is many conditions as opposed to just one,
+55:22 or whether or not somehow tickling or in some cases pushing really
+hard on the opposite ends
+55:27 of the scale really matter,
+I am absolutely fascinated, and again, also perplexed by this.
+55:33 Why would it be that a drug
+that induces dissociative states and a drug taken separately
+55:40 that induces hyper-associative
+states would lead to relief of the same condition?
+55:45 - Yeah, no, that's a great question. Yeah, so for ketamine, you know, the level of dissociation
+appears to be correlated
+55:53 with the therapeutic effect. It appears to be necessary
+but not sufficient
+55:59 to produce an antidepressant effect. And so folks that don't have
+any psychological change
+56:07 from the ketamine or don't
+experience any dissociation typically tend to have less
+potent antidepressant effects
+56:15 from ketamine. We did a study a couple of years ago, it was really interesting. So we gave folks naltrexone,
+56:21 which is an opiate antagonist, mu and kappa opiate receptor antagonist.
+56:26 And we gave folk, the same individuals, a pill of that or a pill of placebo,
+56:32 and they had no idea which
+one they were getting. - Was this low dose naltrexone? - [Nolan] 50 milligrams,
+so it's pretty high dose. - Okay.
+56:38 - Yeah, and so we gave a typical
+ketamine therapeutic dose, and then we gave 50 milligrams
+of naltrexone or placebo.
+56:45 And then in the same individuals, we gave two infusions, one
+with each of those conditions.
+56:51 And if they had an antidepressant effect, we waited until they relapsed and then we gave 'em the other condition.
+56:57 And then we looked to see what effect of blocking the opioid receptor,
+57:03 what effect would you see on the antidepressant effect
+of blocking the opioid receptor with the idea that if
+ketamine works the way
+57:09 that a lot of researchers
+at the time thought that it, you know, completely worked in, which is the glutamate system,
+57:16 then you would have no
+effect of naltrexone. 'Cause naltrexone just interacts
+with the opioid system.
+57:22 It doesn't do anything
+with any other systems. Ketamine has a lot of
+effects over, you know,
+57:27 it has clear opioid effects in mice in various ways of looking at that,
+57:33 and an MDA receptor antagonism
+and glutamate effects. And so if it's just that
+the glutamate part is
+57:42 the part driving the
+antidepressant effect, you shouldn't have any difference in the antidepressant effect
+between the two conditions.
+57:49 If, however, the antidepressant
+effect is primarily is the opioid properties of
+ketamine are necessary
+57:58 for the antidepressant effect, then you should have a loss
+of antidepressant effect during the ketamine plus
+naltrexone condition
+58:05 that you observed in the
+ketamine plus placebo condition. And what we saw was that
+there was a dramatic blockade
+58:15 of the antidepressant effect
+when naltrexone was present. Yeah, in the people that
+had an antidepressant effect
+58:23 with ketamine plus placebo alone. And then some friends of mine
+did a TMS study with pain
+58:32 and they stimulated over the left dorsolateral
+prefrontal cortex and they gave IV naloxone,
+58:37 which works basically the
+same way as naltrexone, and they were able to block
+the anti-pain effects of TMS
+58:44 with a opiate blocker. So this idea that another kind
+of convergent point, right?
+58:50 This idea that the opioid
+receptor may have a role in mood regulation.
+58:55 What's also interesting
+is if you look at people that are getting a total knee operation, very painful operation, right?
+59:01 You know, total knee replacement
+and you age, sex, you know, everything match the individuals
+59:07 that are going through that. But you have a group of people
+that don't have depression and a group of people
+that do have depression.
+59:13 The presence of depression triples the oral opioid dose by day four, right?
+59:19 - That's required. - That's required to cover the pain but what may be happening is it's not just treating physical pain,
+59:26 may be treating emotional
+pain as well, right? At least transiently, it seems to have an antidepressant effect.
+59:33 Chronically, it seems to have
+a very pro-depressant effect. It can make people treatment resistant. But, you know, it's an
+interesting phenomenon.
+59:40 But yeah, the opioid system
+seems to be pretty involved. But what's interesting there
+with the ketamine trial is
+59:48 that we didn't see any
+effect on the dissociation. And so the dissociation
+was the same each time.
+59:55 So the psychological effect
+of what we call the trip or the kind of dissociative effect
+60:00 where people are having a
+psychological phenomenon from ketamine, that was
+identical both times.
+60:06 And so it kind of, it
+also challenged this idea that the psychological experience
+60:13 of the psychedelic effect
+may be all that's necessary to produce an effect and that the pharmacology doesn't matter
+60:20 as long as you can achieve that state. And so, you know, we think we pretty
+clearly debunked that idea
+60:26 that the underlying pharmacology
+and the state, you know,
+60:32 seem to be important. We don't know for sure if you can, a lot of people are working on this,
+60:37 if you can take out, you know, essentially the psychological effect and still have a drug that
+works to treat the illness
+60:44 that you're trying to target. And there was a mouse study out this week where they had an LSD analog
+60:50 and they were able to see
+some animal level data to suggest that could be true.
+60:57 But until we figure that out in humans, it's kind of to be determined. But it is curious, right?
+61:03 Being able to kind of use
+experimental manipulations to try to separate, you know,
+some of these phenomenon apart
+61:11 and really understand what's doing what. - It's so critical and it's so critical to
+the other conversation
+61:17 that we'll surely get to, which is the progression of psychedelics from illicit illegal drugs
+to clinically validated,
+61:26 and presumably at some point, either decriminalized or legal drugs, which has not yet happened,
+at least not in the US.
+61:33 But just to make sure that
+people are getting this and how crucial this is.
+61:39 What we're really talking
+about here is the fact that, you know, if somebody takes a
+multi gram dose of psilocybin
+61:46 or somebody takes MDMA
+or they take ketamine and they experience
+relief from their trauma,
+61:52 their depression, their addiction, or any number of the other things that indeed those compounds
+have be shown to be useful for
+61:57 in certain contexts, clinically
+supported, et cetera. There's this like
+gravitational pull to the idea
+62:04 that, oh, it was the hallucinations. It was the dissociative state. It was the feeling of connectedness.
+62:10 And what we're really saying is that while that certainly could be true, it may be the case that a major
+source of the positive shift
+62:18 that occurs after the
+effect of the drug is some underlying biology, like shifts in the mu opioid receptor,
+62:26 a la your experiments with naltrexone, or a change in the
+underlying neuromodulation that had anywhere from nothing
+62:34 to something to do with the real shift. And I know there's a group up at UC Davis
+62:39 that published a paper in
+nature about a year ago also looking at this is a
+chemistry lab essentially,
+62:46 modifying psychedelics to remove the hallucinogenic properties, the mood altering properties,
+62:52 and actually seeing some
+pretty impressive effects and shifts in mood after
+the drug wears off.
+62:58 And I know this gets people
+upset when they hear it. This gets a lot of people upset really.
+63:04 Because people think, oh no, it's the intense experience that matters. But in fact, that may
+not be the case at all.
+63:12 In fact, it's so powerful for people that sometimes I liken it
+in my mind to, you know, it's like the birth of a new child
+63:19 and it's such an incredible experience and then people feel so much connection. And then they sort of
+connect the experience
+63:25 of the actual birth to the connection, when in fact they're,
+that's true it turns out, but there are a bunch of
+other things happening too.
+63:32 That's simply the reflection of the fact that you're holding a child and the pheromonal effects et cetera. So anyway, I think it's very important
+63:39 that these different
+variables be figured out.
+63:44 Along those lines, I want to make sure that before we dive a bit deeper into ketamine and psilocybin,
+63:51 that we do touch on really important topic that has been in the press a lot lately,
+63:56 which is SSRI, selective
+serotonin reuptake inhibitors. 'Cause we can't really have
+a discussion about depression
+64:01 without talking about SSRIs. And then I want to circle back
+to ketamine and psilocybin.
+64:07 It seems that there are now data that essentially state
+that there's no direct link
+64:15 between serotonin levels and depression. Although my understanding is
+64:21 that the SSRIs are powerfully effective for certain forms of
+obsessive compulsive disorder
+64:27 and may also be effective
+for treatment of depression, but it may again be through
+some effect unrelated
+64:32 to serotonin itself. Is that right? And how should we think about SSRIs? Are they useful, are they not useful?
+64:39 What's going on with
+SSRIs in your patients and in other people as well?
+64:45 - Yeah, so the experiment
+that I described a bit ago around the naltrexone and
+ketamine was the first time
+64:52 I'm aware of where we were
+able to essentially eliminate an antidepressant's effect
+by using a second drug
+64:60 as a kind of a blockade. And it highlights a bigger issue, right? The issue that we haven't had a good way
+65:07 of really understanding
+how these drugs work. And so it's the difference.
+65:12 I think a lot of the controversy there is that it's been been difficult, I think,
+65:18 for folks to see that
+something can on one hand work
+65:24 and on the other hand, we
+don't know how it works, right? And so SSRIs clearly work.
+65:32 You know, many, many meta analyses kind of proving that out, right?
+65:37 That in a subpopulation of individuals, they achieve great benefit
+from depression, you know,
+65:43 for depression, for obsessive
+compulsive disorder, for generalized anxiety
+disorder, panic, you know,
+65:49 all these things, you can see an improvement
+in those symptoms with what we call SSRIs
+65:55 or selective serotonin
+reuptake inhibitors. The issue there is that these selective serotonin
+reuptake inhibitors end up
+66:03 blocking the reuptake of serotonin and leaving the serotonin, you know,
+66:09 in this kind of in between,
+between two neurons for a while
+66:14 and allowing for more
+serotonin to kind of be there. The issue is that they don't
+work immediately, right?
+66:22 So they don't work like the
+same day you start taking them. And that suggests that
+probably it's not exactly
+66:30 the serotonin being in there
+that's directly driving it, that it's much more likely
+that it may have some, say,
+66:37 brain plasticity effects, right? We know that things like brain
+derived neurotrophic factor
+66:43 get upregulated with chronic
+oral antidepressant use. And so that's kind of the idea
+is that these things work,
+66:53 but what's powerful, and I think with the
+authors of this paper, this extremely controversial paper,
+67:00 were in part trying to say was that there's not a deficit of serotonin.
+67:08 You're not born with what people
+call a chemical imbalance. And psychiatry's known this.
+67:13 This is not actually new
+information, anybody, you know, and it's kind of a rehashing of a bunch of information
+we've known for a while now,
+67:20 but in the lay press, it's kind of hit in a
+way that it didn't seem to grab attention before
+with previous publications.
+67:29 But this idea that this chemical
+imbalance idea is wrong. I really think that part's
+important because I think that,
+67:39 you know, for a while, I think psychiatry, you know, what I'll call
+psychiatry 1.0, right?
+67:46 This kind of idea of
+Freud and psychotherapy and its origins.
+67:52 It was a lot around, you know, your family and those experiences and
+psychotherapy kind of going in
+67:57 and correcting or helping
+you to figure out, and you know, you being able to see,
+68:04 or people hear you so that
+you can eventually come to the conclusion of certain cognitions
+68:10 that aren't helping you, right? And there's a huge importance there, but there's a history where, you know,
+68:17 things like the schizophrenogenic
+mother and all of that, you know, that was a concept
+at some point, right? And so we've transitioned
+from that to, you know,
+68:25 for a long time the chemical imbalance, which I'll call psychiatry 2.0.
+68:30 You know, this idea that there's
+something chemically missing and I think that the
+trouble there for a patient
+68:41 who's not a physician, who's not someone who's steeped
+in these sorts of ideas,
+68:50 who's, you know, more of kind of a person, kind of average American out there, right,
+68:57 is that it's sending a message of there's something missing with me,
+69:02 whether it be my experiences
+I had no control over when I was a child or
+a chemical in my brain.
+69:09 What I think is really powerful with TMS, you know, really powerful with TMS,
+69:16 and even powerful with
+the psychedelic story is it's saying something different. You know, TMS works and
+there's no serotonin coming in
+69:25 or out of the brain, right? And we're doing a rapid form of TMS that works in one to five days.
+69:30 There's no, it's very unlikely that there's some long
+term kind of upregulation
+69:35 of serotonin that's driving that. So our work actually kind of pushes back on this serotonin hypothesis
+69:41 as being kind of the center of depression because it says, look, we're not giving anybody any serotonin.
+69:47 We're simply turning
+these brain regions on and we're focused on the circuitry. And that's psychiatry 3.0.
+69:53 It's not just like neuromodulation. Neuromodulations are
+really nice, you know, use case for psychiatry 3.0
+69:59 'cause it's a way to focally and directly perturb brain regions in whatever modality you're using.
+70:06 But you know, there are a lot of groups that are actually doing
+neuroimaging before and after, and they're able to see
+circuit level changes
+70:13 for something like psilocybin or ketamine long after the drug is gone, right?
+70:19 Suggesting in those same
+brain regions converge, so the subgenual default
+mode network connection
+70:25 that we see is changing with our Stanford neuromodulation
+therapy technique.
+70:30 It's that same set of brain regions that ketamine and
+psilocybin seem to act on,
+70:37 act on these connections
+between brain networks that seem to shift. And so it refocuses the story
+70:45 on something that's highly correctable. And it's basically electrophysiology
+70:52 and it's basically kind
+of recalibrating a circuit that is recalibrate-able instead
+of I have something missing
+71:01 or I have some set of
+experiences early in life that are going to forever trap me
+71:08 in these psychiatric diagnoses. And so it kind of challenges that idea. And I think that's what's so
+powerful about psychiatry 3.0.
+71:17 This idea of focusing on the
+circuit because it gets us into thinking about psychiatry
+and psychiatric illnesses
+71:23 as something that are recoverable. People can get better. People, you know, we've seen
+with our TMS techniques,
+71:29 we've seen with some of the
+psychedelic work that we've done where people are actually
+in normal levels of mood
+71:35 for sustained periods of time or- - Within five days. - Within five or less days. And in the case of the psychedelics,
+71:42 within a few days, right? So we can get people out of these states. They're totally well,
+71:48 there's no drug in their
+system in that point, in the case of the psychedelics. It was never a drug in their
+system, in the case of TMS.
+71:54 And it just tells us that it's fixable. It's just like the heart. It's just like an arrhythmia in the heart.
+72:02 It's just like, you know,
+these other illnesses, that it's like a broken leg. We can go in and do something
+72:07 and we can get somebody better. Then I think what's empowering and what a lot of patients
+have told me is they say,
+72:14 you know, some people will
+relapse and need more stimulation or need more psychedelics
+or whatever it is,
+72:20 but they'll tell me, I've
+relapsed and I'm depressed again, but I'll never think
+about killing myself again
+72:27 because I know that if I
+go get stimulated again, it improves, it gets better.
+72:33 I will be able to
+reachieve it and I can't. And I don't fear that
+I'm chronically broken.
+72:40 I don't fear that the
+chemical imbalance is still imbalanced. I don't fear that these
+things that I couldn't control
+72:46 in my childhood, you know, are going to be there and
+drive this problem forever. And I think that's what's
+so powerful about this.
+72:54 - [Andrew] The sense of control. - The sense of control, the sense of... They're not doing the
+stimulation themselves. They're not administering the drug
+73:00 in these trials themselves. And they probably never will. These will probably be medical treatments. But they are choosing to do it.
+73:06 And in that sense, they are in control. - Yeah, I have a good
+friend, I won't out him
+73:11 for reasons that'll
+become clear in a moment, who was quite obese and
+lost a lot of weight
+73:18 and was really proud of himself. And then I guess we could
+say he sort of relapsed in a sense.
+73:24 Not all the way, but far along. But his tone around it was very different.
+73:29 He knew he had accomplished
+what his goal once before. He was disappointed in himself,
+73:34 but he knew exactly why he had relapsed. It was very clear. He had essentially relapsed
+to the previous set
+73:40 of eating behaviors and
+lack of exercise behaviors and has now brought himself back again.
+73:46 And it just resonates with
+your story that, you know, once somebody understands they can do it
+73:52 because they've been there before, this idea again of considering
+new rules, that there's...
+73:58 And that brings me to this
+question about psychedelics and frankly the altered thinking
+and perception that occurs
+74:05 in high dose psilocybin clinical sessions.
+74:11 It seems that the disordered thinking, even though it could be random, right? Hearing colors and seeing sounds is
+74:19 always the kind of cliche statement of the Timothy Leary area. Also, you know, right there,
+that's a Stroop task of sorts.
+74:27 It's a synesthesia, it's a
+combining of perceptions, but it's sort of Stroop task-ish
+74:32 in that it's a new set of rules
+for the same stuff, right? And many people do report improvements
+74:42 in trauma related
+symptomology and depression, as I understand it from my
+read of the clinical trials,
+74:48 after taking psilocybin. Because during those sessions, something comes to mind spontaneously.
+74:53 As you and I were talking about
+earlier, they will report, for instance, a new way
+of seeing the old problem.
+75:01 And the old problem could be
+the voice that they're no good, nothing will ever work out, or could be even more subtle than that.
+75:07 So that raises two questions. One is about the basic
+functioning of the human brain,
+75:13 which is why do you think
+the brain would ever hold on
+75:19 to rules that don't serve us well? That's one question. And then the second question is,
+75:27 what is it about psilocybin
+and related molecules in terms of their neurochemistry,
+75:32 in terms of the ways they
+disrupt thinking and feeling, et cetera, during the session
+75:38 that allow this novel rule
+consideration phenomenon?
+75:44 - Yeah. So the first question, I think it's an evolutionary
+neurobiology answer, right?
+75:51 I think that at the individual
+person level, you know, it doesn't make a whole lot of sense
+75:57 that when we're really stressed out, some of us want to eat more, right? At the individual person level 'cause it's like,
+76:02 that's not particularly
+that good for my health in the long term. But if you think about it, like, you know,
+76:09 in some 500 years ago, 1,000 years ago, if I'm highly stressed out, it's most likely that I'm
+about to not have food
+76:16 at some point and I
+should eat a bunch of food that is high fat, high
+sugar, high carb food to put on weight for that next phase
+76:25 where in this stress I may be in battle and I don't have food and I have enough fuel on board, right?
+76:30 And so we end up being a result of probably a lot of biology
+that's not that useful
+76:38 in the modern era. And I think in the brain for,
+say, let's say PTSD, right?
+76:43 A lot of veterans come back and they experience these PTSD symptoms and they're not at all
+useful back home, right?
+76:51 You know, they hear some loud noise and all of a sudden they're behind a car or they're behind a, you
+know, I've heard of folks,
+76:57 you know, jump and run behind a trashcan or whatever in the middle of San Francisco when they hear a loud noise.
+77:03 But if you put them
+back in the battlefield. - [Andrew] Highly adaptive.
+77:08 - That's highly adaptive, right? And so I think what's
+interesting is that we,
+77:17 in the absence of using
+substances like psychedelics,
+77:22 end up having these
+very persistent memories that are attached to
+negatively balanced emotion,
+77:29 predominantly, as you were saying earlier, the jacket in elementary school, you know,
+77:35 I had various things like
+that for me too, right? You remember these things.
+77:40 And we hold onto those things from I think an evolutionary
+neurobiology standpoint,
+77:46 but what seems to, for whatever reason, kind of alleviate that
+are these substances,
+77:55 some new like MDMA, some that have been around
+for thousands of years, like psilocybin, and used as
+a sacrament in traditions,
+78:10 seem to have a therapeutic effect. It seems to be pretty long
+lasting for these phenomenon.
+78:15 And so it's just curious, right? It's curious that in the absence of that,
+78:23 these things will keep going on and on, but in the presence of that exposure,
+78:28 then all of a sudden you see
+a resolution of the problem. And we have some work now
+we're treating folks with,
+78:34 Navy SEALs, and the data's
+still being analyzed. But the anecdotes that
+we're getting, right,
+78:40 are folks are coming
+back and they're saying it's finally gone, right? These set of PTSD
+symptoms are finally gone.
+78:48 And so this idea that for whatever reason, going into what's probably
+a highly plastic state
+78:54 like we were talking about earlier, upregulation of brain
+derived neurotrophic factor in the case of ibogaine, glial
+derived neurotrophic factor,
+79:01 this highly plastic state and the ability to kind of re-experience memories.
+79:08 And then as you know, we always reconsolidate a
+memory when we bring it back up,
+79:14 we always reconsolidate it. But reconsolidating it in that
+state, for whatever reason,
+79:19 may drive a therapeutic effect. And, you know, the jury's still out.
+79:27 I would say that I'm kind of an agnostic to what tool I'm using kind of guy.
+79:35 Like my business is to find
+treatments that help people. And so I'm much more like
+pragmatic about it, you know.
+79:44 If this sort of thing, which
+has a lot of cultural baggage,
+79:50 but if this sort of thing ultimately ends up being therapeutic, if we can design trials
+that convince me and others
+79:55 that it is, then we
+should absolutely use it. You know? And if it doesn't, then we
+clearly shouldn't use it, right?
+80:04 And I think that's a big question the field's going to have to work out. We have a hard time blinding these trials
+80:10 because the placebo condition is not easy to pull off, obviously.
+80:15 - A placebo for a psilocybin
+journey is hard to imagine.
+80:20 - We've got, you know, we've
+been thinking about this and maybe that ketamine study that I was talking about earlier,
+80:25 if we could give people
+naltrexone and ketamine, maybe that's a good sort of
+placebo condition, right?
+80:33 'Cause we know that we can block any of the actual antidepressant
+effects of ketamine, they still have an experience, you know.
+80:38 And so that's one way of doing it. But thinking about ways to do that and really kind of proving this out.
+80:44 And that's been, yeah, I think that's been kind of central to the way I've been thinking about this.
+80:50 But yeah, I think there's the
+work that's been done so far, the first psilocybin trial, the first MDMA trial was published
+80:58 in "Nature Medicine" recently. - And what do those generally say? I mean, that they are effective
+for a number of people
+81:04 after one session, two sessions? What's sort of the general contour of? And let's start with psilocybin and MDMA.
+81:11 - Yeah, so MDMA appears to,
+in one to a few MDMA sessions,
+81:17 have an anti PTSD effect
+that seems to be, you know, outside of the kind of
+standard assumed levels
+81:26 of PTSD improvement that you
+can observe in individuals with this level of PTSD, right?
+81:31 So what we call the effect size, which is essentially like a effect size,
+81:39 the measure that allows for you to compare different
+treatments to each other for different conditions
+that are, you know, agnostic
+81:45 to what the actual illness is. You know, the effect
+size is there, you know,
+81:50 approach effect size is the
+things that are pretty effective like antacids for heartburn, right?
+81:56 And you see that with MDMA treatment. - So does that mean that
+for people that have trauma,
+82:03 and again, we're talking
+about in a clinical setting, they take a one or two doses of MDMA.
+82:08 I think the standard maps
+dose is 150 to 175 milligrams. Again, doing this with
+a physician, et cetera,
+82:14 control clinical trial, legal. - [Nolan] Yep, exactly. - They do it once or twice.
+82:20 And broadly speaking, what percentage of people
+who had trauma report feeling significant relief
+from their trauma afterward?
+82:29 - It's about 2/3 of people had a clinically significant
+change in their PTSD.
+82:36 - That's impressive. - [Nolan] Which is impressive, right? - And how long lasting was that? I mean, these trials were
+ended pretty recently, so...
+82:41 - Yeah, it appears to last for a while. In the earlier trials where
+they followed people out, it seemed to last for
+kind of in the years range
+82:47 for some people. And so it's, you know,
+it's pretty compelling. Psilocybin, you know, and
+contrast that with ketamine,
+82:56 which only on average lasts
+about a week and a half for a single infusion,
+so it's a much shorter.
+83:02 - So they have to get
+repeated infusions of ketamine every 10 days or so? Forever?
+83:08 - For some people, or they end up getting like a bunch of doses
+for a couple of weeks.
+83:13 And then for some people
+that seems to last a while. You know, that's where I
+think the psilocybin story
+83:20 for depression and the
+MDMA story for PTSD seemed more interesting to me. - So for psilocybin, what
+is the rough percentages on,
+83:28 and this would be relief not from trauma, but from depression, correct? - Yeah, yeah, exactly. So it's, you know, in open label studies,
+83:35 it's closer to like half
+to 2/3 of people end up getting better depending upon their level of treatment resistance.
+83:40 In the blinded trials it was
+more like 1/3 or so of people, you know, experienced relief.
+83:46 And this is, you know, this is
+a press release of the data, you know, and so it
+hasn't, to my knowledge,
+83:52 it hasn't been published yet. And so I'm looking forward
+to seeing the full paper on that one. But it, you know, separated from placebo
+83:60 and looks pretty good as well. It looks like it's, you know, the first of two trials
+that need to be done
+84:05 to get this thing approved for treatment resistant depression. And so that stuff looks good.
+84:13 - In terms of MDMA, for
+many years it was reported in the popular press
+84:18 and there was a paper published in science that MDMA was neurotoxic, that it would kill serotonin neurons.
+84:24 This was what was always said. Then I saw another paper
+published in science
+84:29 that wasn't a retraction
+of the previous paper, but rather was a second
+paper in the same group that essentially admitted
+that the first time around,
+84:37 they had injected these
+monkeys with not MDMA,
+84:43 but with methamphetamine, which
+is known to be neurotoxic. So it was kind of a
+public admittance of oops
+84:49 or like really big screw up, so oops, but never a retraction
+84:55 and then never really a
+publicly acknowledged correction in the popular press.
+85:01 So it seems that in the
+appropriate dosage range, and with these one or two sessions,
+85:08 my assumption, and this
+again is an assumption, tell me if I'm right or wrong here,
+85:13 is that MDMA is not neurotoxic
+for serotonergic neurons at appropriate doses and
+with appropriate sourcing,
+85:20 et cetera. - So it was an interesting study that, I think the guy's name is
+Halpern, last name's Halpern.
+85:27 - [Andrew] Not Casey Halpern. - Not, different Halpern. I think Joshua Halpern, I'm blanking on his first name, but...
+85:33 - Casey Halpern was a
+guest on this podcast and is a former colleague
+of ours at Stanford, who unfortunately we lost to
+University of Pennsylvania
+85:40 and maybe someday we'll bring him back. - Yeah, that's right. So this individual, you know,
+85:45 received some NIH funding
+to actually, NIDA, you know, National Institute for Drug Abuse funding to explore individuals of
+the Mormon faith in Utah
+85:58 who partake in only MDMA. So the way this works is
+86:06 that MDMA happened kind of after a lot
+86:12 of the religious documents were developed. And so MDMA isn't on the
+prohibited drug list.
+86:20 - The banned substance list. - [Nolan] The banned substance list. - I have some good friends who are LDS. - Yeah, great people.
+86:25 I do as well, you know, just a kind of set of facts, you know. And so these folks only
+use MDMA but they don't,
+86:35 they're not, you know, the problem with some people using drugs, they're poly substance users, right? So you can't say it's the MDMA
+86:42 if they've also taken other psychedelics and they've taken opiates
+and they've taken cocaine, and you have this picture where you can't really
+tease out that problem.
+86:51 But with this, right, it was just individuals that
+were part of the Mormon faith. And so they were kind of purist
+86:58 in the sense they only used MDMA and he confirmed all of that. And it was a brilliant study, right?
+87:05 Because then he was able to go in and look at their cognitive profiles versus individuals of the same
+geography, the same faith,
+87:12 all of that, that
+happened to not take MDMA and found there were no
+neurocognitive differences.
+87:19 - So does that mean that
+it was not damaging? - It was not damaging. It's hard to know because to
+really do this study well,
+87:28 you'd have to track these folks down before they ever took
+MDMA and do a pre-post and compare to people that didn't.
+87:35 But, you know, this is
+about as good of a study as you can do, given the situation,
+87:41 to be able to check this out. Additionally, when I
+was back in Charleston and working in the Medical
+University of South Carolina,
+87:49 one of my mentors there, Dr. Wagner, was a neuropsychologist at MUSC
+87:56 and he was also the neuropsychologist for the early MDMA trials. And so he did all the
+neurocognitive batteries
+88:03 for individuals pre-post and similarly did not see any changes
+88:08 in neurocognitive profiles
+in a negative way. And so, you know, there's data from experimental
+patients receiving this.
+88:16 There's data from people
+that are chronic users, you know, who only take MDMA.
+88:22 And that combination of data suggests that there's certainly no apparent risk
+88:30 in the kind of one to
+two to three dose range. And it's probably unlikely
+that at least, you know,
+88:37 modest dose exposure over
+a lifetime doesn't appear to have a profound neurocognitive
+damaging effect, yeah.
+88:47 - Interesting. Yeah, I know that sourcing
+is key and we're here, we're talking about clinical
+trials where purity is assured.
+88:54 And you know, years ago when so-called
+raves were really popular, maybe they're still
+popular, never been to one,
+89:00 so wouldn't know if
+they're happening or not. That's how in the know I am. But it was clear that, you know,
+89:08 testing for purity was important because sometimes the drugs are made
+89:14 such that there are contaminants
+like methamphetamine, which we know is highly neurotoxic.
+89:20 I think that one reason why people think that MDMA might be neurotoxic
+is the reported drop in energy
+89:28 or sort of feeling fatigued
+for a few days afterward. I spoke to a physician colleague of ours who said that that very
+likely has something to do
+89:36 with the surge in prolactin
+that arrives subsequent to the big dopamine surge
+that occurs in MDMA.
+89:44 And I mention that because I
+know a number of people talk about serotonin depletion
+after taking MDMA.
+89:50 He has it in mind that
+while that could be true, it's likely that anytime
+somebody takes something or does something where there's
+a huge lift in dopamine,
+89:58 that there's very likely a
+huge compensatory increase in prolactin that follows and prolactin has a
+kind of sedative effect,
+90:04 numbing effect on mood
+and libido, et cetera, that eventually also wears off. Does that make sense
+to you as a physician?
+90:11 - Yeah, it makes sense. I mean, you know, the difference between,
+say, MDMA and psilocybin is that MDMA is kind of an
+amphetamine of sorts, right?
+90:18 So it has effects in dopamine and psilocybin's, you
+know, pretty neutral,
+90:25 and you know, maybe a little
+bit of dopamine effects, but kind of much more of a
+serotonergic focused drug.
+90:30 And so yeah, I think you're going to see kind
+of a different profile after. And that makes, I
+haven't heard that story,
+90:36 but that makes sense to me too. - Since you mentioned psilocybin,
+let's talk a little bit about the neurochemistry of psilocybin.
+90:41 As a serotonergic agent, my
+understanding is it operates on these, is it the 5HT
+serotonin 2C receptor?
+90:50 - 2A.
+- 2A, excuse me. 2A and receptors. And that I've seen a
+bunch of different reports
+90:56 in terms of what it's
+actually doing to the brain while people are under
+the effects of the drug. And this is important
+for us to segment out
+91:02 because there are the effects that happen while people are under the influence and then the more long lasting effects.
+91:07 But some of the effects I've
+heard about are, for instance, and tell me again if
+these are right or wrong,
+91:13 that there is increased
+activation of lateral connection,
+91:18 sort of broader areas of
+the brain being coactive than would normally occur. Maybe that explains some of
+the synesthesias, you know,
+91:26 seeing sounds and hearing colors and that as the trivial example, but rule breaking within the mind.
+91:34 But then I've also heard that
+perhaps it's lack of gating of sensory input.
+91:40 So normally if I'm looking at something, I'm not thinking about the
+sensation in my right toe unless it's relevant.
+91:46 But if I'm thinking about the
+sensation in my right toe, I'm generally not thinking about the truck around the corner. So we have these attentional spotlights,
+91:52 but that somehow it creates
+a more, it adds spotlights. - Yeah, degates the thalamus.
+91:57 - Degates the thalamus, right, through the particular thalamic structure. So what is the evidence
+that any of that is true?
+92:06 And are there other phenomena? Is there involvement of
+dorsolateral prefrontal cortex that we are aware of?
+92:11 And what I'm really headed
+here in a few minutes is, you know, is there a place
+92:16 for combining directed
+stimulation of the brain with psychedelics so that the effects
+92:22 of serotonin could be
+primarily within the structures that you know from your work
+to be relevant to depression.
+92:30 So, but to simplify it first, what's going on when one takes psilocybin and why is it interesting
+in light of depression?
+92:37 - Yeah, definitely. So David Nutt and Robin
+Carhart-Harris' work
+92:43 around neuroimaging
+psychedelics are kind of some of the first folks to do that work. And to their great surprise,
+92:50 they thought there was going
+to be an increase in activity on psychedelics and what they
+found is the opposite, right? There's kind of an overall decrease
+92:57 in the level of activity in
+the brain with psychedelics, but they've also looked at connectivity
+93:04 and there's this kind of
+small world, you know, large world connectivity
+that you think about.
+93:09 And so, you know, small world meaning there's kind of a much
+more kind of focused kind of cortical function
+93:15 or, you know, sub-cortical
+function or whatever it is. And what you see is a difference
+93:20 in that level of engagement
+of brain regions, the connectivity, kind
+of global connectivity,
+93:27 to your point, kind of increases. And so, you know, it's
+interesting, you know,
+93:33 I think to kind of have a
+conversion theory on this. It's still, you know, to be determined.
+93:39 There's still a lot of work I
+think that needs to be done. But it's certainly suggestive
+93:45 that there's pretty profound
+changes in brain activity and brain connectivity after.
+93:51 And what we've found to
+be really interesting is that the anti-depressant
+effects of psilocybin have
+93:59 a particular connectivity change that we also see with our
+TMS approaches, right?
+94:06 And it's this connectivity between the subgenual anterior cingulate and the default mode network.
+94:12 And so when we do this effective Stanford
+neuromodulation therapy stimulation, we see a down regulation, the
+connectivity between them,
+94:20 negatively balanced mood state in the case of depressed individuals and the self-representation of the brain.
+94:26 And you see that same
+connectivity change occur post-psilocybin, you know,
+94:32 suggesting there's a convergent mechanism and it makes sense, right? You've kind of got an overconnected,
+negatively balanced system,
+94:39 conflict system that's kind of attached onto the self representation
+and people feel stuck, right?
+94:47 And then when you do whatever
+you do that's effective, it unpairs those two systems.
+94:53 - I want to ask you about this
+phenomenon I've heard about during psilocybin journeys.
+94:59 I heard about this from
+Dr. Matthew Johnson, who's running a lot of the
+clinical trials at Johns Hopkins
+95:05 and has been a guest on this podcast. He said that there's something
+seems to be important
+95:11 about the patient who's depressed or who's under the influence of psilocybin
+95:17 or the patient who's
+trying to get over smoking or an eating disorder
+who's taking psilocybin and is in the clinic.
+95:24 That there's something important to this notion of letting go, that people will feel as if their thoughts
+95:31 and their feelings and maybe even their body
+aren't under their control, and that the clinicians' job
+under those circumstances is
+95:37 of course to make sure that
+they're physically safe so they don't jump out a window or try... Actually give an example of
+a patient who thought that,
+95:43 I think it was a she, could move into the painting in the wall, and obviously that wasn't
+true in the real world,
+95:49 although it was true in her mind. So they prevented her from doing that. But that letting go, that somehow untethering
+from the autonomic arousal
+95:58 that's occurring is important. Which brings us back to this
+idea or me back to this idea
+96:04 of like a seesaw where
+you're sort of letting go of the hinge and just sort of,
+your heart rate's going up,
+96:10 like just go with it and trust, you know? Your heart rate's going down,
+just go with it and trust. You're thinking about
+something very powerful
+96:17 and depressing related to your childhood, you're just supposed to
+go there without fear. You're thinking about what's possible
+96:23 in terms of what could happen. So anyway, you get the picture.
+96:29 Can we think of that as just the willingness to do
+a million different variations
+96:35 on the emotional Stroop task? You know, you'll entertain
+the full array of rules
+96:41 within your head and consider them. Or is there something more to it? You know, and again,
+96:47 we're in the outer margins
+of understanding here, but what are your thoughts
+on this notion of letting go
+96:54 as such a key variable
+for relief from depression during the psychedelic journey? - Yeah, so I'll talk a little bit
+97:00 about something called exposure and response prevention therapy, that's a typical kind of gold
+standard treatment for OCD,
+97:06 and I'll help this a
+little bit conceptually. And so what that really is,
+it's a letting go therapy.
+97:14 And so, you know, exposure
+response prevention, the idea is that you have
+to expose the individual
+97:22 to something that, you know, something that triggers an obsession that they then want to do
+whatever the compulsion is, right?
+97:30 And so I'll give you, you know, my first exposure and
+response prevention patient when I was a resident,
+97:37 he was very concerned about
+leaving the lights on his car.
+97:42 And so what we did is we went out and we turned the lights on in
+his car and locked his door.
+97:51 So his lights were on, and he was super worried, this
+is going to kill his battery. And we went and we spent an
+hour talking about things,
+97:58 and we went back out to his
+car and his battery was fine, and his lights were on.
+98:04 And he cranked the car and we
+did it maybe one other time, and then all of a sudden
+that was gone, right?
+98:11 And that's the idea is that, you know, you're essentially exposing. And you want to do it at levels
+98:16 that are, from an anxiety
+standpoint, tolerable, but exposing the person to something
+98:22 and then letting them see that that exposure ends
+up being fine, right?
+98:28 It ends up not causing the thing that they end up being worried about.
+98:33 And so, you know, in some sense, being in the psychedelic state, and we are all taught at a level
+98:40 to retain some level of control. You know, people have
+more or less of that,
+98:47 but we're all effectively
+retaining some level of control. We all wake up in the
+morning and put clothes on
+98:53 to go into society. We all try to say, you know, most people try to say the right things.
+98:59 They don't try to do things that are outside of cultural norms when they're in conversation. And so we're constantly
+99:06 at some level controlling
+the situation that we're in. And so it's, you know, it's not,
+99:11 it makes a lot of sense
+that in that state, part of the therapeutic effect
+99:16 that may be linked to the
+neural circuitry is this idea of letting go and essentially
+letting the system, you know,
+99:24 the network configuration
+maybe, whatever it is, assume a state
+99:30 that you've essentially been
+fighting the whole time. The same way that my OCD
+patient was fighting this need
+99:39 to click the off button on
+the lights of his car 50 times
+99:45 before he would go and do
+whatever he needed to do. And in some level, letting go there,
+99:50 meaning letting us just turn the lights on and him not do anything, or letting go meaning in
+the psychedelic state,
+99:56 you're just letting go of whatever it is you're holding onto, negatively balanced
+thoughts about yourself
+100:03 in the setting of having depression or, you know, re-experiencing
+a trauma memory
+100:11 and allowing that to just happen and seeing it again
+through a different light.
+100:17 You know, it feels the same in the sense that that's
+allowing for whatever's going on with these psychedelic states
+to do whatever they do.
+100:25 - It's fascinating. You said it's exposure response therapy is the traditional name? - [Nolan] Exposure response
+prevention therapy.
+100:31 - Prevention therapy. Done outside of the psychedelic journey. - It's done outside the
+psychedelic journey.
+100:36 But that idea of letting go
+is present in both of those. You know, psychotherapy
+kind of straight up,
+100:44 totally sober, non psychedelic, non anything psycho manualized, that psychotherapy that we
+know works really well for OCD.
+100:52 And then, you know, in
+that psychedelic state, and so people have done
+studies with psilocybin,
+100:59 and now there's some studies
+with MDMA trying to look at treating OCD, you know,
+101:04 with this same sort of
+idea of letting go, right? And how do you have an OCD
+patient kind of let go?
+101:11 Maybe even letting go of not
+washing their hands anymore, you know, kind of accepting the idea
+101:17 they're not going to
+get germs in their hands or whatever it is, you know? And so it's kind of part and parcel,
+101:22 that same sort of thinking. - When I was in college, I developed a compulsive superstition.
+101:27 I'm not afraid to admit this. I somehow developed a
+knock on wood superstition.
+101:32 And I was actually kind of ashamed of it because it rationally made no sense.
+101:38 I don't consider myself
+a superstitious person, never was a superstitious kid. You know, I'd step on the sidewalk cracks,
+101:45 I'd walk under ladders, you know, I'd probably even try
+to walk under a ladder,
+101:50 even though I don't suggest it. But somehow I picked this thing up and I used to sneak it at times.
+101:57 I told my girlfriend at
+the time that I had it in hopes that that would
+prevent me from doing it. And it's tricky.
+102:03 Sometimes it actually comes
+back where I think, gosh, I didn't say, you know, knock on wood, I didn't knock on wood, I hope
+that doesn't actually happen.
+102:09 And it's quote unquote crazy, right? But crazy in the sense that
+it makes no sense rationally
+102:14 why the events would be linked. And yet I think a lot of
+people out there do have internal superstitions.
+102:21 Maybe by talking about
+it now, it'll go away. Clearly I just need to challenge it. You know, anyway, I mention
+it because I consider myself,
+102:29 you know, generally rational person, but it's interesting how these
+motor patterns get activated
+102:36 and this notion of letting go, because I don't actually
+know what consequence I fear.
+102:41 And the fear, as I was
+hearing the example you gave, you know, the fear of the
+car battery running down, I was about to say,
+102:46 "Well, what if the battery
+actually did run out?" Then the therapy would be undermined. And yet that could also
+be interesting too,
+102:52 because it's not that big of a deal. You jump the car. But in my case, I need to think about
+what the ultimate fear is.
+102:58 - Yeah, and you know, I
+think a lot of people, so it's interesting if you
+look at, say, the OCD scale
+103:05 or the depression scale or whatever, we don't define normal as zero. We define normal as
+some number range above.
+103:14 So zero to, in the case of the Montgomery-Asberg
+Depression Rating Scale,
+103:20 one of the depression
+scales we use, 10, right? That's the normal range. And so people could have some sadness
+103:26 and still be considered normal. In the case of the OCD scale,
+it's about the same 10, right? Where we say it's kind of
+starts to be, you know,
+103:34 mildly abnormal or something. And I'd always tell the medical students, "Look, my friends that
+are surf instructors,
+103:41 they're more like a zero on the Y bar. People that are professionals,
+you know, they're non-zero,
+103:46 but it's still within the normal range." And especially, you know, in the case that you're talking about,
+103:52 it doesn't sound like it got in your way. It doesn't sound, I mean, you're obviously highly
+successful tenured professor
+103:58 at Stanford and do all the
+great things that you do. And so it's very much kind
+of within the normal range,
+104:05 and I think totally assumed that a lot of people have
+these sorts of things.
+104:12 And as long, I think something
+as a psychiatric diagnosis when it severely impairs
+your ability to function
+104:19 and that's when we kind
+of cross that threshold. But, you know, I think
+that a lot of people,
+104:26 and it's great that
+you're bringing this up. I mean, it's very anti-stigmatizing that you're bringing up, right? Because I think a lot of
+people hold that stuff in
+104:32 and they don't want to talk
+about it because they're worried that somebody else may think something. But the reality is, as a psychiatrist,
+104:39 I talk to a lot of patients, a lot of people that are,
+you know, family members, you know, folks that are just going
+104:46 through a death in the
+family, whatever it is. And what you figure out is like, everybody's got a little
+something here and there.
+104:52 Everybody has the knock in
+some way, if that makes sense. And it's just, and we're all
+just kind of more predisposed
+104:60 not to talk about it. But I think it's
+important to talk about it because I think that when we
+start all talking about it,
+105:05 then we realize that we're
+all kind of in this together in a way. And then some folks that
+have to knock 100 times,
+105:15 we call that OCD, you know, and they're worried about germs
+and all these other things.
+105:20 We call that OCD. And then in that circumstance, you know, they need treatment, right?
+105:26 But it is really on, just like blood sugar,
+just like blood pressure, it's on a range, you know,
+105:31 and it's not just these
+discreet diagnoses. You have them or you don't. - It's good to know.
+105:36 I actually feel some
+relief just hearing this, because I am slightly... I wouldn't say ashamed as
+sort of embarrassed by it,
+105:42 but I offer it as a, you know, it is what it is, as they say.
+105:48 And it certainly doesn't
+seem to hinder my life much, knock on wood.
+105:54 - [Nolan] [laughs] Nice. - So if we could talk
+a bit about ibogaine. I don't know much about ibogaine,
+106:01 although anytime I hear
+the, you know, A-I-N-E, you know, lidocaine, ibogaine,
+I think of an anesthetic.
+106:07 And going to the dentist, which is an unpleasant
+experience for me, generally.
+106:14 What is ibogaine? Does this have anything to
+do with the so-called toad?
+106:19 You know, people talk about
+smoking frog skin, toad skin. What is it used for clinically?
+106:26 Is it legal in the US as a clinical tool? Who's using it and for what purposes?
+106:34 If you could educate me on ibogaine, I truly know nothing about it, except I think I know how
+to spell it correctly. - Yeah, that's fair, yeah.
+106:41 So ibogaine is one of the alkaloids
+106:46 that you can extract from
+a iboga tree root bark
+106:52 that's typically growing in
+the country of Gabon, Africa.
+106:60 So Gabon is one of the
+West African countries,
+107:05 kind of middle of Africa
+and on the west coast. And Gabon has a group of folks, you know,
+107:18 called the Bwiti. It's a religious kind of sacramental group
+107:24 that sacramentally uses iboga root bark
+107:29 as part of the sacrament. And they've been using iboga
+root bark for a very long time.
+107:39 And it's, you know, part of the tradition. There's a whole set of
+kind of ceremony around it.
+107:46 If you're interested in this, there's a book called
+"Breaking Open the Head" by Daniel Pinchbeck that goes through
+107:52 and talks about this whole process. But essentially the Gabonese
+have been using this
+107:58 for a long time and it's a kind
+of an atypical psychedelic.
+108:04 It's not a psychedelic that
+we normally think about
+108:09 with psilocybin and LSD where there are visual
+perceptual changes, right? So if you take psilocybin or LSD,
+108:17 what you experience is you experience these kind of visual
+perceptual differences
+108:23 in the external world, right? And on enough LSD or psilocybin, an individual can actually
+perceive something visually
+108:30 in the external world that isn't there, as we talked about earlier. Ibogaine doesn't do that.
+108:37 Ibogaine does something different. It's kind of like, have you
+ever seen "Minority Report," you know, the movie with Tom Cruise,
+108:42 I think 15 or 20 years ago or something? So it dates us a little bit, but it was this movie where
+he would be able to go
+108:50 and see these kind of pre crimes. And he had this big screen
+where he could look at scenes
+108:56 from time and like kind of go
+through that scene and see it. And so what individuals
+taking ibogaine will say is
+109:04 that open eyes, they don't see anything, but closed eyes, they'll go back through and re-experience earlier life memories
+109:13 and they will be able to experience it from a place of empathy,
+not only for themselves,
+109:21 but from others, and
+kind of detached empathy and being able to see this
+as almost a third party,
+109:28 even though they were there. But they're able to see it,
+you know, as a third party. So Claudia Naranjo, a
+psychiatrist from Argentina,
+109:36 described this for a lot
+of books that he wrote, in I think the '80s and '90s around this.
+109:41 And so, you know, ibogaine's
+been around for a long time. Howard Lotsof,
+109:46 American guy that brought
+it over from Africa. He was a polysubstance user, used every drug that he
+could get his hands on,
+109:55 took ibogaine, and including a lot of other
+psychedelics, by the way, took ibogaine and then never did another
+drug again, supposedly
+110:01 because he had such a
+profound ibogaine experience. Ibogaine is in no way a
+recreational substance.
+110:08 It's not a recreational substance if you want it to be a
+recreational substance, because you're essentially having this,
+110:13 what they call life review. They also call it 10 years
+of psychotherapy in a night. So these are the terminology
+110:20 that people talk about the issue. - How long does it last? Is it truly one night? - It's usually, you know, it can go,
+110:26 depending upon if you
+get re-dosed or anything, go sometimes, depending upon
+how fast you metabolize it,
+110:31 sometimes 24, sometimes 36 hours. Sometimes it can be shorter,
+but it is a long time.
+110:37 It's a very long time. So it's definitely the longest
+acting psychedelic substance I know of.
+110:43 And so people, you will take this,
+110:49 and they'll have this
+reevaluation of a given memory. And then as we were talking about earlier,
+110:54 reconsolidate that memory again, and then it seems to
+have, you know, an effect of that reconsolidation process.
+111:01 And so, you know, about
+five, four, five years ago, I was tapped by Robert Malenka,
+111:07 one of the senior
+neuroscientists we both know in the university. And he says, "Well,
+there's an unnamed donor
+111:14 that's very interested
+in funding a scientific,
+111:20 kind of open label study
+of these Navy SEALs that have been going down to Mexico
+111:25 and taking ibogaine and also 5-MeO-DMT," which I'll talk about in
+a second, to treat PTSD.
+111:34 You know, they claim to
+have traumatic brain injury, depression, you know, that
+whole constellation of symptoms.
+111:40 You know, and as it was described to me by various people that had done this, by their spouses and
+and whatnot, you know,
+111:49 John, we'll just say John, John couldn't screw a light bulb
+111:54 into a light fixture, right? They were just so debilitated
+they couldn't do simple tasks,
+112:01 what we call activities of daily living. And they were coming back and having these really
+dramatic improvements
+112:07 in all aspects of life. And so, you know,
+112:12 we have over the last
+couple of years been able to do this first in human,
+112:19 kind of full neurobiological clinical neurocognitive evaluation
+of what ibogaine is doing.
+112:27 In this case, in special operations, special forces individuals,
+former Navy SEALs,
+112:32 former Army Rangers, that
+kind of crew of folks, and look at the pre-post changes that their experience to be able
+112:40 to totally quantitate all of that. And so we've been able to
+capture all the clinical scales, you know, depression scales, PTSD scales,
+112:47 all that standard stuff,
+neurocognitive batteries. So how does your executive
+function work specifically? How does your verbal memory, all of that?
+112:54 And then neuroimaging and EEG. So this will be the first human
+study of ibogaine for those.
+112:60 And the reason why is because
+ibogaine is kind of the... Both seemingly the most potent
+113:06 and most seemingly, to me at least, most powerful psychedelic,
+113:13 but the one that has the most risk too, because it has a cardiac effect. It seems to be that you
+can screen people out
+113:20 that have risk off of
+their electrocardiogram and reduce the risk quite a bit. And that's what we all did.
+113:25 But that's why people haven't
+really studied it as much. And it isn't as, in addition,
+113:33 nobody goes to a rave on ibogaine. There's no recreation at all with this. - It's not fun. - It's, people say that it's relieving,
+113:41 but it's hard work, right? Because yeah, you're reexamining things.
+113:46 And you know, and so then
+we see these folks after,
+113:51 and I'll tell you, you know, we haven't fully analyzed the data yet, but I'll tell you that, you know,
+113:57 from what my folks are telling
+me, it's pretty dramatic. You know, people come back and
+they're doing a lot better.
+114:04 They're doing a lot better. And nobody, I'll knock on wood, nobody's had any sort
+of cardiac issue at all
+114:12 in the cohort that we've studied and they look a lot better and
+they feel a lot better too.
+114:20 And they describe these experiences of being able to go back
+through and, you know,
+114:26 soldiers experienced something
+called moral injury, right? Where maybe they accidentally
+blew something up
+114:32 and had a kid in it or
+something like that. You know, if they're in Afghanistan, Iraq, maybe, you know, a child died on accident
+114:39 or maybe a civilian died
+or whatever it was, right? And they suffer these moral
+injuries as part of the job.
+114:46 And it's almost one of the
+kind of vocational risks. They come back and say that
+they've forgiven themselves,
+114:54 you know, which is huge, right? And part of that is being
+able to see themselves
+114:59 in a different light and
+having empathy finally for themselves and being able to kind of have that
+experience of forgiving.
+115:05 And so, very cool. The study, you know,
+what was happening was
+115:11 they were taking ibogaine and then taking something
+called 5-MeO-DMT. People call it the Toad, it's the Sonoran River Toad.
+115:20 I think it's like you
+can find these in Mexico, find 'em in Arizona. In the back of the toad produces
+something called 5-MeO-DMT,
+115:30 which is a flavor of DMT that produces a particular
+psychedelic effect
+115:36 also used as a sacrament. - Is it dimethyltryptamine? - It is a 5-MeO dimethyltryptamine.
+115:44 So it's a kind of a dimethyltryptamine with a kind of addition to it. The deal there is that it lasts
+longer than traditional DMT.
+115:55 You know, it's like 20
+minutes to five, three, or whatever kind of thing. And so these guys were taking ibogaine
+116:03 and then they would take
+the 5-MeO-DMT after. We had to kind of divorce those two things
+116:08 to be able to do the study and just understand what
+the ibogaine was doing. And they'd go back down a month later and they'll do the 5-MeO-DMT.
+116:14 - So two completely separate sessions. - [Nolan] Two completely
+separate sessions. - And then one quick
+question about ibogaine before a bit more on 5-MeO-DMT.
+116:23 Is the ibogaine journey guided, or the person just closes their eyes and they just start falling
+116:28 into the back catalog of memories? - They have a bunch of
+preparatory sessions, and then they have a
+bunch of sessions after
+116:34 that they're able to
+kind of rehash things. During, there's a sitter that sits there
+116:39 and kind of sits with
+them and helps them out, but it's not, it's pretty, the
+phenomenon of the drug seems
+116:48 to drive a lot of this, right? And so a lot of it ends up being what we call supportive psychotherapy. You're just kind of being there
+116:54 and, you know, maybe you're
+holding the person's hand, maybe you're just saying "I'm here," or maybe whatever it is,
+116:59 but you're making sure
+they know you're around. But there's not really
+an interaction per se.
+117:05 And then the whole kind
+of goal there is just to get folks to kind go back through and reexamine these memories
+117:12 and ultimately look like
+they reconsolidate them. And you know, it's very interesting.
+117:18 I mean, there's this kind
+of, as you said earlier, Timothy Leary kind of
+sociocultural construct
+117:26 that ends up being
+overlaid over psychedelics. And what I think is
+that if you rid yourself
+117:34 of all of those preconceived notions of what it is and isn't, and the counterculture movement,
+117:39 all that stuff that neither
+of us were ever involved in, neither of us are ever
+partake in, you know, as kind of straight scientists
+looking at this, right?
+117:46 If you can kind of rid yourself of all those sociocultural constructions and then reexamine this,
+117:52 if we just discovered these today, we would say that these sorts of drugs are
+117:58 a huge breakthrough in psychiatry because they allow for us to do a lot of the sorts of things we've
+been thinking about with SSRIs,
+118:06 with psychotherapy, but
+kind of combined, right? Psychotherapy plus drugs
+118:12 in a substance that kind of allows you to reexamine these things. And so it's interesting.
+118:18 There's a lot to do to try
+to figure out if that's true, you know? And I can say that as it stands right now,
+118:25 we don't know if that
+statement is true, right? There's a lot more work
+that needs to happen
+118:30 for that statement to
+be proven to be true. But the hypothesis is, if it is true,
+118:36 then it's very likely
+that this will be seen as a breakthrough because it allows you
+118:42 to do these sorts of
+things that you can't do with normal waking consciousness. But also why we have to
+really think about this.
+118:50 And, you know, these drugs
+can't be recreational drugs.
+118:55 They really shouldn't be
+recreational drugs, right? They're really too powerful to be used
+119:02 in the context of recreation because they can put
+you into these states. And this generation of
+psychedelic researchers are
+119:10 really clear about that. You know, I think the '60s
+folks were not clear about that, and they felt like there
+was this whole kind
+119:17 of cultural thing that was going on there. But I think this cohort of
+individuals really understands
+119:23 that in order to really make this happen, we have to understand that if you need a
+prescription for an SSRI,
+119:30 which doesn't change your
+consciousness a whole lot, and we're very worried about that,
+119:36 and the doctor has to evaluate
+you for that every week, that the idea that some of these
+substances would go outside
+119:42 of very strict medical supervision is kind of preposterous actually. It's kind of a dumb moment, I think,
+119:50 for all of medicine to say, look, if we're going to do this right, we've got to do it such a
+way that's so protected,
+119:57 that's so safe, that we
+make sure people know these things are not recreational
+120:02 and they're really for the pure purposes of really powerfully changing
+cognition for a while
+120:09 and letting people have these
+what seem to be, you know, relatively therapeutic states.
+120:14 - I think it's great that
+you're doing this study. And along the lines of the
+sort of the early iterations of psychedelics and the
+counterculture of the '60s and '70s,
+120:22 some of which took place, like "One Flew Over the Cuckoo's Nest" I think is actually based
+on the Menlo Park VA,
+120:29 which is in our neighborhood of Stanford. And things are quite a bit different now.
+120:35 I know you and I have spent
+some time with the operators and former operators at an event,
+120:40 and last Veterans Day, in fact, the so-called Veteran Solutions group that's pioneering a lot of
+these psychedelic treatments
+120:47 for former special operators
+and current special operators. And what's interesting to me about that is
+120:52 in contrast to the counterculture movement of the '60s and '70s, that
+room was filled with people
+120:59 that are very much of a
+structure, the military. Right? So it's no longer considered
+left wing, right wing,
+121:05 anti-military, pro-military. Here this isn't just
+about one group of people who's exploring
+psychedelics as a treatment
+121:11 for trauma and PTSD and other things. And of course you also have other domains of society looking at this.
+121:17 And in fact, there were, but
+it was really interesting because there were both far
+left and far right politicians
+121:24 at that event up on stage together, talking about, in kind of
+lighter terms, heart medicine,
+121:30 but also talking about
+neurobiology and talking. It was just fascinating
+from the perspective
+121:35 of somebody who's trying
+to learn about this stuff, that psychedelic therapies no longer sit within the anti-establishment realm.
+121:44 It's independent of all that, certainly when people in
+the military are adopting it
+121:50 as a potential treatment. Again, still under exploration, but also under exploration
+at universities like Stanford
+121:56 and Johns Hopkins and UCSF
+and University College London and on and on.
+122:01 Along the lines of tree
+barks and toad skins, tell me about ayahuasca.
+122:06 And as a plant, you know, it's intriguing. And is it pro-serotonergic
+drug like psilocybin?
+122:16 And is it useful for the
+same sorts of conditions that we've talked about thus far?
+122:22 And if you could perhaps
+tell me a little bit also about the Brazilian prisoner study.
+122:27 - Yeah, yeah. Definitely. Ayahuasca is another psychedelic. It's used as a sacrament
+in Brazil and in Peru
+122:36 and Ecuador, in Columbia. So a lot of the South American countries.
+122:41 And what they do is they
+combine two plants together,
+122:47 where one plant of the
+two plant combination would effectively do nothing,
+122:53 but the two plant combination
+together is capable of producing this very
+profound psychedelic effect.
+123:02 And what's really kind of
+curious is that there are,
+123:07 as I understand it, 10 to 20,000 plant species in the Amazon.
+123:13 And somehow, somebody- - Someone tried 'em all. - Combined these two plants together
+123:19 in certain proportionality and cooked this for five, 10 hours
+123:25 to the point where you cook
+out the dimethyltryptamine out of one of the plants and cook out the reversible
+monoamine oxidase inhibitor
+123:33 out of the other plant in such a way that the reversible monoamine
+oxidase inhibitor prevents
+123:40 the GI breakdown of the dimethyltryptamine in such a way that it's then allowed
+123:45 to cross the blood-brain
+barrier and get into the brain. And if you didn't add
+123:51 the reversible monoamine
+oxidase inhibitor plant derived into this combination,
+123:56 then it would never cross the brain. If you put people on a standard,
+124:02 psychiatry prescribed
+monoamine oxidase inhibitor that wasn't reversible,
+124:07 you'd throw them into
+serotonin syndrome, right? So this kind of like sweet spot
+124:13 that somehow ayahuasca
+practitioners have found of being able to get DMT into
+the brain from an oral source
+124:21 with this combination of a
+monoamine oxidase inhibitor is curious.
+124:27 And so that substance has been explored as an antidepressant agent, and some studies have looked at that.
+124:34 It also seems to be very safe. There's a psychiatrist down at UCLA Harbor
+124:40 who's done a lot of work with this, where he's looked at children even that have been exposed to kind
+of small doses of ayahuasca
+124:48 as kind of a sacrament
+within Amazonian tribes and found no neurocognitive effects,
+124:54 no neurocognitive effects in adults. And so it appears to be safe.
+125:00 It's kind of part and brought
+into various religions, including kind of merged with
+Catholicism in South America,
+125:08 which is kind of very interesting. And so, you know, in some
+sects of Catholicism in Brazil,
+125:17 it's used as a sacrament
+during religious ceremonies. And so it became interesting
+to Brazilian researchers
+125:25 as to whether or not they
+could affect recidivism rates for prisoners in Brazilian prisons, right?
+125:32 So they gave half of
+the prisoners, you know, some sort of inert substance
+125:38 and half of the prisoners
+an ayahuasca session. And the recidivism rate or
+the return to prison rate
+125:46 in the ayahuasca exposed individuals was statistically significantly
+lower than the recidivism rate
+125:52 in the control group,
+suggesting that, you know, whatever is going on there
+seems to have an effect
+125:59 on whatever drives criminal behavior, whatever criminal behavior
+that happened to be.
+126:04 And I don't have the details on the exact nature of the crime. You know, I am also in no way saying
+126:11 that we should just be giving psychedelics to folks in prison and all of that. I think that that is a
+very edgy thing to do
+126:19 and probably not something
+that anybody should try, but it does kind of bring
+up this curious question
+126:25 of what is it about that
+that would drive people to change those behaviors
+126:31 and why do people make
+those behavioral decisions? And a lot of times
+126:37 if you look at prisons
+in the United States, you know, people say this, what's the biggest mental health facility
+126:43 in the United States? It's a prison. - Yeah, there's a lot to
+unpack there for sure.
+126:50 You know, the homeless
+issue, the prison issue.
+126:55 It does lead to something
+that I heard recently, which is related to all
+this, which is cannabis.
+127:02 You know, we hear a lot
+nowadays about people will say, well, it's safer than alcohol. And we did an episode on alcohol that,
+127:08 at least by my read of the literature, indeed alcohol does seem to be quite bad
+127:13 for our health beyond... I think it's pretty clear
+that not drinking is better for your health than drinking at all.
+127:20 And here, I'm not trying
+to tell people what to do, but those are what the data say. And forget the studies on red wine. You'd have to drink so much red wine
+127:26 to get enough resveratrol. It's not even clear resveratrol
+does anything useful anyway, et cetera, et cetera.
+127:31 Nonetheless, cannabis is now available in a lot of very high potency forms. People are vaping cannabis,
+people are smoking cannabis.
+127:40 I certainly am not saying
+that cannabis is bad for people necessarily,
+although I think children,
+127:46 I would hope that their brain development
+would be completed first, you know, get to age 25. I know that sounds late
+for a lot of people,
+127:53 but the THC obviously taps
+into some endogenous systems
+127:59 and the cannabinoid
+systems and is powerful. And I've seen this report
+that was in Lancet Psychiatry
+128:09 this last year that said that
+early use of potent cannabis, meaning age 14 to 20 or so,
+128:16 can potentially lead to an exacerbation of psychosis later in life. And I actually put this
+out on social media
+128:23 and it sort of exploded. I didn't expect it to. And people were saying,
+well, that's not causal.
+128:28 And obviously it's not causal
+because people say, well, maybe people with psychotic tendencies
+128:34 are seeking out cannabis. Although that's sort of a weak argument in the sense that there's
+at least a 4X increase
+128:42 in these psychotic episodes
+for people later in life. But what are your thoughts about cannabis? Because I do want to acknowledge
+128:48 that it does have medical
+benefits for certain things, pain, chemotherapy. So by no means trying to knock on cannabis
+128:55 and its appropriate medicinal use. But what should we think about cannabis
+129:01 in terms of this finding that it can exacerbate a
+psychosis in certain individuals?
+129:07 - Yeah, so I think, you know, there's a couple of things, right? So cannabis is multiple
+cannibinoids, right?
+129:15 - Right, THC, CBD, CBN,
+sativas, and, you know, indicas, it gets, yeah, there's
+a lot there to unpack.
+129:21 - Yeah, there's a lot. But there are two main kind
+of chemicals you think about
+129:27 and kind of how things are
+essentially bred, right? And so, you know,
+there's a lot of cannabis
+129:34 that's really bred to be
+very high, very potent THC. And there's cannabis where
+the THC's bred completely out.
+129:42 So there's stories, you
+know, from Colorado, right? This strain of cannabis that's THC free,
+129:50 there's no THC at all, and it's all CBD, and it's called Charlotte's Web.
+129:57 And a bunch of kids' parents, one kid, and then kind of a string
+of parents after that moved
+130:02 to Colorado when cannabis was legalized, because CBD is antiepileptic,
+130:10 so CBD is also antipsychotic. And so there have been a number of studies
+130:15 that if you give CBD at high doses, it's antipsychotic in established
+schizophrenic patients.
+130:25 The issue is that we've bred CBD out of
+marijuana selectively over time. We've gotten very good
+130:30 at figuring out how to do that, right? Conversely, THC is pro psychotic
+and pro epileptic, right?
+130:40 And so when you talk about
+does cannabis cause psychosis or does cannabis treat psychosis,
+130:46 it appears to be more related to the proportions of CBD to THC
+130:52 than it does to the kind
+of idea of cannabis. So for me, and I have no stock in
+this or anything like that,
+130:60 but there's a company
+called GW Pharmaceuticals, and I haven't looked into them in a while, but they have a lot of clinical trials
+131:07 for something called Dravet Syndrome, which is a seizure disorder
+where kids seize a whole lot, Lennox-Gastaut syndrome,
+which is a seizure disorder,
+131:15 kids are seizing 300 times a day. Both of these are like
+kids are seizing so much, they're basically in a seizure
+131:21 or in the postictal phase constantly. And they've failed everything. They've failed barbiturates,
+they've failed bromides,
+131:29 which we just don't use
+anymore except in these cases because of the side effects.
+131:34 And they'll give kids CBD. And I think CBD is a pretty safe drug compared to bromide, right?
+131:39 And so this idea that CBD
+in a kid is actually safe,
+131:45 it's a cannabinoid, but it's
+CBD and it's safe, right? And so that to me is totally fine.
+131:52 Also giving CBD as an adjunctive treatment for schizophrenia. There have been some positive trials
+131:59 and negative trials in that, but there seems to be no
+negative side effects. It seems to reduce some of
+the metabolic syndrome issues
+132:05 in folks with schizophrenia
+who are having side effects from the primary antipsychotic.
+132:11 The converse is, there's
+clearly cases where people that are taking very high
+doses of THC become psychotic,
+132:19 they get put into the
+psychiatric unit, nothing happens other than they kind of get
+the THC out of their system,
+132:26 and then they resolve
+their psychosis, right? And so that, and you know,
+132:33 a handful of people who have had seizures related to high doses of THC and syncope and all sorts of things.
+132:38 And so this idea that THC, high doses of THC can be pro psychotic,
+132:45 is also not taking a shot at people that think that cannabis
+overall is a good thing. It's just, it just is what it is.
+132:52 And the kind of pure, I
+think if you zoom back and you say you're a true naturalist, you're thinking about natural
+medicines in the world,
+132:59 you should think, well, probably marijuana was
+balanced THC CBD at some point, and then we humans messed with it, right?
+133:07 And that most likely, that was
+probably okay at some level,
+133:13 and then we pushed it one way or another. And what I mean by okay
+is in a 45 year old,
+133:19 it's okay, kind of thing. Now, what I think is
+going on with the kids,
+133:26 with the teenagers, is you've got prefrontal
+maturation, right? And then you're exposing them to a whole lot of high THC load.
+133:35 And while it's unclear
+if it's cause or effect,
+133:41 it's certainly in the picture. And if I were a parent, I wouldn't want my 16 year
+old smoking marijuana.
+133:47 If I were a parent and my 30
+year old, otherwise healthy,
+133:52 totally fine, you know, whatever,
+banker, lawyer kid decided
+133:58 to try marijuana for the first time, I wouldn't scold them about it, right? So I think it's this kind
+of a different thing, right?
+134:04 I would never want my up to 25 year old, just like you're saying,
+before prefrontal maturation,
+134:10 I would never want my
+kid to be exposed at all. But it looks like, except
+in susceptible individuals
+134:18 that are susceptible to
+drug-induced psychosis, it looks like, you know,
+it's a relatively safe thing
+134:25 past prefrontal maturation. You know, again, I'm not going
+to comment of cause and effect,
+134:31 but I would say that, you
+know, if you're a parent, it doesn't make much sense, right?
+134:38 You never know what's ultimately
+going to hurt your kid. I mean, we were talking
+about this earlier, my wife's pregnant now.
+134:44 She kind of avoids everything, right? Rightfully so, right? This idea that we just,
+we want to be careful
+134:50 when our children's brains are developing. And I think that's really
+what you were saying and I think actually important.
+134:56 The bigger question that you asked, which is relative risks of
+drugs, is an interesting one.
+135:01 So David Nutt published in, I
+think it was in "The Lancet," I'll have to look it up,
+but I think in "The Lancet,"
+135:06 an article about relative drug risks for the person and for society. And this was like,
+135:13 he was on the UK's like
+British Drug Policy Group,
+135:21 where essentially what he showed was if you look at societal
+risk plus personal risk,
+135:27 and you combine those two, you know what drug is the most
+dangerous drug in the world?
+135:32 - I'm going to guess it's alcohol. - It's alcohol, right behind heroin and
+cocaine and da da da da da,
+135:38 and somewhere in the middle is marijuana. And right on the tail end, on the exact other end
+of this, psilocybin.
+135:47 - Is caffeine, usually
+doesn't make the list. - It may have been on the list. If it was, it was probably
+pretty close to psilocybin,
+135:54 but somewhere in the middle was ketamine, somewhere in the middle was amphetamine, somewhere in the, you know,
+135:60 a little closer to psilocybin,
+I think was MDMA, you know. But it's this combined
+personal kind of world risk
+136:09 of these things. And so alcohol makes it, because there's a huge
+amount of personal risk
+136:15 and there's a huge amount
+of societal risk, right? Drunk drivers kill X amount
+of people in the world.
+136:21 - Fight, sexual assault, all that. - All that, yeah. And then all the cancer
+and all that stuff.
+136:27 And so it beats out cocaine,
+it beats out heroin, it beats out all of these things. And yet, we don't, as a
+culture, for whatever reason,
+136:37 we don't as a culture see it as a drug. And that's the part that
+really baffles me, you know?
+136:45 - I mean, they serve it. I mean, this is no knock
+on Stanford at all. Of course, I wouldn't do that. This is at every institution I've been to,
+136:51 they serve alcohol at the
+graduate student events. - [Nolan] That's right. - You know, they serve alcohol.
+136:57 They do a happy hour. I've never been a drinker. I can take it or leave it. - [Nolan] Yeah, same. - And I realize that some people,
+they really enjoy alcohol.
+137:05 You know, my former partner, I mean, she just was in that 10% or so of people
+137:10 who have a glass of wine
+and just feel great. And the second one, feel great. I just want to take a nap
+after I have a bit of alcohol,
+137:17 so it never does much for me. I always feel poisoned. I feel lucky in that sense. But it's unbelievable
+that it is so prevalent
+137:26 and it's just, it's
+baked into the medical, even medical institutions, they'll pop a bottle of champagne
+137:31 to celebrate the opening of a hospital. - [Nolan] That's right, that's right. - You know, that's pretty crazy. - Yeah, no, you're absolutely right.
+137:37 You know, I think what's going to happen, but this is me, you know, looking at the crystal ball a little bit,
+137:42 but I think what's going to happen is what happened with doctors and smoking. So if you look at the
+'50s and '60s, right?
+137:47 There are all these pictures
+of doctors smoking cigarettes, you know, with patients or, you know, psychiatrists doing psychotherapy
+and smoking a cigarette
+137:54 with the patient sitting on the couch, you know, surgeons smoking a
+cigarette in between cases, there are all these
+pictures of that, right?
+138:01 And now all of a sudden,
+smoking's totally banned. I think it's totally banned
+from most of Stanford campus.
+138:06 My suspicion is, as
+you're suggesting, right? You know, this is everywhere and it's all kind of ubiquitous.
+138:12 At some critical point,
+some tipping point, everybody's going to realize
+that, just like with smoking,
+138:19 we've got to rid hospital systems and universities of alcohol.
+138:25 And at some point in 50 years, it's my view that we'll look
+it back at these scenarios
+138:31 that you're talking about
+and be like, you know what, we were foolish about this.
+138:38 I can't believe that
+we gave people alcohol when they graduated
+from whatever, you know?
+138:44 And I think we'll have
+a different take on it, but it's going to take a longer time. I think people did a really
+good job tying smoking
+138:51 to lung cancer and it's like
+a very simplistic story. Smoking, lung cancer, you know?
+138:58 Now, as you know, alcohol increases the risk of
+a lot of different cancers. Not so clear which one.
+139:05 I mean, there's like, you
+know, the kind of oral, like the throat, tongue
+cancer, that's one of- - Breast cancer. - Yeah, breast cancer, you know?
+139:10 And so it's kind of just,
+it's a harder story to tell, you know?
+139:15 And I think that's why, and everybody, you know, and then there's this whole, it's, you know, my mom says this. It's like I drank my glass of wine
+139:22 because my doctor told
+me it was heart healthy. And we were talking
+about this, and I try to, no, no, no, but Dr. So-and-so
+said it's heart healthy.
+139:30 And so it ends up being this thing where like she's drinking
+alcohol because she thinks that it's good for her heart.
+139:38 And, you know, and it's hard. I've had those conversations with her. It's hard to untie that.
+139:43 And I think that, yeah, at some point we're going to
+hit some threshold moment.
+139:48 And it'll be interesting if
+we really look at the data and we really look at
+what's safe and not safe purely from this analysis,
+139:55 it kind of points to the right direction. - It's really interesting. And also say nothing of poor judgment
+140:01 under the influence of alcohol. I mean, I would venture that if we were to remove
+alcohol from university campuses,
+140:09 watch, the students are
+going to lobby against me if I say this. But if you were to remove
+alcohol from campuses,
+140:14 I mean, just think about
+what I suspect would be the improvement in good decision making.
+140:20 And that would occur. Or, you know, I've got stories
+from graduate school and...
+140:28 It was very different,
+you know, 10 years ago. There was a lot more alcohol consumption. Again, that was never my thing,
+140:33 but I know people who
+make really bad decisions. In any case, there's a whole
+landscape there emerging.
+140:40 I think you got your finger
+right on the pulse of it. I want to touch on
+something slightly different than what we've been talking about,
+140:46 but definitely related to depression. And this, again, is one of these intriguing
+but perplexing things,
+140:51 which is that sleep deprivation
+can improve symptoms of depression.
+140:57 And yet I'm personally
+very familiar with the fact that if I don't sleep well for one night
+141:02 or don't sleep at all, in fact, I do have an ability to function
+pretty well the next day. I'll do this non-sleep deep rest practice
+141:09 that I blab a lot about on
+the Huberman Lab Podcast, which for me is tremendously restorative, but I like a good night's sleep.
+141:15 I think everybody understands now, thanks to the great work of Matthew Walker
+141:20 and others that have really
+gotten out into the world saying, look, the
+foundation of mental health, physical health, and high
+performance, if that's your thing,
+141:28 being a functional human being, is to try and get enough
+quality deep sleep at least 80% of the nights
+of your life, if you can.
+141:36 That's something to focus on. Just like good nutrition, just like exercise and
+social connection, et cetera.
+141:42 So sleep deprivation,
+we know, in particular, I think rapid eye movement
+components of sleep deprivation
+141:48 can improve the symptoms of depression. And yet being sleep deprived
+can also really disregulate
+141:56 our control of the autonomic system. I notice on night two or
+night three of poor sleep, if I'm going through a stressful
+phase and that's happening,
+142:03 all of a sudden my heart
+rate is chronically elevated, my thought patterns
+become really disrupted. I can't then exercise, my
+decision making is thrown off,
+142:11 my emotionality is more labile. The hinge, as we were
+referring to it earlier, feels less in control, under my control.
+142:18 And maybe I wonder sometimes
+if I enter that state that you refer to earlier, where the dorsolateral
+prefrontal cortex is
+142:25 no longer leading the cingulate, but the cingulate is now in charge. The players are in charge of the coach.
+142:30 Not a good situation. So I know you've done some
+work on sleep deprivation and light and effects.
+142:37 Please tell us about that and please tell us about
+this triple therapy. Is that?
+- Yeah, yeah. So friend of mine, Greg Salem,
+142:44 another one of the professors at Stanford, was very interested in sleep. He did a bunch of training in sleep
+142:52 before he went to medical school and got very interested in this
+idea that, as you're saying,
+142:58 if you sleep deprive somebody one night in just kind of an isolated single night,
+143:04 at the end of that sleep deprivation, they will have an antidepressant effect, but as soon as they fall
+asleep, they lose it.
+143:10 So if it's a depressed individual, you can get them to be
+less depressed acutely.
+143:16 Soon as they fall asleep, they
+wake up eight hours later, then they come back into the
+same level of depression.
+143:22 And so the idea is that you needed to do some sort of circadian reset. And that part of what depression is,
+143:29 is that it's a dysregulated
+circadian system. And so mentors of mine say, if you can just get the sleep better,
+143:36 that's half the battle of
+dealing with depression. 'Cause so many people have
+insomnia around depression
+143:41 and have a whole host
+of types of insomnia. Having a hard time falling asleep, waking up in the middle of the
+night, and waking up earlier,
+143:48 all symptoms of depression. And so what this does is it
+sleep deprives the individual
+143:55 and then there's a certain calculation of shifting their phase and simultaneously exposing
+them to bright lights.
+144:03 So that's the triple, the phase shift, the sleep deprivation,
+and the bright light, to try to get their circadian rhythm.
+144:11 Essentially the theory is reintrained. And so, you know, in the
+trials that we've done
+144:18 and other trials prior to
+ours and after, you know, it looked like there was
+144:23 a pretty profound antidepressant effect from this triple therapy
+that seemed to be durable,
+144:30 meaning durability is this term we use to say that not only can you
+get kind of point relief,
+144:36 but that the relief ends
+up, you know, lasting. What's important to
+know about this is like,
+144:42 you shouldn't do this at home for sure. You would need to do
+this with a professional, 'cause it's complicated,
+it's not just one thing.
+144:49 And sleep deprivation, while it seems to be
+antidepressant, it's pro anxiety.
+144:55 So if you take a highly anxious
+person that's not depressed and you sleep deprive them,
+they get profoundly anxious.
+144:60 And so that's the other thing that you have to really realize is that this is like everything else that I've talked about today,
+145:06 all things that you have to
+do under medical supervision, but curious, right?
+145:11 And I think, you know, the
+question that always comes up is why isn't this used more? And I think the reason is
+145:18 that there's not really a
+mechanism for, you know, ultimately in medicine, as sad as it is,
+145:24 you have to have a code to do a thing. There has to be a code
+associated with a treatment
+145:29 and it's hard to figure out
+how to make a code for this. And so I think that's part of it. And so if there's a way,
+145:37 and somebody's got to kind
+of take that baton on that, but if there's a way to
+make a code for this,
+145:43 you know, I think you could
+actually turn it into something that was more widely utilized.
+145:48 And, you know, probably dream up ways of how to integrate AI, passive sensing,
+145:55 all that stuff to really make that work. But I think that would be the idea,
+146:00 that would be the trajectory
+I'd see, so, yeah. - Yeah, having a billable to
+insurance code is fundamental.
+146:07 And a lot of listeners to this podcast, I think, have a background
+in engineering science. And we will put a link to that manuscript
+146:14 that talks about the triple therapy, because here we're talking about one night sleep deprivation, some timed light exposure to the eyes,
+146:20 and then shifting in the
+circadian clock being central to the themes of the
+podcast that come up often.
+146:26 I think for the typical person, can we say that trying to get
+a regular light dark cycle
+146:33 at sleep rhythm would be beneficial for overall mood regulation? - Yeah, I think for the
+typical person, you know,
+146:40 really kind of reregulating your sleep and trying to get, you
+know, a good night's sleep in which you fall asleep, stay asleep,
+146:48 wake up at a set time every
+morning is going to be pretty crucial.
+146:53 You know, in mild depression, I think that one has a
+lot of control over that. As we were talking about earlier,
+146:59 I think when you hit some
+threshold in depression where things become
+kind of semi-volitional and it's harder to kind of
+will yourself into that.
+147:06 There are therapies like, you know, there's a CBT for insomnia, for instance,
+147:11 where you can do cognitive
+behavioral therapy to help with insomnia. Sometimes people, and I'm no sleep expert.
+147:18 Kind of pass this to Greg
+to fully talk about this, but some of what goes on
+147:23 that people with kind of
+milder insomnia experience is like blue light out of their
+computer and things like that,
+147:30 so you can use like
+blue light blockers to, it tricks your brain, as
+you know better than me,
+147:36 it tricks your brain to think
+that it's still light outside. And so people will still have insomnia
+147:42 because their brain still
+thinks that it's light outside. And then people will, you know,
+147:47 the kind of strict CBT for sleep. You know, therapists will
+say there are only two things
+147:55 that you should do in your bed. And if you're under a
+certain age and whatnot, it's really one thing that
+you should do in your bed,
+148:02 which is to sleep and be
+with your partner, right? And so those are kind of the two things
+148:10 that you should do in a bedroom. And that's really the only things that you should do in a bedroom if you're having sleep problems. You shouldn't watch TV in a bedroom,
+148:16 you shouldn't eat in a
+bedroom, shouldn't hang out. - Keep the phone out of the bedroom. - [Nolan] Keep the phone
+out of the bedroom, yeah.
+148:21 - Yeah. We should get Greg Salem on the podcast. I'll just mention for people that want to
+regulate their sleep,
+148:27 we have a sleep toolkit that's available as a downloadable PDF at hubermanlab.com.
+148:32 Just go to the menu
+and a lot of the things in that toolkit are based on work from Stanford Sleep Laboratories,
+148:37 including Jamie Zeitz and others' lab, not aimed at depression specifically.
+148:44 Listen, Nolan, Dr. Williams, this has been an amazing voyage
+148:51 through the circuitry
+of autonomic control. This landscape of the
+prefrontal cortex is, I find incredibly fascinating
+and I just want to start off
+149:01 by saying please do come back again and teach us more about
+that and your TMS work.
+149:07 Before we wrap, however, I do want to give you the opportunity to talk about the SAINT study.
+149:12 - [Nolan] Yeah, definitely. - Is it SAINT or SAINTS plural? - Yeah, it's SAINT. So SAINT, or we're calling it SNT now.
+149:20 SAINT has, you know... The intent was not to kind
+of connect it to religion,
+149:25 but we may have accidentally done so. And so we abbreviated it to SNT
+149:31 for the subsequent trials,
+which was initially Stanford Accelerated Intelligent
+Neuromodulation Therapy,
+149:38 or now what we're calling
+Stanford Neuromodulation Therapy. But the idea there, which is a cool idea,
+149:44 is that TMS is a device
+that delivers a treatment,
+149:52 and the treatment is the protocol. And the protocol is the
+stimulation parameter set
+149:59 in a specific brain region
+for a specific condition. And so what's cool about neuromodulation,
+150:06 whether it be transcranial
+magnetic stimulation or transcranial direct current stimulation or deep brain stimulation,
+150:11 like what Casey Halpern talked
+about on another podcast, is this idea that in all of those cases,
+150:19 the device itself is a
+physical layer conduit of a stimulation protocol
+that's therapeutic
+150:27 for a given condition
+in a given brain region. And so in the case of depression, which we know the most about for with TMS,
+150:33 we've been doing TMS
+studies for depression for, you know, since 1995, right?
+150:39 And the clearance in 2000, 2008, 2009. And in that timeframe,
+150:46 we were able to go from really
+knowing very little at all about how to do something like this
+150:52 to getting an FDA clearance. And the way that it went down was that there were two groups
+studying different components
+151:01 at NIH. The first group was
+studying mood neuroanatomy on functional imaging.
+151:07 That was kind of the first generation of functional imaging
+back then, so PET scans, which are kind of metabolic
+scans, and then SPECT scans.
+151:16 And the idea there was looking
+at activity and metabolism and prefrontal cortex. And what they found in these
+kind of more crude scans is
+151:24 that just general
+hypoactivity, hypometabolism. The other group right upstairs
+151:30 at the National Institute
+for Neurological Diseases and Stroke, NINDS, they
+were looking at using TMS,
+151:37 which had been around for 10 years, and repetitively
+stimulating in motor cortex.
+151:42 And what they found was, gosh, we can get a readout in thumb
+muscle movement amplitude
+151:49 that's really reproducible across people. It's like, you know,
+universally reproducible.
+151:55 And if we do certain
+stimulation approaches, they are biologically active to either increase excitability,
+IE the thumb motion,
+152:03 and a set intensity goes up, the amount of amplitude goes up, or inhibitory or depotentiating,
+152:09 it goes down with other
+biological stimulation approaches. And then a third outcome,
+which is important,
+152:15 that it's inert, it doesn't do either. So you can have stimulation
+approaches that do one, you know, increase
+activity, decrease activity,
+152:22 or are inert. And so what they found was, oh, we can excite certain brain regions.
+152:28 Then my mentor, Mark George said, had this kind of aha moment where he said, "Wow, there's underactivity
+in prefrontal cortex
+152:36 in depression, and we can
+increase activity using this thing that we know we can increase
+activity in motor cortex.
+152:42 We just need to put it in the left dorsolateral
+prefrontal cortex." And then they combined the two
+152:49 and started stimulating once a day in this kind of very abbreviated fashion. And lo and behold,
+152:55 some of those depression patients
+resolved their depression. And back then, and still today, you can go and as a
+psychiatric patient stay
+153:03 at the National Institute of Mental Health and go through clinical
+trials to try to get treated. And there were patients
+who'd been there for months
+153:10 and they were able to be discharged. Because their mood was better, yeah. And so just very crude approach
+153:16 where they were using ruler
+measurements where DLPFC was, and they were stimulating with devices that you needed to physically
+dunk the coil in an ice bath.
+153:24 And with that, they still were able to, the kind of genius of
+this, Mark and others, they would still be able
+153:30 to create a purely engineered
+stimulation approach.
+153:35 What's cool about that is that they kind of found two things, right?
+153:40 They found this one stimulation protocol that does have some antidepressant effect. It's limited, it doesn't treat everybody,
+153:46 it does have some antidepressant effect. And this bigger concept that
+a neuromodulation device is
+153:52 kind of like a pharmaceutical
+company for you, right? That in a given individual,
+153:59 a TMS device or whatever
+neuromodulation device is able to generate, you can create
+a stimulation approach
+154:06 that is specific to a given condition and specific to an individual.
+154:12 And so the physical layer
+is just how you exert that, similarly to how we make
+pharmaceutical drugs
+154:19 in a pharmaceutical company. But the actual therapy
+itself is what you do, where you do it.
+154:24 And so what we learned from, you know, another 20, 30 years of this is that you can modify the
+stimulation protocol in such a way
+154:33 where you can create a whole new treatment and put it through the same TMS device or, thank god, an evolved version of it
+154:41 where you don't have
+to dunk it in ice baths and they can actually really handle much more aggressive
+stimulation approaches.
+154:48 And so in 2005, a group published in "Neuron"
+a paper demonstrating
+154:53 that if you stimulate with
+the hippocampal rhythms through a TMS coil,
+154:59 you can excite the brain
+with memory rhythms and it'll last an hour.
+155:06 So you can change cortical excitability in the thumb twitch for an hour, sending three minutes of excitatory
+155:12 or 40 seconds in the case
+of inhibitory stimulation that mimics hippocampal rhythms. So much more efficient than
+the original TMS approaches.
+155:21 And so, you know, after
+that group tried to do it in this kind of six week schedule,
+155:26 and after that, you know, and
+while they were doing that, we decided, gosh, you know, this problem I talked about
+at the beginning of the show
+155:33 where you have this problem
+that we don't have a treatment for people who are
+155:38 in these high acuity psychiatric
+emergency states, right? This idea that we are going
+to engineer a treatment
+155:45 where we can reorganize the
+stimulation approach in time to be much more efficient
+by utilizing something
+155:53 called space learning theory. And so you probably know about
+the space learning theory. So the idea for the viewers is,
+155:59 it's a simple psychological thing, but we've also seen it
+in hippocampal slice sort of physiology too, where
+if I'm cramming for a test,
+156:09 what I do is I write out 60 note cards and I read each one for a minute until I get to the first
+note card and again,
+156:15 and that's about an hour later, right? And we just intuitively do this. We all, you know, automatically do that.
+156:23 And we intuit that because we
+know that what doesn't work is writing out one note card
+156:28 and looking at it over and over again. Nobody ever does that, right? You know, we've all been in
+graduate school, medical school,
+156:34 and we have these big
+stacks of note cards. That's space learning theory. It's this idea that you need
+to see it about every hour
+156:40 to an hour and a half and
+that optimizes learning. If you take the same stimulation approach
+156:46 that I'm talking about, this data burst stimulation approach, and you take a hippocampal
+slice of a mouse and you stimulate, you
+enlarge some dendritic spines
+156:55 and you prime some. And then if you stimulate
+right after that, you don't get any change. It's called in mass stimulation.
+157:02 But if you wait about an
+hour to an hour and a half, you get more dendritic spines
+enlarged and more primed.
+157:08 Which, by the way, also
+is what ketamine does, it causes a dendritic spine enlargement.
+157:14 And so, you know, what we
+found was is that the old way of doing TMS, this idea of
+just doing it once a day,
+157:20 every day, five days a week for six weeks, didn't utilize the space learning theory. It's like studying for a month or two,
+157:28 just a little bit once a day. Like you remember some of that stuff, but it's like not as potent as that week where you're kind of cramming, right?
+157:35 And what we realized is that if we could reorganize
+the stimulation in time so that we took the whole six week course,
+157:41 we actually figured out
+a way to do it in a day. And then what we also figured out is that people were underdosing TMS
+157:48 because if you just keep
+going after six weeks out to month three, four, five, more and more people got better.
+157:54 So we figured out it's not just one day, we're going to give five
+times the normal dose. We're going to have 7 1/2
+months' worth in five days
+158:00 using space learning theory. - So every hour? - [Nolan] Every hour for 10 hours. - For five days.
+158:06 - For five days. So it's a 50 hour block. It's 90 minutes of actual stimulation, but spread out through the day
+in the same way of learning.
+158:14 Which is perfect for an inpatient
+psychiatric unit, right? - [Andrew] Five days is manageable. - Yeah, you can get stimulation.
+158:19 Nobody's ever dropped out by the schedule. You know, folks that want
+to do this, want to do it.
+158:26 So they'll do their nine minutes, they'll go get breakfast,
+they'll do their nine minutes, they'll go see their
+therapist or whatever it is.
+158:31 And so what we found
+with this reorganization and time of the stimulation dose,
+158:38 and then the third component is we do resting state
+functional connectivity scans on everybody. And we have ways now in
+the last five to 10 years
+158:45 of picking out that specific
+subgenual DLPFC subcircuit
+158:50 that I was talking about
+earlier, that cingulate DLPFC, we can pick that out in every single one. If you want to come to the lab, we can find your DLPFC subgenual.
+158:58 It's even more robust than non- - Maybe we could stimulate
+too, just while we're in there. - Yeah, if you want to, we can move around your hypnotizability.
+159:05 And we can find that spot in each person.
+159:10 Instead of finding the
+same spot on the skull, we find the same spot on the
+brain, and we can stimulate. And we do that every hour on the hour.
+159:16 And what we've found is that folks will, within one to five days, you
+know, in more cases than not,
+159:24 and depending upon if you're
+looking at this open label or in trials, somewhere
+between 60 and 90% of the time,
+159:30 they will go into full on remission in the sense they're totally
+normal from a mood standpoint
+159:36 at the end of this. And like I said, with variable durability. So that's the part we
+have to figure out now
+159:42 about dosing and how to keep people well. But for some people, you know, we've had four years of remission, you know, year of remission.
+159:49 And it's really that cramming of the test. It's really that idea that
+you're laying in that information
+159:55 to the exact right spot. And the signal is a simple
+signal, but it's a profound one, which is turn on, stay
+on, remember to stay on.
+160:06 You know, that idea that you're
+sending this memory signal into the brain and you're
+doing it in such a way that you're telling the system,
+160:13 you're kind of taking it out
+of your own hippocampus' hand and you're sending the same signal
+160:18 the hippocampus normally signals out. Now you're sending that signal
+into the prefrontal cortex
+160:24 and kind of utilizing the
+brain's own communication style to get it to get out of the state.
+160:31 And what's very cool
+about this is that people, when they kind of exit out of that,
+160:38 they end up saying they don't
+have any side effects from it.
+160:44 And they feel back to normal. Like some people, you know, not everybody, but there's
+a subsection of people
+160:49 that with SSRIs where they'll
+say, I kind of feel numb, or I have GI side effects,
+or I can't, you know,
+160:56 I don't have the sexual
+interest that I used to have and that sort of thing. You know, not anything against SSRIs,
+161:01 as I said earlier, life saving, you know, for a subsection of people,
+these things really work. But with this, what you see is
+161:07 that people don't talk
+about any of that stuff. And I think it's likely because you're tapping
+into that core circuitry
+161:15 and you're reversing it and
+you're doing it with a magnet that, because it's a very
+profound electromagnet,
+161:21 it's the same field
+strength as an MRI scanner, it's able to induce a current in the brain
+161:27 in this focal targeted way without getting into
+the rest of the brain, without getting into the
+rest of the body at all.
+161:33 And just really kind of
+acting only on that circuitry that's involved. - Incredible.
+161:38 Is the SAINT study still ongoing? And if people are interested
+in potentially being patients
+161:46 or subjects in the study, can
+we provide them a portal link? - Absolutely, yeah. So we have, now the treatment,
+some of my students went over
+161:54 to a company called Magnus Medical, and they've been working on this, they've got an FDA clearance now.
+161:60 And now folks can get it through trials
+162:05 over the next couple of years because it's going to take
+some time for that company to kind of get up and
+running and get a device
+162:13 and get the whole thing set up nationally. But while that's all going on, there's still about 1,000
+patients that need to be recruited
+162:21 across a bunch of different
+trials all over the country. We'll take people from
+anywhere in the country. We also have partners in
+New York and San Diego
+162:29 and in soon to be South
+Carolina and other places where we can actually kind of, you know,
+162:35 my lab can help to kind of
+let people know where to go, based off of where they're at in the US,
+162:40 and get them access to
+being able to be in a trial. And what we've tried to do is make it so that even if you get
+the, you know, 50 50 chance,
+162:48 you're going to get the real deal or you're going to get the non-real deal. But what we have figured out is a way
+162:54 to let everyone have access. If they got the not real deal version,
+163:00 the kind of sham version
+or the fake version, for the first part of the trial, there are other trials
+where they can have access
+163:07 to the real version. So essentially everybody
+eventually gets access to having the real version.
+163:13 And so that's been a big thing for me is I want everybody that comes
+through one of our trials to be able to have access.
+163:19 I think it's important. While the company's
+doing what they're doing and what the lab's doing,
+163:24 and kind of nationally what
+other partner labs are doing. - Well, I can assure you, you're
+going to get some interest.
+163:31 - [Nolan] Happy to have it, yeah. - Thank you. And listen, thank you so much for taking
+us on this incredible voyage
+163:40 through the neurocircuitry
+underlying certain aspects of depression, the coverage of the different
+types of depression,
+163:46 the various therapeutic
+compounds, how they work. We've talked about a lot of things today.
+163:51 You've shared so much knowledge,
+and even as I say that, I very much want to have you back
+163:57 to talk about many other things as well that we didn't have time to cover, but also just really want to thank you
+164:02 for the work that you do. I know we are colleagues, but you run an enormous
+laboratory, enormous in my book.
+164:08 40 people is a big group, very big group. Plus you're in the clinic, you also have a life of
+your own outside of work.
+164:16 And to take the time to sit down with us and share all this knowledge
+that really is in service to mental health and human feeling better
+164:25 and in fact avoiding
+often suicidal depression. It's just incredible work
+and incredible generosity.
+164:31 And just thank you so much. - Oh, thank you, man. I mean, you know, similarly
+I want to thank you
+164:36 for what you're doing. I mean, I think that what you, you know, I've got a lot of friends, folks that are not in
+the medical profession,
+164:42 friends of mine, you know, one of my buddies who's
+a real estate agent who works with us, who's a
+big, big fan of your show.
+164:49 And you know, I told a
+couple people like that I was coming on and they
+were like super stoked.
+164:55 They're like, you know,
+we watch every show and, you know, super
+excited to watch mine.
+165:02 And they said something very
+important to me that, you know, you make this complicated neuroscience
+165:09 and kind of brain-body
+science accessible, you know, in a way that few have a gift to do.
+165:17 And I think that that's so important and this show is doing so much
+165:22 to help with science literacy. And yeah, appreciate you, so...
+165:28 - Well, thank you. I'm gratified and
+honored by your statement and I look forward to more.
+165:34 Thank you. - Absolutely, thank you. - Thank you for joining me today for my discussion with Dr. Nolan Williams. I hope you found our discussion
+165:40 about psychedelics and other compounds, about transcranial magnetic stimulation,
+165:45 and about the treatments
+for depression in general, to be as stimulating as I did. If you'd like to learn more
+about the work being done
+165:52 in Dr. Williams' laboratory, you can go to the Brain
+Stimulation Laboratory website, which is bsl.stanford.edu.
+165:60 And there you have the
+opportunity to apply to be in one of the clinical
+trials for depression or other studies,
+166:05 as well, if you like, to
+support the work being done in Dr. Williams' laboratory
+for the treatment of depression and other psychiatric disorders.
+166:12 If you're learning from and or enjoying the Huberman Lab Podcast, please subscribe to our YouTube channel. That's a terrific zero
+cost way to support us.
+166:19 In addition, please subscribe
+to the Huberman Lab Podcast on Spotify and Apple. And on both Spotify and Apple,
+166:25 you also have the opportunity to leave us up to a five star review. If you have questions for us or comments about the
+information we've covered
+166:32 or suggestions about future guests, please put those in the
+comment section on YouTube. We do read all the comments.
+166:38 Please also check out
+the sponsors mentioned at the beginning of today's episode. That's the best way to support
+the Huberman Lab Podcast.
+166:44 Not so much today, but in many previous episodes
+of the Huberman Lab Podcast, we talk about supplements. While supplements aren't
+necessary for everybody,
+166:51 many people derive
+tremendous benefit from them for things like enhancing sleep and focus and hormone optimization.
+166:57 The Huberman Lab Podcast has partnered with Momentous supplements. If you'd like to see the supplements that the Huberman Lab
+Podcast has partnered
+167:02 with Momentous on, you
+can go to livemomentous, spelled O-U-S, so
+livemomentous.com/huberman.
+167:08 And there you'll see a
+number of the supplements that we talk about
+regularly on the podcast. I should just mention that
+that catalog of supplements is
+167:14 constantly being updated. As mentioned at the
+beginning of today's episode, the Huberman Lab Podcast has
+now launched a premium channel.
+167:20 That premium channel
+will feature monthly AMAs or ask me anythings where I
+answer your questions in depth,
+167:26 as well as other premium resources. If you'd like to subscribe
+to the premium channel, you can simply go to
+hubermanlab.com/premium.
+167:33 I should mention that the proceeds from the premium channel go to support the standard
+Huberman Lab Podcast, which will continue to be
+released every Monday per usual,
+167:41 as well as supporting
+various research projects done on humans to create
+the sorts of tools
+167:46 for mental health, physical
+health, and performance that you hear about on
+the Huberman Lab Podcast. Again, it's hubermanlab.com/premium
+to subscribe.
+167:54 It's $10 a month or $100 per year. If you haven't already subscribed to our zero cost newsletter,
+167:60 we have what is called the
+Neural Network Newsletter. You can subscribe by
+going to hubermanlab.com,
+168:05 go to the menu, and click on newsletter. Those newsletters include
+summaries of podcast episodes, lists of tools from the
+Huberman Lab Podcast.
+168:12 And if you'd like to see previous
+newsletters we've released, you can also just go to hubermanlab.com, click on newsletter in the menu,
+168:18 and you'll see various downloadable PDFs. If you want to sign up for the newsletter, we just ask for your email.
+168:23 We do not share your email with anybody. And again, it's completely zero cost. If you're not already
+following me on social media,
+168:29 it's Huberman Lab, on
+Twitter, on Facebook, and on Instagram. And at all three of those places,
+168:34 I cover topics and subject matter that are sometimes overlapping
+with the information covered
+168:39 on the Huberman Lab Podcast, but that's often distinct from information on the Huberman Lab Podcast. Again, it's Huberman Lab on
+all social media channels.
+168:47 And last but certainly not least, thank you for your interest in science. [upbeat music]

@@ -23,8 +23,8 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 ## Meta ads (measured 2026-12-22 15:43 IST)
 - **18 to 22 Dec:** ₹2,747.71 spent, **71 WhatsApp chats, ₹38.70 per chat**, ₹600 a day. Account `4439803522998384`. No ROAS is tracked.
 - **Best creative: R4-4 Automate in 30 minutes** (63 chats, ₹36.85). Second: V09 (84 chats lifetime, ₹39.47). R4-1, R4-2, R4-3 have too little spend to judge → [[2026-12-22-mlabs-creative-performance-18-to-22-december|full numbers]].
-- **Next creatives (draft, waiting for Parth):** [[mlabs-plan-to-lower-cost-per-whatsapp-chat|plan and 4 short scripts]]; target ₹25, not ₹3 to ₹5.
-- **Open:** chat quality, booked calls and sales are not known; one ad takes 84% of spend.
+- **Next creatives (draft, waiting for Parth):** [[mlabs-plan-to-lower-cost-per-whatsapp-chat|plan version 2 with 5 new ads]]; targets ₹25 per chat, ₹200 per booked audit.
+- **Lead quality since 18 Dec (lead tracker, 2026-12-22):** 63 logged, 23 positive (₹128 each), 7 audits booked and 1 proposal (₹369 each), 23 never picked up the call. Research on ₹3 per lead: [[2026-12-22-can-mlabs-get-quality-leads-at-3-research|no evidence it exists for good leads]].
 - Before: first day 18-19 Dec ₹54.55 per chat ([[2026-12-19-mlabs-ads-first-day-check-r4-reels|check]]); first run 27 Oct to 4 Nov ₹48.43.
 Older version: [[99-Archive/30-Ventures/mlabs-growth/MLabs Growth hot-2026-12-19|2026-12-19]]
 

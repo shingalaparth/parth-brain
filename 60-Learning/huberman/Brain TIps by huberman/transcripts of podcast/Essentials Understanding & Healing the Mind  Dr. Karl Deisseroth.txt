@@ -1,0 +1,984 @@
+00:00 Welcome to Huberman Lab Essentials,
+00:02 where we revisit past episodes for the
+00:05 most potent and actionable science-based
+00:07 tools for mental health, physical
+00:09 health, and
+00:11 performance. And now, my conversation
+00:13 with Dr. Carl Daiseroth. Well, thanks
+00:16 for being here. Thanks for having me.
+00:18 So, for people that might not be so
+00:20 familiar with the fields of
+00:21 neuroscience, etc., what is the
+00:24 difference between neurology and
+00:26 psychiatry?
+00:27 Psychiatry focuses on disorders where we
+00:30 can't see something that's physically
+00:32 wrong, where we don't have a measurable,
+00:34 where there's no blood test that makes
+00:36 the diagnosis, there's no brain scan
+00:38 that tells us this is schizophrenia,
+00:40 this is depression for an individual
+00:42 patient. And so psychiatry is is much
+00:45 more mysterious and the only tools we
+00:49 have are words. Neurologists are
+00:52 fantastic physicians. They see the
+00:55 stroke on brain scans. They see the
+00:58 seizure and the pre-seizure activity
+01:00 with an EEG. Uh, and they can measure
+01:04 and treat based on those measurables. In
+01:07 psychiatry, we have a harder job. We use
+01:10 words. We have rating scales for
+01:13 symptoms. We can measure depression and
+01:15 autism with rating scales, but those are
+01:17 words still. And ultimately, that's what
+01:20 psychiatry is built around. It's it's an
+01:22 odd situation because we've got the most
+01:26 complex, beautiful,
+01:29 mysterious, incredibly engineered uh
+01:31 object in the universe and yet all we
+01:33 have are words to to find our way in.
+01:36 So, do you find that if a patient is
+01:40 very verbal or hyperverbal that you have
+01:42 an easier time diagnosing them as
+01:44 opposed to somebody who's um more quiet
+01:47 and reserved? or it's I can imagine the
+01:50 opposite might be true as well. Well, it
+01:52 because we only have words. You put your
+01:53 finger on a key point. If they don't
+01:55 speak that much in principle, it's
+01:57 harder. The lack of speech can be a
+01:60 symptom. We can see that in depression.
+02:01 We can see that in the negative symptoms
+02:03 of schizophrenia. We can see that in
+02:05 autism sometimes by itself that is a
+02:07 symptom reduced speech. But ultimately,
+02:10 you do need something. You need uh some
+02:12 some words to help guide you. And that
+02:14 in fact and there's there are challenges
+02:16 that I I can tell you about where
+02:18 patients with depression who are so
+02:20 depressed they can't speak that makes it
+02:23 a bit of a challenge to distinguish
+02:25 depression from some of the other
+02:26 reasons they might not be speaking and
+02:28 this is a sort of the art and the
+02:30 science of psychiatry. Do you think we
+02:32 will ever have a blood test for
+02:34 depression or schizophrenia or autism
+02:37 and would that be a good or a bad thing?
+02:41 I think uh ultimately there will be
+02:43 quantitative tests. Uh already efforts
+02:46 are being made to look at certain
+02:48 rhythms in the brain using external EEGs
+02:51 uh to look at brain waves effectively.
+02:53 But ultimately what's going on in the
+02:55 brain in psychiatric disease is physical
+02:58 uh and it's due to the circuits and the
+03:01 connections and the projections in the
+03:02 brain that are not working as they would
+03:05 in a typical situation. And I I do think
+03:09 we'll have those measurables at some
+03:11 point. Could it be abused or misused? Uh
+03:14 certainly, but that's I think true for
+03:15 all of medicine. I want to know and I'm
+03:17 sure there are several, but what do you
+03:19 see as the biggest challenge facing
+03:21 psychiatry and the treatment of mental
+03:24 illness today?
+03:27 I think we have uh we're making progress
+03:30 on what the biggest challenge is which I
+03:32 think there's still such a strong stigma
+03:34 for psychiatric disease that uh patients
+03:37 often don't come to us. Um and uh they
+03:42 feel that they should be able to handle
+03:44 this on their
+03:45 own and that that can slow treatment. It
+03:49 can lead to you know worsening symptoms.
+03:51 We know for example patients who have uh
+03:54 untreated anxiety issues, if you go for
+03:57 a year or more with a a serious
+03:59 untreated anxiety issue, that can
+04:01 convert to depression. You can add
+04:03 another
+04:05 uh problem on top of the anxiety. And so
+04:07 it would be, you know, why do people not
+04:10 come for treatment? They they they feel
+04:11 like this is something they should be
+04:13 able to master on their own. uh which
+04:15 which can be true but uh usually uh uh
+04:18 some help is is is a good thing. That
+04:21 raises a a question related to something
+04:23 I heard you say many years ago at a
+04:26 lecture which was that um this was a
+04:28 scientific lecture and you said you know
+04:30 we don't know how other people feel most
+04:33 of the time we don't even really know
+04:34 how we feel. Maybe you could elaborate
+04:37 on that a little bit and the the um dir
+04:40 of of ways that we we have to talk about
+04:45 feelings. I mean, there's so many words.
+04:47 I don't know how many, but I'm guessing
+04:48 there are more than a dozen words to
+04:50 describe the state that I call sadness,
+04:53 but as far as I understand, we don't
+04:54 have any way of comparing that in a in a
+04:56 real objective sense. So how as a
+04:59 psychiatrist when your job is to use
+05:01 words to diagnose words of the patient
+05:03 to diagnose do you maneuver around that
+05:06 and and what is this landscape that we
+05:08 call feelings or emotions?
+05:11 This is uh really interesting. Uh people
+05:15 here we have a there's a tension between
+05:17 the words that we've built up in the
+05:18 clinic that mean something to the to the
+05:21 physicians and then there's the
+05:23 colloquial use of words that may not be
+05:25 the same. And so that's the first level
+05:26 we have to sort out when someone says,
+05:29 you know, I'm I'm depressed. What
+05:32 exactly do they mean by that? Uh that
+05:34 may be different from from what we're
+05:36 talking about in terms of depression. So
+05:37 part of psychiatry is to get beyond that
+05:40 word and to get into how they're
+05:42 actually feeling. Get get rid of the the
+05:44 jargon and get to real world examples of
+05:47 of how they're feeling. So you know, how
+05:51 do you what how much do you look forward
+05:54 into the future? How much uh hope do you
+05:57 have? How much planning are you doing
+05:58 for the future? So these here now you're
+06:00 getting into actual things you can talk
+06:03 about that are unambiguous. If someone
+06:04 says, "Yeah, I can't even I can't even
+06:07 think about tomorrow. I I'm not I don't
+06:10 see how I'm going to get to tomorrow."
+06:12 That that's a nice precise thing that
+06:14 you know it's it's sad. It's tragic, but
+06:16 but it's also that means something and
+06:19 we know what that means. That's the
+06:20 hopelessness symptom of depression. and
+06:23 and that is what I try to do when I do a
+06:25 psychiatric interview. I try to get past
+06:27 the jargon and get to what's actually
+06:28 happening in the patient's life and and
+06:30 in their mind. But as you say,
+06:32 ultimately, you know, this shows up
+06:35 across I I I address this issue every
+06:38 day in my life, whether it's in the lab
+06:40 where we're looking at animals, whether
+06:43 fish or mice or rats, and studying their
+06:46 behavior, or when I'm in a conversation
+06:49 with just a friend or a colleague, or
+06:52 when I'm talking to a patient, I never
+06:54 really know what's going on inside the
+06:56 mind of the other person.
+06:58 I get I get some feedback, I get words,
+07:02 I get behaviors, I get actions, but I
+07:04 never really know. Are there any very
+07:07 good treatments for psychiatric disease?
+07:09 Meaning, are there currently any pills,
+07:11 potions, forms of communication that
+07:14 reliably work every time or work in most
+07:18 patients? And could you give a couple
+07:19 examples of great successes of
+07:21 psychiatry if they exist? Yes. in
+07:23 psychiatry despite the depths of our the
+07:26 mystery we struggle with we many of our
+07:29 treatments are actually you know we're
+07:30 we may be doing better than some other
+07:32 specialties in terms of actually causing
+07:34 you know therapeutic benefit for
+07:36 patients we do help patients you know
+07:39 patients who suffer from by the way both
+07:42 medications and talk therapy have been
+07:43 shown to be extremely effective in many
+07:45 cases uh for example people with panic
+07:48 disorder cognitive behavioral therapy
+07:50 just working with words helping people
+07:52 identif ify the early signs of when
+07:54 they're starting to move toward a panic
+07:56 attack. What are the cognitions that are
+07:58 happening? You can train people to
+07:60 derail that and and you can very
+08:02 potently treat panic disorder that way.
+08:04 There are many psychiatric medications
+08:06 that are very effective for uh the
+08:09 conditions that they're treating. Uh
+08:10 antiscychotic medications, they have
+08:13 side effects, but boy do they work. they
+08:15 really can clear up auditory
+08:17 hallucinations, the paranoia and then
+08:20 you know this is a frustrating and yet
+08:23 heartening aspect of psychiatry. There
+08:25 are treatments like electro convuls
+08:27 electrocombulsive therapy which is uh
+08:29 where you know it's extremely effective
+08:31 for depression. We have patients who
+08:34 nothing else works for them where they
+08:37 can't tolerate medications and uh you
+08:40 can administer under very safe
+08:42 controlled uh condition where the
+08:44 patients body is not moving. They're put
+08:46 into a very safe uh uh situation where
+08:48 the body doesn't move or seize. It's
+08:50 just an internal uh uh process that's
+08:52 triggered in the brain. This is an
+08:54 extraordinarily effective treatment for
+08:56 treatment resistant depression. At the
+08:58 same time, I find it as as as heartening
+09:00 as it is to see patients respond to this
+09:03 with with uh uh who have severe
+09:05 depression, I'm also frustrated by it.
+09:07 Why why can't we do something more
+09:09 precise than than this for these very
+09:11 severe cases? In all these cases though,
+09:13 in psychiatry, the the frustrating thing
+09:16 is that we don't have the level of
+09:19 understanding that a cardiologist has in
+09:21 thinking about the heart. You know, the
+09:22 heart is we now know it's a pump. It's
+09:24 pumping blood. And so you can look at
+09:27 everything about how it's working or not
+09:29 working in terms of that frame. It's
+09:32 clearly a pump. We don't really have
+09:35 that level of what what is the circuit
+09:38 really there for in psychiatry. What are
+09:40 the pieces that are going to be required
+09:42 to cure autism, cure Parkinson's, cure
+09:47 schizophrenia? I I would imagine there
+09:50 are several elements and bins here. um
+09:52 understanding the the natural biology,
+09:55 understanding what the activity patterns
+09:57 are, how to modify those. Maybe um you
+09:60 could just tell us what you think what
+10:02 is the the bento box of the perfect
+10:05 cure. Yeah. I think the first thing we
+10:07 need is understanding what is the
+10:09 element in the brain that's analogous to
+10:11 the pumping heart. When we think about
+10:13 the symptoms of depression, that's maybe
+10:16 you know we think about motivation and
+10:18 dopamine neurons. And so then that turns
+10:21 our attention as neuroscientists. We
+10:23 think okay let's think about the parts
+10:26 of the brain that are involved in
+10:28 dealing
+10:29 with merging complex data streams that
+10:33 are very high in bit rate that need to
+10:35 be fused together into a unitary
+10:38 concept and that starts to guide us and
+10:40 maybe we can and we know other animals
+10:42 are social in their own way and we can
+10:44 study those animals and so that there's
+10:46 that's how I think about it. there's
+10:47 hope for the future. Thinking about the
+10:50 symptoms as an engineer might and trying
+10:53 to identify the circuits that are likely
+10:55 working uh to make this typical behavior
+10:58 happen and that will help us understand
+10:60 how it becomes atypical. We need to know
+11:02 the circuits. We need to know the cells
+11:04 in the various brain regions and
+11:06 portions of the body and u and how they
+11:08 connect to one another and what the
+11:11 patterns of activity are under a normal
+11:14 quote unquote healthy interaction. Yeah.
+11:17 If we understand that then it seems that
+11:21 the next step which of course could be
+11:23 carried out in parallel right that that
+11:24 work can be done alongside work where
+11:28 various elements within those circuits
+11:30 are tweaked just right like the tuning
+11:32 of a piano in the subtle way or maybe
+11:34 even like the replacement of a whole set
+11:36 of keys if the piano is lacking keys so
+11:38 to speak. Right. In 2015, there was this
+11:42 what I thought was a very nice article
+11:44 published in the New Yorker um
+11:45 describing your work and the current
+11:47 state of um your work in in the
+11:50 laboratory in the clinic and an
+11:51 interaction with a patient. This was as
+11:54 I recall a woman who was severely
+11:57 depressed and you reported in that
+11:59 article some of the discussion with this
+12:01 patient and then in real time increase
+12:05 the activation of the so-called vagus
+12:07 nerve this 10th cranial nerve that
+12:09 extends out of the skull and innervates
+12:10 many of the the visca and and body what
+12:13 is the potential for channel redopsins
+12:16 or related types of algae engineering to
+12:20 be used to manipulate the vagus
+12:23 because I believe in that instance it
+12:25 wasn't channel ops and stimulation it
+12:26 was electrical stimulation right or to
+12:28 manipulate for instance a very small
+12:30 localized region of the brain let me
+12:33 frame it a little bit differently in
+12:35 light of what we were talking about a
+12:36 couple minutes
+12:37 ago my understanding is that if somebody
+12:40 has severe depression and they take any
+12:43 number of the available pharmaceutical
+12:45 agents that are out there SSRI serotonin
+12:49 agents increased dopamine increase
+12:50 whatever that sometimes times they
+12:53 experience relief, but they're often
+12:54 serious side effects. Sometimes they
+12:56 don't experience relief, but as I
+12:58 understand it, channel options and their
+13:00 related technologies in principle would
+13:03 allow you to turn on or off the specific
+13:08 regions of the brain that lead to the
+13:10 depressive symptoms or maybe you turn up
+13:12 a happiness circuit or an or a uh a
+13:15 positive anticipation circuit.
+13:17 Where are we at now in terms of bringing
+13:20 this technology to the nervous system?
+13:22 And let's start with body and then move
+13:24 into the skull. Yeah. So starting with
+13:28 the body is a good example because it it
+13:30 uh highlights the opportunity and and
+13:32 how far we have to go. So let's take
+13:35 this example of vagus nerve stimulation.
+13:37 So the vagus nerve it's the 10th cranial
+13:39 nerve. It comes from the brain. It goes
+13:41 down. It intervates the heart,
+13:42 intervates the gut. And by intervate I
+13:44 means it sends little connections down
+13:46 to help uh guide what happens in these
+13:49 these organs in the in the in the
+13:50 abdomen and
+13:52 chest. Uh it also collects information
+13:55 back and and there's information coming
+13:57 back from all those organs that go also
+13:59 go through this vagus nerve the 10th
+14:00 cranial nerve back to the brain. And so
+14:03 this is somewhat of a of a of a
+14:05 superhighway to the brain then was the
+14:07 idea. And maybe the idea is maybe we
+14:09 could put a little cuff, a little
+14:11 electrical
+14:12 uh uh device around the vagus nerve
+14:15 itself. So a way of getting into the
+14:17 brain without putting something physical
+14:19 into the brain. And why the Vegas? I
+14:21 mean it's there but and it's accessible.
+14:23 That's the reason. Um that's the reason.
+14:25 That's the reason. Yes. Really? Yeah.
+14:26 You're not kidding. I'm not kidding. So
+14:28 stimulating the Vegas to treat
+14:29 depression simply because it's
+14:31 accessible. It started as actually as as
+14:34 an epilepsy uh treatment and it it can
+14:36 help with epilepsy but the vagus nerve
+14:39 lands on a particular spot in the brain
+14:41 called the solitary tract nucleus which
+14:43 is just one synapse away from the
+14:45 serotonin and dopamine and the
+14:47 norepinephrine. So there's a link to
+14:49 chemical systems in the brain that make
+14:50 it a rational choice. Yes, it's not it's
+14:52 not irrational. But I can tell you that
+14:54 even if that were not true, the same
+14:56 thing would have been tried. Yeah. You
+14:58 know, you guys would have done it anyway
+14:60 because it's accessible. Yeah. I see.
+15:01 How do you think it's working? When it
+15:02 does work, is it triggering the
+15:03 activation of of neurons that release
+15:05 more serotonin or dopamine? It could be.
+15:08 Uh but I would say we don't have
+15:09 evidence for for that. Um and so I I I
+15:12 just don't know. But uh what is clear is
+15:15 that it's dose limited uh in how high
+15:18 and strongly we can stimulate. And why?
+15:20 It's because it's an electrode and it's
+15:22 stimulating everything nearby. And when
+15:24 you turn on the vagus nerve stimulator,
+15:26 the voice patients voice becomes
+15:28 strangulated and horsearse. They can
+15:30 have trouble swallowing. They can have
+15:32 trouble speaking for sure. Uh even some
+15:34 trouble breathing because everything in
+15:36 the neck, every electrically responsive
+15:38 cell and projection in the in the neck
+15:41 is being affected by this electrode. And
+15:43 so you can go up just so far with the
+15:46 intensity and then you have to stop. So
+15:49 you know to to your initial question,
+15:51 could a more precise stimulation method
+15:53 uh like optogenetics help in this
+15:55 setting? In principle, it could because
+15:58 that would if you would target the light
+15:60 sensitivity to just the right kind of
+16:03 cell, let's say cell X that goes from
+16:06 point A to point B that you know causes
+16:08 symptom relief of a particular kind,
+16:10 then you're in business. You can have
+16:12 that be the only cell that's light
+16:13 sensitive. You're not going to affect
+16:15 any of the other cells, the larynx and
+16:17 the fairings and the projections passing
+16:19 through. So that's the hope. That's the
+16:21 opportunity. The problem is that we
+16:23 don't yet have that level of specific
+16:25 knowledge. which we don't know. Okay,
+16:27 it's the cell starting at point A going
+16:29 to point B that relieves this particular
+16:32 sense. We want to fix this key on the
+16:33 piano. Yeah, I'm imagining a little tiny
+16:36 um blue light emmitting um thing object
+16:40 that's a little bigger than a clump of
+16:43 cells or maybe about the size of a clump
+16:44 of cells. So, we're talking about a
+16:46 little tiny stamp each edge half a
+16:50 millimeter in size. I can imagine that
+16:52 being put under my skin and then I would
+16:54 what I' hit an app on my phone and I'd
+16:57 say I'd say Dr. Daiseroth I'm not
+16:60 feeling great today can I increase the
+17:02 stimulation and you say go for it and
+17:04 then I ramp it up. Is that how it would
+17:05 go? I mean that's effectively what we
+17:06 already do with the Vegas nerve
+17:08 stimulation. The the doctor in this case
+17:10 and I I have this in some of my patients
+17:11 in the clinic. I do Vegas nerve
+17:13 stimulation. I talk to them. I say how I
+17:15 I go through the symptoms. I I use the
+17:17 psychiatric interview to elicit their
+17:19 internal states and then I have a radio
+17:21 frequency controller that I can dial in
+17:24 not right there in real time. holding
+17:26 the remote control to essentially to
+17:28 their brain although it's remote remote
+17:30 control through a couple steps but yeah
+17:32 and I can I can turn up I can turn up
+17:34 the frequency I can turn up the
+17:36 intensity uh all with the radio
+17:38 frequency and uh uh control and then
+17:41 it's it's reprogrammed or redosed uh and
+17:44 then the patient can can then leave at
+17:46 this altered dose. In most patients I
+17:48 don't expect an immediate mood change.
+17:51 What I do is I increase the the dose
+17:53 until uh uh a next level up while asking
+17:57 the patient for side effects. Can you
+17:59 still breathe? Okay. Can you still
+18:00 swallow? Okay. And I can hear their
+18:02 voice as well. And and I can get a
+18:03 sense. And you're looking at their face.
+18:04 And I'm looking at their face. And so I
+18:05 can get a sense is there a am I in a
+18:08 still in a safe side effect regime. And
+18:11 I and and and then you know I I I stop
+18:14 at a particular point that looks safe
+18:16 and then patient goes home comes back a
+18:19 month later and I get the report on how
+18:21 things were over that month. That's very
+18:23 exciting. What are your thoughts about
+18:26 um brain machine interface as something
+18:28 that's been happening for a long time
+18:30 now? Devices, little probes that going
+18:32 to stimulate different patterns of
+18:34 activity in ensembles of neurons. First
+18:36 of all, it's an it's an amazing uh
+18:38 scientific discovery approach. uh as you
+18:40 mentioned we and others here at Stanford
+18:42 are using uh electrodes collecting
+18:44 information from tens of thousands of
+18:46 neurons even separate from the neural
+18:48 link work as you point out many people
+18:50 have been doing this uh in humans as
+18:52 well as in non-human primates um and
+18:55 this is pretty uh powerful it's
+18:58 important this will let us uh understand
+18:60 what's going on in the brain in uh in
+19:03 psychiatric disease and neurological
+19:05 disease and will give us ideas for for
+19:07 treatment I see that as something that
+19:10 will be part of psychiatry uh in in in
+19:13 the long run already with deep brain
+19:16 stimulation uh approaches we can help uh
+19:19 people with psychiatric disorders and
+19:22 that's putting just a single electrode
+19:24 not even a complex you know uh closed
+19:27 loop system where you're both playing in
+19:28 and getting information back even just a
+19:30 single stimulation electrode in the
+19:32 brain can help people with uh OCD for
+19:35 example uh quite powerfully one of the
+19:37 questions I get asked a lot is about um
+19:40 ADHD and attention deficit of various
+19:44 kinds. I have the uh hunch that uh one
+19:47 reason I get asked so often is that
+19:49 people are feeling really distracted and
+19:51 and challenged in um funneling their
+19:55 attention and their behavior. But uh and
+19:58 there are a number of reasons for that
+19:59 of course but what is true ADHD and what
+20:05 does it look like? What can be done for
+20:07 it? And uh what if any role for channel
+20:10 opts or these downstream technologies
+20:12 that you're developing? Um what do they
+20:14 what do they offer for people that
+20:16 suffer from ADHD or have a family member
+20:19 that suffers from ADHD? Yeah, this is uh
+20:23 it's a pretty interesting branch of of
+20:25 psychiatry. There's no question that
+20:27 people have been helped by the the
+20:28 treatments. uh there's you know active
+20:31 you know debate over you know what
+20:34 fraction of people who have these
+20:35 symptoms uh can or should be be uh
+20:38 treated. This is typically aderall or
+20:41 stimulants of some kind for example
+20:42 stimulants. That's right. Um so ADHD
+20:45 it's as as its name suggests it has uh
+20:47 symptoms of uh it can have either a
+20:49 hyperactive uh state or an inattentive
+20:52 uh state and uh those can be completely
+20:56 separate from each other. You could have
+20:57 a patient who who uh effectively uh is
+21:01 is not hyperactive at all but can't uh
+21:03 remain focused on the the what's going
+21:05 on around them. So their body can be
+21:07 still but their their mind is darting
+21:09 around. That's right. Or they can be
+21:11 very hyperactive with their body. Yeah.
+21:13 It happens both. Probably rarely is
+21:14 somebody hyperactive with their body but
+21:15 their mind is still. I I notice I have
+21:17 to think complex abstract thoughts. I
+21:19 notice I have to be very still. So my
+21:21 body has to be almost completely
+21:23 unmoving for me to think very
+21:25 abstractly. and and deeply. Other people
+21:28 are different. Some people when they're
+21:29 running, they get their best thoughts. I
+21:31 can't even imagine that. My brain does
+21:32 not work that way at all. I have to be
+21:34 totally emotionless, which is kind of
+21:36 interesting. How do you go about that? I
+21:38 I I sit uh much like this, you know. I I
+21:41 I try to have time in each day where I
+21:44 am I'm literally uh sitting uh uh almost
+21:48 in this in this position um but but
+21:50 without distraction and and thinking and
+21:52 and so it's kind of a it's almost
+21:54 meditative in some ways except it's it's
+21:56 not uh true meditation but I I am
+21:59 thinking while not moving in uh you're
+22:01 trying to structure your thoughts in
+22:03 that time. Interesting. Yeah. So, but
+22:06 everybody as you say is is is very
+22:08 different. And so with with ADHD, you
+22:10 have the key thing is we want to make
+22:12 sure that this is present across
+22:14 different domains of life, school and
+22:17 home to show that it really is a
+22:19 pervasive pattern uh and not something
+22:21 specific to you know the teacher or the
+22:23 the home situation or something. And
+22:26 then you can help patients. It's
+22:27 interesting that that ADHD is one of
+22:30 those disorders where people are trying
+22:31 to work on quantitative EEG based
+22:34 diagnoses. And so there's some progress
+22:36 toward making a a diagnosis with looking
+22:39 at particular externally detectable
+22:42 brain wave uh rhythms. So skull cap with
+22:44 some electrodes that don't penetrate the
+22:46 skull. That's right. And this can be
+22:47 done in an hour or 2 hour session.
+22:49 That's right. Has to be done in a
+22:51 clinic, right? Yeah. In the clinic,
+22:52 right? You have to have the right
+22:54 recording apparatus and so on. But but
+22:57 but uh that's in principle uh as you
+22:60 increasing confidence comes in exactly
+23:02 which measurements
+23:04 uh one could even imagine moving toward
+23:07 you know home tests um but we're not
+23:09 there yet. Amazing. I think um one of
+23:12 the reasons I get asked about it so much
+23:13 is a lot of people wonder if they have
+23:14 ADHD. Uh do you think that some of the
+23:17 lifestyle factors that um inhabit us all
+23:21 these days could induce a subclinical or
+23:24 a clinical like um ADHD? Meaning if I I
+23:28 look at people's phone use, including my
+23:30 own. And I don't think of it like
+23:32 addiction. It looks to me and feels to
+23:34 me more like OCD. And I'll come clean
+23:35 here by saying when I was younger, when
+23:37 I was a kid, I had a grunting tick. I
+23:39 used to hide it. I actually used to hide
+23:41 in the closet cuz my dad would make me
+23:43 stop. And that I used to Yeah. I
+23:45 couldn't feel any relief of my mind
+23:47 until I would do this. And actually now
+23:49 if I get very tired, if I've been
+23:51 pushing long hours, it'll come back.
+23:53 Interesting. I was not treated for it.
+23:55 Um, but I will confess that I've had the
+23:58 experience of I always liked sports
+24:01 where I involve a lot of impact.
+24:02 Fortunately, not football because I went
+24:04 to a high school where the football team
+24:05 was terrible. Maybe that would have
+24:07 avoided more impact, but things like
+24:08 skateboarding, boxing, they bring
+24:11 relief. M I feel clarity after a head
+24:14 hit which I avoid but uh but I used to
+24:17 say that's the only time I feel truly
+24:19 clear for a long and then eventually it
+24:20 dissipated by about age 16 17 it just
+24:23 disappeared um so I have great uh
+24:26 empathy for those that feel like there's
+24:28 something contained in them that won't
+24:30 allow them to focus on what they want to
+24:31 focus on and these days with the phone
+24:34 and and all these uh email etc I wonder
+24:38 and I empathize a bit when I hear people
+24:41 saying like I think I might have ADHD or
+24:44 ADD. Do you think it's possible that our
+24:47 behaviors and our interaction with the
+24:49 sensory world, which is really what
+24:51 phones and email really are, could
+24:53 induce ADD or reactivate it? Yeah, I
+24:57 this is a great question. I I think
+24:59 about it a lot. There's, you know, and
+25:01 you you mentioned this this tick like
+25:03 behavior in yourself. It's very common
+25:05 that people who have ticks have this
+25:07 building up of something that can only
+25:09 be relieved by executing the the tick,
+25:11 which can be a motor movement or or a
+25:14 vocalization or even a thought. And and
+25:18 people do, I think, these days, do have
+25:20 this if they haven't checked their phone
+25:22 in a while, they do have a buildup and
+25:23 build up a buildup until they can they
+25:25 can check it and relieve it. Um, and and
+25:27 and there's some similarities. You know,
+25:29 there is a little reward that comes with
+25:31 the with the the the checking.
+25:33 Um but the key question in all of
+25:36 psychiatry what we do is we we don't
+25:38 diagnose something unless it's
+25:41 disrupting what we call social or
+25:43 occupational functioning. Like you could
+25:45 have any number of symptoms, but
+25:47 literally every every psychiatric
+25:50 diagnosis requires that it has to be
+25:52 disrupting someone's social or
+25:54 occupational functioning. And these
+25:56 days, you know, checking your phone is
+25:58 pretty adaptive. That pretty much helps
+26:00 your social and occupational
+26:01 functioning. And so we can't we can't
+26:04 make we can't make it a psychiatric
+26:06 diagnosis interesting at least in the
+26:08 world of today. I'd love your thoughts
+26:11 on uh psychedelic medicine putting them
+26:14 into patients and seeing tremendous
+26:17 positive effects but also um tremendous
+26:20 examples of um induced psychiatric
+26:23 illness. In other words, many people
+26:24 lost their minds as a consequence of
+26:26 overuse of psychedelics. I'll probably
+26:28 lose a few um people out there. Uh but I
+26:32 do want to talk about what is the state
+26:35 of these compounds and I realize it's a
+26:38 huge category of compounds but LSD and
+26:40 psilocybin as I understand trigger
+26:41 activation of particular serotonin
+26:43 receptor mechanisms may or may not lead
+26:46 to more widespread activation of the
+26:48 brain more that one wouldn't see
+26:50 otherwise. But when you look at the
+26:52 clinical and experimental literature,
+26:54 what is your sort of top contour sense
+26:56 of how effective these tools are going
+26:58 to be for treating depression? Well,
+27:00 you're you're right to highlight both
+27:02 the opportunity and and the peril that
+27:05 is there. Um, and of course we want to
+27:09 help patients and of course we want to
+27:11 to explore anything that might be be
+27:14 helpful and but we want to do it in a
+27:16 safe and and rigorous way. But I I do
+27:19 think we should explore these these
+27:20 avenues. These are um agents that alter
+27:24 reality and alter the experience of
+27:26 reality I should say in in relatively
+27:29 precise ways. They they do have
+27:31 problems. They can be addictive. They
+27:33 can cause lasting change that is not
+27:35 desirable.
+27:37 Now that said uh even as these
+27:41 medications exist now as you know
+27:43 there's uh an impulse to to use them in
+27:46 very small doses and to use them as
+27:48 adjunct of uh treatments for for therapy
+27:51 of of various kinds. And I I'm also
+27:52 supportive of that if done you know
+27:54 carefully and rigorously. Of course
+27:57 there's risk but there is risk with many
+27:59 other kinds of of treatment. And I'm not
+28:01 sure that the risks uh for these uh
+28:04 medications uh vastly outweigh the risks
+28:07 that we normally tolerate in other
+28:08 branches of medicine. Why would they
+28:10 work? I mean the um you know let's say
+28:15 uh that indeed their main effect is to
+28:18 create more uh more connectivity at
+28:21 least in in the in the moment uh between
+28:24 brain areas. So psychedelics seem to be
+28:27 a a trajectory. I'm not off too far off
+28:30 from the dream state where space and
+28:33 time are essentially not as rigid and
+28:37 there is this element of synthesia of
+28:39 blending of the senses um you know
+28:41 feeling colors and um hearing uh light
+28:46 and things of that sort. It you hear
+28:48 these reports anyway. Um why would
+28:51 having that dreamlike
+28:54 experience somehow relieve depression
+28:57 long term? Do we have any idea why that
+29:00 might be?
+29:02 I uh we have some ideas and no no deep
+29:05 understanding. Uh one way I I think
+29:08 about the psychedelics is they
+29:11 um increase our willingness to they
+29:14 increase the willingness of our brain to
+29:16 accept uh unlikely uh ways of
+29:19 constructing the world, unlikely
+29:21 hypotheses as it were as to what's going
+29:22 on. The brain in particular our cortex I
+29:25 think is a hypothesis generation and
+29:28 testing machine. It's coming up with
+29:29 models about everything. It's got a lot
+29:32 of bits of data coming in and it's
+29:34 making models and updating the models
+29:36 and changing them theories, hypotheses
+29:38 for what's going on. And some of those
+29:41 never reach our conscious mind. And this
+29:43 is something I talk about in projections
+29:45 in the in the book uh uh quite a bit is
+29:48 many of these are filtered out before
+29:49 they get to our our conscious mind. And
+29:51 that's good. We we we think how
+29:53 distracted we'd be if we were constantly
+29:55 having to evaluate all these, you know,
+29:57 hypotheses about, you know, what kinds
+29:59 of shapes or objects or processes were
+30:00 out there. And so, a lot of this is is
+30:03 handled uh uh before it gets to
+30:05 consciousness. What the psychedelics
+30:07 seem to do is
+30:08 they change the uh threshold for us to
+30:12 become aware of these incomplete
+30:14 hypotheses or wrong hypotheses or or
+30:18 concepts that might be noise uh but are
+30:20 just wrong and so are never allowed to
+30:22 get into our our conscious mind. Now you
+30:26 know that that's pretty interesting and
+30:28 it goes wrong in psychiatric disorders I
+30:30 think uh in in schizophrenia sometimes
+30:33 the paranoid uh uh delusions that people
+30:36 have are examples of these uh poor
+30:40 models that escape into the conscious
+30:42 mind and become accepted as reality and
+30:44 they never should have gotten out there.
+30:47 Now how could something like this in the
+30:49 right way help with something like
+30:51 depression? Patients with depression
+30:53 often are uh are stuck. They they can't
+30:59 uh uh look into the future world of
+31:03 possibilities as effectively. There's
+31:07 everything seems
+31:09 uh hopeless. And what does that really
+31:12 mean? They they discount the value of
+31:14 their own action. They discount the
+31:16 value of the world at giving rise to a
+31:19 future that matters. Everything seems to
+31:21 run out like a river just running out
+31:23 into a desert and drying up.
+31:26 And what these agents may do that
+31:29 increase the the the flow through
+31:31 circuitry, if you will, the percolation
+31:33 of activity through circuitry may end up
+31:35 doing for depression is increasing the
+31:37 the the escape of some some tendrils of
+31:40 of of process of of forward progression
+31:43 through through the world. Um, that's a
+31:46 concept. It's how I think about it.
+31:48 There are ways we can make that
+31:50 rigorous. We we can indeed identify in
+31:52 the brain by recording. We can see cells
+31:55 that represent steps along a path and
+31:59 look into the future. And we can
+32:02 rigorously define these cells and we can
+32:04 see if these are altered on
+32:05 psychedelics. And so that's one of the
+32:07 reasons that we're uh working with these
+32:10 agents in the laboratory to say are is
+32:12 this really the case? Are these opening
+32:14 up new paths uh or or representations of
+32:17 paths into the future? MDMA um ecstasy
+32:22 is a unique compound in that it leads to
+32:24 big increases in brain levels of
+32:28 dopamine and serotonin simultaneously.
+32:30 And I realize that the neuromodulators
+32:32 like dopamine and serotonin often work
+32:34 in concert not alone the way they're
+32:36 commonly described in the um you know
+32:39 the more general popular discussions.
+32:41 However, uh it is a unique compound and
+32:45 it's different than these serotonin
+32:46 compounds like LSD and
+32:48 psilocybin and there are now data um
+32:53 still emerging that it might be and and
+32:56 in some cases can be useful for the
+32:58 treatment of trauma, PTSD and and
+33:01 similar things. Why why would that work?
+33:05 And do you and a larger question perhaps
+33:08 the more important question is
+33:10 psychedelics MDMA LSD all those
+33:13 compounds there to in my mind there are
+33:15 two components there's the experience
+33:16 you have while you're on them and then
+33:19 there's the effect they have
+33:21 after people are generating variations
+33:24 of these compounds that are nonh
+33:26 hallucinatory variations but how crucial
+33:29 do you think it is to have the let's
+33:32 stay with MDMA the experience
+33:35 of huge levels of dopamine, huge levels
+33:38 of serotonin, atypical levels of
+33:40 dopamine, serotonin released, having
+33:42 this highly abnormal experience in order
+33:44 to be normal again. Yeah, I think the
+33:47 brain learns from those experiences.
+33:49 That's that's the way I see it. And and
+33:51 so for example people on who have taken
+33:53 MDMA they will as you say they'll have
+33:56 they'll be the acute phase of being you
+33:58 know on the the drug and experiencing
+34:01 the this extreme connectedness with
+34:03 other people for example and then the
+34:06 the drug uh wears off and but the brain
+34:11 learned from that experience and so what
+34:13 what people will report is yeah I'm not
+34:15 I'm not in that state but I saw what was
+34:18 possible you know I saw yeah you
+34:21 there don't need to be barriers or at
+34:23 least not as many barriers as as I
+34:25 thought I can connect with more people
+34:27 in a in a way that that is helpful and
+34:30 so I think it it's the learning that
+34:32 happens in that state that actually uh
+34:34 matters and this as you describe that
+34:36 that sounds a lot like what I understand
+34:38 to be the hallmark feature of really
+34:40 good psychoanalysis that the
+34:41 relationship between patient and
+34:43 therapist hopefully evolves to the point
+34:46 where um uh these kinds of tests can be
+34:49 run within the context of that
+34:51 relationship and then exported to other
+34:53 relation. Is that exactly right? Yeah.
+34:55 And and that probably I'm assuming is
+34:57 still the goal of really good psychiatry
+34:59 also. It's a part of uh intimacy really.
+35:02 It it should be uh when we have time. I
+35:06 think all all good psychiatrists try to
+35:08 achieve that that level of of of
+35:10 connection and learning. uh try to help
+35:12 patients um create a new a new model
+35:16 that is stable that is learned and that
+35:18 that can uh help instruct future
+35:20 behavior.
+35:22 One of the things that I um took from
+35:24 reading your book in addition to uh
+35:26 learning so much science and the future
+35:28 of psychiatry and brain science was um
+35:32 you know amidst these ve in many case
+35:35 very tragic cases and and sadness and a
+35:37 lot of the the uh the weight that that
+35:40 puts on the clinician on you also that
+35:43 there's a that there's a central chord
+35:46 of of optimism that where we're headed
+35:48 is uh not just um possible but very
+35:52 likely and and better. Yeah. And um you
+35:56 know it are you an optimist? I am. And
+35:59 this this is by the way this was a
+36:01 really interesting experience in writing
+36:03 projections because I had a a a dual
+36:06 goal. I wanted it to be for everybody
+36:08 literally everybody in the world who
+36:10 wants to to to to read it. And yet at
+36:15 the same time I wanted to
+36:18 uh stay absolutely rigorously close to
+36:21 the the science what was actually known.
+36:23 Um when I was speaking about science
+36:26 when I was speaking about the the
+36:28 neurobiology of the of the brain or or
+36:30 psychiatry I wanted to to not have any
+36:34 of my scientific colleagues think oh
+36:36 he's he's going too far he's saying too
+36:38 much. So I had these these two goals
+36:40 which I kept in my mind the entire time
+36:42 and and a lot of this trying to find
+36:44 exactly the right word. We talked about
+36:46 was on this path of staying
+36:49 excruciatingly rigorous in the science
+36:51 and yet letting people see the hope the
+36:54 the where things were have everybody see
+36:56 that we've come a long way. We have a
+36:58 long way to go but but the trajectory
+37:02 and the the path is is beautiful. And so
+37:04 that that that was the the goal. Well, I
+37:07 I I think uh you know, of course that
+37:11 sounds almost impossible to to jointly
+37:14 satisfy those two those two goals, but I
+37:17 I kept that in my mind the whole way
+37:18 through and yes, I am optimistic and I
+37:20 hope that came through in the book. But
+37:22 it certainly did and at least from this
+37:24 colleague um uh you you did achieve both
+37:28 and um it's a wonderful it's it's a
+37:31 masterful book really and one that as a
+37:33 scientist and um somebody who is a bra
+37:36 uh fellow brain explorer uh hits all the
+37:39 marks of of rigor and is incredibly
+37:42 interesting and there's a ton of
+37:43 storytelling. Definitely uh check out
+37:45 the book. Um there are other people in
+37:47 our community that of course are going
+37:49 to uh uh be reaching out on your behalf,
+37:52 but it's it's incredible that you juggle
+37:55 this enormous number of things. Um
+37:58 perhaps even more important, however, is
+38:01 that it's all in service to this larger
+38:03 thing of relieving suffering. So thank
+38:05 you so much for your time today for the
+38:08 book and the work that went into the
+38:09 book. I can't even imagine for the
+38:11 laboratory work and the development
+38:12 channel opts and clarity and all the
+38:14 related technologies and and for the
+38:15 clinical work you're doing and and for
+38:17 sharing with us. Well, thank you for for
+38:19 all you're doing and reaching out. I I I
+38:21 uh I'm very impressed by it. It's
+38:23 important and and uh it's it's so
+38:25 valuable and thank you for taking the
+38:26 time and and for all your gracious words
+38:28 about the book. Thank you.

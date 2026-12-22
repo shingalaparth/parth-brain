@@ -1,0 +1,5188 @@
+00:00 - Welcome to the Huberman Lab Podcast,
+00:02 where we discuss science
+and science based tools
+00:05 for everyday life.
+00:09 I'm Andrew Huberman,
+00:10 and I'm a professor of
+neurobiology and ophthalmology
+00:13 at Stanford School of Medicine.
+00:15 Today, my guest is Dr. Paul Conti.
+00:17 Dr. Conti is a psychiatrist
+00:19 who did his training at
+Stanford School of Medicine,
+00:21 and then went on to be chief resident
+00:23 at Harvard Medical School.
+00:24 He now runs the Pacific Premier Group,
+00:26 which is a collection of
+psychiatrists and therapists
+00:29 focusing on solving
+complex human problems,
+00:32 including trauma, addiction, personality,
+00:34 and psychiatric disorders.
+00:36 Today, we discuss trauma in detail
+00:38 and the therapeutic process in detail.
+00:41 For instance, we discuss what is trauma?
+00:43 How do you know if you have trauma?
+00:45 Dr. Conti shares with us, for instance,
+00:47 that not every experience
+that we think is traumatic
+00:50 is necessarily traumatic
+00:51 and yet many people might have trauma
+00:53 without even realizing it.
+00:55 We also talk about the
+therapeutic process generally,
+00:57 for instance, how to pick a therapist,
+00:59 how to best approach
+and go through therapy
+01:02 and how to evaluate whether or not therapy
+01:04 and your relationship to the
+therapist is working or not.
+01:06 We also talk about self
+therapies because we acknowledge
+01:09 that not everyone has access
+to or can afford therapy.
+01:13 And we talk about drug therapies,
+01:15 for instance, antidepressants,
+antipsychotics.
+01:18 We talk about alcohol, cannabis,
+01:21 ketamine and the psychedelics,
+including psilocybin, LSD.
+01:25 And we talk about the clinical use of MDMA
+01:27 and what the future of that looks like.
+01:29 The reason for bringing
+Dr. Conti onto this podcast
+01:32 is because I see him as the person
+01:34 who has the greatest and most
+holistic view of therapy,
+01:38 trauma, drug therapies, talk therapies,
+01:41 and how self therapy and work
+with others can be integrated
+01:45 for both healing and growing
+from difficult circumstances.
+01:48 Dr. Conti is also the author
+of an exceptional book,
+01:51 entitled "Trauma: The Invisible Epidemic,
+01:54 How trauma works and how
+we can heal from it."
+01:56 That book describes trauma
+01:58 and its many features and many tools,
+02:01 some of which we discuss
+on the podcast today.
+02:03 So whether or not you have trauma or not,
+02:06 by the end of today's episode,
+02:07 you will have a much deeper understanding
+02:09 about what trauma is.
+02:11 In fact, I'm confident
+that you will gain insight
+02:13 into whether or not
+you have trauma or not,
+02:15 whether or not people close
+to you have trauma or not
+02:17 and the various paths to
+recovering and indeed growing
+02:20 from trauma that we can all take.
+02:22 As you'll soon learn Dr. Conti
+02:24 is an exceptional communicator
+and has a unique window
+02:27 into the trauma and therapeutic process
+02:30 that I know that all
+of us can benefit from.
+02:32 Before we begin,
+02:33 I'd like to emphasize that
+this podcast is separate
+02:35 from my teaching and
+research roles at Stanford.
+02:38 It is however,
+02:38 part of my desire and
+effort to bring zero cost
+02:40 to consumer information about science
+02:42 and science related tools
+to the general public.
+02:45 In keeping with that theme,
+02:46 I'd like to thank the
+sponsors of today's podcast.
+02:49 Our first sponsor is ROKA.
+02:50 ROKA makes eyeglasses and sunglasses
+02:52 that are of the absolute highest quality.
+02:55 The company was founded by
+two all American swimmers
+02:57 from Stanford and everything about ROKA
+02:59 eyeglasses and sunglasses
+03:01 was designed with performance in mind.
+03:03 I spent a lifetime working
+on the visual system
+03:05 and I can tell you that our
+visual system has to contend
+03:07 with a lot of different challenges.
+03:08 For instance, when you
+move from a shady area
+03:11 to a brightly lit area,
+03:12 your eyes in your brain
+have to adjust in order
+03:14 for you to be able to see clearly.
+03:16 ROKA, eyeglasses and sunglasses
+03:17 were designed with the biology
+of the visual system in mind.
+03:20 So you never notice those transitions.
+03:22 They're very seamless.
+03:23 You always see things
+with perfect clarity.
+03:25 The other terrific thing about ROKA
+03:26 eyeglasses and sunglasses is
+they are extremely lightweight.
+03:29 Most of the time,
+03:30 I can't even remember
+that I'm wearing them.
+03:31 I wear readers at night
+and I wear sunglasses
+03:34 sometimes in the daytime
+03:35 when it is very brighter
+or I'm driving and so on.
+03:37 If you'd like to try ROKA
+eyeglasses or sunglasses,
+03:40 go to roka.com,
+03:41 that's roka.com and enter the
+code Huberman to save 20% off
+03:45 on your first order.
+03:46 Again, that's roka.com
+03:48 and enter the code Huberman at checkout.
+03:50 Today's podcast is also brought
+to us by inside tracker.
+03:53 Inside tracker is a
+personalized nutrition platform
+03:55 that analyzes data from your blood
+03:57 and DNA to help you better
+03:58 understand your body and help
+you reach your health goals.
+04:01 I've long been a believer in
+getting regular blood work done
+04:04 for the simple reason that
+many of the factors that impact
+04:08 our immediate and long-term health
+04:09 can only be measured and assessed
+with a quality blood test.
+04:12 And nowadays with the
+advent of modern DNA tests,
+04:15 we can also get insight
+into, for instance,
+04:17 our biological age and
+see how that compares
+04:20 to our chronological age.
+04:21 And of course,
+04:22 despite what our birthday
+cake screams back at us,
+04:25 it is our biological
+age that really matters.
+04:29 If you're going to get blood
+tests or DNA tests, however,
+04:31 you need to be able to interpret the data.
+04:33 And that's really where
+inside tracker stands apart.
+04:36 A lot of companies will give
+you a DNA test or a blood test.
+04:40 They'll send you values of
+hormones, metabolic markers,
+04:42 etcetera, but you don't know
+what to do with those data.
+04:45 InsideTrackeris a very
+easy to use platform.
+04:48 So when you get the numbers back,
+04:50 you can click on any of the
+numbers that either are in range
+04:53 or out range, too low, too high, etcetera,
+04:55 and it will direct you towards
+specific behavioral tools,
+04:58 so lifestyle factors, nutritional tools,
+05:00 supplement tools, etcetera,
+05:02 that can help you bring those numbers
+05:03 into the ranges that are best for you,
+05:05 which is really an exceptional
+tool that makes all the blood
+05:08 tests and DNA tests really
+exceptionally powerful.
+05:12 If you'd like to try Inside Tracker,
+05:13 you can go to insidetracker.com/huberman
+to get 20% off
+05:17 any of InsideTracker's plans.
+05:18 That's inside tracker.com/huberman
+to get 20% off.
+05:22 Today's episode is also
+brought to us by Blinkist.
+05:25 Blinkist is an app that has
+thousands of non-fiction books
+05:28 condensed down to just 15 minutes each
+05:30 of key takeaways that you
+can read or listen to,
+05:32 to extract the most important
+knowledge from those books.
+05:36 I love reading physical books,
+05:37 literally physical hard copies of books.
+05:39 And I like listening to audio books.
+05:41 However, I also like to revisit books
+05:43 that I've read or listened to,
+05:44 and sometimes I just want
+to get the key points
+05:46 or the key takeaways from a book
+05:48 that I've never read or listened to.
+05:50 Blinkist is terrific for all of that.
+05:52 For instance, when researching
+our episodes on sleep,
+05:55 one of the books that I
+read and found very valuable
+05:58 is Matt Walker, professor
+at UC Berkeley's book,
+06:01 "Why We Sleep,"
+06:02 I've read that book,
+06:03 but then I wanted to also make sure
+06:05 that I hit the key takeaways.
+06:06 Blinkist was essential for that.
+06:09 Other books that I've read
+06:10 before and that I own and enjoy,
+06:12 but I listened to the Blinkist
+version of from time to time
+06:14 are things like Tim
+Ferris's "The 4-Hour Body"
+06:17 or Tim Ferris's The 4-Hour Chef book,
+06:20 both of which are excellent
+06:21 or Nassim Taleb's "The Black Swan"
+06:24 and there are many other titles as well.
+06:26 Blinkist is also a great way
+06:27 to finally get through many of the books
+06:28 that you've been meaning to read,
+06:29 but haven't had time for.
+06:31 With Blinkist, you get
+unlimited access to reader
+06:33 or listen to a massive library
+06:35 of condensed non-fiction books.
+06:37 Right now, Blinkist has a special offer
+06:39 just for our Huberman
+lab podcast audience.
+06:42 If you go to blinkist.com/huberman,
+06:44 you can get a free seven day trial
+06:46 and get 25% off a Blinkist
+premier membership.
+06:49 That's Blinkist spelled B-L-I-N-K-I-S-T,
+06:53 blinkist.com/huberman to get 25% off
+06:56 and a seven day free trial.
+06:59 And now for my discussion
+with Dr. Paul Conti.
+07:02 Paul, thank you so much
+for being here today.
+07:04 - Thank you so much for having me.
+07:06 - I've been looking forward to this
+07:08 and I've received a ton
+of questions about trauma,
+07:12 about therapy,
+07:14 about how to assess
+where one is in their own
+07:17 arc of problems and addressing
+07:20 familial issues and relationship
+issues and so forth.
+07:25 If we could just start off very basic
+07:26 and just get everyone oriented.
+07:28 - Sure.
+07:29 - How should we define trauma?
+07:31 We all have hard experiences.
+07:33 Some of them, we might
+ruminate on more than others,
+07:37 but what is trauma?
+07:40 - To make the definition relevant,
+07:43 I think we have to look at
+trauma as not anything negative
+07:46 that happens to us, right?
+07:48 But something that
+overwhelms our coping skills,
+07:51 then leaves us different
+as we move forward.
+07:54 So it changes the way that
+our brains function, right?
+07:58 And then that changes evident in us
+07:60 as we move forward through life.
+08:03 - So how do we know if
+we have trauma or not?
+08:05 I've heard before everyone has trauma.
+08:07 For instance, I've heard
+08:10 that if we are a child
+or when we are a child
+08:13 and we request love from
+a parent or attention
+08:16 from a parent,
+08:17 if they dismiss us that
+that's a microtrauma,
+08:21 is that overstating or unfair
+to the real issue of trauma?
+08:26 Do we all have trauma?
+08:28 What are micro traumas?
+08:29 What are macro traumas?
+08:31 - Right, I think traumas
+08:33 that we might categorize
+as disappointments, right?
+08:37 Or things that are are negative,
+08:38 but not deeply impactful,
+08:40 I think is not a helpful
+definition, right?
+08:43 I think the helpful definition
+is something that rises
+08:46 to the magnitude of really
+changing us and something
+08:49 that we can see both in how we behave.
+08:52 We can see it in mood,
+08:53 anxiety, behavior, sleep, physical health.
+08:56 So we can identify it
+08:58 and we can also see it in brain changes.
+09:02 So the fact that we become,
+09:03 say more hypervigilant, right?
+09:04 More vigilant,
+09:05 and then we can see that
+different parts of the brain
+09:07 are more active.
+09:09 So that definition,
+09:12 that definition captures how trauma,
+09:15 if it rises to a certain
+level, like what we would say,
+09:17 trauma that makes a post
+trauma syndrome, right?
+09:20 Leaves us different,
+09:22 I think is the helpful
+definition of trauma
+09:24 because it's a clinical definition, right?
+09:26 It's changes in us as people
+09:29 and we can map those changes
+09:32 to identifiable shifts
+in our brain function.
+09:35 - So how do we know if we've
+been changed by something?
+09:39 I mean, I can think
+back to childhood events
+09:43 where some kid on the playground
+09:45 or in the classroom said something,
+09:47 I didn't like, something
+negative about me.
+09:49 I think most people can do that.
+09:50 We have a great memory for the kid
+09:53 that said something awful,
+09:54 or the parent or teacher
+that said something awful
+09:56 that really felt like it hurt
+us or at least stuck with us.
+09:59 So clearly one's brain,
+10:02 my brain in this example has been changed
+10:04 by that event such that I remember it,
+10:08 but how do we know if something
+10:09 has actually changed the way that we are?
+10:12 Because of course we don't
+know how we would be otherwise.
+10:15 - Right, right.
+10:16 - That's difficult, right.
+10:18 It's doable, but it's
+difficult because the response,
+10:22 so if the trauma rises to the
+level of changing our brains
+10:25 and I don't just mean, like
+we have a new memory, right?
+10:28 So we can have memories
+10:29 of something that was negative, right?
+10:30 And in that sense,
+10:31 it changes the brain because
+10:33 now there's something we can call to mind,
+10:35 but it doesn't change the
+functioning of the brain, right?
+10:38 If trauma rises to the level
+10:40 of changing the functioning of our brains,
+10:43 then there's almost always
+a reflex of guilt and shame
+10:47 around the trauma that can lead us
+10:50 and often leads us to bury,
+right, to avoid it, right?
+10:54 To feel that now there's
+something negative inside of me
+10:59 and it feels shameful
+11:00 or it feels like no one
+else would accept it, right?
+11:05 So, what happens is people tend to avoid
+11:07 looking at the change in them,
+11:09 which is exactly the opposite
+11:11 of what needs to be done, right?
+11:12 The idea of in a viral pandemic, right?
+11:14 We want to stay away from one
+another and isolate, right?
+11:17 But with the trauma epidemic we need,
+11:20 we need to communicate with other people.
+11:22 We need to communicate and
+put words to what's going on
+11:25 inside of us.
+11:26 And very often a, a person knows, I mean,
+11:29 I've done so much clinical
+work over about 20 years,
+11:33 that has focused on trauma.
+11:35 And a lot of the times
+the person knows, right?
+11:38 But they're not admitting to themselves
+11:40 because they're afraid of it, right?
+11:41 They don't know what to do,
+but if they start talking,
+11:45 then they'll talk about
+the event or the situation.
+11:48 It could be something acute,
+11:49 or it could be something chronic,
+11:51 that really has been
+harmful to them, right?
+11:54 And then they feel different afterwards.
+11:55 Like, oh, after that,
+11:57 I started thinking differently,
+feeling differently,
+11:59 but that doesn't always happen.
+12:00 Sometimes it's a process of exploration
+12:04 through dialogue, right?
+12:05 Whether it's written
+or whether it's spoken
+12:08 of the person,
+12:09 so of exploring the changes
+inside of themselves,
+12:12 maybe changes to their self-talk inside,
+12:14 changes to their thoughts about the world
+12:16 and whether they can navigate
+12:18 safely and readily in it.
+12:20 And you know, it anchors
+as I talk about this,
+12:22 the example I'll use at times
+is the example of my own life,
+12:26 where, you know, when I was much younger
+12:29 in my early twenties,
+12:30 my younger brother took
+his life by suicide.
+12:33 And the response of guilt and shame
+12:37 and hiding all of it inside of me was,
+12:41 it's very dramatic,
+12:45 but I wasn't acknowledging it, right?
+12:46 'Cause I didn't know what to do about it.
+12:48 And I felt guilty and I felt
+responsible and I felt ashamed.
+12:52 So there was an avoidance inside of me.
+12:55 And then I wasn't saying to
+myself, hey, before this,
+12:57 like you thought that
+you could be effective
+12:60 and you could make your way in the world.
+13:01 And you know, if you were a
+good person and you worked hard,
+13:03 you could make a difference, right?
+13:04 And then afterwards, I
+thought, I can't get anywhere.
+13:08 The world's against me.
+13:10 And I felt like, oh my,
+my options are all gone.
+13:12 And you know,
+13:13 I was like 24 years old, right?
+13:15 So, I didn't see that
+the change was in me,
+13:18 but I was taking care of myself poorly.
+13:20 Like there was enough
+going on that was unhealthy
+13:23 that I couldn't avoid the
+realization that like, hey,
+13:25 I'm different now and in
+these ways that are automatic.
+13:29 My reflex to, can I make
+my way in the world?
+13:32 Can I have a good life?
+13:33 Can I be happy?
+13:34 My reflex is to that we're all different.
+13:36 And they were coming through
+the lens of heightened anxiety,
+13:39 heightened vigilance, a sense of guilt,
+13:41 a sense of shame and a
+sense of non belonging
+13:45 in the world
+13:45 and was ultimately good and
+helpful people around me
+13:49 and my own realization.
+13:51 And hey, things are not going well, right?
+13:53 That led me to then get some help
+13:54 and to be able to talk about it
+13:56 and realize like, oh my gosh,
+13:57 I need to face these things
+13:59 that are going on inside of me.
+14:02 - From a psychoanalytic psychological,
+14:04 and maybe even a neuroscience
+perspective, two questions.
+14:08 Why do you think that
+when we experience trauma,
+14:14 these things that we call
+guilt and shame surface?
+14:18 Everything you're telling
+me is that in the end,
+14:21 that's not adaptive.
+14:22 - Hmm.
+14:23 - [Paul] Why would we be built that way?
+14:25 - Right, right.
+14:27 - So that's the first question.
+14:29 And then the second question is,
+14:30 how should we conceptualize
+guilt and shame?
+14:35 I think that we hear guilt.
+14:37 We hear shame.
+14:39 How should we think about it?
+14:41 I mean, those emotions must
+exist in us for some reason,
+14:46 but in this case, it seems like they,
+14:47 they don't serve us well.
+14:48 So maybe it that order
+or in reverse order,
+14:53 what is guilt, really?
+14:55 What is shame really?
+14:57 And why is it that we seem
+to be reflexively wired
+14:60 to feel guilty and feel
+ashamed when that's the exact
+15:04 opposite of what we need to
+do in the case of trauma?
+15:07 - Right, right.
+15:08 No, I think these are great questions.
+15:09 And I don't think anyone
+knows the answers for sure.
+15:12 But my read of all of that
+is that there's something
+15:16 adaptive that has happened in us
+15:19 through evolution that
+now becomes maladaptive
+15:23 in the way we live in
+the modern world, right?
+15:25 So if you think of through
+most of human development,
+15:28 people weren't living that long, right?
+15:29 And the idea was to survive and reproduce.
+15:34 So, traumatic things that happened to us,
+15:36 it would make sense for
+them to stay with us, right?
+15:39 So if you ate a new food and got really,
+15:41 really sick, you better
+remember that, right?
+15:45 If you see someone from
+the group of people,
+15:48 a couple miles away, right?
+15:50 And one of those people
+attacks you, right?
+15:52 It's like, you better remember that.
+15:54 So, the traumatic things
+15:56 that are sort of emblazoned in our brain
+15:58 are built to last, right?
+15:60 Things that are positive will generate
+16:02 some emotion inside of us,
+16:03 but things that are profoundly negative
+16:05 are much more likely to stay with us.
+16:08 And I think that that was adaptive, right?
+16:10 When all of that was
+about survival, right?
+16:13 And I think the same thing is
+true with say shame, right?
+16:19 So I think here, it makes
+sense to talk a little bit
+16:21 and actually I'm interested
+your thoughts about this, right?
+16:23 That the limbic system, right?
+16:26 So the system often is called
+the emotion system, right?
+16:29 In our brains has actually of course
+16:31 varying function, right?
+16:33 And one aspect is affect, right?
+16:35 So affect is aroused in us,
+16:38 which I think the meaning then
+16:40 is it's created in us
+without our choice, right?
+16:45 So if we're walking down the road
+16:47 and someone jumps in front
+of us or pushes us, right?
+16:49 Then there's a response
+of fear, anger, right?
+16:52 Heart starts beating faster,
+16:54 more blood to the muscles,
+16:57 we're getting ready to fight, right?
+16:59 Or run, right?
+16:60 And then we become aware of it, right?
+17:03 So, the aroused affect in
+us is also about survival
+17:08 and it has a very deep impact upon us
+17:11 and shame is an aroused affect.
+17:14 So it can be raised in
+us without our choice
+17:16 and it's very powerful,
+17:18 which if you think about that
+17:20 is an extremely strong deterrent, right?
+17:22 So if you had, you know,
+17:24 imagine a tribe or a
+group of people, right?
+17:26 That are sheltered
+together, and, you know,
+17:29 someone eats half the food
+at night or something, right?
+17:33 And like there's a very
+negative response, right?
+17:35 And that person feels shame
+because shame is so powerful
+17:38 to control behavior, right?
+17:40 So the way that trauma
+can change our brains
+17:44 and stay with us in a way
+that says, be more vigilant,
+17:48 look at the world in a different way,
+17:49 act more defensively, right?
+17:53 And how that links to shame and to guilt,
+17:55 and then guilt in,
+17:56 guilt becomes what gets
+called feeling technically
+17:60 where we relate the aroused
+affect to ourselves, right?
+18:05 So, shame the aroused affect and guilt,
+18:07 the next step, right?
+18:09 When the shame gets related
+to self are such profound
+18:12 behavioral interventions
+and deterrents, right?
+18:16 That you can see,
+18:17 I think how evolutionarily
+kind of all makes sense
+18:20 if we're fighting for survival
+18:22 and we're an elder statesman
+if we make it to 20, right?
+18:25 This makes sense.
+18:26 But it doesn't make sense in a world
+18:28 where we live much longer, right?
+18:31 We navigate in all
+sorts of different ways.
+18:33 And there's so much coming at
+us that can be traumatizing.
+18:36 I mean, if you think
+about the news, right?
+18:38 I mean, how many times have
+I written a prescription
+18:40 for someone that says no more news, right?
+18:43 - You've actually written
+those prescriptions?
+18:44 - Oh, yes, yes.
+18:46 So glance at the news,
+look at the news for news,
+18:49 anything going on I need to know, right?
+18:51 But what are people doing is looking at it
+18:54 and they're clicking and they're clicking.
+18:55 And there's a sense of
+being like enthralled
+18:59 in a very frightening way with the horrors
+19:02 that are in front of us.
+19:05 And it shows how yes,
+19:06 trauma can come through acute
+things that happen to us.
+19:09 Trauma can come through chronic
+things, chronic denigration,
+19:12 whether it's based upon
+socioeconomic status,
+19:14 immigration status,
+19:18 race, religion, sexuality,
+19:20 gender identity, these
+chronic traumas, right?
+19:24 Of being denigrated by
+the society around us,
+19:27 or treated as less than
+can change the brain.
+19:30 But vicarious experiences can too, right?
+19:33 And we know this is not theoretical.
+19:35 We know that the changes in the brain
+19:37 can come from vicarious experiences too,
+19:40 which is why people who
+are glued to the news
+19:42 and then feeling like, oh my goodness,
+19:43 like what is happening?
+19:45 The mothers in the Ukraine who've
+19:47 lost babies in the war.
+19:48 And like, there are things
+that are so terrifying
+19:52 that if we spend so much time with that,
+19:53 it has a similar effect.
+19:55 So our brains are built
+to change from trauma,
+19:59 but not in the way we experience trauma
+20:02 and not in the way that we live life
+20:04 in terms of the nature of living life
+20:06 and the duration of life
+in the modern world,
+20:08 where these traumas that happen to us
+20:11 are often so bad for us
+20:13 because they change how
+our brain is functioning.
+20:16 And then our entire orientation
+20:17 to the world is different
+20:19 and that could be for,
+20:21 years and years and decades and decades.
+20:24 It brings so much misery and suffering
+20:26 and at times it brings death.
+20:28 If you think about a hundred
+thousand overdose deaths
+20:31 in this country in a year, 100,000,
+20:34 I mean where is a,
+20:36 so much of that arising from
+is a person who's treated
+20:40 addiction very intensively
+over many years.
+20:43 I think that, well,
+20:44 I feel sure that the majority of addiction
+20:47 that I see and treat arises,
+20:50 ultimately the roots of it are
+in trauma and are in trying
+20:54 to soothe something that's
+stuck inside that the person
+20:57 isn't letting outside because
+of the guilt and shame,
+20:59 but it's running around in their head
+21:00 and tormented by it.
+21:02 And now there's a pool for,
+21:04 for these drugs or sometimes
+medicines to soothe.
+21:07 So, the opiates
+21:08 that were given after
+a minor surgery, right?
+21:11 Are like, okay, yeah,
+21:12 they help the pain for the minor surgery,
+21:14 but what they're really helping
+is the pain inside, right?
+21:17 But that very quickly turns
+into addiction, danger, risk.
+21:21 And we see that over and over again
+21:24 and not in a theoretical way.
+21:26 Like I see that in people
+who have been in my practice
+21:29 with addiction, arising from trauma
+21:32 who have subsequently died.
+21:34 So it's sort of, writ
+large in our existence,
+21:37 in the modern world.
+21:39 - Incredible to me that
+this is the way it works.
+21:43 What I mean by that is
+21:46 this idea that I've heard about before.
+21:48 I think it was a Freudian concept
+21:51 of a repetition compulsion.
+21:52 - Yes.
+21:53 - That this is what boggles my mind,
+21:55 as I'm hearing this,
+21:57 something happens to us or we
+observe something traumatic.
+22:01 And instead of acknowledging that
+22:03 and trying to distance from it,
+22:05 there seems to be a
+reflex of shame and guilt
+22:08 in many cases and stuffing it away
+22:11 and then a repetition of behaviors
+22:14 to continue to try and just stuff it away.
+22:17 - [Paul] Yes.
+22:18 - Like you're trying
+to pack, I don't know,
+22:19 recently I was packing a home
+and trying to get a sleeping
+22:21 bag back into the bag.
+22:23 it seems like it's always
+trying mushroom out the top,
+22:26 this kind of thing.
+22:27 It takes a lot of ongoing effort.
+22:29 And at the same time that
+if this thing really exists,
+22:32 this repetition compulsion,
+22:34 people will return over and over again
+22:37 to the kinds of scenarios
+or at least the kinds
+22:38 of emotional states that
+look just like the trauma.
+22:41 - [Paul] Yes.
+22:42 - Or resemble it in some way.
+22:44 So the question I have for you is,
+22:45 is the repetition compulsion a real thing?
+22:49 And why would we be wired that way?
+22:52 My understanding of this
+concept of the repetition
+22:55 compulsion is that we all
+want to solve our traumas.
+22:59 - [Paul] Yes.
+22:60 - And it allows us to put
+ourselves into micro or again,
+23:03 macro versions of that
+over and over again.
+23:06 We get to run the
+experiment again and again.
+23:08 - Right.
+23:09 - In an attempt to solve it.
+23:10 - Right.
+23:11 - In the case of taking a drug
+23:11 that it's clear certain
+drugs like opioids,
+23:14 it's clear how that would not allow us,
+23:16 to deal with it, right?
+23:18 - [Paul] Yeah.
+23:18 - It's just masking the emotional state.
+23:20 But why is it for instance that somebody
+23:23 who experiences sexual trauma,
+23:24 then places themselves into circumstances
+23:27 of more sexual trauma?
+23:29 Why is it that somebody who
+is in an abusive relationship
+23:31 goes on to have a second and
+third or fourth verbally,
+23:34 or physically abusive relationship?
+23:36 Yeah, I mean, on the
+face of it, you just go,
+23:38 that makes no sense.
+23:39 And yet we see this over
+and over and over again.
+23:43 - Yes, the first thing I would say
+23:45 about the validity of the repetition
+23:46 compulsion concept, right?
+23:50 Is a strong yes.
+23:51 Like, yes, we see that over and over.
+23:54 It's not necessarily in everyone, but boy,
+23:56 it is in a lot of people
+who have suffered trauma.
+24:00 And I think there's a very
+good reason on the face,
+24:04 on the surface of it, it's
+like, it makes no sense.
+24:06 But then if we think,
+well, how does the brain,
+24:09 how does our brains
+actually function, right?
+24:13 We're sort of trained at
+least in Western society,
+24:15 I think, to think of ourselves
+as logical creatures, right?
+24:18 That like, oh, we're logical.
+24:19 And ultimately everything in
+us can just boil down to logic.
+24:22 And if we think about it enough,
+24:25 we're going to understand how
+to make the right decisions,
+24:27 which is completely not true, right?
+24:30 The limbic system, right?
+24:32 The emotion system so
+to speak inside of us
+24:36 always Trump's logic, right?
+24:37 If you think about,
+24:39 does it ever make sense to
+run into a burning building?
+24:41 I mean, logic says no, right?
+24:43 But if someone you love is
+in the burning building,
+24:45 people run right in, right?
+24:48 Because the limbic system says, yes.
+24:49 So when logic and emotion
+come head to head,
+24:53 emotion wins all the time.
+24:54 If emotion is powerful enough,
+24:56 it will always win.
+24:59 And so the limbic system is
+so important and the limbic
+25:02 system does not care about the
+clock or the calendar, right?
+25:06 And that's the answer.
+25:08 And also, say why
+25:10 to the repetition compulsion.
+25:11 So the limbic system doesn't know like,
+25:13 oh, it's now, it's today.
+25:15 It's may, it's 2022.
+25:17 It just doesn't care at all, right?
+25:20 So how I would relate that
+to the repetition compulsion
+25:23 is when people are repeating,
+25:24 what they're trying to do is
+to make things right, right?
+25:28 With the idea that if we
+can repeat the situation
+25:31 and make it right, it will
+fix everything, right?
+25:35 Which makes perfect sense if we think,
+25:38 well, where is that
+concept coming from, right?
+25:41 It's coming from the
+emotional part of the brain
+25:44 that wants relief from
+suffering of the trauma
+25:47 and does not understand
+the clock or the calendar.
+25:50 So if I can solve something now,
+25:52 I will also solve something
+in the past, right?
+25:55 Which is why I can't
+tell you how many times
+25:58 I've sat with someone and say,
+25:59 we're starting to do therapy, right?
+26:01 And a person will say, oh
+gosh, like I know, look,
+26:05 you just can't help me, right?
+26:06 I mean, you know,
+26:07 my last seven relationships
+have been abusive, right?
+26:11 And I'll say back something
+sometimes like, well,
+26:14 if you tell me that you've
+had seven relationships
+26:16 that have been abusive in different ways,
+26:19 I'll agree with you.
+26:20 Like, I only say that,
+26:21 'cause that's never what
+someone says, right?
+26:23 But I think what you're going
+to tell me is you've kind of had
+26:26 the same relationship seven times.
+26:28 It's not seven things, it's one, right?
+26:31 And that's always, I
+don't think one time yet
+26:34 that has failed to be the case.
+26:36 And that's how, so if you think about it,
+26:39 that's how we start to
+elucidate what's going on.
+26:41 So they make the light bulb that goes off.
+26:43 Like I have not had seven
+different abusive relationships.
+26:47 I have had one that I
+have repeated seven times
+26:50 and now we start getting
+to what's really going on
+26:53 and what needs to happen,
+26:54 that person needs to face
+what happened in that original
+26:57 abusive relationship
+26:59 and it always comes down to
+the same sort of concepts,
+27:03 of the person feeling terrified
+27:04 while the abuse was going on,
+27:06 feeling guilty, feeling
+ashamed, feeling like, oh,
+27:09 they brought it on themselves.
+27:10 They deserve it.
+27:11 They don't deserve anything better, right?
+27:13 Because the brain is trying
+to make sense of it, right?
+27:15 Or I thought I could make that
+okay, but I couldn't, right?
+27:19 And then there's more
+guilt and more shame.
+27:21 And if that's stuck inside of someone,
+27:23 like that's bundled up inside of someone,
+27:26 like a medical abscess inside a person,
+27:29 a walled off infection inside the body,
+27:31 this is the same concept in the brain,
+27:34 then of course the limb system
+is going to want to fix that.
+27:37 And it fixes it by trying to
+let's recreate that situation
+27:40 and make it right this
+time and that's, I mean,
+27:43 I think that one of the best examples
+27:44 of how the right approach of
+how like, let's look at that,
+27:47 let's talk about that, right?
+27:49 What's really going on there,
+wait, who should feel guilty
+27:51 and ashamed is the person who is a abused
+27:53 or the person who is abusing, right?
+27:55 And we can get it what's
+going on inside the person.
+27:58 And that's what changes that.
+27:59 And then the eighth relationship
+can be entirely different
+28:02 than the first seven, right?
+28:03 And I see that all the time.
+28:04 I mean, this isn't esoteric or soft.
+28:07 Like I see that play out
+clinically over and over again.
+28:11 And why do things get better?
+28:13 Because we go to the
+trauma and we unlock it.
+28:16 It's not hidden inside where
+it can control things, right?
+28:20 We bring it to the surface
+28:22 and we can take away its power.
+28:25 - I keep hearing in this narrative
+28:29 that so much of our
+reflexive response to trauma,
+28:34 both emotional and in the
+repetition compulsion in terms
+28:37 of behaviors is about
+some very deep attempt
+28:41 to change the past.
+28:43 - Yes.
+28:44 - And in fact, in an offline conversation,
+28:46 I recall you saying
+something about this, that,
+28:51 the number of behaviors
+and thoughts and avoidance
+28:54 of behaviors and avoidance of thoughts
+28:57 that human beings put in to trying
+28:58 and change the past.
+28:59 - [Paul] Right.
+29:01 - Is remarkable and eerie and maladaptive,
+29:05 it sounds like.
+29:06 - [Paul] Yes.
+29:07 - And that really stuck with me
+29:10 because I think we all want
+to feel like we're in control
+29:12 of our future and how
+we feel in the moment.
+29:15 And to some extent, it
+works for a brief while.
+29:20 There's this thing that
+happened and it's just,
+29:23 it evokes some internal arousal
+and then you have to know
+29:25 what to do with that arousal.
+29:28 And I think for many people,
+29:29 including myself, there's
+this fundamental question.
+29:32 Okay, the thought about the
+thing, the event or events,
+29:36 plural, evokes this arousal,
+29:39 this internal states, makes some people
+29:40 feel sleepy and exhausted.
+29:42 Other people feel really anxious.
+29:44 Other people feel angry.
+29:45 I mean that arousal has all
+these different dimensions
+29:49 as you know,
+29:50 and then there's this question
+of like what to do with it.
+29:52 - [Paul] Yes.
+29:54 And I'd love to hear a maybe even just
+29:57 a top contour prescriptive of
+what do I, what does one do?
+30:00 I'll even just put myself
+in it, what do I do?
+30:02 So I'm feeling upset about something.
+30:04 Should I feel like my options
+are healthy catharsis.
+30:08 I could tell the story, feel it.
+30:11 I could.
+30:13 I can pack it down.
+30:15 We hear that it's bad to pack it down.
+30:16 But of course one has
+to be functional in life
+30:19 and deal with things.
+30:20 And we have responsibilities at work
+30:22 and relational responsibilities, etcetera.
+30:26 We need to sleep at night.
+30:28 So catharsis, healthy catharsis,
+30:30 packing it down at the other extreme.
+30:34 Telling the story.
+30:35 And yet I think a lot of people
+are afraid to tell the story
+30:37 because in that telling
+30:41 there is perhaps a
+reemergence of the arousal.
+30:42 - Yes.
+30:43 - The arousal can become greater, I mean.
+30:44 - Yes.
+30:45 - Is that what people mean when they say
+30:46 things are going to get
+worse before they get better?
+30:48 I mean, so I guess,
+30:49 the simple version of this
+long-winded question is,
+30:53 it's clear we need to
+confront these things.
+30:55 We can't change the past by,
+30:58 a reflexive response isn't
+going to do that efficiently.
+31:01 And so how do we deal with arousal?
+31:03 How does one take what they feel
+31:05 inside about something shameful?
+31:07 What do you do with it in a moment?
+31:09 And does that have to be done
+in the presence of a skilled
+31:12 trained therapist or
+as I'm driving to work
+31:16 in the morning and something comes up,
+31:18 I can't deal with this
+right now comes to mind,
+31:21 what do I do?
+31:21 Do I deal with it right then?
+31:23 I know this is a big
+multidimensional question.
+31:25 - Yes.
+31:26 - But I think it's the one
+31:27 that a lot of people grapple with.
+31:28 We want to deal with things.
+31:29 How do we deal with that internal arousal?
+31:32 - Yeah, yeah.
+31:34 We so often try and change
+the trauma of the past
+31:39 in order to control the future
+31:42 and what that really adds up
+to is the trauma of the past
+31:45 dominates our present, right?
+31:48 And it doesn't have to be that way.
+31:50 And remember, we're talking about traumas
+31:52 that rise to the level
+of changing the brain.
+31:54 So as you're saying,
+31:55 that involves re-experience,
+it involves hyper vigilance,
+31:58 increased arousal.
+31:60 It changes in mood states,
+32:01 changes in anxiety, changes in sleep,
+32:03 changes in behavior.
+32:05 So these are all changes that in a sense,
+32:08 push towards dominating
+our present, right?
+32:12 And then we're not really
+living in the present, right.
+32:15 As we're trying to control the future.
+32:16 We're not going to do a great
+job of controlling our future
+32:19 if we're not really living
+in the present, right?
+32:22 And so the way to come at
+that again in the moment,
+32:25 if we're saying, okay, in the moment,
+32:27 if I need to fall asleep, right?
+32:28 I might say, okay, let me try
+and put that out of my mind.
+32:30 Let me try and thought redirect.
+32:31 So there's short term
+strategies that can let us be
+32:34 functional in the
+context of these changes.
+32:36 But the answer is to go look
+directly at that thing, right?
+32:42 Look at that trauma, explore
+that trauma, and sure.
+32:46 That can be done with a professional.
+32:48 And sometimes that's what makes sense,
+32:50 but not always, right?
+32:51 Sometimes it can be done
+32:52 by talking to another person, right?
+32:54 Writing it down, right?
+32:55 Look at what's going on inside of me,
+32:58 that my mind is so stuck to this.
+33:01 Let's explore that because
+it's almost as if we're,
+33:04 we're so afraid,
+33:06 so often of looking at the
+trauma that has changed us,
+33:11 that we'll look anywhere.
+33:13 But at that, right?
+33:15 It's like hidden in a closet
+33:16 and we'll shine the light everywhere else,
+33:18 but we're not going to open that door.
+33:20 And that's where
+33:21 people will say that same
+as I've heard over and over.
+33:23 And I myself have thought
+this at times like, oh,
+33:25 if I talk about that,
+33:26 I'm going to start crying
+and never stop, right?
+33:28 Or I'm going to just fall apart, right?
+33:30 Which is never what happens.
+33:31 No one ever starts crying
+and never stops, right?
+33:34 What ends up happening
+33:35 is when the person puts
+words to it, right?
+33:37 It could be in writing,
+33:39 it could be talking to a trusted other
+33:40 or with a therapist, right?
+33:42 Things start to change.
+33:43 I mean, just the fact that
+you can talk about it,
+33:46 you can put words to it
+33:47 and other people don't recoil, right?
+33:49 I mean, how many times has someone said
+33:51 something for the first time, right?
+33:54 And when they're telling
+me about the trauma,
+33:58 there's such an anxious,
+33:59 like looking like as if I'm going to be,
+34:01 I'm going to recoil from it, right?
+34:03 Meaning I'm going to
+recoil from them, right?
+34:06 And then there's a sense of
+surprise if the person says,
+34:08 well, you know, I was abused by
+34:12 this coach when I was a kid, right?
+34:16 And there's not a, okay,
+34:17 there's not a response of recoiling.
+34:19 You can see the change and
+people will say a lot, like, wow.
+34:22 Like, I can't believe like you can like,
+34:26 hear me say that and
+be okay with it, right?
+34:28 I mean, so you think about
+what's going on inside of them.
+34:31 Like how, what a sense
+of shame, a sense of,
+34:34 this is something awful about
+me for people to recoil from
+34:39 and it's just not true,
+34:41 but here's where trauma
+is, it's insidious, right?
+34:45 And it's pervasive, right?
+34:46 Because if that convinces us
+to continually hide it away,
+34:51 then how do we explore it?
+34:54 That example of the person who says, okay,
+34:57 I was abused by a coach
+when I was a child.
+34:59 I mean, I'm thinking of a
+couple, very real cases, right?
+35:02 People that I've taken care of.
+35:04 And once they start talking about it,
+35:06 then they start talking about how, ,
+35:09 they were just innocent kids, right?
+35:11 And like, they didn't know.
+35:12 And like, they really
+wanted to be on the team
+35:14 where this coach was
+treating them as special.
+35:16 And now they can look at
+themselves from the outside, right?
+35:19 They can look at themselves
+35:21 like they would look
+at someone else, right?
+35:23 You think it's so easy for us
+to see what's real and true,
+35:28 if it's someone else, right?
+35:29 If you ask someone,
+35:30 what do you think of someone
+who's 10, 11 years old,
+35:33 who's abused and manipulated
+and abused by an adult?
+35:36 And you say, oh my goodness,
+35:38 I feel compassion for that person, right?
+35:39 But if it's us right then, oh no,
+35:42 it's guilt and shame and
+we have to hide it away.
+35:44 And when the person starts looking at it,
+35:46 they can sort of see it from the outside.
+35:48 And it starts to take the
+energy out of it, right?
+35:51 Then, well, who should
+feel guilty about that?
+35:53 Who's done something wrong?
+35:55 And like, so now the
+conceptions come together,
+35:57 which is often a reflexive,
+that was my fault.
+35:60 Oh, I did it.
+36:01 I went back to it.
+36:03 I still stayed on the team.
+36:04 I went back next season, right?
+36:05 I let it happen again, right?
+36:07 All the guilt and shame inside the person
+36:09 gets juxtaposed to like,
+what really happened there?
+36:12 And then they say, right.
+36:13 I was a terrified child, right?
+36:15 I didn't understand at all.
+36:17 And they can come to
+a place of compassion.
+36:19 And now we are working
+against the guilt and shame.
+36:22 And if the person cries about
+it, then it's great, right?
+36:25 I mean, crying is one
+36:27 of the best coping mechanisms we have.
+36:28 It doesn't hurt us.
+36:29 And it lets us grieve things.
+36:31 Yeah, we can't grieve if there's guilt
+36:34 and shame inside of us,
+36:34 it just blocks grief, right?
+36:36 We have to,
+36:37 there has to be a clean slate
+36:39 in a sense in order to feel sadness.
+36:41 And then you see that it
+shifts from anxiety, anger,
+36:45 and frustration, usually
+directed towards the self,
+36:47 the guilt and shame towards,
+36:51 towards being able to process
+it and being able to bring
+36:53 to bear some compassion
+and being able to direct
+36:56 the negative emotions,
+36:58 so to speak where they're
+warranted and my goodness,
+37:02 the changes that happen.
+37:03 I mean, it's not like people
+are miraculously cured, right?
+37:06 But it's remarkable how
+just getting it out there
+37:08 and having like one hour
+of talking like that,
+37:11 like what we're talking about now
+37:14 can leave a person
+feeling immensely better.
+37:17 - It seems to me in hearing this,
+37:19 that there's this weird
+wiring that we have,
+37:23 because what I'm hearing is
+when traumas happen to us
+37:26 or we observe them,
+37:27 what we need to do most
+is to confront those
+37:30 and the emotions around that directly.
+37:32 - [Paul] Yes.
+37:33 But instead our system
+defaults to guilt, shame.
+37:36 - [Paul] Yes.
+37:36 - And trying to hide it.
+37:37 - [Paul] Yes.
+37:39 And this repetition
+compulsion of placing us back
+37:41 into things similar to those traumas.
+37:44 Or even maybe even worse traumas.
+37:46 - [Paul] Yes.
+37:47 - In an attempt to resolve it.
+37:48 It's like the most maladaptive.
+37:49 - [Andrew] Wiring diagram.
+37:51 I could possibly think of.
+37:52 - Yes.
+37:53 - Emotional and presumably
+37:54 physiological wiring diagram.
+37:56 - [Paul] Yes.
+37:58 And this notion of trying to change
+37:59 the past by doing things now,
+38:01 when the exact opposite is
+what's going to be beneficial
+38:05 also seems like the complete,
+38:06 the whole system seems
+completely backwards.
+38:08 And I'm, I'm chuckling as I say this,
+38:10 not because I'm amused it's
+because I'm just baffled once
+38:13 again at how our wiring can
+often not serve us well.
+38:18 But it raises an,
+38:20 what I think is an important
+and interesting question,
+38:23 which is earlier, you
+were talking about how
+38:26 people will seek out media
+that's really disturbing.
+38:29 They'll traumatize and
+re-traumatize themselves
+38:31 on a daily basis.
+38:33 So that could be viewed as
+the repetition compulsion
+38:35 or the person will have
+the same relationship
+38:38 with seven different,
+38:39 same abusive relationship
+with seven different partners
+38:42 in sequence seems terrible.
+38:44 And yet,
+38:46 as I say this,
+38:47 it also is becoming clear
+to me how this almost seems
+38:50 like a poor, but desperate attempt
+38:52 to resolve it in some way.
+38:54 - Yes.
+38:58 - And so the fork in the road,
+if I understand correctly,
+39:01 is to really get to the seed incident,
+39:03 really get to the thing
+that started it all,
+39:06 as opposed to repeating it all.
+39:08 - [Paul] Yes.
+39:10 - Does that have to be done in
+the presence of a therapist?
+39:15 Is there a benefit to
+taking a walk and thinking
+39:17 about these things,
+breaking down and crying,
+39:20 if that's what's necessary
+or feeling angrier,
+39:24 if that's what comes up?
+39:26 The reason I ask it this
+way is because I worry,
+39:32 I'll just speak to my own experience,
+39:34 I worry that in reactivating
+39:36 or touching into the
+emotions around something
+39:39 that is itself a form of
+the repetition compulsion,
+39:42 because you're feeling it all over again.
+39:43 - [Paul] Right.
+39:44 - You're not seeking out
+something to evoke that feeling.
+39:47 So I realize this is a little bit
+39:48 of a circular argument, right?
+39:50 Or question.
+39:52 But I think it's one that
+I really struggle with
+39:54 in trying to parse all the,
+39:59 the outcome based
+therapies that I hear about
+40:03 and the recommendations that people make.
+40:05 I mean, how should we conceptualize this?
+40:07 Something happens.
+40:08 Sounds like we need to deal
+with that thing directly.
+40:10 Do we need to do that with somebody else?
+40:12 Can we do that on our own?
+40:13 If we're,
+40:14 we don't have resources and
+we have to do it on our own,
+40:18 can't hire someone, can't
+pay someone to work with us.
+40:20 - [Paul] Right.
+40:21 - How do we do that in a way
+40:22 that isn't retraumatizing ourself
+40:25 in a major way, or in a minor way.
+40:28 How do we know where we
+are in that landscape?
+40:31 - Right.
+40:32 Again, those are, I
+think, great questions.
+40:34 And I think it starts
+with real introspection.
+40:38 When things are bouncing
+around in our minds,
+40:40 often, it's very, non-productive right?
+40:42 It's the same thing over and over again,
+40:46 and that's not helpful for us, right?
+40:47 So there's an idea which sometimes
+40:49 gets called an observing ego, right?
+40:51 The ability to stop and look
+40:52 at what's going on inside of ourselves.
+40:55 And so if we're just thinking about it
+40:57 and we're thinking in the same way,
+40:59 we sort of, in a sense,
+always think about it,
+41:01 then all we're doing is
+reinforcing the trauma, right?
+41:04 But if we can distance
+enough to be like, huh, it's,
+41:07 I'm interested in what's
+going on inside of me, right?
+41:09 I can think of a certain person
+41:12 who really loves music.
+41:13 I mean, and at some point
+in our therapy work,
+41:17 I learned like she was taking long drives,
+41:20 but the, the radio wasn't on.
+41:22 And I was like, well,
+41:23 what what's going on, right?
+41:24 And I asked,
+41:25 and what was going on
+is she was running over
+41:26 and over again in her head, like,
+41:28 I'm a loser, I'm a loser, right?
+41:30 And she didn't want the music
+on because the music would
+41:33 drown out what she felt she
+had to say to herself, right?
+41:37 And it was that like, wow,
+that's interesting, right?
+41:42 And then her ability to
+observe that and to think,
+41:44 why am I doing that when
+it comes into her mind?
+41:47 Like, what does that trace to,
+when did I start doing that?
+41:49 Like I say, you know,
+41:51 I'm saying it for a point
+of exaggeration, we're like,
+41:53 nobody comes out of the womb
+41:55 programmed to think I'm a loser, right?
+41:58 So we don't think that
+when we're born, right?
+41:59 So where does that come from?
+42:01 Then, we can think in ways
+42:03 that allow us to have new thoughts, right?
+42:06 That we weren't having,
+42:07 It's not just bouncing
+around in our minds.
+42:09 And if we speak or write,
+42:12 there are even more mechanisms
+42:13 that come online in our brains, right?
+42:15 That are then sort of
+monitoring mechanisms.
+42:17 We think in a different way,
+if we're using words, right?
+42:22 And we are better able often
+to bring in that observing ego,
+42:25 like what's going on inside of me?
+42:28 So it can be very helpful to think,
+42:29 it can be helpful to talk to someone,
+42:31 to a trusted other, you
+know, friend, family,
+42:34 clergy to write, I mean,
+42:36 these are things that can be done
+42:37 without expending any resources, right?
+42:40 And sometimes it can make
+really a big difference, right?
+42:43 It was a way, when did
+I start thinking that?
+42:45 And like, interestingly,
+in this case, okay,
+42:46 we did it in therapy,
+42:48 but it became very clear what
+that was rooted to, right?
+42:53 And then in the therapy,
+42:53 which was still relatively young,
+42:55 but we'd done several sessions
+42:57 and we weren't talking at all
+42:58 about what we needed to talk about, right?
+43:00 But that's what got us to
+what we needed to talk about.
+43:03 And when did that start,
+43:04 and now we're in that same
+place of exploring that
+43:08 and what was the reflex to it
+43:09 and the sense of guilt and sense of shame.
+43:12 And it's where all of that came from
+43:13 that just got boiled down
+to I'm a loser, right?
+43:17 Which this person didn't
+even have in their mind.
+43:19 Like, I didn't think about
+myself that way, right?
+43:22 And that's is so interesting, right?
+43:24 That our memories don't in
+and of themselves have meaning
+43:27 it's like they're flat
+or colorless, right?
+43:30 And they're colored in by the emotions
+43:32 that we attach to them, right?
+43:35 So, the idea that certain memories now,
+43:38 before the trauma were changed, right?
+43:41 By the trauma.
+43:43 So I tell the story,
+43:43 sometimes of a person
+who like won an award
+43:45 when they were in high
+school that they thought was,
+43:47 oh my gosh, like it shows,
+43:48 like I can do it, right?
+43:49 I get out there, that after trauma,
+43:52 they saw the award with the
+negative emotion attached to it.
+43:55 That was like, oh,
+43:56 it was given to me and
+I didn't deserve it.
+43:57 And almost it was mocking.
+43:59 Like, it was going to be the
+greatest achievement in my life
+44:01 and I was 17 or so, and to
+have someone think like,
+44:05 that's not how they felt
+about that at the time.
+44:08 It's the trauma that
+changed, the self talk,
+44:11 the internal state going forward
+44:14 and talking about miraculous
+in a negative way,
+44:17 also changed that going backward, right?
+44:21 And when we can really look at that,
+44:22 like where did that come from?
+44:23 And we can start
+unraveling it, it changes.
+44:27 So in those cases, you
+know, often it's helpful
+44:30 to have a good therapist,
+it's not always necessary.
+44:33 And it certainly, it's not
+always possible, right?
+44:36 So we need other strategies.
+44:38 And some of those,
+44:39 I write about some of those in the book
+44:42 of how can we sort of get at trauma
+44:43 without those formalized mechanisms.
+44:46 And sometimes if the symptoms
+are significant enough,
+44:49 like we really do need to
+talk to somebody professional
+44:52 who can help us get to
+the root of the trauma.
+44:54 And there's so many times,
+44:56 that's the answer to what's
+going on with people.
+44:59 People I've seen have had
+five residential stays.
+45:01 I'm not exaggerating this,
+for mental health reasons,
+45:04 for substance reasons,
+45:05 and no one's ever taken
+a trauma history, right?
+45:07 And then when you take a
+trauma history, you say,
+45:09 well, that's obviously where
+this is all coming from, right?
+45:12 Like that's when the drug
+use started truly thereafter,
+45:14 the negative self talk
+and the negative feelings
+45:16 that led to the drug use.
+45:18 Then you go after the trauma
+45:20 and you can change things.
+45:21 Whereas trying to change
+things without looking,
+45:24 introspecting, talking about the trauma,
+45:28 I think of course was futile.
+45:31 - Do you think that people
+45:33 can start to have negative fantasies?
+45:35 I mean, you mentioned this woman
+45:36 who would take these long
+drives to berate herself.
+45:40 I'm not familiar with that, but I'll,
+45:43 I'll give a little bit of
+personal disclosure here.
+45:44 I've felt several times in my life
+45:46 that I will start to create a narrative
+45:50 about something that truly hasn't happened
+45:52 about something terrible
+that somebody is going to do.
+45:55 - [Paul] Yes.
+45:56 - That's going to upset me.
+45:58 - [Paul] Yes.
+45:58 - And for the longest time,
+45:60 I wonder why am I doing this?
+46:01 And I have a couple ideas about why, one,
+46:05 is that I was attempting
+to just avoid thinking
+46:08 about other things.
+46:09 It's just, you know, anger is such
+46:11 an attractive emotional force in this.
+46:14 It's an attracting, it's not attractive.
+46:15 We don't like it.
+46:16 And yet, oftentimes anger is a great way
+46:19 to replace feeling something else.
+46:21 - [Paul] Yes.
+46:22 - Feeling sad or having to come up
+46:24 or to do work or to do something useful.
+46:27 So it has this kind of a like
+gravitational force to it.
+46:32 That was one idea.
+46:34 The other idea was in imagining
+kind of worst outcomes,
+46:38 then actually that relationship were,
+46:40 could actually seem a
+lot better in reality.
+46:42 - Hm hm.
+46:43 - [Andrew] It's almost like
+creating this negative contrast.
+46:44 - Yes.
+46:45 It's like, oh, well
+then it's not that bad.
+46:48 And then the third possibility
+is I have no idea why,
+46:51 but it seemed like a reflex.
+46:52 And I spent some time thinking about it.
+46:53 I can't say I've resolved it completely,
+46:55 but why would somebody
+46:58 have a narrative or a default
+narrative when driving
+47:01 or when walking of I'm just
+going to spend some time
+47:04 and think about how terrible
+this thing is going to turn out
+47:06 or how someone's going to upset me
+47:07 or harm me or how terrible I am.
+47:11 It seems, again, like
+maladaptive thinking,
+47:14 maladaptive wiring.
+47:16 And yet I have to assume
+that it serves some purpose.
+47:19 - Yeah, yeah.
+47:20 I mean, I think there are three factors
+47:22 there and they're all bad.
+47:24 And I think you spoke to at
+least two of them, right?
+47:27 They I think speak so powerfully
+47:30 to how insidious trauma
+is and how these are real
+47:34 brain changes inside of us.
+47:36 So I would say that the
+three factors, punishment,
+47:40 avoidance and control, right?
+47:43 So the trauma inside of us,
+47:45 that makes guilt and shame.
+47:47 So often, so often leads
+47:51 to a desire to punish oneself, right?
+47:53 And the idea that, oh, that was my fault.
+47:55 Or I deserve that.
+47:56 Well, what do we do if something
+47:58 is someone's fault and someone
+47:59 now deserves punishment, right?
+48:01 I mean, we we punish them, right?
+48:03 We send 'em to jail, we
+give them a fine, right?
+48:05 We punish them.
+48:06 And so what, what we do is
+punish ourselves, right?
+48:09 And if we tell ourselves we're a loser
+48:10 or this awful thing is
+going to happen, right?
+48:13 Then part of what we're
+doing is saying to ourselves,
+48:15 see, right, you deserve that.
+48:16 You're not going to have
+anything better, right?
+48:18 It's a negative.
+48:19 It's a very negative
+way that the brain tries
+48:23 to make us in a sense,
+48:25 to do better by hurting
+us more for the things
+48:27 that we couldn't and
+shouldn't have been able to,
+48:29 weren't expected to control
+in the first place, right?
+48:32 The second is distraction.
+48:34 As you said, anger,
+48:35 that kind of fantasy can distract us
+48:40 from affect feeling and emotion.
+48:42 That can be much more negative.
+48:43 Anger, it can be more gratifying
+48:46 than certainly than guilt or shame,
+48:48 although guilt or shame can
+serve a punishment purpose.
+48:50 But if anger is directed also
+towards ourselves, right,
+48:53 then it can serve punishment too.
+48:55 So punishment, avoidance,
+48:57 and the sense of control
+that if you think ahead
+49:00 to something awful,
+49:02 that you're imagining is going to happen,
+49:04 well, maybe that will
+let you avoid it, right?
+49:06 I mean, you can see the
+brain here in a sense,
+49:09 really confused.
+49:10 I mean, part of the brain wants to punish.
+49:12 part of the brain doesn't
+want to think about it at all
+49:14 and part of the brain
+wants to make it better.
+49:17 And then how all of that resolves,
+49:19 if we're not aware that,
+49:20 hey, this is in the context of our brains
+49:22 being deeply impacted by trauma.
+49:24 So what's going on here
+is all maladaptive, right?
+49:28 'Cause these negative
+fantasies of the future,
+49:30 they may help us feel better
+about something in the present,
+49:33 but they don't help us make
+anything better, right?
+49:36 They don't help us make anything better.
+49:38 So this is kind of the sequela.
+49:41 This is where trauma and
+all this reflexive stuff
+49:44 that happens after trauma
+ultimately lead us.
+49:47 And you can see how we get lost,
+49:49 how I've seen over and
+over again in my own life,
+49:53 in the lives of other people,
+49:55 how man we get stuck in those situations
+49:59 and that's why I see people sometimes.
+50:01 This has been going on for
+30 years, 40 years, right?
+50:04 And it's just been going on
+over and over and over again
+50:08 because there's no natural
+end to any of this, right?
+50:11 Unless we,
+50:12 we look at it in a different way,
+50:13 that we have knowledge and
+information like, whoa,
+50:16 this isn't the way it has to be.
+50:17 Let me bring a novel perspective to this.
+50:20 It doesn't change on its own.
+50:24 - I'm struck by your statement
+50:26 that these thoughts or behaviors
+can make us feel better,
+50:29 but they don't actually
+make anything better.
+50:31 In that way,
+50:33 this mode of imagining terrible outcomes
+50:36 starts to immediately
+seem like taking opioids.
+50:40 You feel better in the moment,
+50:42 but it doesn't actually
+make anything better.
+50:43 And it probably makes things worse.
+50:45 - Yes.
+50:47 - And just a question of how much worse
+50:52 and in what direction, yes.
+50:54 And so I just want to just
+pause on that concept,
+50:58 because I think that concept
+of makes us feel better,
+51:01 but doesn't make anything better.
+51:02 I think it answers an earlier question
+51:06 about what seems to be a totally
+maladaptive wiring diagram.
+51:10 We need to confront the thing,
+51:11 but we don't want to go into
+the repetition compulsion.
+51:14 So it's a knife edge there,
+51:17 to navigate through trauma.
+51:18 - [Paul] Yes.
+51:20 - Working with a very skilled
+clinician like yourself,
+51:23 I think is the ideal
+circumstance for people.
+51:29 And of course there are people
+who can't access support
+51:31 from somebody, for whatever reason.
+51:33 You've talked about journaling.
+51:35 - Hmm, yes.
+51:37 - As a useful tool.
+51:38 Could you maybe highlight
+51:39 some of the other things that
+people can do on their own.
+51:43 And then I'd also like to talk about
+51:45 what makes for a good therapist.
+51:48 What should people look for
+51:49 for those that are seeking therapy,
+51:50 especially nowadays when a lot of therapy
+51:52 is being done remotely, but
+let's just start with the,
+51:56 let's just call them self-generated
+51:58 or zero cost sorts of things,
+52:01 journaling being the first
+52:03 and then what are some of the others
+52:05 and what kind of structure
+would you recommend
+52:06 someone put around journaling,
+52:08 carry a journal around all
+day and jot things down
+52:10 as they come up or sit down
+52:11 and spend an hour writing
+in complete sentences,
+52:13 for instance.
+52:14 - Yeah.
+52:15 If I could add something
+to what you had just said
+52:18 before the question, right?
+52:20 That we have these short-term
+52:22 coping mechanisms in us, right?
+52:24 And in a way it makes sense, right?
+52:25 If we find ourselves in
+just terrible situations,
+52:29 then a short-term coping mechanism
+52:31 can get us through them, right?
+52:33 So our brains are built that way
+52:35 and that's part of survival too, right?
+52:37 And whether now in the modern
+world, whether it's food,
+52:40 it's drugs, it's sex, it's alcohol, right?
+52:44 Or it's negative thoughts, right?
+52:46 This is short-term soothing.
+52:49 Even the negative thoughts,
+52:50 And anger is short-term soothing
+52:52 at the expense of long-term change, right?
+52:55 And that's where addictive
+pathways can come into play.
+52:60 And that's where, again, our,
+53:02 how we're built
+evolutionarily for survival,
+53:05 doesn't help us, you know, in
+the way humans have evolved.
+53:08 Like we haven't lived this way throughout,
+53:10 99.9% something percent
+of human history, right?
+53:15 So we're not adapted to this.
+53:16 So I want to just make a point of saying
+53:18 that about the short-term soothing
+53:19 at the expense of any of long-term change,
+53:23 And then the question you had
+asked about say journaling
+53:25 or what can we do that's
+outside of professional.
+53:29 I think the hallmark of it
+53:31 has to be bringing new eyes to it, right?
+53:34 Like thinking about self with a curiosity,
+53:37 instead of just a simple
+automaticity or repetition, right?
+53:40 Like, why am I thinking about this?
+53:43 When did this start?
+53:44 Why is this in me?
+53:46 Right?
+53:48 Whether it's words or
+whether we're writing,
+53:50 that's so important.
+53:52 So I think for journaling,
+53:53 it depends on the person.
+53:55 I mean, we don't want
+somebody carrying around
+53:57 a journal all day,
+53:57 if then there's a compulsion to,
+53:59 I need to write about everything
+54:00 that's going on in my mind, right?
+54:01 Like that might be good to okay.
+54:03 Write a little bit at night, right?
+54:04 Or someone who might think,
+54:06 sometimes this really comes
+into my mind in a strong way
+54:09 and it could be unpredictable, right?
+54:10 I want to have the journal with me.
+54:12 So, ah, that thing is back in my mind now,
+54:15 let me write about it, right?
+54:16 Because then putting words to it
+54:18 and then being able to
+read those words, right?
+54:21 And when people read,
+54:22 even do a little bit of journaling
+54:23 and they read like, oh,
+54:25 I thought again about
+how I'm a terrible person
+54:28 who can't have a good life,
+54:31 because I was in such a bad car accident
+54:33 or because that person attacked me
+54:36 or because when I was in school,
+54:37 I was bullied because I looked different
+54:39 than everyone else, right?
+54:40 Or acted different from everyone else.
+54:41 Wow, to actually see that written out.
+54:45 It's a little bit of that,
+54:48 it's a little bit of that.
+54:50 Like when you're saying it to someone
+54:51 as if it were someone else, right?
+54:53 Because now there's
+enough distance from it.
+54:55 Like I'm looking at the
+words I wrote, right?
+54:57 That we get some distance
+and we can start to integrate
+54:60 some of the, not just the compassion,
+55:03 but integrating compassion
+and logic, right?
+55:05 Of like, okay.
+55:06 I feel a sense of compassion
+now, wait, what does this mean?
+55:09 What really happened here, right?
+55:11 And gosh, I did start thinking
+differently after that.
+55:13 I started, that's where
+this came from, right?
+55:15 That's why I'm saying this,
+55:17 it's those kind of
+revelations that we can have
+55:20 through again, the written or spoken word.
+55:23 And I think again, that
+involves a trusted other,
+55:26 or writing, right?
+55:27 And I think that those
+are ways we can do this,
+55:31 where we bring some de novo
+perspective to something
+55:34 that often has been bouncing
+around inside of us.
+55:37 And it's amazing to me that,
+55:39 I can see such intelligent
+empathically, attuned people
+55:43 who've had the same thing
+55:46 running over and over again
+in their mind for years.
+55:49 And it just points out that our brains
+55:51 don't automatically
+say, hey, wait a second.
+55:54 I've been spinning wheels
+here for a long, long time.
+55:56 Like, was there another
+way to look at this?
+55:58 We need something from the outside,
+56:00 which can just be knowledge, right?
+56:02 Which is why I think what we're doing here
+56:04 or the reason I wrote the
+book that I wrote was like,
+56:08 apprehending this like
+amazing surprise to me, right?
+56:12 Which is like, wow,
+56:13 like some huge percentage
+of everything I'm treating
+56:17 is rooted in trauma and the
+opacity of trauma, right?
+56:21 Which is why we don't see
+that, oh, the depression,
+56:24 the panic attacks, the
+life change, the addiction,
+56:28 the maladaptive choices like, oh,
+56:29 this is all coming from
+trauma because it hides itself
+56:33 in that opacity.
+56:34 So we need a de novo perspective
+56:37 if we're doing it on our own.
+56:38 And we need that if we're
+doing it in therapy,
+56:40 which might link like finding
+the right therapist, right?
+56:43 Which is also part of your question.
+56:45 - Yeah, yeah I definitely want to know
+56:48 about how to assess and
+find the right therapist.
+56:49 Before we cover that, however,
+56:53 something came up in the
+course of your answer.
+56:57 I can immediately relate to this idea that
+57:01 certain behaviors are really maladaptive
+57:05 and are stuffing things
+down or avoiding the topic
+57:08 is problematic and bringing a curiosity
+57:10 and an introspection and
+almost a third personing
+57:13 of the experience
+57:15 that we've had in order
+to try and address it
+57:18 from a new, truly from a new perspective.
+57:21 It occurred to me as we
+were discussing this,
+57:24 however that some people, and yes,
+57:26 maybe I'm talking a little
+bit about my own experience.
+57:30 We have a sense of our own identity
+57:33 and how people view us and
+our ability to be functional
+57:36 in the world in ways that we like,
+57:37 effective at work or a good brother
+57:39 or a good mother or father,
+human being in the world.
+57:43 We have relationships.
+57:45 And I think that one
+thing that I have heard,
+57:49 and maybe I've experienced
+is that sometimes those
+57:53 maladaptive thoughts or behaviors,
+57:55 the things that generate a kind
+57:57 of a repetition of anger
+or of arousal or activation
+58:00 or sadness, that we have
+some internal process
+58:03 where we funnel that into a
+functionality in the world.
+58:07 So we I'll give a more concrete example.
+58:10 So in thinking about things
+that have upset me in the past
+58:14 and in imagining bad
+outcomes in the future,
+58:17 there's a certain
+internal state of arousal
+58:19 that comes about.
+58:21 And for many years, I
+was able to use that,
+58:24 not to feel angry,
+58:25 but rather to work an
+extra three hours a day
+58:27 - [Paul] Right.
+58:29 - Or to pack my schedule with
+work and social engagement.
+58:33 So I could show up in a way that I,
+58:35 hopefully was a very good brother
+to my sister for instance.
+58:37 - [Paul] Right.
+58:38 - So in a way it was a,
+58:40 it was a transformation
+of something negative
+58:42 inside of me.
+58:43 - [Paul] Yes.
+58:44 - Into a functionality in the world
+58:46 that was actually very
+rewarding and beneficial.
+58:48 - [Paul] Yes.
+58:49 - And yet in describing it,
+58:50 I can immediately see how it
+would be wonderful if I could
+58:53 source from something else.
+58:54 - [Paul] Hm- hm.
+58:54 - And yet I, you can imagine,
+58:57 and I can imagine how
+one would be reluctant,
+59:00 maybe even terrified of
+giving up that source.
+59:02 - Yes.
+59:03 - [ Andrew] It's a fuel.
+59:04 - Yes.
+59:05 and I think in knowing some
+of the traumas of other people
+59:08 and their reluctance
+to work through those,
+59:11 obviously I'm not a therapist,
+59:14 I sense this over and over again,
+59:15 that one's positive identity
+59:18 can often be linked to something
+difficult in their past.
+59:20 - [Paul] Yes.
+59:21 - And so people are reluctant
+to give up this fuel.
+59:24 - [Paul] Yes.
+59:24 - Because it it's in that
+sense, it's functional.
+59:28 The only thing that allowed
+me to kind of start to address
+59:32 this and why I'm still
+so curious about this,
+59:34 'cause I don't think I've worked
+59:36 through this process completely,
+59:38 again, a little more
+self-disclosure there,
+59:43 is that I was told that these words,
+59:45 just imagine how much better it would be
+59:47 if you could source from a different fuel,
+59:51 a fuel that felt better.
+59:52 - Right.
+59:53 - Maybe it was on the, it was on this,
+59:55 this sentence.
+59:55 It was, maybe you could actually be
+59:59 much more effective.
+60:00 - [Paul] Yes.
+60:01 - Maybe you could be 10
+times the better brother.
+60:03 - [Paul] Yes.
+60:04 - Maybe you could have 10 times
+60:06 more insight or work capacity, etcetera.
+60:08 So it's on that hint of a promise that I,
+60:12 at least I was inspired to
+start looking into these things
+60:15 and reading about trauma
+in your book and elsewhere,
+60:17 and start to think about this.
+60:18 So again, I realize this
+is a long winded question
+60:21 and a somewhat complex idea, but I think,
+60:23 or I hope that people will
+be able to resonate with this
+60:25 idea that sometimes we
+want to stay attached
+60:28 to this short term soothing
+that the punishment
+60:31 distraction or control
+because it evokes this arousal
+60:34 and then we can apply that arousal.
+60:36 - Yes, yes.
+60:37 I think what you're describing maps
+60:39 I think clinically to what
+gets called sublimation.
+60:42 So there's something
+negative inside of us,
+60:45 but we sort of transfer that energy,
+60:47 we transfer that into something
+60:48 that is adaptive or
+that is positive, right?
+60:51 So the idea of the anger, right?
+60:52 When I think of that thing
+and it makes anger in me,
+60:54 I channel that into harder work, right?
+60:56 Or I channel that into like,
+60:58 I'm going to go be nicer
+to my brothers, some right,
+60:60 something like that.
+61:02 And there's validity to that, right?
+61:04 But it can become like self
+justifying if a person thinks,
+61:08 well, look at what this
+is doing for me, right?
+61:10 I wouldn't work as hard without it.
+61:12 Right now we start to become
+attached to the trauma.
+61:15 Whereas I think what you
+had said is absolutely true
+61:19 that just because we can sublimate
+61:22 some of the negative
+affect, feeling, emotion
+61:25 that comes from trauma into something
+61:27 productive doesn't mean
+that that's best, right?
+61:31 I mean we can get to our destination
+61:33 by taking a very circuitous route, right?
+61:35 We might waste an hour getting
+there, but we get there.
+61:38 That doesn't mean that that's best.
+61:40 And it also doesn't look
+at all the negative, right?
+61:42 In this example, the wasted
+fuel, the wasted time, right?
+61:45 We get somewhere, but
+we are not optimizing.
+61:49 And I have yet to see one person
+61:52 who has addressed the trauma
+61:54 and become less functional, right?
+61:56 It's always either,
+they're just as functional,
+61:59 but they're happier, right?
+62:01 Or more functional
+because as you said, like,
+62:03 just because we may be
+able to sublimate, well,
+62:07 maybe what's going on will
+be 10 times better, right?
+62:09 If we weren't sublimating
+62:11 because the sublimation limits us, right?
+62:13 It limits our perspective
+to only what we can see
+62:16 and do through the lens of the trauma.
+62:19 And that is never better
+than the alternative.
+62:23 - Thank you for that.
+62:24 - Yeah, you're welcome, yeah.
+62:27 - Let's discuss how one could
+62:30 or should go about finding
+a really good therapist.
+62:35 Typically in my experience,
+this is done by word of mouth.
+62:39 There's this person you
+might want to work with them
+62:41 and they're really great,
+62:42 but what are some of the characteristics
+62:43 that one should look for?
+62:45 And should we take into account whether
+62:48 or not we are a person who for instance,
+62:52 I've heard this from listeners,
+although I'm clearly,
+62:55 I'm definitely not talking about myself
+62:57 here in cloaking something.
+62:60 Some people will say,
+63:01 I want to work with a somatic
+therapist because I've actually
+63:04 heard someone say, I think in fields,
+63:06 I feel stuff in my body.
+63:08 So I want to work with someone
+63:09 who can really acknowledge that
+63:10 or someone else will say,
+63:12 I want to work with somebody
+who has this orientation
+63:15 or that orientation or is open
+to my particular lifestyle,
+63:19 or isn't going to tell me that
+I have to leave my relationship.
+63:23 I feel like people already
+show up to the question
+63:25 of who to work with with
+all these, you know,
+63:27 things internally,
+63:28 some of which are voiced
+and some of which aren't.
+63:31 So I'd love for you to talk
+about maybe some of the,
+63:33 the core features of a
+really good therapist
+63:37 and then how to look for a therapist.
+63:39 And also how to think about oneself
+63:40 in looking for a therapist.
+63:41 - [Paul] Right.
+63:42 - Because of these kind
+of predispositions.
+63:44 - [Paul] Right, right.
+63:46 Well, there's a lot of data about this
+63:49 over the years,
+63:50 if you look at what are the top 10
+63:52 important factors to find in a therapist,
+63:55 just repeat rapport 10 times, right?
+63:58 I mean, that's the key.
+63:60 And if you think about that,
+64:01 it's pretty amazing, right?
+64:02 Because therapeutic modalities
+can be so different, right?
+64:06 And I think what that's
+telling us is, in a way,
+64:09 something very obvious, right?
+64:11 Like what does rapport mean?
+64:12 Like, you know, it's somebody
+64:13 that's paying attention, right?
+64:14 It's trust, it's a back and forth.
+64:16 It's like, yeah. even though
+I'm doing something difficult,
+64:19 I'm doing it with someone
+who's really helping me,
+64:21 someone who's in it with me, right?
+64:22 Someone who's really paying attention.
+64:23 Wants me to be better.
+64:25 That's indispensable, I mean,
+it's just indispensable.
+64:28 And I write in the book is someone,
+64:30 a therapist not making eye contact
+64:31 or this is the way they do it, right?
+64:33 And you know,
+64:33 you got to fit into the
+box of the way they do it.
+64:36 That is not going to be helpful.
+64:38 And then what I,
+64:40 what I think about that is
+the different modalities.
+64:43 It doesn't actually tell us that,
+64:45 oh, the modalities are irrelevant.
+64:46 I think that's not true.
+64:48 I think that good therapists
+are not pigeonholed
+64:51 by a certain modality.
+64:53 They may come at the world largely
+64:56 through a psychodynamic
+or a CBT or a DBT lens.
+64:59 There's lots of different,
+65:01 ways to do therapy.
+65:02 But when you really talk to those people,
+65:04 really good experience therapists,
+65:06 it's all coming through
+the vehicle of the rapport,
+65:10 but they're practically shifting
+to what the person needs.
+65:13 I don't understand the idea that like, oh,
+65:16 I just do this, right?
+65:18 I don't do that.
+65:18 And when people are pigeonholed that way,
+65:20 I don't think they help their
+patients very well, right?
+65:24 We have to be diverse enough to say, hey,
+65:25 I want all the arrows
+in the quiver, right?
+65:28 And even though there might
+be one that I favor and that's
+65:30 the lens I see things through,
+65:32 no, I can be versatile, I can shift,
+65:34 I can adapt to what this person needs.
+65:37 And I think if you have
+that, you've got to,
+65:40 if you have that, you've
+got a winning combination.
+65:42 - Great, so people should
+perhaps try a few therapists
+65:45 and maybe have a session or
+two or three to see if they,
+65:48 the rapport feels like it's taking root.
+65:50 Is that?
+65:51 - [Paul] Yeah.
+65:52 - Do you have that right?
+65:52 - Yeah, and I think that's why word
+65:53 of mouth is important, right?
+65:54 If someone you trust tells you,
+65:55 hey, this is a good person
+that says a lot, right?
+65:57 It already makes the pretest probability,
+65:60 is quite high.
+66:01 But yes, it's interesting to see
+66:04 when like people have a therapist
+66:06 or they called their insurance
+66:07 and they're assigned a therapist.
+66:08 This thought that like, oh,
+66:09 that's the person I have to have now.
+66:11 And it's like, no, you should look at that
+66:13 like anyone you'd be interviewing, right,
+66:15 for a job, right?
+66:17 But you got to bring again,
+66:18 the right set of thoughts
+to that to be helped, right?
+66:23 Which is that I want someone
+who has rapport with me.
+66:25 I don't want someone who's
+going to make it easy, right?
+66:28 Who's like, well, it's,
+gosh, it's kind of pleasant,
+66:30 because then that means
+they're not talking
+66:31 about the difficult things, right?
+66:32 So if one brings, like, I know
+this isn't going to be easy.
+66:35 I got to talk about
+difficult things, right?
+66:37 Even if one doesn't recognize
+66:38 or I got to talk about
+the trauma in me, right?
+66:40 But to go to therapy
+thinking, no, it's, I mean,
+66:44 sometimes it's enjoyable,
+but a lot of times, right,
+66:46 it's not, right?
+66:47 It's hard work.
+66:48 It can be excruciating.
+66:49 We can cry during it, but to say,
+66:51 right, that that's how
+I'm going to be helped.
+66:52 And I want someone who's
+going to do that with me,
+66:56 who's really looking at,
+what's going on inside of me,
+66:58 how do we help me?
+66:59 And I can feel sort of
+the robustness of that.
+67:02 If one brings that approach
+and then looks at the therapist
+67:06 through that lens,
+67:07 you're very likely to
+then move on from someone
+67:09 who's not a good choice, right?
+67:11 And really stick with someone who is,
+67:13 even though that doesn't mean
+it's always like pleasant
+67:16 and enjoyable.
+67:17 I mean, it has to not be that sometimes.
+67:19 - Right.
+67:21 Maybe we could drill a little deeper
+67:22 into the mechanics of therapy.
+67:25 I put out a few questions to
+audience asking what they want
+67:28 to know about therapy and it was amazing.
+67:30 I got hundreds, if not
+thousands of responses saying,
+67:34 how should I show up to therapy?
+67:35 So for instance,
+67:36 should people take a five minute
+meditative drop in before?
+67:39 Or should they just show
+up cold and let it emerge.
+67:43 During therapy,
+67:45 is it a good idea to take notes
+67:47 or to not take notes
+and then post therapy,
+67:50 how should clients,
+67:52 patients as they're sometimes
+called, one or the other,
+67:55 I never know which,
+67:56 how should they process that information?
+67:58 Should they take some
+designated time afterwards
+68:01 and in an ideal world,
+68:03 take a 30 minute walk
+afterwards and think about
+68:05 the material or should they set it aside
+68:07 and come back to it?
+68:08 Of course there are constraints,
+work and family, etcetera.
+68:11 But you know we,
+68:13 there's a lot of knowledge out
+there about how to best show
+68:15 up to a workout, warm
+up for five, 10 minutes,
+68:18 then do this, etcetera
+and then the cool down.
+68:20 I mean, here, we're talking
+about hard psychological work
+68:23 aimed at bettering oneself.
+68:24 So to my knowledge,
+68:26 I've not ever seen this
+information anywhere.
+68:29 It'd be very useful to hear,
+hear your thoughts on this.
+68:32 - Yeah.
+68:33 Well, I'm not trying to duck the question,
+68:35 but I think it varies so much by person.
+68:38 So if you think about the
+first part of your question,
+68:40 I think was how to show
+up to therapy, right?
+68:42 And I think the answer would be whatever
+68:44 lets you be fully present
+when you're in therapy.
+68:47 Now for some people that's
+going to be, I show up early,
+68:50 I say it, I call myself,
+I meditate a little bit.
+68:53 I mean, that's how then
+they're present, right?
+68:54 For other people, you know,
+they just, they show up,
+68:57 walk into the room, they can
+stop another present, right?
+68:59 So it's whatever works for that person.
+69:01 So that they're really
+there, their thoughts,
+69:04 their energy is really in what's going on.
+69:06 And the same thing
+applies on the other end.
+69:09 There are people who are
+really well served by,
+69:13 going for a walk if they can,
+69:14 or sitting quietly after therapy,
+69:16 kind of putting that in order, right?
+69:17 Otherwise they lose some of it, right?
+69:19 Or like some of the ahas, right?
+69:21 Or the, oh, that's an interesting thought
+69:23 that they really need to put it in order.
+69:24 Maybe that involves taking some
+notes during therapy, right?
+69:28 For other people, they need
+to do the exact opposite.
+69:30 They need to like leave,
+not think about that at all.
+69:33 And then they can reflect on
+it later and learn from it.
+69:36 So we're so different.
+69:37 Human beings, there's
+such a diversity in us
+69:41 that there's no hard answer to that,
+69:43 but it's like being present
+when it's happening,
+69:46 then being able to sort of consolidate
+69:50 and retain what's been
+gained is most important.
+69:53 And I think we have to figure
+that out person by person.
+69:56 I mean, I try and do
+that in the work of like
+69:58 what's serving this person best.
+69:59 And sometimes we,
+70:01 sometimes it evolves and
+sometimes we talk about it,
+70:03 but it varies so much.
+70:05 - Hmm.
+70:05 - If someone were thinking about embarking
+70:07 on therapy or more therapy
+70:09 to address trauma or just
+general issues of life,
+70:12 what is the frequency that you recommend?
+70:14 I could imagine two extreme models.
+70:16 One is, okay,
+70:17 I'm going to finally tackle this trauma.
+70:19 I'm going to do therapy
+three times a week,
+70:22 but for a shorter period
+of time, six months,
+70:25 over and out versus this open
+ended model of once a week,
+70:30 typically for as long as it takes.
+70:34 - Right, right.
+70:36 I think that also varies.
+70:39 And I work with people
+in varied ways from oh,
+70:42 someone who's doing well
+70:43 and like we meet for a half
+hour every six months, right?
+70:46 To doing week long,
+70:47 hourly sessions, to
+spending three intense days
+70:51 with someone in a row, right?
+70:53 So I think as far as like
+kind of guiding principles,
+70:59 what I have found in my own life,
+71:01 'cause I value my own
+therapy tremendously.
+71:06 So I found in my own life
+and in my own clinical work
+71:09 that if it's less than once a week,
+71:11 then it's hard for us to retain really.
+71:15 We spend a lot of time
+kind of catching up, okay,
+71:18 what's happened?
+71:19 Let's get back to the place
+we were at before, right?
+71:21 Which is why I think if we're
+really going to get somewhere,
+71:23 we're not just trying to
+maintain something, right?
+71:25 Then I think once a week for an hour
+71:28 is really kind of the minimum, right?
+71:30 But more intensive work.
+71:32 It's like the more I intense it is,
+71:35 it's not linear, right?
+71:36 It's an exponential gain.
+71:37 Like we do a lot of intensive work, right?
+71:41 where someone will come
+and do 30 clinical hours
+71:44 with us over the course of a week.
+71:46 So five or six different
+clinicians, 30 clinical hours.
+71:51 And you know,
+71:53 we've found that the benefits
+of doing that are immense.
+71:55 It's like let's say a year's worth
+71:56 of therapy consolidated and
+you take well, 30 hours,
+71:60 let's say, we go almost every week,
+72:02 maybe that's 45 or 50 hours,
+72:04 but 30 hours with that kind of intensity
+72:08 is worth probably 60 hours,
+72:10 done in a different way,
+72:12 because then it's in us
+in an active way, right?
+72:15 It's in the therapist in an active way,
+72:17 it becomes very, very dynamic.
+72:19 So I think turning up the intensity,
+72:21 if there's something that
+we really need to process,
+72:24 absolutely makes sense.
+72:25 And I do that in my own life
+72:26 is something now's
+like, whoa, it's really,
+72:28 somebody is really distressing me
+72:31 and it's linking into prior trauma
+72:32 and I can see what's going on in me.
+72:33 Now I start to have
+ruminative thoughts, you know,
+72:35 with negativity, I'm like,
+I got to go more, right?
+72:38 Because I got to do that processing.
+72:40 So I can get to the place that I am,
+72:42 which is not that,
+72:43 it's not that the trauma
+has no impact on me, right?
+72:45 It' that the impact is much
+less than it was before
+72:48 the therapy and that I most often
+72:52 and more often than not
+have an ability to see
+72:55 when it's now intruding into my thoughts.
+72:57 And it's taking me away from like
+72:59 what I really think and believe,
+73:01 or being able to draw
+logic and emotion together
+73:03 and make good decisions.
+73:04 Turning up the intensity
+then absolutely makes sense.
+73:08 - This very deep, intensive
+work of 30 hours in a week.
+73:13 What brings somebody to some,
+the type of work of that sort?
+73:18 Is it a suicide risk or a
+severe addiction situation?
+73:22 I mean, how does one
+gauge how much therapy
+73:24 they ought to be doing
+and should it always be
+73:29 on the therapist to decide that frequency?
+73:34 What would bring someone
+73:36 to a situation of five
+therapists in 30 hours
+73:38 a week in one week?
+73:40 - Right, right.
+73:42 Yeah, it's usually a person
+who is really distressed
+73:46 by something whether that's,
+73:48 it's so negatively impacting their life
+73:51 or sometimes a person
+comes to realization.
+73:53 I just can't take this anymore, right?
+73:55 I'm sick of the cyclical depression.
+73:57 I got to stop having panic attacks.
+73:58 I need help, right?
+73:60 But it's usually some,
+74:02 crisis point with the idea
+of crisis in the meaning of,
+74:06 okay, something comes
+to a head and after it,
+74:08 things are going to be different, right?
+74:09 Not a crisis and things are
+going to be negative afterwards,
+74:12 but a point where, where then
+that cognitive flexibility
+74:15 comes to the fore of like,
+74:16 well, I need to do
+something different, right?
+74:18 So that's often what brings us.
+74:21 Sometimes it's other
+people pointing it out
+74:23 or somebody's had an
+intervention somewhere or yes,
+74:26 that person's been hospitalized
+after a suicide attempt
+74:29 or they've gone back to
+74:31 rehab again for the third or fourth time.
+74:33 And their life is really in danger.
+74:35 Sometimes it's that.
+74:36 And sometimes it's a person
+realizing, yeah, I just want to,
+74:39 I want to look at myself, I want
+to understand myself better.
+74:42 I know that what's going on in me,
+74:44 isn't as good as it can be, right?
+74:47 So I think people can come to it
+74:48 for all sorts of different ways.
+74:51 And I think, yes,
+74:51 I think a lot of times it
+would be the therapist to say,
+74:54 more work, more intensive
+work or can make a difference.
+74:58 But I think the person also needs to,
+75:01 take ownership, right?
+75:02 Of their own therapy and say,
+75:03 if I don't feel helped enough,
+75:05 well, I have to think about that, right?
+75:07 And talk to the therapist
+about that, 'cause it,
+75:08 maybe that therapist isn't a match, right?
+75:11 Or maybe you talk to the
+therapist and the therapist
+75:13 can change his or her approach, right?
+75:16 Or maybe you talk to the therapist
+75:18 and increase the frequency, right?
+75:19 But the idea is to be aware of it, right?
+75:22 And if one's needs,
+75:23 aren't being met to
+acknowledge that, right?
+75:26 'Cause people can get
+into a rhythm of therapy
+75:28 where it's really not helping them, right?
+75:31 But they either feel sort
+of nihilistic about it.
+75:33 Like, oh, I'm no better and
+I'm going to therapy, right?
+75:37 Or sometimes there's a sense
+that while I'm in therapy,
+75:39 so I'm kind of checking
+that box of doing something
+75:41 for myself, but it's not
+really getting me anywhere.
+75:43 And then the part of the
+brain that's controlled
+75:45 by the guilt and shame and avoidance
+75:47 thinks that's a great idea, right?
+75:49 So again, this ability
+to observe ourselves
+75:51 and like what's going on,
+75:52 am I being helped in the way,
+75:54 do I feel helped, right?
+75:56 Am I in some ways,
+75:58 even like happy that
+I'm not feeling helped.
+75:60 'Cause I don't have to face
+76:01 this thing I don't want to face, right?
+76:02 Or am I too afraid to say
+I need more help, right?
+76:05 Do we really need to look at ourselves?
+76:08 And this is where the insurance systems
+76:09 often are very difficult,
+76:10 'cause it's hard sometimes
+for a person to say,
+76:12 I need more therapy 'cause that
+may not be possible, right?
+76:16 So there are sort of negative factors
+76:18 in the world around us.
+76:19 But ultimately I think the
+answer to the question comes down
+76:22 to observing ourselves
+and taking ownership
+76:24 of like what's going on in
+us and how we're feeling.
+76:28 And then feeling that,
+76:30 that commitment to self
+or to self-care to say,
+76:32 I need to go change this.
+76:34 - And for those that
+maybe don't have the means
+76:36 or insurance or access to do even one day
+76:40 a week therapy in the journaling model.
+76:42 - [Paul] Yes.
+76:43 - Could one perhaps take an entire day
+76:47 as awful as it might seem,
+76:49 to do a lot of journaling
+and thinking and walking,
+76:51 do a self-generated intensive.
+76:54 Do you think there's utility to that?
+76:57 - I mean there could be,
+76:58 but again it depends by person 'cause
+77:00 there could also be
+something negative about that
+77:02 if it's someone who's not at the point,
+77:05 not ready for that, right?
+77:06 I mean we don't come at,
+77:08 we don't come directly at
+the trauma immediately,
+77:11 at least most of the time
+we don't do that, right?
+77:14 And we often don't explore it in depth.
+77:17 Like this idea that, oh,
+77:18 that person now has to go through
+every second of the trauma
+77:20 is actually not true.
+77:21 I mean sometimes it is, but that's,
+77:24 that's not the common situation, right?
+77:26 So more often that
+person has to acknowledge
+77:29 like the example of like
+I was sexually abused
+77:32 and have to acknowledge
+that and to, and say,
+77:34 okay, like, gosh,
+77:35 what has that done to me?
+77:36 That doesn't mean,
+77:37 well let's parse out every moment
+77:39 of like how that was and
+the terror of that, right?
+77:42 So that can lead people
+to a worse place, right?
+77:45 So, I think the idea of
+biting off small pieces,
+77:49 so to speak where a
+person is writing, right?
+77:52 Or is talking.
+77:53 But I think if one is writing,
+77:54 it is good to communicate
+with another, right?
+77:57 Another trusted person.
+77:59 And if there's not someone
+in one's personal life,
+78:02 there are clergy members,
+78:03 even if one isn't a affiliated
+with an organized religion,
+78:06 you could probably go places
+78:07 and get clergy to want to help you, right?
+78:10 I mean, there are people out there
+78:11 who want to help other people.
+78:12 So we say, what if someone
+has no one, I mean,
+78:15 almost never do we have
+no one here, right?
+78:17 'Cause we could probably go find someone,
+78:20 but we need to kind of
+take that in pieces.
+78:22 So there's some risk like trying
+to do the intensive thing,
+78:25 you know, on one's own.
+78:27 And that's where I would put in,
+78:30 if a person's having suicidal thoughts
+78:31 or even thoughts of death,
+of not wanting to be alive,
+78:34 I don't deserve to be alive.
+78:35 I mean, these are warning
+signs for really getting help.
+78:37 So there are some signs that say, hey,
+78:39 don't try and do that on your own, right?
+78:41 Go try and find a resource.
+78:42 And it's things that get to
+that level of severity of,
+78:46 and often a person knows that.
+78:47 I mean, am I in a place where I know
+78:49 I'm not healthy
+78:50 and I'm having kind of scary thoughts,
+78:54 then we need,
+78:55 that's a person who
+really shouldn't be doing
+78:56 that on their own.
+78:57 - Great, thank you for that.
+78:58 - Yeah, you're welcome.
+78:59 - So we've been talking
+a lot about talking.
+79:01 - Huhm.
+79:03 - And now I'd like to talk a
+little bit about chemistry.
+79:06 - Yes.
+79:07 - Drugs.
+79:07 - [Paul] Yes.
+79:09 - So maybe first we could
+talk prescription drugs.
+79:12 I mean you're a psychiatrist,
+so you're approved to,
+79:14 and presumably do prescribe
+medication where appropriate.
+79:18 I mean, this is a vast
+landscape of course.
+79:20 We've got ADHD and I should just tell you,
+79:23 I get more questions about
+ADHD and the drugs related
+79:26 to ADHD and dopamine than any
+other topic, any other topic.
+79:31 So there's ADHD, there's
+OCD, there's depression,
+79:35 there's antidepressants and so forth.
+79:39 Is there some way that we can,
+79:41 wrap our arms around all of that
+79:43 as a way of waiting into this,
+79:45 this drug question and just address,
+79:49 how does one decide when
+medication is useful?
+79:51 Because in the end,
+79:53 the dissection tool that the psychiatrist
+79:55 or therapist has is language.
+79:57 And at some point,
+79:58 one has to make an assessment
+about dopamine or serotonin
+80:01 or whether or not a given drug would help.
+80:03 And most therapies,
+80:06 I believe don't involve putting
+someone in a brain scanner.
+80:09 And to my knowledge,
+80:11 there still is not a very
+good blood test to assess,
+80:13 oh, is this person's dopamine low or high,
+80:15 correct me if I'm wrong.
+80:16 And ultimately that,
+80:18 and I know there are companies out there,
+80:19 so I'm not trying to
+undermine those companies.
+80:21 But if I happen to do
+that in this statement,
+80:22 if you take a blood test
+and find that your serotonin
+80:24 metabolites are low,
+80:27 my understanding is it's
+possible that you are too low
+80:29 in serotonin in the brain,
+80:31 but that's a very indirect window
+80:32 into what's really going on.
+80:34 So how does,
+80:36 how do you think about
+prescription drugs in the context
+80:40 of treating trauma and other
+conditions and then maybe
+80:44 we'll drill into some of the
+more specific conditions?
+80:46 - Sure, I mean,
+80:48 I would first comment that
+right there aren't tests
+80:50 for these things.
+80:52 And I think the tests for metabolites,
+80:53 I mean, things are so different.
+80:55 By the time, what we're talking
+about has been metabolized,
+80:58 often to some very significant extent.
+81:00 Left the brain,
+81:01 now it's in the peripheral blood
+81:02 that we really don't
+learn from that, right?
+81:05 I think that we tend to over
+utilize medicines in this
+81:09 country because we have
+a healthcare system
+81:14 that often that's so based
+on throughput that we want to
+81:16 polish the hood when there's a
+problem in the engine, right?
+81:18 So we overutilize medicines
+often as an end point, right?
+81:22 Oh, we're going to make that
+person's depression better
+81:24 with an antidepressant.
+81:25 Well, I mean maybe, right?
+81:27 But most of the time for
+the person's depression
+81:31 to really get better and stay better,
+81:32 they need to unravel what's
+driving the depression, right'
+81:37 So the first step is I think
+81:38 they're cut two steps to it, right?
+81:40 The first assessment step is,
+81:42 is there a diagnosis that,
+81:46 that the vast majority of the time,
+81:47 if not sometimes, all the time,
+really warrants a medicine?
+81:51 So the bipolar disorder, OCD, ADD, right?
+81:55 These are diagnoses that we,
+81:57 we understand more about
+them and what's going on
+81:60 in the brain and how medicines
+can treat or stabilize them,
+82:04 which doesn't mean the
+medicine is necessarily,
+82:06 it's not a substitute for therapy, right?
+82:09 But sometimes the medicine and
+therapy can go hand in hand.
+82:11 So for OCD, for example,
+warrants therapy, but it almost,
+82:16 not always, but it almost
+always warrants medicine too,
+82:19 so that you can ease the
+systems that are making
+82:21 the rigidity and the
+repetition in the brain.
+82:24 So the first kind of branch point can be,
+82:27 what is the diagnosis?
+82:28 What is the level of severity, right?
+82:30 And I think that's very,
+82:31 very important where I
+think it's a little more,
+82:34 maybe even interesting is using medicines
+82:40 to help the person engage in the therapy
+82:43 as productively as possible.
+82:45 And here's where I think we're so limited
+82:49 by how we categorize medicines
+82:50 and this sort of pharmaceutical
+82:54 insurance driven medical system
+82:57 we have that I think throws
+us off in tremendous ways.
+83:02 So you think about how
+medicines are categorized,
+83:04 so antidepressants.
+83:06 And the vast majority of people who are
+83:08 helped by antidepressants,
+83:09 they're not, they don't have
+83:10 clinically severe depression, right?
+83:12 Those medicines create more
+distress tolerance in us, right?
+83:17 And if you think about
+how helpful that can be,
+83:19 if you're going to go,
+83:20 now you're going to do
+something difficult, right?
+83:21 You're going to bring that
+trauma or the stressors
+83:24 to the surface and you're going to process
+83:25 and you're going to try
+and make life change.
+83:27 If we can make more
+distress tolerance in us,
+83:30 that can be so, so much better, right?
+83:33 And think about the category
+of medicines that are called
+83:35 antipsychotics, which really
+puts people off, right?
+83:39 But most of the prescriptions
+for antipsychotics
+83:42 are not for psychosis, right?
+83:44 And there are ways in which
+low dosing of some of those
+83:47 medicines can help intervene
+in negative pathways, right?
+83:52 In pathways that are about distress.
+83:55 And sending out those tendrils
+83:56 of neurons that are about hyper vigilance
+83:60 and avoidance, right?
+84:01 In in our brain.
+84:01 And we can often get at that.
+84:03 And if you can improve
+someone's distress tolerance
+84:06 and you can use medicines
+84:07 that take away what clinically
+is rumination, right?
+84:12 Not the standard meaning of that word,
+84:13 but the clinical meaning of it,
+84:15 where there are distress
+centers in our brain
+84:17 that are overactive.
+84:19 And then we get stuck in these
+maladaptive negative pathways
+84:22 where we think about something
+over and over and over again,
+84:25 with no real chance of solving
+it because that's not what's
+84:28 going on inside of us.
+84:30 So medicines can help that,
+84:32 but we have to have some flexibility
+84:34 around their conception
+84:36 and the modern medical system
+of like 15 minute visits,
+84:40 to a psychiatrist that are weeks apart.
+84:42 I mean, I don't understand
+how that goes well, right?
+84:46 In the vast majority of times,
+84:47 I think it doesn't go well
+because it's not enough time
+84:50 to do the therapy, even
+generate the understanding.
+84:54 So then medicines get
+thrown into the person.
+84:55 This is how,
+84:56 we use, I think approximately
+five times as much medicine,
+84:60 I think across the board as say
+the Dutch population, right?
+85:03 Then you think, well,
+why is five times more,
+85:05 is a lot more medicine, right?
+85:08 And you know, they have
+a healthcare system
+85:10 and a cultural system that to
+the best of my understanding
+85:13 is more rooted in taking
+responsibility for oneself, right?
+85:16 So if a person comes in and
+cholesterol is high, right?
+85:20 The first order of business is,
+85:22 hey, you could take better
+care of yourself, right?
+85:23 Like this person really needs to lose
+85:25 some weight exercise more, right'
+85:27 They're not just jumping to like,
+85:28 let me give you a medicine and you know,
+85:30 and shift you through
+the healthcare system
+85:32 and out the other side of the door, right?
+85:34 And the same thing is
+true in mental health,
+85:38 and I'm not trying to be critical
+85:40 to the psychiatrists or the
+nurse practitioners or people
+85:43 who are practicing in that way,
+85:45 because oftentimes there
+is no choice, right?
+85:47 If they're working in a
+healthcare system that,
+85:49 that the standard is highly
+spaced or spaced apart,
+85:55 15 minute visits, what
+alternative is there, right.
+85:58 But to look at, okay,
+85:60 I'm going to use medicines
+because I don't have another
+86:02 tool to bring to bear.
+86:04 So I think the healthcare system
+and its focus on throughput
+86:07 and it's short term talk about,
+86:08 we talk about short term response, right?
+86:10 Short term soothing at the
+expense of long-term health.
+86:14 And I think that is the metaphor for,
+86:16 that applies to our
+healthcare system, right?
+86:19 Where if we,
+86:21 if we are going to try and
+treat a symptom in a short term,
+86:23 we're going to do it in a 15 minute visit,
+86:25 that we're going to do it in a way
+86:27 that maybe it soothes a symptom,
+86:28 maybe it doesn't, but it
+does not get at the problem.
+86:32 We need to invest more
+resources to get at the problem
+86:35 and I think that's
+where a sort of protest,
+86:38 if people, as a society, we say,
+86:40 look, we don't like the way
+our healthcare is going.
+86:43 Like, we need more focus
+on what the actual problems
+86:45 are that yes,
+86:46 we would spend more money,
+86:48 to treating people and
+taking care of people
+86:50 'cause it's more human time,
+86:52 but ultimately about less
+suffering, less death, right?
+86:56 And ultimately more productivity.
+86:58 I think as an economy,
+86:59 we would save so much money
+if we spend money on the human
+87:03 aspects of mental healthcare,
+87:05 because people would be more functional.
+87:07 They're spending less time
+in the hospital, right?
+87:09 They're more productive
+when they're working.
+87:12 There's less entry into the
+criminal justice system.
+87:16 So I think medicines get overused
+87:19 in part for systemic reasons,
+87:21 in large part, for systemic reasons.
+87:23 And also for some of these
+categorization reasons,
+87:26 oh, that person meets
+some technical criteria
+87:29 for depression.
+87:29 We got to give them this medicine
+instead of really thinking,
+87:31 wait, what's going on in this person.
+87:34 And I see this over and over again.
+87:35 I see one who is on seven medicines
+87:37 and they're on seven medicines
+87:39 to treat seven different symptoms.
+87:40 And now they have side effects
+87:41 from all those seven medicines.
+87:42 Maybe two of them are to
+treat the side effects
+87:44 from the other five, right?
+87:47 And that's bad, right?
+87:48 And if you really get at
+what's going on in them,
+87:51 now they're doing much better
+87:53 and maybe they're on two medicines, right?
+87:55 So I dunno if that's a
+helpful answer to that.
+87:58 - It is, it's a very helpful answer.
+88:00 I mean, I think at least in the spheres
+88:03 that I run these days,
+88:04 I hear a lot of negative
+statements about antidepressants.
+88:06 I think, I'm old enough to remember
+88:09 the book, "Listening to Prozac."
+88:12 I remember when Prozac and its
+88:14 and things like it
+first started showing up
+88:16 and the excitement.
+88:17 And then nowadays I hear more
+about the problems with all
+88:20 these drugs and maybe that's just,
+88:22 'cause I have arms in
+the, both the scientific,
+88:25 but also in the kind of wellness community
+88:26 where people think a lot
+about behavioral change.
+88:28 Fortunately I think
+that's that they do that.
+88:31 But of course these
+drugs, as you mentioned,
+88:33 can have enormous utility as well.
+88:35 - [Paul] Yes.
+88:36 - I'd like to just pick up on one theme
+88:38 that I haven't heard a
+lot about anywhere else,
+88:40 which is the short term versus
+88:41 the long term use of these drugs.
+88:43 'Cause I could imagine,
+88:45 someone feeling like they're
+finally going to tackle something
+88:48 that's been inside them
+for a long time either
+88:50 because they're really struggling
+88:52 or because they're just done with
+88:54 not working it through
+88:58 and they decide to start a medication
+89:01 that would give them higher
+levels of distress tolerance
+89:04 for a short while.
+89:06 I mean, is there anything to say
+89:08 that someone couldn't take a
+properly prescribed medication
+89:12 for a week or for the first
+three months of the work?
+89:16 - Yes.
+89:17 - And then know that they can come off it
+89:18 because I think that the black
+and white model of, okay,
+89:20 you're either going to start
+this drug and stay on it forever
+89:22 or be taking some drugs forever.
+89:25 - [Paul] Right.
+89:26 - Or you're not going to take anything.
+89:27 I mean, that just seems to,
+89:28 life doesn't have,
+89:29 does life have to work that way?
+89:31 - [Paul] Right.
+89:32 Is there a short term use
+that can be effective?
+89:34 - Yeah, absolutely, yes.
+89:35 In American medicine we are
+so much better at starting
+89:39 medicines than we are at
+taking them away, right?
+89:43 And part of that I think
+is driven by such a strong
+89:46 presence of the pharmaceutical industry
+89:48 and the pharmaceutical industry
+89:49 does a lot of very good things, right?
+89:53 But you know,
+89:54 there's such thing as too
+much of a good thing, right?
+89:57 And then as a society, when
+something seems positive,
+90:00 this I think also is human nature.
+90:02 We can overinvest in it, right?
+90:04 So you think about when Prozac
+and those kinds of medicines
+90:07 came out, they were safer medicines,
+90:09 they're billed as antidepressants
+and the thought was,
+90:11 well, they're going to
+fix depression, right?
+90:13 And it's not how that works, right?
+90:16 So if we look at them as tools, right,
+90:19 then we can deploy them
+sometimes for the longer term
+90:22 'cause sometimes that's necessary.
+90:24 But absolutely for the
+shorter term, absolutely.
+90:28 If we thought of Prozac and
+those kind of medicines,
+90:31 not as, oh they're
+antidepressants, we think, look,
+90:34 what they do is they,
+90:36 they seem to make there be
+more serotonin in certain
+90:39 circuits that are important
+for mood regulation,
+90:43 anxiety regulation, distress tolerance.
+90:46 So those medicines can
+really help somebody
+90:48 if they're very severely depressed
+90:50 and we want to sort of
+get them feeling better.
+90:52 They can also help someone if
+they could use more distress
+90:56 tolerance in a discrete
+period of time, right?
+90:59 When we think about them that way,
+91:00 we think about them as
+tools that we could apply
+91:03 for short term or long term.
+91:05 We don't see them as fixes, right?
+91:08 And we don't see them as then substitutes
+91:10 for the human to human work
+91:12 that needs to be done.
+91:13 I mean, I've been sort of in my training
+91:16 at times in healthcare systems
+91:18 and I've seen in many other circumstances
+91:20 that look at medicines as
+answers and this idea that,
+91:24 that person is a, and a lot of times
+91:26 there'll be a number, right, right?
+91:28 And the number is the diagnosis
+91:30 and that number gets this medicine.
+91:32 And I'm not sure we could
+be more misguided than that
+91:36 and that's what leads to adding
+medicines, adding medicines,
+91:38 it's not working.
+91:39 Of course it's not working,
+91:41 because no one's really paying
+attention to what's going on.
+91:43 So add more medicines and then
+medicines for the medicines.
+91:45 And I mean, we know this is true.
+91:47 We know this is true,
+91:49 but we haven't had the
+wherewithal as a society
+91:52 to say like with a lot
+of things in society,
+91:54 to say like this isn't okay, right?
+91:56 I mean, we need more.
+91:58 Like give these people
+who are trying to help us.
+91:59 They need more latitude to help us.
+92:01 We need more human to human contact
+92:04 to get at what's really going on, and yes,
+92:06 that's an investment of
+time and energy and money
+92:09 in the short term and
+sometimes that's money
+92:11 from the systems, right?
+92:13 But if we do that, my
+goodness, look at the,
+92:15 look at the payoff of that.
+92:19 - What is your thought about anxiety
+92:22 and ADHD as a separate phenomena,
+92:25 in terms of medication.
+92:27 Again, ADHD is the thing
+92:30 that seems to come up most in questions.
+92:32 I can't tell you the number
+of especially students,
+92:35 but also young working professionals
+92:38 and even people who are
+92:40 outside those categories
+who are interested or taking
+92:47 Ritalin, Adderall, Modafinil
+or Armodafinil or Vyvanse,
+92:51 because they seem to
+struggle focusing without it.
+92:54 Or, and I don't know,
+92:55 'cause I'm not one of those individuals,
+92:57 or because they seem to just
+like how well they can focus
+93:02 when they do take those compounds.
+93:05 And so my understanding is
+these compounds mainly increase
+93:07 dopaminergic transmission in the brain,
+93:09 also adrenaline, epinephrine in the brain.
+93:12 So they're more or less stimulants.
+93:14 They look a lot like, at least chemically,
+93:15 they look a lot like
+cocaine and amphetamine,
+93:17 although they're not quite
+cocaine and amphetamine.
+93:20 So should we be concerned about this?
+93:22 Is this a different sort of epidemic?
+93:26 Can these drugs be used to train the brain
+93:28 to focus and then people can
+withdraw from these drugs?
+93:31 I mean, I think this is a huge topic
+93:33 and one that maybe warrants
+its own episode entirely,
+93:37 but as long as we're on the topic,
+93:38 what are your thoughts
+about medication for ADHD?
+93:40 - Sure, I think medication for ADHD
+93:43 can be extremely effective
+93:45 and the studies show us that, right?
+93:48 They show us that if there is ADD,
+93:51 then medication for ADD,
+93:53 is very, very helpful and
+that's true in youths,
+93:56 it seems to be true if adults
+have adult ADHD or ADD,
+94:01 we kind of know that's true,
+94:04 but all attention deficit
+94:05 is not Attention Deficit Disorder, right?
+94:08 And there we go to the
+reflexive 15 minute visits,
+94:12 throw medicines at things, right?
+94:14 Attention deficit can come
+from many, many places.
+94:18 And one of them is anxiety, right?
+94:20 There's so many other reasons
+depression affects attention,
+94:24 poor sleep affects attention,
+94:25 poor diet can affect attention,
+94:27 stress in life can affect attention.
+94:30 So, and, and certainly trauma.
+94:32 And the thing,
+94:33 the problems that trauma spins
+off can affect attention.
+94:36 So this is really the,
+94:37 this is really the truth that
+while teaching once about
+94:41 medicines and pharmacology,
+94:43 I was frustrated about how
+the answer to everything
+94:47 was like, what medicine do we use?
+94:48 What medicine do we
+use, as opposed to like,
+94:50 this is just one piece of the puzzle.
+94:52 And I told an anecdote, which,
+94:54 I think it was a clinical anecdote,
+94:56 like what do you think is going on?
+94:57 And I think that if I
+told that to, I dunno,
+95:02 middle school students or something,
+95:03 they would probably say,
+95:04 you just told a story of a
+person with a rock in their shoe,
+95:07 which is what I, the story
+95:09 that I was actually telling, right?
+95:12 But several people I was talking to,
+95:13 they're physicians, right?
+95:15 ADD, right?
+95:17 It's like, no,
+95:18 every time the person
+steps down the rock hurts
+95:19 and they're not able to
+maintain attention, right?
+95:22 Like that's what's going on.
+95:23 But we're so programmed
+to think about medicines
+95:27 and inappropriate use of
+ADD medicines, as you said,
+95:30 there's dopaminergic impact.
+95:32 There's epinephrine,
+norepinephrine impact.
+95:35 We're affecting what are called
+95:37 prefrontal alpha 2 receptors
+95:37 that like really need to be
+helped if there's real ADD
+95:41 but if there isn't, that
+is not a good thing to do,
+95:45 which is why it is quite fascinating
+95:47 that when people have ADD,
+95:49 they tolerate generally
+stimulants very well,
+95:52 without the other problems
+that can come of stimulants.
+95:55 And again, I don't know, I
+don't claim to know why that is,
+95:58 but we see that phenomenon.
+95:60 But when people are being treated for ADD
+96:03 and they don't have ADD,
+96:04 which sometimes they
+know they don't have ADD,
+96:06 but the stimulants make
+them function better.
+96:08 So they go to somebody
+and get the stimulants.
+96:10 That's not a good thing to do, right?
+96:12 'Cause stimulants, when
+they're not needed over time,
+96:15 they do affect our physical function.
+96:17 They affect our judgment, right?
+96:19 There are a lot of negative
+things that come from that.
+96:21 They can affect the
+vigilance inside of us.
+96:24 So, yes, it's a valid diagnosis,
+96:27 but it gets made when it's
+not present very often,
+96:31 which we see with a lot of diagnoses
+96:32 that you can throw medicine at.
+96:34 We see the same thing
+with bipolar disorder.
+96:36 True bipolar disorder
+is extremely important
+96:38 to utilize medicines effectively,
+96:41 but how many people are
+diagnosed with bipolar disorder
+96:43 who have, they absolutely
+don't have bipolar disorder,
+96:47 but it can be a catchall diagnosis
+96:51 because there is in a sense,
+96:52 "something to do for it," right?
+96:54 And you can throw medicine at it, right?
+96:56 So I mean, what do we expect, right?
+96:58 If we have a healthcare
+system where you get 15 minute
+96:60 visits with your psychiatrist,
+97:02 of course we're going to
+throw medicines at everything.
+97:03 And then the training paradigms
+97:05 are going to look at it through that lens.
+97:07 And then very often again,
+97:09 I give the example of seeing
+somebody on seven medicines.
+97:12 I mean the first thought I
+have is how many of those
+97:14 medicines are actually counterproductive?
+97:17 And a lot of the time it's not like, oh,
+97:19 every now and then one
+is counterproductive.
+97:21 No, that's the case.
+97:23 That's the case a lot of the time.
+97:24 And again, I come back to,
+97:26 if we're not putting thought into it,
+97:29 what other result would we expect?
+97:32 - Thank you for that answer.
+97:34 I'm very curious what
+constitutes negative effects
+97:37 of stimulants.
+97:38 So if somebody's taking
+Adderall or Ritalin in order
+97:41 to work longer hours or focus
+97:43 because they have attention deficit,
+97:45 but not necessarily ADHD.
+97:47 And again, I'm not
+recommending anyone do this.
+97:49 I've just heard the numbers
+that have come back at least
+97:51 from surveys and discussions
+97:53 with colleagues at Stanford and elsewhere,
+97:55 other college campuses that
+upwards of 75% of college
+97:59 students use semi
+regularly, these drugs off,
+98:02 not by prescription, just
+to study and to learn.
+98:05 - [Paul] Yes.
+98:06 - I can imagine sleep
+issues because people,
+98:08 because these are stimulants,
+98:10 what sorts of other issues
+can they create for people
+98:13 problems that they can create?
+98:14 - Sure, I mean,
+98:15 I think a touchstone maybe
+98:17 that's running through
+our conversation, right,
+98:19 is prioritizing the short term benefit
+98:22 over solving a long-term problem, right?
+98:25 Which we might say is a human tendency
+98:27 and we see it across the
+topics that we're discussing.
+98:31 So, short-term use of stimulants.
+98:33 Sure, people are more alert.
+98:34 They can stay awake more,
+98:36 they can study more intensely and longer.
+98:38 Okay, there's some
+short-term benefit of that,
+98:39 over there, even there,
+there can be problems, right?
+98:43 But we can say,
+98:45 let's just say for sake of
+argument that in the short term,
+98:47 there's something to be
+gained by doing that, right?
+98:50 But oh my goodness,
+there's so much that is,
+98:53 there's so much risk to that, right?
+98:55 And how many times have I seen someone
+98:57 who they're doing that
+98:58 and they're just doing
+that to study, right?
+99:00 And now they're addicted
+to the amphetamines
+99:03 and their behavior changes
+and they don't know it.
+99:06 Talk about shifting our brain
+towards a more defensive,
+99:10 sort of suspicious, outward look,
+99:13 view of the world that
+we see a lot of that.
+99:16 So we see judgment impairment,
+99:19 we see heightened levels of anxiety.
+99:21 We see more impulsivity
+in decision-making.
+99:24 And sometimes we,
+99:26 it can get to the point
+of seeing Frank psychosis.
+99:28 Now, that's not common,
+99:30 but have I seen young people
+99:32 who've done exactly what
+you're describing, right?
+99:34 They're using Adderall or
+they're using Ritalin to study.
+99:37 And then I see them when they're
+coming into the hospital,
+99:40 they're screaming about how
+someone's trying to hurt them.
+99:43 Boy, it's the worst case scenario,
+99:46 but it shows like that's
+where that can go.
+99:48 And how much is there between the,
+99:50 oh, I'm just using it to
+study and that severe,
+99:53 outcome that is actually
+quite negative for a person
+99:57 and it might change how they think
+99:58 about that friendship or
+that relationship, right?
+100:00 A lot negative happens
+when we change our brains
+100:04 without an ability to see like,
+100:05 what is it actually doing to us?
+100:07 So, which is part of my whole
+theme about trauma, right?
+100:10 It changes our brains and
+we don't know it, right?
+100:12 Well the same can be,
+100:15 the same is often true of
+amphetamines used inappropriately.
+100:18 It shifts our brain.
+100:20 And we don't realize that we're
+a little bit more impulsive
+100:22 in our decision making, a
+little bit less trusting.
+100:25 These are significant negative things
+100:27 that if we don't know it,
+100:28 the person will just say, yeah,
+100:30 oh, I'm just using it to study.
+100:31 I'm using it to work more.
+100:32 That's not, you know,
+100:34 that's not without it's
+high level of risk.
+100:38 - What are your thoughts on cannabis?
+100:40 I've said it many times on this podcast
+100:42 before and I'll say again,
+100:43 I feel fortunate that I've
+never really been attracted
+100:45 to alcohol or drugs of any kind ,
+100:49 so much so that if all the
+alcohol and all the marijuana
+100:52 and all the cocaine
+amphetamine disappeared,
+100:56 I wouldn't notice any
+change in my life, right?
+100:59 And I feel lucky in that way,
+101:00 'cause I know a lot of people feel
+101:03 an attraction to these things
+101:05 that it is almost a gravitational force.
+101:06 - [Paul] Yes.
+101:06 - From their first drink, they just feel,
+101:08 I once heard it described in this,
+101:10 I think it was an Augusten
+Burroughs book, "Dry"
+101:12 where he was an alcoholic.
+101:13 He said that the first drink he had,
+101:15 it felt like this magic elixir
+101:17 that meshed with the
+physiology of his blood
+101:20 in the most seamless way
+101:22 and as I was reading this, I thought,
+101:23 oh my goodness, first of all,
+101:25 that's the most foreign experience
+101:27 for me in terms of alcohol.
+101:29 And second gosh, that must be terrible.
+101:32 And you can,
+101:33 but at the same time you
+could really understand
+101:34 why someone would be drawn to that.
+101:36 - Yes.
+101:37 So cannabis nowadays is legal
+101:39 or decriminalized in
+many areas of the U.S.
+101:42 A lot of people seem to use the argument,
+101:47 it's better than drinking
+101:50 or they only do it for
+sleep or anxiety management.
+101:55 I'm not looking to demonize
+or support the cannabis.
+101:58 So what are your thoughts about cannabis
+101:59 for anxiety management, depression?
+102:01 And maybe even for ADHD for that matter.
+102:04 Sure.
+102:05 - If I could make an
+alcohol comment, right?
+102:08 The number of times I've seen alcohol
+102:10 like having been a good idea for coping
+102:12 with something approaches zero, right?
+102:15 Like the alcohol for
+coping is just never good.
+102:19 And there's an additional risk
+factor that there's certain
+102:22 genetic profiles where people
+respond strongly to alcohol.
+102:26 Like, as you're saying, it's not just,
+102:28 oh, there's a little bit of
+short term relief of distress,
+102:31 but there's this sort of euphoric response
+102:33 and those genetics,
+102:35 we don't understand them completely.
+102:36 They seem to be in Northern
+European populations,
+102:40 more prevalent as you head
+west in Northern Europe.
+102:42 So we understand where risk
+factors are demographically,
+102:46 but we can't pinpoint
+that for any one person.
+102:48 And there's a tremendous risk of that,
+102:50 when a person responds so
+strongly to alcohol or habituates
+102:53 coping to alcohol.
+102:56 Cannabis is a little bit
+of a different story.
+102:58 I mean, how I have seen that play out,
+103:01 and again, this isn't
+coming from any expertise
+103:03 around the neuro the
+neuropharmacology of it,
+103:06 like how is this really
+working in the brain?
+103:08 But it comes from an observation
+103:10 that what it seems to do is
+to narrow our attentional
+103:14 perspective, right?
+103:15 So it's why people will
+say, well, they want to,
+103:17 they want to use cannabis
+103:18 before like watching a movie with friends
+103:20 or something, right?
+103:21 And, and I think, okay,
+103:22 I think why people are doing that
+103:24 is because our cognitive spectrum narrows.
+103:27 And then instead of worrying
+about that thing at work
+103:29 or that relationship issue,
+one can just be present, right?
+103:33 It gates out other
+attentional intrusions, right?
+103:36 So in some ways, I mean,
+103:38 I've absolutely seen it
+be helpful to people.
+103:41 I mean, it's been legalized
+in Oregon, which is where my,
+103:44 I spent a lot of my time
+103:45 and it's not where all of my practice is,
+103:48 but what I have seen is
+it is at times helpful,
+103:50 safe around sleep, right?
+103:52 Because a person can gate
+out other intrusive thoughts
+103:54 and they can just relax and go to sleep.
+103:56 But there can be another side of that too,
+103:59 that at higher levels of distress,
+104:01 at higher levels of tension,
+104:03 what it can do is narrow the focus
+104:06 of cognition to the thing
+that is negative, right?
+104:10 So the idea that, oh, like,
+oh, this is a treatment for,
+104:13 depression, anxiety,
+trauma, is not true, right?
+104:17 Can it be helpful under
+certain circumstances?
+104:20 Like I think the answer to that is, yeah.
+104:21 I mean, I know the answer to that is yes.
+104:23 'Cause I've seen it play
+out clinically that way,
+104:25 but think it can also be harmful too.
+104:27 So there, again, like
+anything that has any power,
+104:30 power to influence our brains,
+104:32 we want to be thoughtful
+and careful about it.
+104:34 I mean, do I think that
+it's safer than alcohol?
+104:37 Yes, I mean, I mean, like we,
+104:38 we so clearly see that.
+104:40 Does that mean?
+104:41 Or it's just uniformly safe?
+104:42 No, right.
+104:43 So we want to be respectful of anything
+104:46 that can change how our brain is working
+104:48 and I think that includes,
+104:49 certainly includes alcohol.
+104:50 And I think it certainly
+includes cannabis too.
+104:54 - I'd love to talk about
+psychedelics for two reasons.
+104:58 One, there seems to be a
+tremendous amount of interest
+105:01 in psychedelics as a
+therapeutic clinical tool.
+105:05 I know there's also recreational
+use and I'll just preface
+105:07 all this by saying that
+my stance is we absolutely
+105:12 know for sure that these
+are controlled substances,
+105:15 they're illegal to possess,
+105:16 sell or use in most of the country.
+105:19 There are few areas where
+it, they are decriminalized.
+105:22 - [Paul] Yes.
+105:23 And psychedelics is a
+broad category, of course.
+105:26 And we can touch on some of
+the different, different ones,
+105:30 but whereas five years or so,
+105:32 five years ago or so I
+was truly afraid to say
+105:35 the word psychedelics in
+any kind of public venue,
+105:38 there are laboratories at
+Stanford working on ketamine,
+105:41 psilocybin, MDMA, mostly in animal models.
+105:46 There's terrific work going on
+105:48 at Johns Hopkins University
+School of Medicine,
+105:50 Matthew Johnson's Lab,
+105:52 and others looking at the
+clinical applications,
+105:54 mainly of high dose psilocybin and LSD.
+105:56 There's the maps trials with MDMA.
+105:58 - [Paul] Yes.
+105:59 - So nowadays it's safe
+for an academic like me
+106:02 to say the word psychedelics.
+106:03 And I'm, I'd love to
+approach this question
+106:05 of psychedelics from a place
+106:07 of true exploration and curiosity.
+106:09 But with the preface that
+we're talking about this
+106:12 in a legal clinical setting.
+106:15 - [Paul] Yes.
+106:16 - And the legality is something
+that's now in process.
+106:19 I don't think it's completed,
+but that's my understanding,
+106:22 but there are trials.
+106:24 You can go to clinical
+trials.gov and put in MDMA,
+106:29 and you'll see a bunch of clinical trials
+106:31 that are happening in
+the recruiting subjects.
+106:34 So I think it's safe to
+have the conversation now,
+106:37 and I'd love your thoughts
+about psychedelics.
+106:39 Maybe we could start
+with psilocybin and LSD
+106:44 as a broad category of drugs,
+106:45 that at least my
+understanding is they touch on
+106:47 mainly the serotonin system,
+106:49 some specific receptor
+activation and modulation,
+106:54 tend to change notions of space and time,
+106:56 adjust internal state.
+106:58 Maybe we would start there.
+106:59 - [Paul] Yes.
+106:60 - And then maybe venture
+into some of the other ones.
+107:01 So what are your thoughts on
+these drugs for therapeutic
+107:03 potential also potential
+hazards, etcetera.
+107:08 - Yeah, I think if we look
+at the true psychedelics,
+107:10 so psilocybin and LSD, right?
+107:12 Because ketamine and MDMA,
+107:14 they're different categories of medicine.
+107:16 They're these sort of novel
+tools to bring to bear.
+107:19 But if we start with psilocybin,
+LSD, true psychedelics,
+107:23 I think why it is,
+107:25 why they have gained so much momentum over
+107:28 the last several years is
+because the data coming
+107:32 from the labs and the academic centers
+107:36 is so powerfully positive.
+107:38 And as someone who's,
+107:39 I'm interested in anything
+107:41 that's potentially helpful, right?
+107:43 And I want to learn and understand that
+107:45 because a lot of things that
+are potentially helpful,
+107:48 you know, you go and look at the data
+107:48 and you see that that's not
+helpful, that's harmful.
+107:51 I think what we have
+seen with psychedelics
+107:55 is that they're so helpful, right?
+107:57 And the trials are bearing that out.
+107:59 And of course these are
+used in professional hands
+108:01 and with the right kind of guidance
+108:03 are extremely powerful tools,
+108:04 but used in the right way
+108:07 by someone who knows how to utilize them
+108:09 in the right setting can have
+an immense positive impact.
+108:13 And that's why I think
+108:15 that the thought is there
+across people and more and more
+108:18 people feel comfortable saying
+it and talking about it,
+108:21 I mean we're in the state of Oregon now
+108:23 where the thought is,
+108:25 we're moving towards
+legalization of psilocybin
+108:27 early in 2023.
+108:30 And it's part the new data, right?
+108:32 And how it meshes with
+the older data, right?
+108:35 How it meshes with data
+from the 60s and 70s
+108:38 that showed such a strong, powerful impact
+108:40 of these medicines.
+108:41 And I have a whole set of
+thoughts about what's happening
+108:44 there and they're just
+their conjectures, right?
+108:47 But my read of, you know,
+108:49 as best I can try and
+understand the neuroscience
+108:52 and the clinical applicability
+and the changes is,
+108:57 what happens is we see less communication
+108:60 or less chatter in the outer
+parts of the brain, right?
+109:03 the the outer parts of the cortex.
+109:05 And I think that as human beings,
+109:08 we sort of glorify the parts
+of the brain that only we have.
+109:13 I mean, certainly in my growing up, right?
+109:15 I mean, what did I learn?
+109:16 Even if you think about like,
+109:17 learning about the brain
+in high school, right?
+109:19 I learned that like, wow,
+109:20 we're great as humans
+'cause we have language
+109:22 and other animals don't
+109:24 and we can use tools and
+like aren't we so great
+109:27 because we have this part of
+the brain that other animals
+109:29 don't and it lets us function, right?
+109:33 Okay, there's some truth to that.
+109:35 That we can do things others can't do.
+109:40 But we get lost often in the
+outer parts of the cortex,
+109:43 which I think are about survival, right?
+109:46 So we come back to the things you
+109:48 and I talked about early on of like,
+109:50 why are these trauma
+mechanisms in us, right?
+109:51 So like so much of what's going on
+109:53 in our brains is about survival.
+109:55 And I think living so to
+speak in the cortex, right?
+109:59 And the outer part of the brain
+110:01 is consistent with a focus on survival.
+110:04 So if you think that's where language is,
+110:05 that's where vision is,
+110:06 that's where executive function is.
+110:08 So planning and task execution,
+110:11 so much of that is about making our way
+110:14 in the world around us.
+110:16 So we tend to glorify
+that and think, well,
+110:18 that's in a sense where
+our existence is, right?
+110:21 And I believe that is not true, right?
+110:24 And again, can I say that for
+sure, of course not, right?
+110:27 But my read of 20 years
+of doing clinical work
+110:29 and thinking about all sorts of medicines
+110:31 and thinking about the psychedelics
+110:34 in a lot of depth,
+110:36 I think that what they do is they take us
+110:38 out of the cortex, right?
+110:39 Because that's where we
+run into these problems.
+110:41 That's where we bounce
+things over and over again
+110:43 that the distress centers deepen our brain
+110:46 and the brain stem kind of
+align with the outer parts
+110:50 of the cortex and they say, right,
+110:52 we we're in distress.
+110:53 We want to stay alive.
+110:54 Often a lot of us have had
+trauma that makes these changes
+110:57 in the brain and then we're
+thinking all the time,
+110:60 like what would I do
+if, if there were war,
+111:03 what would I do if there's
+civil war, if someone bombs us,
+111:06 what will I do if the
+economy collapses, right?
+111:08 What will I do if somebody gets sick?
+111:09 We're thinking all this future projection
+111:13 that is all coming from
+a place of fear, right?
+111:16 It's all coming from a
+desire to think about things
+111:18 and control the future
+with this part of the brain
+111:21 that is so uniquely human, right?
+111:24 And I think when we take
+the neuro transmission
+111:26 out of those places, right?
+111:28 And we set it in a part of the brain
+111:30 and say the insular cortex, right?
+111:32 The parts of the brain
+111:33 that are sort of in the middle, right?
+111:35 Which I think, I believe is
+where our humanness really is.
+111:39 So the psychedelics make there
+be less chatter communication
+111:43 in these other parts of the brain.
+111:44 And then we become seated
+in the part of the brain
+111:48 that I believe is most
+about our experience
+111:51 of true humanness,
+111:53 which is why, when you read about,
+111:55 people who have experiences
+and I've heard about them
+111:57 and people talk to me about this, right?
+111:59 They've utilized it.
+112:00 They talk with me.
+112:01 So whether it's someone
+telling me their story
+112:03 or it's coming from research data,
+112:06 it's why people can sort
+of see with clarity that,
+112:09 oh, that trauma, that thing
+is not my fault, right?
+112:14 Like we feel a sense of
+compassion for ourselves.
+112:15 We relieve ourselves,
+release ourselves from guilt
+112:18 and you say, why is this
+so helpful to people?
+112:21 And I think it's because it can do
+112:24 what we are trying to
+get at in good therapy,
+112:27 but it can really catalyze
+that by just putting a person
+112:31 in that part of the brain that can see it
+112:33 for what it is,
+112:35 without all that chatter
+in the cortex about,
+112:37 hey, got to think it's your
+father, you won't avoid it again
+112:39 and that makes the repetition compulsion.
+112:41 How do I think ahead to the
+next thing that might happen
+112:42 and what else bad might happen?
+112:44 I mean, we don't get anywhere doing that.
+112:46 And I think where we get somewhere
+is when we seed ourselves
+112:50 deeper in the brain,
+which I think we do if,
+112:52 if we're like doing really
+good therapy and we're,
+112:55 we're in the deep parts
+of the brain, but these,
+112:58 these psychedelics,
+112:59 the medicinal value I believe
+is putting us in that part
+113:03 of the brain where a person
+can really find truth.
+113:06 And that's why I think that,
+113:08 that's come so far in these few years
+113:10 because I think that is
+very clinically evident.
+113:14 And I think we're going to
+see more and more of the value
+113:17 of that and how, what the
+psychedelics do can become,
+113:21 I believe a heuristic for
+understanding like wait,
+113:24 how are our brains really functioning?
+113:27 And what are the parts that really matter
+113:29 to our experience of being human?
+113:32 It's those parts of the brain, right?
+113:33 The deep parts of the
+brain, the insular cortex
+113:36 and the areas around it that
+say light up when a person
+113:39 has an experience of spiritual ecstasy
+113:43 or an experience of connection
+with another person, right?
+113:47 We kind of have these telltale
+markers that something
+113:49 is going on there that's very
+important and very special.
+113:52 And I think we're more
+attracted to the outer parts
+113:55 of the brain in part 'cause
+they're easier to study, right?
+113:57 I mean, as you know, better than I do,
+113:59 we started studying the brain
+through lesion studies, right?
+114:01 'Cause it was easy to,
+114:02 or to see if a person got
+hurt in this part of the brain
+114:04 or had a stroke in that part
+of the brain, what changes?
+114:07 So we look at the cortex 'cause one,
+114:09 it's easier to study and
+we tend to glorify it.
+114:12 And I think that has been misguided.
+114:15 And I think that we're learning.
+114:18 about how that's been misguided
+114:20 through the study of these
+114:22 novel modalities from
+Western perspectives,
+114:25 would of course they've
+been used for a long,
+114:26 long time in other cultures,
+114:28 but novel from our perspective.
+114:31 - Yeah, I'm fascinated by this idea
+114:33 that in these middle brain structures is,
+114:35 is where our humanity lies
+114:37 and as you said,
+114:38 I also wonder whether or not
+other animals experience life
+114:42 more from that orientation
+with less chatter.
+114:45 We can only guess, but.
+114:47 - [Paul] right.
+114:48 You know, that a dog lover
+114:52 and being in the presence of
+animals that seem to just be
+114:54 present in what's happening in
+their immediate environment,
+114:57 not too much anticipation.
+114:58 - Right, I mean, through sentient right?
+114:60 I mean what you're talking about
+115:01 is sentience, it's important.
+115:03 And sentience is extremely
+important, right?
+115:04 And if we're going to
+overvalue say language,
+115:07 then I think we undervalue
+sentience, right?
+115:09 Which is why I think we tend
+to undervalue animals, right?
+115:13 And their suffering, we say,
+115:14 well, they're not saying
+anything about it, right?
+115:16 And you know, they're not
+writing about it, so, okay.
+115:18 It's easy to ignore and we think about,
+115:21 again the hubris of that right though,
+115:23 because we can think and talk and write,
+115:24 like we must be feeling more
+115:26 than species that don't do that.
+115:28 I mean I think,
+115:29 I think that that is so true
+115:31 and that we're going to
+understand more about sentience
+115:34 in other species and how,
+115:36 that's at the core of existence.
+115:40 And my hope would be that we value
+115:42 more humans and animals, right?
+115:44 Through the evolution
+of that understanding.
+115:49 - The hallucinations that
+accompany psychedelics
+115:53 like LSD and psilocybin have
+such an attractive force
+115:56 to them as a concept and as an experience.
+116:02 And so I think most often when
+people hear hallucinogens,
+116:05 they think, and psychedelics,
+116:06 they think about hallucinating.
+116:07 - [Paul] Right.
+116:08 - It makes sense why they would.
+116:09 - [Paul] Right.
+116:10 - But what's so interesting to
+me is nothing in your answer
+116:12 about psychedelics,
+psilocybin and LSD focused
+116:16 on hallucinations, per se.
+116:18 It was more about feeling states,
+116:19 accessing a feeling state or a relation
+116:22 to an event or to a person or to oneself.
+116:24 Maybe even I,
+116:25 I caught hints of maybe
+even empathy for one's self.
+116:28 - Yes.
+116:29 - [Andrew] For the first time.
+116:30 - Yes.
+116:31 - None of that had to
+do with seeing sounds
+116:34 or hearing colors and these kind of cliche
+116:37 statements about hallucination.
+116:39 So I am aware of laboratories,
+116:42 one at a University of
+California Davis in particular,
+116:44 but a few others that are trying
+116:45 to generate chemical variance
+116:48 of psychedelics that lack the
+hallucinogenic properties,
+116:53 but maintain these other
+properties as therapeutic tools.
+116:57 And as I say that, I realize that I,
+116:59 people in the psychedelic
+community are probably thinking,
+117:02 oh, that's horrible.
+117:03 That's the dismantling of the core thing.
+117:06 But the simple question is,
+117:08 do you think the hallucinations
+are valuable for anything?
+117:11 - And I think we're really
+getting into the philosophical,
+117:15 right, the ontological, right?
+117:16 There's this sort of trying
+to understand being, right?
+117:20 And I don't claim to
+know the answer to that.
+117:22 I think that at times it
+seems like the hallucinations
+117:28 have a metaphorical or a symbolic way
+117:32 of being helpful, right?
+117:33 Because people will come
+to understand things
+117:36 that they hold dear and true
+after the experience, right?
+117:42 That often, not always,
+come through the lens
+117:46 of the hallucinations.
+117:47 So are the hallucinations necessary?
+117:50 Are those hallucinations
+sometimes important sometimes not?
+117:54 I mean, I think we don't understand that.
+117:56 And I think we want to be respectful
+117:58 of the sort of mystery of that.
+117:60 But what I think is fascinating
+is when you think about
+118:03 like substance abuse and
+what that means is, well,
+118:06 one aspect of that is that
+a person has experiences,
+118:09 thoughts, conceptions of self in the world
+118:11 with the substance that
+without the substance,
+118:13 they know are wrong, right?
+118:14 People talk about, you
+know, liquid courage, right?
+118:16 And okay, I feel better about myself
+118:17 and I feel courageous 'cause
+I've had a couple of drinks.
+118:19 Now, when I, when I, after that,
+118:22 I feel like normal about myself
+and that was false, right?
+118:26 And we see that like,
+118:26 that's part of what substance
+intoxication means, right?
+118:30 But what we see with the
+psychedelic medicines
+118:33 is something that's
+incredibly different, right?
+118:36 That people are having
+experiences that are so delinked
+118:39 from our normal experience of reality.
+118:42 And then when they come in a
+sense back online with right,
+118:45 in a normal cognitive way,
+they realize like, wow,
+118:48 now I'm applying all those mechanisms
+118:50 of trying to understand truth and to that,
+118:52 and what I see is that it's
+true and wow, it's true.
+118:56 Like, I mean, we hear that
+all the time, which tells me,
+118:58 hey, something different
+is going on there.
+119:01 And of course these are powerful tools
+119:03 so misused like very
+bad things can happen.
+119:05 But you think about the clinical
+utility and what does it
+119:08 mean that so many people
+change for the healthier
+119:12 or even change their
+lives after an experience
+119:16 because it so resonates as like,
+119:17 oh, now I understand
+something that's true.
+119:19 And it's not something bizarre.
+119:21 It's like,
+119:22 I wasn't responsible for
+being raped that time
+119:24 or I'm not less than even
+though my sexuality or my gender
+119:28 identity's different from some
+silly binary concept, right?
+119:32 Like people kind of often
+get it and they feel
+119:34 differently about themselves
+119:35 and guilt and shame are impacted.
+119:37 So I think we're likely to
+see that they are powerful
+119:40 anti-trauma mechanisms again,
+119:43 used clinically in the right hands.
+119:46 And I think that we're also going
+to see that they're heuristic
+119:48 for understanding our brain
+that goes against what I see
+119:51 as some of the reflexive hubris of,
+119:53 well, the outer parts must be the best
+119:56 because that's what makes
+119:57 us human and other animals don't have it.
+119:58 And we're better because we're human.
+119:59 I mean, it makes no sense, you know?
+120:01 - I'd like to talk about MDMA
+120:04 and I'll preface this by saying
+120:05 I was a participant actually,
+120:07 technically I'm still a
+participant in a clinical trial.
+120:10 So I have experience of doing it twice
+120:14 at the trial involves three
+separate dosings of this.
+120:18 I was reluctant to do it
+outside of a clinical trial,
+120:21 mostly because I was aware
+120:24 there can be some cardiac effects.
+120:25 And I liked the idea there
+would be a clinician on hand.
+120:27 And I'll just say that
+I found the experiences
+120:31 to be profound, beneficial
+and very different
+120:37 from one session to the next.
+120:39 The first one felt
+120:43 a whole collection
+120:45 of ideas and relational
+things came up that felt very
+120:48 powerful and transformative.
+120:50 And I do think that I learned there,
+120:52 I exported a number of things,
+120:54 my particular experience
+isn't relevant here,
+120:56 but the second time I expected
+it to be the same way.
+120:59 And it was very mellow and relaxing
+121:04 and was deeply tied to kind
+of notions of acceptance.
+121:08 So there weren't all these
+revelations and wow new insights.
+121:11 It was very much about sort of grounding
+121:14 into a kind of a calmer state.
+121:17 So I have the personal experience
+121:19 of benefiting from these in
+ways that I think still benefit
+121:22 me and was very struck
+by the power of MDMA.
+121:25 And my very crude understanding
+of the pharmacology
+121:29 and the state that is being under MDMA
+121:31 is that it encourages or increases
+121:34 dopaminergic transmission,
+121:35 but also serotonergic transmission.
+121:37 - Yeah.
+121:38 - Which is to my knowledge,
+121:39 a kind of a rare state
+for the brain to be in
+121:41 that typically it's more
+of a seesaw dopaminergic
+121:44 drive towards external goals
+121:46 or more serotonergic drive towards
+121:49 more plasticity or comfort
+with what one already has.
+121:52 And so with both those systems amplified,
+121:55 the only way I can describe
+it subjectively is that it,
+121:57 everything sort of funneled back in,
+121:59 and it was almost like a
+pursuit of inner landscape.
+122:04 And I can only imagine what it
+would be like in the context
+122:07 of doing this with somebody
+else also taking MDMA.
+122:12 I have no idea what that's like.
+122:14 That's my report of the experience.
+122:16 I know that the experience can vary.
+122:19 What are your thoughts about the chemistry
+122:21 and what sorts of states
+122:23 do you think MDMA is creating
+122:26 that can explain why it's
+a useful therapeutic tool
+122:29 in some cases and what sorts
+of cases those might be.
+122:33 - Sure, sure.
+122:35 To clarify, I think part
+of what we're starting
+122:39 with is this is very different
+than the psychedelics, right?
+122:41 Which are seeding our
+consciousness in these deep centers
+122:43 of the brain, right?
+122:45 Whereas what MDMA is
+doing is sort of flooding
+122:48 with positive neurotransmitters, right?
+122:50 In certain parts of the brain.
+122:52 And I think what that creates
+is a greater permissiveness
+122:55 inside to entertain or approach
+different things, right?
+123:01 So I think where we see it's tremend,
+123:04 my read of the data is around potentially
+123:06 and we're seeing in some
+of the trials, right?
+123:08 Tremendous benefit for trauma, right?
+123:11 And you think about what we
+were talking about earlier,
+123:13 how this reflexive, guilt, shame,
+123:15 hypervigilance, avoidance, right?
+123:18 And when these systems
+123:19 are flooded with these neurotransmitters,
+123:22 it's more permissive to sort
+of think about that, right?
+123:24 And to think about that without again,
+123:26 all the chatter of that's your fault,
+123:28 or you're never going to get
+anywhere because of that,
+123:30 or you know what that means, right?
+123:31 They could kind of go away
+and then we can think about it
+123:34 in a way that isn't through
+the lens of fear, right?
+123:37 And I think that's,
+123:38 the power there is that
+123:40 it's permissive of approaching something,
+123:42 contemplating something,
+123:45 a different, a novelty as we
+talk about a de novo approach.
+123:49 And I think that's also why the experience
+123:51 can vary because you could also see how,
+123:54 if you're not thinking
+about something, right?
+123:57 So there's not a clinical guidance to it,
+123:59 you could be in a state where like,
+124:02 hey, I just feel good, right?
+124:03 And I'm thinking about good things.
+124:04 And like, that can feel good, right?
+124:06 But it, but that's not necessarily
+problem solving, right?
+124:10 So the clinical guidance says,
+124:11 hey, let's take that state and
+do something with it, right?
+124:15 Let's Now that you're in this state,
+124:16 let's make hay while the
+sun is shinning, right?
+124:20 You're in a state where we can look
+124:21 at things that are traumatic, right?
+124:23 We can approach them from
+a de novo perspective.
+124:26 And I think it's part,
+124:27 I think that explains why
+you had these different
+124:29 experiences from one to the other,
+124:31 because your brain is just in a state
+124:32 that's conducive to something, right?
+124:34 But if there's not
+124:35 the mechanism to have that thing happen,
+124:38 like conducive to something therapeutic,
+124:40 then you might go there on your own.
+124:41 Or you might just be in a state
+124:43 where you have a sense of wellbeing
+124:45 and you sit with that.
+124:47 - Which sort of seems like a waste to me.
+124:48 I mean, this is what I tell
+people when they ask about MDMA.
+124:52 I said, at least from my experience
+124:54 that the potential hazard
+there is that in that very high
+124:57 dopaminergic, serotonergic state,
+125:00 there were moments where I
+felt like I could get excited
+125:02 about any one specific concept
+that I might even just think
+125:06 about, for instance,
+125:08 water and how nourishing it is,
+125:10 and really just go down the path of water
+125:12 and the world and all
+the water and you can,
+125:15 you're in a state that is
+very prone to suggestion.
+125:19 - [Paul] Yes.
+125:20 - Internal suggestion.
+125:21 And so the guidance turned out,
+125:22 the guidance from the clinician
+turned out to be immensely
+125:24 valuable in allowing me
+to go into my own heads
+125:28 for bits of time, but
+then also to resurface
+125:31 and share and exchange in a way to,
+125:34 I'm trying really get something out of it
+125:36 that was useful and that I could export
+125:37 because of course water is wonderful,
+125:38 but I'm not really interested in growing
+125:40 my relationship to water.
+125:42 - [Paul] Yes.
+125:43 And I really felt like in,
+I could understand for the,
+125:45 I never went to raves
+or anything growing up.
+125:47 I never did MDMA recreationally,
+125:50 but I understood for the first time
+125:50 how people could get really
+125:52 attached to an environment
+and feel connected to things.
+125:54 Because I think with all that serotonin,
+125:56 you just feel connected
+to everything around you.
+125:59 So I think it's a slippery slope there.
+126:01 - Yes.
+126:02 - And I don't know what the future
+126:03 of the clinical use of MDMA looks like,
+126:06 but I would hope that whoever's thinking
+126:07 about I'm guiding these sessions
+126:10 is really thinking carefully,
+126:11 also about evolving the practice
+126:13 to help people really move through
+126:16 in a sequential way
+126:16 so they can leave with something valuable.
+126:19 - Yes, 100%, 100%.
+126:21 These are such powerful tools.
+126:24 And again, if they're powerful tools
+126:25 and we're using them without
+respect for them, right?
+126:30 Without clinical guidance,
+we incur risk, right?
+126:32 I mean, you know,
+126:33 getting obsessed with water
+while it probably isn't going to
+126:36 hurt you, right?
+126:37 But if someone is out using it,
+they're around other people,
+126:41 what one can feel positively about
+126:43 or become sort of obsessed
+in the short term about
+126:45 can be very counterproductive, right?
+126:46 It can be a lot of risk to that.
+126:48 So I think it anchors back to
+these are very powerful tools.
+126:52 We're coming to understand
+them much, much more.
+126:55 And we're coming to understand
+that they have immense
+126:57 potential to be helpful to us.
+126:59 But I think and hope that
+that only also increases
+127:03 our respect for those
+modalities and what can come,
+127:08 what negative can happen
+if we're not respectful.
+127:12 - It's going to be very interesting
+127:13 to see where all of this goes
+127:15 in the next few years, not
+just in Oregon, but elsewhere.
+127:17 One way or another it's happening.
+127:19 It seems to have a momentum
+that is not going to stop.
+127:22 So very exciting area to be sure.
+127:26 - I agree.
+127:27 - I have a question about language.
+127:30 In your book,
+127:31 you talk about how we need to be careful
+127:33 about the use of language around trauma.
+127:35 - [Paul] Yes.
+127:36 - Maybe problem solving and
+problem describing in general.
+127:40 At one extreme,
+127:41 you hear that your
+brain and your body hear
+127:44 every word you say, and, you know,
+127:47 we have to be so careful with language.
+127:50 And that actually frightened
+me for a number of years,
+127:52 'cause I would hear that
+and I thought, gosh,
+127:53 if I just think that something is bad
+127:55 now it's going to hurt me worse,
+127:56 which itself is part of that whole,
+127:58 packing down of an issue.
+128:01 Very hard to avoid thoughts
+without distraction.
+128:05 - [Paul] Yes.
+128:06 - So that's one extreme,
+on the other hand,
+128:09 I can say, I can tell somebody,
+128:13 I love them with a tone of hatred.
+128:16 I can tell somebody I hate
+them with a tone of love.
+128:18 - [Paul] Yes.
+128:20 - So how should we think about
+language in parsing trauma?
+128:23 And in your book you talk about,
+128:25 you give some cautionary notes
+128:27 about talking about depression, trauma
+128:29 and PTSD in terms that that might diminish
+128:33 their real severity in some cases.
+128:38 And I was really struck by that.
+128:39 So maybe just touch on
+128:41 how should we talk about these
+things in a way that doesn't
+128:44 diminish them for ourselves
+or for other people.
+128:48 And at the same time honors the fact
+128:49 that there's a lot of trauma out there.
+128:51 - [Paul] Right
+128:52 - And there's a lot of
+depression out there
+128:54 and we need to talk about it.
+128:56 - Yeah.
+128:57 I think this a very complicated
+128:59 and in many ways convoluted topic,
+129:01 like I think it's wonderful
+that we have language,
+129:03 but boy, language leads
+us astray often too.
+129:07 You think about how we,
+129:08 how people define words?
+129:10 Someone says a word, what is it?
+129:11 Does that person know
+what that word means?
+129:14 What nuance are they taking from? it
+129:15 We just have to be very
+careful what we're saying
+129:19 and what we're communicating.
+129:20 And I think this doesn't mean because,
+129:23 there's a sort of phenomenon now
+129:25 where people are trying
+to control language
+129:27 I think too much,
+129:28 like you can't say anything
+that someone else might find
+129:30 hurtful or you have to refer to people
+129:32 in ways they choose to be referred to,
+129:34 even if those are ways that
+others don't understand,
+129:37 or ways they themselves have
+decided or ways that might be
+129:41 psychologically or clinically unhelpful.
+129:44 So I think the over control
+of language is not good,
+129:48 but I think the specificity of language
+129:50 of what are we trying to
+say, how are we defining it?
+129:53 Or even the word trauma, right?
+129:54 We're talking about trauma.
+129:55 So we want to define
+what that means, right?
+129:57 It doesn't just mean like,
+129:58 oh, anything kind of negative, right?
+129:60 Because then that dilutes it
+down to meaning nothing, right?
+130:03 It also doesn't just mean,
+130:06 injury and combat, right?
+130:08 Like we have to talk about what that is.
+130:10 So I think anchoring it
+to something that rises
+130:12 to the magnitude of
+overwhelming our coping skills
+130:14 and changing us,
+130:15 like then at least I define
+it that way and I can
+130:17 communicate that to you
+and we can understand
+130:20 what we're talking about, right?
+130:22 I think that another aspect
+of language, while again,
+130:25 we need this middle ground and
+I don't think that it is okay
+130:29 for the over control of language
+to shut down expression,
+130:33 but we also have to acknowledge,
+130:35 how we're so much less
+distanced from each other
+130:38 through social media.
+130:39 And I think social media can do very,
+130:41 very good things as hopefully
+we're doing now, right?
+130:44 But it can also be used to harm people
+130:47 from a distance, right?
+130:48 And how much hatefulness
+is there out there
+130:52 that I think comes from anger
+130:53 and frustration in people,
+130:55 back to trauma, right?
+130:56 Where people just want to be angry
+130:58 and it's not really issues
+that they're talking about,
+131:00 but then there's a target of that anger
+131:04 and people feel beleaguered by that.
+131:07 And the words that people use sometimes
+131:09 are so awful that someone reading that,
+131:12 like if you're in the demographic
+131:13 that's being targeted, right?
+131:15 And you're reading that, I mean,
+131:16 how does a person not feel, not feel,
+131:20 be set upon vulnerable, right?
+131:22 And then I think that also fuels,
+131:24 things like we just had this
+131:26 terrible shooting in Buffalo, right?
+131:28 Like just hate motivated, right?
+131:30 And I think that,
+131:31 because that kind of language
+becomes very real to people
+131:34 who may take it in,
+131:35 it fuels their hate and then
+they do something to enact it,
+131:38 which of course creates greater feel
+131:40 and fear and vulnerability.
+131:41 And I think there was
+some civility and decorum
+131:45 that was in our world,
+not that long ago, right?
+131:48 I mean, you know, I'm in my early fifties,
+131:49 I'm not that old, right?
+131:51 But I remember a time
+131:52 when in political discourse,
+131:54 say people were civil
+to one another, right?
+131:57 Now so much, I mean, it's
+not all of it, right?
+132:00 But there's an acceptance of things
+132:02 that are just bombastic, right?
+132:04 It's a circus side show sometimes
+132:07 of people being just angry and aggressive
+132:10 and it's not really linked to anything,
+132:12 although it's allegedly
+linked to something,
+132:13 but then other people's
+anger can attach to it.
+132:16 And it's not about what it's about,
+132:17 but it's about aligning with the anger
+132:20 and I think that there is so much damage
+132:24 that comes from that.
+132:25 And I think, should we have,
+132:28 should it be okay that
+people sometimes are talking,
+132:32 communicating, using language in ways
+132:34 that would like get us suspended
+from middle school, right?
+132:37 Ways I don't want my
+eight year old to see,
+132:40 I mean, is that really okay?
+132:42 Or do we need to take a stand
+132:44 for like rational use of language?
+132:45 I don't want my use of
+language to be over controlled
+132:48 by someone who thinks
+they sort of understand
+132:50 better than the rest of us
+how to communicate with us.
+132:52 Okay, I don't want that.
+132:53 What's stereotypically
+132:54 a sort of idea of the left say, right?
+132:58 At least in our society,
+but I also don't want,
+133:02 language, it can be so angry
+133:04 and so aggressive that it is perpetuating
+133:08 or spreading vulnerability and
+that it facilitates trauma.
+133:12 And I think we could set
+standards as a society
+133:15 where we say, look, I
+don't want anybody in power
+133:18 who's going to behave that way, right?
+133:20 I don't care if their
+whole agenda is like,
+133:21 make Paul Conti's life better.
+133:23 I'm still not going to
+vote for you, right?
+133:25 If you're behaving towards others
+133:27 in a way that's denigrating,
+133:28 you're behaving in a way that I feel
+133:30 essentially ashamed of, right?
+133:32 And I feel that a lot, right?
+133:33 I see the politics, you
+know, I see things play out.
+133:36 It's not always political, of
+course not always political,
+133:39 but I see things play out
+and I think, oh my gosh,
+133:41 I feel embarrassed.
+133:42 Like we we're somehow okay with this.
+133:44 Well, it doesn't matter which side
+133:46 of the political spectrum it's coming to.
+133:47 And I think that's an
+indicator that what we're doing
+133:51 is really hurtful to us.
+133:54 People become more angry.
+133:55 They attach to the anger.
+133:58 People feel more beleaguered.
+133:59 There's more divisions between us.
+134:01 And it seems more and more like,
+134:02 well, we can only really
+identify with people
+134:04 who are just like us
+134:05 and like, what does that really mean?
+134:06 I mean, the divisions
+that it creates between us
+134:09 and that promotes so many
+negative things, right?
+134:14 I mean, think about ways
+in which it promotes
+134:15 white supremacy, right?
+134:17 It's just one example, right?
+134:18 And we've seen that play out
+that this is really bad for us.
+134:23 And we've got to look at that.
+134:23 I mean, if we don't look at that,
+134:26 I don't think something
+is going to happen.
+134:28 Like something is happening, right?
+134:30 It's happening now.
+134:31 - Yeah, and I'm, it really, to my mind,
+134:34 it really seeps down into the soil
+134:36 of everything that we're talking about.
+134:37 - Yes.
+134:38 - On all sides.
+134:39 - [Paul] Yes.
+134:40 - People are activated.
+134:41 People are upset about
+one thing or the other.
+134:45 - Right.
+134:46 - No one is immune from upset
+134:48 regardless of political affiliation.
+134:50 - [Paul] Right.
+134:51 - Everybody seems to be upset nowadays.
+134:53 - [Paul] Right.
+134:54 - As I was hearing you talk about this,
+134:56 I feel a lot of resonance
+with what you said
+134:59 and I also am hoping you run for office.
+135:02 - Thank you.
+135:04 I don't think I have the gumption for that
+135:06 but thank you for.
+135:06 - [Andrew] Well, that would be wonderful.
+135:08 - Thank you.
+135:09 I'd like to talk about a concept
+135:13 of taking care of one's self.
+135:14 This comes up in the book.
+135:16 - [Paul] Yes.
+135:17 - This is something we talk
+a lot about on this podcast.
+135:18 I mean, I think people have
+heard me blab endlessly,
+135:20 and I'll probably go into the grave
+135:23 telling people to get sunlight
+in their eyes when they can
+135:25 and to try and get proper
+sleep and to have a few tools
+135:30 for reducing their anxiety in real time
+135:32 and on and on and on.
+135:34 - [Paul] Right.
+135:35 - We hear about this concept
+of taking care of oneself
+135:38 and I think at a surface level,
+135:41 it can sound a little bit
+light, you know, oh, take care,
+135:44 take care, take good care.
+135:48 But to me it's a deep
+and powerful concept.
+135:50 - [Paul] Yes.
+135:51 - And I was very happy
+to see it in your book
+135:53 and also to learn a lot of ideas
+135:56 about what that really looks like,
+135:60 because whether or not
+somebody is in the early stages
+136:02 of considering whether
+or not they have trauma
+136:04 or is in the deep stages of working
+136:06 that through or has made
+it through the tunnel
+136:08 some distance taking care of oneself
+136:11 is an ongoing process.
+136:13 - [Paul] Yes.
+136:15 - I'd love for you to just describe
+136:17 what taking care of oneself
+means to you as a clinician.
+136:22 And of course the practices and things
+136:24 that you encourage people to do.
+136:26 But how should we think about taking care
+136:28 of oneself because on one extreme,
+136:30 you could imagine massages
+or treats vacations
+136:35 and chefs for hire that
+take care of everything
+136:38 for ourselves.
+136:39 And on the other extreme, you could say,
+136:43 leaning into life in a way
+that you're paying attention
+136:46 to small things while
+working very, very hard.
+136:49 So it's such a big concept,
+136:52 how do you think about
+taking care of one's self?
+136:53 How should I take care of myself?
+136:55 - [Paul] Sure.
+136:56 - How should people
+take care of themselves?
+136:57 - Sure.
+136:58 - I see here, what I think
+136:60 is a very fascinating dichotomy, right?
+137:02 That in some ways, like,
+137:03 think about how complex
+our brains are, right?
+137:06 How complex our psyches,
+our unconscious minds are.
+137:08 There's so much complexity
+there, but on the other hand,
+137:13 psychological concepts that are consistent
+137:15 with health are often very simple, right?
+137:19 Which I don't mean light, right?
+137:22 But simple, straightforward, right?
+137:24 And I think self-care is
+absolutely one of them.
+137:27 I mean, how much is talked about,
+137:28 how to take care of one self
+137:30 that just skips over the basics
+137:31 that are necessary as a
+building block for all else.
+137:34 So it doesn't matter how many
+chefs or vacations or whatever
+137:36 a person has if the basics of
+self-care aren't squared away.
+137:41 And it's not a light concept to say like,
+137:44 are you sleeping enough, right?
+137:46 Are you eating well?
+137:48 Are you getting natural light?
+137:50 Are you interacting with people
+137:51 who are good to interact with, right?
+137:53 Are you accepting negative
+interactions in your life?
+137:56 Are you living in circumstances
+137:58 that make you feel okay or not?
+138:00 They're very basic premises,
+138:04 but so often we're not
+looking at them at all, right?
+138:08 We're not looking at them at
+all because we tend to skip
+138:11 over them and we tend to
+skip over them either,
+138:14 because, again, in some automatic way
+138:16 that sometimes is trauma driven
+138:18 or we're not going to look at that, right?
+138:20 And often not taking care of ourselves
+138:22 can have the punishment
+distraction, right?
+138:24 There's so much that can come into that.
+138:27 Or our sense of power is,
+138:29 is tied to not taking care of ourselves.
+138:31 I mean, I'll give you
+an example is I tend to,
+138:34 for whatever reason do reasonably well
+138:37 with very poor self care, right?
+138:39 And like, that was very adaptive
+138:41 when I was into medical training, right?
+138:44 And I'm like, okay, I can eat a lot today.
+138:46 I can not eat, right?
+138:47 I can sleep two hours.
+138:48 I can sleep eight, right?
+138:50 I mean, overall, that's not good.
+138:52 And it hasn't been good
+for me as I've aged.
+138:54 But then I realized some look,
+138:56 I'm doing all these things
+to make myself healthier,
+138:58 but like what, I ignored that, right?
+139:00 And why am I ignoring it?
+139:01 That was a key question.
+139:02 Why am I ignoring it?
+139:03 Because somewhere inside of me, as it was,
+139:05 and still to some extent is,
+139:07 this idea that my ability to
+be really functional, right?
+139:10 To generate success in the world around me
+139:13 is tied to my ability to do that, right?
+139:16 That, oh, but if I stop
+doing that and now I'm like,
+139:18 I'm eating and sleeping regularly,
+139:20 then I'm going to lose some edge.
+139:21 So even I think about this all the time,
+139:24 but I realize,
+139:25 hey, I'm also, I'm not
+doing it inside, you know?
+139:28 And I think it's really grounding
+139:30 to the basics that really help us of like,
+139:33 what are the basics of what I'm doing
+139:35 and not doing in my life, diet, exercise,
+139:37 sleep, people, circumstances,
+139:40 leisure activities.
+139:41 I mean, sunlight.
+139:44 I think immensely important
+and dramatically undervalued.
+139:47 - Well, I want to thank you for that.
+139:48 And I want to thank you
+for today's discussion.
+139:52 I found it to be incredibly informative
+139:54 and I know our listeners will also.
+139:57 I also want to thank
+you for the work you do.
+139:59 I mean, you obviously run an incredibly
+140:01 robust clinical practice
+140:03 that I'm aware that you're
+constantly trying to improve,
+140:06 even though it's operating at
+the highest levels already.
+140:09 - I appreciate that.
+140:10 - I really, the reason
+why you're here today
+140:13 is because I've done
+a wide and deep search
+140:16 for people in these areas.
+140:19 And there are so few who have
+the background in medical
+140:23 training and physiology,
+140:25 in the psychoanalytic
+and psychiatric realm
+140:28 and also have a grounding
+toward the future,
+140:32 of what's coming and who can encapsulate
+140:35 so many different orientations
+140:37 and bring them together
+into a coherent piece.
+140:40 So I really thank you.
+140:42 - I so appreciate that.
+140:43 - Yeah, and for your
+book, which is incredible,
+140:46 I will go on record saying,
+140:48 I think this is the
+definitive book on trauma.
+140:51 - Wow, thank you.
+140:52 - And I really encourage people
+140:53 to read it and will continue
+to encourage people to read it.
+140:56 It has so many valuable takeaways
+140:58 and insights and tools there.
+140:60 So on behalf of the listeners and myself,
+141:03 thank you so much for joining us today.
+141:06 - You're very welcome.
+141:07 And I take that to heart
+and I'm very appreciative
+141:10 of being here, so you're very welcome
+141:11 and thank you as well.
+141:12 - Thank you.
+141:14 Thank you for joining me
+141:15 for my discussion with Dr. Paul Conti.
+141:17 I also highly recommend that
+you explore his new book,
+141:20 which is "Trauma: The Invisible Epidemic,
+141:23 How Trauma Works and How
+We Can Heal From It."
+141:25 It's an exceptional resource,
+141:27 both for those that have trauma
+141:28 and those that don't have trauma
+141:30 or those that suspect
+they might have trauma.
+141:33 Again, it's a deep dive
+into what trauma is
+141:36 and offers many simple
+tools that anyone can apply
+141:39 with a therapist or not, in
+order to heal from trauma.
+141:43 And if you'd like to
+learn more about Dr. Conti
+141:45 and the work he does
+directly with patients,
+141:47 please check out his website,
+pacificpremieregroup.com.
+141:51 We've also provided a
+link to both the book
+141:53 and pacificpremieregroup.com
+in the show note captions.
+141:57 If you are learning from and
+or enjoying this podcast,
+141:59 please subscribe to our YouTube channel.
+142:01 That's a terrific zero
+cost way to support us.
+142:04 In addition, please
+subscribe to the podcast
+142:06 on both Spotify and Apple
+142:08 and on both Spotify and Apple,
+142:10 you can also leave us up
+to a five star review.
+142:12 On YouTube, you can leave us comments
+142:14 or suggestions about
+content that you'd like us
+142:17 to cover as well as suggestions of future
+142:19 guests that you'd like us
+to host on the podcast.
+142:21 We do read all those comments.
+142:24 Please also check out
+the sponsors mentioned
+142:25 at the beginning of today's episode.
+142:27 That is the best way to
+support this podcast.
+142:30 Not so much in today's episode,
+142:31 but in many previous episodes
+of the Huberman Lab Podcast,
+142:34 we discuss supplements.
+142:36 While supplements aren't
+necessary for everybody,
+142:38 many people derive
+tremendous benefit from them,
+142:40 for things like improving
+the transition time
+142:43 and the depth of sleep each night,
+142:45 for improving focus, for managing anxiety
+142:47 and for many other
+aspects of mental health,
+142:49 physical health and performance.
+142:51 For that reason,
+142:52 the Huberman Lab Podcast has partnered
+142:53 with Momentous supplements
+because first off,
+142:57 they are of the very highest quality.
+142:59 They also ship internationally,
+143:00 which many other supplement
+companies do not.
+143:03 And we wanted to have a one
+stop location where people could
+143:06 find and access the
+supplements that are discussed
+143:09 on the Huberman Lab Podcast.
+143:11 So if you go to
+livemomentous.com/huberman,
+143:14 you'll find many of the
+supplements that are commonly
+143:16 discussed on the Huberman Lab Podcast.
+143:18 I should just mention that the
+catalog of supplements there
+143:21 will be expanding in the
+weeks and months to follow,
+143:24 but already a number of them for sleep
+143:26 and focus and other
+aspects of mental health,
+143:28 physical health and performance
+143:29 are already there at
+livemomentous.com/huberman.
+143:32 If you're not already following
+Huberman Lab on Instagram
+143:35 and Twitter, please do so.
+143:37 There I cover science
+and science based tools,
+143:39 some of which overlaps with the content
+143:41 to the Huberman Lab Podcast,
+143:42 but much of which is distinct
+from the information covered
+143:44 on the Huberman Lab Podcast.
+143:47 We also have a newsletter
+143:48 called the Neural Network Newsletter,
+143:50 where we offer distilled information.
+143:52 So lists of protocols
+143:53 and key takeaways from podcast episodes.
+143:56 If you want to sign up for the newsletter,
+143:57 all it requires is your email.
+143:59 Please know that we do not
+share your email with anybody.
+144:01 We have a very clear privacy policy.
+144:04 You can find all that by
+going to hubermanlab.com.
+144:06 There's a menu there where you can sign up
+144:09 for the Neural Network Newsletter.
+144:10 You can also immediately get access
+144:12 to some example newsletters.
+144:14 So you know what the
+newsletter is all about.
+144:16 So thank you once again for
+joining me for my discussion
+144:19 with Dr. Paul Conti and last,
+144:21 but certainly not least,
+144:23 thank you for your interest in science.

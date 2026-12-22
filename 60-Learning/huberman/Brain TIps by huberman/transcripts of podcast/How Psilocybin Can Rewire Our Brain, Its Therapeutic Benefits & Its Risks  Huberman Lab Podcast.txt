@@ -1,0 +1,5600 @@
+00:00 ANDREW HUBERMAN: Welcome
+to the Huberman Lab podcast
+00:02 where we discuss science
+and science-based tools
+00:05 for everyday life.
+00:09 I'm Andrew Huberman,
+and I'm a professor
+00:11 of neurobiology
+and ophthalmology
+00:13 at Stanford School of Medicine.
+00:15 Today, we are
+discussing psilocybin.
+00:17 Psilocybin is a psychedelic,
+meaning it modifies the psyche.
+00:21 And in doing so, it changes
+our level of consciousness.
+00:25 Psychedelics, such as
+psilocybin changed the way
+00:27 that we perceive the outside
+world and our internal world,
+00:30 our memories, our thoughts,
+our feelings, et cetera.
+00:33 Not just while one is under
+the influence of psilocybin,
+00:36 but it can also
+fundamentally change
+00:38 all of those things afterwards
+and for a very long period
+00:41 of time afterwards
+as well, which
+00:43 is one of the
+reasons why there's
+00:45 growing excitement about the
+application of psilocybin
+00:48 and other psychedelics
+for the treatment
+00:50 of various mental health
+issues, such as depression,
+00:52 alcohol abuse disorder, and
+addictions of various kinds,
+00:56 as well as things like
+OCD and eating disorders.
+00:58 Today, we will
+discuss psilocybin,
+01:00 talking about what it is.
+01:02 In fact, you may be surprised to
+learn that psilocybin basically
+01:05 is serotonin.
+01:07 Now, for those of you that
+are familiar with psilocybin
+01:09 and serotonin, you might
+think, wait, that's not true.
+01:11 But, in fact, psilocybin main
+effect is to mimic serotonin.
+01:15 But it does it in
+a very specific way
+01:18 because it activates a subset
+of serotonin receptors in a very
+01:23 strong fashion leading
+to neuroplasticity
+01:27 at the level of the neural
+circuits, that is the brain
+01:29 areas and the connections
+that serve things like memory
+01:32 and perception.
+01:33 So if any of that is
+confusing at this point,
+01:35 I promise to make it all
+clear in just a few minutes.
+01:38 Psilocybin is one of many
+psychedelics, of course.
+01:41 There are things like
+LSD, DMT, 5-MeO-DMT.
+01:44 Even MDMA while not considered
+a classic psychedelic
+01:48 is considered a psychedelic
+in the general sense.
+01:51 Today's episode is going
+to focus on psilocybin
+01:53 in particular.
+01:54 I will tell you
+what psilocybin is,
+01:57 how it works at the
+molecular and cellular level.
+02:00 I'll talk about how it
+changes brain circuitry.
+02:03 I'll talk about the
+clinical effects
+02:04 what's been demonstrated in
+controlled laboratory studies.
+02:07 I'll talk about
+dosages and translating
+02:09 from psilocybin mushrooms
+to actual psilocybin,
+02:12 and the compound
+that actually exerts
+02:14 the effects of psilocybin which
+it turns out is not psilocybin,
+02:17 but something called psilocin.
+02:19 Psilocin is the
+actual compound that
+02:21 goes into the brain to
+create all the changes
+02:23 in consciousness and
+all the rewiring effects
+02:26 that we associate
+with psilocybin.
+02:29 So understanding how psilocybin
+is converted to psilocin
+02:32 has tremendous impact on
+the duration of a psilocybin
+02:36 journey, whether or not
+that psilocybin journey
+02:39 is going to lead to a
+short or longer window
+02:41 for neuroplasticity.
+02:43 In fact, many people
+don't realize this.
+02:45 But much of the positive changes
+that are possible with proper--
+02:49 and I do want to underscore
+proper psilocybin therapeutic
+02:52 approaches, takes place after
+the session in which one feels
+02:57 all typical or
+typically associated
+02:60 effects of psilocybin like
+hallucinations and changes
+03:02 in thought patterns, et cetera.
+03:04 So today, we are going to talk
+a little bit about chemistry.
+03:06 But I promise to make
+it accessible to anyone
+03:08 and everyone, regardless
+of whether or not
+03:10 you have a background
+in chemistry or biology.
+03:12 We're going to talk
+about some cell
+03:13 biology, the actual
+neuronal changes that occur
+03:17 when one takes psilocybin.
+03:19 And we're going to talk about
+how neural circuits change
+03:22 over time and how all of
+that impacts the changes
+03:25 that most people are interested
+in when they go on a psilocybin
+03:28 journey.
+03:29 Things such as long
+standing improvements
+03:32 in mood, things such
+as tremendous insight
+03:35 into themselves and to others,
+into their past, their present,
+03:39 and their future,
+and even changes
+03:41 in their levels of
+creativity, or their ability
+03:44 to experience joy from
+music or their ability
+03:47 to dissociate in a
+positive way from things
+03:50 that formerly were depressing
+or triggers for depression.
+03:54 In fact, we're going
+to talk quite a lot
+03:55 about the conditions inside
+of a psilocybin journey that
+03:59 make it actually
+positive and therapeutic.
+04:02 This is a very important point
+that I'll make several times
+04:04 throughout today's
+episode, which
+04:06 is that just because
+something invokes
+04:09 neuroplasticity changes
+in brain circuitry
+04:12 does not mean that it's
+therapeutic, or I should say,
+04:15 does not necessarily mean
+that it's therapeutic.
+04:18 For neuroplasticity
+to be therapeutic,
+04:20 it has to be adaptive,
+it has to allow someone
+04:22 to function better in life
+than they did previously.
+04:26 So today, we will talk about how
+the conditions of a psilocybin
+04:29 journey, including
+whether or not
+04:30 it's done with eyes
+closed or eyes open,
+04:33 or whether or not people
+alternate between eyes
+04:35 closed and eyes open
+phases of that journey,
+04:37 as well as whether or not music
+is played during that journey,
+04:40 and even what types
+of music are played
+04:42 will dictate whether
+or not somebody
+04:45 will feel better or worse in
+the days and weeks and years
+04:48 following that psilocybin
+journey, as well as the dosage
+04:52 level.
+04:53 Because as you'll
+soon learn as well,
+04:55 there are clinical
+studies showing that just
+04:57 one psilocybin journey
+can improve mood
+05:00 in a long-standing way.
+05:01 But most clinical trials
+involve two dosages
+05:05 spaced in very precise ways from
+one another with appropriate
+05:09 follow up.
+05:10 But in both of those
+particular journeys,
+05:13 the structure of the
+journey who's present,
+05:15 who's not present,
+eyes open or eyes
+05:18 closed, the particular
+music that's played.
+05:20 All of those
+features make up part
+05:22 of a larger
+neuroplasticity trigger
+05:24 of which psilocybin is critical.
+05:27 But psilocybin is not
+the only variable.
+05:29 So whether or not
+you're interested
+05:31 in participating in a clinical
+study, or whether or not you're
+05:33 interested in psilocybin
+for other reasons,
+05:35 this is critical
+information to understand.
+05:37 So today, we're going to talk
+about nearly every feature
+05:40 of psilocybin possible,
+including what psilocybin is,
+05:43 how it works at the level
+of chemistry cell biology,
+05:47 and neural networks,
+and neuroplasticity.
+05:49 We'll talk about the
+clinical studies.
+05:51 We'll talk about dosages.
+05:52 We will talk about conditions
+of clinical studies,
+05:55 and we will talk about the
+post psilocybin journey
+05:58 period in which neuroplasticity
+and the various activities,
+06:02 including therapy or
+perhaps not therapy
+06:05 can contribute to positive
+therapeutic changes
+06:08 from psilocybin.
+06:09 Now, as we go into
+this discussion,
+06:11 I do want to underscore the fact
+that at the time of recording
+06:14 this episode, meaning
+now, May 2023,
+06:18 psilocybin is still
+a Schedule I drug.
+06:22 It is considered illegal
+in the United States.
+06:25 There's perhaps just
+one exception to that,
+06:27 maybe a few others.
+06:28 But the main exception is
+in the state of Oregon,
+06:30 psilocybin has been approved in
+particular therapeutic settings
+06:34 for use in particular
+conditions namely depression
+06:39 and some forms of addiction.
+06:40 So in Oregon, it's more
+or less in the domain
+06:44 of a decriminalized as
+opposed to actually legal.
+06:48 In other areas of the country,
+including Oakland, California,
+06:51 there are some areas in which
+it has been decriminalized.
+06:53 And perhaps there are a few
+others that I'm not aware of.
+06:56 But, in general, psilocybin
+and other psychedelics
+06:59 are still considered illegal.
+07:01 And this is very important.
+07:02 Not just saying
+this to protect me,
+07:03 I'm saying this to protect you.
+07:04 Possessing or certainly
+selling psilocybin,
+07:07 except for rare instances,
+such as clinical studies
+07:10 and these decriminalized
+areas that I
+07:12 talked about a moment ago is
+still very much not allowed
+07:16 under the law.
+07:17 Today, I'll also
+discuss safety issues.
+07:19 I'll talk about whether
+or not young people,
+07:21 meaning people 25 or younger
+should consider psilocybin
+07:25 given that their brain is
+still in a rampant period
+07:28 of naturally occurring
+neuroplasticity.
+07:31 I will also talk about
+dosages as it relates
+07:34 to people who have
+formerly been on
+07:36 or may currently be on different
+forms of antidepressants.
+07:39 And I will talk
+about people who are
+07:42 at risk for psychotic
+episodes either
+07:44 because they know
+they themselves
+07:46 have a propensity for psychosis
+or they have close family
+07:50 members who have psychosis,
+which includes things
+07:52 like schizophrenia, bipolar
+depression, as well as things
+07:56 like borderline personality,
+and some related
+07:59 psychiatric conditions.
+08:00 So today's episode really will
+be a deep dive into psilocybin.
+08:03 So whether or not you
+think you're already
+08:05 familiar with psilocybin
+and its effects,
+08:07 or whether or not you're
+just curious about them,
+08:09 I do encourage if you're willing
+to try and ratchet through some
+08:13 of the understanding
+of how psilocybin works
+08:16 and what it is,
+leading up to some
+08:18 of the therapeutic applications
+and different patterns
+08:20 of dosing spacing of
+different sessions, et cetera.
+08:23 Because I do believe that
+with that knowledge in hand,
+08:26 you will be able to
+make far better, much
+08:28 more informed decisions
+about whether or not
+08:30 psilocybin is right for you.
+08:33 Before we begin, I'd
+like to emphasize
+08:35 that this podcast is separate
+from my teaching and research
+08:37 roles at Stanford.
+08:38 It is, however,
+part of my desire
+08:40 and effort to bring zero
+cost to consumer information
+08:42 about science and
+science related tools
+08:44 to the general public.
+08:45 In keeping with
+that theme, I'd like
+08:47 to thank the sponsors
+of today's podcast.
+08:49 Our first sponsor
+is Eight Sleep.
+08:51 Eight Sleep makes smart mattress
+covers with cooling, heating,
+08:54 and sleep tracking capacity.
+08:55 Now sleep is the foundation of
+mental health, physical health,
+08:58 and performance.
+08:59 Everything goes far better
+when we are sleeping well
+09:01 on a consistent basis.
+09:02 Now, one of the key things to
+getting a great night's sleep
+09:05 is to make sure that the
+temperature of your sleeping
+09:07 environment is correct.
+09:08 In fact, your body temperature
+has to drop by 1 to 3 degrees
+09:11 in order to fall asleep
+and stay deeply asleep.
+09:14 And waking up involves a
+heating up of your body
+09:16 by about 1 to 3 degrees.
+09:18 With Eight Sleep, you
+can program your mattress
+09:21 to be a specific temperature
+at the beginning, middle,
+09:23 and towards the end
+of your sleep night.
+09:25 Ever since I started sleeping
+on an eight sleep mattress,
+09:27 I've slept far better
+than I ever have.
+09:30 So it's an all around
+great tool that
+09:31 has tremendous functionality,
+not just for measuring,
+09:34 but for improving your sleep.
+09:36 If you'd like to
+try Eight Sleep,
+09:37 you can go to
+eightsleep.com/huberman
+09:39 and save $150 off
+their pod three cover.
+09:42 Eight Sleep currently
+ships in the USA,
+09:44 Canada, UK, select countries
+in the EU, and Australia.
+09:47 Again, that's
+eightsleep.com/huberman.
+09:49 Today's episode is also
+brought to us by ROKA.
+09:52 ROKA makes eyeglasses
+and sunglasses
+09:54 that are of the absolute
+highest quality.
+09:56 Now, I've spent a lifetime
+working on the biology
+09:58 of the visual system.
+09:59 And I can tell you that
+your visual system has
+10:01 to contend with an enormous
+number of challenges
+10:03 in order to make sure
+that you can see clearly
+10:05 under any conditions.
+10:06 ROKA understands all of that
+and is designed their eyeglasses
+10:09 and sunglasses so that
+regardless of whether or not
+10:11 you're in a very brightly
+lit area or a more shady area
+10:14 or you go from brightly
+lit to shady areas,
+10:16 you can always see with
+tremendous clarity.
+10:18 Now, even though they were
+initially designed for sport,
+10:21 ROKA eyeglasses and sunglasses
+come in a tremendous number
+10:23 of different aesthetics.
+10:24 So they have the what
+I call cyborg versions
+10:26 that most people associate
+with triathlon glasses
+10:29 and sports-related glasses.
+10:30 But they also have
+a tremendous number
+10:32 of frames that you feel
+perfectly comfortable
+10:33 wearing to work or out
+to dinner, et cetera.
+10:36 If you'd like to try ROKA
+eyeglasses and sunglasses,
+10:38 you can go to ROKA,
+that's roka.com.
+10:41 And enter the code huberman to
+save 20% off your first order.
+10:44 Again, that's ROKA, roka.com
+and enter the code huberman
+10:48 at checkout.
+10:49 Today's episode is also brought
+to us by HVMN Ketone-IQ.
+10:53 Ketone-IQ is a ketone supplement
+that increases blood ketones.
+10:57 Now, I know most people are
+familiar or at least have
+10:60 heard of the so-called ketogenic
+diet, which is essentially
+11:03 a very low carbohydrate diet.
+11:04 It's designed to get your
+brain and body functioning
+11:07 off ketones, which are a great
+source of fuel for the body
+11:10 and brain.
+11:10 However, most people, including
+myself are not ketogenic.
+11:14 That is I'm not
+in a ketose state,
+11:17 pretty much ever
+as far as I know.
+11:18 Nonetheless, with Ketone-IQ, you
+can increase your blood ketones
+11:22 and thereby improve
+things like cognition
+11:25 and physical performance.
+11:27 I find that when
+taking Ketone-IQ,
+11:29 even if I'm eating a
+standard omnivore diet, which
+11:31 is the diet that I follow,
+by taking Ketone-IQ
+11:34 prior to workouts, sometimes
+on an empty stomach,
+11:37 and especially prior to doing
+any kind of cognitive work
+11:39 so researching podcasts, or
+doing work related to my lab,
+11:42 or teaching, et cetera, that
+I can maintain mental clarity
+11:45 for a longer period of time.
+11:47 And it does seem to enhance
+my mental clarity as well.
+11:49 If you'd like to
+try Ketone-IQ, you
+11:51 can go to hvmn.com and use
+the code Huberman to get 20%.
+11:55 Off, again, that's hvmn.com,
+and use the code huberman
+11:59 to get 20% off.
+11:60 Let's talk about psilocybin.
+12:01 And, again, today we're
+going to focus specifically
+12:04 on psilocybin.
+12:04 And we're going to set aside
+all the other psychedelics
+12:07 for future episodes.
+12:09 Psilocybin is what's
+called a tryptamine.
+12:12 That refers to its
+chemical composition,
+12:15 not to the so-called
+psychedelic trip.
+12:17 In fact, it's
+spelled differently.
+12:19 Tryptamine is T-R-Y-P.
+Trip, T-R-I-P, of course.
+12:23 Tryptamines include
+psilocybin, but also
+12:26 things like DMT and 5-MeO-DMT.
+12:29 The tryptamine
+psychedelics very closely
+12:31 resemble serotonin itself.
+12:34 That's right.
+12:35 Most of you have probably heard
+of the chemical serotonin.
+12:38 And serotonin is what's
+called a neuromodulator, which
+12:41 means your brain and
+body naturally make it,
+12:43 and that it modifies or changes
+the activity of other neurons
+12:47 and neural circuits.
+12:48 And it does that generally by
+either increasing or decreasing
+12:52 the activity of those
+neural circuits.
+12:54 If I were to show you a picture
+of the chemical structure
+12:57 of psilocybin or its
+active derivative psilocin,
+13:01 and I were to also
+put right alongside it
+13:04 an image of the chemical
+structure of serotonin,
+13:07 provided that you weren't
+a chemist who really likes
+13:09 to focus on the detailed
+differences between things,
+13:12 you would say those
+look very similar.
+13:14 And indeed, psilocybin in
+its active form psilocin
+13:18 are very similar
+structurally and chemically
+13:22 to serotonin itself.
+13:23 Now, as I mentioned before,
+serotonin is something
+13:26 that you naturally make.
+13:27 And yes, it's true
+that about 90%
+13:29 of the serotonin in
+your brain and body
+13:31 is manufactured in your gut.
+13:33 However, contrary
+to popular belief,
+13:36 the serotonin in your
+brain is not manufactured
+13:39 from the serotonin in your gut.
+13:41 You have separate independent
+sources of serotonin.
+13:44 That is you have
+particular neurons that
+13:46 make serotonin in your brain.
+13:47 You also have
+serotonin in your gut
+13:49 and those work more or less
+in parallel separately.
+13:52 Now, what does serotonin do.
+13:53 This is really important
+to understand because
+13:56 of the similarity
+between psilocybin
+13:58 in its active form
+psilocin and serotonin.
+14:02 Serotonin in that
+it's a neuromodulator
+14:05 changes the activity
+of other neurons
+14:07 and the net effects
+of those changes
+14:10 are things that
+you're familiar with.
+14:12 For instance, satiety or
+the feeling that we've had
+14:15 enough of various
+things, such as food,
+14:18 or a social interaction, or
+sex, or pleasure of any kind.
+14:23 Serotonin is involved
+in all of that.
+14:25 And an enormous number
+of other things,
+14:28 such as mood regulation such
+as our sense of pleasure
+14:32 itself, or lack of
+pleasure, such as whether
+14:35 or not we feel motivated
+or not motivated.
+14:37 It works in concert with
+other neuromodulators,
+14:40 such as dopamine and
+epinephrine and norepinephrine.
+14:42 In fact, if this were an
+episode about serotonin,
+14:44 which it is not.
+14:46 You would soon
+realize that serotonin
+14:48 is involved in so many
+different functions that
+14:51 impact our daily life.
+14:53 And that is one reason
+why certain antidepressant
+14:57 medications which alter
+either increase or decrease
+15:01 the amount of serotonin
+transmission in the brain
+15:04 will often have a
+lot of side effects
+15:06 related to things like mood,
+libido, appetite, sleep, et
+15:09 cetera.
+15:10 It's because
+serotonin is involved
+15:12 in so many different things.
+15:13 And serotonin is involved
+in so many different things
+15:16 because there are a lot of
+different so-called serotonin
+15:18 receptors.
+15:19 Serotonin is a chemical
+that we call a ligand.
+15:22 And the chemical
+ligand is simply
+15:24 the thing that plugs into the
+receptor for that chemical
+15:27 or ligand.
+15:28 The receptors, in this
+case, serotonin receptors,
+15:31 have the opportunity to do
+all sorts of different things.
+15:34 They can change the activity
+of neurons making them
+15:36 more active or less active.
+15:37 They can cause growth factors
+to be released making sure
+15:40 that those neurons
+reinforce or even build up
+15:43 stronger connections
+so that they're
+15:45 more likely to be
+active in the future.
+15:46 Serotonin binding to
+particular receptors
+15:48 can even change the gene
+expression in particular cells
+15:51 making those cells proliferate.
+15:53 So make more of them.
+15:54 Making those cells more
+robust, making those cells
+15:58 interact with new elements
+of the brain and body.
+16:01 Basically, serotonin and all
+these different receptors
+16:03 that it binds to has dozens,
+if not hundreds, and maybe even
+16:06 thousands of
+different functions.
+16:08 So the fact that psilocybin
+so closely resembles serotonin
+16:13 leads to a very
+important question
+16:16 that we should all be asking
+ourselves, which is, why is it
+16:19 that psilocybin, which looks
+so much like serotonin when one
+16:23 takes it in the form
+of magic mushrooms,
+16:25 or some other form, maybe the
+synthetic form of psilocybin
+16:28 itself, which nowadays is
+manufactured in laboratories
+16:31 and placed in different
+psilocybin containing
+16:34 foods and pills, et cetera.
+16:36 Why that leads to complex
+yet fairly circumscribed
+16:41 sets of experience like visual
+and auditory hallucinations,
+16:45 changes in particular
+thought patterns,
+16:46 and neuroplasticity
+that, in many cases,
+16:50 in the clinical setting provided
+things are done correctly.
+16:54 Improvements in mood,
+relief from depression,
+16:56 relief from various compulsive
+disorders, et cetera.
+16:59 All right.
+16:60 This is really what
+you need to understand
+17:01 if you want to understand
+psilocybin, and how it works,
+17:04 and how to make
+it work optimally
+17:06 for a given condition or goal.
+17:10 You have to understand
+what it's actually doing
+17:12 and what allows psilocybin
+to do fairly specific things
+17:16 in comparison to serotonin.
+17:18 Even though psilocybin and
+serotonin are so similar
+17:21 is that psilocybin mainly
+binds to and activates
+17:25 the so-called serotonin
+to a receptor.
+17:28 The serotonin to
+receptors is one
+17:31 of, again, many different
+serotonin receptors.
+17:33 But serotonin 2A is expressed
+in particular areas of the brain
+17:38 and even on particular areas
+of neurons in the brain that
+17:42 allow for very specific types
+of changes in neural circuitry
+17:46 to take place, not
+just when one is
+17:48 under the influence
+of psilocybin,
+17:50 but afterwards as well.
+17:52 So really in order to
+have a useful discussion
+17:54 about psilocybin, we need to
+talk a lot about the serotonin
+17:57 to a receptor.
+17:58 But fortunately for
+you, unless you're
+18:00 somebody really interested
+in structural biology or cell
+18:03 biology, that
+discussion is not going
+18:05 to be about the binding pocket
+for serotonin on serotonin 2A
+18:08 receptor, or a lot of
+the downstream signaling
+18:11 of the serotonin to a receptor.
+18:12 We'll talk a little bit about
+that where it's relevant.
+18:15 But more importantly, at least
+for sake of today's discussion,
+18:18 we're going to talk about
+how the serotonin 2A
+18:20 receptors really the one
+responsible for triggering
+18:23 all the changes in
+neural circuitry
+18:25 that lead to the changes, that
+is the improvements in mood,
+18:30 the relief from compulsive
+disorders in many cases,
+18:33 but really it's the serotonin
+2A receptor selectivity
+18:36 of psilocybin that is
+leading to all the excitement
+18:40 that you hear about
+in terms of psilocybin
+18:43 as a therapeutic tool.
+18:45 Let me say that from a
+slightly different angle.
+18:48 There are data that I'll
+talk about today, which
+18:50 show that one,
+although in most cases,
+18:53 two psilocybin journeys
+done with particular dosages
+18:57 of psilocybin lead
+to maximal binding
+18:60 or occupancy of those
+serotonin 2A receptors
+19:03 in ways that lead to significant
+and unprecedented relief
+19:07 for major depression.
+19:08 In fact, you'll soon learn
+that the clinical trials
+19:10 for psilocybin are
+outperforming standard therapy
+19:14 and outperforming
+so-called SSRIs
+19:17 and various other
+antidepressants
+19:19 in terms of providing depression
+relief in ways that are frankly
+19:23 staggering not just to me, but
+to the psychiatric community
+19:27 at large.
+19:27 And this is where so much of
+the excitement is coming from.
+19:30 Now that statement
+could be taken
+19:32 one way, which is to
+just say, OK, well,
+19:35 here's a compound psilocybin
+that outperforms SSRIs.
+19:38 And, therefore,
+all the attention
+19:40 should be on psilocybin.
+19:41 But SSRI stands for Selective
+Serotonin Reuptake Inhibitor.
+19:47 In other words,
+the SSRIs of which
+19:49 there is now a lot
+of controversy things
+19:51 like Prozac, Zoloft, et cetera--
+19:53 I'm sure you've heard
+some of this controversy.
+19:55 There are people who are
+very pro SSRIs although there
+19:57 are a growing number of
+people who really feel
+19:59 that the SSRIs are probably
+most appropriate for things
+20:02 like obsessive compulsive
+disorder where they, in fact,
+20:05 can be very beneficial.
+20:07 But there is a lot of
+leaning back from SSRIs
+20:10 as the be all end all for
+the treatment of depression
+20:14 nowadays because of the
+side effect profiles.
+20:17 And the fact that it's
+not even really clear
+20:19 that serotonin deficiencies are
+the major cause of depression
+20:23 in the first place.
+20:24 Now, again, we're talking about
+psilocybin not about SSRIs,
+20:27 but you should be
+thinking, wait,
+20:28 how is it that two
+molecules psilocybin
+20:32 and some particular
+SSRI both of which
+20:36 look like and/or
+increase serotonin
+20:39 transmission in the brain are
+leading to either incredibly
+20:42 positive and
+interesting outcomes
+20:44 or to troubling side
+effect riddled outcomes?
+20:48 And, again, it all
+boils back down
+20:50 to the selectivity
+of psilocybin to bind
+20:53 that serotonin to a receptor.
+20:55 And so in order to understand
+how psilocybin works
+20:58 and in order to understand
+proper dosing profiles
+20:60 and spacing of sessions
+a.k.a. journeys,
+21:02 we really need to talk a little
+bit more about the serotonin
+21:05 to a receptor, where it is in
+the brain, what sorts of things
+21:09 happen when psilocybin binds
+the serotonin to a receptor,
+21:12 and how those things
+set in motion,
+21:15 the various changes,
+the neuroplasticity
+21:18 that allows people to feel
+better in terms of their mood,
+21:21 and as you'll soon
+learn, can experience
+21:23 more pleasure and joy from
+things like music and enhanced
+21:26 creativity.
+21:26 All the things that I do
+believe whether or not
+21:29 people are thinking about or
+maybe even exploring psilocybin
+21:32 for recreational or therapeutic
+purposes, all the things
+21:35 that people want and
+are really talking about
+21:37 and perhaps even doing
+psilocybin in order to obtain.
+21:40 So before going
+any further, I just
+21:42 want to place an
+image in your mind.
+21:44 You can place an image in your
+mind whereby when serotonin
+21:47 is released in the
+brain naturally
+21:49 not having taken any
+compound, any drug, anything.
+21:52 It's getting released a
+lot of different sites
+21:54 binding to a lot of different
+serotonin receptors,
+21:57 doing a lot of different things.
+21:59 When somebody takes an
+SSRI, the net effect
+22:02 of that selective serotonin
+reuptake inhibitor
+22:05 is that there's more serotonin
+around to exert its effects.
+22:08 Because it's a
+reuptake inhibitor
+22:09 at the synapse, the
+connections between neurons,
+22:12 the serotonin can do its
+thing more extensively
+22:15 and for longer periods of time.
+22:16 But it's doing it
+non-specifically.
+22:18 So when you think about standard
+antidepressant treatments,
+22:22 at least for sake
+of this discussion,
+22:24 you think of a sprinkling
+or a spraying of serotonin
+22:29 at different locations
+in the brain and binding
+22:32 to lots of different receptors.
+22:33 Whereas when you think
+about psilocybin, even
+22:36 though the subjective
+effects are pretty diverse,
+22:39 we'll talk about those in a
+few moments, what you're really
+22:42 talking about is a
+molecule of psilocybin
+22:44 that looks a lot
+like serotonin that
+22:46 is selectively and very
+strongly binding to
+22:50 and activating that
+serotonin to a receptor.
+22:53 So that's the image I'd like
+you to embed in your mind.
+22:56 And then the next image I'd
+like you to embed in your mind
+22:58 is where these
+serotonin 2A receptors
+23:01 are located in the brain.
+23:04 Now, the serotonin 2A
+receptors are located
+23:06 in multiple brain regions.
+23:09 But they have a tremendous
+amount of expression
+23:12 in the so-called neocortex,
+the outside of the brain that
+23:15 includes things like our
+prefrontal cortex, which
+23:17 is involved in understanding
+context, which behaviors,
+23:21 thoughts, and
+speech patterns are
+23:24 appropriate for
+certain circumstances,
+23:26 how to switch context and
+category switch when you go
+23:29 from playing sports, to
+hanging out with friends,
+23:31 to being in a
+professional setting.
+23:32 You change your behavior
+in the way that you speak
+23:34 and perhaps even the
+way that you think.
+23:36 You might think some things
+that are out of context.
+23:38 But you probably keep
+those to yourself.
+23:40 And your ability to
+keep those to yourself
+23:42 are dependent on a
+functional prefrontal cortex.
+23:44 There are a lot of 5-HT2A.
+23:46 And by the way 5-HT is the
+abbreviation for serotonin.
+23:49 So there are a lot of
+serotonin 2 receptors
+23:51 in the prefrontal cortex,
+also in other areas
+23:53 of the cortex that
+are associated
+23:56 with sensation and perception.
+23:59 That is hearing of sounds, that
+is seeing of particular things.
+24:03 And in particular, there
+is a very, very, very high
+24:08 expression of serotonin 2A
+receptors in the visual cortex.
+24:12 And that is one of the
+reasons why psilocybin
+24:15 triggers visual hallucinations.
+24:18 And provided
+psilocybin is present
+24:20 at sufficient enough
+concentration that
+24:22 is taken at a
+sufficient dosage, one
+24:26 will experience profound visual
+hallucinations regardless of
+24:30 whether or not their eyes are
+open or their eyes are closed.
+24:34 Now, that's an important
+fact because it explains
+24:36 one of the major
+effects of psilocybin
+24:38 that people experience
+while they are on the drug.
+24:41 Now, as I'll talk about
+a little bit later
+24:43 in terms of what constitutes
+a useful psilocybin
+24:47 session, useful meaning that
+it's leading to adaptive
+24:50 improvements in mood, adaptive
+improvements in creativity,
+24:53 in cognition, et cetera, is that
+people not have their eyes open
+24:59 for at least the majority
+of the psilocybin session,
+25:04 this is something I've discussed
+with several experts who
+25:07 are running clinical
+studies on psilocybin
+25:09 in their laboratories,
+some of whom
+25:10 are going to be guests
+on the Huberman Lab
+25:12 podcast in upcoming episodes,
+25:14 Again, I can't
+underscore this enough.
+25:16 Because your visual
+cortex contains
+25:18 so many of these
+serotonin 2A receptors,
+25:20 and because psilocybin binds
+so strongly to that serotonin
+25:25 to a receptor, you're
+going to experience
+25:28 a lot of visual
+hallucinations when
+25:30 you are under the
+influence of psilocybin.
+25:32 There's no surprise there.
+25:33 This has been known
+for hundreds, if not,
+25:35 thousands of years.
+25:36 It's one of the main reasons
+why people take psilocybin.
+25:39 However, as I mentioned
+earlier, these hallucinations
+25:42 occur even when the
+eyes are closed.
+25:45 And it's now fairly
+well-established
+25:47 that if people are to
+take psilocybin and have
+25:51 their eyes open, much
+of their cognition,
+25:54 much of their thinking,
+much of the time spent
+25:56 in that psilocybin
+journey is focused
+25:59 on the altered
+perceptions of things
+26:02 in the outside environment.
+26:04 Sometimes this looks like a
+fracturing of the outside world
+26:08 into geometric shapes.
+26:11 Sometimes it
+appears as a melting
+26:14 of things in the
+visual environment,
+26:15 including people's faces or
+a morphing of people's faces.
+26:18 All of that has a
+strong let's just
+26:20 call it a draw for
+a lot of people
+26:22 who are looking for a
+highly unusual experience
+26:25 inside of the
+psilocybin journey.
+26:28 But I think if one's goal is
+to derive long-lasting benefit
+26:34 from the psilocybin
+experience, it's
+26:37 very clear that having an eye
+mask or some other eye covering
+26:41 or something that ensures
+that one's eyes are closed
+26:44 for the majority, if not, the
+entire psilocybin session is
+26:48 going to be very
+useful because it's
+26:50 going to limit the extent
+to which one is focused
+26:53 on those outside changes
+in visual perception a.k.a.
+26:56 hallucinations and rather
+will allow the person
+26:58 to go inward to combine
+whatever it is that they happen
+27:01 to be seeing in their mind's
+eye with the different thoughts
+27:05 and memories and changes
+in their emotions
+27:07 that are occurring.
+27:08 And that going inward by
+staying in the eye mask,
+27:12 at least for the
+majority of the time,
+27:14 seems to be a very, if
+not, the critical feature
+27:18 of making the psilocybin
+journey effective in
+27:20 the therapeutic sense.
+27:22 Now once again, I want to cue to
+some of the safety precautions
+27:24 here.
+27:25 I'm going to say this at least
+three times throughout today's
+27:27 episode.
+27:28 As I'm talking now and
+various other times
+27:30 throughout today's episode,
+you may get the impression
+27:32 that I'm all for everybody
+doing psilocybin.
+27:35 And that is simply not the case.
+27:37 In order for a
+psilocybin journey
+27:38 to be therapeutically useful, it
+does require certain conditions
+27:43 and supports.
+27:43 And there are certain people
+for which psilocybin use
+27:46 is going to be
+contraindicated, meaning
+27:48 they should not do psilocybin.
+27:50 In particular, people
+who have existing or have
+27:54 a predisposition to psychotic
+episodes or bipolar episodes,
+27:59 even having a first
+relative who has bipolar,
+28:03 or schizophrenic, or
+schizotypal issues
+28:07 can be a rule out condition,
+that is can get someone
+28:11 eliminated from a clinical
+study on psilocybin
+28:13 for fear of triggering
+psychotic episodes,
+28:15 not just during the
+psilocybin journey,
+28:17 but potentially in
+a long standing way.
+28:19 So, again, that's
+really critical.
+28:21 The other thing
+is that everything
+28:22 I'm talking about today
+unless I say otherwise
+28:24 is really focused on
+adults, meaning people who
+28:26 are 25 years old or older.
+28:28 That is their basic wiring
+and rewiring of the brain
+28:31 that we call developmental
+neuroplasticity is completed.
+28:34 All right.
+28:35 Most of the studies
+today that I'll
+28:37 talk about involve subjects
+ranging from 25 years of age
+28:40 out to about 70 years of
+age, but no one younger.
+28:43 So, again, psilocybin
+and its use
+28:46 is certainly not for everybody.
+28:48 It's still illegal, it's being
+used in the clinical setting
+28:50 and research setting.
+28:51 There are these pockets
+of decriminalized areas,
+28:54 and potentially soon
+legalization of psilocybin,
+28:56 but again only in the
+proper clinical setting.
+28:58 OK.
+28:58 Again, I say that not
+just to protect myself,
+29:01 but I say that also
+to protect all of you.
+29:04 Psilocybin is a
+powerful, powerful drug.
+29:06 Not just to be under
+the influence of,
+29:08 but also in terms of its
+long-standing changes
+29:11 after the effects of
+psilocybin have worn off.
+29:14 I'd like to take a quick
+break and acknowledge
+29:16 one of our sponsors,
+Athletic Greens.
+29:18 Athletic Greens now called AG1
+is a vitamin mineral probiotic
+29:23 drink that covers all of your
+foundational nutritional needs.
+29:26 I've been taking Athletic
+Greens since 2012.
+29:29 So I'm delighted that they're
+sponsoring the podcast.
+29:31 The reason I started taking
+Athletic Greens and the reason
+29:33 I still take Athletic Greens,
+once or usually twice a day,
+29:37 is that it gets
+me the probiotics
+29:39 that I need for gut health.
+29:40 Our gut is very important.
+29:41 It's populated by
+gut microbiota that
+29:44 communicate with the brain, the
+immune system, and basically
+29:46 all the biological
+systems of our body
+29:48 to strongly impact our
+immediate and long-term health.
+29:52 And those probiotics
+and Athletic Greens
+29:54 are optimal and vital
+for microbiotic health.
+29:57 In addition, Athletic
+Greens contains a number
+29:59 of adaptogens,
+vitamins, and minerals
+30:01 that make sure that all of my
+foundational nutritional needs
+30:04 are met.
+30:04 And it tastes great.
+30:06 If you'd like to
+try Athletic Greens,
+30:08 you can go to
+athleticgreens.com/huberman.
+30:11 And they'll give you
+five free travel packs
+30:13 that make it really easy to mix
+up Athletic Greens while you're
+30:16 on the road, in the car,
+on the plane, et cetera.
+30:18 And they'll give you a year's
+supply of vitamin D3 K2.
+30:21 Again, that's
+athleticgreens.com/huberman
+30:24 to get the five free travel
+packs and the year supply
+30:27 of vitamin D3 K2.
+30:28 Let's talk a little bit
+about dosing of psilocybin
+30:31 and also about
+microdosing of psilocybin.
+30:34 Now, this is an area that I
+wouldn't say is controversial,
+30:37 but that there's how
+should we say this.
+30:40 There's a lot of
+loose thinking around
+30:43 this in the non-clinical
+non-research communities.
+30:47 But within the clinical
+and research communities,
+30:49 there is a lot of
+data that's come
+30:50 out indicating what effective
+and safe doses provided
+30:55 all other things
+are considered safe.
+30:56 Safe doses of
+psilocybin actually are.
+30:59 And here, we really can go back
+to our discussion of psilocybin
+31:04 as quote-unquote magic
+mushrooms or mushrooms.
+31:06 And if one were to
+translate from the mushroom
+31:10 form of psilocybin to the
+psilocybin that's actually
+31:14 used in various studies--
+because frankly,
+31:16 in these studies, people
+aren't eating mushrooms.
+31:18 They're typically taking
+synthetic psilocybin
+31:20 either intravenously injected
+into a vein or orally.
+31:24 And that's how the researchers
+are able to tightly control
+31:28 the amount of psilocybin.
+31:29 And the typical dosage that's
+used in clinical studies
+31:33 ranges from 1 milligram
+often given repeatedly
+31:39 from day-to-day over
+long periods of time,
+31:42 so-called microdosing.
+31:43 And really that 1 milligram
+per day or even up
+31:46 to 3 milligrams per day
+repeatedly over time
+31:48 is what people generally
+think of as microdosing.
+31:51 As compared to say a
+10-milligram dose given once,
+31:56 maybe twice in two separate
+sessions, or a 25 to 30
+32:01 milligram dosage that's
+given once or twice.
+32:04 Now, those amounts of 1 to 3
+milligrams or 10 milligrams,
+32:09 or 25 to 30 milligrams
+might not mean
+32:11 much to those of
+you that don't think
+32:13 about these things in
+the research terms.
+32:15 Perhaps, you've
+heard of microdosing
+32:17 and you've also heard of macro
+or quote-unquote heroic dosing.
+32:21 OK.
+32:22 That's common or I should
+say popular nomenclature
+32:26 for psychedelics.
+32:26 And I'll circle back to
+that in a few minutes.
+32:28 But I think one of the
+questions that I hear a lot is,
+32:32 how much psilocybin is present
+in a given amount of mushrooms?
+32:37 And so the way this
+typically works
+32:38 is that mushrooms are often
+discussed in terms of grams,
+32:42 or ounces.
+32:42 So an 1/8 of mushrooms
+refers to an 1/8
+32:45 of an ounce of mushrooms, or x
+number of grams of mushrooms.
+32:50 The breakdown is
+actually quite simple.
+32:52 1000 milligrams equals 1 gram.
+32:55 And the concentration
+of psilocybin
+32:58 in most so-called magic
+mushrooms is about 1%.
+33:03 So 1 gram of mushrooms
+being 1000 milligrams
+33:07 means that it contains
+approximately.
+33:09 And, again, it's approximately
+10 milligrams of psilocybin.
+33:14 And in most of the
+clinical studies,
+33:16 it's been shown that the
+dosage of 25 to 30mg given--
+33:22 or I should say,
+taken once or twice--
+33:25 and we'll talk about the spacing
+of sessions a little bit later,
+33:27 taken once or twice is what's
+leading to the most pronounced
+33:31 therapeutic outcomes.
+33:32 But, of course, with enhanced
+therapeutic outcomes,
+33:37 one also observes enhanced
+side effect profiles or what
+33:41 are called adverse events.
+33:43 So there's an important
+nuanced conversation
+33:44 that has to take place.
+33:45 But right now, we're talking
+about the conversion of grams
+33:48 of mushrooms to psilocybin.
+33:49 So 1 gram of mushrooms being
+1000 milligrams containing
+33:54 1% psilocybin means
+that it contains
+33:58 10 milligrams of psilocybin.
+33:60 Now, the so-called heroic
+doses that you've heard about.
+34:03 And this is something
+that's discussed.
+34:04 More with the let's call
+them traditional or classic
+34:07 Psychonauts.
+34:08 These are people that may
+have an advanced degree,
+34:10 but typically are not
+running laboratories
+34:13 exploring the
+effects of psilocybin
+34:15 in controlled clinical trials.
+34:17 These are people who have been
+long time explorers, and often
+34:21 writers, and people
+who have been
+34:23 spokespeople for psilocybin
+and other psychedelics.
+34:26 And they will often refer to
+the so-called heroic doses.
+34:29 It's a little bit
+hard to translate
+34:31 from that informal community
+to the scientific data.
+34:34 But in discussing that topic
+with various researchers who
+34:37 run laboratories at
+major universities
+34:39 focused on psychedelic
+therapies, what I was told
+34:42 is that the quote-unquote
+heroic dose that's
+34:45 often discussed really
+refers to a 5-gram or so dose
+34:50 of mushrooms.
+34:52 So what that translates to is
+50 milligrams of psilocybin.
+34:57 So when you hear someone talk
+about a quote-unquote heroic
+34:59 dose, they're probably
+referring to ingestion
+35:02 of 50 milligrams or
+so of psilocybin,
+35:05 but in its mushroom form.
+35:06 So about 5 grams of mushrooms.
+35:08 And, again, it's
+important to point out
+35:10 that the concentration
+of psilocybin
+35:12 in different
+strains of mushrooms
+35:13 and in different
+batches, and depending
+35:15 on the age of those mushrooms,
+and how they've been stored,
+35:18 et cetera, can vary tremendously
+from batch to batch.
+35:21 In fact, there are
+some laboratories
+35:22 that have explored the range
+of psilocybin concentration
+35:25 in different mushroom strains
+and different so-called magic
+35:29 mushrooms.
+35:29 And that range is pretty broad.
+35:31 It's anywhere from 1/2%
+all the way up to 2%.
+35:36 What that means is
+that someone might
+35:38 get a hold of 1 gram of
+mushrooms thinking that they're
+35:41 taking 10 milligrams
+of psilocybin
+35:43 in those mushrooms when,
+in fact, they're actually
+35:45 taking 20.
+35:46 Or somebody could take 3
+grams of mushrooms thinking
+35:48 they're taking 30
+grams of psilocybin
+35:50 and in fact they're
+only taking 10
+35:52 or 15 milligrams of psilocybin.
+35:54 So the sourcing is
+really key obviously
+35:57 as things become more legal, and
+more regulated, and more used
+36:01 in the therapeutic setting.
+36:03 And this is what's
+happening more and more.
+36:05 Or as people start to rely on
+synthetically made psilocybin
+36:09 as opposed to using mushrooms
+to ingest psilocybin.
+36:13 Then certainly,
+the dosage thing is
+36:15 going to be more consistent
+from batch to batch
+36:17 because we're not talking
+about batches of mushrooms,
+36:19 we're talking about batches
+of psilocybin itself.
+36:21 So now, I'd like
+to take a step back
+36:23 from all this chemistry
+and cell biology
+36:25 and talk a little bit about
+the structure of a psilocybin
+36:28 journey itself and relate
+that to what we now
+36:31 know about what's
+happening in the brain
+36:34 during the psilocybin journey.
+36:35 And then a little bit later, we
+will return to that serotonin
+36:38 to a receptor.
+36:39 When we talk about some of the
+more lasting changes in brain
+36:43 chemistry and brain wiring,
+that occur after the psilocybin
+36:46 journey is over.
+36:48 So let's take a
+couple of minutes
+36:50 and just discuss the
+various components
+36:53 of an effective therapeutic
+psilocybin journey.
+36:56 And here I'm not
+detailing a menu of things
+36:58 that people should do in
+order to pretend that they are
+37:01 a psilocybin assisted
+therapy coach,
+37:04 or to do self-administered
+psilocybin therapy.
+37:08 That is not what I'm doing.
+37:09 What I am trying to do
+is to share with you
+37:12 the consistent
+components that are
+37:14 present in the clinical
+trials that have demonstrated
+37:18 the effectiveness of psilocybin
+for the treatment of depression
+37:21 and for other compulsive
+and addictive disorders.
+37:23 And those data, meaning
+the specific data
+37:26 related to those trials and
+the references themselves,
+37:28 we'll get into a
+little bit later.
+37:30 But we can't really have a
+conversation about psilocybin
+37:33 and what it does without
+talking about the so-called set
+37:37 and setting as it's
+often referred to.
+37:40 That is known to at least bias
+the probability of the journey
+37:45 being beneficial and not
+a so-called bad trip.
+37:49 So what are the variables that
+make up an effective and safe
+37:51 psilocybin journey?
+37:53 And, again, when
+we say safe we're
+37:55 referring to people who are not
+prone to psychotic episodes,
+37:60 that don't even have a
+first relative that's
+38:02 prone to psychotic episodes.
+38:04 We're talking about people
+that are 25 years or older.
+38:07 We're talking about people
+that, for instance, are not
+38:09 taking antidepressants that
+impact the serotonin system.
+38:12 This is very important
+to understand.
+38:14 I think a lot of
+people don't know this.
+38:16 But as far as I know,
+all of the studies
+38:18 that have explored
+psilocybin for its ability
+38:21 to positively impact brain
+chemistry and mood and function
+38:26 have required that
+people either not be on
+38:29 or abstain from
+antidepressants in the weeks
+38:32 leading up to the
+psilocybin journey.
+38:35 Now, that is not to say
+that if you are currently
+38:37 taking SSRIs or something
+similar that you should
+38:39 cease taking them
+and do psilocybin,
+38:41 I'm absolutely not saying
+that could be very, very, very
+38:44 dangerous if not catastrophic.
+38:46 Anytime you're going to
+take anything or stop
+38:48 taking anything for
+that matter, you
+38:50 do need to consult
+with your physician.
+38:52 In this case, a
+psychiatrist as well.
+38:54 So let's talk about
+psilocybin journeys
+38:56 from the subjective side and
+from the structural side.
+38:58 And when I say the
+structural side, what I mean
+39:01 is what is a psychedelic
+journey actually include?
+39:04 And here are the
+words set and setting
+39:06 become extremely important.
+39:08 Some of you may have heard
+that set and setting are
+39:11 the foundation of a well done or
+even therapeutically beneficial
+39:17 psychedelic journey.
+39:19 And all of that really hinges
+on safety and outcomes.
+39:22 So set refers to mindset.
+39:24 The mindset of the person
+taking the psychedelic.
+39:26 And setting refers to--
+39:28 as the name
+suggests, the setting
+39:29 in which they're taking
+it in and the people
+39:31 that are present there.
+39:32 So let's talk about
+setting first.
+39:34 The setting for a
+psychedelic journey
+39:36 needs to be one in
+which the person
+39:38 under the influence of the
+psilocybin or other psychedelic
+39:40 is safe.
+39:41 That means no windows
+they can jump out of,
+39:44 that means no streets of moving
+cars, they can run out into.
+39:48 That means no opportunity
+for getting lost.
+39:51 That means no opportunity for
+getting into bodies of water.
+39:55 In other words, it requires
+that there be at least one,
+39:58 and perhaps even two or
+more other individuals
+40:01 who are not also taking
+psychedelics who are not also
+40:04 taking psychedelics present
+in that setting to ensure
+40:09 that the person
+taking the psilocybin
+40:11 is not going to harm
+themselves or others.
+40:13 I say this not to sound
+like a school teacher,
+40:15 even though technically
+I'm a school teacher,
+40:18 but because, of course, I don't
+want anyone to get harmed.
+40:21 And I'm also aware that there's
+a lot of interest nowadays
+40:25 in psychedelics, such
+as psilocybin becoming
+40:28 legal or decriminalized for
+their therapeutic applications.
+40:32 And if we look back to the
+late 1960s and early 1970s
+40:36 when the Controlled
+Substances Act was invoked
+40:38 to make psychedelics
+like psilocybin illegal,
+40:41 one of the bases for
+that was not just
+40:44 the geopolitical
+unrest at the time
+40:46 and things like the
+Vietnam War, but also some
+40:49 highlighted instances
+in which people did not
+40:52 take set and setting
+into consideration,
+40:55 took things like LSD, stared
+at the sun, went blind.
+40:58 Or took psilocybin, went out,
+and harmed somebody else.
+41:02 Again, these are very,
+very isolated instances.
+41:05 But these are the
+exact instances
+41:07 that lead to
+criminalization or the fact
+41:11 that things like psilocybin, and
+LSD, and MDMA for that matter
+41:15 are considered illegal.
+41:16 Again, I completely
+acknowledge that there
+41:18 are a number of different
+factors making them illegal.
+41:20 We could have a whole
+discussion about that.
+41:22 We talk about the drug
+trade, the war on drugs.
+41:24 But right now, it's such a
+critical time in the history
+41:29 and the use of psychedelics for
+therapeutic and other reasons.
+41:32 And getting setting correct,
+meaning making it absolutely as
+41:36 safe as possible for the
+person taking the psychedelic
+41:39 is absolutely key.
+41:40 And one of the best ways
+to ensure that it's safe
+41:43 is to have responsible
+individuals who
+41:45 are not under the
+influence of psychedelics
+41:46 present in that environment.
+41:48 So that's one
+component of setting.
+41:49 The other component of
+setting that we talked
+41:51 about earlier, which turns
+out to be very important
+41:53 is the opportunity
+and perhaps even
+41:56 the bias toward the person
+on the psychedelic being
+41:59 seated or ideally lying down
+and being in the eye mask
+42:03 or at least having
+their eyes covered
+42:04 so that they can combine
+any spontaneous visual
+42:08 hallucinations that occur
+with the various thought
+42:10 processes that are
+occurring while
+42:12 under the influence
+of psychedelics.
+42:14 This is far and away different
+than quote-unquote taking
+42:17 mushrooms and going
+into the woods
+42:19 or taking mushrooms
+and going to the beach.
+42:21 What we're talking
+about today is the use
+42:23 of psychedelics for particular
+brain rewiring outcomes
+42:27 that yes can involve things
+like changing one's relationship
+42:30 to nature, or changing one's
+relationship to somebody else
+42:34 by interacting with
+nature or somebody else.
+42:36 And while I'm not trying to
+diminish the potential value
+42:38 of those sorts of
+psychedelic journeys,
+42:40 if we look at the scientific
+data, the vast majority of it,
+42:45 not just in the
+clinical setting,
+42:46 but in terms of understanding
+the safety, and efficacy,
+42:49 and positive rewiring
+of brain circuitry,
+42:52 that allows people
+to feel better
+42:53 to understand themselves better
+and to interact with life
+42:56 in more adaptive
+ways going forward
+42:58 out of the psychedelic
+journey involve these very,
+43:02 let's say, subdued settings
+that are typically in one room,
+43:09 a closed environment with
+one or two other individuals
+43:11 acting as guides or
+helping the individual
+43:15 by talking to them from time
+to time if they feel like they
+43:18 have to sort through
+a particular aspect
+43:20 of the psychedelic journey
+that's creating anxiety.
+43:22 And we'll talk about the contour
+of the psychedelic journey
+43:24 that almost everyone
+who takes psilocybin
+43:26 at somewhere between 20
+and 30 milligram dosages
+43:30 tends to experience.
+43:31 But the setting
+that I'm describing
+43:33 is not just a list of things
+to make sure you're safe,
+43:36 but they're really
+the list of things
+43:37 that also ensure that one can
+get the maximum benefit out
+43:41 of the psilocybin journey.
+43:43 Now, other things included in
+setting that are known, again,
+43:46 from scientific literature to
+be very influential in terms
+43:49 of the experience that
+one has and to bias
+43:52 things towards a
+positive experience
+43:53 are, again, safety, eye mask,
+but also the presence of music.
+43:59 Now, when I first heard about
+this from one of the Premier
+44:02 researchers on psilocybin
+and other psychedelics which
+44:05 is Robin Carhart-Harris,
+he's a professor
+44:07 at University of California
+San Francisco, who's
+44:09 one of the major pioneers in
+the studies of psychedelics.
+44:12 And when he first
+started telling me
+44:13 about the critical
+role that music plays,
+44:15 I thought, OK, that
+makes sense you know.
+44:18 Music can impact our emotion,
+impact the way that we think,
+44:23 and could, therefore,
+impact what one experiences
+44:26 during the psychedelic journey.
+44:27 But he really underscored for
+me the extent to which music
+44:31 is not just an incidental
+feature of the setting
+44:35 in psychedelic set and
+setting, but that it
+44:40 is one of the major drivers
+of the actual cognitive and
+44:44 emotional experience
+that somebody
+44:46 has on something like psilocybin
+that allows the psilocybin
+44:50 journey to be looked at or
+viewed, not just as beneficial,
+44:54 but, and this is quoted in the
+scientific literature as one
+44:57 of the most profound and
+important positive experiences
+45:00 that one ever experienced
+in their life.
+45:03 So let's talk about
+the sorts of music
+45:04 that have been used in
+these clinical studies.
+45:06 Well, first of all,
+we need to think
+45:08 about how long the psilocybin
+journey itself is going to be.
+45:12 And the typical duration
+of the psilocybin journey
+45:15 is anywhere from 4 to 6 hours.
+45:17 It's going to depend
+somewhat on dose.
+45:19 It's going to depend somewhat
+on variability in people's liver
+45:24 metabolism, and it's also
+going to depend somewhat
+45:27 on how much food people
+have in their gut.
+45:31 In all the clinical
+studies that I read,
+45:33 it was advised that people
+not have any food in their gut
+45:37 at the time in which
+they ingest or are
+45:39 injected with the psilocybin.
+45:41 That's particularly
+true if people
+45:42 are going to be taking
+psilocybin, mushrooms, in order
+45:45 to get their psilocybin.
+45:46 And that has been
+done in a few studies.
+45:48 Most studies however
+use synthetic psilocybin
+45:50 taken orally.
+45:52 Again, that's converted
+to psilocin in the gut
+45:54 by the acidity of the gut.
+45:55 And the acidity of
+the gut is going
+45:57 to be impacted by the various
+foods that people eat.
+45:59 And so that's one of the major
+reasons why people are advised
+46:02 to not eat for at
+least four hours
+46:04 prior to the psilocybin journey.
+46:07 So here we've got this 6
+hour, what we're calling,
+46:09 journey because that's what
+everyone calls it or trip.
+46:12 That people start experiencing
+about 30 to 45 minutes
+46:17 after ingesting psilocybin
+or taking psilocybin.
+46:21 There's a peak component
+in which there's
+46:24 a maximal intensity of
+emotion and often that's
+46:28 also associated with anxiety.
+46:30 And this is very
+important to understand.
+46:32 The anxiety component
+is part of what
+46:35 in the therapeutic setting, they
+refer to as ego dissolution.
+46:38 And that anxiety
+around the peak--
+46:40 and I think most people would
+probably hear peak experience
+46:43 and think, oh, we're talking
+about a peak positive
+46:45 experience.
+46:46 But no, we're referring to a
+peak experience and anxiety
+46:52 that people stay with and
+then come down from gradually
+46:57 as one goes from the
+second or third hour
+46:60 after taking psilocybin.
+47:01 And that tapers off slowly
+toward the 6-hour mark
+47:06 what, sometimes people refer
+to as parachuting back in.
+47:10 Of course, hopefully,
+I would very much
+47:13 hope people aren't
+actually parachuting back
+47:14 in while on psilocybin.
+47:16 But I think you get the idea.
+47:18 The music that's typically
+played in the clinical studies
+47:22 using psilocybin for the
+treatment of depression,
+47:25 or for compulsive
+disorders, or addiction
+47:27 tends to have a
+particular contour that
+47:30 matches with and can also drive
+that contour of the psilocybin
+47:35 journey that I just described.
+47:37 Again, we're
+talking about people
+47:38 wearing an eye mask
+with guides present.
+47:42 So people who are not taking
+psilocybin there as well
+47:45 to ensure that the person
+feels supported and is safe.
+47:48 The person is typically
+lying down, sometimes sitting
+47:51 down, but more often
+than not lying down,
+47:53 wearing an eye mask--
+47:55 and the music that's played at
+the beginning of the psilocybin
+47:58 session tends to be
+music that doesn't have
+48:02 a lot of vocalizations,
+it tends to be
+48:04 things like classical music, it
+tends to be fairly low volume.
+48:07 But then transitions into music
+that has a lot of percussion.
+48:13 So often drums that
+tends to be higher
+48:16 volume, that has a
+lot of intensity.
+48:19 At about the time that one
+would be experiencing the peak
+48:23 in emotion and perception, that
+so-called peak of the journey.
+48:28 That intense music tends to
+be played for about 45 minutes
+48:32 to 90 minutes, depending
+on the study one looks at.
+48:36 And then tends to transition
+into softer music, again.
+48:40 Sometimes choral type or more
+melodic music, often female
+48:45 voices in particular,
+and then transition
+48:47 into nature sounds and things
+that more or less mimic
+48:50 the outside natural
+world and less so
+48:54 synthetic things like drums, or
+instruments, and vocalizations,
+48:57 and things of that sort.
+48:58 So why would it be so
+important that music match
+49:01 and even contribute to
+the subjective experience
+49:04 that people have
+on psychedelics?
+49:06 And here, we should probably
+take a couple of moments,
+49:08 and just talk about what those
+subjective experiences are
+49:11 like.
+49:11 So for people that haven't done
+psilocybin or any psychedelics,
+49:15 it's a little hard to describe.
+49:16 But one way to describe
+it is that there's
+49:19 a lot of so-called
+perceptual blending.
+49:21 So, for instance,
+people in the eye mask
+49:24 will report seeing some
+geometric shapes and colors.
+49:27 But perhaps the music
+they're listening
+49:29 to will then start to change
+the intensity or the movement
+49:33 of whatever it is
+that they're seeing,
+49:35 hallucinating inside of the eye
+mask in ways that are linked.
+49:38 This is referred
+to as synesthesia
+49:40 or the merging of
+different senses
+49:42 that are not ordinarily merged.
+49:44 In addition, people under
+the influence of psilocybin
+49:47 or other psychedelics
+for that matter
+49:49 often will report that
+their pattern of breathing
+49:52 becomes linked to the
+perceptions of things
+49:55 that they are hearing,
+or seeing, or feeling.
+49:57 So, for instance, if they take
+a big deep breath in and then
+50:00 a long exhale out, they may
+find that during a long exhale
+50:04 out, that the notes
+of music that they're
+50:06 hearing in those
+moments are also
+50:08 drawn out for the duration of
+the breath in they'll inhale
+50:11 and that they're getting
+at least what they perceive
+50:13 as control over the
+music which, of course,
+50:16 they are not
+actually controlling
+50:17 by using their breath.
+50:19 And that perhaps their
+visual perceptions are also
+50:22 being merged with that.
+50:23 So those are just a
+couple of examples
+50:25 of how perceptual
+blending a.k.a.
+50:26 synesthesia can occur
+while under the influence
+50:30 of psilocybin.
+50:31 And this really is highly
+individual from one person
+50:34 to the next.
+50:34 Some people, for
+instance, will find
+50:36 that if they take their
+fingertips and rub them
+50:39 across the couch or the
+chair that they happen
+50:41 to be lying down or sitting
+on, that they will experience
+50:44 a change in the music.
+50:46 Maybe even if they
+move their hand up,
+50:48 they hear an increase
+in frequency of sound.
+50:50 They move their hand
+down, they hear a decrease
+50:51 in frequency of sound.
+50:52 And all of this is linked
+to their emotional state
+50:55 at the same time and vice versa.
+50:57 So we're talking about a lot
+of perceptual and emotional
+51:01 blending and some
+sense of control
+51:04 over one's perceptions
+and emotions
+51:07 in a way that's very
+unordinary, even extraordinary.
+51:12 We can step back from all
+of this very subjective
+51:14 description of the
+psychedelic journey and ask,
+51:17 what is going on that would
+allow these sorts of things
+51:20 to occur?
+51:21 And there you are already
+equipped with an understanding
+51:23 of the cell biology
+and the chemistry that
+51:25 makes all of this possible.
+51:26 And that is that when psilocybin
+is ingested and then converted
+51:31 to psilocin, it's the psilocin
+that crosses the blood brain
+51:34 barrier, and then
+even though psilocin
+51:36 looks a lot like
+serotonin, psilocin
+51:38 has this incredible ability
+to predominantly activate
+51:41 the serotonin to a receptor.
+51:43 Well, we can understand
+much of what's
+51:46 happening at a subjective level
+during the psychedelic journey,
+51:49 even right down to
+the sorts of emotions,
+51:51 and perceptual blending,
+the synesthesia.
+51:53 We can understand a lot
+of that by understanding
+51:56 where the serotonin 2A receptors
+are expressed on neurons,
+51:60 and what those particular
+neurons are doing.
+52:02 And the simplest
+way to describe this
+52:04 is that there's a
+category of neurons
+52:06 that we call pyramidal neurons.
+52:08 Pyramidal neurons are found
+lots of places in the brain.
+52:10 But they're called
+pyramidal neurons
+52:12 because they're sort of
+shaped like a pyramid.
+52:14 They have a cell body, which
+is the part of the cell that
+52:16 has the DNA in it and a lot
+of other important things
+52:19 like the organelles,
+mitochondria, et cetera.
+52:22 And then they also have
+what are called dendrites.
+52:24 Dendrites are the little
+branches or processes
+52:27 that reach out both from
+the bottom of these cells.
+52:30 And then these
+pyramidal cells are
+52:33 interesting because they also
+grow a branch up, up, up, up,
+52:36 up into layers of neural
+tissue above them.
+52:40 And they have what's
+called an apical branch.
+52:42 That's the part that grows up.
+52:43 And then they fan
+out at the top.
+52:45 And that fanning out
+at the top allows
+52:47 them to communicate with other
+neurons in their environment.
+52:50 So if you're not getting a good
+picture of this in your mind
+52:52 from my description,
+I apologize.
+52:53 But simply think about putting
+your arms out to the side.
+52:58 And by doing that,
+you're able to interact
+52:60 with things that are some
+distance from your body,
+53:02 an obvious thing in that case.
+53:04 These cells are effectively
+doing the same thing
+53:07 by extending little processes
+out into layers above them
+53:11 and to the sides.
+53:12 And this is really
+important because much
+53:14 of the serotonin to receptors
+that are present on neurons
+53:17 in the brain are present
+in those apical dendrites,
+53:20 those branches of
+these pyramidal neurons
+53:23 that are above and
+that extend out
+53:25 to the side of those neurons.
+53:27 And so when somebody is under
+the influence of psilocybin,
+53:31 that means that psilocin
+has bound to the receptors
+53:35 on those apical dendrites.
+53:37 And it's increasing
+lateral communication
+53:39 across brain areas.
+53:41 In fact, this is
+perhaps one of the most
+53:43 well-documented effects
+of psilocybin and other
+53:47 psychedelics, which
+is that there's
+53:48 a shift from the brain
+being more modular,
+53:51 meaning more segmented
+like auditory neurons are
+53:54 communicating electrically
+and chemically largely
+53:57 with other auditory neurons.
+53:58 Of course, they'll communicate
+with other types of neurons,
+54:00 too, right?
+54:01 When I hear something off to my
+right, like a snap of a finger
+54:03 is off to the right,
+I'll turn my head.
+54:05 And my ability to do that
+depends on my auditory neurons
+54:08 being linked up with
+things like my motor
+54:10 system and my visual system.
+54:11 But the key thing
+to understand is
+54:14 that when there is psilocybin
+present in one system,
+54:19 that the communication of any
+of these pyramidal neurons,
+54:23 the ones involved in hearing,
+the ones involved in thinking,
+54:26 the ones involved in
+memory, the ones involved
+54:28 in visual perception
+or in the generation
+54:31 of visual hallucinations
+with eyes closed,
+54:34 those are all talking to many,
+many more other neurons more
+54:39 extensively.
+54:41 So what happens
+effectively is that there's
+54:43 a reduction in the modularity,
+the separateness of function
+54:47 in the brain, and an
+increase in what's
+54:49 called integration
+of communication
+54:52 across what would otherwise
+be disparate brain regions.
+54:56 We can say that really simply
+by saying psilocybin increases
+54:59 communication across the brain.
+55:02 Now, in addition
+to that, there's
+55:04 a reduction in what's called
+the hierarchical organization
+55:07 of the brain.
+55:08 Typically sensory
+information comes in
+55:10 from the outside environment.
+55:11 So we hear something, we see
+something, we taste something,
+55:14 we smell something.
+55:15 And in what's called a bottom
+up fashion meaning bottom
+55:19 from the periphery up,
+meaning it propagates up
+55:23 through the eyes, through
+the nose, through the ears
+55:26 through the skin, or the
+senses in those regions,
+55:30 I should say, up into
+areas of the brain that
+55:33 sit deep to the cortex
+like the thalamus.
+55:37 And then the thalamus
+is a way station,
+55:40 it's like a
+switchboard that sends
+55:41 visual stuff to
+the visual centers,
+55:42 and auditory stuff to
+the auditory centers,
+55:44 and touch stuff to
+the touch centers,
+55:46 and things that maybe
+trigger a memory off
+55:49 to the memory centers
+of the brain, et cetera.
+55:51 That's the typical organization.
+55:53 It's hierarchical because
+it goes from the periphery
+55:55 up to the more
+complex processing
+55:57 regions of the brain
+that make decisions, that
+55:60 link all of that stuff
+to prior experience,
+56:02 maybe plans about the future.
+56:05 When psilocybin is
+present in the system,
+56:07 there's a broadening of the
+flow of that information
+56:11 from the bottom up as well.
+56:14 And that has to do with
+what's called thalamic gating.
+56:16 The thalamus is a very
+interesting structure.
+56:18 We probably don't want to go
+into it in too much detail
+56:19 right now.
+56:20 But it really is
+like a switchboard
+56:22 in a way station saying,
+hey, pay attention
+56:24 to the visual
+stuff, pay attention
+56:26 to the auditory stuff, or just
+to the visual and auditory
+56:29 stuff, and ignore touch
+sensation for the time being
+56:32 or vice versa.
+56:33 When psilocybin is
+present in the system,
+56:36 and when serotonin 2A receptors
+are activated very strongly,
+56:40 there's a tremendous broadening
+of the flow of information
+56:44 up and through the thalamus.
+56:46 So not only is there
+more communication
+56:47 of so-called higher
+order brain centers,
+56:50 we refer to them as higher
+order because they're
+56:52 involved in thinking, and
+decision making, and emotion,
+56:54 et cetera.
+56:54 But there's also a shift in
+the flow of sensory information
+56:58 into the brain
+that can generally
+57:01 be described as broader
+and including more blending
+57:05 of the different senses.
+57:06 And when I say
+blending of the senses,
+57:08 I'm also referring to blending
+of the sense of interoception
+57:12 of our sense of
+our body and what's
+57:14 happening inside of our body.
+57:15 And this without
+question, at least
+57:18 partially explains when under
+the influence of psilocybin,
+57:23 one's breathing can
+be linked to a sound,
+57:25 and then suddenly
+the sound one thinks
+57:28 is being controlled
+by one's breathing,
+57:30 or that the sound itself can
+be linked to something that we
+57:34 see in our mind's eye
+while in the eye mask.
+57:37 Essentially, what
+I'm describing here
+57:38 is that serotonin to
+a receptor activation
+57:42 allows for more broad, less
+precise, and less hierarchical
+57:47 activation of brain circuitry.
+57:49 And when I say
+hierarchical, what I mean
+57:51 is that normally things go
+from periphery, from eyes,
+57:54 to thalamus, to visual cortex.
+57:56 However, when under the
+influence of psilocybin,
+57:59 as I mentioned before,
+even in the eye mask,
+58:01 the visual cortex is
+going to be very activated
+58:03 even in the absence
+of any visual input.
+58:06 So then if one hears
+a sound, perhaps
+58:09 from music, a particular
+motif or voice,
+58:12 and that's linked to a
+particular emotional state,
+58:14 that is now being blended with
+visual phenomenon occurring
+58:18 within the brain that
+have no external stimulus.
+58:21 And so while the
+patterns of activation
+58:23 in the brain while under
+the influence of psilocybin
+58:26 aren't random, they are far less
+channeled, far less modular,
+58:30 and far less hierarchical than
+would ever be the case when
+58:34 not under the
+influence of psilocybin
+58:36 I'd like to just
+take a brief break
+58:38 and thank one of our
+sponsors, which is LMNT.
+58:41 LMNT is an electrolyte drink
+that has everything you need
+58:44 and nothing you don't.
+58:45 That means plenty of
+salt, sodium, magnesium,
+58:48 and potassium, the so-called
+electrolytes and no sugar.
+58:51 Salt, magnesium,
+and potassium, are
+58:53 critical to the function of
+all the cells in your body,
+58:56 in particular, to the
+function of your nerve cells,
+58:58 also called neurons.
+58:60 And we now know that
+even slight reductions
+59:02 in electrolyte concentrations
+or dehydration of the body
+59:05 can lead to deficits in
+cognitive and physical
+59:08 performance.
+59:09 LMNT contains a science
+backed electrolyte ratio
+59:12 of 1000 milligrams.
+59:13 That's 1 gram of sodium,
+200 milligrams of potassium
+59:16 and 60 milligrams of magnesium.
+59:18 I typically drink LMNT
+first thing in the morning
+59:20 when I wake up in order
+to hydrate my body
+59:22 and make sure I have
+enough electrolytes.
+59:24 And while I do any
+physical training
+59:26 and after physical
+training as well,
+59:28 especially if I've
+been sweating a lot,
+59:30 and certainly, I drink
+element in my water when
+59:33 I'm in the sauna and
+after going in the sauna
+59:35 because that causes
+quite a lot of sweating.
+59:37 If you'd like to try LMNT,
+you can go to drink LMNT,
+59:40 that's L-M-N-T.com/Huberman to
+claim a free LMNT sample pack
+59:44 with your purchase.
+59:45 Again, that's drink LMNT,
+L-M-N-T.com/Huberman.
+59:49 Now in all fairness to
+the scientific literature,
+59:51 there are not one,
+not two, not three,
+59:53 but four prominent theories
+of which brain networks are
+59:57 most activated
+during a psilocybin
+59:59 or other psychedelic journey.
+60:00 And so for those of
+you that are interested
+60:02 in those different models,
+first of all, please
+60:04 know that they are
+not competing models.
+60:06 While some of them disagree
+about some of the details.
+60:09 It's very likely that all
+of these models are true.
+60:11 They include things like changes
+in the so-called default mode
+60:13 network.
+60:14 There's a lot of
+interest in this.
+60:15 I've talked about it
+before on this podcast.
+60:18 The default mode
+network is the network
+60:19 in the brain that's
+thought to be responsible
+60:21 for spontaneous imagination,
+for daydreaming,
+60:25 and that reflects
+the base activation
+60:28 state of the brain when
+there's no drugs in our system.
+60:31 And the default mode network is
+one of the systems or networks
+60:35 rather that is
+thought to be required
+60:37 under conditions of psilocybin
+or other psychedelics.
+60:41 Again, if you're
+interested in these models
+60:43 and comparing and
+contrasting them,
+60:44 there's a very nice review
+from Brian Roth's Lab
+60:46 at Duke entitled, The Neural
+Basis of Psychedelic Action.
+60:50 We'll provide a link to this
+in the show note captions.
+60:52 And, again, I just
+want to emphasize
+60:54 that all of these models
+have been shown to be
+60:57 true in different studies.
+60:59 And what they all point to is
+more extensive communication
+61:02 between areas of the brain
+that normally are not
+61:05 as active at the same time
+while under the influence
+61:10 of psychedelics,
+such as psilocybin.
+61:12 The controversy in
+the field relates
+61:14 to which of these networks is
+the one that changes the most
+61:17 to explain the therapeutic
+outcomes that have been
+61:20 discovered in recent years.
+61:21 So, again, check out that
+review if you're interested
+61:23 and that sort of thing.
+61:24 In the meantime, we
+can cut a broad swath
+61:26 through all of those
+models, and just
+61:27 say that psilocybin
+expands the functional
+61:30 connectivity of
+the brain while one
+61:33 is under the influence
+of psilocybin.
+61:34 And it does seem that some
+of that expanded functional
+61:37 connectivity persists after
+the effects of psilocybin
+61:40 have worn off.
+61:41 And that statement about
+the functional connectivity
+61:43 of the brain being
+more expanded,
+61:45 not just during the psilocybin
+session, but after as well,
+61:49 has been substantiated
+in a number of papers.
+61:50 But one of the key
+papers in this area
+61:52 is one that I recommend
+people check out
+61:54 if they're interested
+in this sort of thing,
+61:56 is entitled, The Effects
+of Psilocybin and MDMA
+61:58 on Between Network Resting
+State Functional Connectivity
+62:01 in Healthy Volunteers.
+62:03 And I like this paper
+for a number of reasons.
+62:04 First of all, it's a
+very high-quality paper
+62:07 carried out in the laboratory
+of Robin Carhart-Harris at UCSF.
+62:10 Again, one of the
+Premier researchers
+62:12 in this area of psychedelics
+and their function,
+62:14 what they do in
+the brain, and also
+62:16 their therapeutic
+applications, but also
+62:18 because it focused on
+healthy volunteers.
+62:19 They explored using
+brain imaging.
+62:21 What brain areas are
+active in a resting state?
+62:24 So things like
+default mode network.
+62:27 Then they had people
+take psilocybin or MDMA.
+62:30 And then they looked
+at the connectivity
+62:32 between those brain areas
+in those same individuals
+62:36 when they were not under
+the influence of these drugs
+62:38 and found more
+extensive connectivity.
+62:40 All of which pointed to an
+enhanced lateral connectivity,
+62:44 less hierarchical
+organization effectively more
+62:48 interconnection
+and communication
+62:50 between different brain areas.
+62:51 I think not only is the
+fact that they looked
+62:53 at healthy volunteers very
+interesting and important,
+62:56 but also that they looked
+at this resting state
+62:58 of the brain.
+62:59 They weren't providing
+a particular auditory
+63:01 or visual stimulus for
+people to hear or look at
+63:03 while they were in the
+brain imaging scanner
+63:05 as it's called rather,
+they were simply
+63:07 looking at how the brain
+was behaving at rest.
+63:10 And so it's very clear that
+for people that do two or even
+63:13 just one of these psilocybin
+journeys at a particular dose,
+63:16 that the brain is
+actually getting rewired.
+63:19 We hear this a lot.
+63:21 Psilocybin or other
+psychedelics lead to plasticity.
+63:24 They rewire your brain.
+63:26 Let's go back to what we
+said at the beginning.
+63:28 Rewiring of the brain
+is not the goal.
+63:31 Adaptive rewiring of the
+brain is the goal, right?
+63:34 Rewiring that leads to new
+ideas that are interesting,
+63:38 that are accessible after
+the psychedelic journey.
+63:41 New ideas and new ways of
+thinking or feeling that
+63:44 allow people to function
+better in their lives.
+63:46 That's the goal of effective
+psychedelic therapies.
+63:49 Not simply rewiring
+of the brain.
+63:51 A brain injury for
+that matter will
+63:52 lead to rewiring of the brain.
+63:54 But that's maladaptive rewiring.
+63:56 The use of things
+like amphetamines
+63:57 or methamphetamines,
+in particular,
+63:59 will lead to rewiring
+of the brain.
+64:01 But that is strongly
+maladaptive rewiring
+64:04 So now, there are really
+dozens of studies conducted
+64:07 in humans using brain
+imaging and other techniques
+64:10 have evaluated how
+things like psilocybin
+64:13 change connectivity
+in the brain.
+64:15 And I think the
+take home message is
+64:17 it expands that connectivity.
+64:19 However, it seems
+to do so in ways
+64:21 that still allow people to
+function in their daily lives.
+64:24 And one of the key things that
+I gleaned from the literature
+64:27 on the therapeutic
+use of psilocybin
+64:30 for the treatment
+of depression is
+64:33 that very seldom, do people
+who take psilocybin experience
+64:37 long-term issues with memory.
+64:39 Why is that so critical?
+64:40 Well, you could imagine
+that increasing connectivity
+64:43 in the brain
+reducing modularity,
+64:45 reducing hierarchical
+organization of the brain
+64:48 would lead to disruptions
+in memory, right?
+64:49 It's as if you're shuffling
+books on the bookshelf
+64:52 so to speak.
+64:52 But that doesn't
+seem to be the case.
+64:54 Rather it seems that the
+increase in connectivity
+64:57 is leading provided set
+and setting are correct,
+65:01 provided safety
+protocols are followed
+65:03 to positive rewiring or adaptive
+rewiring of neural tissue.
+65:08 So that's one of the
+things that makes
+65:09 psychedelics and
+psilocybin, in particular,
+65:12 very exciting from the
+therapeutic standpoint.
+65:14 And of course, we
+have to acknowledge
+65:16 it's also it has a lot of people
+excited about psychedelics, not
+65:19 just for the treatment
+of depression,
+65:21 but for expanding the brain's
+capabilities more generally.
+65:24 So along those lines,
+I want to touch
+65:26 on the issues of creativity
+and the experience
+65:28 of life outside of
+psychedelic journeys
+65:31 is impacted by
+psychedelic journeys.
+65:33 And here this relates to a
+question that I heard a lot.
+65:36 When I put the call
+out on social media
+65:38 that I was going to do this
+episode, and I asked people,
+65:40 what do you want to
+know about psilocybin?
+65:42 And one of the more common
+questions that I got was,
+65:44 does it increase creativity?
+65:46 Does it increase our
+experience of life
+65:48 in ways that are beneficial
+aside from its now documented
+65:52 positive effects in
+treating depression
+65:54 and compulsive
+disorders and addiction?
+65:56 And the short answer
+to this is yes.
+66:00 But that the positive
+effects of psychedelics,
+66:04 psilocybin, in
+particular, on creativity,
+66:07 and our experience
+of life have only
+66:09 been explored in a fairly
+narrow set of dimensions.
+66:12 However, where
+it's been explored,
+66:14 there's some really
+interesting findings.
+66:15 So one of the more
+interesting findings
+66:17 I think is a paper entitled
+increased low frequency brain
+66:20 responses to music
+after psilocybin therapy
+66:22 for depression.
+66:23 I think this is a really
+interesting paper.
+66:25 Because what the authors did is
+they took advantage of the fact
+66:27 that in these therapeutic
+psilocybin sessions
+66:29 that were carried out for
+the treatment of depression,
+66:32 music is being played.
+66:34 And there are prior
+studies showing
+66:37 that when music is played,
+you activate different brain
+66:40 areas depending on what
+music is being played.
+66:43 It's somewhat obvious perhaps.
+66:45 Sad music versus intense.
+66:49 You can think about heavy
+metal, versus choir music,
+66:52 versus Gregorian chants,
+versus punk rock music,
+66:56 and on, and on.
+66:57 It makes sense that
+different brain areas
+66:59 would be activated when
+different patterns of music
+67:01 are played.
+67:02 However, there do seem to
+be some universal features
+67:05 of brain activation
+in response to music.
+67:07 This should probably be the
+topic of an entire episode
+67:09 of the Huberman Lab podcast.
+67:10 And indeed it will be.
+67:11 For instance, there are
+areas of the auditory cortex
+67:15 that are activated.
+67:16 No surprise there.
+67:17 And areas of the brain's
+reward circuitry,
+67:20 the so-called ventral striatum
+and the so-called mesolimbic
+67:23 reward pathway.
+67:24 I talked a lot about these in
+the episodes about dopamine
+67:26 that I've done previously.
+67:28 These are brain areas that
+lead to the release of dopamine
+67:31 in other brain areas, and that
+reinforce certain experiences,
+67:34 and that tend to give us the
+subjective feeling of, yes, I
+67:37 like this.
+67:38 I want more.
+67:39 So in this particular
+paper, what the authors did
+67:42 is they took
+advantage of the fact
+67:43 that people are in the
+clinic, they're on psilocybin,
+67:48 they're listening to music.
+67:50 And as you recall,
+the music played
+67:53 at different stages of
+the psilocybin journey
+67:55 are different.
+67:55 They have a different
+emotional component.
+67:58 And music is a really nice
+stimulus in the laboratory
+68:01 as we say.
+68:01 Because like with
+visual stimuli,
+68:03 you can break it down into
+high frequency, low frequency.
+68:07 Sounds like dum, dum, or ah, ah.
+68:09 These kinds of things
+that was my attempt
+68:10 at low frequency versus high
+frequency auditory stimuli.
+68:14 Or at the spatial frequency,
+or what in the auditory domain
+68:18 would be called the
+temporal frequency
+68:19 is it boom, boom, boom.
+68:22 Or is it boom, boom, boom, boom.
+68:24 All we've changed there
+is the temporal frequency.
+68:27 The sound was somewhat
+the same, but the distance
+68:29 between those sounds
+was different.
+68:31 You get the idea.
+68:33 So they have access
+to these people
+68:35 and these different conditions.
+68:36 And they can put them
+in the brain scanner.
+68:38 And they can do that before and
+after having taken psilocybin.
+68:41 And the long and
+short of this study
+68:44 is that psilocybin changes one's
+experience of music, not just
+68:49 during the psilocybin journey
+itself, but thereafter.
+68:54 And, in fact, it changes
+one's emotional response
+68:57 to music in very
+interesting ways.
+69:00 For instance, one of
+the more common features
+69:02 of major depression
+is that people
+69:04 don't derive as much
+pleasure from different types
+69:07 of experiences,
+whether or not it's
+69:08 food, or sex, or social
+experiences to the point where
+69:11 sometimes they just stop trying
+to seek out those experiences.
+69:16 People with depression often
+feel as if music no longer
+69:19 has the same impact.
+69:20 It just doesn't really
+lift them up very much.
+69:22 This study found that people
+who have taken psilocybin,
+69:26 according to the parameters
+we talked about earlier,
+69:29 can get a return of the
+elevated emotionality,
+69:32 the positive emotions associated
+with music that formerly
+69:36 made them feel good.
+69:38 In other words, they
+can feel music again.
+69:40 They can feel good in
+response to music again.
+69:42 Now, this is interesting
+because, in theory, it
+69:45 could be that psilocybin
+simply allowed
+69:48 them to access the emotions
+around music, again,
+69:51 more generally.
+69:52 But that's actually
+not what this paper
+69:55 and some other papers that
+have been published report.
+69:58 Rather, it seems that
+taking psilocybin
+70:02 can increase one's positive
+perception of music
+70:06 that one likes and can
+tone down or reduce
+70:10 the depressiveness or
+the sadness of music that
+70:13 tends to make one sad, even
+after the psilocybin has
+70:16 worn off and for a long
+period of time afterwards.
+70:20 Maybe even forever.
+70:21 Although no study, of course,
+can be carried out forever
+70:24 because forever is forever.
+70:25 What we do know, however,
+is that psilocybin
+70:28 can rewire the connections
+between the emotion centers
+70:32 in the brain and the
+networks that control
+70:34 auditory perception of music.
+70:36 And leads to this
+condition in which people
+70:39 who felt like, I was depressed,
+or I couldn't feel the music,
+70:42 I just wasn't getting the same
+lift and joy from it again,
+70:44 they can start to experience
+more joy from that music again.
+70:48 And that music that made
+them feel sad and depressed
+70:50 has a diminished
+capacity to make
+70:53 them feel sad and depressed.
+70:54 And there's a lot
+of neuroimaging data
+70:57 in this paper that point to
+the specific brain areas that
+70:59 include areas like the
+ventral tegmental area that
+71:01 can explain why these sorts
+of effects would occur.
+71:04 So this isn't just subjective
+reports of people saying,
+71:06 oh, yeah, I was depressed.
+71:08 And music didn't feel really
+good and now it feels great.
+71:10 Or that used to
+make me feel so sad.
+71:12 And now, I feel like
+I have a capacity
+71:14 to listen to that without being
+crushed by feelings of sadness.
+71:18 The paper included
+some subjective reports
+71:21 of that sort.
+71:22 But then was able to link those
+to changes in brain circuitry
+71:25 and brain activation in response
+to music using neuroimaging.
+71:28 So in that way, it really
+points to both the subjective,
+71:31 and structural, and
+functional changes
+71:33 that psilocybin can bring
+about through that expanded
+71:37 connectivity
+between brain areas.
+71:39 Because remember during
+the psilocybin session,
+71:41 it's not as if music or
+the perception of music
+71:45 is specifically being looked at
+or focused on in these studies,
+71:48 rather music is playing.
+71:49 People are in the
+eye mask, they're
+71:51 feeling all sorts of
+things, they're breathing,
+71:52 they're hearing their touch.
+71:54 It's all happening all at once.
+71:56 There's a peak.
+71:57 It's long.
+71:57 There's a long taper.
+71:58 The music's changing.
+71:60 OK.
+72:00 All of that took place
+in this study as well.
+72:03 But it is after the session
+when comparing brain activation
+72:08 states to music of a
+particular type, sad or happy.
+72:12 And comparing that to the
+patterns of brain activation
+72:15 that occurred before
+the psilocybin journey
+72:17 that they discover
+that people's brains
+72:20 have rewired during
+the psilocybin session
+72:22 in a way that allows
+them to experience joy
+72:24 in response to music again.
+72:26 So that's one of the
+more rigorous studies
+72:28 I was able to find.
+72:29 That addresses this question
+of whether or not psilocybin
+72:33 really does rewire
+the brain in ways
+72:35 that allows us to
+be more creative
+72:37 and experienced life differently
+after the psilocybin session.
+72:40 Now, that paper didn't focus
+specifically on creativity.
+72:43 I did an entire
+episode on creativity
+72:45 that talked about different
+types of meditation,
+72:47 like open monitoring
+meditation, it
+72:49 talked about different
+patterns of thinking
+72:51 that one can actually practice
+to increase creativity.
+72:53 We had arguably one of the most
+creative people on the planet.
+72:57 Rick Rubin came on
+this podcast talked
+73:00 about the creative process
+from the perspective of music
+73:03 and his role in producing music.
+73:04 So you can check
+out those episodes
+73:05 if you're interested in the
+neural circuitry related
+73:08 to creativity.
+73:08 At least at the time of
+recording this episode.
+73:11 There haven't been a lot of
+studies looking specifically
+73:13 at the brain networks
+that we think
+73:15 are involved in
+creativity and how
+73:17 those change in response
+to psilocybin and other
+73:20 psychedelics.
+73:21 I imagine those studies
+are either happening now
+73:23 or will happen in the future.
+73:24 But the studies I just
+described referring
+73:27 to the changes in emotionality
+and responses to music,
+73:29 I think provide a nice
+template for what's
+73:32 likely happening both
+during psilocybin journeys
+73:35 and after those
+psilocybin journeys.
+73:37 When we talk about less
+hierarchical organization,
+73:39 more connectivity between brain
+areas, what it's pointing to
+73:43 is the fact that during
+the psilocybin journey,
+73:46 people have the
+opportunity to learn
+73:48 new relationships between
+different sensory and emotional
+73:51 states.
+73:52 And those new relationships
+seem to persist
+73:56 long after the psychedelic
+journey has been finished.
+73:59 And a lot of people
+researching psilocybin
+74:01 in the clinical setting
+think that that's
+74:03 one of the major reasons
+why psilocybin and other
+74:05 psychedelics can rewire our
+relationship to things more
+74:08 broadly.
+74:09 It allows for new learning,
+new contingencies.
+74:11 And when we look at depression,
+we often think diminished mood,
+74:15 people don't have an
+appetite, they're not
+74:17 interested in social
+relationships,
+74:18 or romantic relationships.
+74:20 They're really struggling.
+74:21 And all of that,
+of course, is true.
+74:23 But another lens to look
+at depression through
+74:25 is that a lot of that
+thinking and a lot
+74:28 of those emotional
+states that are negative
+74:30 are somewhat habitual.
+74:31 They relate to
+implicit understanding
+74:34 and living out of the
+idea that A leads to B
+74:37 leads to C. You seek
+out a relationship,
+74:39 it doesn't work out.
+74:40 Try a new job, you
+don't get the job.
+74:41 You get the job, it's no good.
+74:43 All these negative outcomes
+of if A, then B, then C.
+74:46 And it does seem
+that psilocybin can
+74:48 have this effect of invoking
+new patterns of learning.
+74:51 New considerations about
+what might be possible.
+74:53 And indeed, may even lead to
+actual rewiring of the emotion
+74:57 centers in the brain with these
+other brain areas and vice
+74:60 versa in ways that eject people
+from the psilocybin session
+75:04 thinking, oh, yeah, I used to
+feel this way about something,
+75:08 work, relationships,
+myself, et cetera.
+75:10 But I'm willing to consider
+this other possibility.
+75:12 Or this other possibility
+seems at least partially
+75:15 true to the extent that I'm
+willing to go out and evaluate
+75:18 that.
+75:19 Now, here I'm speaking
+very subjectively.
+75:21 But remember, we have to tie
+back the subjective experiences
+75:24 and changes of
+things like music,
+75:26 and emotion, and our
+relationship to life,
+75:28 and jobs, and relationships
+back to the cell biology
+75:31 and chemistry of psilocybin.
+75:32 Because, ultimately, it
+really is just a chemical
+75:34 activating receptors.
+75:35 Those receptors changing
+networks in the brain.
+75:38 And the journey
+itself seems to be
+75:41 the time when all of those
+changes are put in motion.
+75:45 It's like a boulder
+that gets rolling.
+75:46 In fact, I think the best
+way to think about psilocybin
+75:49 and other psychedelics
+is that they initiate
+75:53 the neuroplasticity
+process, but they are not
+75:56 the neuroplasticity
+process itself.
+75:58 And the journey itself is not
+where all the neuroplasticity
+76:01 occurs.
+76:02 We know that for sure.
+76:03 In fact, if you
+want to imagine how
+76:05 psilocybin and other
+psychedelics work
+76:08 to change the brain,
+think about them
+76:09 as a wedge that gets
+underneath the boulder, that
+76:13 is the neuroplasticity
+that gets rolling forward.
+76:16 And then think
+about whether or not
+76:18 the plasticity is adaptive or
+maladaptive, whether or not
+76:20 it actually serves you in
+your life on a daily basis,
+76:23 or not, depending
+on whether or not
+76:26 you're using your
+conscious brain to move
+76:28 that Boulder in a
+particular direction.
+76:30 Not just bulldozing through
+things and destroying them,
+76:32 but clearing a path through
+old ineffective maybe,
+76:36 even destructive patterns
+of thoughts, or emotions, et
+76:38 cetera.
+76:39 I give you that
+analogy because I
+76:41 think it more accurately
+captures what psychedelics
+76:43 like psilocybin are doing.
+76:45 Rather than the typical
+discussion around
+76:48 psychedelics that we tend
+to hear which is that, oh,
+76:50 it creates plasticity.
+76:51 And plasticity is what you want.
+76:53 For the next couple
+of minutes, I'd
+76:54 like to focus on some of
+the key and stereotype that
+76:58 is characteristic experiences
+that people tend to have
+77:00 during a psilocybin journey.
+77:02 Because there's some really
+interesting research on this.
+77:04 These are phrases that
+perhaps you've heard before.
+77:07 Things like letting
+go, ego dissolution,
+77:10 feelings of connectedness.
+77:12 Well, all of that is very
+subjective on the one hand.
+77:15 Those words are heard often
+enough and repeatedly enough
+77:19 in psilocybin sessions and
+after psilocybin sessions,
+77:23 along with this description
+of the psilocybin
+77:26 experience as one of the
+most profound of one's life,
+77:29 or one of the most positive in
+the ideal case of one's life
+77:33 that they are worth exploring.
+77:35 We should also, of course,
+explore the so-called bad trip,
+77:38 the possibility
+that someone will
+77:39 have a not good time or even
+very frightening time while
+77:43 under the influence
+of psilocybin.
+77:45 So there have been
+some scientific studies
+77:47 that have explored what sorts
+of subjective experiences.
+77:50 That is thoughts, and feelings,
+insights that people have,
+77:56 that relate to positive
+therapeutic outcomes,
+77:58 and more generally
+with the sense
+77:60 that the psilocybin journey
+was positive or maybe
+78:02 even tremendously
+positive in one's life.
+78:05 So while there's
+a century or more
+78:06 of writings about
+psychedelics that
+78:08 describe things like enhanced
+feelings of connectedness,
+78:11 or dissolution of the ego,
+the loss of one sense of self,
+78:14 and then the regaining of
+one's sense of self, and so on.
+78:17 There's a particular
+paper that describes
+78:19 some of those things in
+terms of rating scales, that
+78:22 is the sorts of tests that
+people can take in which they
+78:25 answer particular questions,
+and that link back to things
+78:28 like feelings of connectedness
+and ego dissolution,
+78:30 that allows us to put
+some numbers to those m
+78:33 and to look at some of
+the statistics associated
+78:35 with those experiences.
+78:36 And this is really
+what's important
+78:37 about scientific
+studies, whether or not
+78:39 a measure is subjective.
+78:40 So if someone's self-reporting,
+how they felt or feel,
+78:43 or whether or not it's
+measure of blood pressure,
+78:45 or of a chemical in the
+bloodstream, et cetera.
+78:47 It's the use of
+numbers and statistics
+78:49 that allows comparison
+between different groups.
+78:52 And that can be
+compared between studies
+78:54 that allows us to make some
+firm conclusions about what
+78:58 sorts of things psilocybin
+may or may not be doing
+79:00 when it's effective or not.
+79:02 So the paper I'd
+like to highlight
+79:03 is entitled quality of
+acute psychedelic experience
+79:06 predicts therapeutic efficacy
+of psilocybin for treatment
+79:09 resistant depression.
+79:11 I'll put a link to this paper
+in the show note captions.
+79:14 But the basic
+contour of this paper
+79:15 is that they looked at
+subjects that underwent two
+79:19 different psilocybin sessions.
+79:21 One, at a relatively
+low ish dose
+79:24 of 10 milligrams of psilocybin.
+79:25 And that would be
+equivalent to about 1 gram
+79:27 of psychedelic
+mushrooms more or less.
+79:30 And a second session
+involving subjects
+79:33 taking 25 milligrams
+of psilocybin,
+79:36 or what's roughly
+equivalent to somebody
+79:37 taking 2.5 grams of
+psilocybin mushrooms.
+79:42 Those people then
+answered what's
+79:44 called the altered states of
+consciousness questionnaire,
+79:47 which allowed them to address.
+79:48 And here I'm
+paraphrasing the quality
+79:50 of experiences in the 25
+milligrams psilocybin session.
+79:53 So without going
+into too much detail,
+79:55 it's often the case in
+these two session studies
+79:58 that subjects will take
+a slightly lower dose
+79:60 of psilocybin, to familiarize
+themselves with the experience.
+80:03 And then the higher
+dose that leads
+80:05 to the more intense experience.
+80:06 Intense meaning a bigger, more
+intense peak, a longer session
+80:10 overall, greater
+distortions in emotionality,
+80:13 and perceptual
+experience, all the stuff
+80:14 we talked about before.
+80:16 So what this study found is
+that one of the key features,
+80:18 if not, the key feature of
+a positive quote-unquote
+80:24 psychedelic experience
+is this sense
+80:26 of oceanic boundlessness
+occurring at some point
+80:30 during the psychedelic journey.
+80:31 Now, oceanic boundlessness
+doesn't necessarily
+80:33 mean anything to any of us.
+80:36 It probably means different
+things to different people.
+80:38 Is this idea that one is
+experiencing something
+80:42 extremely unusual, even mystical
+beyond this world and one's
+80:48 normal experience.
+80:49 But that it's not aligned
+with any specific outcome
+80:52 in the moment.
+80:53 It's not directly attached to
+any one feeling, or memory,
+80:56 or thought process.
+80:57 It's a little bit
+tough to describe
+80:59 because I can guarantee you.
+81:01 I'm not on psilocybin or
+any psychedelics right now.
+81:04 And I can only imagine
+that you're not.
+81:06 Although some of you might be.
+81:08 I can't even imagine
+what this podcast
+81:10 would be like for somebody
+on psilocybin at this moment.
+81:13 But in any case,
+oceanic boundlessness,
+81:16 a feeling of the
+experience being mystical,
+81:19 and not really heading in
+any one particular direction.
+81:22 Just a feeling of massive
+connectedness with one's
+81:25 environment both in
+the room and session.
+81:28 Perhaps with the guides with
+oneself, with one's past,
+81:31 with one's present,
+people outside the room
+81:34 with the entire world,
+maybe even the universe,
+81:36 that sort of thing.
+81:39 The intensity of that experience
+of oceanic boundlessness,
+81:43 the mystical experience seems
+to be positively correlated
+81:48 with positive
+therapeutic outcomes.
+81:51 That is relief from
+major depression.
+81:53 Now, during the
+psychedelic journey,
+81:55 as we talked about
+before, there are
+81:57 a number of steps that one
+typically goes through.
+81:59 So there's the build up
+to first experiencing
+82:02 the effects of the
+drug about maybe
+82:04 20 to 45 minutes into
+the journey or trip.
+82:07 Then the peak.
+82:08 And it is during that
+peak that people often
+82:11 feel the sense of
+oceanic boundlessness.
+82:13 However, it's also
+often the case
+82:17 that it is during the peak
+or the maximum intensity
+82:21 of emotion.
+82:23 And we know based on
+direct measurements
+82:26 also increases in blood
+pressure and heart rate often
+82:30 very significant increases
+in anxiety and fear as well,
+82:34 that people will experience
+things like ego dissolution.
+82:37 And the guide's
+role at that point
+82:39 is, of course, to
+keep the person safe,
+82:41 make sure they don't run out of
+the room, jump out of a window,
+82:44 run into traffic.
+82:44 Sadly, these are
+things that have
+82:46 happened outside of a strong,
+healthy, safe set and setting.
+82:51 But the guide's role is
+to keep the person safe,
+82:54 but also to encourage
+them to let go and move
+82:57 through that experience
+to experience the anxiety,
+82:60 allow it to peak, allow
+them to see that they're not
+83:03 going to die from that anxiety,
+they're not going to dissolve.
+83:05 They won't lose their
+sense of self completely,
+83:08 or they may temporarily
+feel as if they
+83:10 lose their sense of self.
+83:11 But then they feel it
+restored at various intervals
+83:14 during the peak or as
+they exit that peak
+83:17 and move toward the say second,
+third, fourth, fifth hour
+83:21 of the session.
+83:23 So when exactly these feelings
+of oceanic boundlessness
+83:26 and ego dissolution occur?
+83:28 It varies from person to person.
+83:29 But typically, it's
+during the peak
+83:31 that the ego dissolution,
+the fear, and the need
+83:34 to quote-unquote let
+go is most typical.
+83:37 I think perhaps the best
+way to describe the data
+83:40 in this paper in a way that's
+meaningful to everybody
+83:43 is to refer you
+to figure 2, which
+83:45 if you're not
+looking at the paper,
+83:47 won't mean anything to you.
+83:48 But I'll describe it.
+83:48 And if you do want to take
+a look at figure 2 again,
+83:51 you can access the paper
+in the show note captions.
+83:53 What they did is they
+looked at a number
+83:55 of different subjective
+measures, things
+83:57 like experience of
+unity, the feeling
+83:60 that one is connected to
+others and to the world.
+84:03 Things like spirituality,
+whether or not
+84:06 the whole thing felt like
+a spiritual experience,
+84:08 whether or not it was a
+blissful state, whether or not
+84:10 there were insights, whether or
+not somebody felt disembodied
+84:12 out of body, whether or not
+somebody had a lot of anxiety,
+84:16 whether or not they had these
+synesthesia, these blending
+84:19 of visual, auditory, touch,
+and breathing, and things
+84:21 of that sort.
+84:22 And they addressed,
+which of those measures
+84:24 related to the positive
+clinical outcomes that
+84:27 were observed later after
+the psilocybin wore off.
+84:30 And while I'm not
+going to go point
+84:32 by point through each
+one of these measures,
+84:34 there's a general feature to
+emerge from the study, which
+84:36 is that the experience of unity,
+the sense that the psilocybin
+84:42 journey was spiritual,
+an experience of bliss
+84:45 at some point inside of
+the psilocybin journey.
+84:49 The sense that
+there were insights,
+84:51 that there were learnings about
+one's life and one's self.
+84:54 When those things were
+experienced very strongly,
+84:57 that correlated with
+the person being
+84:59 what was called a responder
+to the psilocybin treatment,
+85:02 meaning they got relief
+from their depression.
+85:04 Whereas people who
+felt less of that--
+85:06 OK, so the non-responders
+as they're called,
+85:10 the people who do
+not benefit so much
+85:11 in the long run from
+the psilocybin treatment
+85:14 tended to report less of
+an experience of unity,
+85:17 less of a spiritual experience,
+less of a blissful state,
+85:20 less insightfulness, and so on.
+85:23 Whereas there were very few
+differences between the people
+85:25 that derived benefit from the
+psilocybin treatment and those
+85:28 did not along the
+dimensions of synesthesia,
+85:31 this blending of
+different perceptions
+85:33 that ordinarily doesn't
+occur for most people.
+85:35 Or complex imagery, right?
+85:38 Put simply everyone who took
+psilocybin in this study at 25
+85:43 milligrams saw a
+complex imagery,
+85:45 they saw a lot of
+hallucinations.
+85:47 But just seeing
+hallucinations did not
+85:49 lead to the positive clinical
+outcomes in terms of mood.
+85:54 Anxiety was a very
+interesting measure here.
+85:56 Because ordinarily, we think
+of the ego dissolution,
+85:59 the letting go is
+such a key component
+86:00 of the psychedelic
+journey in terms
+86:02 of the positive
+therapeutic outcomes.
+86:04 This has been
+discussed quite a lot.
+86:05 And in full disclosure,
+Robin Carhart-Harris
+86:08 has already come on to record
+an episode of The Huberman Lab
+86:10 podcast.
+86:10 That episode hasn't
+been released yet,
+86:12 but it will be released soon.
+86:13 And he talks about
+the importance
+86:15 of this letting go in terms of
+the positive clinical outcomes
+86:18 of the psilocybin journey.
+86:19 And indeed that is true.
+86:21 And I should also mention
+that Dr. Matthew Johnson
+86:23 from Johns Hopkins who also
+runs a laboratory exploring
+86:26 psychedelics and their
+role in treating things
+86:29 like eating disorders,
+and depression, et cetera.
+86:31 Also, doing incredible work.
+86:32 Also talked about the
+importance of letting
+86:34 go during the
+psilocybin journey.
+86:36 This ego dissolution,
+this ability
+86:37 to move through the anxiety.
+86:39 And, again, I can't
+underscore this enough
+86:42 because it's been told
+to me over and over again
+86:44 by the top researchers
+in this area.
+86:46 That people head into that
+peaking phase of the psilocybin
+86:50 journey, and oftentimes it
+is not pleasant for them,
+86:52 they're feeling like it's
+uncomfortable, it's scary,
+86:54 and their heart rate is up,
+and their blood pressure is up,
+86:56 and they're having a
+hard time calming down,
+86:58 and they want to calm down.
+86:59 But it does seem that while the
+guides should not ramp them up
+87:04 and get them more
+stressed, that the ability
+87:06 to move through that
+stressful period
+87:07 to somewhat guide oneself or to
+be encouraged to guide oneself
+87:11 through that peak.
+87:12 And that anxiety and the
+fear of losing oneself
+87:16 and the so-called ego
+dissolution that occurs
+87:18 is an important feature for an
+effective therapeutic session.
+87:22 In this study, anxiety
+itself was inversely
+87:28 correlated with a positive
+therapeutic outcome.
+87:31 So this is important
+and somewhat nuanced.
+87:33 On the one hand, I'm telling
+you that the letting go,
+87:36 the ego dissolution
+does seem to be
+87:38 important in terms of reporting
+a psychedelic experience
+87:41 as effective as having
+accomplished something.
+87:44 And perhaps even explaining
+some of the long-term positive
+87:47 effects to emerge from
+that psychedelic journey.
+87:49 In this case,
+psilocybin journey.
+87:51 However, non-responders,
+that is people
+87:55 who did psilocybin,
+but did not have
+87:59 a positive therapeutic
+outcome in comparison
+88:02 to the responders,
+those non-responders
+88:06 tended to have higher
+subjective ratings of anxiety
+88:09 than did the responders.
+88:12 So this is important.
+88:13 And what it speaks
+to is the fact
+88:15 that while yes letting
+go during the session,
+88:17 experiencing some anxiety,
+perhaps even ego dissolution,
+88:20 and the dissolving of self,
+and then the return of self
+88:23 is important.
+88:25 It is also important it seems
+that anxiety not be so, so high
+88:30 or subjectively
+experienced as so high.
+88:33 That one does not experience
+the positive neuronal rewiring
+88:37 that leads to a more
+pervasive elevated mood.
+88:40 So I'm definitely
+saying two things at
+88:42 once because I'm trying to
+capture the data accurately.
+88:44 It would not be fair for me to
+say, just let go, experience
+88:48 as much anxiety as is possible.
+88:50 And that's part of the process.
+88:52 Yes.
+88:52 Letting go-- again,
+in air quote seems
+88:54 to be important for
+one's experience
+88:57 of the psychedelic journey, in
+particular, around the peak.
+88:59 That occurs about
+two hours in or so.
+89:02 However, extreme
+levels of anxiety
+89:05 seem inversely correlated
+or negatively correlated
+89:08 would be the better
+way to put it
+89:09 with the positive
+therapeutic outcome or relief
+89:12 from depression.
+89:13 So this takes us back
+to all of the things
+89:15 we've been talking
+about thus far.
+89:17 Not just the chemistry
+and biological action
+89:19 of psilocybin, but
+the key importance
+89:21 of getting dosage right, the
+key importance of making sure
+89:24 that you're in a
+safe environment,
+89:26 but also one in which the guides
+really know what they're doing.
+89:29 I think this is one of the
+biggest and most important
+89:32 reasons for having well-trained
+guides who really understand
+89:37 the contour of the
+psychedelic journey,
+89:39 but are also trained
+in how to help somebody
+89:42 with their anxiety in
+real-time while they're
+89:44 under the effects of psilocybin.
+89:46 And, of course, to help people
+integrate those feelings
+89:48 of high anxiety and
+maybe guide them
+89:50 back down to a calmer state
+during the psychedelic session
+89:53 itself.
+89:54 And here I can just mention some
+unpublished data and studies.
+89:58 And, again, these
+are very preliminary.
+89:59 But through discussions with
+Dr. Matthew Johnson who's
+90:03 running these psilocybin
+and other sorts
+90:04 of psychedelic trials
+at Johns Hopkins,
+90:08 he and I discussed
+the importance
+90:09 of having a real-time tool
+to adjust to anxiety while
+90:12 under the influence of
+psychedelics like psilocybin.
+90:15 And there he asked, and
+they've started to incorporate,
+90:19 as my understanding, some of
+the real-time respiration tools
+90:23 that is breathing tools
+that we know based on work
+90:26 in my laboratory, Dr.
+David Spiegel's laboratory,
+90:28 can reduce anxiety very
+quickly in real-time.
+90:31 And that involves the use of the
+so-called physiological sigh.
+90:34 I've talked a lot about this
+before on previous podcasts.
+90:36 So rather than explain
+it to you again here now,
+90:38 we'll put a link to
+the physiological sigh.
+90:40 I do a demonstration of it
+in the show note captions.
+90:43 I'll also link to a recent
+paper that we published
+90:45 in Cell Reports Medicine.
+90:46 This was a collaborative
+work that my laboratory
+90:48 did with Dr. David
+Spiegel's laboratory
+90:50 at Stanford School of Medicine.
+90:52 Showing that the
+physiological size
+90:54 among the different deliberate
+respiration techniques, one
+90:57 of the fastest and
+most effective ways
+90:59 to reduce levels of
+autonomic arousal a.k.a.
+91:02 anxiety or stress.
+91:03 And Dr. Matthew
+Johnson's laboratory
+91:06 has started to incorporate
+physiological size
+91:08 within these psychedelic
+sessions as a tool
+91:11 that the guides can refer people
+to before the session begins,
+91:16 teaching it to them.
+91:17 So they realize they
+can calm themselves
+91:18 down if necessary in real-time.
+91:20 It works the first time,
+it works every time.
+91:22 This is not because it's some
+magic breathing technique
+91:24 that I created.
+91:25 It certainly is not.
+91:26 This is a naturally
+occurring pattern
+91:28 of breathing that occurs
+in sleep and in waking.
+91:30 But that when done
+deliberately, leads
+91:32 a very rapid and
+quite significant
+91:34 decreases in stress and anxiety.
+91:36 And then when people are inside
+of the psychedelic session,
+91:39 if they feel their anxiety
+levels are going too high,
+91:41 they're heading toward
+what might be called
+91:43 a quote-unquote bad trip.
+91:45 They're starting
+to panic or really
+91:47 think they're going to
+have a panic attack or die.
+91:49 Again, the subjective
+experience is
+91:51 going to be layered on top of
+the physiological experience
+91:53 of one's heart rate
+being really elevated,
+91:55 saw a stress and agitation.
+91:56 By using the
+physiological sigh inside
+91:59 of the psychedelic session,
+Dr. Johnson's laboratory.
+92:02 And I believe, at least
+one other laboratory
+92:04 are starting to use
+breathing techniques
+92:07 such as the physiological
+sigh as a way
+92:09 for these people who are under
+the influence of psilocybin
+92:12 to self-direct their own calm.
+92:14 And to bring that
+level of anxiety
+92:16 down so that they can continue
+to move through the peak
+92:19 and move through
+the other phases
+92:21 of the psychedelic
+journey in ways that could
+92:22 be most beneficial for them.
+92:24 So to close out the description
+of this really wonderful
+92:26 study--
+92:28 and by the way, it's another
+one from the Carhart-Harris
+92:30 laboratory, about the subjective
+experience of ego dissolution
+92:34 or oceanic boundlessness,
+this mystical state
+92:37 as so key as a component of a
+positive psilocybin journey.
+92:41 I'll just read for you the
+final sentence of this paper
+92:43 because it captures it so well.
+92:46 Quote, it seems vital that
+appropriate consideration
+92:49 is paid to the importance of
+promoting a certain experience
+92:52 as the quality of
+that experience
+92:54 may be the critical determinant
+of therapeutic success.
+92:57 Now, before we
+move into what will
+92:59 be a very brief
+description of some
+93:01 of the other rewiring
+phenomena, that psilocybin
+93:03 can induce, and then into some
+of the therapeutic applications
+93:08 of psilocybin as they relate
+to these recent really exciting
+93:11 clinical trials for depression,
+and addictive disorders,
+93:13 and things of that sort.
+93:15 I just want to cue
+everybody to a paper
+93:16 that I think many
+people will want
+93:18 to take a look at in
+thinking about psilocybin.
+93:21 And I'll provide a
+link to this paper
+93:22 as well in the
+show note captions.
+93:24 This paper is entitled
+therapeutic use
+93:26 of psilocybin,
+practical considerations
+93:28 for dosing and administration.
+93:30 And this is a wonderful
+paper because it really
+93:33 goes step by step through the
+pharmacology of psilocybin
+93:38 of which you now
+understand a bit.
+93:39 But it goes into
+a bit more detail.
+93:41 But then it also
+really nicely describes
+93:43 the contour of a
+psilocybin session
+93:45 and what's happening at
+the level of chemistry
+93:47 early, middle, peak, and toward
+the end of the psilocybin
+93:50 session.
+93:51 And then also
+importantly, it gets
+93:53 into issues of dosage
+and translating
+93:55 from mushrooms, to psilocybin
+itself, to psilocybin,
+93:57 things I talked about earlier.
+93:59 But in a bit more detail, if
+you'd like to see that detail.
+94:01 And then perhaps
+most importantly,
+94:03 there's a section on
+contraindications where
+94:06 it points out that
+of course, women
+94:08 who are pregnant
+or breastfeeding,
+94:11 people who have a
+predisposition to psychosis,
+94:15 those people should
+really avoid the use
+94:17 of psilocybin and other
+psychedelics entirely.
+94:20 It also talks about where the
+evidence is strong, moderate,
+94:25 and weak for the use of
+psilocybin for treatment
+94:28 of various disorders.
+94:29 And I can just summarize
+that very quickly
+94:31 because it's where we're going
+to head in a few minutes, which
+94:34 is that the most evidence for
+positive therapeutic outcomes
+94:36 in response to psilocybin taken
+and conducted in the manner
+94:40 that we've been describing today
+in terms of dosage, and journey
+94:43 set, and setting is for
+cancer-related depression,
+94:47 cancer-related anxiety, and
+treatment resistant depression.
+94:52 That's where most of
+the evidence resides.
+94:54 There's also some evidence for
+the use of psilocybin journeys.
+94:58 And, again, this is typically
+one or two psilocybin journeys
+95:01 spaced in the cases of
+two journeys anywhere
+95:04 from one to two weeks apart.
+95:06 And, again, with all
+of the same contour
+95:09 of supports and set
+and setting that we've
+95:11 been talking about today.
+95:12 And there there's some
+evidence for improvement
+95:15 in terms of outcomes in alcohol
+use disorder, and dependence,
+95:18 and tobacco addiction.
+95:19 And then finally, there's
+the least amount of evidence.
+95:22 Although there is clinical
+trial support for relief
+95:26 or partial relief for
+obsessive compulsive disorder,
+95:30 cluster headaches and
+migraines, and demoralization
+95:34 due to AIDS diagnosis.
+95:36 So this paper has a lot of
+really interesting information
+95:39 in terms of different
+conditions, in terms of dosage,
+95:42 and again,
+contraindications, and what's
+95:45 called adverse events,
+what sorts of bad things
+95:47 can and do happen as a
+consequence of psilocybin
+95:51 and other types of
+psychedelic journeys
+95:53 both during and after those
+psilocybin or psychedelic
+95:56 sessions.
+95:57 And we'll talk a
+bit more about this
+95:58 when we go into some of
+those clinical studies.
+96:00 Because adverse
+reactions is always
+96:02 a key measure in
+any clinical study.
+96:04 So very soon, we'll get into
+the more recent clinical studies
+96:06 related to psilocybin for the
+use of treating depression
+96:10 and some other conditions.
+96:11 But before we do
+that, I'd be remiss
+96:14 if I didn't talk about how
+psilocybin does and does not
+96:17 change the brain, what is and
+what is not known about that.
+96:20 In fact, when I put out the call
+for questions about psilocybin,
+96:24 many of the questions
+related to these issues.
+96:27 The first thing to understand
+is that a psilocybin journey
+96:31 is really a way to try and put
+that wedge under the boulder
+96:34 as I described it to try
+and invoke neuroplasticity
+96:37 of a particular kind.
+96:38 And in that way,
+it's remarkable,
+96:40 if you think about it, that
+everyone has different lives
+96:43 different experiences.
+96:44 Psychedelics, in
+this case, psilocybin
+96:46 are activating these brain
+networks that each of us
+96:48 has more broadly than they
+would normally be activated.
+96:51 These are very abnormal patterns
+of thinking, and perceiving,
+96:55 and experiencing our emotional
+and physical life, et cetera.
+96:59 And yet so often, the
+outcomes are positive.
+97:03 Not always, but the
+outcomes are positive.
+97:05 The experience is
+positive, even though it
+97:06 might have these anxiety moments
+or components within them.
+97:09 It's very important to
+understand that psilocybin
+97:13 and the journey while important
+are not really what all of this
+97:17 is about.
+97:18 It's really about
+neuroplasticity.
+97:20 So researchers, in
+particular, neuroscientists
+97:22 are very intensely
+interested in understanding
+97:25 what sorts of neuroplasticity
+psilocybin creates.
+97:29 Because it turns
+out there are lots
+97:30 of different types or processes
+involved with neuroplasticity.
+97:34 For instance, brain networks,
+behavior, thinking, emotion, et
+97:39 cetera can change because of
+the addition of new neurons.
+97:42 That's one form
+of neuroplasticity
+97:43 that's referred to as
+neurogenesis, the production
+97:45 of new neurons, most typically
+in the so-called dentate gyrus
+97:49 or other subregions
+of the hippocampus,
+97:51 a brain area involved
+in learning and memory.
+97:55 Neurogenesis in other regions
+of the adult human brain
+97:59 are exceedingly rare.
+98:01 And to be honest,
+may not occur at all.
+98:03 This is a debated area.
+98:05 We could do an entire
+episode about this.
+98:07 But for the most
+part, neuroscientists
+98:09 don't really believe that
+your neocortex, your striatum,
+98:12 your cerebellum has that
+much neurogenesis that's
+98:16 related to learning and
+memory of new things,
+98:19 or new experiences.
+98:20 And we don't actually think
+that occurs as a consequence
+98:23 of taking psilocybin either.
+98:25 Now, some of you who
+are familiar with,
+98:28 for instance, the cerebellum.
+98:29 You might be saying, wait,
+what about granular cell
+98:31 proliferation in the cerebellum?
+98:33 Or what about the
+rostral migratory stream
+98:36 from the subventricular zone
+where there are neuroblasts
+98:39 spitting out little
+new neurons that
+98:41 migrate in through the nose to
+replenish the olfactory neuron
+98:43 population?
+98:44 Yes, that's all true.
+98:46 That does occur.
+98:47 It's been observed in mice,
+it's been observed in monkeys.
+98:49 And to some extent, it's
+been observed in humans.
+98:52 But, again, I repeat it is not
+a prominent feature of learning
+98:58 and acquisition of
+new skills, new ideas,
+99:00 or new emotional states.
+99:03 Perhaps the best
+supported evidence
+99:05 for neurogenesis underlying
+new thoughts, experiences,
+99:09 abilities, emotions, et
+cetera is the production
+99:12 of new neurons in
+that dentate gyrus
+99:13 subregion of the hippocampus.
+99:15 And that probably
+does occur in humans.
+99:16 But neurogenesis is not
+really the dominant mode
+99:21 of changing neural
+circuitry in adult humans.
+99:23 It might be a player
+in adolescence,
+99:27 in young childhood.
+99:29 It is certainly a player
+before we are born
+99:31 when we are still in utero.
+99:32 But then the brain
+is being wired up
+99:34 in many different
+ways, including
+99:36 the addition of new neurons
+and changing of connections.
+99:39 All of this is to say that
+while neurogenesis is a really
+99:43 sticky idea and it
+makes great headlines,
+99:45 the addition of new neurons
+is not really the way
+99:47 that the brain changes under
+psilocybin, other psychedelics,
+99:53 or just generally.
+99:54 It's perhaps responsible
+for maybe 1% to 2%,
+99:58 and I'm being generous
+there, of the rewiring events
+100:00 that are going to be most
+important for all of us.
+100:04 So we need to set that
+down and cement that there.
+100:06 Until further evidence
+comes out to the contrary,
+100:09 that's certainly
+where I and here
+100:10 I feel comfortable speaking for
+the majority of neuroscientists
+100:13 out there, professional
+neuroscientists.
+100:15 That is the paper showing adult
+neurogenesis are interesting,
+100:19 but they don't
+really explain most
+100:20 of the plasticity that occurs
+in the adult human brain.
+100:24 So if neurogenesis
+ain't it, what is?
+100:27 Well, it's very clear that
+psilocybin, other psychedelics
+100:31 and any behavioral or
+drug intervention that
+100:34 can induce neuroplasticity does
+so largely through the addition
+100:39 or strengthening of
+new neural connections
+100:41 or through the
+elimination or weakening
+100:43 of other neural connections.
+100:45 And if you look at the data
+exploring the mechanistic basis
+100:49 for psilocybin induced
+neuroplasticity,
+100:54 it's mostly focused on animal
+brains, animal models, mice
+100:57 and rats, in particular.
+100:58 A little bit on primates,
+but mostly mice and rats
+101:00 because that's where
+the interventions can
+101:02 be done of knock out animals, of
+imaging the brain in real-time.
+101:06 Of course, there are
+the beautiful studies
+101:08 of Robin Carhart-Harris
+and others exploring
+101:11 neuroplasticity at the
+level of brain imaging,
+101:14 at the level of
+ultrasound measurements,
+101:15 of how active are certain brain
+areas in humans, how extensive
+101:19 is the modularity
+or not extensive
+101:20 is the modularity,
+et cetera, the stuff
+101:22 we talked about earlier.
+101:23 So in other words, there
+are neuroplasticity studies,
+101:25 the effects of
+psilocybin in humans.
+101:28 But in terms of underlying
+mechanisms of neuroplasticity,
+101:31 I think the predominant theory
+is that psilocybin induces
+101:35 neuroplasticity through the
+addition of novel connections
+101:39 in those pyramidal neurons
+of the frontal cortex,
+101:41 elsewhere in the
+cortex, and certainly
+101:43 also in the visual cortex.
+101:44 Probably also subcortical as
+well below the cerebral cortex
+101:48 in areas like the thalamus,
+maybe even in the brain
+101:50 stem as well.
+101:52 And that those
+neuroplasticity events
+101:54 are structural and functional.
+101:56 And they involve a
+couple of basic events.
+101:58 The most prominent of which
+is the growth of dendrites.
+102:01 Dendrites are those little
+branches or processes
+102:03 that come out of the neurons,
+not just the pyramidal neurons,
+102:07 but other neurons as well.
+102:08 But since we're talking mainly
+about pyramidal neurons today.
+102:10 Both the apical,
+those ones that top.
+102:12 They're called the apical tufts.
+102:13 They're the ones that
+reach laterally to connect
+102:16 with other neurons,
+communicate with other neurons
+102:17 that we talked about before.
+102:18 As well as the
+dendrites that come out
+102:20 of the base of those
+pyramidal neurons.
+102:22 Those processes grow in
+response to psilocybin,
+102:25 as well as the addition of what
+are called dendritic spines.
+102:28 So the dendrites
+are the branches.
+102:30 The spines are these little
+protrusions that grow out.
+102:33 Actually, here, I don't know
+if this is coincidence or not.
+102:36 Again, I always say I wasn't
+consulted at the design phase.
+102:38 But these little
+protrusions actually
+102:40 look like little mushrooms.
+102:41 They have a little stalk
+and they have a little head,
+102:43 a little spine, head.
+102:45 And those little
+spines-- so think
+102:47 of these as like little
+tiny mushroom appearing.
+102:50 OK.
+102:51 They aren't actual mushrooms.
+102:52 OK.
+102:52 The first person that puts in
+the comments, oh, my goodness.
+102:55 I learned today that mushrooms
+grow out of our neurons.
+102:57 When we take magic mushrooms,
+that is not what I'm saying.
+103:00 What I'm saying is that
+these little mushroom shaped
+103:03 protrusions that we're
+calling dendritic spines
+103:05 do in fact grow out of
+dendritic branches of neurons
+103:09 when animals ingest
+psilocybin or are
+103:14 injected with psilocybin.
+103:15 And that those little
+mushroom shaped protrusions
+103:18 are the sites of new excitatory
+connections, new locations
+103:23 for input from other
+neurons to activate
+103:26 those neurons that have
+those little mushroom-shaped
+103:29 protrusions.
+103:29 If you'd like to see examples
+of this, both movies and still
+103:32 shots, it's pretty remarkable.
+103:34 There's a paper that I'll
+provide a link to in the show
+103:36 note captions.
+103:36 This was published in the
+Journal Neuron, Cell Press
+103:39 Journal, Excellent Journal,
+entitled Psilocybin Induces
+103:41 Rapid and Persistent
+Growth of Dendritic Spines
+103:44 in the frontal Cortex In Vivo.
+103:46 So these measurements were
+done in the mouse equivalent
+103:48 more or less of the
+prefrontal cortex.
+103:50 There are some interesting
+details in this paper,
+103:52 for instance, that those
+new connections persist.
+103:55 So they don't just grow out
+during the psilocybin being
+103:59 active in the bloodstream
+and brain of the animal,
+104:01 they persist.
+104:02 OK.
+104:02 So this may again.
+104:04 May explain some of
+the persistent changes
+104:06 that occur in people
+after psilocybin journeys.
+104:09 They may too grow new spines.
+104:12 I should also mention
+that a reduction
+104:13 in the number of dendritic
+spines, these little mushroom
+104:16 shaped protrusions
+in the frontal cortex
+104:18 neurons of humans occurs
+in depressed patients.
+104:21 We know that from
+postmortem tissue.
+104:23 And that drugs that
+relieve depression
+104:26 or that treatments including
+behavioral treatments, that
+104:29 provide some relief
+from depression do
+104:32 seem to be correlated
+with increases
+104:34 in spine growth in frontal
+cortex neurons as well.
+104:36 So this raises a very
+interesting idea,
+104:38 which is perhaps it's the
+growth of new connections,
+104:42 these new dendritic spines
+in particular neurons.
+104:45 That's created by
+administration of psilocybin.
+104:48 That explains the
+relief from depression
+104:50 that people experience.
+104:51 So this is just one paper.
+104:52 But it's one paper of a growing
+body of work showing that, yes,
+104:57 indeed, psilocybin induces
+both structural and functional
+104:60 plasticity in the
+human and animal brain.
+105:03 It does that in the human
+brain at therapeutic doses
+105:06 of anywhere from 10
+to 25, perhaps even
+105:09 30 milligrams per session,
+one or two sessions.
+105:11 I should mention that the
+mouse studies tended to use
+105:15 quite high doses of psilocybin.
+105:18 I wasn't shocked, but I was
+somewhat wide eyed for a moment
+105:21 to realize that most of the
+studies looking at changes
+105:24 in plasticity in the mouse
+brain in response to psilocybin
+105:28 use the equivalent of 1
+milligrams per kilogram
+105:31 of body weight, which
+is if you do the math,
+105:33 and you translate what we were
+talking about before in terms
+105:36 of dosages, I'll just
+spare you all the time,
+105:38 it's about double, the sorts
+of dosages that are typically
+105:42 used in humans.
+105:43 Maybe even triple in some cases.
+105:45 Now, it's often the
+case in animal studies
+105:47 because of the
+metabolism of animals
+105:49 being different, but also
+because seeing effects of drugs
+105:53 in animal studies
+can be difficult.
+105:56 They did use a dose response
+anywhere from 0 to 0.25
+105:59 to 0.5 to 1 to 2
+milligrams per kilogram
+106:02 of psilocybin in the study.
+106:03 So they had a dose
+response curve.
+106:05 But focused mainly on this 1
+milligrams per kilogram dosage.
+106:08 In any event, the
+point is that many
+106:10 of the studies that
+describe these pretty
+106:11 dramatic structural changes
+in the animal brain,
+106:15 most typically the
+mouse brain in response
+106:17 to psilocybin use
+dosages of psilocybin
+106:19 that if translated
+to humans would
+106:21 be about double the
+human therapeutic dose.
+106:23 So that is something
+that we need
+106:24 to take into consideration.
+106:26 Nonetheless, it's very clear
+that in both animal studies
+106:28 and humans,
+psilocybin is inducing
+106:30 both structural and functional
+changes in brain circuitry.
+106:34 And that in humans, the
+network connectivity
+106:37 is being changed dramatically.
+106:38 We talked about
+those data earlier.
+106:39 And that the underlying
+basis for that might be,
+106:42 again, might be.
+106:43 We don't know for sure.
+106:45 The addition of new dendritic
+spines on these pyramidal
+106:48 neurons that we've been
+talking about repeatedly
+106:50 throughout today's episode.
+106:51 Although neurogenesis
+perhaps and other modes
+106:54 of neuroplasticity,
+such as the elimination
+106:56 of certain connections.
+106:57 Perhaps related to unhealthy
+maladaptive thoughts,
+107:00 or feeling that a particular
+sad song is overwhelmingly sad.
+107:04 It could be the case that
+those sorts of things
+107:06 change subjectively
+because of the removal
+107:08 of neural connections.
+107:09 If you're going to think like
+a neurobiologist or scientist
+107:12 for that matter,
+you don't ever want
+107:14 to think that one
+mechanism can explain
+107:16 all the effects of a given
+drug or a given experience.
+107:18 It's almost certainly
+likely to be
+107:21 the consequence of multiple
+mechanisms acting in parallel.
+107:24 And because I know there
+are people out there who
+107:26 would like to even more about
+the neuroplasticity induced
+107:29 by psychedelics,
+including psilocybin,
+107:32 there's a wonderful review
+that I provide a link to
+107:34 in the show note captions
+entitled, Psychedelics
+107:37 and Neuroplasticity: A
+Systematic Review Unraveling
+107:39 the Biological Underpinnings
+of Psychedelics.
+107:42 This review is great
+because it goes a step
+107:44 beyond just psilocybin
+and psilocin
+107:47 binding to the serotonin to a
+receptor, and things like brain
+107:50 derived neurotrophic factor.
+107:51 It actually talks a lot about
+the intracellular signaling
+107:54 and exactly how neurons change
+their excitability patterns
+107:57 based on this activation of
+the serotonin 2A receptor.
+108:00 It's probably more
+detail than most of you
+108:02 out there are interested in.
+108:04 But if you are interested
+in that level of detail,
+108:06 this is a wonderful
+open access review.
+108:08 So a few minutes ago,
+I talked about where
+108:10 there is strong, modest,
+and somewhat weak
+108:13 or rather, I should
+say, minimal evidence
+108:16 for the therapeutic
+use of psilocybin
+108:19 to treat various disorders.
+108:20 And across the board,
+it really appears
+108:22 that major depression
+and so-called intractable
+108:27 depression, in some
+cases, is where
+108:29 we're seeing the most
+exciting research to date.
+108:32 Now keep in mind that because
+of the Controlled Substances
+108:35 Act being invoked in 1970
+in the United States,
+108:38 and because it was only
+just a few years ago really,
+108:40 only about five years ago,
+that psychedelics including
+108:44 psilocybin received what's
+called a breakthrough
+108:47 status at the FDA.
+108:49 That there are now a
+lot of clinical trials
+108:51 exploring how
+psilocybin can impact
+108:54 various things like mood
+disorders, addictive disorders,
+108:56 and so on.
+108:57 Prior to 2018, when that
+therapeutic breakthrough
+109:01 potential was established
+in the United States,
+109:03 I think a lot of people in
+the so-called psychedelics
+109:05 community had the sense,
+and really the belief
+109:08 that these drugs had
+enormous potential.
+109:11 But they just weren't being
+explored that extensively.
+109:13 So I do want to give a nod
+to the incredible researchers
+109:17 such as Robin Carhart-Harris,
+but also Matthew
+109:20 Johnson, Roland Griffiths,
+Nolan Williams, and many others.
+109:24 OK.
+109:24 I'm certainly not
+listing off everybody.
+109:26 That would take hours.
+109:27 But those researchers
+have really pioneered
+109:31 both the legal efforts,
+and the funding efforts,
+109:33 and most importantly,
+the research
+109:35 efforts defining
+the clinical data
+109:37 that I'm about to describe.
+109:38 And here, I'm going to
+summarize the clinical data
+109:41 in a bit of a top
+contour fashion
+109:43 just giving you the
+kind of highlights.
+109:45 We will, of course,
+provide links to the papers
+109:47 if you'd like to
+look into it further.
+109:48 But I'm only giving
+you the top contour
+109:51 because I've had the great
+fortune of having Matthew
+109:53 Johnson on this podcast before.
+109:54 You can find that episode
+at hubermanlab.com.
+109:57 Just simply put Matt's name or
+psychedelics into the search
+110:00 function.
+110:01 It'll take you to that
+episode in all formats
+110:03 or links to all formats rather.
+110:05 I've also had the great fortune
+of sitting down recently
+110:08 with Dr. Robin Carhart-Harris
+to talk about his work
+110:11 at University of California San
+Francisco on psilocybin, LSD,
+110:15 Ayahuasca, and DMT as
+it relates to depression
+110:19 and other disorders.
+110:20 And that episode,
+which also will
+110:22 be released at hubermanlab.com
+and on all platforms YouTube,
+110:25 Apple, Spotify.
+110:26 Really goes in depth into
+these clinical studies
+110:28 and what those studies really
+look like, who's in the room,
+110:32 whether or not
+people just get one
+110:33 dose or two doses, how far
+apart those are separated.
+110:37 All of that is covered
+in extensive detail
+110:40 in that what I found to be
+wonderful discussion with Dr.
+110:43 Robin Carhart-Harris.
+110:44 So if you're interested
+in all of the details
+110:47 as it relates to clinical
+application of psychedelics,
+110:50 stay tuned for
+that episode soon.
+110:52 Again, you can find
+that at hubermanlab.com
+110:54 and on all platforms.
+110:56 In the meantime,
+I would be remiss
+110:58 if I didn't include
+a bit of discussion
+111:01 about what has been observed
+in terms of using psilocybin
+111:05 journeys as a way to treat
+depression because the data are
+111:08 just oh, so exciting.
+111:11 Again, these data really
+started to surface
+111:12 as the consequence
+of studies that
+111:14 were initiated around 2006 in
+just a few select laboratories.
+111:19 And then really
+picked up in terms
+111:22 of the number of
+laboratories and number
+111:23 of studies between 2018 and now.
+111:27 So what you'll
+notice is that most
+111:28 of the papers I'm about to
+describe were published in,
+111:30 for instance,
+Phenomenal Journals,
+111:32 New England Journal
+of Medicine in 2021,
+111:36 and New England Journal of
+Medicine November 2022, Journal
+111:41 of the American Medical
+Association Psychiatry
+111:44 just very recently, 2021.
+111:46 So these are very recent papers.
+111:48 Essentially, all of
+these clinical studies
+111:50 involve either one or
+two psilocybin sessions.
+111:55 The dosages that were explored
+range from 0 milligrams.
+111:59 So placebo, if you will.
+112:01 10 milligrams, in some
+cases, 25 milligrams,
+112:04 in some cases, 30 milligrams.
+112:06 And most typically, people
+received the same dosage
+112:10 for both sessions if indeed
+they did both sessions.
+112:13 However, there's
+at least one study
+112:15 looking at just
+one single episode
+112:18 of psilocybin administration.
+112:20 So this is the paper entitled.
+112:21 No surprise single dose
+psilocybin for treatment
+112:23 resistant episode
+of major depression.
+112:25 This was published in the New
+England Journal of Medicine
+112:28 in November of 2022.
+112:30 I'll just summarize the results
+of this single application
+112:34 study.
+112:35 They randomly assigned
+subjects who had
+112:36 treatment resistant depression.
+112:38 So they had resisted
+treatment to other things.
+112:40 To receive a single dose
+of a synthetic formulation
+112:43 of psilocybin.
+112:44 So they're not eating
+mushrooms, they're
+112:45 getting a synthetic
+dose of psilocybin.
+112:48 But the dose is known of either
+25 milligrams, 10 milligrams,
+112:52 or 1 milligram, which
+was the control.
+112:55 And they receive
+psychological support.
+112:57 There were a number of different
+tests, subjective tests
+112:60 of depression taken before and
+after the psilocybin journey.
+113:05 They had about 75 to 79
+participants in each group.
+113:10 Again, at the three different
+doses 25, 10, or 1 milligrams.
+113:14 And they looked at the
+changes in these scores,
+113:17 these depression related
+scores on these tests.
+113:19 There are many results from
+this paper one could summarize.
+113:22 But among the most
+important results
+113:23 I can summarize
+from the discussion
+113:24 and here I'm paraphrasing, that
+the change in baseline levels
+113:27 of depression that is at week
+three following the psilocybin
+113:32 session was
+significantly better.
+113:34 That is people experienced
+more relief or more people
+113:37 experienced more relief
+from the 25 milligram dose
+113:41 than from the 1 milligram dose.
+113:43 And this is important.
+113:45 There was no
+significant difference
+113:46 between the 10 milligram dose
+and the 1 milligram dose.
+113:50 This really points to the
+fact that the 25 to 30
+113:53 milligram dose that's used in
+the largest numbers of studies
+113:56 exploring treatment resistant
+depression really seems to be,
+113:60 I don't want to say the best
+dose, but the most effective
+114:02 dose at least in this
+clinical context,
+114:05 in this set and setting and
+with this particular patient
+114:08 population.
+114:09 So we want to be careful to say
+that so that one doesn't just
+114:12 translate that 25 milligrams
+is better than 10 milligrams.
+114:15 Although in this study it
+was for sake of treatment
+114:17 resistant depression relief.
+114:20 There were a number of other
+key aspects of this paper.
+114:23 In particular, the exploration
+of so-called adverse events.
+114:26 So things like
+headaches, propensity
+114:29 for self-harm, actual
+self-harm, anxiety, and so on.
+114:33 It's worth mentioning that
+there were adverse events
+114:37 in essentially every group.
+114:40 The number of adverse
+events was highest
+114:42 in the 25-milligram dose group.
+114:44 This is observed in
+other studies as well.
+114:46 With higher dosages,
+there tends to be
+114:49 greater relief from
+depressive symptoms,
+114:51 but also a greater chance
+for adverse events.
+114:56 Some of those adverse
+events can be quite severe.
+114:58 So feelings of suicidal
+ideation, et cetera.
+115:01 Some of them one could
+consider a little less
+115:03 severe, mild headache, or severe
+headache that was transient,
+115:07 or anxiety that was transient.
+115:09 Again, highly
+individual responses.
+115:11 We could go line
+by line and table
+115:14 by table through this paper,
+which we won't because there's
+115:17 a lot of data.
+115:17 Again, we'll provide
+a link to this paper
+115:19 if you'd like to
+peruse it yourself.
+115:21 It's fairly
+straightforward to read.
+115:22 That's one thing that's nice
+about these clinical trials is
+115:25 they tend to be written in
+fairly non-technical language.
+115:27 Although there's a little
+bit of technical language.
+115:29 The important point
+is that a single dose
+115:31 of 25 milligrams of psilocybin
+provided significant relief
+115:35 from treatment
+resistant depression
+115:37 in this particular
+patient population.
+115:39 But it is not the case
+that 100% of the people who
+115:42 took 25 milligrams of psilocybin
+experienced that relief.
+115:45 However, the
+majority of them did.
+115:47 Now, when you say
+majority in science,
+115:49 you really need to
+look to numbers.
+115:50 And the reason I'm not telling
+you, oh, it was 75% or 60%
+115:54 or 50% is because it
+depends on which time
+115:57 point people were analyzed.
+115:59 People were asked about their
+level of depression relief
+116:03 immediately after
+one week after,
+116:05 two weeks after, or
+three weeks after.
+116:07 And the degree of relief
+tended to change over time.
+116:10 In fact, it tended to
+diminish over time.
+116:12 But it was also stable
+or remarkably stable,
+116:15 I should say, at
+least by my read
+116:17 in the 25-milligram dose group.
+116:20 And that is summarized nicely
+in figure 2 of the paper.
+116:23 Because they explored these
+people's levels of depression
+116:26 out to week 12.
+116:28 And they still saw
+a significant degree
+116:31 of depression relief 12 weeks
+after the single 25-milligram
+116:36 psilocybin dose session.
+116:38 So as I mentioned earlier,
+there are now about a dozen
+116:40 or so excellent
+studies, clinical trials
+116:43 exploring the use of single
+or two session psilocybin
+116:46 treatment in that 25 to
+30-milligram range, which
+116:50 seems to be the most effective
+dose for long-lasting relief
+116:54 from depression.
+116:56 Each one of those studies
+explored something different
+116:59 as is important.
+117:00 Replication is also
+important, of course,
+117:02 in order to validate
+previous studies.
+117:04 But, for instance,
+there have been
+117:06 comparisons of psilocybin versus
+SSRIs or other antidepressants.
+117:11 There have been comparisons of
+psilocybin plus psychoanalysis
+117:15 or cognitive behavioral
+therapy, versus
+117:18 cognitive behavioral therapy
+alone, or psychoanalysis alone.
+117:21 And so there's a
+lot of evaluation
+117:23 now of the clinical outcomes.
+117:25 And the statistical outcomes
+of these subjective measures
+117:29 and even some objective measures
+of neurochemistry where that's
+117:32 possible in terms of
+trying to understand
+117:35 if and how psilocybin is
+effective for the treatment
+117:38 of depression.
+117:39 And the major takeaway
+is that, indeed, it
+117:41 does seem to be the case.
+117:42 And the numbers that I feel
+comfortable not throwing out
+117:45 there, but putting out to
+you reflect my conversation
+117:48 with Robin Carhart-Harris.
+117:49 Again, that will
+be released soon
+117:51 at hubermanlab.com,
+as well as takeaways
+117:54 from what I would say are the
+six broadest studies, meaning
+117:60 they have the widest range
+of age groups, the broadest
+118:04 demographic in terms of the
+subjects, their backgrounds,
+118:06 their levels of education, men,
+women, ethnicity, et cetera.
+118:11 And a lot of that
+can be summarized
+118:13 in the paper entitled, Effects
+of Psilocybin Assisted Therapy
+118:16 on Major Depressive Disorder.
+118:17 This was a particular
+randomized clinical trial.
+118:20 But in the discussion, I
+think they summarize it
+118:23 quite well, which is that if
+you look at the number of people
+118:27 who take this 25-milligram dose
+twice in sessions spaced about
+118:34 a week apart, what you will
+find is that anywhere from 60%
+118:39 to 75% of the people who have
+major depressive disorder who
+118:43 do these psilocybin sessions
+in the proper setting,
+118:45 report a good
+experience with it,
+118:47 have minimal adverse events
+coming out of those sessions
+118:50 and in the weeks following,
+those people experience
+118:55 substantial positive relief
+from major depression.
+118:59 In ways that other treatments
+that they had explored,
+119:02 including antidepressant drugs,
+cognitive behavioral therapy,
+119:06 and other types of therapy
+alone could not provide.
+119:09 Now, it's a general feature of
+these clinical trials focusing
+119:13 on psilocybin that
+people are asked
+119:15 to stop taking their
+antidepressants
+119:16 prior to participating
+in the trial.
+119:19 It's also a general
+feature of these trials
+119:21 that people are encouraged
+to not suddenly start
+119:24 their antidepressant treatment
+immediately afterwards because,
+119:27 of course, that could confound
+the results of the psilocybin
+119:30 treatment.
+119:30 However, and this is a very
+important thing to note
+119:33 all subjects were
+encouraged not to avoid
+119:36 taking those
+antidepressant medications
+119:39 if, in fact, their
+clinician felt
+119:41 that it was important for
+their immediate and long-term
+119:44 survival.
+119:45 So no one should be
+reckless in thinking
+119:47 about what to add or delete
+from their drug protocol
+119:51 when dealing with depression.
+119:52 All right.
+119:53 The outcomes could be
+very severe in that case.
+119:55 Nonetheless, we can
+paraphrase from the discussion
+119:59 of the paper I just mentioned.
+120:01 Because it really highlights
+the incredible results
+120:03 that psilocybin applied in these
+particular therapeutic settings
+120:07 are providing.
+120:08 And here, again,
+I'm paraphrasing.
+120:10 The present trial
+showed that psilocybin
+120:12 administered in the
+context of supportive
+120:14 psychotherapy consisting
+of approximately 11 hours
+120:18 of psychotherapy.
+120:19 So this is going
+to be two sessions
+120:21 of the psilocybin with
+proper therapeutic support.
+120:25 Produced large rapid and
+sustained antidepressant
+120:28 effects.
+120:29 The effect size is
+reported in this study
+120:30 were approximately 2.5 times
+greater than the effects
+120:34 sizes found in psychotherapy.
+120:37 And more than four times
+greater than the effect sizes
+120:40 found in psychopharmacologic
+depression treatment studies.
+120:43 In other words, four
+times the positive effect
+120:45 observed with typical
+SSRIs or other pharmacology
+120:50 of that sort.
+120:51 These findings are consistent
+with the literature that
+120:54 showed that combined
+pharmacotherapy
+120:55 and psychotherapy were more
+efficacious in the treatment
+120:58 of major depressive disorder
+than either intervention alone.
+121:01 So, again, this
+points to the fact
+121:03 that combining drug
+therapy with talk therapy
+121:07 as it's often called
+is going to be
+121:08 more effective than
+either treatment alone.
+121:10 Here are the drug therapy
+is psilocybin therapy.
+121:13 And, again, please don't take
+the fact that in these studies,
+121:16 they tended to ask people to
+not take their antidepressant
+121:18 medication heading into
+the study as a sign
+121:20 that one should stop
+taking their antidepressant
+121:22 medication.
+121:22 Rather I think this study and
+other studies like it, again,
+121:25 which we'll provide
+links to in the show
+121:27 note captions that are discussed
+extensively in the episode
+121:30 with Dr. Carhart-Harris
+soon to come,
+121:32 really point to
+the incredible role
+121:35 that psilocybin can have
+in creating an experience
+121:39 inside of the
+session the journey
+121:41 or the trip as it's called,
+as well as initiating
+121:45 neuroplastic events, perhaps the
+addition of dendritic spines.
+121:47 Maybe even some
+new neurons maybe.
+121:50 Although I don't think
+that's the predominant mode.
+121:52 But that leads to these more
+extensive connectivities
+121:55 in the brain, the so-called
+reduction in modular networks
+121:59 enhanced activity in brain
+areas that normally wouldn't
+122:02 be talking to one another.
+122:04 But not doing that in any
+kind of haphazard way.
+122:06 It really does seem that the one
+or two sessions of psilocybin
+122:09 that induce these feelings
+of ego dissolution, that
+122:13 induce these feelings of
+oceanic boundlessness, right?
+122:16 So mystical.
+122:17 And in many ways, it's
+what I find so incredible
+122:20 about psilocybin and
+other psychedelics is that
+122:22 despite the highly mystical,
+highly subjective, and still
+122:28 at this time somewhat top
+contour understanding of how
+122:32 they might exert their effects.
+122:34 You can highlight boldface
+and underline might there
+122:37 because it hasn't really
+been firmly established
+122:39 what the exact cell biological
+rewiring events are.
+122:42 But there is now
+what I would refer
+122:44 to as a center of mass of
+data that point to the fact
+122:47 that psilocybin when taken
+in the appropriate set
+122:50 and setting, at the
+appropriate dosages
+122:53 can invoke the sorts of
+neuroplasticity and changes
+122:56 in emotionality, in
+perceptual experience,
+122:59 not just during the
+psychedelic session,
+123:01 but for long periods of time
+after the psychedelic session.
+123:04 That can provide really
+remarkable relief
+123:07 from things like
+major depression
+123:08 and perhaps other
+psychiatric issues as well.
+123:11 And, of course, I
+realize that many of you
+123:13 are listening to and/or
+watching this episode.
+123:15 And you're not
+necessarily depressed
+123:16 or thinking about
+psychedelics like psilocybin
+123:19 in the context of depression.
+123:20 I hope today's
+discussion allowed
+123:22 you to better understand how
+psychedelics and psilocybin,
+123:26 in particular, because that's
+what we've been talking about,
+123:28 are able to exert these
+incredible effects that they
+123:31 seem to exert.
+123:33 This is not a call for everyone
+to run out and do psilocybin.
+123:36 It is absolutely not that.
+123:38 It is, however, my attempt
+to really put a magnifying
+123:41 lens on this incredible
+area of research
+123:43 that's happening not just in
+the context of clinical trials,
+123:45 but in the context of trying
+to understand how serotonin
+123:49 and how drugs like
+psilocybin, which in many ways
+123:52 mimic serotonin, and
+more particularly,
+123:54 the activation of particular
+receptors in the brain
+123:56 like the serotonin
+to a receptor.
+123:57 I mean, just sit back
+and think about that
+123:59 the selective activation of this
+receptor, which is, by the way,
+124:03 associated with the expansion of
+the neocortex across evolution.
+124:07 Didn't mention that
+before, but indeed it is.
+124:10 How that can lead to
+enhanced ways of thinking,
+124:13 changed ways of
+thinking, actual learning
+124:15 inside of this short
+4-hour or 6-hour session
+124:19 that we call the
+Psilocybin Journey.
+124:21 So as is often the case,
+perhaps as is always
+124:24 the case here on the
+Huberman Lab podcast,
+124:26 we did a deep dive
+into a topic today
+124:28 into the topic of psilocybin.
+124:30 What it is, how it
+works, the different ways
+124:33 in which it changes
+brain circuitry,
+124:35 how it creates the
+experiences that we think
+124:38 of as the psilocybin journey,
+what the safety issues are,
+124:42 what the so-called set
+and setting are that
+124:44 can lend themselves to
+positive therapeutic outcomes.
+124:47 And in doing so,
+my goal was really
+124:49 to highlight several things.
+124:50 First of all, I am very
+excited about the potential
+124:53 for psychedelics such as
+psilocybin to provide relief
+124:57 for mental health issues
+that to date have been
+124:60 very hard for people to access.
+125:02 In addition to that,
+I'm just fundamentally
+125:04 interested in the brain and how
+it works and how it can change.
+125:07 This thing we call
+neuroplasticity.
+125:08 To me, neuroplasticity
+is the Holy Grail
+125:11 of the human nervous system.
+125:13 As far as we know,
+we are the animal
+125:16 that can have long-lasting
+neuroplasticity
+125:18 throughout the lifespan.
+125:19 And if it requires
+the use of compounds
+125:22 in a safe and controlled
+way, such as psilocybin
+125:25 in order to achieve maximal
+plasticity in a short amount
+125:28 of time, that's exciting.
+125:29 But, of course, that also
+needs to be considered
+125:31 with all of the safety
+precautions in mind
+125:34 that we talked about earlier,
+including the fact that people
+125:36 who have a predisposition or
+who have psychosis, or bipolar
+125:40 disorder, or a relative that has
+psychosis, or bipolar disorder.
+125:45 Younger people, meaning people
+25 years of age and younger.
+125:48 And really anyone
+who's not working
+125:50 with a dedicated and
+highly trained physician
+125:52 needs to be very cautious
+about these compounds as well.
+125:55 They're very exciting.
+125:56 I think psilocybin is
+an exciting and super
+125:58 interesting compound for
+basic and clinical reasons
+126:01 and for other reasons as well.
+126:02 But they are sharp
+blades as we say.
+126:05 And with sharp blades, you
+can do incredible things,
+126:07 but you can also cut
+yourself very badly.
+126:10 So all those considerations
+need to be taken to mind.
+126:12 So I consider the science
+and use of psilocybin
+126:15 to be an exciting, but
+still preliminary area
+126:19 that I certainly am paying
+a lot of attention to.
+126:22 And I know there's a
+lot of excitement about.
+126:24 So stay tuned for the episode
+with Dr. Robin Carhart-Harris.
+126:27 And we will probably
+revisit psilocybin
+126:29 and we will certainly revisit
+the other psychedelics
+126:31 and non-classical psychedelics
+including LSD, DPT, 5-MeO-DMT,
+126:37 ketamine, MDMA, mescaline,
+and all the rest
+126:41 in future episodes as well.
+126:42 If you're learning from
+and/or enjoying this podcast,
+126:45 please subscribe to
+our YouTube channel.
+126:46 That's the best zero
+cost way to support us.
+126:49 In addition, please
+subscribe to the podcast
+126:51 on both Apple and Spotify.
+126:52 And on both Apple
+and Spotify, you
+126:54 can also leave us up
+to a five-star review.
+126:56 If you have questions
+for me, or comments
+126:58 about this, or any
+other podcasts,
+126:60 or talk picks that
+you'd like me to cover,
+127:01 or guess you would like me to
+interview on the Huberman Lab
+127:04 podcast, please put those in
+the comment section on YouTube.
+127:07 I do read all the comments.
+127:08 In addition, please
+check out the sponsors
+127:10 mentioned at the beginning and
+throughout today's episode.
+127:13 That's the best way to
+support this podcast.
+127:14 Not so much during
+today's episode,
+127:16 but on many previous episodes
+of the Huberman Lab podcast,
+127:18 we talk about supplements.
+127:19 While supplements aren't
+necessary for everybody,
+127:21 many people do derive
+tremendous benefit from them
+127:24 for things like enhancing
+the quality and the duration
+127:26 of their sleep, for things
+like improving focus
+127:28 and for hormone
+augmentation and much more.
+127:30 The Huberman Lab podcast
+is proud to have partnered
+127:33 with momentous supplements.
+127:34 If you'd like to learn more
+about the supplements discussed
+127:36 on the Huberman Lab podcast,
+you can go to live momentous
+127:39 spelled O-U-S. So
+livemomentous.com/huberman.
+127:42 If you haven't already
+subscribed to our Huberman Lab
+127:44 podcast Neural
+Network newsletter,
+127:46 the Neural Network newsletter
+is a completely zero cost
+127:49 newsletter.
+127:50 That includes summaries of
+podcast episodes and summaries
+127:52 of protocols, things like a tool
+kit for improving your sleep,
+127:56 a tool kit for improving focus,
+toolkit for neuroplasticity,
+127:60 toolkit related to deliberate
+cold or deliberate heat
+128:02 exposure to fitness
+to flexibility.
+128:04 And much more.
+128:04 Again, all zero cost.
+128:06 Simply go to hubermanlab.com.
+128:08 Go to the menu, scroll
+down to newsletter,
+128:10 and provide your email.
+128:11 We do not share your
+email with anybody.
+128:13 And, again, the newsletter
+is completely zero cost.
+128:15 And to see previous newsletters,
+you can simply scroll down
+128:18 a bit further on that
+Neural Network newsletter
+128:21 page at hubermanlab.com, and
+you'll find downloadable PDFs.
+128:24 And you can just click
+on any of those PDFs.
+128:26 No sign up required.
+128:27 And if you're not already
+following me on social media,
+128:30 it's hubermanlab on
+Instagram, Twitter, Facebook,
+128:33 and LinkedIn.
+128:34 And on all those
+places, I discuss
+128:36 science and science-related
+tools, some of which
+128:38 overlaps with the content
+of the Huberman Lab podcast,
+128:40 but much of which is distinct
+from the content covered here
+128:43 on the Huberman Lab podcast.
+128:44 So, again, it's hubermanlab on
+Instagram, Facebook, Twitter
+128:48 and LinkedIn.
+128:49 Thank you once again for joining
+me for today's discussion all
+128:51 about psilocybin.
+128:53 And last but
+certainly not least,
+128:55 thank you for your
+interest in science.

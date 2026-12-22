@@ -1,0 +1,3686 @@
+00:00 welcome to the hubman lab guest Series
+00:02 where I and an expert guest discuss
+00:05 science and science-based tools for
+00:06 everyday
+00:08 life I'm Andrew huberman and I'm a
+00:10 professor of neurobiology and
+00:12 Opthalmology at Stanford School of
+00:14 Medicine today's episode marks the
+00:16 fourth in our sixth episode series all
+00:18 about sleep with expert guest Dr Matthew
+00:21 Walker during today's episode we discuss
+00:23 sleep and learning as well as the impact
+00:25 of sleep and the specific stages of
+00:27 sleep on creativity and memory we talk
+00:30 about when and how long to sleep
+00:32 relative to different bouts of learning
+00:34 as well as the role of naps in
+00:35 consolidating information that you are
+00:37 trying to learn we discuss the science
+00:38 and Protocols of sleep as it relates to
+00:41 both cognitive learning and motor
+00:43 learning and the mechanism by which
+00:45 sleep encodes memories as with the
+00:47 previous episodes in this series today's
+00:49 episode includes information about the
+00:50 biology of sleep as well as practical
+00:53 tools that is protocols in which you can
+00:55 use sleep to improve your learning
+00:57 memory and creativity before we begin
+01:00 I'd like to emphasize that this podcast
+01:02 is separate from my teaching and
+01:03 research roles at Stanford it is however
+01:05 part of my desire and effort to bring
+01:07 zero cost to Consumer information about
+01:09 science and science related tools to the
+01:11 general public in keeping with that
+01:13 theme I'd like to thank the sponsors of
+01:15 today's podcast our first sponsor is
+01:17 Helix sleep Helix sleep makes mattresses
+01:19 and pillows that are customized to your
+01:21 unique sleep needs it's abundantly clear
+01:24 that sleep is the foundation of mental
+01:25 health physical health and performance
+01:27 when we're getting enough quality sleep
+01:29 everything in life goes so much better
+01:31 and when we are not getting enough
+01:32 quality sleep everything in life is that
+01:34 much more challenging now one of the key
+01:36 things to getting a great night's sleep
+01:37 is to have the appropriate mattress
+01:39 everyone however has slightly different
+01:41 needs in terms of what would be the
+01:43 optimal mattress for them Helix
+01:45 understands that people have unique
+01:46 sleep needs and they've designed a brief
+01:48 two-minute quiz that asks you questions
+01:50 like do you sleep on your back your side
+01:52 or your stomach do you tend to run hot
+01:53 or cold during the night or maybe you
+01:54 don't know the answers to those
+01:55 questions if you go to the Helix site
+01:57 and take that brief quiz they'll match
+01:58 you to a mattress that's optimal for you
+02:01 for me it turned out to be the dusk DS
+02:03 mattress it's not too hard not too soft
+02:05 and I sleep so much better on my Helix
+02:07 mattress than on any other type of
+02:08 mattress I've used before so if you're
+02:10 interested in upgrading your mattress go
+02:12 to helixsleep.com
+02:14 huberman take their brief two-minute
+02:16 sleep quiz and they'll match you to a
+02:17 customized mattress for you and you'll
+02:19 get up to $350 off any mattress order
+02:22 and two free pillows again that's
+02:24 helixsleep.com
+02:25 huberman to save up to $350 off and two
+02:29 free pillows today today episode is also
+02:31 brought To Us by whooop whoop is a
+02:33 fitness wearable device that tracks your
+02:35 daily activity and sleep but also goes
+02:37 beyond that by providing real-time
+02:38 feedback on how to adjust your training
+02:40 and sleep schedule to perform better
+02:43 I've been working with whoop on their
+02:44 scientific advisory Council to try and
+02:46 help Advance wop's mission of unlocking
+02:48 Human Performance as a whoop user I've
+02:50 experienced the health benefits of their
+02:52 technology firsthand for sleep tracking
+02:54 for monitoring other features of my
+02:55 physiology and for giving me a lot of
+02:57 feedback about metrics within my brain
+02:59 and body body that tell me how hard I
+03:01 should train or not train and basically
+03:03 point to the things that I'm doing
+03:04 correctly and incorrectly in my daily
+03:06 life that I can adjust using protocols
+03:09 some of which are actually within the
+03:10 whoop app given that many of us have
+03:12 goals such as improving our sleep
+03:14 building better habits or just focusing
+03:16 more on our overall health whoop is one
+03:18 of the tools that can really help you
+03:19 get personalized data recommendations
+03:21 and coaching toward your overall health
+03:24 in addition to being one of the most
+03:25 accurate sleep trackers in the world
+03:26 whoop allows you to recover more quickly
+03:28 and fully from physical exercise and
+03:30 other kinds of stress and thereby to
+03:32 train more effectively and sleep better
+03:34 if you're interested in trying whoop you
+03:36 can go to join. whoop.com huberman today
+03:39 to get your first month free again
+03:41 that's join. woop.com
+03:43 huberman today's episode is also brought
+03:46 To Us by waking up the waking up app is
+03:49 a meditation app that offers hundreds of
+03:51 guided meditations mindfulness trainings
+03:53 yoga need your sessions and more I
+03:55 started meditating over 30 years ago at
+03:58 that time there wasn't very much science
+03:59 on meditation
+04:00 but by now we know that there's a lot of
+04:03 strong science supporting the fact that
+04:04 a daily meditation practice can improve
+04:06 mood focus and alertness and can reduce
+04:09 stress and improve sleep and overall
+04:11 health one thing that I and many others
+04:13 have noticed is that while meditation is
+04:15 excellent for buffering stress it's
+04:17 often times during periods of stress
+04:19 that we let our meditation practice go
+04:21 the waking up app overcomes this by
+04:23 offering meditations of different
+04:24 durations so they have some longer ones
+04:26 of 30 to 60 minutes but also some much
+04:28 briefer ones 10 five and even one minute
+04:31 meditations that are known to be
+04:32 effective so no matter how busy or
+04:34 stressed you get you always make time
+04:36 for your meditation practice the fact
+04:37 that they have lots of different types
+04:39 of meditations and Yoga Nidra sessions
+04:40 and non-sleep deep rest protocols also
+04:43 make sure that your meditations are kept
+04:44 fresh and interesting you never get
+04:46 bored of them I personally use the
+04:48 waking up app to do a 5 to 10minute
+04:49 meditation or a non-sleep deep rest
+04:52 protocol which is similar to yoga Nedra
+04:54 each and every day and if I miss a day I
+04:56 try and double up the amount of time
+04:57 that I do nsdr Yoga Nidra or medit the
+05:00 following day yoga NRA and non-sleep
+05:02 deep rest protocols can be done
+05:04 essentially any time of day in order to
+05:06 restore mental and physical Vigor I'll
+05:08 sometimes do one first thing in the
+05:09 morning if I wake up and I feel I didn't
+05:11 get quite enough sleep the previous
+05:13 night you can also do yoga NRA or nsdr
+05:15 in the middle of the night if you wake
+05:17 up and you're having trouble falling
+05:18 back asleep sometimes they will allow
+05:20 you to fall back asleep and if they
+05:21 don't you'll still feel more refreshed
+05:23 than you would have had you been tossing
+05:25 and turning and worrying about not
+05:26 getting sleep so nsdr and yoga Nedra are
+05:29 terrific for both restoring mental and
+05:31 physical Vigor and potentially for
+05:34 restoring sleep that you otherwise would
+05:35 have missed if you'd like to try the
+05:37 waking up app you can go to waking
+05:39 up.com huberman to get a free 30-day
+05:42 trial again that's waking up.com
+05:45 huberman and now for my conversation
+05:47 with Dr Matthew Walker Dr Walker Dr
+05:50 hubman welcome back we have covered a
+05:53 lot of material first episode of this
+05:55 series you gave us an overview of sleep
+05:58 and some actionable items about sleep
+06:01 then in the second episode you gave us
+06:03 far more actionable items of how to
+06:07 think about one sleep in a way that
+06:10 leads to very concrete decisions about
+06:13 controlling light temperature when to
+06:15 sleep and then some really
+06:17 in-depth Advanced tools or protocols as
+06:20 we call them and then in the third
+06:23 episode we talked about caffeine and
+06:26 napping and some other things that
+06:28 people can do to really supercharg their
+06:31 alertness through sleep augmentation in
+06:34 the daytime and today we're going to
+06:36 talk about sleep learning in memory and
+06:40 a topic that I know everybody is very
+06:43 interested in creativity indeed
+06:46 resplendant pleasure to be back on the
+06:48 show thank you for having me yeah
+06:50 absolutely so I think nowadays most
+06:53 people understand that there's some
+06:55 relationship between sleep and learning
+06:58 but I think think it would still be a
+07:01 good idea for us to zoom out a bit and
+07:03 establish what that relationship is you
+07:05 know I I think most people are familiar
+07:07 with being exposed to some new material
+07:10 cognitive material physical uh skill
+07:13 material and not being able to learn it
+07:15 right away but then having a few days in
+07:18 between and then all of a sudden voila
+07:21 yeah there's uh the skill has been
+07:23 embedded it seems but not obvious in
+07:27 that scenario is that sleep is perhaps
+07:29 the pivotal event that allowed the
+07:32 learning process to take place so how do
+07:35 you think about sleep as it relates to
+07:37 learning and memory I think I've
+07:39 conceptualized it in three different
+07:42 stages or three different buckets of a
+07:44 benefit the first is that we need sleep
+07:48 before learning to prepare your brain to
+07:52 initially imprint and lay those memory
+07:56 traces down but then you need to sleep
+08:01 after learning to take those sort of
+08:04 freshly minted memories and then save
+08:07 them and cement them into the brain so
+08:10 that you don't lose them the third
+08:13 domain is that sleep will then take
+08:17 those new memories that you've been
+08:18 learning and it will start to collide
+08:21 them with all of this back catalog of
+08:24 information that you've already got
+08:26 stored in your brain and it updates the
+08:30 iOS of your informational systems so
+08:34 that then you come back the next day and
+08:36 you have a better abled ability to
+08:40 understand how the world Works in other
+08:43 words the difference between knowledge
+08:44 which is learning the facts and wisdom
+08:47 which is knowing what it all means when
+08:50 you put it together that's the third
+08:53 category and why is that beneficial
+08:55 because it provides you with creative
+08:58 insights and so we will will perhaps
+09:00 just double click on each of those three
+09:02 and I can I can expand them because the
+09:05 data behind them is utterly fascinating
+09:08 as you said I think many people
+09:09 subjectively have a sense that sleep
+09:12 helps me with my memory in some way but
+09:16 in what way and for people I think one
+09:18 of the things that you do here is not
+09:20 just protocols but you help explain the
+09:23 conceptual understanding or the
+09:25 conceptual mechanisms underlying the
+09:28 reasons for all of the these protocols
+09:30 and I would love to dive into detail
+09:33 yeah so let's do that let's talk about
+09:35 this business of sleeping before
+09:37 learning you know
+09:39 essentially establishing a millu within
+09:41 the brain that is optimal for learning
+09:44 what what is that about and
+09:46 neurochemically at the level of circuits
+09:49 and um what is the evidence that
+09:51 providing some I don't know additional
+09:53 sleep or just adequate sleep prior to
+09:55 the exposure to the new material can be
+09:58 beneficial yeah I that word that optimal
+10:01 millu and it beautifully describes what
+10:04 we found we started off asking a very
+10:07 simple question at my sleep center is
+10:10 pulling the allnighter a wise
+10:13 idea so we took a group of perfectly
+10:16 healthy smart individuals and we
+10:18 assigned them to one of two experimental
+10:20 groups a sleep group and a sleep
+10:23 deprivation
+10:24 group and both of those groups went
+10:27 through those two different protocols
+10:29 and then the next next day after sleep
+10:31 or after no sleep we put them inside of
+10:34 a brain scanner and we had them try and
+10:36 learn a whole list of new facts as we
+10:39 were taking snapshots of brain activity
+10:42 and then we tested them to see how
+10:44 effective that learning had been when we
+10:48 looked at the group that had had a full
+10:49 night of sleep they had incredibly
+10:52 efficient learning capacity so in other
+10:55 words they had learned and imprinted
+10:57 that information initially very well
+10:59 well when we looked at the sleep
+11:01 deprivation group not so much in fact
+11:04 there was a 40% deficit in the ability
+11:08 of the brain to make new memories
+11:11 without sleep and we've used lots of
+11:14 different types we've replicated that
+11:16 now we've had visual information we've
+11:18 had textbook like information and the
+11:21 range is somewhere between 20 to
+11:23 40% I find that by the way striking and
+11:26 we can come back to this based on what
+11:29 we are seeing in our Educational Systems
+11:31 right now there is this parcity of sleep
+11:34 because of this model of early school
+11:36 start times and I'll explain exactly
+11:39 what's happened there and what we've
+11:40 been doing to try to change that but
+11:43 coming back to those two groups the
+11:45 Sleep group and the sleep deprivation
+11:47 group what was going on as you said
+11:49 inside of the brain that would help us
+11:52 understand why they couldn't learn or at
+11:55 least couldn't learn
+11:56 effectively and the structure that we
+11:58 focused on is one you've spoken about
+11:60 before called the
+12:02 hippocampus and you have one on the left
+12:04 side and the right side of your brain it
+12:05 looks like a long cigar that runs down
+12:08 the left and right side of your brain
+12:10 and people listening can think of the
+12:12 hippocampus almost like the
+12:13 informational inbox of your brain it's
+12:16 very good at receiving new memory files
+12:18 and then holding on to them and when we
+12:21 looked at that structure and its
+12:22 activity during learning in the Sleep
+12:24 group they had wonderful powerful
+12:27 activation of the hippocampus as if it
+12:29 was gobbling up all of that new
+12:31 information into the inbox when we
+12:33 looked at the sleep deprivation group
+12:35 however we couldn't find any significant
+12:38 signal
+12:39 whatsoever so it was almost as though
+12:42 sleep deprivation had shut down the
+12:44 memory inbox and any new incoming files
+12:47 they were just being bounced you
+12:49 couldn't effectively commit new
+12:52 experiences to memory and then
+12:55 subsequent stes that were not done by us
+12:57 but uh looking at animal models they
+12:59 were looking at how able the synapses
+13:03 are in that memory structure the
+13:06 hippocampus how capable those synapses
+13:09 are for building new connections and the
+13:12 synapses are just those connections
+13:13 between neurons and we think that part
+13:15 of the way that we make memories is by
+13:18 strengthening the connection in the
+13:20 memory circuit itself and what they
+13:23 found was that when they restricted the
+13:26 sleep of these rats or the mice that
+13:29 part of the brain became very stubborn
+13:32 it just wouldn't form those new synaptic
+13:34 connections and something that we call
+13:37 synaptic
+13:38 plasticity so we started to understand
+13:41 this was the bad that happened when you
+13:44 take sleep away but let's come back to
+13:47 that control group that I said got a
+13:49 full night of sleep exactly what is it
+13:52 about sleep when you do get it that
+13:54 seems to support and promote your
+13:56 learning
+13:57 ability so we decided just do another
+14:00 different study instead of manipulating
+14:02 sleep by dialing it down we instead
+14:05 tried to dial it up by way of a daytime
+14:08 nap and again we took two groups and we
+14:11 had them initially learn again a huge
+14:14 amount of factual information they
+14:16 learned it over and over and over again
+14:18 and then we brought them back 6 hours
+14:22 later at 6pm and now we had them learn a
+14:26 whole new set of information and after
+14:29 each one of of those fresh novel
+14:31 learning sessions we tested them to see
+14:33 how effective that learning had been
+14:35 again one of those groups spent that 6
+14:38 hours of time awake doing just relaxing
+14:42 activities the other group was able to
+14:44 obtain a 90-minute nap and we Ed that
+14:47 90-minute nap to allow them to go
+14:49 through a full sort of average cycle to
+14:51 get some non-rem and to get some
+14:53 REM what was interesting is that when we
+14:56 tested the group that remained awake
+14:58 later that fall following day the
+15:01 learning capacity had
+15:03 declined but in the nap group it seemed
+15:07 to restore the brain's capacity to learn
+15:10 and you didn't get that decline in
+15:13 memory in fact if anything you got a
+15:14 little boost and the difference between
+15:16 those two was about 20% so it's quite a
+15:20 nice benefit yeah not trivial not
+15:21 trivial at all and then we said okay
+15:25 well if sleep is doing something what is
+15:27 it about that sleep so we unpacked the
+15:30 physiology of sleep and the different
+15:31 stages of sleep that we discussed in the
+15:33 first episode and what we found was that
+15:36 it was the nonrapid eye movement sleep
+15:39 or the non-rm sleep and particularly
+15:41 those sleep spindles those short bursts
+15:43 of electrical activity that we have
+15:45 discussed before that seemed to predict
+15:49 how restored and refreshed your learning
+15:52 ability
+15:53 was and the best way that I've been
+15:56 thinking about this in terms of sleep
+15:59 storing or refreshing your encoding
+16:01 ability and it's a crash analogy and I
+16:04 don't mean to make a direct brain to
+16:06 computer analogy but think of that
+16:08 hippocampus almost like a USB stick
+16:11 that's very good during the day at going
+16:13 around and grabbing new files but it has
+16:16 a limited storage
+16:17 capacity and what sleep was doing seemed
+16:20 to be shifting those memories from the
+16:24 USB stick of your hippocampus over up to
+16:27 the cortex which you can think of almost
+16:29 like your hard drive a much bigger
+16:30 storage capacity and by way of doing
+16:33 that when you woke up after the nap or
+16:35 after a full night of sleep you had this
+16:38 cleared out USB stick so what could you
+16:40 do you could go around and start
+16:42 acquiring all these new files
+16:45 again so that started to teach us a
+16:47 little bit about why sleep before
+16:50 learning is critical but also
+16:52 mechanistically how sleep is doing this
+16:56 remarkable work of memory restoration
+16:59 we then wanted to say well can we
+17:01 translate this out into the real world
+17:04 and I think there are two regions that
+17:06 we've moved this workout into one is
+17:08 education one is is medicine and
+17:11 Alzheimer's disease but the education
+17:13 piece was very
+17:15 interesting in the United States I think
+17:17 the last time I checked the average
+17:19 school start time is somewhere around
+17:22 7:30 745 sounds about right and if you
+17:26 think about that for 7:30 school start
+17:29 time
+17:29 school buses will begin leaving around
+17:33 5:30 5:45 in the morning mhm that means
+17:37 that some kids are having to wake up at
+17:39 5:00 a.m. maybe even earlier this is
+17:43 lunacy when you think about it there's a
+17:46 great study in edner I hope I'm
+17:48 pronouncing that correct edner which is
+17:50 a small suburb or it sits in a small
+17:52 suburb outside of Minneapolis in
+17:54 Minnesota and they shifted their school
+17:56 start times from 7:25 5 to 8:30 in the
+18:01 morning and then they wanted to ask what
+18:04 is the consequence of that on the
+18:06 academic performance of their students
+18:08 and the metric that they used in these
+18:11 teenagers that they were focusing on was
+18:12 something called the SAT score which is
+18:15 a score I had to learn when I first came
+18:17 to the United States is a critical
+18:19 assessment test that will largely
+18:22 determine which university you go to and
+18:25 they did an analysis which was clever
+18:27 they focused on the top 10% performing
+18:31 students which you could argue those are
+18:33 the ones that are closest to the ceiling
+18:36 performance and the hardest to expect
+18:38 any benefit from sleep so in the year
+18:41 before they made the time change the
+18:44 average score of those top 10%
+18:46 performing students was
+18:48 1,288 which turns out to be a pretty
+18:51 good SAT score the following year after
+18:54 they made the time change the average
+18:57 score for that top 10%
+18:59 was
+19:02 1,500 that difference is non-trivial and
+19:06 it will change exactly where those
+19:10 individuals will go to university in
+19:12 terms of the tier of the university and
+19:13 likely change the trajectory of their
+19:15 lives as a consequence now some people
+19:18 have argued that data you know in terms
+19:22 of its source and its reliability may
+19:24 not have necessarily been accurate but
+19:26 now we've got very consistent data when
+19:29 you start school times later academic
+19:33 grades improve psychological and
+19:35 psychiatric problems decrease truancy
+19:39 rates
+19:41 decrease but something else happened in
+19:43 that story of later school start times
+19:45 that we didn't expect which was that the
+19:47 life expectancy of students increased
+19:51 and you think well hang on a second how
+19:52 do you determine that the number one
+19:56 cause of death in teenagers 16 to 18 is
+20:00 actually not suicide turns out to be
+20:03 second it's road traffic
+20:05 accidents and here sleep matters
+20:08 enormously there was another great
+20:10 example from tetan County in Wyoming and
+20:13 they shifted their school start times
+20:15 from I think it was 7:35 in the morning
+20:18 to
+20:19 8:55 and the only thing more remarkable
+20:21 than the extra 1 hour of sleep those
+20:23 kids reported getting was the drop in
+20:26 car accidents that following year there
+20:28 was a 70% reduction in car crashes in
+20:32 that age range of 16 to 18 what time are
+20:35 they getting out of school well they
+20:37 will probably be ejected out of school
+20:39 that's another interesting part by the
+20:41 way maybe around
+20:43 4:30 and people have said well look all
+20:46 of this idea of later school start times
+20:51 it means that it's going to cost us more
+20:53 cuz you've got to change the school bus
+20:55 system and they've argued push back
+20:57 against that and I would say
+20:59 probably two things first I know it's
+21:03 difficult and I'm not saying it's an
+21:04 easy problem to do it's a complex
+21:06 problem and I'm sympathetic to that but
+21:09 I I think we've put people on the moon
+21:12 and so I suspect that we can also solve
+21:14 the problem of early school start
+21:17 times the the other component of that
+21:22 is what are we doing as Educators if our
+21:26 goal as educat is true truly to educate
+21:30 and not risk lives in the process then
+21:34 we are failing our children in a most
+21:36 spectacular manner with this incessant
+21:39 model of early school start times and if
+21:42 you look at the data it's very clear
+21:45 when sleep is abundant Minds flourish
+21:49 and when it's not they
+21:51 don't and so that's the reason why
+21:54 myself and a whole group of sleep
+21:55 scientists we started to try to create a
+21:58 movement for later school start times
+22:00 and we got this bill passed firstly in
+22:03 California we got it on the governor's
+22:05 desk at the time who was governor uh
+22:07 Brown and unfortunately he didn't sign
+22:10 it into law then when the organization
+22:14 changed and Governor nusum came in as
+22:16 governor of California we got the bill
+22:19 back on the on his desk and he did sign
+22:21 it and then uh the next state to go was
+22:24 New York they started to put in
+22:26 legislation for recommendations for
+22:28 later school start times I think Florida
+22:30 is about to fall as well in that regard
+22:33 so there's gradual movement happening
+22:37 but it's hard fought and it's it's
+22:41 problematic I still think that it's it's
+22:44 impossible to deny that data I mean it
+22:47 was an interesting thing I remember when
+22:48 I was a professor back at Harvard we
+22:52 were doing this work on sleep and and
+22:55 learning and they said and it was sort
+22:57 of published in these sort of um kindly
+22:60 I don't know how we did it but in nice
+23:01 journals and they said okay based on the
+23:04 media attraction would you write an
+23:06 editorial for the Harvard newspaper
+23:07 which was called the Harvard Crimson I
+23:09 said I'd love to so at first I thought
+23:12 I'm just going to write a straight piece
+23:13 about sleep and memory and why it's
+23:14 important then I realized no there's a
+23:16 better opportunity because teaching
+23:18 there and you know this as well as I do
+23:21 there is this bizarre system where we
+23:23 teach for an entire semester and then we
+23:25 endload the semester full of exam in
+23:29 this stressful 2E period and what do you
+23:32 think is going to happen they're not
+23:34 going to sleep especially at a time when
+23:37 they're trying to cram information so
+23:39 especially in college where you don't
+23:41 actually have the material four weeks
+23:43 before so there's not really the option
+23:45 to learn it in advance no everything's
+23:48 about University to me was about getting
+23:51 a bunch of information and needing to
+23:52 incorporate it very quickly and then
+23:54 move to the next item right next item
+23:57 next item and then all of a sudden
+23:58 there's this cataclysmic moment at the
+24:00 end of the semester and you are supposed
+24:02 to regurgitate this by cramming
+24:04 everything into your brain in this
+24:06 Sleepless twoe period so rather than
+24:09 saying look the students need to change
+24:11 their behavior they need to understand
+24:13 this is problem it's not their fault I
+24:16 said it's us as Educators and
+24:19 administrators we have created a system
+24:23 that forces them to undergo deliberate
+24:25 sleep deprivation and we are educating
+24:28 them amnesic quite
+24:31 literally so I put this uh editorial out
+24:36 it received a um a rather Baltic if not
+24:40 Arctic response and um that was the last
+24:44 editorial I was ever invited to to write
+24:47 for the newspaper but you know you've
+24:49 got to say your piece well so but I'm
+24:53 curious why there's resistance to
+24:55 shifting to later School times and to
+24:58 improving the conditions for learning if
+24:60 the goal is to learn I mean tradition
+25:02 dies hard um maybe that's why um I think
+25:06 there's also the idea certainly in the
+25:07 medical profession that you know well
+25:10 when I was doing my training we would
+25:11 pull all nighters all the time um and so
+25:15 the idea then is that it's just part of
+25:16 The self-directed Hazing process that is
+25:19 getting a degree that you're going to be
+25:21 doing a lot of allnighters and cramming
+25:23 and things of that sort is that is that
+25:25 why you think motivates the the
+25:26 resistance to change I think so I think
+25:28 you've hit all the points I think you
+25:30 know Zeitgeist die one generation at a
+25:33 time and we see that resistance
+25:37 certainly there
+25:38 too I also think that when you come back
+25:41 to later school start
+25:43 times they have suggested that there is
+25:47 this cost when they tally it up but you
+25:50 made a point which is when did they get
+25:51 out of school and let's say it's around
+25:53 4:30 one of the interesting analyses
+25:56 that was published and we latched on to
+25:58 this
+25:59 that is this strange bewitching hour
+26:03 when kids get out of school but often
+26:05 their parents are not home to work and
+26:08 if you look at the Teenage Crime rate
+26:11 and you look at when those crimes are
+26:13 committed it's usually in that
+26:15 bewitching hour after they get out of
+26:17 school but they don't have a home or
+26:20 parents yet to go to that filled but by
+26:24 pushing school start times later they
+26:26 get out later they go home
+26:29 and if you were to even half that debt
+26:32 that those crimes cause you would easily
+26:35 pay for the education system so it's
+26:40 very interesting I think that also
+26:42 notion of well we went through it and
+26:46 here I am so you can go through it too
+26:48 is very prevalent in medicine this is
+26:50 another good
+26:51 example we and mostly um colleagues at
+26:55 mine such as Charles Eisler at Harvard
+26:57 have really done a great job job at
+26:59 cataloging exactly why we need to
+27:01 abandon this resident program which has
+27:03 a fascinating history by the
+27:06 way which is Young residents should be
+27:09 working 30-hour shifts often without any
+27:12 sleep whatsoever and when you look at
+27:14 that data residents who are working a
+27:16 30-hour shift are going to be almost 460
+27:20 more likely to make diagnostic errors in
+27:22 the Intensive Care Unit if you have a
+27:24 surgeon and you're getting elective
+27:26 surgery who's had less than 6 hours of
+27:29 sleep in the previous 24 they are almost
+27:33 70% more likely to cause a surgical
+27:37 error which could result in non-trivial
+27:41 consequences and then the irony is that
+27:43 when young residents after a 30-hour
+27:46 shift get back into their car at the end
+27:48 of the shift and drive home there is
+27:51 168% increased risk that they get into a
+27:54 car accident and then end up back in the
+27:57 ER from where they just came but now as
+27:60 a patient rather than a physician and
+28:02 you think what are we doing I Charles SE
+28:06 I think has
+28:07 described they provided this evidence to
+28:11 the council and at first they just I
+28:14 think the idea was look our minds are
+28:17 made up don't confuse me with the
+28:20 data and you appeal on the empathetic
+28:23 basis but it wasn't well received so
+28:26 then if you go back and you say no I'm
+28:28 going to give you a different argument
+28:30 if you look at the cost of malpractice
+28:32 caused by insufficient sleep and if you
+28:35 get the administrators into the room all
+28:37 of a sudden the schedules change so then
+28:40 based on that data there was a policy
+28:41 that you couldn't work any longer than I
+28:44 think it was a 16h hour continuous
+28:47 shift the problem was that they only
+28:50 said that that was apparent for the
+28:51 first year residence and not the
+28:53 remaining years and the question was
+28:55 well why I said well the data that you
+28:57 showed us you only collected in firste
+28:60 Residence as if something magical was
+29:03 going to happen when you become a
+29:04 second-year resident and you Dawn this
+29:06 TEF long coat of immunity against sleep
+29:09 deprivation well if anything it would
+29:11 compound to get worse so so it seems to
+29:13 me that um there's there's like zero
+29:18 question that getting adequate sleep is
+29:21 good for learning but and when the
+29:23 stakes when it's high-risk High
+29:24 consequences scenarios or even high
+29:27 consequences scenarios like a
+29:29 medical situation um just seems like uh
+29:33 should almost come down to Legal
+29:34 liability yeah I'd like to take a brief
+29:37 break and acknowledge our sponsor ag1
+29:40 ag1 is a vitamin mineral probiotic drink
+29:42 that also contains adaptogens and is
+29:44 designed to meet all of your
+29:46 foundational nutritional needs by now
+29:48 I'm sure you've all heard me say that
+29:50 I've been taking ag1 since 2012 and
+29:52 indeed that is true now of course I do
+29:54 consume regular Whole Foods every day I
+29:57 strive to get those Foods mostly from
+29:59 unprocessed or minimally processed
+30:01 sources however I do find it hard to get
+30:03 enough servings of fruits and vegetables
+30:05 each day so with ag1 I ensure that I get
+30:08 enough of the vitamins minerals
+30:10 Prebiotic fiber and other things
+30:11 typically found in fruits or vegetables
+30:13 and of course I still make sure to eat
+30:15 fruits and vegetables and in that way
+30:17 provide a sort of insurance that I'm
+30:18 getting enough of what I need in
+30:20 addition the adaptogens and other
+30:21 micronutrients in ag1 really help buffer
+30:24 against stress and ensure that the cells
+30:26 and organs and tissues of my body are
+30:27 getting the things they need people
+30:29 often ask me that if they were going to
+30:30 take Just One supplement what that
+30:32 supplement should be and I always answer
+30:34 ag1 if you'd like to try ag1 you can go
+30:37 to drink a1.com huberman to claim a
+30:40 special offer you'll get five free
+30:42 travel packs plus a year supply of
+30:44 vitamin D3 K2 again that's drink a1.com
+30:48 huberman so are the
+30:51 errors of sleep deprivation in these
+30:55 scenarios both in students and medical
+30:58 professional are they due to errors in
+31:01 memory per se I mean so I mean because
+31:03 you can imagine all sorts of Errors so
+31:05 with a surgeon they like cut the wrong
+31:07 thing or they cut too far the margin on
+31:08 the surgical side is too big Etc but
+31:11 since we're talking about learning in
+31:13 memory um and its relationship to sleep
+31:16 uh is it that people are forgetting what
+31:18 they did are they forgetting what they
+31:20 didn't do I mean um or is it a deficit
+31:23 in motor skills or all of the above it's
+31:25 all of the above above plus which is
+31:28 that learning in memory your
+31:29 recollection of both what you did or
+31:32 what you need to do or what you should
+31:34 do based on your training is going to be
+31:36 compromised because your recall of that
+31:38 information it turns out is also
+31:39 compromised but it's also
+31:41 decision-making too that what we know is
+31:44 that your frontal lobe is especially
+31:46 sensitive to a lack of sleep and it's
+31:48 that frontal lobe that really takes
+31:50 complex situations to Stills them down
+31:53 and comes up with the correct output
+31:56 scenario of decisions that you need to
+31:57 make
+31:58 not so much when you're sleep deprived
+32:01 so how should I establish the
+32:04 proper neural millu for learning by
+32:07 sleeping prior should I make sure that I
+32:10 I mean in an Ideal World I get excellent
+32:12 night sleep for the you know every day
+32:15 of my life leading up to about of
+32:17 learning being Expo and here I'm
+32:18 referring to about of learning as being
+32:19 exposed to new material
+32:22 but life happens um so if I know that
+32:26 tomorrow I'm going to take a class in
+32:28 something or I'm going to need to
+32:32 perform a skill that it's pretty nent
+32:34 skill for me I only learned it recently
+32:37 what should I do the night
+32:38 before I would say think about what you
+32:42 can get in terms of your sleep under
+32:44 current conditions and understand that
+32:48 that
+32:49 is staying awake and foregoing
+32:53 sleep is not the right equation that you
+32:56 may think in other words think of sleep
+32:59 that night as an investment in tomorrow
+33:03 rather than a cost opportunity of now or
+33:06 today that would be the message I think
+33:08 for learning in memory some people will
+33:12 say logically and rationally well but if
+33:14 I stay awake I can at least be learning
+33:17 and going over that material for many
+33:19 more hours so doesn't that compensate
+33:23 for me going to bed let's say I haven't
+33:25 learned it well enough well surely I
+33:27 should just you know say I I should just
+33:30 focus and stay awake CU at least then I
+33:33 can just go over the material Time and
+33:35 Time and Time Again doesn't that offset
+33:37 the the deficit and to a degree it does
+33:40 we did that study but what was really
+33:42 interesting is that the next day were
+33:44 you able to at least learn and recall
+33:47 some of that information to a degree yes
+33:50 you were and the more that you kept
+33:52 going over it the better you performed
+33:56 even when you were not getting
+33:57 sufficient sleep but then we did
+33:58 something interesting we then brought
+34:00 them back we haven't published this this
+34:02 day I should do we brought them back a
+34:04 month later and then we tested them
+34:07 again and what you find is that the
+34:09 group that slept was far better able to
+34:14 have retained and remember that
+34:16 information whereas the group that did
+34:19 not sleep as much they performed much
+34:22 more similar to the group that got a
+34:24 full night of sleep the next day but
+34:27 when you test them a month later almost
+34:30 none of that material is residing in
+34:33 their brain anymore got it so this is
+34:35 the cramming effect that's right right
+34:37 and and if one knows this from teaching
+34:40 university courses um or if they've
+34:42 crammed that you can learn a bunch of
+34:43 material but then you regurgitate it for
+34:46 the exam and then it's gone yeah so so
+34:49 it's almost like a it just never passes
+34:52 from short-term to long-term memory
+34:53 essentially that's correct okay and that
+34:55 seems to be in some ways that's a
+34:58 beautiful description of then what
+34:59 happens next in the Sleep process it's
+35:01 not just about sleep before learning you
+35:04 then have to sleep after learning to do
+35:06 exactly what you just described
+35:10 so I have an class in the morning or I'm
+35:13 going to learn something new the next
+35:16 day afternoon my goal presumably should
+35:19 be to maximize the amount of sleep I
+35:23 get and to be on the same sleep schedule
+35:25 so this gets back to qqr that was
+35:28 presented in the first episode quantity
+35:30 quality regularity and timing I people
+35:33 should refer to that um nothing wrong
+35:35 with your memory by the way well I don't
+35:37 know about that but um the um the qqt
+35:41 formula was was described in the first
+35:43 episode um let's come up with a what I
+35:46 think is a fairly common scenario so I
+35:48 like to go to bed early between 800 and
+35:50 9:00 p.m. I discovered this recently
+35:53 thanks to conversations with you this is
+35:54 clearly what works best for me I kind of
+35:55 always inted it but I um it clearly is
+35:58 what works best if I go to bed at 10:00
+36:01 I probably want to wake up sometime
+36:03 around I don't know 6:00 a.m. or or 6:30
+36:06 and um if I go to bed any later than
+36:08 10:30 I start running into problems I
+36:10 don't feel good the next day even if I
+36:12 get sufficient hours of sleep so this is
+36:14 the importance of regularity and timing
+36:15 keeping things more or less locked to
+36:17 that 8:30 to 9:30 to bedtime for me 4:30
+36:20 to 5:30 wake up time that's me just by
+36:23 way of example in an Ideal World
+36:26 therefore I would stick to that schedule
+36:29 wake up the next day and go do my
+36:31 learning or my performance of something
+36:33 that I'd learned someone else might have
+36:34 the chronotype we're going to bed at
+36:36 11:00 p.m. and waking up at 7:30 a.m. is
+36:39 their preferred schedule
+36:41 however often because of travel because
+36:44 of courses because of Life
+36:46 circumstances the night before something
+36:49 critical that we need to learn or to
+36:52 perform some critical task physical or
+36:54 cognitive the Sleep the night before is
+36:57 disrupted in some way either by virtue
+36:59 of timing or quantity and then of course
+37:02 by extension regularity so is there
+37:05 anything that we can do heading into a
+37:08 bout of learning meaning the night
+37:10 preceding that bout of learning that can
+37:12 kind of um provide a buffer or or set us
+37:17 up for the best possible learning
+37:18 scenario if we're not able to stick to
+37:20 our perfect
+37:21 schedule I think there may be two things
+37:24 there's been a little bit of work that's
+37:25 been done um to suggest that caffeine
+37:29 may actually enhance the hippocampus
+37:32 this memory encoding structure and boost
+37:35 its ability to encode now what they
+37:38 haven't yet done is the study where you
+37:41 sleep deprive someone then you give them
+37:43 caffeine the next day and then you have
+37:45 them try to learn and ask can caffeine
+37:48 by way of its effect on the
+37:50 hippocampus rescue and restore what
+37:53 would otherwise be an encoding deficit
+37:56 now that is entirely possible and I
+37:58 think it's a fascinating question by how
+38:01 much we don't know but if it doesn't
+38:05 it's equally likely that the hippocampus
+38:08 by way of being sleep deprived is not
+38:11 receptive to the benefit of caffeine
+38:13 under conditions of sleep deprivation
+38:15 and I told you in the rat studies when
+38:18 those rats were deprived the hippocampus
+38:20 once again became stubborn in its
+38:23 ability to form new synapses and it may
+38:26 be that it's equally stubborn to receive
+38:28 the normal benefit of caffeine when you
+38:31 are sleep rested but I would love to do
+38:34 that study the second is to then say
+38:36 well if I have the choice of when I'm
+38:39 going to be learning during the day
+38:41 let's say that you've had a bad night of
+38:42 sleep or you just had a short night of
+38:43 sleep non-negotiable couldn't do
+38:45 anything about it and the next day I've
+38:47 got to cram in some information I would
+38:50 say think about your chronotype and
+38:53 think about when you are at your best
+38:55 operating temperature so your scenario
+38:59 let's say going to bed at 9: waking up
+39:02 at
+39:02 4:35 your Peak is probably going to be
+39:06 maybe 10 11:00 in the morning where your
+39:09 biology and your Cadian rhythm is on its
+39:11 almost Crescendo Peak at that point we
+39:14 know for Cadian influences on learning
+39:18 and this is independent of sleep
+39:20 influences on learning that's where
+39:21 things are better now for me you
+39:23 actually described me which is I'm a
+39:24 kind of an 11 to 730 type person for me
+39:28 it's probably going to be much closer to
+39:29 about midday or 1: p.m. where I feel at
+39:33 my operating Peak both for physical
+39:35 performance and also mental performance
+39:38 so if you've got the choice and you are
+39:40 underslept there's nothing you can do
+39:42 about the sleep that you've lost the
+39:43 night before but at least recognize that
+39:46 your Cadian rhythm is going to come to
+39:48 your rescue and help offset that as long
+39:51 as you time you're learning to that
+39:53 known peak of your Cadian Rhythm does
+39:57 that help a little bit yes that that
+39:59 makes good sense so the idea gets us
+40:02 back to something you described in
+40:04 previous episodes which is that you have
+40:06 this sleep pressure due to the buildup
+40:07 of the molecule adenosine which the
+40:10 longer we are awake the more adenosine
+40:11 in our nervous system which makes us
+40:13 sleepy but separate from that there's
+40:16 this circadian circadia about 24-hour
+40:21 Rhythm right
+40:22 um that causes fairly dramatic shifts in
+40:27 wakeful fullness and sleepiness
+40:29 independent of the adenosine signal now
+40:31 sometimes the two signals overlap so
+40:34 that late in the evening for instance we
+40:35 have a lot of adenosine we've been up
+40:37 all day and our circadian rhythm is such
+40:38 that our alertness is starting to
+40:40 diminish so they're aligned and in the
+40:41 early part of the day assuming
+40:43 everything is normal the adenosine
+40:45 levels are low because we slept well the
+40:46 night before and our circadian rhythm is
+40:48 on the upswing so to speak um and we are
+40:51 alert so if I understand correctly the
+40:55 goal is to of course Maxim the quality
+40:58 quantity regularity and timing of sleep
+41:00 qqr but that in the absence of the
+41:04 ability to really anchor any one of
+41:06 those things to 10 out of 10 you know A+
+41:10 performance if one knows that okay
+41:13 typically around you know between 10:00
+41:15 a.m. and noon is when I'm at my sharpest
+41:16 that would be the time to be exposed to
+41:18 new material or ideally take an exam if
+41:21 one can control that sort of thing and
+41:23 then perhaps in the afternoon there's
+41:24 another opportunity be uh after the
+41:28 postp perenial dip that's right but
+41:30 before the post perenial dip sometime
+41:33 between 1 and 4 pm usually lasting about
+41:35 an hour to 90 minutes this is a dip
+41:37 natural dip in energy but then after
+41:38 that is another opportunity to learn um
+41:43 sure there'll be a lot of adenosine in
+41:44 one system because you've been a long
+41:46 time um but the Circadian system is on
+41:49 its sort of uh upswing again before the
+41:53 down swing that occurs in the evening is
+41:55 that right right opportunities um and by
+41:59 the way it's strange you were to ask if
+42:00 you look at the Cadian Rhythm right
+42:03 before sort of bedtime there is this
+42:05 sort of strange little blip this peak um
+42:08 that Folks at um back at Harvard have
+42:10 have discovered and you think well why
+42:13 would my Cadian system which needs to
+42:16 really ratchet down for us to get to
+42:19 sleep well why would it have this little
+42:22 Jag
+42:23 upwards in the evening hours right
+42:26 before we need to sleep and it then
+42:28 drops precipitously right makes no sense
+42:32 until you think about Evolution because
+42:36 after foraging for food during the day
+42:38 what you need is this final spurt to get
+42:42 you home safely to your nest or to your
+42:46 home yeah to batten down the hatches
+42:49 exactly so there is this beautiful
+42:51 little built-in Cadian upswing to say
+42:55 okay I know you're returning to home
+42:57 this is probably a time when there's
+42:59 some maybe Potential Threat to you I'm
+43:01 going to just boost your alertness very
+43:03 quickly so you travel home safely good
+43:06 to go great and now I stopped my
+43:08 downswing I think this is a really
+43:10 important thing for people to know about
+43:13 um I'm familiar with the data uh
+43:15 although just in top Contour but the
+43:17 idea here as I understand it is that
+43:20 many people will feel like okay around
+43:22 6:00 p.m. 6:30 they're getting sleepy
+43:25 7:30 8:00 p.m. and then they want to get
+43:27 to bed at 10:30 and suddenly for them
+43:30 based on their chronotype around 9:00
+43:32 p.m. they're like Wide Awake second wind
+43:34 right the second wind and they're like
+43:35 oh no I need to sleep tonight um now
+43:38 maybe it's the case that they're a they
+43:40 would be better off going to bed far
+43:42 earlier and waking up earlier the next
+43:44 morning but in many cases it's just that
+43:47 transient 45 to 6 you know 70 minute
+43:51 window of increased uh alertness this
+43:55 kind of um uptick in the in the
+43:56 Circadian system so this two shell pass
+43:60 and then also just set yourself up for
+44:02 success and we discuss a little bit
+44:04 about the methods of really ratcheting
+44:06 things down dimming Down the Lights
+44:08 having a tiet alarm these types of
+44:11 things will just gradually back you off
+44:13 and after that second wind comes give
+44:16 you the greatest ability to decline
+44:19 physiologically which then permits this
+44:22 beautiful thing called Sleep to come in
+44:24 its place well speaking of sleep postar
+44:27 learning um what is the role of sleep
+44:30 that follows about of learning and here
+44:32 again we want to Define learning as the
+44:35 exposure to novel information that one
+44:37 is trying to encode either cognitive
+44:39 information motor information or or
+44:41 combination of the two um and I say that
+44:44 because learning AKA neuroplasticity has
+44:48 many different stages it's a process not
+44:50 an event but um so let's say that uh
+44:53 earlier in the day I took a dance class
+44:55 Lord knows I need one or um you and both
+44:58 or a musical lesson or was exposed to
+45:00 some interesting information who knows
+45:02 maybe on a podcast and I was you know
+45:04 trying to engage in that information and
+45:06 and pay attention and then that night I
+45:08 I plan to sleep um or perhaps one could
+45:11 take a nap after this bout of
+45:15 learning how close to the learning
+45:19 episode about as I'm calling it does the
+45:21 sleep have to arrive in order for sleep
+45:23 to maximize the amount of learning that
+45:26 occurs is very good question which
+45:29 is what would happen if I were to be
+45:32 learning information and I'm listening
+45:34 to um this odd British gentleman should
+45:37 I then immediately dive into bed so that
+45:41 I maximize the retention of that
+45:43 information and the answer is no don't
+45:46 worry and I'll come back to why not to
+45:49 worry um but to your point not only do
+45:52 you need sleep before learning as we've
+45:54 been discussing but there is something
+45:56 unique and equally necessary of and
+45:60 causally necessary I should say for
+46:02 sleep after learning but it does
+46:04 something different sleep before
+46:06 learning gets your brain ready to lay
+46:08 down those new memory traces after
+46:11 you've imprinted them into the brain
+46:13 sleep after learning then takes those
+46:16 freshly minted memories and then it
+46:19 strengthens them it all essentially it's
+46:21 almost like sleep will hit the save
+46:23 button on those new memories so that you
+46:26 don't forget so in other words sleep is
+46:29 future proofing that information within
+46:32 your brain so that you don't
+46:35 forget and then the question and we've
+46:37 been able to and we and many others have
+46:39 replicated this in fact it's nothing new
+46:42 if you look at the literature on this
+46:44 sleep after learning um
+46:47 gig it goes back as best we can tell to
+46:51 1929 although I'll argue with that in a
+46:55 second but two researchers Jenkins and
+46:57 dback did a landmark study they had
+47:01 participants learn a whole bunch of
+47:03 nonsense syllables and they had them
+47:05 learn them over and over and over again
+47:07 and gradually they got better and then
+47:10 they started to test them across an 8
+47:12 hour period they tested them 2 hours
+47:14 later 4 hours later 6 hours later and 8
+47:17 hours later the only difference is that
+47:20 in one of those testing sessions that 2
+47:23 hours 4 hours 6 hours 8 hours was a
+47:25 cross awaking day in the other they had
+47:28 them learn that information to near
+47:31 Perfection before sleep just as they did
+47:33 in the waking group but now they woke
+47:35 them up after 2 hours and tested them
+47:37 after 4 hours and tested them after 6
+47:39 hours and then again when they woke up
+47:41 in the morning 8 hours later and what
+47:43 they found is that in those people who
+47:44 stayed awake after learning there was
+47:48 essentially just catastrophic forgetting
+47:51 the amount of information 2 hours 4
+47:53 hours 6 hours 8 hours later just
+47:54 declined dramatically
+47:57 but when they repeated that in the same
+47:59 individuals after learning things to the
+48:01 same degree 2 hours 4 hours later memory
+48:05 was starting to decline but after about
+48:07 two and a half three hours of being
+48:10 asleep all of a sudden sleep had fixated
+48:13 those memories almost like um like an
+48:16 animal that's been trapped in Amber and
+48:19 set in Amber like a fossil and then
+48:21 those memories just would not Decay any
+48:23 further and you retained them what was
+48:26 stunning about that study is it has been
+48:29 replicated time and time again that's
+48:32 not the surprising part the surprising
+48:34 part is that in that study they tested a
+48:37 vast number of subjects in fact a sum
+48:39 tootal of two
+48:43 participants but what's stunning is that
+48:45 that finding has gone and been
+48:48 replicated time and time again so that
+48:51 demonstrated to us that there's
+48:52 something special about sleep that is
+48:56 concretizing almost literally like
+48:58 taking things and setting it in
+49:00 concrete and then the question became
+49:02 again mechanistically how how is it and
+49:06 it's important to understand mechanism
+49:08 because it has ramifications for
+49:09 diseases and Medicine how is sleep doing
+49:12 this fantastic saving of memories and we
+49:15 now have at least two non-mutually
+49:18 exclusive mechanisms so in other words
+49:20 both seem to occur the first is what we
+49:23 call memory translocation
+49:28 sleep and particularly what we found for
+49:30 fact-based memories and I should note by
+49:32 the way that this story of sleep after
+49:35 learning is a two-part or it runs in two
+49:38 different narratives one is sleep after
+49:41 learning for fact-based memory what we
+49:44 describe as declarative memory and
+49:47 you've uh done a fantastic uh previous
+49:50 episode on working memory and describe
+49:52 all of these different types of memory
+49:55 so one story line has been sleep after
+49:57 learning for fact-based memory but the
+49:59 other which is equally interesting is
+50:01 sleep for non declarative or procedural
+50:05 skill memory in other words what we
+50:06 think of as motor memory but I'll come
+50:09 back to motor memory in a
+50:11 second what we then found for this sleep
+50:14 and textbook like memory is that there
+50:16 are two mechanisms the first
+50:17 translocation and here what we found is
+50:19 that it's deep nonrem sleep for
+50:22 fact-based memories and it's those big
+50:25 slow powerful brain waves that we spoke
+50:28 about in the first episode combined with
+50:30 those sleep spindles that ride on top of
+50:32 them almost like a surfer on a huge
+50:35 amplitude
+50:36 wave and it's the combination of those
+50:40 two brain waves that acts like a file
+50:43 transfer mechanism and it moves and
+50:46 shifts memories from a short-term
+50:49 vulnerable Reservoir the hippocampus to
+50:51 the more permanent long-term storage
+50:54 site the cortex in the brain and
+50:56 therefore protect protecting them and
+50:58 making them
+50:59 safe so that's one mechanism is the the
+51:02 shifting of memories around the brain
+51:04 and through different storage sites from
+51:06 short term to long
+51:08 term the second I think is perhaps even
+51:11 more fascinating it's called memory
+51:14 replay and this was discovered back in
+51:17 the probably 1990s Bruce mcnorton um at
+51:20 the University of Arizona working with a
+51:22 young Matt Wilson who not uh I'm Matt
+51:25 Walker he's Matt Wilson at MIT now
+51:27 they were looking at rats and they were
+51:29 looking at how rats learn a maze and
+51:33 they had these electrodes in these
+51:35 hippocampal brain regions um these
+51:38 memory related regions that we've been
+51:40 discussing and they were listening to
+51:43 the individual firing patterns of those
+51:46 memory cells in the hippocampus as they
+51:48 were running around the Maze and sure
+51:50 enough as they ran around the maze
+51:51 statistically you would build up what
+51:53 looked like the signature pattern of
+51:55 learning so think about those neurons
+51:58 that they each had a special tone to
+51:60 them and as the rat is running around
+52:02 the maze you can hear the signature of
+52:06 learning I just me it over and over
+52:08 again but then they did something clever
+52:11 when the rats went to sleep after
+52:13 learning they kept
+52:15 listening what did they hear they didn't
+52:17 just hear noise they heard that same
+52:20 memory signature replayed
+52:23 however it wasn't replayed at the same
+52:26 speed it was replayed somewhere between
+52:29 10 to 20 times faster so now all of a
+52:34 sudden instead of
+52:35 hearing you
+52:39 heard just going over and over again and
+52:42 what we've learned is that this replay
+52:44 of memories for that type of information
+52:47 now for rats that's the version
+52:49 essentially of that spatial navigation
+52:52 is their version of fact-based memory
+52:54 and I won't go into detail but yeah cuz
+52:57 navigating novel environments is
+52:58 especially important for all species but
+53:01 rodents to know where they cashed food
+53:04 where escapes are and things of that
+53:05 sort yeah perhaps even more so than as
+53:08 humans that locational memory is
+53:09 necessary and nowadays there's Google
+53:11 Maps and Uber and things of that sort
+53:13 but in the the old days as it were I
+53:16 recall the the London taxi drivers were
+53:18 considered the um you know the world
+53:22 heavyweight champions of of uh memory
+53:25 and there were some decent brain imag
+53:27 studies of their hippocamp ey and indeed
+53:30 they have amazing spal memory of the
+53:32 city of London um now that's probably
+53:34 changed because of Google Maps there
+53:36 there's no need to rely on on um
+53:39 internal memory stores when you have no
+53:40 you still actually there's still a now
+53:43 you can drive you know these ridea apps
+53:45 but for London taxi drivers they still
+53:47 have to go through in some ways it's
+53:49 almost like a hazing it's called the
+53:51 knowledge and if you if you are visiting
+53:54 London you will see these strange guys
+53:56 who are going around on mopeds and they
+53:58 just have this huge kind of map in front
+54:01 of them and they are doing the knowledge
+54:04 which is that they are learning
+54:05 exquisitly the entire road map of London
+54:09 and what they found in those studies was
+54:11 that the size of the hippocampus this
+54:14 memory structure related to fact-based
+54:16 memories and also spatial memories was
+54:18 significantly larger in cab drivers than
+54:22 it was in matched controls now you could
+54:25 say well this is a self- selecting
+54:26 process
+54:27 that people who already have large
+54:30 hippocampi as we would say they're just
+54:33 going to be the people who can do the
+54:35 knowledge well and pass as it were but
+54:37 what they also found was that a
+54:39 correlation the longer that you've been
+54:42 doing the knowledge and being a taxi
+54:44 driver the bigger and bigger your
+54:46 hippocampus so it's time on task so
+54:49 coming back to the the the rats in this
+54:51 spatial learning it's almost as though
+54:54 sleep after learning is taking that
+54:56 memory trace and it's like etching into
+54:59 a glass surface you just go over that
+55:02 memory circuit over and over again and
+55:04 you're strengthening that memory
+55:07 circuit what was also fascinating
+55:09 however I would I'm telling you that
+55:11 it's during non-r sleep that you do all
+55:14 of this memory replay and certainly what
+55:16 we found is that for textbook memory
+55:18 it's deep non-rem sleep that's the
+55:20 important stage of sleep but Matt Wilson
+55:23 published at MIT an interesting study
+55:25 looking at REM sleep what happens to the
+55:28 memory Trace in REM sleep and REM sleep
+55:31 which we know is associated with
+55:34 dreaming there the memory replay didn't
+55:37 slow back down to normal waking speed it
+55:40 slowed down even further to point five
+55:44 times relative to waking speed so the
+55:47 waking speed versus the dreaming speed
+55:50 in dreaming sort of in REM sleep I
+55:52 should say because we don't know if rats
+55:54 dream or not but in REM sleep things had
+55:56 slowed down by essentially
+55:59 50% and this comes back to our
+56:01 conversation in a previous episode that
+56:03 we had about time and you and I were
+56:05 discussing how there's this strange
+56:07 phenomenon where you are woken up by
+56:09 your alarm and you're in a dream and you
+56:11 have a snooze button that lasts 5
+56:13 minutes you hit the snooze button you go
+56:15 back to sleep and you feel as though
+56:16 you've been dreaming for I don't know 10
+56:19 minutes 15 minutes but it's been 5
+56:21 minutes in the real world but time has
+56:23 slowed down time has dilated it's almost
+56:26 like a satina that's stretched out and
+56:29 all of a sudden we were finding in or
+56:31 Matt Wilson because we don't do animal
+56:33 research was finding that this replay
+56:36 was slowed down by 50% so I always
+56:39 wonder whether or not there is neuronal
+56:42 evidence that helps us explain why
+56:44 dreams seem to pack more
+56:46 time despite being in real world time a
+56:49 shorter amount absolutely fascinating
+56:53 yeah I have to imagine that um rat dream
+56:57 and dog dream and other animal stream I
+56:60 mean why wouldn't they um you know if uh
+57:04 all the components of REM sleep that are
+57:06 expressed in humans appear in these
+57:08 animals and vice versa you imagine it
+57:10 almost has to be the case it does and I
+57:13 think there is some interesting
+57:14 supportive evidence that you can argue
+57:16 there is a sleep disorder that we
+57:19 understood in humans first called rapid
+57:22 eye movement disorder or REM sleep
+57:24 behavioral disorder and in the first
+57:27 episode we said that one of the
+57:29 fascinating features of REM sleep which
+57:32 is when we principally dream is that
+57:35 your brain and specifically your brain
+57:37 stem paralyzes your body so that your
+57:40 mind can dream safely so you're shut
+57:43 down into this motor paralysis
+57:47 incarceration rightly
+57:49 so but what also happens is that as we
+57:52 get older it seems to be particularly
+57:54 more so in men than in women but it can
+57:56 be both both once we get past our 50s
+57:58 there's a higher likelihood that that
+58:01 mechanism starts to
+58:03 degrade and you can start to act out
+58:06 your dreams now this is not sleepwalking
+58:08 or sleeptalking that actually comes from
+58:10 deep non-rm sleep and there what happens
+58:13 is that there is a trigger an Awakening
+58:16 either a brain response almost like a
+58:18 stress response that wakes the brain up
+58:20 and you're in the deepest stages of
+58:22 sleep and you are trying to get forced
+58:25 back up to wakefulness sort of the back
+58:27 to that analogy of going from the
+58:28 basement to the to the penthouse and
+58:31 instead you just get locked into this
+58:33 mixed state of consciousness of and as a
+58:37 consequence you start to enact very root
+58:40 basic behaviors you'll go over to the
+58:42 refrigerator open the door close the
+58:44 door pick up a glass put it to your
+58:45 mouth put it back down and if you wake
+58:48 someone up which you shouldn't
+58:50 necessarily do unless there's there's
+58:52 harm that and ask them what was going
+58:54 through your mind just a few minutes
+58:56 minutes ago they all say nothing and the
+58:58 reason is because it wasn't coming from
+58:60 dream sleep it was from deep non-re
+59:02 sleep I see however there is a very
+59:05 different condition that sometimes
+59:07 people will mix up as the very same
+59:09 thing which is REM sleep behavioral
+59:11 disorder and there you're acting out
+59:12 your dreams it can be quite violent some
+59:14 people have enacted violence on their
+59:16 partner and woken up and being
+59:18 absolutely
+59:19 devastated I bring this up however
+59:21 because human beings are not the only
+59:23 species that suffers from REM sleep
+59:26 Behavioral disorder dogs suffer from
+59:29 this as well and when you see it and you
+59:31 can understand it's very clear you have
+59:33 electrodes on the head they go into this
+59:35 REM sleep State and all of a sudden they
+59:37 come out of the paralysis and they start
+59:41 enacting what very much looks like a
+59:43 behavior of wakefulness it's quite
+59:46 complex and at that point you look at
+59:49 that and you
+59:50 say okay I'm I'm sorry but that looks
+59:54 very much like dreaming now we can't of
+59:56 of course ask dogs a question you know
+59:59 what was going through your mind you can
+60:00 ask them but they're not going yeah but
+60:02 yeah you can ask them but it turns out
+60:04 that the response is is less than it's
+60:07 just a look to say give me a treat but
+60:09 you know in science sometimes if it
+60:11 looks like a duck talks like a duck
+60:13 walks like a duck maybe it's a
+60:15 duck what what about um this phenomenon
+60:19 which I've experienced before of being
+60:22 asleep presumably in rapid eye movement
+60:24 sleep and being completely paralyzed but
+60:26 then waking up and I'm still in
+60:29 paralysis but I'm not asleep and um this
+60:34 was a long time ago uh probably the 10th
+60:37 grade which for me I was what 15 years
+60:39 old I'm 48 now and um it was at a party
+60:43 that I I fell asleep on the couch and I
+60:46 goodness I I don't believe in underage
+60:48 drinking but there's a there's a
+60:49 possibility that I might have been
+60:50 inebriated I I
+60:52 was kids parents that you know I I just
+60:56 I actively dissuade young people from
+60:59 drinking and many older people from
+61:01 drinking but yeah I started drinking far
+61:02 too young um and but I remember I drank
+61:05 the night before I got drunk the night
+61:07 before again something I'm not um
+61:10 suggesting or proud of I woke up and I
+61:14 was wide awake gosh I remember this so
+61:16 well and I was paralyzed I could not
+61:18 move and it was terrifying and then all
+61:20 of a sudden boom I could jolt myself
+61:23 awake and I was like oh my goodness and
+61:25 um it must have been in an invasion of
+61:27 that atonia that sleep induced paralysis
+61:30 into the waking state so I can explain
+61:33 this and you have this is the perfect
+61:37 prototypical situation when we see this
+61:39 what you're describing to me is
+61:41 something that many people listening
+61:43 will have experienced called REM sleep
+61:45 paralysis and it's not necessarily a
+61:48 problem or a sign of a condition that
+61:50 you need to be worried about although if
+61:52 it's happening frequently we can think
+61:54 about that what Norm happens when we
+61:57 wake up out of REM sleep and REM sleep
+61:59 as we spoke about in the first episode
+62:00 dominates the second half of the night
+62:02 and particularly the last quarter of the
+62:04 night as you're coming out of REM sleep
+62:07 and waking up out of REM sleep which you
+62:09 know you've got a 50 50% chance perhaps
+62:11 cu the other state that you're in a
+62:12 stage two light non REM as you're coming
+62:15 out of REM sleep you're regaining
+62:17 Consciousness to the external world and
+62:20 then normally in lock step with that
+62:22 perfect lock step if not a little before
+62:25 your brain is realizing this and it's
+62:27 releasing you from the paralysis and we
+62:29 all wake up and we don't even think
+62:31 about it I just wake up and I lean over
+62:34 I turn off you know the alarm and I get
+62:36 out of bed everything's fine every now
+62:39 and again however the waking up and
+62:42 Consciousness re-engaging occurs however
+62:46 the brain does not release you from the
+62:48 REM sleep paralysis so at that point
+62:52 it's almost like a locked in body
+62:54 phenomenon and it's very frightening
+62:56 because because you begin to be aware of
+62:58 your surroundings but you cannot make
+63:01 any voluntary movements because I told
+63:03 you that the voluntary sceletal muscle
+63:05 system is imper by the atonia the
+63:07 absence of muscle your involuntary
+63:09 you're still breathing and all but your
+63:11 eyelids turn out to be part of
+63:14 your voluntary muscle set so you can't
+63:17 lift up your eyelids and then normally
+63:20 what happens is that it's associated
+63:23 with a strong sense of often an in
+63:26 Rudder it seems to be if you're doing it
+63:28 sort of in bed by yourself at home now
+63:31 your context was a little different and
+63:34 it turns out that if you look at these
+63:37 descriptions of sleep paralysis where
+63:39 you can't wake up you can't shout out
+63:41 you can't move you have this sense of
+63:43 another presence or another being in the
+63:45 room it adequately explains most if not
+63:49 all alien abduction stories because when
+63:52 was the last time you saw a news article
+63:55 or on the news that someone said okay
+63:58 today it was very clear that Jimmy in
+64:00 Wisconsin in the middle of the day was
+64:02 abducted by aliens and everyone saw it
+64:05 you know you're at the meeting table and
+64:08 whoosh what happened that was Jimmy he
+64:10 just got whisked off by alien doesn't
+64:12 happen that way it's normally that
+64:14 you're in bed at night it's the early
+64:16 morning hours just before you're waking
+64:19 up these aliens came into the room they
+64:21 injected something into you they
+64:23 paralyzed you you couldn't shout you
+64:25 couldn't move
+64:27 it's simply REM sleep paralysis now when
+64:30 do we see that there are ways and not
+64:33 ways because these are not protocols
+64:35 that we advise there are circumstances
+64:38 where the probability of that increases
+64:40 and I've experienced this too when you
+64:43 are sleep deprived or you are highly
+64:45 stressed the likelihood that you will
+64:47 experience these REM sleep paralysis
+64:50 events upon Awakening is increased and
+64:53 for me it was happening when I was um a
+64:56 a young uh PhD student and I was
+64:59 studying sleep and then I would be awake
+65:02 all night because I'd be monitoring the
+65:03 patients and looking at their sleep the
+65:06 irony of sleep studies exactly that you
+65:08 have to deprive yourself of the very
+65:10 thing that you are trying to study and
+65:12 is which by the way gives you some
+65:14 amazing insights for experiments that
+65:16 I've had as a consequence not that I
+65:17 would advise that as the way and we'll
+65:19 come on to why that's not wise when we
+65:22 speak about creativity but we were um
+65:26 doing these studies and then I would go
+65:27 home and then I would take a short
+65:29 period of sleep maybe just 2 and 1 half
+65:31 hours of
+65:33 sleep and then I would wake up I didn't
+65:36 want to cuz I was ready to go deep into
+65:38 sleep but I would wake up and then I
+65:40 would force myself to be awake
+65:42 throughout the day and try to get to bed
+65:43 at a reasonable time because if I slept
+65:46 all day what's going to happen I'm just
+65:47 going to be awake all the next night and
+65:49 I'm going to be out of my rhythm but
+65:51 what's interesting is that when I would
+65:53 wake up then I would be waking up maybe
+65:55 at 10 10 a.m. in the morning 11: and at
+65:57 that point if you're sleeping there with
+65:59 someone like my face you are in a very
+66:02 REM sleep Desiring state that it's in
+66:07 those last morning hours and into the
+66:09 early morning hours when your brain
+66:10 wants to devour off the menu of sleep
+66:13 stages this thing called REM in vast
+66:15 quantities so I was sleep deprived Point
+66:18 number one second I was going into a
+66:20 very REM sleep Rich phase in other words
+66:23 higher likelihood of paralysis and that
+66:25 occurred to me your description is also
+66:27 prototypical you've been drinking the
+66:30 night before went out to the party we
+66:32 spoke about in one of our previous
+66:35 episodes that one of the problems with
+66:36 alcohol is that it's very good at
+66:38 blocking your REM sleep so you'd been
+66:40 absent of REM sleep the PRI night you
+66:43 built up what we call a REM sleep debt
+66:46 and when you slept all of a sudden what
+66:49 your brain wanted more because it at
+66:51 least got some sleep and there you're
+66:52 going to get mostly your deep sleep the
+66:55 death on the sheets of your balance
+66:57 account for sleep was not so great for
+66:60 deep nonrem but you were very much in
+67:02 debt with REM so what happened as soon
+67:04 as you conked out on the couch whoosh
+67:07 you were probably straight into REM
+67:08 sleep and then when you woke up you had
+67:11 this mismatch in timing between
+67:13 Consciousness and the release of
+67:14 paralysis what did you experience REM
+67:16 sleep paralysis love it I mean hate it I
+67:20 did not enjoy it but I love your
+67:22 description it's because it makes so
+67:23 very clear what happened and for those
+67:25 that have had the experience it can be
+67:28 mildly stressful to terrifying so thank
+67:30 you for um providing the therapy that is
+67:33 knowledge and uh so that people don't
+67:36 stress it too much but we still dissuade
+67:38 people from consuming alcohol prior to
+67:40 sleep correct I want to take a brief
+67:43 break and acknowledge our sponsor insid
+67:45 tracker insid tracker is a personalized
+67:47 nutrition platform that analyzes data
+67:49 from your blood and DNA to help you
+67:51 better understand your body and help you
+67:52 reach your health goals now I've long
+67:54 been a believer in getting regular blood
+67:56 work done for the simple reason that
+67:58 many of the factors that impact your
+67:59 immediate and long-term Health can only
+68:01 be analyzed from a quality blood test
+68:03 the problem with a lot of blood tests
+68:04 out there however is that you get
+68:06 information back about metabolic factors
+68:08 hormones Etc but you don't know what to
+68:10 do with that information with inside
+68:12 tracker they make it very easy to
+68:13 understand your results and they also
+68:15 point you to specific directives that
+68:16 you can follow in the realm of nutrition
+68:19 exercise supplementation even
+68:20 prescription drugs that can help bring
+68:22 the levels back into the ranges that are
+68:24 optimal for you inside tracker ALS Al
+68:26 offers insid Tracker Pro which enables
+68:28 coaches and health professionals to
+68:30 provide premium and personalized
+68:31 Services by leveraging insid trackers
+68:33 analysis and recommendations with their
+68:35 clients if you'd like to try insid
+68:37 tracker you can go to insidetracker
+68:40 decom to get 20% off any of insid
+68:42 tracker's plans again that's insid
+68:45 tracker.com huberman okay so we've been
+68:47 discussing complete paralysis and of
+68:51 course that's the inability to
+68:53 move let's talk about the ability to
+68:56 move meaning motor learning what is the
+68:60 relationship between sleep and learning
+69:03 physical skills either coordination of
+69:04 motor movement or who knows maybe
+69:07 increased power output or endurance um
+69:10 and if you would could you comment on
+69:14 whether or not there are specific phases
+69:15 of sleep that are specifically linked to
+69:17 motor learning yeah great questions so
+69:21 what we've spoken about so far is that
+69:23 you need sleep after learning for that
+69:25 textbook like memory and that is one
+69:27 category of memory that resides within
+69:29 your brain there's another type of
+69:31 memory that you've spoken about which
+69:33 many of us don't realize is memory and
+69:35 that's what we call non- declarative or
+69:37 procedural skill memory so if I were to
+69:41 you know ask you okay Andrew you know
+69:44 last night for dinner or yesterday for
+69:46 lunch do you remember what it was that
+69:50 you had to eat and my guess is that you
+69:53 could probably tell me so do you recall
+69:56 what what some of that my diet is pretty
+69:58 boring um in the sense I tend to eat
+70:00 more or less the same thing every day
+70:01 although I'm open to being flexible
+70:04 yesterday for lunch I had two grass-fed
+70:08 hamburger patties maybe a little bit of
+70:11 rice sliced cucumber some tomatoes and
+70:15 because I'm a driveby blueberry eater
+70:17 there were some blueberries out on the
+70:19 counter and I had several large fistfuls
+70:22 of those and then I washed it down with
+70:24 some water and I half mug just like this
+70:28 of some cold brew sugar-free yamate and
+70:32 I can confirm folks I was there at the
+70:34 incident and that's exactly what he had
+70:36 but did everyone who was watching or
+70:39 listening just realize what happened in
+70:41 this room today something that Einstein
+70:45 suggested would never be possible that
+70:48 Andrew just travel back in time that
+70:51 using this Incredible Gift of memory you
+70:55 you folded time almost like a concertina
+70:59 compressing it and you race back within
+71:02 milliseconds you were shaking your head
+71:03 yes I know what I had and you race back
+71:06 into that catalog of all of your
+71:08 previous lunches you found the correct
+71:11 manila folder for that specific lunch
+71:15 all of the details and out it popped
+71:18 that is a spectacular complex
+71:20 computational process that your brain's
+71:23 memory system accomplished Within
+71:26 milliseconds it's stunning what we have
+71:29 as this gift of memory but as I said
+71:31 there's another type of memory so if I
+71:34 were to ask you okay how do you ride a
+71:38 bike it's very difficult there is no
+71:40 textbook for here is how to ride a bike
+71:44 the way that you do it when you're a
+71:45 child is that you are taught how to
+71:49 learn how to ride a bike by being on it
+71:52 so if I were to say how cuz I'm a
+71:54 longtime cyclist how do I take uh a
+71:57 right turn with my bicycle the obvious
+71:60 suggestion would be well you turn the
+72:01 handlebars if you turn the handlebars at
+72:04 30 m an hour trying to go around a right
+72:06 Bend you going crash very quickly what
+72:09 in fact you do is you alter the steering
+72:11 angle just a little but you
+72:14 lean and that is what we call non
+72:17 declarative meaning you can't declare to
+72:19 me what it is that you know you just
+72:21 have to show me through action and
+72:23 behavior this is skill learning and we
+72:26 use it for things like sports surgical
+72:29 procedures flying planes there are so
+72:32 many musical performance as well so many
+72:36 aspects so we wanted to then say well
+72:39 sleep is helpful after learning for
+72:41 fact-based memory but what about this
+72:43 other type of memory and in truth I
+72:46 didn't come up with the idea it was
+72:49 given to me back in the gosh I'm aging
+72:52 myself in the early 2000s I was back in
+72:55 the UK I gave a lecture at the for the
+72:57 decade of the brain which it was back
+72:59 then and at the end of the course I'd
+73:01 spoken a little bit about sleep and this
+73:04 informational processing but no evidence
+73:06 for motor skill memory and this
+73:08 gentleman be lovely gentleman Old
+73:11 Gentleman with a sort of a white beard I
+73:13 remember his tweed jacket this green Hue
+73:15 was beautiful and he came up to me at
+73:18 the end and he said look I'm a musician
+73:19 I'm a Pianist and I was fascinated by
+73:23 what you said about sleep sometimes I'll
+73:25 sit down and I'm learning a new piece
+73:28 and I just don't seem to be able to get
+73:30 it and I practice practice and practice
+73:32 into the evening and then I just stop
+73:35 and then I come back the next day and I
+73:37 sit down at the piano and I can just
+73:41 play do you think that's
+73:43 sleep and of course at that moment my
+73:46 mind starts just relexing with ideas and
+73:50 I'm thinking gosh there's the next 10
+73:52 years of my work and grants and so I
+73:55 sort of said look I I think it's a
+73:57 fascinating hypothesis it could also be
+73:59 that you're just maybe a little bit
+74:01 tired in the evening and but it's it's
+74:04 entirely possible I don't know of any
+74:06 evidence yet that supports that I
+74:08 suppose the alternative hypothesis that
+74:10 there's simply a certain amount of time
+74:12 that needs to elapse After experiencing
+74:15 something new that one wants to learn
+74:16 the trigger for learning is I don't know
+74:19 some biochemical SL neural signal that's
+74:23 like a wavefront and it takes a while
+74:24 for that wave to go ashore which is
+74:27 learning and that independent of how
+74:29 much sleep one gets or the quality of
+74:31 sleep that the learning could occur I
+74:33 suppose that's one idea no that's in
+74:35 fact precisely the central hypothesis
+74:37 that we then set out to test which is
+74:40 that your maybe it's it's practice then
+74:44 some time that helps you create that
+74:47 perfect motor routine that's one
+74:50 hypothesis but let's split that apart
+74:53 maybe it's time but time spent awake or
+74:56 is it time but time spent asleep so we
+74:59 designed a study to disambiguate between
+75:01 those two both groups learned a motor
+75:05 skill task and it's very much like
+75:06 learning a piano and you learn a
+75:08 sequence of movements let's just say
+75:10 41324 and we have you type that out over
+75:13 and over again for periods of 30 seconds
+75:15 and then you rest for 30 seconds and
+75:17 then you do it again you do 12 of those
+75:19 trials and sure enough practice seemed
+75:22 to get you better and you were learning
+75:25 and your learning curve went up and then
+75:28 we brought those participants back 12
+75:30 hours later and we retested them on that
+75:33 same motor memory half of those
+75:35 participants spent that 12 hours awake
+75:37 the others had a night of sleep in
+75:40 between an 8 Hour night of sleep when we
+75:42 brought the people who had learned in
+75:44 the morning and tested in the evening
+75:46 without sleep they had retained that
+75:49 memory they were no worse they were just
+75:52 no better but in the people who had
+75:54 slept
+75:56 what was stunning was that they had
+75:58 improved their performance output speed
+76:01 by 20% and they'd improved their
+76:05 accuracy by almost
+76:07 37% wow so in other words it wasn't time
+76:13 that you needed to produce Perfection it
+76:17 was time with sleep in other words
+76:20 you've often heard the statement
+76:21 practice makes perfect but we violated
+76:24 that edict it wasn't practice that makes
+76:27 perfect it's practice with a night of
+76:29 sleep that makes or leads to perfection
+76:33 in other words after learning your brain
+76:36 continues to improve in the absence of
+76:39 any further practice however that
+76:42 learning occurs exclusively during
+76:44 periods of offline sleep and not across
+76:48 equivalent time periods while you're
+76:50 awake now what was interesting in the
+76:52 group that remained awake across those
+76:54 12 hours
+76:56 we then actually brought them back after
+76:57 a further 12 hours but now after a night
+76:60 of sleep and they showed that beautiful
+77:03 benefit so the
+77:06 sleep that can let's say enhance
+77:10 although I think what we're really
+77:11 talking about here that consolidates
+77:13 motor learning yeah can arrive the night
+77:17 after meaning one finishes let's say
+77:19 learning at I don't know 11:00 a.m. and
+77:21 then they sleep later that night or the
+77:23 following night and in both instances
+77:25 that sleep can enhance or let's say
+77:28 consolidate the motor learning that
+77:30 occurred that's right so it was to your
+77:32 question actually that we discussed
+77:33 earlier and I recall now I didn't answer
+77:35 it which is that you the things that you
+77:38 learn throughout the day you don't have
+77:40 to worry about learning them really
+77:42 close to bedtime so that they're
+77:44 available and accessible for this sleep
+77:46 dependent work of sleep after learning
+77:50 it seems to be that the human
+77:52 brain and we've plotted this we've
+77:54 looked at how
+77:56 at what point does the brain sort of
+77:58 fail in terms of its ability to place on
+78:02 hold sort of on the runway ready to take
+78:05 off into the consolidation phase and it
+78:07 seems to be about 16 hours MH that you
+78:11 can hold on to those freshly formed
+78:14 memories for about 16 hours and then you
+78:17 get the chance to sleep and consolidate
+78:19 them so if you learn at 11:00 in the
+78:21 morning or if you learn at 7:00 p.m. in
+78:23 the evening don't worry about that those
+78:26 memories are still going to be gathered
+78:27 together in the beautiful receptive arms
+78:30 of sleep and then knitted up and
+78:32 enhanced when it comes to procedural
+78:34 memories and by the way that's a key
+78:36 difference to those two types of memory
+78:39 sleep will take fact based memories and
+78:42 simply save them so that you don't
+78:44 forget it doesn't necessarily boost them
+78:47 anymore it just simply prevents you from
+78:50 Forgetting which is what would happen
+78:51 otherwise across a waking day ah key
+78:54 point it's it's not enhancement it's
+78:58 consolidation of or
+79:00 essentially
+79:02 um the way I might think about it is the
+79:05 new information is put into a potential
+79:09 memory bank and that information is
+79:11 either flushed or maintained depending
+79:13 on whether or not you get sleep that's
+79:14 right there's no enhancement enhancement
+79:16 would be supranormal levels of memory if
+79:20 you sleep and that's the case for
+79:22 textbook like memory in other words
+79:23 sleep comes in and it stems the blood
+79:26 flow of forgetting from the memory wound
+79:28 as it were to get I don't know why it
+79:30 came up that's a terrible analogy no I
+79:32 like it I guess we might say Hemorrhage
+79:34 right like it is okay and but so sleep
+79:36 comes in and prevents that from
+79:38 happening but with motor memories it is
+79:42 enhancement it's that when you're awake
+79:44 across the day you don't get any worse
+79:47 which is what happens with fact textbook
+79:49 memory you hold that performance but
+79:52 then sleep comes in and it boosts you
+79:54 even further
+79:55 you get a nice benefit without doing
+79:58 anything
+79:59 further so then the question became to
+80:03 your point if sleep is doing that if
+80:05 it's not practice that makes perfect but
+80:07 practice with sleep what is it about the
+80:09 sleep so we looked at their sleep
+80:11 physiology and what we found were two
+80:14 interesting components first it seemed
+80:16 to be related to that lighter form of
+80:18 stage two nonrem sleep I told you that
+80:21 textbook memory requires deep non-rem
+80:24 sleep stages three and four casting back
+80:26 to episode one motor memory more
+80:29 dependent on stage two and those
+80:31 beautiful spindles that are the Hallmark
+80:34 of beginning your stage two the more of
+80:37 those that you had the greater the
+80:39 memory benefit the next day we then
+80:42 wanted to say well is this effect simply
+80:45 something to do with the
+80:47 nighttime because that's the other
+80:49 hypothesis it's not really about sleep
+80:51 it's just something about night ESS
+80:53 because in all of the studies i'
+80:55 described so far they're all happening
+80:57 at night and at night they were sleeping
+80:59 so is it really nighttime or is it
+81:02 specifically sleep so now we did a nap
+81:04 study with motor skill learning we
+81:06 repeated that and sure enough even
+81:08 though that time period was across the
+81:10 day not during night n they showed this
+81:14 beautiful motor skill benefit if they
+81:16 napped versus if they did not and then
+81:19 in that naps City I was telling you that
+81:21 they were learning the sequence with the
+81:23 um right non-dominant hand and they were
+81:25 all we selected all right handers to to
+81:27 make it equal and they were typing 41324
+81:31 41324 and that right hand as well you
+81:34 know is controlled by the left motor
+81:36 cortex so after in the nap study when we
+81:39 recorded their sleep we used very high
+81:41 density EEG so lots and lots of sensors
+81:44 on top of the head so we could map with
+81:47 High Fidelity resolution the surface of
+81:49 the brain or the surface of the scalp
+81:51 and infer what's going on in the brain
+81:54 and what was interesting is that yes
+81:55 those sleep spindles the more of them
+81:57 that you had in the nap the better your
+81:58 motor skill learning was but there
+82:02 seemed to be a lateralized effect such
+82:05 that the Sleep spindle activity on the
+82:08 right side of the brain which controls
+82:10 the left hand which was not working that
+82:12 showed no spindle increased in activity
+82:15 however on the right hand activity that
+82:19 invoked activation in the left motor
+82:22 cortex that left motor cortex and
+82:24 specifically Al the hand region showed a
+82:27 local increase in spindle activity and
+82:31 subsequent work and work prior to our
+82:33 had demonstrated that it's not sleep
+82:36 physiology globally it's almost as
+82:39 though your sleep physiology responds to
+82:43 the mapping of the memory in the brain
+82:46 wherever the memory is that's where
+82:49 sleep when you go to sleep sort of
+82:52 starts massaging the cortex so that you
+82:55 get that plasticity it's almost like a
+82:56 good masseuse you know you sort of sit
+82:58 down they say where are your problem
+83:00 points and you say it's it's here and
+83:02 here and so they don't give you a
+83:04 general massage they go to work on the
+83:06 regions that have been working hardest
+83:08 that require greatest attention sleep
+83:11 does that it's a amazing and reminds me
+83:16 of some of this work that was done I
+83:17 think in the late 90s early 2000s
+83:20 Richard Morris and um colleagues over in
+83:23 I think he was in Edinburgh
+83:25 um talked about synaptic tagging you
+83:29 know this notion that animals or humans
+83:32 perform or learn some new motor skill
+83:35 maybe navigation of a novel environment
+83:37 maybe a motor skill of the 41234 that
+83:41 you described you know keys on a piano
+83:42 or something like that and then it was
+83:45 acknowledged that the the changes in the
+83:47 connections between neurons don't occur
+83:49 immediately which meant that there had
+83:51 to be some sort of tag or label to the
+83:53 synapsis that marked them for
+83:56 consolidation later for plasticity
+83:58 long-term potentiation things of that
+83:60 sort the names don't really matter um I
+84:02 think later it became clear based on
+84:05 Marcus Frank's work and others that
+84:07 indeed during sleep the hard rewiring of
+84:12 the nervous system occurs plasticity
+84:14 occurs but what you're saying is that
+84:17 there's a high degree of
+84:19 specificity meaning the specific
+84:21 circuits that were active and required
+84:24 for the learning are the specific
+84:25 circuits that are modified which on the
+84:27 face of it one could say well of course
+84:29 what that means is that during sleep the
+84:32 brain is um somehow able to uh the
+84:36 neurons of the brain that is are able
+84:38 to chemically or electrically or both
+84:43 signal like this is where that there
+84:46 needs to be some modifications done and
+84:48 then then like a night crew um the the
+84:51 brain self- induces its own changes
+84:54 which is remarkable it really is it's
+84:56 almost as though there are red flags
+84:58 that are planted in the territories that
+85:01 have undergone learning dependent
+85:03 plasticity and they are calling out
+85:07 almost like you know hungry mouths that
+85:09 are in plasticity famine for the feast
+85:13 relief that comes by way of sleep do we
+85:17 know what the factors are that are
+85:18 released in sleep that allow that to
+85:20 occur or is it I'm guessing there are
+85:22 many people love to talk about brain
+85:24 derived neutrophic Factor bdnf but which
+85:27 is a very interesting molecule but um
+85:29 it's probably just one of a panoply of
+85:31 of molecules that are that are important
+85:34 we we don't know necessarily the
+85:36 neurochemical processes although some
+85:38 people have manipulated plasticity and
+85:40 then blocked it with different types of
+85:42 nmda which is a certain type of receptor
+85:45 in the brain for excitatory activity
+85:48 which is the underlying basis of brain
+85:51 plasticity so that certainly is
+85:53 dependent but what's interesting about
+85:55 the sleep spindles I said in the first
+85:57 episode that they burst somewhere
+85:59 between about 12 to 15 times per
+86:02 second if you apply that type of
+86:06 stimulation to a particular neuronal
+86:09 circuit within the brain that seems to
+86:11 be one of the and it's not the only but
+86:14 one of the ideal sort of Sweet Spot
+86:18 tickling of neurons that forces them to
+86:21 say oh I think I should strengthen this
+86:23 circuit so it's almost as though these
+86:25 sleep spindles are ideally designed at
+86:29 the frequency at the sort of tickling
+86:32 level of neurons to stimulate exactly
+86:35 what we think is the underlying basis of
+86:37 strengthening a memory which is at the
+86:39 level of the neurons the
+86:42 strengthening of synapses so interesting
+86:46 um because we hear this fire together
+86:48 wire together high frequency
+86:49 transmission between neurons is what
+86:51 creates plasticity but this is literally
+86:53 a replay of previously meaning earlier
+86:56 that day or the previous day as you
+86:58 pointed out activity in the given
+86:59 circuit being replayed not unlike the
+87:02 the the work that you talked about
+87:04 earlier the fast replay of neurons in in
+87:06 the hippocampus but here it's not
+87:08 necessarily just in the hippocampus it
+87:10 can be in the neocortex or other
+87:11 structures that then builds up the uh
+87:15 the the Vigor with which that circuit
+87:18 can function in the daytime AKA learning
+87:21 um is it's super interesting you
+87:23 mentioned that this is occurring largely
+87:25 in stage two of sleep not in rapid eye
+87:28 movement sleep is this business of stage
+87:30 two being the the main period of sleep
+87:32 in which motor learning occurs unique to
+87:34 motor learning in other words cognitive
+87:36 information um surely can get um wired
+87:40 into the brain at night but is that
+87:42 largely Associated just with rapid eye
+87:44 movement sleep what this would suggest
+87:46 in other words is that the earlier
+87:49 stages of sleep 1 and two and heading
+87:51 into three and four serves a specific
+87:54 purpose which
+87:55 is consolidation of motor skills and and
+87:58 motor learning from the previous one or
+88:00 two days it does seem to be that stage
+88:02 two stage one is we now think of more of
+88:05 a transitional stage but we will speak
+88:09 perhaps when we discuss the idea of
+88:12 creativity that it also may have a
+88:14 memory function that very light first
+88:16 step of sleep stage two is certainly
+88:20 related to motor skill in fact stage two
+88:22 is fascinating we used to think of it as
+88:25 just the stage that you had to go into
+88:27 to get to deep sleep and the stage that
+88:29 you had to go back through to get up to
+88:31 REM sleep never made any sense to me why
+88:35 because stage two non-rm sleep is about
+88:38 40 to 50% of your night why would you
+88:42 spend 40 to 50% of your time asleep when
+88:45 it's just simply a gate to get to
+88:48 something better you would spend more
+88:50 time in the something to something
+88:52 that's better stages
+88:54 so we started to find functions and
+88:56 stage two is dist distributed throughout
+88:58 the night but those sleep spindles in
+89:02 stage two are not evenly distributed
+89:05 throughout the night you get some of
+89:07 them in the first quarter more of them
+89:09 in the second quarter of sleep certainly
+89:11 more in the third quarter but you get a
+89:13 lot more of those sleep spindles in the
+89:16 last quarter of the night and in fact
+89:18 when we looked at the overnight study
+89:19 where we' had people learn in the
+89:21 evening tested the next day we recorded
+89:23 their sleep in between
+89:25 yes sleep spindles predicted and stage
+89:28 two predicted how much better they were
+89:30 the next day but it was especially stage
+89:32 two in the last quarter of the night
+89:35 let's say I'm going to bed at I'm just
+89:37 for argument sake for ease midnight and
+89:39 I'm waking up at 8 it's in that sort of
+89:42 6:00 a.m. to 8 a.m. range when I if I
+89:46 was going to sleep at that time would be
+89:47 getting my stage two and I find that
+89:50 interesting because it is the time of
+89:53 night that we all feel it's okay to cut
+89:55 short to get a jump start on the day
+89:58 it's this Modern Life erosion of our
+90:00 sleep time and what these findings would
+90:03 suggest is that you are short changing
+90:06 your brain of some significant motor
+90:08 memory performance especially those
+90:10 classic Olympic coaches that have their
+90:13 Athletes Training until you know 8 in
+90:15 the evening and then you know they're in
+90:18 bed by sort of 10 or 11: but they have
+90:20 them waking up at 5: back on the
+90:24 athletic field at 6 but they would gain
+90:27 some additional motor memory benefit if
+90:29 you just let them sleep a little bit
+90:31 longer I recall there was a study done
+90:33 at Stanford relatively small study um
+90:35 but interesting nonetheless because I
+90:37 think it was the basketball team that
+90:39 was asked to um spend I think an
+90:43 additional two hours in bed there a
+90:45 sleep extensions today um and they were
+90:47 even told that they could do other
+90:49 things in bed uh besides sleep um there
+90:52 might have been some specifications of
+90:54 you know things they should not do in
+90:56 bed during that time um but at least by
+90:58 self-report some of the students said
+91:00 that they slept a bit more or they
+91:02 relaxed a bit more in bed and indeed
+91:04 when compared to the control group there
+91:06 was a significant Improvement in their
+91:09 um I forget if it was three throw free
+91:11 throw percentage excuse me um or other
+91:14 metrics of a basketball performance yeah
+91:16 it was the point scoring performance it
+91:18 was the speed up and down the court it
+91:20 was a great study done by Sher Mah at uh
+91:22 Stanford University um and she's done
+91:25 epic work with athletes to to sort of
+91:27 replicate those findings and the athlete
+91:29 story is interesting some people may be
+91:32 saying well didn't you just make a hop
+91:33 skip and a jump from you know 41324 to
+91:36 inferring complex motor skill I thought
+91:39 about that so we did a a new series of
+91:41 studies where we this is control that's
+91:44 the nice thing about the sort of typing
+91:46 on a sequence you can really measure
+91:48 that performance with high sort of
+91:50 accuracy but we then switched it to a b
+91:52 manual task much more like learning to
+91:54 play a piano and you were learning
+91:56 sequences that were 12 14 items in
+91:59 length and you had to learn them over
+92:01 and over and we had a hypothesis would
+92:04 sleep fail at the the task when motor
+92:08 skill performance became much more
+92:10 complex or would it be different and
+92:12 what we found was that the more and more
+92:13 complex the motor skill became the
+92:15 greater and the greater the benefit of
+92:18 sleep um by way of that consolidation
+92:20 effect and then I started to hear
+92:23 something cuz I would often be in the
+92:25 room as these participants were learning
+92:27 the sequence and then as they were
+92:29 testing and my ears started to hear
+92:33 something that I I couldn't quite
+92:35 believe to begin with they would start
+92:37 to learn these motor
+92:39 sequences but they would seem to have
+92:41 these pauses and it's what we call
+92:43 chunking in motor skill memory so
+92:46 instead of 41324 41324 they would do
+92:50 41324
+92:52 41324 and I would have them be using the
+92:54 same keyboard and I got to know the
+92:55 sound of the the keyboard so I could
+92:57 hear it 41324 41324 and then when they
+93:01 came back the next day yes they were
+93:03 performing faster but they weren't just
+93:05 doing 4132 4
+93:07 41324 they were simply doing 413 24 4 3
+93:11 there was no Gap at all so we went into
+93:14 the individual responses individual
+93:17 motor sort of finger responses and sure
+93:20 enough before sleep there were these
+93:22 very clear problem points on these pain
+93:25 points in the motor memory sequence but
+93:28 then when we came back after a night of
+93:29 sleep and looked at their data it wasn't
+93:32 as though sleep simply grabbed the motor
+93:34 skill memory sort of profile and lifted
+93:37 everything up sleep was selectively
+93:40 going after those pain points and
+93:42 improving them and that to me was
+93:45 interesting because that's the goal of a
+93:47 good athlete it is
+93:50 automaticity you don't want to be
+93:52 thinking about it at some point you go
+93:54 from a very conscious Act of
+93:56 deliberately trying to remember what you
+93:58 should be doing to then not thinking
+94:00 about it at all it's only automaticity
+94:04 that gives you that ability not to think
+94:07 and it operates below the level of
+94:10 Consciousness super interesting and here
+94:12 we're talking about specific changes in
+94:15 the
+94:15 brain terms of neural activity Etc that
+94:18 occur during sleep when we've been
+94:21 exposed to or engaged in a particular
+94:24 novel for us motor skill and you see
+94:27 this you know these spindles in stage
+94:29 two Etc but does it work the other way
+94:32 as well meaning does the process of
+94:35 trying to learn a new motor skill
+94:38 enhance certain components of sleep or
+94:40 maybe even one's ability to sleep you
+94:42 know years ago I heard uh that
+94:48 practicing
+94:50 unilateral leg movements this is a
+94:52 perhaps a crazy idea but but it makes
+94:55 sense in the context of what we're
+94:56 talking about practicing unilateral leg
+94:57 movements things like you know
+94:59 everyone's familiar with squats and
+95:00 deadlifts and things of that sort but
+95:02 there are some one-legged movements like
+95:03 a pistol Squad a pistol Squad that's
+95:05 pretty hard um if one can do them I'm
+95:08 always impressed um Bulgarian split
+95:10 squats you know foot up on the bench and
+95:12 then squatting down with a dumbbell
+95:13 things like that were just unilateral
+95:15 movements that require a lot of mental
+95:18 attention to the performance of that
+95:21 movement could be in the gym but it
+95:22 could be something else as well you
+95:24 think about a dancer trying to learn how
+95:26 to um organize their their steps um
+95:29 where they have to pay careful attention
+95:30 to right versus Left Foot Right they
+95:32 always say you know like two people have
+95:33 two right feet that can't people can't
+95:35 dance have two right feet or two left
+95:36 feet by the way for those listening
+95:37 Andrew is looking at me right now when
+95:38 he's saying two right feet rightfully so
+95:41 no I I have no knowledge of your your
+95:43 dancing ability or or or challenges
+95:46 thereof um as I recall there may have
+95:49 been some some uh very preliminary data
+95:52 about changes in
+95:54 the amount of certain sleep stages
+95:56 according to whether or not someone had
+95:58 tried to learn a skill in this case
+95:60 unilateral uh uh
+96:02 limb performance the previous day so in
+96:06 other words if one wants to improve
+96:08 their
+96:08 sleep would the attempt to learn a new
+96:11 motor skill be one Avenue to to improve
+96:14 one's sleep it's it's interesting if you
+96:16 look at some of the data it's a little
+96:18 bit mixed in terms of motor skill
+96:20 learning but there are some studies
+96:23 demonstrating that it's true for
+96:25 textbook like memory and there's a study
+96:27 gosh done many years ago Again by the
+96:29 great German group of yan born and they
+96:33 simply ask the question if you were
+96:36 to just not be learning very
+96:38 deliberately and intensively through a
+96:41 textbook like set of information and
+96:44 then we just measure your sleep to get a
+96:46 Baseline and then we force you to have a
+96:49 very long very intensive learning
+96:52 session of these facts and then when we
+96:54 measure your sleep again is there any
+96:56 difference relative to the non-intensive
+96:59 learning day versus the Intensive
+97:01 learning day and indeed what they found
+97:03 was that there was an increase in their
+97:05 deep non-rem sleep in their deep slow
+97:08 wave sleep and again we think it's
+97:11 almost we describe it as a homeostatic
+97:13 response which is just a fancy way of
+97:16 saying that when the brain is driven to
+97:19 undergo a demand then sleep will respond
+97:23 to try to accommodate that demand and so
+97:27 I would say that there are probably many
+97:29 other things and we discussed this in
+97:31 episode 2 in terms of a how to optimize
+97:33 your sleep that probably carry a bigger
+97:36 bang for your buck in terms of
+97:38 optimizing and enhancing your sleep but
+97:41 is there any evidence to suggest that
+97:43 that's the case there does seem to be
+97:46 some evidence in the literature yeah so
+97:48 interesting I I certainly know the
+97:51 experience of trying to learn a lot of
+97:54 information and then feeling like my
+97:55 sleep is that much deeper although I've
+97:57 also experienced the challenges in quote
+97:60 unquote turning my brain off when I've
+98:02 been trying to learn something and then
+98:03 it's late in the evening forget the
+98:04 caffeine component you know just that
+98:07 the the information is spooling in my
+98:08 head maybe some pre uh test anxiety that
+98:13 kind of thing so I think the the tools
+98:15 and protocols that um you offered so
+98:17 generously in episodes one two and three
+98:20 are especially important under those
+98:22 conditions learning how to really taper
+98:24 off one's level of of thinking and
+98:26 planning and arousal in the evening
+98:28 really bring things down so that one can
+98:30 access that sleep I mean one only wishes
+98:32 that the more we did during the day the
+98:34 easier it would be to sleep I think to
+98:37 some extent that's true but there's
+98:39 there's some um there's some conditions
+98:41 in which doing more thinking about more
+98:44 and and I guess that's sort of the the
+98:45 irony right I interrupted myself but on
+98:48 purpose that wouldn't it be wonderful if
+98:50 the amount and ease of sleep was
+98:53 directly proport to how much we needed
+98:55 to sleep that's that's one of the the
+98:57 tricks in this whole business system
+98:59 sometimes right like sometimes when we
+99:02 really need sleep we're dealing with
+99:03 something psychologically challenging or
+99:05 we need to learn something we have an
+99:07 exam that often can be when it's most
+99:09 difficult to sleep gets right in the way
+99:11 of what we need most although coming
+99:13 back to your point I think physical
+99:16 activity does seem to be one of those
+99:18 things that is very good and I'm I I'm
+99:21 remiss to have not included it in the
+99:24 optimization or the unconventional tips
+99:27 there is a very good robust literature
+99:29 now demonstrating that if you are
+99:31 Physically Active during the day you can
+99:34 boost the quality of your sleep
+99:36 particularly your deep sleep at
+99:38 night it seems to be there are some
+99:41 subtle differences in terms of whether
+99:43 you're doing aerobic versus anerobic so
+99:45 let's say versus you know doing a spin
+99:48 bike class for an hour versus lifting
+99:50 resistance uh or doing resistance
+99:52 training for an hour or strength
+99:54 training there's subtle differences but
+99:56 netet overall the big picture of you is
+99:59 that when you perform exercise you drive
+100:02 a response from enhanced sleep
+100:04 particularly deep sleep at night and I
+100:06 think many people have had that
+100:07 experience you've been out on a long
+100:09 hike maybe a 10 12 mile hike or you've
+100:12 just been working in the garden doing
+100:14 really you know sort of long Landscaping
+100:17 work throughout the day six or seven
+100:19 hours and you just come in and you go to
+100:22 bed that night and you you just know
+100:25 that this is going to be the most Royal
+100:27 night of sleep that you could you know
+100:30 it ahead of time you know sort of
+100:32 earhole to to Elbow um and that evidence
+100:37 is now very clear the the one
+100:39 interesting thing if you dig into that
+100:41 data though you can drive increases in
+100:43 deep Sleep by way of exercise it does
+100:46 seem to come at a little bit of cost to
+100:48 REM sleep exercise May throttle back
+100:52 some of your REM sleep now don't fear
+100:55 that it may just simply be that every
+100:57 night and we know this my sleep and my
+101:00 stage stages of sleep are going to be
+101:02 much different to to yours in how they
+101:04 are structured and how they play out but
+101:07 even within me the same individual Matt
+101:10 my sleep stages vary from one night to
+101:13 the next to the next some of that is
+101:15 idiosyncratic others are or other
+101:18 reasons depend on what I've been doing
+101:20 during the day and so it may be that we
+101:23 don't need to get concerned about that
+101:25 modest reduction in rem due to exercise
+101:27 enhanced nonrem because it's simply that
+101:30 when you've gone through that form of
+101:32 activity as a human being during the day
+101:35 what you need is that type of sleep more
+101:37 so than perhaps REM sleep and therefore
+101:41 the next night things calibrate back
+101:43 down let's say I wasn't as active I just
+101:45 sort of went to work durly and I'm back
+101:47 to Baseline again so I don't get too
+101:49 concerned about that but I just want to
+101:51 bring it up it's there in the literature
+101:53 yeah I think it's a very interesting
+101:55 point and one just has to trust that
+101:57 nature Knows Best in modifying the
+101:60 percentage of different sleep stages
+102:02 according to our daytime activity again
+102:05 highlighting the the key uh relationship
+102:08 I mean the the closely tethered
+102:10 relationship between daytime activity
+102:11 and sleeve and vice versa correct yeah
+102:15 and it's a it's a reciprocal Loop
+102:17 because what we found is that exercise
+102:19 during the day can enhance sleep at
+102:21 night but also what we found is that
+102:23 sleep at night enhances your athletic
+102:26 performance the following day and I'm
+102:27 not just talking about motor skill
+102:29 memory upstairs in the brain I'm talking
+102:31 about physical activity in the body and
+102:33 if you limit sleep to let's say less
+102:35 than 6 hours the data demonstrates that
+102:38 your Peak muscle performance is
+102:40 decreased your Peak vertical jump height
+102:43 decreases your time to exhaustion
+102:45 decreases by in some studies it was up
+102:48 to 30% so if you're training for a 10K
+102:50 Marathon but you don't get enough sleep
+102:52 the night before you're done by seven we
+102:55 also know that it decreases perhaps more
+102:57 than almost any of those and it's
+103:01 striking the brain's motivation to
+103:04 exercise at all so in fact many people
+103:08 may be able to get close to their Peak
+103:10 muscle strength when they are underslept
+103:13 chances are they're probably never going
+103:14 to get to the chance to express that
+103:16 because their motivation to exercise
+103:18 just drops off and I think many people
+103:20 will resonate that you had a bad night
+103:21 of sleep I just don't want to go go to
+103:23 the gym the next day the final part of
+103:25 that is injury risk there is a
+103:27 significantly elevated injury risk and
+103:29 if you ask most athletes okay what am I
+103:33 particularly concerned about is it my
+103:35 performance or if I had some kind of
+103:37 injury that knocks me out for the rest
+103:39 of the season and so I've had the
+103:41 fortunate chance to work with many
+103:43 professional teams uh of different kinds
+103:46 and gradually they are realizing what
+103:48 I've sort of long said and it's a crash
+103:50 statement but I think sleep is probably
+103:52 the greatest legal performance-enhancing
+103:55 drug that most athletes are not abusing
+103:57 enough I could not agree more I mean I
+104:00 feel like every time I say sleep is the
+104:02 Bedrock of mental health physical health
+104:04 and performance it
+104:06 um it's sometimes perceived is just kind
+104:10 of like oh yeah sleep we need to sleep
+104:12 um but there's no question that it the
+104:15 positive effects of getting excellent
+104:17 sleep on a consistent basis um far out
+104:22 way and perform any kind of
+104:24 supplement or even performance enhancing
+104:25 drug in fact those Mo most supplements
+104:27 and performance enhancing drugs that can
+104:29 indeed improve performance of various
+104:32 kinds seem to only function or function
+104:35 best certainly on a backdrop of
+104:37 excellent sleep and I should say that
+104:39 you I think you've done a brilliant job
+104:42 of being very explicit about the fact
+104:45 that you need to get all of the basics
+104:47 in place and then it's great to think
+104:50 about fine tweaking with optimization of
+104:52 things like supplement ation and all of
+104:54 these other things and I think sometimes
+104:57 that message has been maybe a little bit
+104:58 more mixed in the social media
+105:01 environment that we often don't think
+105:04 about the basics and we go straight to
+105:06 supplementation where you would say gosh
+105:08 there's actually a log order of
+105:10 magnitude benefit that's on the table if
+105:13 only you to do some of the basic things
+105:15 that your your grandmother would
+105:16 probably tell you you know eat right get
+105:19 your stress sorted out do some physical
+105:21 activity and make sure that you get some
+105:23 sleep do those things and you're very
+105:25 far along now there's more opportunity
+105:27 on the table for fine tuning as as
+105:29 you've elegantly discussed but I think I
+105:31 just want to acknowledge that I think
+105:32 you've done a really great job of being
+105:35 balanced in that message um and I hope
+105:37 people um in the general sphere can
+105:40 appreciate how hard that is to do it's
+105:43 not an easy thing when you are talking
+105:45 about supplementation because at first
+105:46 it sounds as though gosh all of this
+105:48 speak and you describe great data means
+105:51 that it is the Holy Grail
+105:53 of enhanced human beings but you're
+105:56 always careful to say this after the
+105:58 foundation and I can give a very good
+106:00 example with sleep let's say that you're
+106:02 trying to manage your weight and lose
+106:04 weight and you're dieting but you're not
+106:07 getting sufficient sleep what we've
+106:10 discovered is that yes you will lose
+106:12 weight when you're dieting even though
+106:15 you're not getting enough sleep the
+106:17 problem is that almost 60% of the weight
+106:20 that you lose will come from lean muscle
+106:23 mass
+106:24 and not fat in other words when you are
+106:26 unders slapped and dieting you keep what
+106:29 you're trying to lose which is the fat
+106:32 and you lose what you wish to keep which
+106:34 is the muscle so your body does
+106:36 something very interesting in its um
+106:40 removal of different types of energy
+106:43 stores in your body when you are not
+106:46 slept it becomes very stingy with fat
+106:49 and it will not give it up when you are
+106:51 sleep deprived which is very why would
+106:54 that be by the way muscle such a
+106:56 metabolically demanding tissue you know
+106:58 if you're you're send by not sleeping
+106:60 well you're sending signals that there
+107:01 really isn't the capacity to take care
+107:03 of what you already have much less uh
+107:05 increase the size of the engine that's
+107:07 exactly right and then think about fat
+107:09 which is in terms of its energy you know
+107:13 unit benefit it has you know at least
+107:16 perhaps twice the caloric value that
+107:18 protein does so if you are underslept
+107:21 that is a warning sign to any
+107:23 evolutionary species past that things
+107:25 are dire so whatever I'm going to do
+107:29 this is break glass in case of emergency
+107:31 situation and if you're not getting
+107:33 enough calories I'm going to hold on to
+107:36 the thing that has the highest caloric
+107:38 value right until the end which is fat
+107:41 and I'm going to give away the stuff
+107:43 that doesn't have as much caloric
+107:45 benefit because I am in a caloric
+107:47 deficit right now now of course that's
+107:50 strange because the person trying to
+107:51 lose weight perhaps is rightfully trying
+107:54 to lose weight based on them being
+107:56 somewhat overweight but that's the
+107:58 biology that we think explains why that
+108:01 that's the case it's not just a strange
+108:02 phenomenon it's a very logical one yeah
+108:05 it is a logical one and and thanks for
+108:07 the um the support around um you know my
+108:11 constant um voicing and revoicing of the
+108:15 the pillars of Health you mention you
+108:17 know exercise SLE well I put it in the
+108:19 order of sleep as the the most important
+108:22 pillar um and then one could argue about
+108:24 the the order of the others but in no
+108:26 specific order um light which dovet
+108:29 tales with sleep but um
+108:32 nutrition movement exercise uh social
+108:35 connection stress modulation these these
+108:37 kinds of things yeah the fact the speed
+108:39 with which that comes out of your mouth
+108:41 tells you how many times you've you
+108:43 you've said it and you've said it over
+108:45 and over it's wonderful well thank you
+108:47 it's it's interesting because they are
+108:48 the basics but um they are Basics that
+108:51 need to be re-up every 24 hours so often
+108:54 I feel like we all need to be reminded
+108:56 every 24 hours I also you know one of
+108:59 the most common questions I get is what
+109:00 should I take people like if I had a
+109:02 dollar for every time somebody said what
+109:04 should I take you know i' I'd keep
+109:06 podcasting but I'd be a gazillionaire um
+109:09 but my response is always the same which
+109:10 is how's your sleep the first question I
+109:13 say is how's your sleep and then they
+109:14 think I'm going to suggest a sleep
+109:15 supplement but I want to know whether or
+109:17 not people are sleeping well on a
+109:18 consistent basis and that that opens up
+109:20 a a whole set of discussions and that um
+109:22 inevitably we forget about the what one
+109:25 should take conversation I think it's
+109:27 the rare individual who's sleeping very
+109:28 well every n of their life there are
+109:31 such individuals and then the the what
+109:33 should I take conversation makes sense
+109:34 in a certain context there's something I
+109:36 wanted to just uh return to uh for a
+109:38 moment before I move on to the next
+109:41 topic which is you mentioned all the um
+109:45 significant deficits that occur in Motor
+109:47 Performance when one has not slept that
+109:49 well the night before grip strength a
+109:51 vertical jump motivation Etc um you know
+109:55 we're not here to um to deliver anything
+109:60 except the facts to people at we we're
+110:02 certainly not here to soften the blow of
+110:05 reality but there are a good number of
+110:07 people that will have say a physical
+110:09 performance like a race they're training
+110:10 for a half marathon or um they have a a
+110:13 big game the next day or um they have
+110:16 some Performance Event the next day and
+110:18 by virtue of butterflies um anxiety
+110:22 travel an alarm going off in a hotel in
+110:25 the middle of the night I've had that
+110:26 experience Etc that they may not get the
+110:29 best night sleep the night before and
+110:32 and obviously there are going to be
+110:33 ramifications of that but
+110:36 um I'm reminded of a study that was done
+110:39 by Ali crumbs Lab at Stanford where
+110:43 they people wear sleep
+110:46 trackers and then and they actually knew
+110:49 how much and how well or poorly they s
+110:53 slept the night before I don't know how
+110:54 detailed the analysis was but it stford
+110:56 sleep center so presumably it was it was
+110:58 reasonably detailed and then the next
+110:60 day with that knowledge in
+111:03 hand either lied to the people or told
+111:07 them the truth about how well they had
+111:09 slept the night before or poorly for
+111:10 instance if someone had got eight hours
+111:12 of great sleep the night before they
+111:13 might have told them hey you got eight
+111:15 hours of great sleep the night before or
+111:17 they might have been in a condition
+111:18 where they said hey you know what your
+111:19 sleep last night wasn't that great yeah
+111:22 or if somebody got five hours of sleep
+111:24 they might have said hey you know you
+111:26 got eight hours of great sleep so there
+111:27 was a ly a lot of lying involved in this
+111:29 study but basically what they observed
+111:31 is that
+111:32 performance in I think it was motor
+111:35 skill performance but it might have been
+111:36 cognitive but the the that's not the the
+111:38 issue here the the point is that much of
+111:41 our performance can be dependent on our
+111:44 subjective understanding of how well or
+111:47 poorly we slept the night before in
+111:49 other words there can be belief effects
+111:52 that's right so this one the concerns
+111:54 about placing too too much emphasis on
+111:58 the one poor night sleep you know and
+112:01 obviously people should be mindful of
+112:02 injury as you pointed out but if someone
+112:04 has a big race or a big event the next
+112:06 day and they just don't sleep well yeah
+112:09 I think the that we have to be careful
+112:11 that the mere knowledge that they're not
+112:12 going to perform as well because that's
+112:15 what the data say um Can potentially be
+112:18 offset by the the Ali crumb study which
+112:22 is if they they believe like hey a lot
+112:23 of it is about what they believe their
+112:25 own sleep to be which just tells you
+112:27 that performance can and motivation
+112:31 presumably can override some of the the
+112:33 physiology there a you know and again we
+112:35 we you can't rescue what you can't
+112:37 rescue no and I think it's a very good
+112:39 point because it comes back to our
+112:40 discussion about the placebo effect in
+112:42 some ways which is this is mind over
+112:44 matter and that your biological state so
+112:47 one of the things I do when I'm working
+112:49 with professional athletes and we're
+112:51 doing sleep tracking of I'm working with
+112:54 a coach and I will say during that
+112:56 period where they're really you know
+112:58 it's they're on the road and now it's
+113:01 they've got seven games to play in the
+113:03 playoffs let's keep tracking their sleep
+113:05 and let's you and I make sure that we're
+113:07 trying to optimize this athlete because
+113:10 they've given consent they want to have
+113:12 their sleep as good as possible and they
+113:13 want us to help them do that but I say
+113:16 at that point we will simply look at the
+113:19 data night after night and then we can
+113:21 describe the data that they've been
+113:22 having
+113:23 at the end of the week after they
+113:24 finished the
+113:26 series because for exactly that reason
+113:28 if you start giving them feedback we
+113:30 don't want to erode confidence and with
+113:32 sleep trackers there is such a thing
+113:34 called
+113:36 orthosomnia and it's now a described
+113:40 situation
+113:41 orthosomnia in medicine words mean
+113:44 something so although people will be
+113:48 familiar with in medicine Orthopedics
+113:50 Orthodontics it's about getting things
+113:53 straight Orthopedics getting your sort
+113:55 of bone straight Orthodontics getting
+113:57 your teeth straight
+113:59 orthosomnia is about trying to get your
+114:01 sleep straight and being so worried
+114:03 about that that it compromises your
+114:05 sleep now we don't know exactly what
+114:08 proportion of people it may be less than
+114:09 10% who use sleep trackers but I would
+114:12 say that to anyone listening if you are
+114:15 tracking your sleep with a Tracker and
+114:18 you're experiencing this sleep related
+114:19 anxiety do one of two things first take
+114:22 my recommend Commendation which is that
+114:24 only on let's say a Sunday afternoon do
+114:26 you open up the app and check your data
+114:29 so that way you can still be measuring
+114:30 your sleep which is very helpful but you
+114:33 don't have to get the anxiety morning
+114:35 after morning the other is that if you
+114:37 are truly starting to get a very
+114:39 negative experience take it off put it
+114:41 in the drawer and just get your sleep
+114:44 confidence back using some of the
+114:46 suggestions that we had in the
+114:48 optimization episode and only then
+114:50 return to using that tracker what's also
+114:53 interesting it relates to what you were
+114:55 saying about beliefs and intention they
+114:58 did another another great study where
+114:60 they looked at this cortisol rise in the
+115:02 morning that you and I have discussed on
+115:03 this series many times which starts to
+115:05 happen sort of just before you're waking
+115:07 up and really Rises into the
+115:10 morning what they did was they brought
+115:13 participants into the laboratory and
+115:15 they had them go to sleep around 11:00
+115:18 uh at night and then in one group they
+115:20 said we're going to wake you up at 7:00
+115:22 a.m. in the morning
+115:23 the other group they said we're going to
+115:24 wake you up at 5 a.m. in the morning
+115:27 well it turns out that both of those
+115:30 groups were woken up at 7 a.m. but what
+115:33 was bizarre is that in the group that
+115:36 was told they were going to wake up at
+115:39 5:00 a.m. their cortisol release started
+115:43 to rise around 5: a.m. in other words
+115:47 just the knowledge before sleep that
+115:50 you're going to be woken up at 5:00 a.m.
+115:52 change the non-conscious brain's release
+115:56 of a stock standard prototypical
+115:59 hormonal release mechanism and that
+116:01 comes right back to this idea that we we
+116:04 were speaking about with time that
+116:06 consciously we have lost time perception
+116:09 when we're sleeping but non-consciously
+116:11 it seems as though the brain is still
+116:13 knowing what's going on because for that
+116:15 early morning flight you wake up 2
+116:17 minutes before your alarm well perhaps
+116:19 the reason why is that you're you've
+116:22 learned that you have to wake up at that
+116:24 time and you've changed your cortisol
+116:26 response which would normally because
+116:28 you don't wake up for an early morning
+116:30 flight every day would normally not come
+116:32 for 2 hours but it's arriving earlier it
+116:35 just blew me away I couldn't believe
+116:37 that the brain non-consciously could
+116:40 change a hormonal profile simply based
+116:42 on me telling you what time you're going
+116:44 to wake up the next morning spectacular
+116:47 and and really as you pointed out really
+116:49 speaks to the fact that during sleep
+116:51 there is a lot of problem processing
+116:53 going on you know un you subconscious
+116:55 unconscious cognitive processing and we
+116:58 know this in the form of Dreams uh a
+116:60 topic that we'll talk about um in a
+117:02 subsequent episode of this series but
+117:05 okay so you've shared with us the clear
+117:06 value of getting the best possible
+117:09 night's sleep before what I call a bout
+117:11 of learning y you also shared with us
+117:14 the clear value of getting sleep after
+117:17 being exposed to some new
+117:21 information AKA about of learning and
+117:24 you've explained to us the key
+117:25 relationship between sleep and motor
+117:28 learning learning of new motor skills
+117:31 what are some other aspects of brain and
+117:34 cognition for which sleep exerts a
+117:38 significant positive effect so those for
+117:42 a while were the first two things that
+117:44 we really thought sleep was doing for
+117:45 learning in memory sleep before learning
+117:48 to make those memories sleep after
+117:50 learning to consolidate them and and hit
+117:53 the save button but then data started to
+117:56 emerge and we started to look at this
+117:58 too that sleep was much more intelligent
+118:01 than we ever imagined when it comes to
+118:03 information processing sleep doesn't
+118:06 simply just strengthen individual
+118:08 memories like isolate Islands
+118:11 unconnected sleep after learning is
+118:15 almost a form of informational alchemy
+118:18 that sleep will take these new memories
+118:20 and it will start to interconnect them
+118:23 and Crosslink them with the new
+118:26 information that you've learned because
+118:27 usually information that you're learning
+118:29 during the day is interconnected and
+118:31 sleep was building those connections
+118:33 between new memories but also it was
+118:36 integrating them into the back catalog
+118:38 of all of your past autobiographical
+118:41 memory systems so that you woke up the
+118:44 next day and you had a revised mindwise
+118:47 web of
+118:49 associations and a good example of this
+118:52 we did a study gosh very early on where
+118:55 we asked the question which stage of
+118:57 sleep then is important for this type of
+119:01 I almost think of it it's probably
+119:03 strange analogy but almost like group
+119:05 therapy for me memories that at the end
+119:08 of the day every new memory gets a name
+119:11 badge and sleep gathers in all of these
+119:15 memories into the same room and it
+119:17 forces you however to speak to the
+119:19 people not at the front of the room that
+119:21 you think you've got the most obvious
+119:22 connection with it forces you to speak
+119:24 to the people all the way at the back of
+119:25 the room that you don't think you've got
+119:27 really any connection with at all but it
+119:29 turns out that you do because sleep
+119:32 doesn't simply build associations and
+119:34 connections it does it seems to bias the
+119:37 brain towards building the most
+119:38 non-obvious distant
+119:41 associations it's almost it's almost
+119:44 like a a Google search gone
+119:46 wrong that during the waking day our
+119:49 memories which are still our brains are
+119:51 still associative in how they can build
+119:53 links and connections that's like page
+119:56 one of the Google search so let's say
+119:58 that I type in you know Andrew hubman
+120:01 and I the first page I get the first hit
+120:03 is the hubman lab website great but if I
+120:06 go to page 20 it's about a field hockey
+120:09 game in Utah and I think he a second
+120:13 what's what's Andrew doing you didn't
+120:14 know but yeah I know exactly I don't
+120:16 think I've ever played field hockey I've
+120:17 been to Utah it's a beautiful state it's
+120:20 beautiful but if I look I can see that
+120:23 there is a very distant non-obvious
+120:24 Association I can understand why it's
+120:26 there that's what sleep seems to be over
+120:30 indexing for in this associational
+120:33 framework so then we asked well what is
+120:34 it about sleep so we had participants
+120:38 perform anagram solving tasks and
+120:41 anagrams are simply these words that are
+120:43 the letters are all jumbled up and you
+120:45 have to kind of stare at them or work
+120:46 through them and all of a sudden you
+120:48 start to see which word it really is
+120:51 because at first all jumbled up and it
+120:53 makes no sense but we didn't teach them
+120:56 it before sleep and after sleep we did
+120:58 something different we woke them up out
+121:01 of different stages of sleep why well
+121:04 when you come out of different stages of
+121:06 sleep you there is still some degree of
+121:09 the biology of that sleep state that
+121:12 lingers in your brain almost like Vapors
+121:15 coming off the stage of sleep that
+121:17 you've just exited and it only lasts for
+121:19 about 2 minutes or so but what was nice
+121:22 is that that this anagram test you could
+121:24 do within 2 minutes so we would wake
+121:26 them up out of different stages of sleep
+121:29 and then we'd have them quickly do these
+121:31 anagrams and I told you that for
+121:34 fact-based memory that sleep after
+121:37 learning was important to strengthen the
+121:39 individual memories and it it was
+121:41 particularly nonrapid eye movement sleep
+121:43 that was doing that strengthening of the
+121:45 individual facts now what we found is
+121:47 that the association creativity benefit
+121:51 of sleep was very different that
+121:53 cross-linking benefit came by way it
+121:55 seemed of REM sleep because when we woke
+121:57 them up out of REM sleep compared to
+121:59 non-rem sleep they were 30% more capable
+122:02 of solving these
+122:04 anagrams and when we looked at how they
+122:06 were solving them it was interesting
+122:08 coming out of non-rm sleep it was very
+122:11 sort of analogical it was very what we
+122:14 think of as um very sort of convergent
+122:17 very focused way of trying to logically
+122:21 solve the problem but with REM sleep it
+122:24 was much more Divergent fluid
+122:25 intelligence it was almost as though
+122:27 they were just standing back and waiting
+122:29 for it and then it just popped out in
+122:32 front of them all the letters kind of
+122:33 reorganized and and clicked into
+122:36 place and then there was a subsequent
+122:39 study that did something different it
+122:41 looked specifically at creative
+122:45 insight and it was a lovely study and
+122:48 they performed something called the
+122:49 numeric number reduction test which is
+122:51 one of those test that psychologists
+122:53 love to administer and participants hate
+122:55 to perform and here's what happens
+122:58 you're shown a whole string of numbers
+122:60 and you are given a certain set of rules
+123:03 and you have to work through those
+123:04 number problems and come out with a
+123:05 final end answer and you're told that
+123:08 you're going to be judged simply on how
+123:10 many correct Final End answers that you
+123:12 get and you work through hundreds of
+123:15 these
+123:16 problems what they don't tell you in the
+123:18 instructions however is that there is a
+123:21 hidden rule here
+123:23 embedded in that all of those sequences
+123:25 all of the sequences are different that
+123:26 you have to solve but there is one
+123:28 common rule that binds them all together
+123:31 which is that the second part sort of
+123:33 the second component of the solution so
+123:35 you're working through let's say it's a
+123:37 10 digigit string number and you have to
+123:39 apply these rules to the first number
+123:41 then carry it through to the second
+123:42 number and then to the third number and
+123:43 the the second partial number that you
+123:46 produce in this string of calculations
+123:49 to get to the Final End answer it turns
+123:51 out to be always the same end answer so
+123:55 in other words if you clue on to this
+123:57 hidden rule all you have to do is work
+123:60 up to the first let's say 10% of every
+124:02 problem you can just shortcut the rest
+124:04 of it and you just write down the number
+124:05 because you are told that the only thing
+124:08 we're going to judge you on is the end
+124:10 answer so they train participants on
+124:12 these sort of numeric number reduction
+124:15 uh trials and then they brought them
+124:16 back after 12 hours of being awake and
+124:20 no one seemed to have that light bulb
+124:22 moment of the sort of okay I get it but
+124:26 then they did the same thing they
+124:27 trained them but now they trained them
+124:28 in the evening they get gave them a
+124:30 full8 hours of sleep came back the next
+124:32 morning and there was a threefold
+124:35 increase in Creative Insight problem
+124:38 solving ability in other words people
+124:40 were coming back with that aha moment of
+124:44 you know the gig is up I've got it I
+124:45 know what you guys are trying to do and
+124:47 I'm going to show
+124:49 you then they did something clever they
+124:51 said back to question of motor skill
+124:53 learning well is that really sleep or is
+124:55 it just Cadian that it's just something
+124:57 about going through the night that gives
+124:59 you this kind of dally creative benefit
+125:02 so they took another group they taught
+125:04 them the information in the evening and
+125:06 they tested them the next morning just
+125:07 like the Sleep group but they kept them
+125:08 up all night so they went through
+125:10 nighttime n for that time period and
+125:12 they showed no benefit in the problem
+125:15 solving and my experience is that sleep
+125:17 deprivation leads to all sorts of ideas
+125:19 about how one um is coming up with novel
+125:22 ideas and solutions all of which
+125:24 completely suck after two good night
+125:28 sleep um but but most of the time it
+125:31 seems that sleep deprivation
+125:33 intoxication of any kind um it it gives
+125:37 one the impression that you know you're
+125:38 coming up with novel Solutions but
+125:40 really they're just novel that D is very
+125:43 clear that you know there was this Moma
+125:44 that if if I sort of go through the
+125:47 night and work sort of through into the
+125:49 morning I'm just much more creative when
+125:51 I'm sleep deprived and and it's been
+125:55 tested and it's just it's the opposite
+125:57 quite the opposite in fact what I I also
+126:00 find interesting though about this the
+126:02 sleep and creativity log it was always
+126:05 there in the literature that there are
+126:07 innumerable anecdotes of people having
+126:10 sleep inspired Insight it's almost as
+126:13 though when you wake up the next morning
+126:16 having had that revised set of web
+126:19 Connections in your brain you can divine
+126:22 solutions to previously impenetrable
+126:25 problems and there's a great example I
+126:28 think Dimitri Mev um who at the time was
+126:32 trying to answer one of the most epic
+126:35 questions in human history how do all of
+126:37 the known elements in the universe fit
+126:40 together in some logical order and he
+126:43 was failing he just could not and he was
+126:46 so obsessed with this problem he created
+126:49 playing cards with all of the different
+126:51 elements of the universe and their
+126:53 atomic weights and their electron and he
+126:56 would go on these long train rides and
+126:58 he would just Shuffle the cards and he
+126:60 would deal the cards on the table he was
+127:02 just desperate to try to see what the
+127:04 pattern was he was shuffling and
+127:05 shuffling and shuffling and then the
+127:07 story goes and it's written that one
+127:10 night he fell asleep and he dreamed and
+127:15 he could start to see all of the cards
+127:18 just dancing around in front of his eyes
+127:20 and then they snap together in this
+127:24 logical grid based on the atomic weight
+127:26 and the different electron properties
+127:28 and he wrote it down on the back of an
+127:30 envelope which still exists to this date
+127:32 really yeah and you can see it out and
+127:35 that was the initial basis for what we
+127:38 call the periodic table of elements
+127:40 amazing and it revolutionized human
+127:42 history and it's not just in science I
+127:45 mean there's great scientific you know
+127:46 people have won Nobel prizes for
+127:48 understanding neural transmission utoy
+127:51 well and maybe it's worth um rattling
+127:53 off a few brief examples because they're
+127:55 they're so spectacular Einstein was
+127:57 known for taking naps in the middle of
+127:58 the day multiple times throughout the
+128:00 day in order to come up with novel
+128:02 Solutions um I think the the discovery
+128:05 of the um some of the organic you know
+128:10 ring the Benzene ring was uh came to uh
+128:13 I'm
+128:14 forgetting in a dream thank you um there
+128:18 are numerous examples of fundamental
+128:23 scientific
+128:24 discoveries that is creative insights
+128:28 that were anchored to real world
+128:31 experiments um and Theory pure Theory as
+128:34 well that came to people in their dreams
+128:37 so what's interesting though is that
+128:38 there seems to be some sort of hydraulic
+128:40 pressure created by the the the waking
+128:43 or within wakefulness attempt to like
+128:45 figure something out so all of these
+128:47 people um to be very clear didn't didn't
+128:50 just sleep to come up with solutions
+128:51 they put a lot of kind of hydraulic
+128:53 pressure feeding a lot of information
+128:55 you thinking about a problem in a in a
+128:57 structured or unstructured way taking
+128:59 walks focusing on their other demands of
+129:01 the day but then when they went to sleep
+129:03 clearly that information was still being
+129:04 worked with in in in important ways and
+129:07 then you going to mention some examples
+129:09 uh from uh the Arts I think yeah there's
+129:11 some great you know I'm um I was born
+129:14 and raised in uh Liverpool uh in England
+129:17 and of course famous for the Beatles and
+129:20 for Liverpool Football Club uh and event
+129:23 as well that I'm a Lial supporter
+129:25 however Paul McCartney has gone on
+129:27 record very clearly to say that two
+129:29 songs that were probably some of the the
+129:32 the most successful songs yesterday and
+129:35 let it be both came to him by way of
+129:38 dream inspired Insight there's a lovely
+129:40 description I think in his biography he
+129:42 was filming it was either help or a hard
+129:46 days night down in London with the rest
+129:47 of the Beatles And he was staying in a
+129:49 rental in wimpole street in London and
+129:52 he was staying on the third floor and in
+129:53 his bedroom fortunately there was a
+129:55 piano on the opposite side of the room
+129:58 and he describes how he woke up one
+130:00 morning with this beautiful Melody by
+130:04 way of um it was a string quartet that
+130:07 was playing it and it was the melody for
+130:11 um yesterday and he went straight over
+130:13 to the piano and he started playing it
+130:15 and he said it was just so Sumptuous and
+130:18 he couldn't remember where he had heard
+130:20 it and then after a while he remembered
+130:23 I haven't heard it anywhere before it
+130:25 came to me by way of sleep same thing
+130:28 with um Let It Be the the obviously you
+130:34 know Mother Mary comes to me singing
+130:37 songs singing words of wisdom let it be
+130:40 and there's often been a suggestion that
+130:41 that has religious overtones um in terms
+130:44 of mother Mary it actually is not um
+130:47 it's his mother Mary
+130:50 McCarney and was having a hard time
+130:52 struggling with the fame of The Beatles
+130:54 at that moment and one night he slept
+130:57 and his mother Mary came to him and just
+130:60 said Relax it's going to be okay stay
+131:03 true to yourself continue doing what
+131:05 you're doing just let it be and he woke
+131:08 up and he wrote the song I love that
+131:10 story um and there's some actionable
+131:13 takeaways here that um if if I may I I
+131:16 just wanted to um mention um a previous
+131:21 guest on this episode in fact he's been
+131:22 on the the podcast twice is the the
+131:25 great Rick Ruben oh I've listened to
+131:27 those yeah one of one of the most
+131:29 legendary music producers of all time
+131:31 and and the second episode that we did
+131:33 with Rick gets heavily into some of his
+131:36 protocols for lack of a better way to
+131:37 describe them and one of the things that
+131:39 Rick does is when he wakes up in the
+131:42 morning he makes it a point to he takes
+131:46 walks he gets Sunshine he hydrates he
+131:49 does all of those things but to try and
+131:50 make the transition between sleep and
+131:53 wakefulness to be rather gradual almost
+131:55 to allow some of the the components of
+131:58 sleep to um kind of bleed into the
+132:01 morning and then allow wakefulness to to
+132:03 come about um and in his case he's able
+132:06 to push some of the more uh linear
+132:08 processing and procedural things to
+132:10 later in the day um and I've spent a lot
+132:13 of time with Rick I'm fortunate to be
+132:15 close friends with Rick and and I can
+132:16 tell you that he also spends a fair
+132:18 amount of time you know sitting or lying
+132:20 down typically very still with his eyes
+132:22 closed just thinking or allowing
+132:24 thoughts to emerge as part of um his
+132:27 creative process now he's certainly not
+132:29 the only one to do this um but he's he's
+132:31 a notable example but what's the
+132:34 takeaway here should everyone be you
+132:36 know lying with their eyes closed um
+132:37 when they first wake up perhaps but
+132:39 there's a some potential dos but I think
+132:41 there's a really strong don't if one
+132:45 subscribes to the idea that during sleep
+132:47 there is substantial reorganization of
+132:49 neural circuitry AKA learning but also
+132:52 expansion of creative opportunity as
+132:54 you've clearly pointed out and there are
+132:57 data to support that statement then it
+132:59 stands to reason that upon waking
+133:02 there's a key opportunity to capture
+133:05 some of
+133:06 that information that is now in your
+133:10 mind um that was created the night
+133:12 before but that if you immediately look
+133:15 at your phone that you Eclipse that
+133:19 process with sensory input from somebody
+133:21 else's ideas and what's going on in the
+133:23 world and it's not to say that looking
+133:24 your phone first thing in the morning is
+133:25 a is a is a cardinal sin or a violation
+133:27 of any kind of neural neural circuit
+133:29 requirement but I in an attempt to try
+133:32 and capture some of the learning and
+133:33 creativity that occurs during sleep have
+133:35 tried for a while now to not look at my
+133:38 phone for at least the first 30 minutes
+133:39 after waking it's very challenging to do
+133:42 for for most everybody but rather to let
+133:45 some of the ideas um from sleep
+133:47 percolate up and I will often go you
+133:50 know be you know making a morning of tea
+133:52 or something and then go running to my
+133:55 office to write something down that
+133:56 suddenly Springs to mind and then I'll
+133:57 remember that this was something that
+133:58 came to me in a dream the night before
+133:60 none of which as significant as the
+134:01 Benzene ring or the periodic table or
+134:03 the kind of works that uh Rick has
+134:05 produced but I think that we need to be
+134:07 cautious about um not short circuiting
+134:11 these um these creative insights that no
+134:14 doubt can come to us and sleep I think
+134:15 it's very well worth just even for your
+134:18 own mental health firstly not to just
+134:21 wake up up and start your reception of
+134:23 the world but to do some as we've
+134:26 mentioned reflection on what you've just
+134:28 experienced by way of sleeping and it
+134:31 doesn't necessarily have to be that
+134:32 you're trying to recall your dreams just
+134:34 sit with whatever your thoughts are
+134:37 think about the the day ahead think
+134:39 about the days prior and there is some
+134:42 benefit and the creative benefit there
+134:45 you mentioned Einstein another one that
+134:47 is often mentioned to me is Edison uh
+134:50 Thomas Edison the in ventor and Edison
+134:52 was claimed to be a short sleeper people
+134:55 will say well he was a brilliant
+134:57 inventor but you know he said that he
+134:59 didn't sleep very much it turns out that
+135:02 Edison was a habitual Napper during the
+135:04 day and I've got lots of pictures of him
+135:06 him napping on his workbench um in his
+135:10 Studio him napping in the garden I love
+135:12 it well I took a 45 minute nap today
+135:15 yeah and it was he and I'm no Edison but
+135:18 I subscribed to his protocols um but you
+135:22 know he he understood the creative
+135:24 Brilliance of sleep to your point about
+135:27 writing things down and he used it
+135:29 ruthlessly as a tool and here's what he
+135:31 would do it's genius he would take a
+135:34 pair of Steel bull bearings in his right
+135:36 hand he would sit in his office on a
+135:38 reclining chair with a rest for his arm
+135:41 and then he would put a pad of paper and
+135:43 a pen next to him and then he would
+135:46 gradually start to relax off but what
+135:49 he' done was he' used a metal sauce Spin
+135:52 and turned it upside down and placed it
+135:54 underneath the armrest and as he was
+135:56 drifting off into that state into that
+135:58 sort of lional state so he didn't go too
+136:01 far into sleep what would happen is that
+136:03 his muscle tone would gradually relax he
+136:05 would release the steel ball bearings
+136:07 they would crash on the saucepan wake
+136:09 him up and then he would start to write
+136:11 down all of the ideas that he was having
+136:13 from that linal state oh you said
+136:15 saucepan saucepan sorry that's why no no
+136:18 that's okay but uh very so what made a
+136:21 it made a a a metal sauce underneath you
+136:25 know or a water pale whatever it was and
+136:27 it would crash that wake him up and then
+136:29 he would write down these ideas so
+136:31 interesting and in fact if you look at
+136:34 his house which is preserved um
+136:36 historical you can walk around and he
+136:38 had nap Cuts installed in his house so
+136:42 he could go into different rooms and
+136:44 take naps in these little cuts for his
+136:47 genius brilliant isn't it it is
+136:49 brilliant sorry I didn't mean to
+136:50 interrupt but it was out of enthusiasm I
+136:52 I mean I I don't want to um like give
+136:55 too much detailed information about
+136:56 Rick's working environment but yet let's
+136:58 just say there are a lot of places to
+136:59 lie down and access these these states
+137:03 of mind um and you know it looks like
+137:06 somebody just lying there with their
+137:07 eyes closed but there's an extremely
+137:10 active mind in there obviously look at
+137:12 the look at the um productive output of
+137:14 Rick's career is you know it's truly
+137:16 something to behold behold in capital
+137:18 bold underline highlighted letters um
+137:22 but it's so clear to me um based on all
+137:25 the examples you gave the ones that
+137:27 we're kind of batting back and forth now
+137:28 and I think there's a book the title is
+137:30 something like Winston Churchill's nap
+137:33 or something like that that my dad has
+137:35 always talking my dad's a theoretical
+137:36 physicist always talks about napping is
+137:38 so key um to one's ability to come up
+137:41 with novel Solutions um you know I guess
+137:44 uh that napping frequently throughout
+137:46 the day perhaps violates some of the
+137:48 tenants that you um described in the
+137:51 uh episode on napping and caffeine
+137:54 episode three we put I think you we put
+137:57 in guard rails and we put in the
+137:59 protocols to say okay naps under certain
+138:01 circumstances are no bad thing at all
+138:03 and if you're going to do it here are
+138:05 the suggested guidelines as to exactly
+138:07 how you optimize naps with a protocol um
+138:10 but it is I think it's very worthwhile
+138:14 to just appreciate exactly how complex
+138:17 sleep is in terms of what it's doing for
+138:20 information processing and if you to ask
+138:22 me look what's the the take-home of this
+138:24 final
+138:26 section I think it's no one has ever
+138:29 told you Andrew you really need to stay
+138:32 awake on a
+138:33 problem they've told you that you should
+138:35 sleep now many times on a problem go to
+138:38 sleep yeah sleep on a problem and what's
+138:40 interesting is that in every language
+138:42 that I've inquired about today from you
+138:45 know English to Swahili that phrase
+138:49 sleeping on a problem or something like
+138:51 it
+138:51 very much exist I think the Spanish
+138:53 someone was telling me is translated is
+138:56 you have a conversation with your pillow
+138:58 which I thought was lovely what I also
+139:01 was struck by a fellow who was um French
+139:05 said you in in England you say you you
+139:08 sleep on a problem well the French
+139:10 translation is much closer to you sleep
+139:12 with a problem and I thought that's much
+139:16 so much about the Romantic difference
+139:18 between the beautiful French and the the
+139:21 Eng you know you sleep on a problem ver
+139:23 as you sleep with a problem yes I agree
+139:25 I I think um not only does it have more
+139:28 romantic Notions but but I like it
+139:30 because it there's a a um a symbiotic
+139:34 aspect to you know sleeping with the
+139:35 problem there's kind of a meshing with
+139:38 the challenge in a way that um isn't as
+139:41 uh combative like this thing that's
+139:44 Weighing on you you go to sleep with and
+139:45 you're supposed to wake up and and feel
+139:47 like you've solved it like Eureka right
+139:49 push down on it rather than it's
+139:51 elaboration with sleep rather than a
+139:53 demand from it but I also think it's you
+139:56 know I make that notion about language
+139:59 translation and maybe a slight joke but
+140:02 what it also tells me is this that that
+140:06 phenomenon of sleep dependent creativity
+140:09 transcends cultural boundaries it is
+140:12 common across the globe it's a universal
+140:15 phenomenon why well because sleep is a
+140:18 universal phenomenon not just even in
+140:20 humans but in almost every species that
+140:22 we've studied carefully to
+140:25 dat as you uh described the um the the
+140:29 French notion of sleeping with a problem
+140:31 I think um what the that comes to mind
+140:33 is that perhaps the the idea is um if
+140:36 you're going to sleep with a problem
+140:38 that um you should be the big spoon and
+140:40 they should be the little spoon as
+140:42 opposed as opposed to the problem being
+140:44 the big spoon and you're kind of wrapped
+140:45 in the problem maybe the the problem
+140:47 needs to mesh with you but maybe I'm
+140:49 taking this this IM a little too far
+140:52 before we close out this discussion
+140:54 about sleep and creativity I can't help
+140:56 but bring up um a set of questions
+140:59 around a different
+141:02 nonsleep protocol that in many ways
+141:06 seems to mimic sleep and that for some
+141:09 individuals throughout history in
+141:10 particular the great physicist Richard
+141:12 Fineman um another habitual Napper yeah
+141:16 and an absolute Idol of mine uh wrote
+141:20 about and spoke about his fondness for
+141:24 um these flotation tanks that are
+141:27 contain a temperature of water that is
+141:30 um fairly neutral so one doesn't
+141:31 recognize um the difference between body
+141:33 temperature and the surrounding water
+141:36 and there's a certain amount of of salt
+141:38 salinity in the water that allows one to
+141:41 float at a at a um kind of a depth
+141:44 within the water that one loses their
+141:46 sense of proprioceptive awareness as you
+141:49 described earlier in in this series a
+141:51 key component of falling asleep and he
+141:54 talked about how under those conditions
+141:56 in the flotation tank there was a um
+141:59 kind of an untethering of the of one's
+142:01 Notions of space and time that were very
+142:03 sleep-like and that that was one of his
+142:06 um go-to for Creative Solutions um
+142:10 people talked about walks um as a go-to
+142:14 for Creative Solutions in the shower
+142:16 people seem to come up with Creative
+142:18 Solutions states of Mind where that
+142:21 they're um an activi is where it's only
+142:25 somewhat goal directed but basically the
+142:28 idea is to just lose track of one's body
+142:31 positioning and let the mind go so to
+142:34 speak and for that matter psychedelics
+142:36 are um have on occasion been um
+142:38 attributed as at least one of the
+142:40 sources of Creative Solutions um I
+142:42 raised these ideas understanding that
+142:44 each one of those could be a podcast
+142:46 into itself but it seems to me that
+142:50 sleep
+142:51 and in particular dream sleep is
+142:55 Nature's Way of creating these um you
+142:58 know these states of untethering our our
+143:01 our rigid linear understanding of what
+143:04 relates to what and it provides this
+143:06 this you know near magical mixing of of
+143:09 things learned the day before and um and
+143:11 that's the essence of creativity and
+143:13 humans have been trying to tap into the
+143:14 creative process through all these other
+143:16 portals for a long time with expensive
+143:18 Technologies and um but it it it's
+143:21 becoming very clear to me that the
+143:22 technology already exists and that it
+143:25 costs absolutely nothing and that it has
+143:27 tremendous health benefits uh uh in
+143:31 addition to its benefits for creativity
+143:34 and that that uh technology is this This
+143:37 brilliant technology of of sleep yeah
+143:39 and dreaming it's a stunning State Matt
+143:43 thank you so much for today's discussion
+143:46 about sleep memory learning and
+143:49 creativity um we are now four episodes
+143:55 into this series on sleep uh first
+143:58 episode we discussed rather you taught
+144:01 us about sleep and the biology of sleep
+144:05 as well as some actionable um takeaways
+144:08 so actually some I would say some uh
+144:11 important guidelines for getting one
+144:14 sleep correct and then in this second
+144:16 episode you went much further into
+144:19 protocols both basic Advanced for
+144:21 getting one sleep right maybe even
+144:24 optimized and the third episode you
+144:27 taught us about naps and caffeine and
+144:30 today you've taken us on a beautiful
+144:33 exploration of the relationship between
+144:35 sleep and learning are what's more
+144:37 interesting than neuroplasticity and
+144:39 learning I mean after all um you know
+144:42 humans are unique in our ability to
+144:44 learn so many things throughout the
+144:46 lifespan it's one of the things that
+144:47 distinguishes us from the other species
+144:49 on the planet the the the very very long
+144:52 window perhaps lifelong window for the
+144:54 opportunity to learn and of course
+144:57 creativity and novel solutions to
+144:59 challenging problems in the world but
+145:01 also great works of art and music Etc I
+145:05 think we can fairly say based on what
+145:07 you've taught us today that sleep has
+145:09 been not only the Bedrock of mental
+145:11 health physical health and performance
+145:13 since the beginning of time and still
+145:14 now but also has been one of the
+145:17 fundamental drivers of human evolution
+145:19 because of all the creative insights
+145:20 that have OCC occurred and all the
+145:21 learning that's occurred in sleep that's
+145:23 then been transformed into real world
+145:26 Technologies indeed it's much of the way
+145:29 that we have the the blessing of being
+145:31 right here right now if that's the flag
+145:33 that you're raising I will salute it uh
+145:36 five we still Tuesday very much yes well
+145:38 I'll salute that flag right with you and
+145:42 also point to the exciting fact that the
+145:45 next episode episode five in this series
+145:48 you're going to teach us about the
+145:51 really tight relationship between sleep
+145:54 and emotional processing and
+145:57 emotionality and I can't think of a more
+145:59 interesting topic to get into especially
+146:01 at this point in the series and I look
+146:04 forward to that discussion with
+146:06 emotional enthusiasm I can't wait if
+146:09 folks are interested in trying to
+146:11 modulate their mental health um I think
+146:14 that next discussion should be very
+146:16 helpful with regard to sleep I hope so
+146:18 at least thank you for joining me for
+146:20 today's episode episode with Dr Matthew
+146:21 Walker to learn more about Dr Walker's
+146:24 research and to learn more about his
+146:26 book and his social media handles please
+146:27 see the links in our show note captions
+146:30 if you're learning from and or enjoying
+146:31 this podcast please subscribe to our
+146:33 YouTube channel that's a terrific zeroc
+146:35 cost way to support us in addition
+146:37 please subscribe to the podcast on both
+146:39 Spotify and apple and on both Spotify
+146:41 and apple you can leave us up to a fstar
+146:43 review please also check out the
+146:45 sponsors at the beginning and throughout
+146:47 today's episode that's the best way to
+146:49 support this podcast if you have any
+146:51 questions for me or comments about the
+146:52 podcast or topics or guests that you'd
+146:54 like me to feature on the hubman Lab
+146:56 podcast please put those in the comment
+146:58 section on YouTube I do read all the
+147:00 comments on many episodes of The hubman
+147:02 Lab podcast we discuss supplements while
+147:05 supplements aren't necessary for
+147:06 everybody many people derive tremendous
+147:08 benefit from them for things like
+147:09 improving sleep for hormone support and
+147:11 for Focus to learn more about the
+147:13 supplements discussed on the hubman LA
+147:14 podcast go to Liv momentous spelled o us
+147:17 that's Liv mous.com
+147:19 huberman if you're not already following
+147:21 me on social media I'm hubman lab on all
+147:24 social media platforms so that's
+147:26 Instagram X LinkedIn Facebook and
+147:28 threads and on all those platforms I
+147:30 discuss science and science related
+147:32 tools some of which overlaps with the
+147:34 content of the hubman Lab podcast but
+147:36 much of which is distinct from the
+147:37 content covered on the hubman Lab
+147:38 podcast so again it's hubman lab on all
+147:41 social media platforms if you haven't
+147:42 already subscribed to our neural network
+147:44 newsletter our neural network newsletter
+147:46 is a zeroc cost newsletter that provides
+147:48 podcast summaries as well as prot calls
+147:51 in the form of brief 1 to three page
+147:52 PDFs that cover everything from
+147:54 neuroplasticity and learning to sleep to
+147:57 deliberate cold exposure and deliberate
+147:58 heat exposure we have a foundational
+148:00 Fitness protocol and much more all of
+148:03 which again is completely zero cost you
+148:04 simply go to huberman lab.com go to the
+148:07 menu tab scroll down to newsletter and
+148:09 by supplying your email you can
+148:10 subscribe I want to point out that we do
+148:12 not share your email with anybody thank
+148:14 you once again for joining me for
+148:16 today's discussion all about sleep with
+148:18 Dr Matthew Walker and last but certainly
+148:20 certainly not least thank you for your
+148:22 interest in science

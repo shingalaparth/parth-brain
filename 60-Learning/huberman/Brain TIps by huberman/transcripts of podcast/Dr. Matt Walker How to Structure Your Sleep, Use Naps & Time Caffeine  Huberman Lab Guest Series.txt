@@ -1,0 +1,3335 @@
+00:00 welcome to the hubman lab guest Series
+00:02 where I and an expert guest discuss
+00:05 science and science-based tools for
+00:06 everyday
+00:08 life I'm Andrew huberman and I'm a
+00:10 professor of neurobiology and
+00:12 Opthalmology at Stanford school of
+00:14 medicine today March the 3D episode in
+00:16 our sixth episode series all about sleep
+00:19 with expert guest Dr Matthew Walker
+00:21 during today's episode we discuss how to
+00:23 structure your sleep for optimal mental
+00:25 health physical health and performance
+00:27 we discuss monophasic sleep schedules
+00:29 which are the more typical sleep
+00:31 schedule where you go to sleep at night
+00:33 and then wake up in the morning so
+00:34 sleeping in one bout as opposed to
+00:36 polyphasic sleep schedules which are
+00:38 when you sleep in two or more bouts
+00:41 either at night or perhaps a shorter
+00:43 bout of sleep at night and another bout
+00:44 of sleep during the day we also discuss
+00:47 naps including how to nap how long your
+00:50 nap should be whether or not naps are
+00:51 good or bad in particular whether or not
+00:53 they're good or bad for you it turns out
+00:55 this varies according to individual we
+00:57 also discuss how your needs for sleep
+00:59 and naps vary across the lifespan and we
+01:02 discuss body position during sleep which
+01:04 might seem excessively detailed but it
+01:06 turns out that body position during
+01:08 sleep is critical for ensuring that the
+01:10 sleep you get is optimally restorative
+01:13 as with the first two episodes of this
+01:15 six episode series today's third episode
+01:18 is filled with both science that is the
+01:20 biology of sleep and napping and body
+01:23 position and how those relate to one
+01:25 another as well as practical tools that
+01:27 you can use to vastly improve your sleep
+01:29 before we begin I'd like to emphasize
+01:31 that this podcast is separate from my
+01:33 teaching and research roles at Stanford
+01:35 it is however part of my desire and
+01:36 effort to bring zero cost to Consumer
+01:38 information about science and science
+01:40 related tools to the general public in
+01:42 keeping with that theme I'd like to
+01:44 thank the sponsors of today's podcast
+01:46 our first sponsor is betterhelp
+01:48 betterhelp offers Professional Therapy
+01:50 with a licensed therapist carried out
+01:51 online now I've been doing therapy for
+01:53 well over 30 years initially I had to do
+01:56 therapy against my will but of course I
+01:58 continued to do it voluntarily over time
+02:00 because I really believe that doing
+02:02 regular therapy with a quality therapist
+02:04 is one of the best things that we can do
+02:05 for our mental health indeed for many
+02:07 people it's as beneficial as getting
+02:09 regular physical exercise the great
+02:11 thing about better help is that it makes
+02:12 it very easy to find a therapist that's
+02:14 optimal for your needs and I think it's
+02:16 fair to say that we can define a great
+02:18 therapist as somebody with whom you have
+02:20 excellent Rapport somebody with whom you
+02:22 can talk about a variety of different
+02:24 issues and who can provide you not just
+02:26 support but also insight and with better
+02:29 help they make it extremely conven vent
+02:30 so that it's matched to your schedule
+02:32 and other aspects of your life if you'd
+02:34 like to try betterhelp you can go to
+02:36 betterhelp.com huberman to get 10% off
+02:39 your first month again that's
+02:40 betterhelp.com
+02:42 huberman today's episode is also brought
+02:44 To Us by element element is an
+02:46 electrolyte drink that has everything
+02:48 you need and nothing you don't that
+02:49 means plenty of the electrolytes
+02:51 magnesium potassium and sodium and no
+02:53 sugar as I mentioned before on this
+02:55 podcast I'm a big fan of salt now I want
+02:57 to be clear people who already consume a
+02:59 lot of salt or who have high blood
+03:01 pressure or who happen to consume a lot
+03:03 of processed foods that typically
+03:05 contain salt need to control their salt
+03:07 intake however if you're somebody who
+03:08 eats pretty clean and you're somebody
+03:10 who exercises and you're drinking a lot
+03:11 of water there's a decent chance that
+03:13 you could benefit from ingesting more
+03:15 electrolytes with your liquids the
+03:17 reason for that is that all the cells in
+03:19 our body including the nerve cells the
+03:20 neurons require the electrolytes in
+03:22 order to function properly so we don't
+03:24 just want to be hydrated we want to be
+03:26 hydrated with proper electrolyte levels
+03:28 with element that's very easy to do what
+03:30 I do is when I wake up in the morning I
+03:31 consume about 16 to 32 ounces of water
+03:34 and I'll dissolve a packet of element in
+03:36 that water I'll also do the same when I
+03:38 exercise especially if it's on a hot day
+03:40 and I'm sweating a lot and sometimes
+03:42 I'll even have a third element packet
+03:43 dissolved in water if I'm exercising
+03:45 really hard or sweating a lot or if I
+03:47 just noticed that I'm not consuming
+03:49 enough salt with my food if you'd like
+03:51 to try element you can go to drink
+03:52 element spelled LM nt.com huberman to
+03:56 claim a free element sample pack with
+03:57 your purchase again that's drink element
+03:59 LM
+04:01 t.com today's episode is also brought To
+04:04 Us by waking up waking up is a
+04:06 meditation app that has hundreds of
+04:08 different meditations as well as scripts
+04:10 for Yoga Nidra and non-sleep deep rest
+04:12 or nsdr protocols by now there is an
+04:15 abundance of data showing that even
+04:18 short daily meditations can greatly
+04:20 improve our mood reduce anxiety improve
+04:22 our ability to focus and can improve our
+04:25 memory and while there are many
+04:26 different forms of meditation most
+04:28 people find it difficult to find and
+04:30 stick to a meditation practice in a way
+04:32 that is most beneficial for them the
+04:34 waking up app makes it extremely easy to
+04:36 learn how to meditate and to carry out
+04:39 your daily meditation practice in a way
+04:41 that's going to be most effective and
+04:43 efficient for you it includes a variety
+04:45 of different types of meditations of
+04:47 different duration as well as things
+04:49 like Yoga Nidra which place the brain
+04:50 and body into a sort of pseudo sleep
+04:53 that allows you to emerge feeling
+04:55 incredibly mentally refreshed in fact
+04:56 the science around Yoga Nidra is really
+04:58 impressive showing that after a yoga
+04:60 needra session levels of dopamine in
+05:02 certain areas of the brain are enhanced
+05:04 by up to 60% which places the brain and
+05:06 body into a state of enhanced Readiness
+05:08 for mental work and for physical work
+05:11 another thing I really like about the
+05:12 waking up app is that it provides a
+05:14 30-day introduction course so for those
+05:16 of you that have not meditated before or
+05:18 getting back to a meditation practice
+05:21 that's fantastic or if you're somebody
+05:23 who's already a skilled and regular
+05:24 meditator waking up has more advanced
+05:26 meditations and yoga needer sessions for
+05:28 you as well if you'd like to try The
+05:30 Waking Up app you can go to waking
+05:32 up.com huberman and access a free 30-day
+05:36 trial again that's waking up.com
+05:38 huberman and now for my conversation
+05:41 with Dr Matthew Walker Dr Walker welcome
+05:44 back Dr huberman an absolute pleasure
+05:47 let's talk about the different types of
+05:48 sleep because I think most people think
+05:51 of sleep as just one thing most people
+05:53 sleep at night some people also nap a
+05:55 topic we'll also discuss today
+05:58 but turns out there are a lot of
+05:59 different different types of sleep what
+06:02 are the different types of sleep and
+06:04 what do they do for us and um I guess
+06:07 everyone's probably wondering already I
+06:08 certainly am what types of sleep are we
+06:11 already engaging in meaning am I
+06:14 involved in or having multiple types of
+06:16 sleep each night this is a fascinating
+06:18 question and it comes back to something
+06:20 we've discussed in a previous episode
+06:22 the different stages of sleep and how
+06:24 they unfold we've described that
+06:27 fascinating stuff what you're already
+06:29 asking though is is an incredibly sort
+06:31 of subtle but relevant question how
+06:35 should I be sleeping in terms of the
+06:37 phases of sleep should I have one phase
+06:41 should I have two phases of sleep or
+06:43 should I have many phases of sleep in
+06:46 some ways you can answer that question
+06:48 on the basis of the lifespan because how
+06:51 it is that we sleep in terms of those
+06:54 chunking sessions changes as we
+06:58 develop to be clear in
+07:01 nomenclature I'm saying monophasic basic
+07:05 polyphasic unpack that monophasic
+07:08 obviously just simply means a single
+07:10 phase monophasic when you say phase you
+07:13 mean one bout of sleep correct so that
+07:15 would be within a 24-hour period you are
+07:18 having a single bout of sleep basic then
+07:22 means that within that 24-hour phase you
+07:24 are having two bouts of sleep and we'll
+07:27 speak about how those bouts are split up
+07:31 are they split up between two halves in
+07:33 the middle of the night or are they
+07:35 split up in terms of longer at night
+07:38 Siesta like nap in the afternoon and
+07:41 then we can speak about polyphasic sleep
+07:43 polyphasic sleep we in sleep science
+07:46 have been using for many years in the
+07:48 context of infancy because there as any
+07:51 new parents will know infants do not
+07:55 just simply have a nice single bout of
+07:57 sleep they're up they're down they're up
+07:59 they're down and have many bouts of
+08:01 sleep within that 24-hour period and
+08:03 that's polyphasic sleep the other term
+08:07 or the other application of that term
+08:10 polyphasic sleep has been used more so
+08:12 in the sort of interesting biohacker
+08:14 movement and we can we'll come back to
+08:16 that perhaps later on so how do these
+08:20 different phases of sleep change across
+08:22 the lifespan well we've already said
+08:23 that when you're an infant and you're
+08:25 first born within the first year of life
+08:28 you are incredibly poly phasic and you
+08:31 are probably going through wake sleep
+08:34 phases every 2 hours why do you do that
+08:38 why can't you just simply be born and
+08:41 sleep in a monophasic way it's for at
+08:43 least two reasons first an infant needs
+08:45 to feed every two hours so their energy
+08:49 needs and their food intake requirements
+08:52 dictate that you can't sleep for very
+08:55 long because you need to be awake to
+08:56 feed and then you go back to
+08:58 sleep Within probably the first six
+09:01 months things will start to to change a
+09:04 little bit but the second reason that
+09:06 you are highly polyphasic when you are
+09:08 first born is because your super
+09:11 chiasmatic nucleus and in another
+09:13 episode we spoke about this Central
+09:15 master 24-hour clock that beats out your
+09:18 Cadian Rhythm the rise and the fall the
+09:21 wake and the sleep that has not yet
+09:24 developed it hasn't been glued into
+09:25 place into the brain this 24-hour clock
+09:29 so the infant seemingly knows nothing
+09:32 about when it's light or when it's dark
+09:35 outside that just awake or sleep awake a
+09:38 sleeve so that's the second reason
+09:40 energy feeding needs is the first and
+09:43 then an absence of yet a fully developed
+09:45 24-hour clock in the brain to beat out
+09:48 that beautiful dictated Rhythm by about
+09:52 age one that number of phases of sleep
+09:56 are starting to decrease but it's still
+09:58 highly polyphasic it's not not until you
+09:60 get to probably age two or three that
+10:03 now you're starting to see this
+10:05 consolidation of sleep what do I mean by
+10:08 that sleep is now happening more
+10:10 dominantly in the night phase of the
+10:13 24-hour cycle and there a few abouts of
+10:16 sleep during the
+10:18 daytime then perhaps by the time you're
+10:20 in kindergarten you may be down to just
+10:23 two sleeps so now we've switched from
+10:27 polyphasic sleep as infants to basic
+10:31 sleep as kindergarten could you describe
+10:33 that it was basic patterns I recall in
+10:35 kindergarten um having nap time in the
+10:38 afternoon yeah they put out these little
+10:40 mats and every every kid would just kind
+10:42 like roll up it's actually sounds really
+10:44 nice it's one you know wouldn't and
+10:46 we'll speak about how some adults do
+10:48 this too but almost every kindergarten
+10:51 system that I've inquired about around
+10:53 the world different nations they all
+10:56 have this nap time and Any teacher will
+11:00 tell you if one of those children does
+11:03 not nap during that period of time they
+11:06 are the Loose Canon they are the live
+11:09 wire and in subsequent episodes we'll
+11:12 speak about exactly how sleep harnesses
+11:15 and improves our emotional and mental
+11:17 health and how it falls apart when we
+11:18 don't so that that's how it certainly is
+11:22 emerging biologically and that's how we
+11:25 as a society respect that and
+11:28 accommodate that
+11:30 and then probably by the age of starting
+11:34 school so sort of five or six now we're
+11:37 starting to see fully monophasic sleep
+11:40 children sleeping long bouts at night
+11:42 and then being able to sustain
+11:44 wakefulness during the day at that point
+11:47 you have locked in your monophasic
+11:50 pattern and that will continue
+11:52 throughout adulthood and into old age
+11:55 with a few caveats that we'll speak
+11:57 about so that's how sleep sleep unfolds
+12:01 in the monophasic biphasic polyphasic
+12:04 sleep across the lifespan it doesn't
+12:07 quite tell you however how those
+12:09 different stages of sleep change across
+12:12 the lifespan so I've shown you the view
+12:16 of sleep across the lifespan through one
+12:18 lens of the microscope if we click down
+12:20 one lens and focus more deeply on the
+12:23 different stages of sleep there we see a
+12:26 fascinating
+12:28 story in uo for the most part you are in
+12:32 a sleep likee State as a fetus once you
+12:36 get to a certain point of
+12:39 development in utero that sleep-like
+12:43 state seems to be more so something that
+12:45 looks like REM sleep now it's not fully
+12:47 fledged full fat REM sleep yet but it
+12:50 seems to be something very much like REM
+12:53 sleep I say this because in the first
+12:57 episode I told you as we go into REM
+12:59 sleep
+12:60 and we start to as adults dream the
+13:02 brain paralyzes the body so that the
+13:05 mind can dream safely those kicks and
+13:08 those punches and those elbows that uh a
+13:11 mother will feel from the fetus seem to
+13:15 be during this dream state often and I
+13:18 don't want to shatter any illusions of
+13:20 you start singing or you're cing and you
+13:23 get these bumps and these elbows and
+13:24 these legs kicking and it's beautiful it
+13:27 is beautiful but it turns out that it's
+13:29 probably the REM sleep state but the
+13:33 muscle sort of paralysis has not yet
+13:35 developed so you're getting these
+13:38 electrical burst this frenetic activity
+13:40 of REM sleep that we described but
+13:43 you're not getting any of the blockade
+13:45 of the motor output and so it expresses
+13:48 itself as these kicks and these
+13:50 bumps and then during the first six
+13:53 months of life and at that point in the
+13:56 first 6 months those infants are
+13:57 sleeping anywhere between 14 to 17 hours
+14:01 a day that's it's immense isn't it I
+14:04 mean it's right up there if you look
+14:06 across the across philogyny and you ask
+14:09 which is by the way a fascinating Topic
+14:11 at some point we should do a a separate
+14:13 podcast on sleep across different
+14:14 species because I know like me you love
+14:17 you know the whole variety of sweet but
+14:20 you've got elephants who will sleep as
+14:22 little as 4 hours and then you've got
+14:24 the little brown bat who is the rock
+14:26 star of sleep and it will sleep sleep
+14:29 almost 17 to 18 hours a day it nudges
+14:33 out the sloth in that sense wow can I
+14:35 ask you a question about that little
+14:36 brown P yeah does it sleep hanging
+14:38 upside down does so it can't have sleep
+14:41 paralysis in its little claws so it it
+14:44 will it will not have that paralysis but
+14:47 it goes through the stages of sleep very
+14:49 quickly and this happens with birds as
+14:52 well so birds that flock on a branch
+14:55 they will sleep and they sleep in some
+14:58 fascinating ways what some sometimes
+14:59 with one half of the brain sometimes
+15:01 with both halves but then you say well
+15:03 if I'm on a branch and there's this
+15:06 wonderful Force called gravity
+15:07 underneath me and I go into REM sleep
+15:09 and I have that muscle paralysis which
+15:11 they do how does that work well they
+15:14 only have very brief REM sleep periods
+15:17 that last just for a few seconds and
+15:18 then they regain their muscle tone got
+15:21 it couldn't couldn't help but ask it's
+15:23 genius the Flora and the fauna I
+15:27 especially that the fauna um enchant me
+15:29 that much so I don't want to draw us off
+15:31 course but now we know that they they
+15:32 can that's why the bats don't fall
+15:34 that's why the birds Don't Fall correct
+15:36 um so when you are then as an infant
+15:39 sleeping 14 to 17 hours what's happening
+15:43 with those different stages of sleep
+15:44 non-rem and REM at that point we can't
+15:47 really Define and separate the different
+15:48 stages of non-r because it's not yet
+15:51 fully formed but we have what looks like
+15:54 a REM sleep active State and a a deep
+15:57 non-rem sleep passive state almost 50%
+16:01 of the time that an infant a newborn is
+16:04 asleep is spent in REM sleep why do I
+16:08 say that with some kind of wonder in my
+16:10 voice because as adults we're perhaps
+16:13 down to maybe 20% of our time spent
+16:17 asleep is in REM sleep but 50% of the
+16:20 time when an infant is asleep they are
+16:23 in rem why would this be the case and
+16:26 across all species that have REM and
+16:28 non-rem the time when we see REM sleep
+16:31 in highest volume amount is always after
+16:35 birth there is something special about
+16:38 REM sleep and its function during that
+16:41 early period and we now start to
+16:43 understand why when you are first born
+16:46 you are still going through a huge
+16:49 amount of brain
+16:50 maturation and the recipe for the day
+16:53 there unlike when we are teenagers is
+16:57 exploding the brain with synapses all of
+17:00 these connections throughout the brain
+17:04 what we've discovered is that REM sleep
+17:06 acts as an electrical fertilizer to
+17:09 stimulate the growth of these
+17:11 connections within the brain it's almost
+17:14 as though you could think about an
+17:15 internet service provider with this huge
+17:18 new neighborhood and the first call of
+17:21 business is to go in and wire up each
+17:23 one of those homes with these Fiber
+17:25 Optic Cables that's what REM sleep is
+17:28 doing and if you start to deprive and
+17:32 these were studies gosh done many years
+17:33 ago by Howard rthor and others if you
+17:36 deprive animals of REM sleep you stunt
+17:38 the developmental growth of the brain
+17:41 and presumably the whole animal and the
+17:44 yeah as a consequence I mean if you look
+17:45 at its social behavior even just that
+17:48 it's profoundly abnormal because you
+17:50 don't have that REM sleep developed
+17:53 brain I mention this not because there
+17:55 is any causal evidence but we have seen
+17:58 REM sleep deep impairments in certain
+18:00 developmental
+18:02 disorders such as autism as well as ADHD
+18:06 I don't think there is any supportive
+18:08 evidence yet to come out with a claim
+18:10 that part of the trajectory underlying
+18:13 those conditions is abnormalities of REM
+18:16 sleep but I it's a very active area of
+18:19 research so it's a fascinating time
+18:22 though during infancy when you get these
+18:24 huge amounts of REM sleep why because of
+18:27 what we call synaptogenesis is which is
+18:30 simply the creation of sinapsis
+18:33 Genesis then as you move from 6 months
+18:37 across the next 18 months something odd
+18:41 happens Total Sleep time starts to
+18:43 decrease REM sleep starts to decrease
+18:46 but non-rem sleep actually increases
+18:49 even though Total Sleep time is
+18:51 decreasing and there's a strange peak in
+18:54 lighter stage nonrem what we call stage
+18:56 two nonr and those sleep spindles that I
+18:60 was describing in the first episode
+19:02 These bursts of electrical
+19:04 activity we will speak about the role of
+19:07 those sleep spindles in improving motor
+19:10 skill learning and we've done a many
+19:11 many years of work in this area why is
+19:14 that relevant to this phase of life
+19:17 that's right around the time when
+19:19 infants start to coordinate their limbs
+19:21 in a skilled way and begin to walk and
+19:25 we believe that it is part of the
+19:27 process of the development of the motor
+19:29 system enabling walking to begin amazing
+19:33 so then things will change further sleep
+19:36 time continues to decrease and by about
+19:39 age five or six now the cocktail blend
+19:44 of nonrem and REM is down to a stable
+19:47 ratio that will remain throughout the
+19:49 lifespan which is a 4:1 ratio so about
+19:53 20% of the time that you're asleep will
+19:56 be REM sleep and the remaining time time
+19:59 will be 80% of that time will be non-rem
+20:02 sleeping provided one is getting
+20:04 sufficient total amounts of sleep
+20:06 correct and getting it at the right
+20:08 moments in time that we described in the
+20:10 first episode getting that sort of that
+20:12 appropriate chronotype match to the
+20:15 24-hour clock that will certainly alter
+20:18 those things too so that's how sleep
+20:22 unfolds both at the first level of the
+20:24 lens monophasic basic polyphasic and
+20:28 then double clicking how the different
+20:30 stages of sleep unfold and what the
+20:33 reasons are behind that I then said once
+20:36 we're adults we become
+20:38 monophasic yes to a degree but there is
+20:42 some contention about the way that we
+20:45 sleep in modernity that we may not be
+20:48 sleeping in the way that we were
+20:51 designed to sleep which brings us back
+20:53 to basic sleep in the first episode we
+20:57 spoke about this strange after afternoon
+20:59 dip in our alertness that happens called
+21:01 the postprandial dip and it happens
+21:04 somewhere between the 1 to 4:00 p.m.
+21:06 region and it's measurable and it seems
+21:08 to be biologically wired into
+21:11 us if you look at certain cultures that
+21:14 are not touched by modernity so we and
+21:18 others have studied studied hunter
+21:20 gatherer tribes they don't quite sleep
+21:23 the way that we do and they don't sleep
+21:25 the way that we do for at least two
+21:26 reasons the first is that they will
+21:29 often have a siesta like pattern of
+21:31 behavior where especially in the hot dry
+21:34 season they will take a nap in the
+21:38 afternoon in the wet cooler season that
+21:41 may not be the case but they certainly
+21:43 have more of a basic pattern where
+21:46 they'll sleep longer at night and then
+21:48 have a short nap Siesta like and then of
+21:50 course there are Latin and Mediterranean
+21:52 cultures and they have this practice of
+21:55 the Siesta like Behavior coming back to
+21:58 the hunter gather tribes the way that
+21:59 they also do not sleep in a similar
+22:02 manner to that which we do is the timing
+22:05 of sleep they don't go to sleep as the
+22:09 sun goes down they will usually on
+22:11 average as a group they will usually go
+22:13 to sleep about 2 hours after Sundown and
+22:16 then they will wake up not with the
+22:18 rising of the sun they wake up just
+22:21 before that and you think how are they
+22:24 predictive of the light no the thing
+22:27 that changes first before the sun truly
+22:30 Rises is
+22:31 temperature and temperature is a very
+22:34 strong predictor that forces them
+22:36 awake so when you think about how
+22:39 they're sleeping then consider the term
+22:43 midnight most of us never really think
+22:45 about what the term means midnight
+22:48 refers to the fact that it is the middle
+22:51 of the night but for most of us in the
+22:54 modern world that's the time when we're
+22:56 thinking about sending our last email or
+22:58 posting to social media midnight is no
+23:01 longer midnight for society but it is
+23:04 for them so should we be thinking about
+23:08 midnight as the middle of the night in
+23:10 the context of the uh extreme early
+23:13 person morning person who you know
+23:17 presumably likes to go to bed around
+23:19 8:00 P.M wake up around 4:00 a.m. most
+23:21 people hear 4:00 a.m. and they go oh
+23:23 goodness you know that's early sort of
+23:25 um you know like the the mighty Joo
+23:26 willink is is uh famous for posting
+23:29 images of his of his uh digital watch
+23:32 usually I think it's 4:30 a.m. wake up
+23:34 and that's when he starts his workout so
+23:36 his Twitter and I guess they call X now
+23:39 feed and and Instagram is a replete with
+23:41 images of his watch 4:30 and people
+23:43 think goodness that's early right but he
+23:46 was a guest on this podcast spoken to
+23:48 him before but he goes to bed pretty
+23:49 early that's right most nights so in
+23:52 some sense you know midnight for him or
+23:55 for somebody with a similar schedule is
+23:57 truly middle of the night that's right
+23:59 right but for the other chronotypes for
+24:01 people that uh prefer to go to sleep or
+24:03 who naturally um get sleepy around 10 or
+24:06 11 p.m. or even later um how should they
+24:10 think about this biphasic polyphasic
+24:11 business because um at at some level um
+24:14 we all have to
+24:16 reconcile uh our sleep schedule with the
+24:18 with the demands of work and family and
+24:20 so on that's right so I was very
+24:23 specific when I said the hunter gather
+24:24 of tribes on average that's the way that
+24:27 they will sleep but like the rest of
+24:29 society there's a huge distribution and
+24:33 there will be some proportion of them
+24:35 who are a little bit like Joo who will
+24:38 be on the early side of that on the very
+24:40 early side of that but then there are
+24:42 other people who are clear night owls
+24:45 and they may not be going to bed until
+24:48 you know 10: or 11: and waking up
+24:51 later so there is a distribution there
+24:54 you don't have to worry that my
+24:57 statement of midnight on average that
+24:60 does seem to be when we are dislocated
+25:02 from all of the trappings of modernity
+25:05 how a group of Representative humans on
+25:08 average will sleep but there is huge as
+25:11 I said differences from one individual
+25:14 to the next by the way you can ask the
+25:16 question why do we have these things
+25:18 called chronotypes why is there such
+25:21 variability in how people have a
+25:24 preference for when they sleep wouldn't
+25:27 it just be easier if
+25:29 biology designed us all to be asleep at
+25:31 the same time not so we mentioned in the
+25:35 first episode that sleep is truly
+25:37 idiotic in the sense that you know
+25:39 you're not protecting yourself or the
+25:42 people that you care about and if
+25:45 everyone slept at the same moment in
+25:48 time you as a collective and as an
+25:51 individual would be vulnerable for an 8
+25:54 hour period 7 to n hour period but by
+25:58 way of this wonderful injection of
+26:01 variability as to preferences for when
+26:03 people sleep maybe there are some people
+26:05 who are going to bed at 8:00 p.m. and
+26:08 there are other people and they're
+26:10 waking up at 4: a.m. there are other
+26:12 people who go to bed at midnight and
+26:14 wake up at 8:00 a.m. so then think about
+26:17 that at some point what you've done is
+26:20 that there will always be someone or
+26:22 collection of people awake until
+26:24 midnight and then will always be a
+26:26 collection of people who are awake
+26:27 starting at 4:00 a.m.
+26:29 so as an individual everyone gets their
+26:31 8-hour opportunity but as a collective
+26:34 as a clan you are you've reduced your
+26:37 vulnerability down by 50% because Mother
+26:41 Nature injected the variability by way
+26:43 of genetics of chronotype to distribute
+26:47 that and lessen the burden does that
+26:49 make any sense it does and it reminds me
+26:52 of how the Circadian rhythm which we
+26:54 discussed in episode one is about 24
+26:57 hours not exactly 24 hours the rhythm of
+27:00 the supermatic nucleus neurons that
+27:02 generate the Circadian rhythm as I
+27:04 recall uh is rarely exactly 24 hours
+27:07 it's 24.2 or 24.4 and the idea in mind
+27:11 the just so story uh is that that
+27:15 variation allows for entrainment
+27:18 matching to the outside light dark cycle
+27:19 which changes across the year so you
+27:21 don't want it rigidly 24 hours because
+27:24 if there's any variation in light dark
+27:26 which of course there is you know even
+27:28 at the equator across the year there's
+27:29 subtle variations but certainly As you
+27:31 move away from the equator and so these
+27:33 these uh variations in you know your
+27:36 circadian rhythm uh clock scn supermatic
+27:40 nucleus might be 24.2 mine might be 24.6
+27:44 24 someone else
+27:46 24.1 and in that sense um allows some uh
+27:50 malleability to to matching the
+27:53 Circadian rhythm to outside light dark
+27:55 rhythms is that is that a a decent
+27:57 parallel for what we're talking about
+27:58 it's a beautiful demonstration that
+28:00 there is always some it's almost wiggle
+28:03 room in how biology is programmed
+28:08 because some degree of sort of noise
+28:11 almost sarcastic noise can be very
+28:14 beneficial and it's much more predictive
+28:17 of the way in which the world works and
+28:19 it's much more adaptive for a species to
+28:23 enact and to embrace that kind of
+28:25 variability and yours was a beautiful
+28:28 example
+28:29 that it's about 24 hours but it's
+28:32 certainly responsive to changes in light
+28:35 duration across the year and it has to
+28:37 be because we need to buckle ourselves
+28:40 to the light dark cycle for optimal
+28:42 survival and here is another
+28:45 demonstration of where it's not about
+28:47 the Cadian Rhythm but it's about the
+28:50 chronotype distribution not within an
+28:53 individual across the year but across
+28:57 individuals at any one moment in time
+29:00 and that variability once again provides
+29:03 a biological
+29:06 benefit in the first episode and again
+29:09 now you're discussing chronotypes and
+29:11 one one thing that I've been meaning to
+29:13 ask is you said that chronotype is
+29:16 genetically determined but that
+29:19 necessarily mean it is directly
+29:20 inherited from Mom Andor dad meaning if
+29:24 your parents are both extreme early
+29:26 morning types will you grow up to be an
+29:28 extreme early morning type you already
+29:30 established that during infancy and
+29:32 development uh adolescence Etc that our
+29:36 chronotype is somewhat masked by some of
+29:38 the developmental uh um uh Necessities
+29:43 um but once we reach young adulthood and
+29:45 and our chronotype has been established
+29:47 uh can we look to our parents to
+29:50 determine whether or not we are more
+29:52 likely to be in morning person or or
+29:55 late shifted it's very unlikely to find
+29:58 find anyone whose parents were both
+30:01 extreme morning types who is a neutral
+30:05 or an evening type and vice versa so my
+30:08 guess is that people with if they know
+30:12 of their biological parents and they
+30:14 know of their rhythms it's highly likely
+30:18 that you will at some point acquas in
+30:21 your lifetime to being very similar to
+30:24 them now there are certain life
+30:26 conditions and contexts where you can
+30:28 you know fight that um if you're really
+30:31 into you know if you're someone who is
+30:34 in punk rock band and you're touring all
+30:37 the time even though your mom and dad
+30:39 may be morning types and you may be a
+30:42 morning type you're on the road you're
+30:44 playing gigs there's no chance but at
+30:46 some point let's say you retire and you
+30:50 give yourself the opportunity to express
+30:52 your natural Rhythm you will go back to
+30:54 that so yes it's highly genetic it's not
+30:58 enre highly genetic there is some degree
+31:00 of modification that happens on the
+31:03 basis of context and I've just given you
+31:05 a good example of context and also your
+31:08 exposure to light you can be someone who
+31:10 is let's say a neutral like me but if
+31:13 you're constantly invaded by Electric
+31:16 Light at night you're drinking too much
+31:18 caffeine and you're on your laptop and
+31:21 your computer and your phone and you're
+31:24 always activated by social media it's
+31:27 very easy for someone like me to drift
+31:30 and become a 1 a.m. to you know 9 a.m.
+31:34 person that's not my natural type but
+31:37 context and the environment have shifted
+31:40 me but for the most part yes to your
+31:42 question I'd like to take a brief break
+31:44 and acknowledge our sponsor ag1 ag1 is a
+31:47 vitamin mineral probiotic drink that
+31:49 also contains adaptogens and is designed
+31:51 to meet all of your foundational
+31:53 nutritional needs by now I'm sure you've
+31:55 all heard me say that I've been taking
+31:57 ag1 since 201 12 and indeed that is true
+32:00 now of course I do consume regular Whole
+32:02 Foods every day I strive to get those
+32:04 Foods mostly from unprocessed or
+32:06 minimally processed sources however I do
+32:09 find it hard to get enough servings of
+32:11 fruits and vegetables each day so with
+32:13 ag1 I ensure that I get enough of the
+32:15 vitamins minerals Prebiotic fiber and
+32:17 other things typically found in fruits
+32:19 or vegetables and of course I still make
+32:21 sure to eat fruits and vegetables and in
+32:23 that way provide a sort of insurance
+32:24 that I'm getting enough of what I need
+32:26 in addition the adaptogens and other
+32:28 micro nutrients in ag1 really help
+32:30 buffer against stress and ensure that
+32:32 the cells and organs and tissues of my
+32:33 body are getting the things they need
+32:36 people often ask me that if they were
+32:37 going to take Just One supplement what
+32:38 that supplement should be and I always
+32:40 answer ag1 if you'd like to try ag1 you
+32:43 can go to drink a1.com huberman to claim
+32:46 a special offer you'll get five free
+32:48 travel packs plus a year supply of
+32:50 vitamin D3 K2 again that's drink a1.com
+32:55 huberman okay so getting back to these
+32:57 different uh phase opportunities for
+33:00 Sleep uh clearly I'm getting the
+33:02 language wrong here but vacular
+33:04 monophasic basic and polyphasic um could
+33:08 you give us a few more examples of
+33:11 different types of biphasic and
+33:13 polyphasic sleep so coming back to basic
+33:17 sleep I describe one version once we are
+33:19 adults which is the Siesta like notion
+33:22 one long bout at night short bout during
+33:25 the day and that bout during the day is
+33:28 usually matching that drop in alertness
+33:31 that we described it sort of hits that
+33:33 sweet spot right there and it's quite
+33:35 easy for some people to fall asleep in a
+33:37 period between somewhere between one and
+33:40 four 1 to four yeah and I know it's a
+33:42 large window but that just allows us to
+33:45 sort of know okay if you're someone like
+33:46 yourself who's a morning type you would
+33:50 probably start to want to nap a little
+33:51 bit earli or if you were basic someone
+33:54 like me a neutral probably an hour and a
+33:56 half two hours later still
+33:59 but there is a different version of
+34:01 basic sleep for adults that has been
+34:04 described in the literature and it's
+34:07 fascinating but I don't think it's
+34:09 biological it's the notion that some
+34:11 people will have heard called first
+34:13 sleep second sleep and now you are
+34:16 splitting your sleep into two phases but
+34:19 they're split across the night so the
+34:22 idea is that you fall asleep and you'll
+34:25 maybe have 4ish hours and then you wake
+34:30 up and you then are awake for several
+34:34 hours and then you go back to sleep for
+34:36 another 3 or 4
+34:38 hours if you look in history and the the
+34:42 record of of human history it's very
+34:44 clear that there were some cultures
+34:46 doing this particularly if you look at
+34:48 some of the European cultures Great
+34:50 Britain in particular there is good
+34:52 evidence that somewhere between about
+34:54 the 15th to 19th century seems to have
+34:57 ended during the kind of dezian
+35:00 era people were describing this behavior
+35:03 and they would wake up in the middle of
+35:05 the night after about 4 hours they would
+35:07 make food they would play music they
+35:09 would write they would make love it was
+35:12 a real thing and I'm not suggesting that
+35:15 it did not happen it clearly did and
+35:18 there's a there a great book that
+35:19 outlines this but is it the way that we
+35:23 were designed to sleep bif phasically
+35:25 versus the Siesta like and I don't think
+35:27 it is there is no good collection of
+35:32 evidence if you look at the biology of
+35:35 our human rhythms that argues that there
+35:38 is this magical period of a huge spike
+35:41 in Arcadian Rhythm that happens right in
+35:43 the middle of the night that should
+35:45 force us
+35:46 awake there is one paper that's often
+35:49 cited for this and in truth that paper
+35:51 if you read it says nothing about first
+35:53 sleep second sleep doesn't speak about
+35:56 basic sleep at all
+35:59 and that paper I think is unfairly used
+36:02 as a justification of first sleep and
+36:04 second sleep and the paper to me has at
+36:07 least three problem it's a great paper
+36:11 there's no no problem with the paper and
+36:12 its hypothesis but its use as
+36:15 justification for first sleep second
+36:17 sleep has three
+36:19 problems the first is the artificial
+36:21 nature of the study they weren't
+36:23 designing it to test the hypothesis but
+36:25 they had individuals in bed for 14 hours
+36:28 relative to a standard 8 hour period and
+36:31 sure enough what they found was that
+36:33 when you force people night after night
+36:35 to be in bed for 14 hours somewhere
+36:39 after about 6 or 7 hours they wake up
+36:43 and then you can't get out of bed in the
+36:45 study so you just lie awake and then at
+36:48 some point I don't know if it's through
+36:51 boredom or you drift back off into sleep
+36:54 and that was argued as a clear
+36:55 demonstration of this split sleep but as
+36:58 I said they're awake usually for about
+36:60 six and a half seven
+37:02 hours also there was no magical
+37:05 Awakening period it's a probability
+37:08 distribution and what that means is if
+37:10 you look at the data it's just more
+37:13 likely that people will wake up after
+37:15 about 6 or seven hours and they're more
+37:17 likely that they will go back down into
+37:18 sleep it wasn't as though the whole
+37:21 experiment demonstrated a very clear
+37:23 termination of sleep that everyone had
+37:25 at that moment in time so that's the
+37:27 first
+37:28 issue um and the second issue which is
+37:31 first issue it's kind of an abnormal
+37:33 thing 14 hours forced in bed the second
+37:35 is it wasn't a clear separation it's
+37:37 just simply higher probability the final
+37:40 issue is that it was a study done in
+37:43 only seven individuals healthy males and
+37:46 so I have yet to see it you know scaled
+37:50 up did it happen first sleep second
+37:53 sleep yes it did is there any strong
+37:55 evidence that that's how we naturally
+37:57 were designed and have evolved to sleep
+38:00 I in truth I don't think so at least I
+38:03 don't see good evidence right now
+38:05 supporting that but remain open to it in
+38:08 episode one we talked a little bit about
+38:10 body position during sleep uh and how
+38:13 different uh degrees of uh incline or
+38:16 decline might impact uh some of the
+38:18 features of sleep and I can't help but
+38:19 ask now as you uh described this basic
+38:23 pattern for people that were essentially
+38:26 experimentally restricted to to the bed
+38:29 um is there something about being
+38:31 horizontal that makes us
+38:33 sleepy there is and it's perhaps not for
+38:37 the reasons that you would think which
+38:38 is okay I'm just pre-programmed when I
+38:41 lie down and my head hits the pillow it
+38:44 turns out that it seems to be
+38:46 temperature that when your body is
+38:49 recumbent lying flat
+38:51 horizontal the distribution of how your
+38:55 body is able to move blood around the
+38:59 different regions and decrease your core
+39:02 body temperature meaning it can push
+39:04 blood warm blood out of the core of your
+39:07 body to these surface areas and when you
+39:11 push it out to the surface areas you
+39:14 release that heat it's this huge thermal
+39:16 dissipation that happens when we move
+39:18 Blood Out Of The Core to the surface you
+39:21 emit that heat and your core body
+39:22 temperature plummets when your body
+39:24 temperature your core body temperature
+39:26 decreases you have a higher likelihood
+39:29 of sleepiness in fact it's very
+39:32 difficult for you to fall asleep if your
+39:34 core body temperature does not drop and
+39:37 by lying down the body's what we call
+39:40 vasoactive ability to distribute that
+39:44 blood in a way that is permissive for
+39:47 thermal dissipation of core body
+39:49 temperature is superior and that's the
+39:52 reason why we find it easier to fall
+39:55 asleep lying down than let's say
+39:57 semi-recumbent or certainly propped all
+40:00 the way up and it's probably the reason
+40:02 naturally we evolve just to lie down on
+40:06 the floor very
+40:08 interesting maybe now is a good time to
+40:10 talk
+40:11 about basic sleep in the context of a
+40:15 about of sleep at night and the
+40:18 afternoon nap you've mentioned this
+40:19 postp parial dip that most people
+40:22 experience between 1: and 400 p.m. that
+40:24 many people try and combat with caffeine
+40:26 we will also talk about Caffe
+40:28 uh this episode um such an interesting
+40:31 substance and I think the most commonly
+40:34 used drug it is a drug after all
+40:37 worldwide I think more than
+40:39 90% of adults worldwide consume caffeine
+40:42 on a daily basis that's correct and I
+40:44 believe it is after oil it may
+40:48 be perhaps the second or at least the
+40:50 third most traded commodity on this
+40:53 planet and it is what we call a
+40:55 psychoactive stimulant is a stimulant
+40:58 and it's probably one of the only
+40:60 stimulants that we will readily give to
+41:02 our children and you know not be too
+41:06 concerned about it we'll get to caffeine
+41:08 in depth uh a little bit later in this
+41:10 episode but I can't help but uh just
+41:12 mention that someone I think it was
+41:14 Michael Polland said that you know
+41:15 caffeine is one of the few drugs that
+41:17 almost everybody takes just to quote
+41:19 unquote feel normal yeah exactly you
+41:23 know it's sort of I think sometimes you
+41:25 know sleep deprivation is is
+41:28 simply just the absence of of caffeine
+41:31 and um so it's a very interesting
+41:34 chemical which I have in truth changed
+41:37 my mind on and I'm happy to speak about
+41:39 why I've changed my mind but also some
+41:42 God rails too well we'll we'll go there
+41:46 meanwhile I'll take a sip of my uh
+41:48 Triple Espresso here as we discuss as we
+41:51 discuss naps are naps good for us should
+41:55 we nap what if we don't like naps why do
+41:57 we wake up from naps groggy sometimes
+41:60 and other times we feel refreshed tell
+42:02 us about
+42:04 napping naps are both good and bad
+42:08 depending on the situation naps can be a
+42:12 double-edged sword in other words we and
+42:15 others have done lots of studies on naps
+42:18 and the benefits are fascinating and St
+42:22 I'll tell you about one study we did we
+42:24 had participants assigned to one of two
+42:27 groups and at midday they all learned a
+42:29 whole list of new facts so it was a
+42:31 study about learning in memory and then
+42:34 one group took a 90-minute sleep
+42:36 opportunity sort of focused right around
+42:39 that drop in alertness the other just
+42:41 remained awake lying on a bed and they
+42:44 just watched a nature
+42:46 documentary and then 5 hours later we
+42:51 had them do another learning session and
+42:54 so they've woken up after the 90-minute
+42:56 nap they've got through that sort of
+42:58 initial lull that we'll discuss what
+42:60 that is after you wake up everyone's now
+43:03 back to operating temperature so in
+43:05 other words I've had you try to cram in
+43:08 a whole list of facts at midday and then
+43:10 a whole list of facts new facts again at
+43:13 5 p.m. and I can ask what is the
+43:15 learning capacity of your brain at
+43:18 midday and at 5:00 p.m. and is there any
+43:21 difference in your learning ability when
+43:23 you have had a nap in between versus not
+43:27 and sure enough what happened in the
+43:28 group that did not nap their learning
+43:31 capacity gradually declined across the
+43:33 day the nap group they were able to
+43:37 sustain their learning and in fact if
+43:39 anything improve it and the difference
+43:41 between those two groups at 5:00 p.m.
+43:43 was about
+43:45 20% so that's certainly non-trivial in
+43:47 terms of if you to say you know here's a
+43:49 new compound that can boost your
+43:52 learning capacity by 20% would you take
+43:54 it I suspect it would probably make some
+43:56 money so that's a demonstration of for
+44:00 learning in memory we did another study
+44:02 very much like that in terms of its
+44:03 design but we looked at your emotional
+44:05 brain and we were showing people
+44:08 different types of emotional expressions
+44:11 and having them rate them and we did
+44:14 that firstly before an appp and then
+44:16 after a na versus um that same time in
+44:21 sort of midday versus 5:00 p.m. and
+44:24 another group did not nap and sure
+44:25 enough the group that did not nap
+44:28 by about 5:00 p.m. they were starting to
+44:30 rate fearful faces and angry faces as
+44:33 much more fearful and much more angry
+44:36 but if you looked at the group that
+44:38 napped it was different they actually
+44:42 lessened the response to fear and they
+44:45 blunted the normal increase in Anger
+44:49 sensitivity across the day and the nap
+44:53 seemed to boost how positively you rated
+44:56 happy faces
+44:58 so a nap there had the ability to reset
+45:02 the magnetic north of your emotional
+45:05 compass and there was a beneficial
+45:08 almost added Rose tint to your world viw
+45:11 glasses after You' napped what was also
+45:14 interesting in those two studies two
+45:16 different types of sleep were
+45:17 transacting those benefits in the nap
+45:20 group that was doing the learning the
+45:23 learning benefit that they got wasn't
+45:25 just about them napping and sleeping it
+45:27 was about them having these sleep
+45:28 spindles the more of those sleep
+45:30 spindles that you had the greater the
+45:33 restoration of your learning capacity
+45:35 when you wake up for the emotional
+45:38 recalibration that I described in the
+45:40 nap that had nothing to do with sleep
+45:42 spindles or even non-rem sleep it
+45:44 required REM sleep to produce that
+45:47 benefit so there are certainly many
+45:50 benefits and we've look downstairs in
+45:52 the body blood pressure cardiovascular
+45:54 measures immune Health they all seem to
+45:57 benefit so at that point everyone may be
+45:60 thinking of course this sounds good not
+46:02 to mention the basics which is your
+46:04 attention your concentration your focus
+46:07 and your energy all improve by way of
+46:10 naps even your decision- making you said
+46:12 decision making yeah even your
+46:14 decision-making is improved so your
+46:16 capacity to make the correct decisional
+46:19 outcomes based on this weight of
+46:21 evidence that you're facing that's also
+46:23 improved so almost all areas of
+46:26 cognition that we've looked at and many
+46:29 areas of your emotional and mood Health
+46:31 we've looked at seem to benefit by way
+46:33 of a nap at that point you're thinking
+46:36 so then what's the problem the problem
+46:39 is that when you nap you release some of
+46:44 that sleep pressure that's been building
+46:46 up so in the first episode we spoke
+46:48 about a chemical called adenosine and
+46:51 the longer that you're awake the more
+46:53 adenosine that builds up the more
+46:55 adenosine that builds up the sleepy you
+46:57 will feel and after about 16 hours of
+46:60 being awake you should have lots of
+47:02 healthy sleepiness of adenosine in your
+47:03 brain to put you asleep and keep you
+47:06 asleep and when we sleep we are able to
+47:09 clear that adenosine from the brain so
+47:11 we wake up after 7 to 9 hours and if
+47:14 it's been good quality sleep we're
+47:16 refreshed because we've cleansed the
+47:17 brain in part of that
+47:19 adenosine when you take a
+47:22 nap like a pressure valve on a steam
+47:25 cooker you just Rel relase some of that
+47:28 healthy sleepiness that you've been
+47:30 building up so the the Dark Side of
+47:34 napping is if you are struggling with
+47:36 sleep and you suffer from insomnia the
+47:39 advice is do not nap during the day
+47:42 because you're setting yourself up for
+47:44 an even higher probability of failure at
+47:47 night why because when you nap you
+47:49 release some of that good sleepiness
+47:51 that we need to build up for you as
+47:53 someone who is struggling with sleep to
+47:55 give you the greatest chance of awai of
+47:57 sleepiness on your
+47:59 shoulders so if you are not struggling
+48:01 with sleep and you can nap regularly I
+48:03 would say naps are just fine and we can
+48:06 unpack what is an optimal nap and the
+48:08 protocol for what napping should
+48:11 be I would say that's great the only
+48:14 caveat is make sure that you're not
+48:16 napping too late into the day and this
+48:19 is one of the components of the protocol
+48:21 of how to nap because napping late in
+48:24 the day is too close to sleep and you
+48:28 can think of it almost like snacking
+48:30 before your main meal a nap late in the
+48:33 day just takes the appetite edge off
+48:35 your sleepiness so that when it comes
+48:37 time for sleep you're not as hungry
+48:40 anymore so just keep that in mind but we
+48:43 can unpack perhaps the optimal way to
+48:46 nap if you are going to nap and exactly
+48:50 the dos and the don'ts of that if that
+48:52 sounds of somewhat interest yeah that is
+48:56 uh of immen interest to me and I know
+48:58 many other people I'm a huge believer in
+48:60 naps I've always enjoyed um short naps
+49:03 of about 10 to 30 minutes unless I'm
+49:06 somehow sleep deprived in which case I
+49:08 will sleep for an hour or even a little
+49:11 bit more but I make sure I set an alarm
+49:13 U really based on advice that you gave
+49:15 me which was to um first of all decide
+49:18 whether or not a nap is beneficial for
+49:21 for for me or for whoever is considering
+49:23 that um but then to make sure that
+49:26 however long that nap is zero to 90
+49:29 minutes that it not be longer than 90
+49:31 minutes because the real goal is to not
+49:33 disrupt nighttime sleep that's right
+49:35 which is essentially just a a more
+49:36 long-winded way of saying what you just
+49:38 said so how does one determine the
+49:41 optimal duration of nap um and in
+49:45 particular to avoid the problem of
+49:49 disrupting nighttime sleep by napping
+49:51 but also this uh rather common
+49:54 phenomenon of waking up and feeling kind
+49:56 of groggy or even I'm kind of grumpy the
+49:59 post-nap face uh or we should call the
+50:02 post-nap expression
+50:04 right right the P NE what's your P are
+50:07 do you wake up um in the and for morning
+50:10 too some people wake up and they're like
+50:12 that that face and then there's the like
+50:15 good morning you know and I think people
+50:16 that wake up with the good morning are
+50:18 particularly delightful unless you're of
+50:20 the post Snap expression that is kind of
+50:22 the the crumpled face and then you just
+50:24 you don't want to be around those people
+50:25 right no absolutely
+50:27 um yeah and this probably relates to
+50:30 spirit animals and things like that some
+50:31 people wake up like a like a cheerful
+50:33 chipmunk and other people seem to wake
+50:35 up like my Bulldog Costello where it's
+50:37 you know um jowls still in contact with
+50:40 the floor yeah so um P I'm trying to
+50:43 hold it together and not Absol just fall
+50:45 apart it's brilliant please trademarket
+50:48 so firstly to your question how to
+50:52 optimally nap the word optimal is
+50:56 interesting because
+50:57 when you people say how long should I
+50:60 nap what's the optimal nap duration the
+51:02 question I have back to them is what are
+51:05 you trying to optimize because once I
+51:08 understand what you're trying to
+51:09 optimize I can give you a better
+51:12 prescription non-medical I'm talking
+51:14 about here the a better sort of you know
+51:16 protocol piece of advice for how to nap
+51:19 I mentioned the study about emotional
+51:21 faces in part for a specific reason cuz
+51:24 I told you there the benefit came by way
+51:26 not of non REM sleep but REM sleep and
+51:28 in our first episode we said that when
+51:31 you go through these on average 90minut
+51:33 Cycles you get most of your non-rem
+51:35 sleep first and then you'll have this
+51:37 bout of REM sleep at the end and it
+51:39 always seems to go that way when you are
+51:41 a healthy normal person you go into
+51:43 non-rem sleep and then you go into REM
+51:45 sleep it's very rare that you ever go
+51:47 directly into REM sleep there are only
+51:49 two reasons when that seems to happen
+51:51 the first is a clinical condition called
+51:54 noopsy where you can have sleep onset
+51:55 REM sleep and very rare the second is if
+51:58 you are horrifically deprived of REM
+52:01 sleep night after night after night and
+52:03 I let you sleep then at that point REM
+52:07 sleep the pressure for REM sleep has
+52:08 been built to to the point of being
+52:11 almost just insatiable and your brain
+52:14 goes straight into REM sleep but with
+52:17 those two things aside you go into
+52:19 non-rem sleep first so I brought up the
+52:22 emotional study of resetting your sort
+52:25 of mood uh compass
+52:27 because to get that REM sleep you had to
+52:30 nap for a longer period of time because
+52:32 you had to get through the non-rem sleep
+52:34 first before you get the REM sleep but
+52:38 let's come back to then assuming optimal
+52:41 is for most people when they speak about
+52:43 naps I just want the quick reboot I want
+52:47 my alertness and concentration which are
+52:49 failing because I'm staring at the
+52:50 screen or I just can't concentrate on
+52:53 the work that I'm doing I want my
+52:55 alertness and my concentration to be
+52:56 improved proved I want that sort of
+52:58 slight boost in brain energy where I
+53:01 know I can sustain myself for now a
+53:03 longer period of time and I've got the
+53:05 motivation which is really in some ways
+53:08 how I like to think about energy as well
+53:10 I've got the motivation the drive to
+53:12 keep going which is just starting to
+53:14 fail me to get those basic things which
+53:18 is what most people nap for aim for 20
+53:21 minute nap why 20 minutes if I thin
+53:25 slice the nap duration and and those
+53:27 Studies have been done where we look at
+53:29 essentially what's called a dose
+53:30 response curve I give you 5 minutes of a
+53:32 nap 10 minutes of a nap 15 minutes 20
+53:35 minutes 30 minutes 45 minutes 90
+53:38 minutes after 5 or 10 minutes you don't
+53:41 really get very much you will wake up
+53:43 and you'll have some degree of improved
+53:47 alertness and your basic reaction time
+53:48 may be a little bit quicker but that
+53:50 Fades very quickly and you don't sustain
+53:53 that
+53:53 benefit once you get past about 15 to 17
+53:58 minutes now things start to look
+53:60 different you get these nice benefits
+54:02 for concentrational alertness and
+54:04 motivation and those things sustain so
+54:07 once you wake up out of that probably
+54:10 really I would say 20 minute nap at that
+54:13 point you've got some good wind in your
+54:15 concentration and energy sales for the
+54:18 brain and that will sustain you
+54:21 throughout the rest of the afternoon and
+54:23 into the
+54:25 evening the benefit of the 20-minute nap
+54:28 is that you don't get the
+54:33 PNE trademark Andrew hubman you don't
+54:36 get that almost sleep hangover so some
+54:39 people will say it's strange I nap maybe
+54:42 I'll nap 45 minutes 50 minutes and I
+54:45 wake up and to be honest Matt I almost
+54:48 feel worse after the nap than I did
+54:51 before and I don't understand it it's
+54:54 something called Sleep inertia
+54:57 and an extreme version of this is in the
+55:00 first two hours of your night of sleep
+55:03 you get a phone call or an alarm goes
+55:06 off and you wake up and you are just
+55:09 kind of lost in the ocean you're looking
+55:12 around at your surroundings you're just
+55:14 in this groggy State you're half awake
+55:17 half asleep and you can respond and you
+55:19 can do things but boy does it feel
+55:22 miserable and it's almost as though
+55:24 you're going from the ground floor right
+55:26 up to the penthouse suite but you get
+55:28 stuck somewhere in between kind of you
+55:30 know floor 13 and it's this rough
+55:33 state if you go out into sleep light
+55:37 stage one nonrem then stage two nonr and
+55:41 just before you get into the very
+55:43 deepest stages of non Ram 3 and four
+55:46 that starts to happen around 30 to 40
+55:48 minutes for most people but by cutting
+55:52 your nap off at 20 minutes you still get
+55:55 these nice benefits from a good chunk of
+55:58 healthy non-rem sleep but you're not
+55:60 going so far into the cycle so deep into
+56:03 your nonr that when you wake up after 20
+56:06 minutes you're not in that what we call
+56:09 Sleep inertia phase that sleep
+56:10 grogginess that sleep hangover phase so
+56:13 it's a nice benefit that you get all of
+56:15 these improvements in your brain but you
+56:17 wake up and very quickly you're back up
+56:19 to operating temperature and you don't
+56:21 suffer that inertia now that's not to
+56:24 say that when you sleep or you nap
+56:26 longer
+56:27 you don't start to get more benefits you
+56:29 do and those benefits are both greater
+56:33 in their magnitude and sustain for a
+56:36 longer period of time they do it's just
+56:39 that you have to understand the tradeoff
+56:41 that you will suffer which is I will get
+56:44 more bang for my book and I will get
+56:46 more benefits but I will in the first
+56:50 sort of hour or so have to understand
+56:53 that at that point I may even be
+56:55 functioning worse than than that which I
+56:57 did before I even started napping but if
+57:01 you're patient and you go through it the
+57:03 rewards on the other side are
+57:06 significantly better still so that's the
+57:09 first piece of advice and when it comes
+57:11 to how to nap I would say the dose and
+57:13 the timing make the poison and poison is
+57:17 hyperbole in here it's simply just the
+57:21 poison being how much sleep and nurs
+57:22 you're going to suffer so aim for about
+57:25 20 minutes that's the do the timing
+57:27 comes back to that which we described
+57:29 before do not nap too late into the day
+57:32 so what's the rule of thumb here for a
+57:34 protocol on average for the average
+57:36 adult I would say don't nap after about
+57:39 300 p.m. 20 minute naps sometime between
+57:44 300 p.m. and if you're struggling with
+57:47 sleep don't do this at all if you're not
+57:49 and you're able to get to sleep fine
+57:52 this seems to be a good ingredient for
+57:55 the basic return on your investment
+57:57 again if you tell me what's the optimal
+58:00 nap duration we need to have a
+58:02 conversation to understand what is it
+58:04 that you're going after here what are
+58:05 the benefits and then I can sort of you
+58:08 know create a finger Buffet Kaleidoscope
+58:11 match to what you need and we can think
+58:13 about the nap duration as a consequence
+58:16 thank you that's very informative um I
+58:18 have a colleague at Stanford who's a
+58:20 Howard Hughes investigator which for
+58:22 those that don't know is a a rather
+58:24 elite club of uh academic research they
+58:27 have to essentially try out for it they
+58:29 can every 5 years they go up for Renewal
+58:32 it's it's a lot of money which makes
+58:35 gives them a greater capacity to uh take
+58:37 on greater risk uh work higher risk work
+58:40 um and he's also a member of the
+58:41 National Academy and he was one of these
+58:43 people that graduated high school at 15
+58:45 years of age one of these phenoms and he
+58:48 is so religious about his napping such
+58:51 that when he travels to give seminars at
+58:54 other schools he insists that they
+58:56 schedule a nap time for him after lunch
+58:59 and in his office um you know at between
+59:02 12:30 and and 1: p.m. he's napping
+59:04 everyone knows this and um and I mention
+59:06 this because I think that um oftentimes
+59:08 people think of the Nappers as the lazy
+59:10 ones but um his output is um near
+59:14 superhuman and he attributes U much of
+59:16 that output uh to the nap not just the
+59:19 post-nap work that he's able to perform
+59:22 but his ability to uh just kind of
+59:24 manage so many ideas he has enormous
+59:27 laboratory and that's just one example I
+59:28 think there are examples from sport of
+59:30 um sprinters taking naps on the you know
+59:33 on the side of the the track field I
+59:35 mean so it seems that a capacity to nap
+59:39 is also something worth considering
+59:41 because I think many people listening to
+59:42 this are thinking well I can't nap
+59:44 should I nap you know um and can one
+59:48 teach themselves to nap so that's the
+59:50 question um if one would want to explore
+59:52 napping and um is that something that
+59:55 one should even consider doing if you
+59:56 don't have a propensity to nap should
+59:58 you avoid it if you want to try naps how
+60:00 could one teach oneself to nap you just
+60:02 mentioned earlier uh lying down uh
+60:05 relates to body temperature body
+60:06 temperature uh relates to sleepiness and
+60:09 then as a third question I promise I'll
+60:11 repeat these if we need to uh as a third
+60:13 question I'd like to have a little bit
+60:15 of a discussion about some of the pseudo
+60:17 naap states that um I certainly am
+60:20 intrigued by you know for instance just
+60:22 lying down and I'm doing a progressive
+60:24 bodily relaxation things like Yoga Nidra
+60:26 uh non-sleep deep rest which is an
+60:28 acronym ioin simply to to um make it
+60:30 clear what I was talking about but it's
+60:32 very similar to Yoga Nidra um things of
+60:34 that sort in other words but simply
+60:38 should everyone think about having an
+60:41 early to mid-afternoon
+60:42 protocol to reset their cognition and
+60:46 their body we call it a nap but does it
+60:48 have to be a nap and if we're not good
+60:49 Nappers should we try and if so how
+60:52 should we go about it yeah so TI your
+60:54 three questions firstly if you're not a
+60:56 natural Napper should you start doing it
+60:59 um if you want to start doing it how
+61:01 should you do it and then the third is
+61:03 is there some kind of you know
+61:05 substitute for a like kind which would
+61:09 be these Li these I I'd love the
+61:11 phraseology that you use these Lial
+61:13 states do they mimic that are they
+61:16 different to that how should we think
+61:18 about those the first thing I would say
+61:20 to point number one if you are not a
+61:23 natural Napper don't necessarily Force
+61:26 yourself to be as long as you're getting
+61:28 the sleep that you feel you need at
+61:29 night and you feel refreshed and
+61:31 restored during the day and you don't
+61:34 have that sort of postrenal drop to the
+61:36 point of thinking I almost need to nap
+61:39 during the day there is no pressure
+61:41 based on anything I've been telling you
+61:43 for you to start napping nor should
+61:45 there be any reason that you do start
+61:47 napping but let's say that you want to
+61:49 try what would be the right protocol to
+61:52 improve and increase the likelihood
+61:56 the best way you can do this is to mimic
+61:60 nighttime as best you can so wherever
+62:03 you are if you can shut off the
+62:06 lights make sure that you can block out
+62:09 you know curtains blinds if you can't do
+62:13 that fully and many people won't be able
+62:15 to develop an IM mask procedure um so
+62:19 put an IM mask on make sure you block
+62:22 out noise earplugs you can use a sound
+62:25 machine if you want and we can speak
+62:26 about sort of sound machines and whether
+62:29 or not they're good or bad on sleep and
+62:31 then you can lie down make sure that you
+62:34 try to take your shoes off and get under
+62:39 some kind of a blanket because we're so
+62:42 Contex cued by having something wrapped
+62:45 around us called a blanket or a duvet
+62:47 that to do it without that if you are
+62:49 not a natural Napper can help you again
+62:52 that some people will say I can just
+62:53 kick my feet up on my desk sit back in
+62:55 my reclining chair in the office and I
+62:57 can fall asleep that's great but if
+62:59 you're not a natural person I'm just
+62:60 trying to tell you things that increase
+63:02 the probability of that and then set the
+63:05 alarm I like your idea of making sure
+63:07 that if you do fall asleep you don't
+63:09 accidentally go too long and then just
+63:11 feel miserable so mimic the conditions
+63:15 that you're trying to get that you would
+63:17 normally get at night that will increase
+63:20 the probability mask out noise mask out
+63:23 light kick your shoes off have some kind
+63:26 of a blanket wrapping around you that's
+63:28 probably the best and then time it based
+63:31 on this sort of post pral drop you will
+63:34 know yourself everyone has fallen prey
+63:37 to it you know W it's usually around
+63:40 about 3 4 p.m. that I do start to feel
+63:44 this decline or it's around 1 p.m. try
+63:46 to match it in accordance with that so
+63:49 those are the first I think two
+63:50 questions should you not necessarily if
+63:53 you would like to and I'm not normally
+63:55 doing it how can you do it the final
+63:58 point I think is fascinating which is
+64:00 these alternate states
+64:04 of conscious brain activity the most
+64:08 obvious is when we're awake and when
+64:10 we're asleep those are the two most
+64:12 dramatic changes in Consciousness that
+64:15 we experience on a daily basis short of
+64:18 anesthesia I've become like you very
+64:21 fascinated by these sort of both
+64:23 meditative States or these linal states
+64:27 I think at some point you and I should
+64:28 collaborate and we should do some work
+64:30 and really unpack this but the reason I
+64:32 find this interesting is because I'm
+64:34 going to guess you are having sleep
+64:37 likee States but you are not fully
+64:41 asleep how would I Define a sleep-like
+64:43 state what we've learned is that your
+64:46 brain the way it sleeps isn't on mass
+64:49 it's not as though your entire brain
+64:52 sleeps different territories of your
+64:55 brain can sleep in different
+64:59 ways and what we've also known and
+65:02 there's some argument even individual
+65:05 brain cells seem to have a period where
+65:07 they go into sleep and these individual
+65:10 neurons will start to show what look
+65:12 like these beautiful big powerful deep
+65:14 slow waves in terms of their firing rate
+65:17 at least in terms of those neurons
+65:19 firing away I bring this up because if
+65:22 that means that your brain can have
+65:25 local sleep rather than Global sleep if
+65:29 you are in global sleep you're out like
+65:32 a light you are a sleep but perhaps
+65:36 these Lial States the reason that they
+65:38 give these benefits is because you are
+65:40 still awake not Global sleep so if
+65:44 you're in global sleep you're asleep but
+65:45 you're awake so you're not in global
+65:47 sleep but you may be having local sleep
+65:50 now using special um setups in my
+65:53 laboratory we can apply tens maybe
+65:56 hundreds of electrodes all over your
+65:58 head and we can map the the sort of the
+66:02 the different places where your brain is
+66:04 having sleep in much higher resolution
+66:08 so rather than a you know 480 DPI movie
+66:12 on YouTube I'm now in 4K resolution I
+66:16 can really dismantle what's going on um
+66:19 analytically in your brain I'm going to
+66:21 guess that when you're going into these
+66:23 states and you report coming out of
+66:25 those states and I ask you on a scale of
+66:28 1 to 10 how would you rate that as an
+66:31 experience based on your common
+66:33 experience the greater the intensity of
+66:37 the lional benefit and state that you
+66:39 experienced I'm going to predict is
+66:42 directly related to the extent of this
+66:45 this local deep non-rem slow wave sleep
+66:47 that's happening you're still awake but
+66:50 some parts of your brain for maybe
+66:52 seconds of time or maybe even tens of
+66:54 seconds of time I'm going to bed will be
+66:57 oscillating in what look like slow wave
+66:60 sleep deep sleep States and if all I
+67:03 would be able to look at is that one
+67:05 part of your brain and that small
+67:07 cluster of electrodes and someone said
+67:09 to me is this person awake or asleep I
+67:11 would say oh they're asleep they're in
+67:13 deep sleep but then if you slowly reveal
+67:15 and back out and show me the rest of the
+67:17 brain and what it's doing I would say oh
+67:20 my goodness no this person must be awake
+67:23 but that local territory that District
+67:25 up there in their brain they were having
+67:27 slow wave
+67:28 sleep I think that's what we could find
+67:32 and that may predict some of the
+67:34 benefits that you get some of the
+67:36 productivity energy benefits by the way
+67:38 I should note that with all of this nap
+67:41 racket NASA figured this out back in the
+67:44 1980s they were looking at ways to
+67:47 optimize their astronauts because when
+67:49 you are up in orbit depending on what
+67:52 orbit you're in you are rotating around
+67:54 the planet maybe 10 and 20 times per 24
+67:58 hours so you're seeing 10 to you know 20
+68:01 sunsets and sunrises so your sleep is a
+68:04 total mess and you can safety check
+68:08 almost everything in terms of Technology
+68:11 but the one weak Link in a space mission
+68:14 is this thing called the human being
+68:15 that's where errors typically happen so
+68:18 how do you drisk a human error up in
+68:21 space because if you make an error up
+68:24 there I mean on the ground not great up
+68:26 there kind of
+68:27 catastrophic you can try to optimize
+68:31 their ability to sleep and their ability
+68:33 to maintain Focus concentration
+68:35 alertness and productivity and what they
+68:37 found was that these naps produced
+68:40 almost a 20% boost in short naaps 20%
+68:44 boost in their alertness and almost a
+68:46 50% boost in their task productivity and
+68:50 it was so powerful that it translated to
+68:53 the terrestrial um employees of NASA on
+68:57 the ground and it became what was known
+68:59 as the NASA nap
+69:00 culture and from there on we had what we
+69:03 called power naaps Power naaps by the
+69:06 way why are they called power naaps and
+69:08 you think well just because it Powers me
+69:11 up it's a good idea but it's wrong it
+69:14 has a very specific story a fascinating
+69:16 one two legends in my field David dingis
+69:20 uh and Mark Rose kind they were looking
+69:24 at how to instigate
+69:26 risk mitigation not in astronauts but in
+69:29 pilots who are doing long haul
+69:32 flights because the most dangerous
+69:34 aspect of a long haul flight is when it
+69:37 is coming down to land and that's when
+69:40 they can sometimes have these things
+69:42 called a catastrophic hole loss which is
+69:46 a euphemistic phrase for a terrible
+69:48 plane crash and they were trying to say
+69:51 how could you use nap
+69:53 strategically to drisk that and improve
+69:55 their
+69:56 alertness and they asked a very
+69:58 interesting question if they can nap for
+70:01 only a certain period of time because
+70:03 they have to be at work on the plane at
+70:05 the for the rest of it when should you
+70:07 place that nap should you do it at the
+70:10 start of the long call flight in the
+70:12 middle or towards the end and most
+70:15 people would bet like they I think did
+70:18 it's best to place it at the end when
+70:20 you're really starting to struggle get
+70:22 that boost and then you wake up you're
+70:25 not in sleep in OA cuz it's been brief
+70:27 and then you're energized for landing
+70:30 they didn't find that they found that
+70:32 the most optimal time to nap was early
+70:35 on in that long haul flight and it
+70:38 sustained them throughout the rest of
+70:40 the flight now they took their findings
+70:43 to the FAA who were funding the work um
+70:47 and the Federal Aviation Authority here
+70:50 in the United States and they said we've
+70:52 got some great findings and we think we
+70:55 should implement this and we would like
+70:56 to use a term to help Pilots understand
+70:59 this and it's called prophylactic
+71:03 napping and of course there were many
+71:06 Chuckles throughout the room perhaps
+71:08 inappropriate and they just said look
+71:11 you've got to understand our Pilots the
+71:14 you know kind of alpha male guys and if
+71:16 you're starting to say you need to
+71:18 prophylactically NAB it's not going to
+71:20 be adopted that's a nogo so they looked
+71:23 around the room because it's an alpha
+71:25 male culture it's a mostly masculine
+71:27 culture at that time they said what
+71:29 could we and there's a lot of beard
+71:31 stroking and they said I've got it power
+71:33 naaps it's got to be about power and so
+71:36 that is where if you've ever wondered
+71:38 where the term power naaps come from
+71:40 it's not because it reboosts your power
+71:42 which it does and boost it back up it's
+71:45 because there was Chuckles at the time
+71:48 prophylactic napping I'd like to take a
+71:51 brief break and acknowledge our sponsor
+71:52 eight sleep eight sleep makes Smart
+71:54 mattress covers with cooling Heating and
+71:56 sleep tracking capacity many times on
+71:58 this podcast we discuss how in order to
+72:00 fall and stay deeply asleep your body
+72:02 temperature actually needs to drop by
+72:04 about 1 to 3° and in order to wake up
+72:07 feeling maximally refreshed and
+72:08 energized your body temperature needs to
+72:10 heat up by about 1 to 3° eight sleep
+72:13 makes it very easy to control the
+72:15 temperature of your sleeping environment
+72:16 so that it's easy to fall and stay
+72:18 asleep and wake up feeling refreshed I
+72:20 started sleeping on an eight- Sleep
+72:21 mattress cover several years ago and it
+72:23 has completely and positively
+72:25 transformed my sleep so much so that
+72:27 when I travel to hotels or airbnbs I
+72:29 really miss my eight sleep I've even
+72:30 shipped my eight sleep out to hotels
+72:32 that I've been staying in because it
+72:33 improves my sleep that much if you'd
+72:35 like to try eightsleep you can go to
+72:37 8sleep.com
+72:38 huberman to save $150 off their pod 3
+72:41 cover eight sleep currently ships to the
+72:43 USA Canada UK select countries in the EU
+72:47 and Australia again that's 8sleep.com SL
+72:50 huberman the naming of things fascinates
+72:52 me especially in um the uh landscape of
+72:56 health and well-being um also um and
+72:59 that's one reason why um having become a
+73:03 real fan and practitioner of Yoga Nidra
+73:06 which I think translates to yoga sleep
+73:08 which is this process of lying down for
+73:09 a period of 30 to 60 Minutes Progressive
+73:12 relaxation this is these are scripts
+73:14 that are readily available as this is a
+73:17 a uh age-old practice um in in India um
+73:22 that is meant to restore mental and
+73:24 physical Vig Vigor by placing one into
+73:27 one of these Lial States the um and I
+73:29 have great respect for the uh ner
+73:32 tradition um but um sometimes the names
+73:36 are a separator so people who hear Yoga
+73:38 Nidra and they think oh it must be yoga
+73:40 movement and that's of course not true
+73:41 or they think um that there must be some
+73:43 mystical component to it which is not
+73:45 necessarily true sometimes they include
+73:47 intentions and things like that but
+73:48 often not so that's why I coin this um
+73:52 uh phrase non-sleep deep rest which is
+73:54 essentially maintains the
+73:56 critical components of Yoga Nidra um but
+73:59 doesn't include intentions and um has
+74:01 these shorter uh 10 or 20 minute um
+74:04 protocols so it'd be um great fun and um
+74:07 I think very interesting for us to do
+74:08 that project to explore what are the
+74:09 brains uh activation States or
+74:12 deactivation States as the case may be
+74:14 in these um non-traditional or Lial
+74:16 State uh practices now um along the
+74:19 lines of power napping specifically and
+74:21 the naming of power napping I think it's
+74:23 more than than just a a um anecdote
+74:27 because I think it is very important for
+74:29 people to understand that um that these
+74:33 protocols these tools that NASA and that
+74:35 Laboratories have have developed um
+74:38 often times are are for other purposes
+74:40 but they translate to a kind of broader
+74:42 significance and what I'm hearing and
+74:44 what I'm starting to integrate as we
+74:46 have today's conversation is that it
+74:48 seems that there is pretty good reason
+74:52 to ex at least explore basic sleep right
+74:56 that that for the non-nappers to to
+74:58 really think about whether or not they
+74:59 would like to explore napping as you
+75:02 mentioned they don't have to and then
+75:03 for people who are already um napping to
+75:06 really think about the placement of that
+75:08 nap uh within the day and the duration
+75:10 of that nap what you told us a few
+75:12 moments ago suggests that I should be
+75:15 doing or anyone that's doing naps or
+75:18 entering these Lial States like nsdr
+75:20 might want to shift them a little bit
+75:22 earlier than uh the period in which they
+75:24 first become sleepy to take that nap is
+75:27 that right I mean like so for instance
+75:29 should I do as my colleague and you know
+75:31 finish lunch and and lie down for 10 15
+75:33 minutes um rather than wait until 2 or 3
+75:36 p.m. is that is that something that that
+75:38 could make a meaningful difference I
+75:40 think it could and I think it really
+75:41 again depends on how much of a struggle
+75:43 sleep becomes in the evening for you if
+75:47 it is becoming the later that you nap if
+75:50 your sleep becomes either a more
+75:53 difficult to initiate in the evening or
+75:55 maybe you don't have any problems
+75:56 falling asleep but for some reason when
+75:59 I look back I'm now starting to wake up
+76:01 more throughout the night that in part
+76:04 again it's not just that if you nap late
+76:06 in the day you struggle to fall asleep
+76:08 you may not the other consequence that
+76:11 can happen which is non-mutually
+76:12 exclusive is that you then stay in not
+76:16 as deep as sleep and your sleep is more
+76:19 some more fragile in that sense so the
+76:22 probability that you will wake up
+76:24 because because you had the nap so late
+76:27 in the day is higher in the middle of
+76:30 the night and then when you wake up like
+76:32 many of us do and you go to the restroom
+76:35 or It's Perfectly Natural but the speed
+76:38 with which you can then fall back asleep
+76:40 is compromised why because you've
+76:43 jettisoned some of that sleepiness by
+76:45 way of the nap and there isn't as much
+76:48 to take you back down into sleep after
+76:51 you've woken up so I would just say that
+76:53 if you are seeing that pattern that the
+76:56 later napping that you're doing if
+76:58 you're doing that and again there's no
+76:60 reason that you need to nap only if you
+77:01 choose to nap if that's the case then
+77:04 consider not necessarily obviating the
+77:07 nap that may not be required just bring
+77:10 it back earlier take it after lunch see
+77:13 how things work out do the experiment
+77:15 and when you do the experiment make sure
+77:17 that you do what I would describe as the
+77:18 onof on experiment which is where you're
+77:22 napping as you normally do and you've
+77:24 noticed perhaps some problems with your
+77:26 sleep then do so that's sort of the the
+77:31 well it's sort of the on off on phase so
+77:34 then change your nap protocol and move
+77:37 it earlier so now you've Switched Off
+77:40 Your Standard protocol and you've moved
+77:42 on to something different so you're on
+77:44 your standard protocol and then you come
+77:46 off it and when you come off it meaning
+77:47 you go to an earlier nap and you say
+77:50 gosh things do seem to be better maybe
+77:53 he he had something there and it does
+77:54 seem to
+77:55 improve good but I don't trust that
+77:58 because maybe it's just a placebo effect
+78:00 that you you know hear some dulit
+78:03 British tones and you get convinced that
+78:05 maybe that would work and you've now
+78:09 instead after about two weeks of doing
+78:11 that and things have improved go back to
+78:13 your original schedule go back on to
+78:16 your original protocol I'm not as
+78:19 interested about the fact that things
+78:21 got better when we changed it I'm
+78:24 interested in the question do things get
+78:26 worse when we stop it and so when we
+78:29 stop the intervention if things got
+78:31 worse again now I'm I'm believing it a
+78:33 lot more so just as a tip if you are a
+78:36 self- tinkerer and you don't have to do
+78:37 that but if you're idiotic like me and a
+78:39 scientist and you want to do it with
+78:41 this city riger that's the way I would
+78:44 suggest doing it I don't think it's
+78:45 idiotic at all I think it's systematic
+78:47 and what you just described is uh both a
+78:50 negative control and a positive control
+78:52 experiment so you're you are a scientist
+78:55 through and
+78:57 through are there any individuals that
+78:59 should absolutely avoid napping you know
+79:01 I'm heard lore of you know um elderly
+79:06 folks um folks with certain conditions
+79:09 um you know can't imagine um which but
+79:13 um I'm sure you'll tell us that for whom
+79:16 napping is harmful to their health it's
+79:19 a very I think interesting question
+79:22 because the strongest evidence comes
+79:24 back to that which we we've mentioned
+79:26 before which is insomnia and really the
+79:28 recommendation there is just avoid naps
+79:31 it's and what's problematic about
+79:35 insomnia when you are having such tough
+79:39 times with sleep at night and you are
+79:42 just dragging through the day it is
+79:44 miserable and I am you know I I'm very
+79:48 protective of my sleep um for the most
+79:50 part I
+79:51 sleep pretty well but I've I'm I'm not
+79:55 immune to the vagaries of sleep I've had
+79:57 two bouts of insomnia throughout my life
+79:60 both have been what we call reactive
+80:01 insomnia reactive to an event or
+80:04 something happening and I know how just
+80:09 desperate and hungry you are for sleep
+80:13 and if it's happening week after week
+80:16 month after month I'll just do anything
+80:19 to get sleep when I can and the
+80:20 Temptation therefore to nap when you are
+80:24 suffering from insomnia is that much
+80:26 higher and therefore the advice is that
+80:29 much harder to adopt but trust me that
+80:32 is one of the components that we have in
+80:34 the psychological treatment bucket that
+80:37 we use for insomnia which is called
+80:39 cognitive behavioral therapy for
+80:41 insomnia or cbti for short and you can
+80:44 just look it up or um on my own podcast
+80:47 I done a six-part series on on uh
+80:49 insomnia so I would say try to back away
+80:53 in that circumstance but you brought up
+80:54 a another example which is in aging
+80:57 there I think the evidence is a little
+80:60 less causal so you have to be more
+81:02 cautious about recommending the absence
+81:05 as I was with insomnia of abstaining
+81:08 from naps but the data has now become
+81:11 quite strong that when you get past
+81:13 about 65 years old and you look at
+81:16 napping behavior in large
+81:19 epidemiological studies and you say is
+81:22 there a positive benefit in aging for
+81:25 napping or is there no benefit at all
+81:28 and they looked at that because they
+81:30 thought well that perhaps based on the
+81:32 work in healthy adults that I've
+81:33 described that would be good for older
+81:36 adults not only did they find that it
+81:38 wasn't good they found that it was
+81:40 deleterious that napping in older adults
+81:43 was predictive of worse Health outcomes
+81:47 and it also seemed to predict a higher
+81:50 likelihood of early
+81:52 mortality so at this point we're
+81:54 thinking well how does that fit with
+81:56 everything you've been telling us it
+81:59 comes back to this notion of bad sleep
+82:01 at night it's probably not necessarily
+82:04 that napping during the day is bad for
+82:08 older
+82:09 adults it's that the Naps reflect a
+82:14 problem with the night of sleep for
+82:17 older adults and as we get older
+82:20 something I didn't mention during
+82:21 development was that yes we get this
+82:24 sort of State Lael ratio of 4 to1 of one
+82:27 part REM sleep four parts non-rem in our
+82:30 7 to9 hours and I described these
+82:33 changes in rem early in development I
+82:35 didn't mention two things about non-rem
+82:37 slow wave activity first as we go into
+82:40 our teenage years and we shift our sort
+82:43 of timing of sleep where we want to go
+82:45 to bed later and wake up later that's
+82:46 biologically determined it's not
+82:48 teenagers fault something happens with
+82:50 their deep sleep however their deep
+82:53 sleep starts to do a
+82:57 different or different action to the
+82:59 brain that REM sleep was doing as an
+83:02 infant I said that during infancy we
+83:05 have huge amounts of REM sleep and were
+83:07 growing sinapsis syap Genesis and we
+83:10 wiring up all of those new territories
+83:12 all of these new neighborhoods with
+83:13 fiberoptic cable but let's say that
+83:16 you've now run the experiment across
+83:18 many years through until teenagehood of
+83:20 those neighborhoods and you've been
+83:22 measuring the bandwidth consumption of
+83:25 each individual house and you've started
+83:27 to realize well I wanted to create a big
+83:30 spread across the brain and then I'm
+83:32 just going to let experience over the
+83:34 next years time tell me which parts of
+83:37 the brain seem to enjoy that high
+83:39 bandwidth and which parts don't seem to
+83:41 use it very much and as we go through
+83:44 into our teenage years we go through
+83:46 something called synaptic pruning where
+83:48 the brain actually calls and takes away
+83:52 copses from certain parts of the brain
+83:55 it seems to be that this change in slow
+83:57 wave sleep that happens around these
+83:59 adolescent years is performing the act
+84:02 of final cortical
+84:04 maturation that it's downscaling the
+84:07 synapses and fine-tuning the brain so
+84:10 you've got this beautiful efficiency and
+84:12 now you've throttled back some of the
+84:14 bandwidth from some of those
+84:16 neighborhoods because they just don't
+84:18 use it very much and you can move it
+84:20 over into the territories that are
+84:22 demanding more bandwidth and net net the
+84:25 brain is downscaled but it's improved
+84:28 its efficiency in the sense that those
+84:30 regions that need it and are working
+84:32 hard based on what we think this
+84:34 organism has been doing over the past
+84:36 you know 13 years that's where we need
+84:39 to now place our bets but as we get
+84:42 through into our older years and this
+84:44 will come back to this issue of napping
+84:47 don't
+84:47 worry stick with me here folks um the
+84:51 reason is that as we're getting older
+84:53 our sleep de
+84:55 deines but it's not just all sleep
+84:58 declines deep sleep declines most
+85:02 dramatically and we all think of aging
+85:05 from brain perspective as cognitive
+85:07 decline that our learning and memory
+85:09 abilities begin to fade and Decline and
+85:12 they do but I would argue that a
+85:14 physiological signature of Aging is that
+85:17 your sleep gets worse and particularly
+85:19 your deep sleep what's perhaps
+85:22 concerning for people listening to this
+85:24 right now is that that decline in deep
+85:26 Sleep doesn't start happening in your
+85:29 60s or your 50s or even your 40s we can
+85:33 start to pick up that great sleep
+85:35 decline beginning in your mid to late
+85:38 30s and then it just decreases and by
+85:40 age 50 you are down to about 50% of the
+85:45 deep non-rem sleep that you were having
+85:47 when you were 17 or 18 by age 65 and
+85:51 over or certainly by age 75 you are down
+85:54 to about just 5% of the deep sleep that
+85:58 you had when you were 17 or 18 which is
+86:01 a stunning
+86:03 decline what that means comes back to
+86:06 the first episode we spoke about the
+86:08 four macros of good sleep quantity
+86:11 quality timing and regularity one of the
+86:14 measures of quality that I described to
+86:16 you was this electrical quality of deep
+86:19 sleep the other measure of quality sleep
+86:22 I spoke about was how consolid ated and
+86:25 consistent your sleep is versus how
+86:27 fragmented your sleep is the measure of
+86:30 Sleep Quality is markedly compromised as
+86:33 we get older we're waking up many more
+86:36 times our sleep is much more fragmented
+86:38 and therefore our sleep efficiency is
+86:40 worse and we've got this huge decline in
+86:44 our deep non-rm sleep so no wonder then
+86:47 when you are awake during the day as an
+86:50 older adult Your Sleep Quality is so
+86:54 compr promised at that stage you perhaps
+86:56 try to compensate by way of napping but
+86:60 that compromised quality of sleep that
+87:02 you're having at night is probably the
+87:03 reason that you start to get sick more
+87:06 that you have a higher probability of
+87:09 illness and disease and why also you
+87:11 probably have a higher risk of premature
+87:14 mortality so in other words it's the bad
+87:17 quality of sleep at night that leads to
+87:21 this behavior that we call daytime
+87:22 napping in older adults
+87:25 that seems to indirectly suggest oh my
+87:28 goodness it's daytime napping that's bad
+87:31 and that causes these problems when in
+87:33 fact it's that daytime napping is a
+87:35 proxy for the bad sleep that's happening
+87:38 at night and it's really the bad sleep
+87:40 that's happening at night that is more
+87:42 directly related to the health and
+87:44 mortality concerns in older adults so
+87:47 that's why I think right now as a field
+87:49 I'm still open to evidence that napping
+87:52 for some reason that we just do not
+87:55 understand right now is problematic and
+87:58 does causally predict worse health and a
+88:02 shorter lifespan in older adults I think
+88:04 the best evidence that we have right now
+88:06 is that it's actually the bad quality of
+88:08 sleep at night and thus we should not be
+88:11 necessarily jumping to recommendations
+88:13 that all older adults should stop
+88:15 napping I think we need more evidence
+88:17 and I'm open to both sides of that let's
+88:20 talk about caffeine uh I've heard the
+88:24 ter term is it
+88:26 napino yeah I I I think it um refers to
+88:30 a practice of drinking some caffeine
+88:32 then laying down for a nap and then
+88:34 supposedly waking up um feeling more
+88:36 refreshed my understanding and you'll
+88:38 tell us more of course is that caffeine
+88:41 um is effectively uh an adenosine
+88:43 antagonist although it's a competitive
+88:46 Agonist and you'll explain I'm sure um
+88:49 and napping as you mentioned before uh
+88:52 removes some of the Sleep pressure AKA
+88:55 uh wipes away some of that uh adenosine
+88:58 that's accumulated um both of which
+89:01 sound great but as you mentioned earlier
+89:04 there's a warning there as well uh the
+89:06 warning label on uh both those things
+89:08 should be that having sufficient
+89:11 adenosine built up in your brain is one
+89:14 of the ways in which you feel sleepy at
+89:15 night and fall asleep and stay asleep
+89:18 yeah so what's the story with caffeine
+89:21 how does it work uh to make us feel more
+89:23 alert and
+89:25 um what is the rationale for the
+89:29 nappuccino the nappuccino also known as
+89:32 the caffeine nap caffeine is a very
+89:35 interesting compound in relationship to
+89:38 sleep and wake obviously everyone knows
+89:41 that caffeine can help you stay awake
+89:44 it's no coincidence that those two words
+89:47 that you've used about these chemical
+89:49 compounds caffeine and adenosine sound
+89:52 the same it's because the re receptor
+89:55 that or the receptor systems that
+89:58 caffeine Targets in your brain are the
+90:00 adenosine
+90:02 receptors and you think well Matt was
+90:05 telling me that the more adenosine that
+90:07 builds up in other words the more
+90:09 adenosine that's latching onto those
+90:10 adenosine receptors in your brain the
+90:14 sleepier that you feel and I'm telling
+90:17 you that caffeine works on those same
+90:19 receptors that doesn't make sense
+90:21 caffeine if it's working on those same
+90:23 receptors should increase your
+90:26 sleepiness it doesn't because it when it
+90:29 binds onto those adenosine receptors
+90:32 those welcome sites in the brain it
+90:35 simply blocks them it doesn't deactivate
+90:38 them nor does it activate them it simply
+90:41 blocks them so think about it almost a
+90:44 little bit like um a room that's full of
+90:48 chairs and at some point these adenosine
+90:51 which is one collection of people with
+90:53 the name badges of adenosine they would
+90:55 normally like to come in and start
+90:57 sitting down on those seats which are
+90:59 the adenosine receptors and as they sit
+91:02 down on those seats you're building up
+91:04 this signal of sleepiness well caffeine
+91:08 which is another group of people with
+91:10 caffeine badges they race into the room
+91:12 and they start to hijack the seats and
+91:14 they start to sit down on them and all
+91:16 of a sudden adenosine can't find any
+91:19 seats to sit on so your brain is still
+91:24 flooding that room with adenosine so the
+91:27 adenosine is still building up but the
+91:30 reason that you don't feel sleepy
+91:33 anymore when you've had a shot of
+91:35 caffeine is because caffeine is raced in
+91:38 it's latched onto the
+91:40 receptors and it has essentially hit the
+91:43 mute button on your
+91:45 sleepiness so now your brain was
+91:47 thinking gosh I've been awake for about
+91:50 13 or 14 hours I'm starting to feel it
+91:52 I'm just going to take a quick espresso
+91:54 shot and you get that you don't think
+91:57 well hang on a second you know 20 30
+91:59 minutes later I don't feel as tied
+92:01 anymore why it's not because caffeine
+92:04 came in and removed the adenosine it
+92:08 didn't caffeine has come in blocked the
+92:11 sights but the the adenosine is still
+92:13 building
+92:14 up and then at some point the caffeine
+92:17 wors off and therefore not only do you
+92:21 go back to the same level of Denine of
+92:24 adenosine that you did 2 hours ago it's
+92:27 that plus the additional 2 hours of
+92:30 adenosine that has been building up and
+92:32 what you experience is something called
+92:34 a caffeine crash and now you need even
+92:37 more caffeine not just to get you back
+92:39 to where you were but to recover the
+92:41 crash that you've had and go
+92:44 further caffeine in relationship to the
+92:47 caffeine nap though the
+92:48 napino is relevant because of its
+92:52 timing caffeine has an instigating
+92:56 action of around uh 12 14 to 17 minutes
+93:02 so when you come through in the morning
+93:04 and you grab your first cup of coffee
+93:07 and within the first four or five
+93:09 minutes you you say I just I just feel
+93:12 better I've just had a couple of sips
+93:14 I've had half a cup of coffee and I
+93:16 already feel better I just needed that
+93:19 if it's within the first five minutes
+93:21 that you're experiencing that it's got
+93:23 nothing to do with the caffeine because
+93:25 the peak plasma concentration of your
+93:27 caffeine is not going to arrive with you
+93:30 until about you know 12 to 17 minutes so
+93:33 why do you feel better some of it is
+93:35 Placebo because you're smelling the
+93:37 coffee and you associate it with the L
+93:39 it's really not that though or or um
+93:41 when you say Placebo I also wonder
+93:43 whether or not it's possibly a a
+93:45 conditioned effect you know like a
+93:47 pavlovian thing because the smell of the
+93:49 coffee the taste of the coffee the the
+93:52 hum of the machine the walking into the
+93:53 cafe
+93:54 to to um and ordering it from the
+93:56 Barista also creates an anticipatory
+93:59 arousal like here the the alertness is
+94:01 coming and in that anticipation there's
+94:04 its own form of alertness I think that's
+94:06 that's certainly a big component of it
+94:08 the other component however if you look
+94:10 at the data is that it's got nothing to
+94:12 do with the caffeine in that moment it's
+94:13 the temperature that most people take
+94:16 their caffeine warm either it's tea or
+94:19 it's coffee or it's perhaps something
+94:22 else that Andrew hubman would drink but
+94:23 many people yamate since since I was 5
+94:27 years old I don't I don't know if I
+94:28 should have been drinking uh caffein
+94:30 yerbamate so young maybe even four years
+94:32 old there's a photo of me on my
+94:34 grandfather's lap drinking out of the
+94:35 mate gourd half my family is Argentine
+94:37 and um so I was caffeinated from a young
+94:39 age this brain developed in a
+94:41 caffeinated millu this explains so much
+94:44 about what I've known of you over these
+94:46 no I'm kidding you um so um but we need
+94:49 to speak later no so what's interesting
+94:53 about that is it's the
+94:55 temperature and I told you in the first
+94:58 episode that we need to cool down
+95:02 to stay asleep but we need to initially
+95:05 warm up to fall asleep because warming
+95:08 up at that moment I was telling you is
+95:10 warming up at the periphery a warm up to
+95:13 cool down to fall asleep so you need to
+95:15 warm up to cool down to fall asleep then
+95:17 you need to stay cool to stay asleep and
+95:19 then you need to warm up to wake up the
+95:23 warming up to cool down to fall asleep
+95:25 is not warming up in the middle deep
+95:28 core of your body it's about warming up
+95:30 the hands and the feet and the head to
+95:33 dissipate the heat hence warm up the
+95:36 outer surfaces to cool down the inner
+95:39 core to fall asleep but then I told you
+95:41 you have to warm up to wake up and when
+95:45 we take a hot drink in the morning
+95:48 usually caffeinated the change in your
+95:51 core body temperature can happen with
+95:54 within a handful of minutes so the
+95:57 initial benefit that you get from the
+95:59 hot cup of coffee in the morning or hot
+96:01 tea is from the temperature rise and
+96:04 then you get this beautiful second kick
+96:07 from the caffeine itself and that
+96:10 caffeine can then sustain for a longer
+96:12 period of
+96:14 time so we mentioned this problem with
+96:19 napping that even at 25 or 30 minutes of
+96:22 a nap you wake up with that kind of
+96:26 grogginess that sleep
+96:27 inertia and what however if I could give
+96:32 you the benefits of a nap and have you
+96:34 come out of the nap with zero sleep
+96:38 inertia and that's what some folks
+96:41 started to cleverly think
+96:43 about what if I could look at the timing
+96:47 of the optimal nap maybe 20 minutes and
+96:49 think about the timing of when Peak
+96:51 plasma concentration of caffeine emerges
+96:53 and I told you really starts to kick
+96:55 into gear around 17 minutes and it's in
+96:57 full swing by 20 what if I was creative
+97:02 I'm going to withhold from saying
+97:04 idiotic enough but creative enough to
+97:07 get into bed just before I turn the
+97:10 light out for my nap in the afternoon I
+97:13 Swig a quick
+97:15 espresso light goes
+97:17 off I close my eyes eye mask earplugs
+97:21 and I'm going to drift off fine because
+97:23 the the caffeine is not going to kick in
+97:25 and for another 17 20 minutes perhaps at
+97:28 its full threshold so now you you fall
+97:32 in to sleep and you're going down into
+97:34 sleep and if you perhaps don't make it
+97:37 too large in terms of its serving the
+97:38 temperature change is not going to
+97:40 affect you in a negative way and then
+97:43 just as your alarm clock is about to go
+97:45 off after 20 minutes you're on the
+97:48 beautiful ascending swing of upward
+97:50 plasma concentration of caffeine and you
+97:53 get ejected out the other side with both
+97:56 the benefits of the nap together with
+97:59 the benefits of the caffeine so you get
+98:02 your cake and you can eat it too you get
+98:04 the nap absent the Sleep inertia and
+98:08 hence this created what we call the
+98:10 caffeine nap I love it the nappuccino
+98:14 the the nappuccino um maybe I'll give it
+98:17 a try uh this is the first time I've
+98:19 ever heard the um the rationale and the
+98:21 the the fine structure of the nappuccino
+98:23 but it makes sense um uh at a logical
+98:26 and mechanistic level I have to ask is
+98:29 there anything besides caffeine and
+98:32 sleep that can clear
+98:34 adenosine you know can exercise clear
+98:36 adenosine can uh cold shower clear
+98:39 adenosine I mean and I understand that
+98:41 there are a bunch of competing
+98:42 mechanisms in the body like presumably a
+98:44 spike in norepinephrine or adrenaline or
+98:46 both is going to impact the adenosine
+98:49 system I I once heard a great quote um
+98:51 from a former uh
+98:55 member of the National Academy of
+98:56 Sciences a brilliant guy he said you
+98:58 know a a drug is a substance that when
+99:01 injected into an animal or a human
+99:03 produces a scientific publication
+99:06 meaning meaning it is it is rare to find
+99:10 a paper that doesn't see some effect of
+99:12 some drug especially on sleep I'm told
+99:15 as I recall if you put aspirin REM sleep
+99:18 into PubMed you're going to see some
+99:19 effect on REM sleep people take aspir
+99:21 pretty much any substance that one takes
+99:23 is going to to alter um some feature of
+99:26 sleep or of wakeful States if one is
+99:29 looking with a fine enough uh instrument
+99:31 or is that an overstatement no I don't
+99:33 think it is an overstatement and it
+99:34 comes back to the first episode where we
+99:37 described the complexity this incredible
+99:39 beautiful physiological ballet certainly
+99:42 one of the recommendations when people
+99:43 say I get this afternoon this post
+99:45 prandy will drop in my alertness what
+99:47 can I do I say you could nap but another
+99:50 way is just get outside and walk around
+99:52 be physically active some of that has to
+99:55 do with the fact that you'll probably
+99:56 get some daylight and daylight can be a
+99:58 stimulator of alertness as long you've
+100:01 told us and educated us on we also know
+100:04 that physical activity by itself can
+100:07 increase the amount of endorphins and
+100:10 dorphin and those are wake promoting but
+100:13 none of those are really necessarily
+100:15 going to be altering adenosine they're
+100:18 simply overriding the adenosine that is
+100:21 still building up it really does seem to
+100:23 be for the most part at least as all
+100:25 that I know it's only sleep and
+100:28 particularly non-rem sleep that has the
+100:31 capacity to or give the brain the chance
+100:34 to remove that adenosine now what could
+100:37 be interesting I think is two
+100:39 circumstances one is where your brain
+100:43 becomes less metabolically active for
+100:45 another reason and I told you that it's
+100:47 not joring it's not as though during
+100:49 deep non-rm sleep that there is some
+100:51 special pulsing cleansing mechanism for
+100:55 adenosine there is a cleansing system
+100:58 called the glymphatic system which
+100:60 removes the toxic metabolic byproducts
+101:02 of the waking day wakefulness in some
+101:04 ways is biochemically low-level brain
+101:07 damage and sleep is sanitary salvation
+101:10 in that regard knew um but which is
+101:12 again it's humoristic and it's it's it's
+101:15 going too far but it makes a point the
+101:17 idea here however is that it's not that
+101:20 there is a special system that is
+101:22 removing the adenosine during deep nonm
+101:24 sleep it's just that your brain is less
+101:26 metabolically active and therefore it's
+101:28 not producing as much adenosine so the
+101:30 natural mechanisms that are always
+101:32 occurring in the background to be
+101:34 clearing adenosine and degrading it
+101:36 simply get the chance to do that just as
+101:40 effectively as they have but you're no
+101:42 longer working against the opposite tide
+101:45 that is growing the adenosine now the
+101:49 adenosine increase has dissipated
+101:52 because you're no long longer
+101:54 metabolically active during deep sleep
+101:55 and you get the chance to cleanse it all
+101:57 of which is to say therefore that and I
+101:60 think that would mimic that such as for
+102:02 example anesthesia my guess is that you
+102:05 probably do jettison some sleep pressure
+102:08 when you are in
+102:10 anesthesia I also think that these Lial
+102:13 States non sleep deep rest could be a
+102:17 fascinating territory there because at
+102:20 that point I'm going to guess and we'll
+102:22 be able to see with the e G and we may
+102:24 also be able to do some Imaging
+102:26 depending on how we you and I design the
+102:29 study to look at what changes in the
+102:31 brain in terms of its activation State
+102:34 my guess is that if it does put you into
+102:36 something like slow wave activity
+102:39 patterns that means that those
+102:40 territories of the brain are
+102:42 metabolically less active and that
+102:44 allows the brain to dissipate the
+102:46 adenosine so to your point I don't think
+102:49 things like necessarily exercise or
+102:51 light change adenosine level
+102:54 they do give a nice alertness benefit
+102:55 for other reasons but is there an
+102:58 alternative way of dissipating adenosine
+103:01 yes I think anything that mimics a non
+103:04 or a less metabolically active brain
+103:06 could produce these beautiful adenosine
+103:09 benefits thank you for that this brings
+103:12 me to a question about the period
+103:14 immediately after waking from the
+103:18 nightly bout of sleep um I've been uh
+103:22 touting the benefits of delaying one's
+103:24 caffeine intake by 90 to 120 minutes
+103:27 after waking there's a little bit of a
+103:28 misconception out there I think people
+103:30 um ran with the ball uh assuming that I
+103:34 was mandating this or think or
+103:36 suggesting that everyone should do this
+103:37 and that's simply not the case uh I
+103:39 actually wake up and I'll hydrate and
+103:41 drink caffeine very close to waking if
+103:43 I'm going to exercise soon after yeah um
+103:46 which I often do um but I've experienced
+103:49 and I know others um have experienced if
+103:51 they are not going to exercise
+103:53 immediately or they don't need caffeine
+103:56 to exercise for whatever reason I've
+103:57 heard these people exist I'm no such M
+103:60 mutant um that delaying their caffeine
+104:02 intake by 90 to 120 Minutes in some
+104:04 cases can offset the afternoon crash now
+104:08 I want to be clear some of that may be
+104:10 offsetting the afternoon consumption of
+104:12 more caffeine because by delaying your
+104:14 caffeine intake in the morning then
+104:16 perhaps there's less of an incentive or
+104:17 requirement to drink caffeine in the
+104:19 afternoon and all of which dominoes to
+104:22 as we'll talk about more in the series
+104:24 to better sleep at night because you
+104:26 you're not ingesting caffeine close to
+104:28 bedtime but at risk of taking a massive
+104:30 tangent here's what I'd like to know
+104:32 based on what you just told
+104:34 us if
+104:36 indeed
+104:38 sleep and
+104:40 lower metabolic activity in certain
+104:43 brain regions can help reduce adenosine
+104:46 levels in the
+104:48 brain one could imagine that upon
+104:51 waking it is either a step function from
+104:54 okay you know let's say at um 5:45 a.m.
+104:57 somebody is asleep and adenosine is
+104:59 still being cleared away because they're
+105:01 asleep and then they wake up boom does
+105:03 adenosine clearance immediately stop
+105:05 well for people who have that um
+105:07 crumpled face uh grogginess um and they
+105:10 wake up at 5:45 maybe even by way of
+105:12 alarm although we don't uh suggest that
+105:15 right and they stagger into the kitchen
+105:18 and um ordinarily they'd make their cup
+105:20 of coffee but they're in a pseudo sleep
+105:22 state yeah so it stands to reason that
+105:25 they're still clearing adenosine now if
+105:27 they are to drink caffeine right away
+105:29 then they're as you pointed out going to
+105:31 block those adenosine receptors and
+105:32 there's going to be a continued buildup
+105:34 of adenosine as opposed to a clearance
+105:35 of adenosine so this was um part not the
+105:39 entire reason but part of the rationale
+105:40 for suggesting that people at least
+105:42 explore delaying caffeine slightly and
+105:44 then there are things like the cortisol
+105:46 rise and Etc but um does that kind of
+105:49 framework at least make logical sense
+105:51 that doesn't mean it would hold up in a
+105:52 randomized controlled trial but given
+105:54 that we're talking about essentially
+105:55 zero risk protocols here um what are
+105:58 your thoughts on that I think it is good
+106:00 advice for people to test and it's good
+106:03 advice for two reasons the first is that
+106:05 which you describe in some ways by
+106:07 taking caffeine on early and masking
+106:11 that
+106:12 adenosine also caffeine can make your
+106:15 brain more metabolically active which
+106:17 means that you're going to build up more
+106:18 adenosine during the day which means
+106:20 that sleepiness is going to arrive
+106:21 earlier which means that perhaps that
+106:23 postprandial drop is going to be you
+106:25 know harsher and you're going to perhaps
+106:28 then need to self-medicate with more
+106:30 caffeine to and so goes the Vicious
+106:32 Cycle so I think that's one thing to
+106:34 keep in mind I think that's one
+106:35 hypothesis I think the second hypothesis
+106:37 for me or the second reason I would
+106:39 advocate for that is if you've been
+106:41 using caffeine that way for a long
+106:43 period of time you may also be
+106:46 masking the quality of your sleep
+106:50 because you wake up you immediately
+106:53 medicate with caffeine and you are alert
+106:56 you're awake and you think well I
+106:59 looking back on my night I'm awake now
+107:02 after my caffeine and now is the
+107:04 important part of that sentence I'm
+107:05 awake now so there's nothing wrong with
+107:08 my sleep is that true maybe it is maybe
+107:11 it's not maybe if you abstain from
+107:14 caffeine through and you have to get
+107:15 through the detox period it's not going
+107:18 to this is not the right test
+107:19 immediately but do it for about two
+107:22 weeks and then at that point once you're
+107:24 free from the detox and the withdrawal
+107:26 now you're in a somewhat naive state
+107:28 where you're taking your caffeine on I'm
+107:30 telling you to stop caffeine you're
+107:32 taking it on at 11:00 after you've woken
+107:34 up let's say 7:00 in the morning at that
+107:37 point we've now got this nice Clear
+107:39 Window that has been consistently
+107:41 happening between 7 to 11: in the
+107:44 morning and I'm going to ask you now do
+107:46 you feel rested restored and refreshed
+107:49 and can you operate with cognitive
+107:52 acumen and
+107:54 skill in those first morning hours now
+107:57 don't forget we've got to get past the
+107:59 natural sleep and Heria period in the
+108:01 first 90 minutes but after the first 90
+108:03 minutes of waking up absent of caffeine
+108:06 let's say by 900 a.m. in the morning are
+108:08 you functioning well because if you're
+108:11 not and you still think you know what I
+108:13 don't feel restored by my sleep I feel
+108:16 unrefreshed I want to then start asking
+108:18 you let's take a look at your sleep and
+108:20 let's see how we can get you to a more
+108:22 refreshed state
+108:24 and by using caffeine first thing in the
+108:26 morning you don't give yourself the
+108:28 chance to test whether or not
+108:30 subjectively you sense your sleep is
+108:33 good quality now you don't need to do
+108:35 this forever you can just do a test for
+108:38 a month and be asking that question and
+108:40 if all is clear after you've got through
+108:42 withdrawal and you've got past the first
+108:44 90 minutes after waking up and you tell
+108:46 me now in this more caffeine naive state
+108:49 in the first few hours I feel rest I
+108:51 feel refreshed I feel restored by my
+108:53 sleep then that's great we don't need to
+108:56 be concerned about your sleep so that's
+108:58 the second reason I like it because it
+108:60 gives you the opportunity to test out
+109:03 whether or not your sleep is of good
+109:05 quality or not I should also note by the
+109:08 way that I mentioned I've changed my
+109:10 mind on caffeine and its use and this
+109:13 comes back to I just raise it because
+109:16 you had said I made this suggestion and
+109:19 it wasn't binary it wasn't dictatorial
+109:22 you don't have to to do it I wasn't
+109:23 saying that everyone needs to do it and
+109:25 in fact even I will you know tweak my
+109:28 schedule if I'm doing one thing in the
+109:29 morning I will take on board caffeine
+109:31 fairly soon if I'm not I will hold
+109:34 off I came out the gate when I first
+109:38 published um a book and it and I was
+109:42 very dictatorial about it I and I was
+109:46 very mono I was very binary you know it
+109:49 was sleep is absolute and it's
+109:54 it has to be this way and no other way I
+109:57 was not in favor of caffeine and I was
+109:59 telling people about the dangers and
+110:01 there are dangers to your sleep and we
+110:03 we can speak about those but it was a
+110:05 little bit too
+110:07 heavy-handed I've changed my mind for at
+110:10 least two reasons
+110:11 first that's not the way Society works
+110:14 or people live so there's no amount just
+110:17 like technology in saying leave your
+110:18 phone outside of the room for 2 hours
+110:22 before bed and don't check it for the
+110:23 first 4 hours that that Genie is out the
+110:26 bottle so the reason I have changed my
+110:28 mind on caffeine is because if you look
+110:31 at the data on on caffeine it's stunning
+110:35 for
+110:36 Health it on almost every metric that we
+110:40 can measure drinking some degree of
+110:43 caffeine is beneficial now there is a I
+110:46 knew it there is a U-shaped function to
+110:48 this which is once you get past sort of
+110:50 three or four cups of coffee then you
+110:52 start to go in the downward Direction
+110:54 and things aren't so great the
+110:58 contradiction however was that I was
+111:00 telling people caffeine not good for
+111:03 your sleep and sleep by the way is
+111:05 wonderful for Health it transacts all of
+111:07 these benefits that we have and will
+111:09 discuss in this series but then you
+111:12 compare that relative to caffeine and
+111:16 caffeine transacts many of the same
+111:18 health benefits so how can you explain
+111:22 that Mr sleep
+111:23 scientist well if you look the the data
+111:28 is very clear it's not the caffeine
+111:30 that's the benefit most people take on
+111:32 board caffeine by way of a cup of
+111:35 coffee and the Coffee Bean is Pack full
+111:39 not just of caffeine it contains a
+111:42 whopping dose of
+111:44 antioxidants and because of our
+111:46 deficient Western diets were so absent
+111:52 of these
+111:53 antioxidants that the humble cup of
+111:57 coffee has been asked to carry the
+111:59 Herculean weight of our antioxidant
+112:03 needs on its shoulders so no wonder it
+112:06 by itself carries such a strong Health
+112:08 signal because it's providing you with
+112:11 this wonderful dose of antioxidants in
+112:14 addition to caffeine case in point if
+112:17 you look at decaffeinated coffee you
+112:20 still get the antioxidants but now now
+112:23 you don't get the caffeine and lo and
+112:24 behold you get many of the same health
+112:27 benefits it's not the caffeine it's the
+112:29 coffee itself so I think that is a a
+112:33 perfectly good reason to justify
+112:36 caffeine but again just like naps the
+112:38 dose and the timing make the poison if
+112:41 you're not someone who's sensitive to
+112:43 caffeine then having a couple of cups of
+112:45 caffeine and trying to step away from
+112:48 the use of caffeine I would argue
+112:50 somewhere between 10 to 12 hours before
+112:53 you expect to go to bed depending on
+112:55 your sensitivity and it is different
+112:57 across people and we know that it's
+112:59 genetic there is a specific um what we
+113:02 call polymorphism which just means A
+113:05 variation in a particular Gene and if
+113:08 you look at variations in that it will
+113:10 predict whether you are someone who is
+113:12 very sensitive to caffeine or not very
+113:15 sensitive to caffeine and it comes down
+113:17 to how quickly you can essentially
+113:20 metabolically remove that caffeine from
+113:23 the system so if you know that you're a
+113:25 very sensitive person I would probably
+113:26 argue try to stay clear maybe 12 to 14
+113:30 hours if you're someone who is not as
+113:33 sensitive then you could maybe go to 8
+113:35 hours the danger is for people who say
+113:38 look I'm one of those people who is you
+113:41 know really just not sensitive to
+113:43 caffeine at all and I can have an
+113:46 espresso with dinner and I fall asleep
+113:48 fine I stay asleep fine so it's really
+113:51 not a problem for me I would say that
+113:53 that that may be true but the inherent
+113:56 danger here is that and we've done these
+113:57 studies if I give you a dose of let's
+113:59 say 200 300 400 milligrams of of
+114:02 caffeine in the hours before bed which
+114:04 would be a large you know strong cup of
+114:07 coffee or you know two espresso with
+114:10 dinner some people can fall asleep and
+114:12 some people stay asleep but the amount
+114:15 of deep sleep that they have is
+114:17 compromised in fact it can drop your
+114:19 deep sleep by up to 20% now the danger
+114:22 is that you wake up in the morning and
+114:25 there was no signals in your sleep that
+114:27 said you had problematic sleep because
+114:29 you're not aware of how much deep sleep
+114:31 that you had that's the reason that I
+114:33 think you know sleep trackers can be
+114:34 helpful in some ways but you then wake
+114:39 up and you don't feel as refreshed and
+114:41 restored but you don't remember having a
+114:43 hard time falling asleep or staying
+114:45 asleep but now you find yourself
+114:46 reaching for three cups of coffee to
+114:48 wake up in the morning rather than the
+114:49 standard two and so goes the Vicious
+114:51 Cycle
+114:53 so and also you see an interesting
+114:55 interrelationship we did a recent study
+114:57 we just published in Wall Street Traders
+115:00 it's not just caffeine use it's also
+115:02 about alcohol use in the evening that
+115:04 people who overmedicate with caffeine
+115:07 during the day they then need something
+115:10 to bring them down at night and the
+115:13 principal depressant agent and
+115:15 depressant not in the sense of
+115:18 psychiatric depression but in the sense
+115:20 of brain neural activity depression is
+115:22 is alcohol so you get this classic cycle
+115:25 of uppers and downers I need my uppers
+115:28 during the morning my caffeine and I
+115:30 need my downers at night to lull me into
+115:33 sleep and it's this really interesting
+115:36 trade-off which we we saw in these Wall
+115:38 Street Traders so coming back to the
+115:41 notion of caffeine though I am favorable
+115:45 of it in terms of its health benefits I
+115:47 think it's very very clear just be
+115:50 mindful of the dose and be mindful of
+115:52 the timing dose try to not exceed about
+115:55 three cups of coffee timing understand
+115:58 your sensitivity there are certain
+115:60 genetic tests if you really want to get
+116:01 nerdy that will tell you if you have
+116:03 this sensitivity or not but you will
+116:05 probably know it and therefore just say
+116:08 okay I'm not that sensitive I could
+116:09 probably go 8 hours or as close as 8
+116:12 hours before sleep or 10 hours if you're
+116:14 very sensitive 14 15 hours and keep it
+116:18 to one cup um so those are the ways that
+116:21 I would see moderating caffeine and
+116:24 changing my my mind on caffeine which
+116:26 just comes back to your point where you
+116:28 were saying I made this recommendation
+116:30 about caffeine I want to make sure I
+116:33 modify that so people don't get confused
+116:35 I certainly um needed to make a
+116:38 modification to my stance on caffeine so
+116:40 thank you for letting me say that which
+116:42 is a long uh winded way of of getting
+116:44 around it but does that help a little
+116:46 bit that does help it um very much thank
+116:49 you for that um addendum to the
+116:51 legislature
+116:54 okay so you told us about the power nap
+116:58 and you've told us about the caffeine
+116:60 nap the so-called napino yeah what are
+117:04 some other types of naps that can be
+117:05 beneficial for Sleep awake cycles and
+117:09 alertness so you can think about the
+117:12 caffeine nap as trying to amplify it
+117:14 sort of a nap plus as it were but to
+117:19 your question the study that comes to
+117:21 mind there was a brilliant investigation
+117:24 Herculean in its study design from a
+117:28 great sleep research group out in Japan
+117:30 and they asked okay the nap is good the
+117:34 caffeine nap may be a little bit better
+117:37 but can we go
+117:39 further um and so they designed a series
+117:43 of studies they had five different
+117:45 experimental groups and they tried to
+117:47 basically create a stack a stacking
+117:49 system they had across the 5 groups
+117:53 there was a non naap group that's the
+117:55 control then there was a nap group then
+117:57 there was a nap plus caffeine group then
+117:60 there was a nap Plus Cold face and cold
+118:04 handwashing immediately after you wake
+118:07 up I'll come back to explain why that we
+118:10 think that works and then the final
+118:12 group was a group that was a nap plus
+118:15 bright light and again thank you uh me
+118:19 offering this as the general public to
+118:21 you Andrew hubman for for your light
+118:23 Revolution so it was bright light at
+118:25 2,000 looks immediately afterwards so
+118:29 they had five groups again there was no
+118:32 nap group nap group nap plus caffeine
+118:34 nap plus cold hands and face washing nap
+118:37 plus immediate brightlight the cold
+118:39 hands and face washing is interesting I
+118:42 told you before that there was this
+118:44 three-part story to to the sleep wake
+118:46 equation that you need to warm up to
+118:48 cool down to fall asleep stay cool to
+118:50 stay asleep warm up to wake up and I'm
+118:52 saying warm up to wake up but use cold
+118:55 water on your face and your
+118:58 hands don't forget that warming up when
+119:01 I say it in the morning is warming up at
+119:03 the central core of your body you
+119:06 reverse engineer what you did in the
+119:08 evening I said warm up to cool down to
+119:10 fall asleep so you warm up the periphery
+119:13 to release the blood from the core and
+119:15 you cool down well the reason that they
+119:18 use cold hand and face
+119:20 washing was because that's this vascular
+119:23 surface it's the place where we can
+119:24 modulate temperature quite quickly the
+119:27 cold water on the face and the hands
+119:30 therefore caused Vaso
+119:32 constriction the the vessels and the
+119:35 capillaries there they all scrunched up
+119:37 and they force the blood back down into
+119:40 the core of the body so the core body
+119:42 temperature increase a little bit now
+119:44 you also get a bit of an adrenaline shot
+119:47 when you're splashing very cold water on
+119:49 your hands and your face so there's some
+119:50 of that too but that's the justification
+119:53 so what they find firstly they were
+119:56 measuring different aspects of your
+119:58 cognition and your mood and your
+119:60 sleepiness those were the outcome
+120:01 measures to assess how did these five
+120:04 different experimental groups change and
+120:06 you can imag I mean this is I don't
+120:08 think I would ever take on a study where
+120:10 I'm doing five nap groups all within one
+120:13 study it's bloody amazing so they did
+120:17 the nonap group and then compared to the
+120:19 nonap group The Nap group got a
+120:21 wonderful benefit just as we described
+120:24 and they showed benefits in their
+120:26 alertness in their cognitive performance
+120:29 and also they showed a reduction in
+120:31 their sleepiness so Point number one on
+120:33 the scoreboard for a nap then they did
+120:37 the nap plus the
+120:39 caffeine and sure enough you got an
+120:42 added benefit to that which you already
+120:45 obtained from the nap now it was nowhere
+120:47 near as sizable as the benefit from the
+120:49 nap so the addition of caffeine does
+120:52 give you some nice benefits and I've
+120:54 used this before when I've worked with
+120:56 sort of professional athletes we do
+120:57 instigate these nap um these caffeine
+120:60 naps when needed so it did give a nice
+121:04 benefit but then when they looked at the
+121:06 nap Plus Cold hand and face washing and
+121:09 the nap plus the bright light those also
+121:13 added something to The Nap benefit now
+121:16 they didn't do the sixth Group which is
+121:18 really what I'm going to do some hand
+121:20 waving about which is the full St stack
+121:22 full fat method where they said okay
+121:25 you're going to do nap plus caffeine
+121:27 Plus Cold hand and face washing plus
+121:29 bright light but if you were to put
+121:31 those together my thought is that
+121:33 they're probably additive rather than
+121:36 simply just you know netting each other
+121:39 out which means that if you really want
+121:42 to not just do a nap or a nap plus which
+121:45 would be the the Caffe nap but the nap
+121:47 plus plus version you can lean into this
+121:50 study and the protocol there would be
+121:53 you get into bed you have your espresso
+121:56 shot before you turn the light you Swig
+121:59 it go down set your alarm for 20 minutes
+122:01 you wake up the caffeine is kicking in
+122:03 you get over the inertia you go straight
+122:06 out cold hands cold face by way of cold
+122:10 water and then you get immediate
+122:12 daylight for 5 to 10 minutes outside and
+122:15 at that point you're really in a
+122:17 supercharged state so that's if you just
+122:22 because I know there's probably going to
+122:23 be some audience members who are willing
+122:26 to give this a try or who really want to
+122:28 optimize don't give me you know what is
+122:31 good give me the extreme very best
+122:34 that's the only suggestion I would have
+122:35 based on that data I love it and
+122:37 actually what you just described could
+122:39 easily be um translocated to the uh the
+122:44 period after uh waking from the nightly
+122:47 bout of sleep although one wouldn't
+122:49 ingest caffeine prior to waking up for
+122:52 obvious reasons um but it would make
+122:55 good sense to me to uh wake up obviously
+122:57 get sunlight in one's eyes um splash
+122:59 some cold water in one's face or hands
+123:01 or get cold shower cold plunge um
+123:04 caffeine or delay caffeine I mean it's
+123:07 essentially the same set of tools and I
+123:09 think it really um points to the fact
+123:12 that circadian rhythm clearance of
+123:14 adenosine uh temperature modulation and
+123:18 of course the the way in which these
+123:20 interact um are really the the levers
+123:22 and and knobs to to modulate wakefulness
+123:25 yeah it's it's so it there are I think
+123:29 we've gone over this notion of naps but
+123:31 there are ways that you can try to
+123:34 manipulate the nap system still and
+123:36 there are ways that you can manipulate
+123:38 it even further but I like what you're
+123:41 saying because it just comes back to the
+123:43 fundamentals let's let's forego the the
+123:46 nap conversation just go back to the
+123:48 morning routine you're absolutely right
+123:51 and think about the cold water and
+123:53 warmart my guess is that very few people
+123:56 when they go to bed
+123:58 they wash their face and their hands
+124:01 maybe they're probably not washing it
+124:03 with cold water before they go to bed
+124:05 correct they're going to be washing it
+124:06 with warm water why don't they do that
+124:08 and they just say well why would I
+124:09 Splash cold water on my face you know
+124:11 probably wakes me up you ever thought
+124:13 about why it wakes you up part of it is
+124:15 the you know the shot of activation but
+124:19 the other part is Thermo regulation and
+124:21 the opposite is what what you want to do
+124:22 if anything you want to be warming your
+124:24 hands and your feet and that's exactly
+124:26 what you've always done you've always
+124:28 medicated your sleep onset by using warm
+124:31 water on your face and your hands
+124:33 several times during today's discussion
+124:35 we talked about polyphasic sleep um and
+124:39 the different types of polyphasic sleep
+124:42 that we covered are I wouldn't say
+124:43 conventional but they're um conventional
+124:46 is what are some of the more um esoteric
+124:49 or let's call them high performance Pol
+124:52 polyphasic uh strategies uh for sleep so
+124:56 we've spoken about polyphasic sleep in
+124:58 the natural way it occurs which is
+125:01 during infancy and sleeping like a baby
+125:05 means that you're sleeping in a highly
+125:06 polyphasic way but probably around about
+125:10 the late 1990s 2000s with the emergence
+125:13 of the biohacker movement and the
+125:16 Quantified
+125:17 self-movement there started to become a
+125:19 lot of chatter online about this notion
+125:22 of polyphasic sleep and here no longer
+125:26 are we infants we're now adults but
+125:28 we're engaging in a pattern that is
+125:30 highly
+125:32 polyphasic polyphasic sleep simply by
+125:35 definition again means that you're
+125:36 having multiple phases of sleep within a
+125:38 24-hour period And there are different
+125:40 strategies so the way polyphasic sleep
+125:42 in adults works is that you take the
+125:44 24-hour period and you think about it
+125:46 like a pie chart and then you start to
+125:48 slice that pie up into these quadrants
+125:52 when it comes to polyphasic sleep the
+125:54 goal is to put insert multiple phases of
+125:58 sleep around the 24-hour clock rather
+126:00 than one single phase but the thinness
+126:03 of those slices of the pie are very thin
+126:07 leaving large thick slices of
+126:10 wakefulness in between the notion that
+126:13 being that if you were to sort of just
+126:15 intersperse Little soupson of sleep in
+126:18 terms of these little thin slices of
+126:20 sleep you can increase the amount of
+126:22 time that you're awake and you can
+126:24 increase all of the benefits of a wake
+126:27 so if you look at the there is a website
+126:30 I think it's called the polyphasic
+126:33 society and there it's not a scientific
+126:36 Society like the you know psychological
+126:40 the American Association for uh
+126:42 psychology or medical um American
+126:45 Medical Association or British medic
+126:47 it's not one of those ratified certified
+126:50 scientific or medical it's just society
+126:52 that lives online which is great and
+126:55 they make claims to suggest that
+126:57 polyphasic sleep can improve aspects of
+127:00 your mood it can improve aspects of your
+127:03 productivity it can maybe even improve
+127:05 aspects of Health I think sometimes
+127:07 there are claims that it can help with
+127:11 lifespan and there are a number of
+127:14 different schedules that they will
+127:16 describe to you and that you can find
+127:18 out there of polyphasic sleep there is
+127:22 is the first one that probably people
+127:23 have heard of is called the uberman
+127:26 schedule and by the way there is no h at
+127:29 the start of that it is simply you I
+127:32 know it's not this man sitting across
+127:34 from me who has anything to do with this
+127:37 schedule and after we discuss the data
+127:39 he will um reassert that very same fact
+127:43 then there's something called the
+127:45 Everyman shedule and then there is the
+127:47 triphasic schedule and there's lots of
+127:49 different other flavors of this the
+127:52 differences between them are in how you
+127:54 split up that pie chart and how much you
+127:56 assign to little thin slices of sleep
+127:59 versus longer periods of wake and how
+128:01 many of those you insert but they all
+128:02 follow the same pattern if you look at
+128:05 the literature however it didn't begin
+128:08 with the biohacker movement the first
+128:11 description I can find in the human
+128:14 record comes from Time Magazine an issue
+128:17 in
+128:18 1943 and they describe the protocol of
+128:22 at the time a fantastic very interesting
+128:25 designer a guy called book Minster
+128:27 Fuller and he created a design principle
+128:31 and that design principle was called the
+128:33 daxian principle the daxian principle
+128:37 was principally used initially to build
+128:40 unique building structures and it uses
+128:43 this notion of different sort of almost
+128:47 spokes that interconnect in a central
+128:49 Hub that create a self-supporting
+128:51 structure are the most obvious have you
+128:53 ever been to one of those geodesic domes
+128:56 and inside you go in it's like a
+128:57 botanical garden and it's all tropical
+129:00 despite you being in a let's say being
+129:02 in England in London and is beautifully
+129:04 tropical inside of that that structure
+129:06 that sort of latis structure that comes
+129:09 in part from his Design This was the
+129:11 daxian principle and he scaled it to
+129:14 different things the daxian car the
+129:17 daxian house the daxian Dome it
+129:21 fascinating
+129:22 but he was no fan of sleep and he saw
+129:24 sleep as a rather significant waste of
+129:28 time when just like the rest of his
+129:30 daxian principle he could be harnessing
+129:33 more efficiency out of the system with
+129:36 less structure and here less sleep
+129:39 structure inserted into his 24-hour
+129:41 period so he was the first one to
+129:43 describe his schedule and it was called
+129:45 the daxian schedule of polyphasic sleep
+129:49 so it may have been a practice earlier
+129:51 in the record but that's the earliest
+129:53 one I can find so let's come back to the
+129:57 claims of polyphasic sleep that it could
+129:59 improve let's say your mood or your
+130:02 cognition or your productivity or your
+130:04 health the a group of scientists at
+130:07 Harvard some of my old colleagues um
+130:10 from Harvard they looked at all of the
+130:12 literature on all of the stes that were
+130:16 polyphasic like or testing this
+130:19 claim and the first thing that they
+130:22 found was to their claims of improved
+130:25 cognition productivity mood as well as
+130:28 health they found no supportive evidence
+130:31 that polyphasic sleep was helpful then
+130:34 they turned the tables and they said
+130:36 well could it be hurtful and in fact
+130:39 that's exactly what they found firstly
+130:41 the total amount of sleep that you get
+130:43 on any one of those schedules is
+130:45 decreased significantly now of course
+130:47 that's the goal the quality of sleep
+130:50 that you get though is miserable your
+130:52 sleep efficiency even when you're having
+130:55 these short periods of time especially
+130:57 during the waking hours is very poor
+130:60 it's not a type of even short sleep that
+131:02 you would wish for third they found that
+131:04 it would reduce your REM sleep amounts
+131:07 so that was the first set of findings
+131:09 your sleep is no better if anything it's
+131:11 significantly worse and then they
+131:14 started to find that there were
+131:16 significant impairments in many of those
+131:18 things impairments in cognition in
+131:20 judgment making and decision- making
+131:22 impairment in mood and some aspects of
+131:25 impairment in metabolic Health
+131:27 particularly glucose
+131:29 regulation so when it comes to
+131:32 polyphasic sleep sleeping like a baby if
+131:35 you're an adult seems to be a rather
+131:37 unwise piece of advice now yeah I mean
+131:40 it probably goes along with eating baby
+131:42 food drinking breast milk and um and uh
+131:46 having somebody else uh clothe and
+131:47 change you as an adult it's probably uh
+131:50 not advisable
+131:52 it doesn't seem to be at least supported
+131:55 by the data and again I want to be so
+131:59 careful here and you're very careful too
+132:03 I'm not here to necessarily tell anyone
+132:06 absolutely how to live their life I'm
+132:09 just a scientist and all I can do is
+132:11 give you the information just as you do
+132:13 and then it's up to you to make the best
+132:15 decisions that you wish to make all I
+132:17 would say is that I would hope that as
+132:20 long as you're not hurting yourself and
+132:23 harming your health and you're not
+132:24 hurting other people then and it makes
+132:27 you happy then I say whatever it is in
+132:29 life good luck I I embrace it I always
+132:33 say uh do as do as you wish but know
+132:35 what you're
+132:36 doing and don't hurt yourself or anybody
+132:39 else can you get me that T-shirt and I
+132:40 will wear it five days through Tuesday
+132:44 so here in this regard though I would
+132:46 say the evidence would suggest that
+132:48 maybe you're compromising your health
+132:50 and your Wellness but that's your choice
+132:51 voice and I understand it so again no
+132:53 judgment to the question however of as
+132:56 long as you're not hurting other people
+132:58 here I would say that there is a pause
+133:00 of a caution because what we know is
+133:03 that when you're not getting sufficient
+133:04 sleep I described all of the health
+133:06 consequences in the first episode
+133:08 there's another danger here which is
+133:10 road traffic accidents and we describe
+133:13 these micro sleeps that happen and why
+133:15 car accidents that are caused by
+133:17 sleepiness can be so catastrophic
+133:19 there's a very interesting study that
+133:20 was done where they looked at people
+133:22 getting less than 6 hours of sleep for
+133:25 several nights and they put them into a
+133:27 driving simulator and they asked what is
+133:30 the probability that you have a crash or
+133:32 an off-road event and sleeping less than
+133:35 6 hours a night resulted in a 30%
+133:38 increase in you getting into a car
+133:42 crash now the AAA release some data
+133:46 showing that when you get down to 5
+133:48 hours of sleep there is I think it's
+133:50 something like two Three Times Higher
+133:52 likelihood of an accident based on real
+133:54 data and then when you were on 4 hours
+133:57 of sleep it was close to a 10 times
+133:59 greater risk so in other words the less
+134:01 and less sleep that you get it's not a
+134:03 linear increase in your risk of a car
+134:06 accident it's an exponential increase so
+134:08 I bring this back to polyphasic sleep
+134:11 because I don't know you know think
+134:13 about that 30% study let's not go to the
+134:15 extreme just less than 6 hours of sleep
+134:18 if this evening you call a taxi and it
+134:23 turns out two taxis turned up and
+134:25 outside of your door I said look one of
+134:27 these two ta you can choose either one
+134:29 of them but I'll just tell you that one
+134:30 of these taxis has a 30% higher
+134:33 likelihood of getting in a crash
+134:34 relative to the other and it's this one
+134:36 on the right which would you like to
+134:37 pick which would you like to put your
+134:39 wife and children in to S it's very
+134:42 obvious so I rais that question just to
+134:46 be mindful no one would wish to cause
+134:50 harm on someone else to C carry the harm
+134:52 of someone else by way of your own doing
+134:54 on your shoulders for the rest of your
+134:56 life is not one I would wish for and
+134:58 it's not one that you would wish for
+134:60 that's the only cautionary note but
+135:02 other than that I would say you know
+135:04 sort of live life to the full well that
+135:08 brings us to the conclusion of yet
+135:11 another incredible Voyage into the
+135:14 landscape of sleep most notably on the
+135:17 different phases monophasic biphasic and
+135:20 polyphasic sleep
+135:22 and naps and caffeine and all of their
+135:24 interactions these are such important
+135:27 topics at the level of Concepts the
+135:29 level of mechanisms and as you've also
+135:31 beautifully described at the level of
+135:34 protocols that is actionable tools that
+135:36 people can apply so thank you ever so
+135:39 much Matt for taking us even further
+135:42 along this Voyage I'll just remind
+135:44 people that episodes one and two of this
+135:48 series that U Matt is uh so generously
+135:51 providing information about sleep for us
+135:55 are out and those can be accessed
+135:57 through links in the show note captions
+135:59 um those fill in yet other mechanisms
+136:01 and aspects of sleep and I'm also
+136:03 particularly excited for the fourth
+136:05 installment in this series coming up
+136:08 about the relationship between sleep
+136:10 memory and creativity so just incredibly
+136:13 important topics relevant to everybody I
+136:16 also just want to make note that I
+136:19 really appreciate you highlighting some
+136:20 of the develop velopmental shifts that
+136:22 occur with sleep I often get questions
+136:24 about um you know sleep in children and
+136:27 babies and uh elderly adults as well as
+136:30 um all the ages in between and you've
+136:31 just um built this incredible tapestry
+136:34 of of information for people to think
+136:36 about and act upon should they choose so
+136:39 thank you Matt ever so much and I look
+136:41 forward to episode four Andrew thank you
+136:44 it is such a privilege and it remains
+136:46 just my absolute Delight to be here with
+136:48 you thank you thank you for joining me
+136:50 for today's episode with Dr Matthew
+136:52 Walker to learn more about Dr Walker's
+136:54 research and to learn more about his
+136:56 book and his social media handles please
+136:58 see the links in our show note captions
+137:00 if you're learning from and or enjoying
+137:02 this podcast please subscribe to our
+137:04 YouTube channel that's a terrific zeroc
+137:06 cost way to support us in addition
+137:08 please subscribe to the podcast on both
+137:10 Spotify and apple and on both Spotify
+137:12 and apple you can leave us up to a fstar
+137:14 review please also check out the
+137:16 sponsors at the beginning and throughout
+137:17 today's episode that's the best way to
+137:19 support this podcast if if you have any
+137:21 questions for me or comments about the
+137:23 podcast or topics or guests that you'd
+137:25 like me to feature on the hubman Lab
+137:26 podcast please put those in the comment
+137:28 section on YouTube I do read all the
+137:31 comments on many episodes of The hubman
+137:33 Lab podcast we discuss supplements while
+137:35 supplements aren't necessary for
+137:36 everybody many people derive tremendous
+137:38 benefit from them for things like
+137:40 improving sleep for hormone support and
+137:42 for Focus to learn more about the
+137:43 supplements discussed on the hubman LA
+137:45 podcast go to live momentous spelled o
+137:47 us that's Liv mous.com huberman if
+137:51 you're if you're not already following
+137:52 me on social media I'm hubman lab on all
+137:54 social media platforms so that's
+137:56 Instagram X LinkedIn Facebook and
+137:59 threads and on all those platforms I
+138:01 discuss science and science related
+138:02 tools some of which overlaps with the
+138:04 content of the hubman Lab podcast but
+138:06 much of which is distinct from the
+138:07 content covered on the hubman Lab
+138:09 podcast so again it's hubman lab on all
+138:11 social media platforms if you haven't
+138:13 already subscribed to our neural network
+138:15 newsletter our neural network newsletter
+138:17 is a zeroc cost newsletter that provides
+138:19 podcast summaries as well as protoc
+138:21 calls in the form of brief 1 to
+138:22 three-page PDFs that cover everything
+138:24 from neuroplasticity and learning to
+138:26 sleep to deliberate cold exposure and
+138:28 deliberate heat exposure we have a
+138:30 foundational Fitness protocol and much
+138:32 more all of which again is completely
+138:34 zero cost you simply go to huberman
+138:36 lab.com go to the menu tab scroll down
+138:38 to newsletter and by supplying your
+138:40 email you can subscribe I want to point
+138:42 out that we do not share your email with
+138:44 anybody thank you once again for joining
+138:46 me for today's discussion all about
+138:47 sleep with Dr Matthew Walker and last
+138:50 but certainly not least thank you for
+138:52 your interest in science

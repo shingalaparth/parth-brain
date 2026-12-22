@@ -1,0 +1,4772 @@
+00:00 - [Andrew Huberman] Welcome
+to the Huberman Lab Podcast,
+00:02 where we discuss science
+00:04 and science-based tools for everyday life.
+00:09 - I'm Andrew Huberman.
+00:10 And I'm a Professor of
+Neurobiology and Ophthalmology
+00:13 at Stanford School of Medicine.
+00:15 Today, we are going to
+talk all about healthy
+00:18 and disordered eating.
+00:19 And indeed, we are going to talk
+00:21 about clinical eating disorders,
+00:23 such as anorexia, bulimia,
+and binge eating disorder,
+00:27 as well as some other
+related eating disorders.
+00:30 However, before we get into this material,
+00:32 I want to emphasize that
+today's discussion will include
+00:36 what it is to have a healthy
+relationship with food.
+00:39 We're going to talk about metabolism.
+00:42 We're going to talk about
+how eating frequency
+00:44 and what one eats influences
+things like appetite
+00:49 and satiety, as well as whether
+or not we have a healthy,
+00:52 psychological relationship
+to food and our body weight
+00:56 and so-called body composition,
+the ratio of muscle to fat,
+01:00 to bone, et cetera.
+01:03 So, as we march into this conversation,
+01:05 I'd like to share with
+you some interesting
+01:07 and what I believe are
+important findings in the realm
+01:10 of nutrition and human behavior.
+01:13 I know these days,
+01:14 many people are excited about or curious
+01:17 about so-called intermittent fasting,
+01:20 intermittent fasting
+is as the name implies,
+01:23 simply restricting one's feeding behavior,
+01:26 eating to a particular
+phase of the 24 hour
+01:29 or so-called circadian cycle.
+01:32 Other forms of intermittent
+fasting involve not eating
+01:35 for extended periods of
+time for an entire days,
+01:38 or some people will extend to two days
+01:40 or three days typically.
+01:42 And hopefully they will drink
+water during those times,
+01:46 sometimes referred to as water fasting,
+01:48 which means that they
+are ingesting fluids.
+01:51 And hopefully they are ingesting
+electrolytes such as salt,
+01:54 potassium and magnesium as well,
+01:56 because well one can
+survive for some period
+01:60 of time without ingesting calories,
+02:03 it is extremely important
+to continue to ingest plenty
+02:06 of fluids and electrolytes.
+02:08 And the reason for that is
+that the neurons of your brain
+02:11 and body that control your
+movements, your thoughts,
+02:13 clarity of thinking in general, et cetera,
+02:17 is critically dependent on the
+presence of adequate levels
+02:20 of sodium, potassium and
+magnesium, the electrolytes.
+02:24 And that's because neurons can
+only be electrically active
+02:27 by way of movement of particular ions,
+02:30 which include things like
+sodium potassium and magnesium.
+02:32 So, without those,
+02:34 you can't think, you can't
+function and it actually
+02:36 can be quite dangerous.
+02:38 So, why all the excitement
+about intermittent fasting?
+02:41 Well, a lot of the excitement
+relates to work that was done
+02:44 by a former colleague of mine,
+02:46 down at the Salk Institute
+for Biological Studies
+02:48 in San Diego, named Satchin Panda,
+02:51 Satchin's lab identified
+some very important
+02:54 and impactful health
+benefits of restricting
+02:57 one's feeding window to particular
+within the 24 hour cycle,
+03:01 or even to having extended
+fasts that go for a day
+03:03 or two days, or maybe even three days.
+03:08 What they saw was an improvement
+03:10 in liver enzymes and improvement
+in insulin sensitivity,
+03:12 which is something that is good.
+03:16 It means that you can utilize the calories
+03:19 and the blood sugar
+that you happen to have,
+03:22 being insulin insensitive is not good,
+03:25 and is actually a form of diabetes.
+03:28 What Satchin's lab and
+subsequently other labs showed,
+03:32 was that restricting one's
+feeding window to anywhere
+03:35 from four to eight or even 12 hours
+03:38 during each 24 hour cycle
+was beneficial in mice.
+03:41 And some studies in humans have also shown
+03:44 that it can be beneficial for
+various health parameters.
+03:47 However, the excitement about
+intermittent fasting seems
+03:51 to be related to the foundational
+truth about metabolism
+03:57 and weight loss and weight
+maintenance and weight gain,
+04:00 which is that regardless of
+whether or not you intermittent
+04:04 fast or whether or not you
+eat small meals all day long,
+04:07 or you eat one meal in the
+evening and snack up until then,
+04:11 it really doesn't matter in
+the sense that the calories
+04:16 that you ingest from whatever source,
+04:19 are going to be filtered through
+the calories that you burn,
+04:24 by way of exercise, basal metabolic rate,
+04:26 which is just the calories
+that you happen to burn,
+04:29 just being alive and
+thinking and breathing
+04:31 and your heart beating, et cetera.
+04:33 And the reason why many people
+will prefer intermittent
+04:36 fasting to other forms of let's
+just call it what it is diet
+04:40 or nutritional framework is
+that many people find it easier
+04:45 to not eat, then to
+limit their portion size.
+04:49 And here I'm not talking
+necessarily about eating disorders.
+04:52 I'm talking about the general population.
+04:54 So, I think that's one reason
+why there's so much excitement
+04:58 about intermittent fasting.
+04:58 Now, within the context
+of intermittent fasting
+05:02 on a circadian timescale,
+once every 24 hours,
+05:05 you generally find two
+categories of people,
+05:08 people who prefer to
+not eat in the morning,
+05:11 either because they are
+not hungry in the morning,
+05:13 or because they find it
+relatively straightforward
+05:16 to just drink things like
+coffee or water, et cetera,
+05:20 and push their feeding window
+out to noon or 2:00 P.M.
+05:24 or 3:00 P.M. and then they'll eat between,
+05:26 say 1:00 P.M. and 8:00 P.M. or 9:00 P.M..
+05:29 It depends on the individual.
+05:31 Other groups of people find
+that they are very hungry
+05:34 when they wake up in the morning,
+05:35 they don't feel well if
+they don't eat breakfast.
+05:37 And so they prefer to
+eat early in the day,
+05:39 but then they limit their
+feeding window such that they cut
+05:42 off their food intake or
+stop ingesting any calories
+05:45 of any kind, somewhere around 5:00 P.M.
+05:47 or 6:00 P.M., et cetera.
+05:49 So, the duration of the feeding window
+05:51 has not been broken down
+into the kind of nuanced type
+05:55 of information that one would really want.
+05:57 At least not in human studies saying,
+05:59 well, a six hour feeding window
+06:00 or an eight hour feeding window is ideal.
+06:02 It really is going to
+vary based on lifestyle
+06:04 and circumstances, for instance,
+06:06 some families really want
+06:08 to eat dinner together every night.
+06:09 So, do you want to be
+the person that's sitting
+06:11 there watching everybody eat?
+06:12 Because you're fasting
+from 5:00 P.M. onwards?
+06:15 I don't know.
+06:16 That's an individual difference.
+06:18 What you can start to identify, however,
+06:20 is that people tend to fall
+into either one category.
+06:22 The other people who prefer
+to skip eating in the morning
+06:25 or people that prefer to,
+06:26 or managed to skip eating in the evening.
+06:28 And there has been no evidence thus far,
+06:31 that one is better or worse,
+06:33 at least in terms of weight loss
+06:34 or overall health parameters.
+06:36 Now, you can imagine that some people
+06:38 might eat breakfast and dinner.
+06:40 And indeed I have several many colleagues
+06:42 in fact who just choose to skip lunch,
+06:44 because they're busy during the day,
+06:45 they eat breakfast and dinner,
+that doesn't afford the long,
+06:48 fast associated with sleep.
+06:51 What do I mean by that?
+06:52 Well, if you went to sleep at 11:00 P.M.
+06:54 and you wake up at 6:00 A.M.
+06:56 by extending your fast until
+1:00 P.M. in the afternoon,
+06:59 you get quite a long period
+of no ingesting any calories.
+07:03 Whereas when you don't eat
+during the middle of the day,
+07:06 you are getting a fasting period.
+07:07 That's probably anywhere
+from four to seven hours,
+07:10 but it's not linked to
+the longer fasting period
+07:13 of not eating while you
+are asleep, because most,
+07:16 all people and I want to emphasize most,
+07:18 do not eat while they are asleep.
+07:20 But we are going to talk
+about any new disorder
+07:22 that does exist, where people
+actually eat in their sleep.
+07:26 I know it sounds pretty
+wild, but indeed it,
+07:28 that eating disorder does exist.
+07:32 And it has a very interesting
+underlying mechanism.
+07:35 So, why are we talking about this?
+07:37 And in particular, why are
+we talking about this during
+07:40 an episode that includes a discussion
+07:42 about eating disorders?
+07:43 The reason is, nobody not the
+government, no nutritionists,
+07:49 no individual, no matter how knowledgeable
+07:52 they are about food and
+nutrition and food intake,
+07:55 can define the best plan for
+eating for any one individual.
+08:01 I'm going to repeat that.
+08:02 Nobody knows what truly healthy eating is.
+08:06 We only know the measurements
+we can take, liver enzymes,
+08:09 blood lipid profiles, body
+weight, athletic performance,
+08:13 mental performance, whether
+or not you're cranky all day,
+08:16 whether or not you're feeling relaxed,
+08:18 nobody knows how to define these.
+08:19 And these have strong
+cultural and familial
+08:24 and socio-societal influence.
+08:27 So, if you hang out with people
+that intermittent fast all
+08:30 day, that will seem normal.
+08:31 If you spend time with
+people that have never heard
+08:33 of intermittent fasting,
+08:35 intermittent fasting is
+going to seem very abnormal.
+08:38 Now we are going to talk
+about eating disorders
+08:40 that really fall into the category
+08:41 of clinically diagnosable
+eating disorders,
+08:43 for which there's actually
+serious health hazards
+08:46 and even the serious risk of death,
+08:48 we will get to that topic.
+08:53 But for the time being,
+08:54 I want to emphasize a new set of findings
+08:57 that I think many people
+will find interesting.
+08:58 And at least we'll want
+to consider in light
+09:01 of their current nutritional
+plan or pattern of eating,
+09:04 whether or not you're
+intermittent fasting or not.
+09:07 And I want to cue up
+an important framework
+09:10 for the rest of the
+conversation on healthy
+09:12 and disordered eating,
+09:13 which includes an understanding
+of thinking, decision-making
+09:19 and what we call homeostatic processes,
+09:22 meaning regulation of things
+that are going on in our brain
+09:26 and body and reward mechanisms.
+09:27 So, I'm going to return
+to that in a moment,
+09:28 but first I want to share
+with you these new findings
+09:31 that were just published in
+the Journal Cell Reports,
+09:34 a Cell Press Journal, excellent journal.
+09:35 This was a study that was
+performed both in mice
+09:38 and it included a crossover
+study with a human population.
+09:42 The human population was women,
+09:45 but it relates to a previous
+study that was also carried
+09:47 out in men.
+09:49 I'm going to simplify this study.
+09:50 We will provide a link to the
+full study so you can explore
+09:52 it in more detail.
+09:53 And if you're really
+excited about the results,
+09:55 I would encourage you to
+explore some of the references
+09:58 within that paper as well.
+10:01 What was the study?
+10:03 The study looked at giving
+mice or humans, two meals.
+10:08 And explored whether or not
+putting those meals early
+10:11 in the day or late in the day,
+10:14 had an impact on muscle hypertrophy,
+10:18 muscle growth and overall
+protein synthesis of muscle.
+10:21 So, when we eat, the amino
+acids from various foods
+10:25 are broken down and synthesized
+10:26 into different types of tissues.
+10:28 They can be utilized for energy,
+10:30 burned up for moving about
+and thinking et cetera,
+10:33 or it can be synthesize.
+10:34 Those amino acids can be
+synthesized into skeletal muscle.
+10:38 The sorts of skeletal
+muscles that allow you
+10:39 to move your limbs.
+10:41 This study explored how protein intake,
+10:47 which included what are called
+branch chain amino acids,
+10:51 and amino acids, like leucine,
+10:52 which are important for
+muscle protein synthesis.
+10:54 Explored whether or not emphasizing
+10:58 or skewing the protein
+intake toward early day
+11:03 or late day was better in
+terms of muscle hypertrophy.
+11:07 And they also looked at
+some parameters of strength,
+11:09 like grip strength.
+11:11 Now mice are nocturnal.
+11:13 So, before you say wait,
+mice are nocturnal,
+11:15 how did they look during the day?
+11:16 And it's completely,
+11:17 it doesn't apply because it's in mice.
+11:18 Of course they knew that.
+11:20 And they looked during
+the mice's active phase
+11:24 of their circadian cycle,
+which corresponds to our day.
+11:27 And in humans, they looked
+at whether or not eating
+11:29 most of one's protein early in the day,
+11:32 was better than if the protein intake
+11:34 and the sprint chain amino acids
+11:36 were placed later in the day.
+11:38 And yes, they had the mice
+do resistance training.
+11:41 They did that by emphasizing
+overload to one limb
+11:46 of the mouse.
+11:47 And that actually generates hypertrophy.
+11:49 It's a form of resistance
+training in mice.
+11:51 So, they don't have them weight training.
+11:53 They weren't doing curls
+and dips and squats
+11:55 and things of that sort.
+11:56 They were moving their own body weight,
+11:57 but they skewed that
+distribution of body weight
+11:60 by restricting a limb and
+forcing them to use one limb
+12:04 that did indeed grow in response to that.
+12:06 And then in humans,
+12:07 there was an exploration of grip strength.
+12:08 And then with resistance
+training that was also carried
+12:11 out through a peripheral study.
+12:14 Basically the takeaway from
+this study was that mice
+12:17 and humans can utilize amino
+acids that are ingested early
+12:22 in the day,
+12:23 better than they can utilize
+amino acids ingested later
+12:27 in the day in particular
+toward muscle hypertrophy
+12:31 and growth or maintenance of muscle,
+12:34 which for those of you
+that aren't interested
+12:36 in much muscle hypertrophy
+that aren't trying
+12:38 to grow your muscles.
+12:39 I've talked before in the
+episode on building strength
+12:42 and hypertrophy, that maintaining muscle,
+12:46 regardless of one's athletic prowess,
+12:48 regardless of one's age
+is extremely important
+12:51 because loss of skeletal muscle
+12:53 is one of the major causes of injury.
+12:55 As we age.
+12:56 It's one of the major causes,
+12:57 believe it or not, of cognitive
+and metabolic deficits
+13:02 as we age.
+13:03 So, maintaining muscle is important.
+13:05 Building muscle might be
+important to some of you,
+13:07 but what they found was ingesting
+protein early in the day.
+13:10 And these amino acids early in the day,
+13:12 led to more muscle hypertrophy
+than if the majority
+13:16 of amino acids and proteins
+were ingested late in the day.
+13:19 So, this translates to
+intermittent fasting,
+13:21 such that if you are interested
+in muscle hypertrophy,
+13:24 you might, and I want to emphasize,
+13:25 might consider making sure
+that you're getting sufficient
+13:29 protein intake early in the day.
+13:32 What sources of protein you use,
+13:33 is going to be highly individual.
+13:34 Some of you are meat eaters.
+13:36 Some of you don't eat red meat.
+13:37 Some of you eat chicken and fish and eggs.
+13:39 Some of you don't, some of you are vegans.
+13:41 It has been shown that the
+amino acid leucine is vital
+13:44 for the cell growth process,
+13:46 including muscle growth,
+because of its relationship
+13:48 to the so-called mTOR pathway,
+13:50 mammalian target of rapamycin.
+13:52 We can talk about that more if
+you like in a future episode,
+13:56 this means that if you're
+somebody who wants to maintain
+13:59 or increase the amount of
+muscle mass that you have,
+14:03 ingesting a high protein
+meal early in the day ought
+14:06 to be beneficial for that.
+14:08 Does it mean that you
+should not eat protein
+14:10 in the afternoon and evening?
+14:12 No.
+14:13 I think a lot of people might've
+misinterpreted this study
+14:16 and I don't want that to happen.
+14:17 This is only pointing out the fact
+14:20 that ingesting sufficient
+quality amino acids,
+14:23 including leucine, early in
+the day can be beneficial
+14:28 for maintenance and
+growth of muscle tissue.
+14:31 It does not say that you
+should avoid protein later
+14:34 in the day.
+14:35 Now for you intermittent
+fasters, this could be relevant.
+14:39 I, for instance,
+14:39 with somebody who for a very
+long time skipped breakfast,
+14:43 my first meal of the day would
+be in the early afternoon,
+14:46 mostly protein and salad,
+in my case, animal protein.
+14:49 'Cause that's in alignment with my values.
+14:52 Then in the evening I would eat pasta,
+14:55 vegetables, et cetera.
+14:55 I might have some protein,
+14:56 some small piece of fish or
+chicken or something like that,
+14:58 but I didn't really emphasize that.
+15:01 On the basis of these results.
+15:02 I am experimenting with.
+15:04 I want to emphasize experimenting with,
+15:05 I haven't completely
+tossed out my old protocol,
+15:09 but I'm experimenting with
+eating proteins early in the day
+15:13 and eating lunch.
+15:14 And then dinner might be
+light supper of some sort,
+15:18 but not so much protein
+later in the evening.
+15:21 Again, if you want to eat six meals a day,
+15:22 you want to eat round the clock.
+15:23 I'm not going to stop you.
+15:24 I'm not telling anybody what to do.
+15:25 As I mentioned earlier,
+15:26 nobody knows exactly how to
+eat for one's particular goals.
+15:29 But this study was really interesting,
+15:31 because it really did
+show that we can utilize
+15:34 the proteins that are
+ingested early in the day,
+15:36 better than we can utilize
+the proteins that are ingested
+15:40 later in the day.
+15:40 And of course there will be
+factors that can shift that.
+15:43 For instance, if you work out very hard
+15:45 with resistance training later in the day,
+15:46 resistance training is known
+to increase protein synthesis.
+15:49 So, it stands to reason
+that ingesting amino acids
+15:53 after that training would be beneficial.
+15:54 However, in this study,
+15:56 it did not seem to matter when
+the resistance training fell
+15:59 within the 24 hour schedule.
+16:02 The morning ingestion
+or early day ingestion
+16:04 of amino acids seemed to be beneficial.
+16:06 How early?
+16:07 Between the hours of about 5:00 A.M.
+16:11 and 10:00 A.M. for humans.
+16:13 Now just a bit of mechanism
+to explain why this happens.
+16:15 So, why would it be that
+ingesting protein early in the day
+16:19 would lead to more synthesis of muscle
+16:21 than ingesting protein later in the day?
+16:23 And the reason it turns out is related
+16:26 to the circadian clock mechanism
+16:28 that is present in all cells,
+including muscle cells.
+16:31 So, muscles have fibers.
+16:32 I think most people are aware of that,
+16:33 that your muscles are not
+just one big blob of tissue.
+16:36 A lot of these little
+fibers that contract.
+16:38 Within those fibers, however,
+there are cells with nuclei.
+16:41 Those nuclei contained DNA.
+16:47 DNA is transcribed into RNA.
+16:49 RNA is translated into proteins.
+16:53 The DNA of your cells,
+16:55 including these muscle cells
+16:56 are under strong circadian regulation.
+16:59 Each one has a pattern of gene
+expression that is different
+17:03 at different times
+during the 24 hour cycle,
+17:05 this is an unescapable reality
+of all cells in your body,
+17:10 right from your hair
+cells to your brain cells,
+17:12 to your retinal cells,
+to your toe on both feet.
+17:16 These cells make a gene
+called, BMAL, BMAL, B-M-A-L
+17:21 is a clock gene.
+17:22 And the expression of
+this clock gene varies
+17:24 across the 24 hour cycle,
+17:26 and proteins that are downstream
+17:29 of this BMAL gene influence
+protein synthesis.
+17:33 The circadian regulation
+of this BMAL gene turns
+17:36 out to be vitally important
+17:37 for this protein synthesis mechanism.
+17:40 How do we know that?
+17:41 Well, in this particular study,
+17:43 because they had a mouse that lacked BMAL,
+17:47 the gene was knocked out,
+they had bunch of these mice.
+17:51 They were able to explore
+whether or not this early day
+17:53 feeding effect was present or absent
+17:57 in these mice that lack the gene BMAL.
+17:59 And indeed it was absent.
+18:01 In other words,
+18:02 the effect of increased protein
+synthesis early in the day
+18:04 was eliminated in the
+absence of the BMAL gene.
+18:08 So, what this means is that
+when you wake up in the morning,
+18:11 assuming you're following
+a standard schedule
+18:13 of being asleep at night
+and awake during the day,
+18:16 your muscle cells are primed
+to incorporate amino acids
+18:19 and synthesize muscle,
+18:21 regardless of whether or
+not you weight trained
+18:22 the night before 8:00 P.M.,
+18:24 or you don't weight train at all,
+18:25 or you weight train afterwards or before.
+18:29 I said five to 10:00 P.M.
+is the sort of critical
+18:31 window for this increased
+protein synthesis.
+18:34 All this means is that if you
+are interested in maintaining
+18:36 or enhancing muscle tissue volume,
+18:40 that you might want to
+consider eating quality,
+18:44 protein and amino acids early in the day,
+18:47 you could train first.
+18:48 You could train after,
+you can not train at all.
+18:51 That's entirely different discussion.
+18:54 What is quality protein,
+18:56 well quality protein is
+going to be a protein
+18:58 that includes most of the
+essential amino acids.
+19:00 And in particular leucine.
+19:03 Now, there's a lot of debate as to whether
+19:05 or not you can get all
+the essential amino acids
+19:07 from a purely plant based diet
+19:09 or whether or not you need
+19:10 to ingest animal-based foods or not.
+19:12 The term quality protein
+19:14 has no strict scientific definition.
+19:16 Some people define quality
+protein as a protein
+19:20 that has a high essential
+amino acid to caloric ratio.
+19:25 Now, what that means is,
+a small piece of chicken
+19:28 or steak or eggs for instance,
+19:30 will have many essential amino acids
+19:33 with a low caloric content
+relative to say beans
+19:38 or plant-based food that can also get
+19:41 you essential amino acids,
+19:42 but it requires more calories to access
+19:44 those essential amino acids.
+19:47 Now that's that has many
+exceptions and nuances.
+19:50 And I for one, and perfectly
+respectful of the folks
+19:53 that just want to ingest
+plant-based foods in order to get
+19:57 their high quality protein.
+19:58 I think that actually can be done.
+19:60 One has to be careful and
+thoughtful in their choices
+20:03 about how to do that.
+20:04 So, this really isn't about animal based
+20:06 versus non-animal based foods.
+20:07 This is about getting quality
+amino acids early in the day
+20:11 from whatever foods are in
+alignment with your particular
+20:15 values in your particular eating plan.
+20:17 So, that's a lot of information,
+20:19 but the key takeaways are
+every cell in your muscles
+20:22 has a clock gene.
+20:23 The clock genes vary such
+that protein synthesis
+20:27 is greater early in the day
+than it is later in the day,
+20:30 such that in both mice and in humans,
+20:33 ingestion of quality proteins
+early in the day will be more
+20:38 so incorporated into muscle.
+20:40 Than the proteins that are
+ingested late in the day.
+20:42 And of course there are the
+caveats of if you're training
+20:46 hard late in the day,
+20:48 if you're adjusting your hormone status
+20:50 through whatever mechanism et cetera,
+20:52 protein synthesis can also
+be high later in the day.
+20:55 But for most people it's
+going to taper off due
+20:57 to this circadian BMAL
+gene related mechanism.
+21:01 Again, we will provide a link to the study
+21:03 and the other key takeaways
+were that nobody knows.
+21:06 Nobody can tell you what
+healthy feeding windows are,
+21:09 what the best feeding windows are.
+21:11 There's absolutely no
+information in that context,
+21:13 you talk to 10 nutritionists
+or academics or trainers
+21:19 or individuals about
+what healthy eating is,
+21:21 and you are going to get
+vastly different answers.
+21:23 And that's one of the
+reasons why I believe
+21:25 that the internet in
+particular social media,
+21:28 are so filled with contradictory opinions,
+21:31 but the calories in versus
+calories burned formula,
+21:36 is that more or less holy
+foundation of all things
+21:40 about nutrition, eating and weight.
+21:42 And as we transition
+today into the discussion
+21:44 about eating disorders,
+21:45 I'd like you to keep this in
+mind because for the treatment
+21:49 of eating disorders,
+21:50 it doesn't matter what psychological
+21:52 or early trauma based effects
+led to the eating disorder.
+21:57 If the person isn't adjusting
+their feeding behavior
+21:60 in a way that is going to
+ameliorate the symptoms
+22:02 of that disorder, which
+is ultimately the goal.
+22:05 Before we begin, I'd like to
+emphasize that this podcast
+22:07 is separate from my teaching
+and research roles at Stanford.
+22:10 It is however, part of
+my desire and effort
+22:13 to bring zero cost to consumer
+information about science
+22:15 and science related tools
+to the general public.
+22:18 In keeping with that theme,
+22:19 I'd like to thank the
+sponsors of today's podcast.
+22:22 Our first sponsor is Belcampo,
+22:25 Belcampo is a regenerative
+farm in Northern California
+22:27 that raises organic grass fed
+22:29 and finished certified humane meats.
+22:33 I don't eat a lot of meat, but
+I eat meat about once a day.
+22:34 That means a small piece of
+steak or chicken, et cetera,
+22:39 and usually a salad.
+22:41 I usually do that for
+breakfast or for lunch.
+22:43 And then in the evening
+I tend to follow a more
+22:46 or less vegetarian diet.
+22:47 I tend to eat pastas and
+vegetables and things of that sort.
+22:52 Well I don't eat a lot of meat.
+22:53 It's important that the meat
+that I eat be a very high
+22:56 quality and that I am certain
+that the animals were raised
+22:59 and treated humanely up
+until the point of slaughter.
+23:02 Belcampo's animals, graze on open pastures
+23:04 and seasonal grasses, their
+entire lives resulting
+23:07 in meat that's higher in
+nutrients and healthy fats.
+23:10 It also results in healthy happy cows.
+23:12 Often talk about how important
+omega-3 fatty acids are.
+23:16 They've been shown to be
+important for regulating mood,
+23:19 for the microbiome,
+23:20 for restricting inflammation in the brain
+23:22 and elsewhere in the body.
+23:23 Belcampo's meats are known
+to be high in omega threes.
+23:26 And given that the meat is
+grass fed and grass finished,
+23:29 that combines all the
+features of the nutrition
+23:33 and the animal wellbeing
+that I want to see
+23:36 for any meat that I ingest.
+23:38 If you'd like to try Belcampo,
+first-time customers can get
+23:40 20% off by going to belcampo.com/huberman
+23:44 and using the code huberman@checkout,
+23:46 that's belcampo.com/huberman for 20% off.
+23:49 Your first order.
+23:51 Today's podcast is also
+brought to us by Headspace.
+23:54 Headspace is a meditation app.
+23:55 That's backed by 25 published studies
+23:57 and has over 600,000 five-star reviews.
+24:01 I've been meditating for a very long time.
+24:05 Although I admit I meditate on and off,
+24:06 meaning I'll go a few weeks or
+months meditating regularly.
+24:09 And then I tend to stop.
+24:11 A few years ago, I got into
+a regular meditation practice
+24:14 because I started using
+Headspace meditation app.
+24:17 The thing I really like
+about their meditation app
+24:19 is it has meditations
+of different durations.
+24:21 So, sometimes I'll just
+meditate for three minutes
+24:24 or five minutes,
+24:24 or ideally I'm doing two
+20 minute sessions per day,
+24:27 but I confess I don't always manage that,
+24:29 but they have a ton of
+different meditations
+24:31 on the Headspace app that allow you
+24:33 to tailor your meditation practice
+24:35 to your particular schedule.
+24:37 And there are now a plethora
+of studies showing the benefits
+24:40 of a regular meditation practice.
+24:43 If you want to try Headspace,
+24:44 you can go to headspace.com/special offer.
+24:47 And if you do that,
+24:48 you'll get a free one month
+trial with Headspace's full
+24:51 library of meditations.
+24:52 You get them all.
+24:53 That's the best deal offer
+by Headspace right now.
+24:55 So, again, if you're interested,
+24:56 go to headspace.com/specialoffer.
+24:59 Today's episode is also brought
+to us by Athletic Greens.
+25:03 Athletic Greens is a vitamin
+mineral probiotic drink,
+25:05 and it's one that I've
+been drinking since 2012.
+25:08 The reason I started drinking
+Athletic Greens and the reason
+25:12 I still take Athletic Greens
+is that it really helps me
+25:15 cover all of my nutritional
+basis with respect to vitamins
+25:16 and minerals and probiotics.
+25:17 And we now know that a
+healthy gut microbiome
+25:21 is supported by probiotics.
+25:23 And for me,
+25:25 Athletic Greens is the best
+way to get those probiotics.
+25:27 I also ingest some fermented foods,
+25:29 but by ingesting Athletic Greens,
+25:30 I'm certain to get all the things I need.
+25:33 And also, I just feel
+better when I drink it.
+25:35 I genuinely feel like I have more energy
+25:37 and I just feel better.
+25:38 And I happen to really
+like the way it tastes.
+25:40 I mix mine with some water
+and some lemon juice.
+25:42 And in doing that, I'm certain
+to get all my nutritional
+25:45 basis covered and the probiotics support
+25:47 a healthy gut microbiome,
+25:49 which is important for mood,
+25:50 regulating inflammation and so on.
+25:53 If you want to try Athletic Greens,
+25:54 you can go to athleticgreens.com/huberman.
+25:57 And if you do that, you
+can claim a special offer.
+25:60 They'll give you five free travel packs.
+26:01 In addition to your Athletic Greens order,
+26:03 those travel packs make it really easy
+26:05 to mix up Athletic Greens
+while you're on the road,
+26:07 in the car, on the plane, et cetera.
+26:09 And they will give you a year supply
+26:10 of vitamin D3, K2,
+26:12 vitamin D3 and K2 have
+been shown to be important
+26:15 for blood lipid profiles for
+metabolism and a whole bunch
+26:19 of other metabolic and neural processes.
+26:22 So, go to athleticgreens.com/huberman
+26:25 to get the Athletic Greens,
+26:26 the five free travel
+packs and the year supply
+26:28 of D3 and K2.
+26:30 So, let's talk about eating disorders.
+26:33 And as we do that, I
+want to emphasize again,
+26:34 that nobody can really define
+what healthy eating is,
+26:37 with a single protocol.
+26:39 However, there is some general agreement
+26:42 about what unhealthy and
+disordered eating is.
+26:44 There are clear criteria
+in the psychiatric
+26:47 and psychological communities
+to define things like anorexia
+26:51 bulimia, binge eating disorder,
+26:53 all of which we will talk about,
+26:55 but as we have that discussion,
+26:56 I want to emphasize that self-diagnosis
+26:60 can be both a terrific, but
+also a very precarious thing.
+27:04 We talked about this a
+little bit in the episode
+27:06 about depression, there's always
+a temptation as one learns
+27:10 about the symptomology
+of a given disorder.
+27:12 It doesn't really matter
+what the disorder is,
+27:14 to ask the question.
+27:15 Well, do I have that?
+27:16 Does so-and-so that I know have that, ah,
+27:18 I see this sort of behavior
+or that pattern of thinking.
+27:21 In that individual, it's
+tempting to diagnose them
+27:25 and or ourselves as either having or not
+27:27 having a particular disorder.
+27:28 However, diagnoses really need
+to be carried out by people
+27:33 who are trained in that particular field,
+27:36 and that have deep
+expertise in recognizing
+27:39 the symptomology, including some
+27:40 of the more subtle symptomology
+of eating disorders.
+27:43 So, if any of the symptoms
+resonate with you,
+27:48 by way of you thinking
+27:49 that you have this particular
+disorder or someone that,
+27:51 you know, has this disorder,
+I would take that seriously,
+27:55 but I would take that information
+27:57 to a qualified healthcare
+professional that could diagnose
+28:01 or rule out any of these
+possible disorders.
+28:03 I say that not to protect us,
+28:05 but to protect you, because
+information is valuable.
+28:08 And I do believe that
+knowledge of knowledge
+28:10 can be very valuable
+in navigating any topic
+28:13 and improving our thoughts and
+behaviors around that topic.
+28:15 But one doesn't want to, or I should say,
+28:19 one, shouldn't start to
+self-diagnose simply on the basis
+28:22 of information without running
+that through the filter
+28:25 of a qualified professional.
+28:27 So, what is an eating disorder?
+28:29 Well, we have to take a step back,
+28:31 and confess to the fact that
+every society, every culture,
+28:36 every family, and every individual
+28:38 has a different relationship to food,
+28:40 eating disorders, however,
+have particular criteria
+28:44 that allow us to define them and to think
+28:47 about different modes of treatment.
+28:49 As it relates to the particular
+symptoms and particular,
+28:53 the psychological and biological symptoms
+28:56 of those disorders.
+28:56 Now that's a mouthful, no pun intended.
+28:58 What are the major eating disorders?
+29:02 Anorexia nervosa, most commonly
+referred to as anorexia
+29:07 is perhaps the most prevalent
+and the most dangerous
+29:11 of all eating disorders.
+29:13 In fact, anorexia is the most
+dangerous psychiatric disorder
+29:17 of all, even more than depression.
+29:21 The probability of death
+for untreated anorexia
+29:25 is very high, and sadly the prevalence
+29:28 of anorexia is very high.
+29:30 So, what is anorexia
+and how prevalent is it?
+29:35 Anorexia, if you look
+it up online or you talk
+29:36 to a qualified professional,
+is essentially a failure
+29:39 to eat enough, to
+maintain a healthy weight.
+29:42 You can see all sorts of very
+troubling symptoms of somebody
+29:46 who's been anorexic for
+some period of time,
+29:50 a general loss of muscle mass
+because they're ingesting
+29:54 fewer calories than they burn.
+29:56 Muscle is very metabolically active.
+29:57 They tend to lose a lot of muscle mass.
+29:60 They will have a low heart rate.
+30:02 This is the body and brain's
+attempt to lower energy output.
+30:07 They will have low blood pressure.
+30:08 They'll sometimes have
+symptoms like fainting.
+30:11 They will have sometimes
+even hair growth on the face,
+30:15 something called lanugo,
+30:17 which is essentially the body's attempt
+30:19 to insulate the body because
+of loss of body heat.
+30:23 When you're that thin.
+30:26 Loss of bone density,
+30:27 osteoporosis, loss of
+periods in girls and women,
+30:32 and all sorts of disrupted
+gut and immune functions.
+30:37 So, there are just tons
+of terrible symptoms
+30:40 of anorexia that really
+placed the anorexic
+30:43 into a very risky state,
+which is why mortality
+30:48 from anorexia gone
+untreated is extremely high.
+30:52 Now, one of the
+misconceptions about anorexia,
+30:56 is that it stems from an
+overemphasis on perfectionism,
+31:00 or that because of all
+the images in social media
+31:04 and in advertising of
+extremely thin and fit
+31:08 or muscular people that
+individuals are looking
+31:11 at themselves and comparing
+themselves to those images
+31:14 and thinking that they don't match up
+31:16 and developing anorexia,
+31:17 that turns out to not be the case.
+31:21 If you look at the prevalence
+or the rates of anorexia,
+31:25 in the last 10 years or 20 years,
+31:27 and you compare that to when
+anorexia was first identified,
+31:31 which was in the 1600s,
+and perhaps even earlier,
+31:34 what you find is that rates
+of anorexia are not going up.
+31:39 So, this idea that the images
+that we're being bombarded
+31:41 with are causing anorexia
+doesn't seem to be true.
+31:45 Now, that is not to say that the images
+31:47 that we in particular young
+people are being bombarded
+31:51 with are healthy for the
+psychological state of mind.
+31:53 But classically define anorexia
+has existed at essentially
+31:57 the same prevalence for the last 100, 200,
+32:02 300 and 400 years,
+32:04 which is incredible and really
+speaks to the likelihood
+32:07 that there's a strong
+biological contribution
+32:09 to what we call anorexia nervosa.
+32:12 Anorexia nervosa is extremely common.
+32:15 It's anywhere from one to 2% of women.
+32:20 And the typical onset is in
+adolescence close to puberty,
+32:24 but it can show up later in life as well.
+32:27 In fact, the identification
+and diagnosis of anorexia tends
+32:31 to be in the early '20s.
+32:33 But if you look back at the
+history of those individuals,
+32:37 there were typically signs
+of anorexia that back
+32:40 into their early teens.
+32:41 Or maybe even before that.
+32:44 Now, of course, men can
+be anorexic as well,
+32:45 but anorexia nervosa does seem
+to occur at 10 times the rate
+32:50 in women and young girls,
+32:52 than it does in men and young boys.
+32:55 So, while there does seem to be more
+32:57 of a prevalence of anorexia
+in boys and young men,
+33:01 these days, that's probably
+due to better diagnosis
+33:05 and detection than it is to some sort
+33:08 of societal shift related
+to imagery, et cetera.
+33:12 Later, we will talk about body dysmorphia
+33:14 and some of the images
+that are present in media
+33:18 and social media and how those
+are impacting other forms
+33:20 of eating disorders.
+33:21 But when you look at anorexia nervosa,
+33:23 this failure to maintain weight,
+33:25 even to healthy levels
+and often drops in weight
+33:28 that are very dangerous or even deadly,
+33:31 that has existed for a very long time,
+33:34 and seems to be somewhat
+hardwired into the biology
+33:37 of individuals that suffer from it.
+33:39 Now, when I say hard wired,
+33:40 that doesn't mean that it
+can't be treated or cured,
+33:42 and indeed it can.
+33:46 Bulimia which is defined as
+binge eating or overeating.
+33:49 Let me explain what that is.
+33:50 Binge eating is consuming
+vast amounts of calories
+33:52 in a short period of time.
+33:54 Overeating can be ingesting
+more calories than one needs,
+33:58 but over an extended period of time,
+34:00 both can exist of course, but
+bulimia is also very common.
+34:05 It's more common in young girls
+34:08 and in women that it is
+in young boys and in men,
+34:11 but it is present in both sexes.
+34:15 Bulimia and rates of
+bulimia might be increasing.
+34:19 That's sort of an interesting finding.
+34:21 It's not quite clear
+whether or not it's existed
+34:24 in its same form for a long period of time
+34:26 or within other new forms that
+are evolving or showing up,
+34:31 we're going to drill into bulimia
+34:32 and what it actually is
+and what it represents.
+34:35 But one thing I want to be clear about,
+34:38 just as the perfectionist
+mindset has been associated
+34:41 with anorexia, and it turns
+out that's not the case.
+34:45 It can be, but it's not always
+associated with anorexia.
+34:50 There was the idea that
+bulimia is associated
+34:53 with early trauma in childhood,
+in particular sexual trauma.
+34:57 And while that can be the case,
+34:59 there's no direct
+correlation between the two.
+35:02 Now, obviously psychological
+phenomena and trauma
+35:05 can have a profound impact on the way
+35:07 that the brain wires up and the way
+35:09 that people approach food
+and other types of behaviors.
+35:12 But the sort of classic
+idea was that all anorexics
+35:16 are perfectionists, they
+want to perform well.
+35:19 It's all about control and autonomy.
+35:21 And bulimics are kind of
+dysregulated and acting
+35:24 out against some early sexual trauma,
+35:25 those stereotypes of the
+psychological framework
+35:30 of anorexics and
+bulimics, doesn't hold up.
+35:33 When you look at the data, many,
+35:35 many meta analysis have been done.
+35:37 It just simply is not the case.
+35:39 And in both instances,
+both anorexia and bulimia,
+35:42 there are clear biological underpinnings,
+35:45 to what's driving the
+under-eating or the overeating.
+35:48 So, we're going to talk about
+the biology of under eating
+35:51 and overeating and
+appropriate levels of eating.
+35:55 And by doing that,
+35:56 we will start to identify
+some of the mechanisms
+35:58 that serve as entry
+points for the treatment
+36:02 of both anorexia and bulimia.
+36:05 And as some of you are probably aware,
+36:07 anorexia and bulimia can be comorbid,
+36:10 they can exist with one another.
+36:12 There are anorexics who
+will binge and then purge
+36:16 in order to maintain that
+unhealthily low weight.
+36:21 There are bulimics
+36:22 who fit the psychological
+criteria of anorexia.
+36:25 And so there's a lot of overlap
+36:27 between those two categories.
+36:28 Now let's talk about the
+categorization for a second and why
+36:31 the categorization has led to now a bunch
+36:34 of other eating disorders as defined
+36:36 by the psychiatric community.
+36:38 One of the classic symptoms of anorexia
+36:41 is a loss of menstrual
+cycles, loss of periods.
+36:44 And the reason for that is when
+the body is undernourished,
+36:48 the body fat stores,
+send signals to the brain
+36:52 to inform that the body is undernourished,
+36:54 or they turn off the
+signals that say, look,
+36:57 there are enough body fat cells out here
+36:59 to support healthy metabolism.
+37:01 And therefore let's shut down ovulation,
+37:04 literally signal sent
+from the fat and muscle
+37:07 to the brain and the brain,
+37:09 the hypothalamus and pituitary
+will send signals down
+37:12 to the ovaries,
+37:13 or they will turn off the
+signals heading to the ovaries
+37:17 to deploy eggs,
+37:19 to maturation of eggs in
+the follicle, et cetera.
+37:22 So, there are instances in
+which people have anorexia
+37:27 or have bulimia,
+37:28 but are still maintaining
+healthy menstrual cycles
+37:31 or at least menstrual cycles.
+37:32 And that has led to a whole
+set of other categorizations
+37:37 of eating disorders, like
+binge eating disorder,
+37:39 where there tends to
+be a lot of overeating,
+37:41 but not the purging or
+categorizations of anorexia,
+37:45 in which people are under feeding,
+37:47 but they are not losing their periods.
+37:49 And so these have a number of
+different names and acronyms.
+37:52 Some of them include things like, EDNOS,
+37:54 EDNOS is eating disorder,
+not otherwise specified.
+37:59 So, that's a sub categorization or OSFEDs.
+38:02 So, OSFEDs is or specified
+feeding or eating disorder.
+38:06 So, right now,
+38:08 if you were to look
+online or you're looking
+38:09 to the psychiatric and
+psychological textbooks,
+38:12 what you would find is that
+there's a huge constellation
+38:14 of eating disorders today.
+38:15 We're mainly going to talk about anorexia,
+38:18 bulimia, binge eating
+disorder and body dysmorphia.
+38:21 You can even find eating
+disorders like pica,
+38:24 where people actually ingest
+things like dirt or rocks
+38:28 or metal because they
+have a genuine appetite
+38:31 for those things.
+38:32 I certainly do not recommend sampling any
+38:35 of those non food items.
+38:36 As foods, is incredibly dangerous.
+38:39 People often poisoned themselves.
+38:41 They often can cause structural blockages
+38:44 some people have died from
+those sorts of things.
+38:47 But nonetheless, there
+are aspects of our brain
+38:50 and biology that when disrupted can lead
+38:52 to very bizarre types of eating behavior,
+38:55 sometimes pica is caused by
+malnutrition, but not always.
+38:58 And so today we're going to focus
+38:60 on the most prevalent eating disorders,
+39:02 but we are going to build
+up toward that understanding
+39:05 by looking at what healthy
+metabolism and eating
+39:09 and satiety and hunger looks like.
+39:11 Because one, I realized that not everyone
+39:13 out there has an eating disorder.
+39:15 And two, I want people to
+understand this relationship
+39:18 between how they think,
+the decisions they take
+39:22 about what they eat
+39:23 and how the body and the
+brain at subconscious levels
+39:27 are driving some of these
+behaviors healthy or otherwise.
+39:30 Because I do think that
+it can lead us to a better
+39:33 understanding of what healthy
+eating is for most of us,
+39:36 and to increase compassion and hopefully
+39:39 even increased improvement in
+treatment of eating disorders
+39:43 for those that are suffering from them.
+39:45 So, what is hunger and what is satiety?
+39:47 Satiety, of course being sated
+39:49 or feeling like we've had enough food.
+39:53 I want to remind people
+of the basic mechanisms
+39:56 by which the brain and body communicate.
+39:58 This is vitally important,
+not just for this discussion,
+40:00 but for any discussion, about
+how we think, how we behave,
+40:04 how we feel, the body is
+communicating two types
+40:08 of information to the
+brain on a regular basis,
+40:11 but in particular around
+feeding, and those two types
+40:12 of information are mechanical information,
+40:15 and chemical information.
+40:19 What do I mean by mechanical information?
+40:20 Well, if you take a deep breath, oh,
+40:23 and you hold your breath,
+40:24 what you'll find is that
+you can hold your breath
+40:26 a lot longer than if
+you exhale all your air
+40:28 and you hold your breath with lungs empty.
+40:30 And the reason is not because
+when your lungs are full,
+40:33 you have enough oxygen
+40:34 and therefore you can hold your breath.
+40:36 It's because when your lungs are full,
+40:38 a particular class of
+neurons called baroreceptors,
+40:41 send information to the brain and say,
+40:44 there's pressure in the lungs.
+40:45 And that means that there's
+probably oxygen in here.
+40:48 And so the trigger to breathe
+is actually suppressed,
+40:51 when your lungs are empty.
+40:53 Even if you have plenty
+of oxygen in your system,
+40:55 those baroreceptors send a
+different signal to the brain,
+40:58 which is there's no oxygen in
+here and you should breathe.
+41:01 And so the impulse to
+breathe comes earlier.
+41:02 Likewise, when your stomach is full,
+41:05 it sends signals to your
+brain that are purely based
+41:08 on this mechanical fullness,
+41:10 has nothing to do with
+nutrients, that says I'm full.
+41:14 And therefore don't be as hungry.
+41:17 Don't motivate to find or ingest food.
+41:20 Whereas when our gut is empty,
+41:21 even if we have plenty of nutrients
+41:23 or plenty of body fat stores,
+41:25 we tend to focus on food a bit more.
+41:28 So, volume and mechanical
+influences have a profound effect
+41:32 on how we think.
+41:33 And what consider doing or not doing,
+41:36 likewise chemical effects.
+41:38 When we ingest food,
+41:39 our so-called blood sugar or
+blood glucose levels go up.
+41:41 That information is signaled to the brain
+41:45 via neuronal pathways
+and hormonal pathways.
+41:49 And in particular, there
+are neurons within our gut,
+41:51 that signal to areas of our
+brain stem that are involved
+41:54 in satiety in our sense of having enough
+41:56 that there's food in our system.
+41:58 So, that's chemical information.
+42:01 So, how our hunger and
+feeding and satiety regulated
+42:06 by way of mechanical
+and chemical signaling.
+42:09 You have, I have,
+42:10 we all have neurons in our
+hypothalamus that trigger eating
+42:14 and neurons that trigger
+cessation or stopping of eating.
+42:19 We have an accelerator on
+eating and we have a break.
+42:20 And I covered all of this in
+a lot of detail in the episode
+42:25 on feeding and metabolism and hunger.
+42:27 So, if you want a lot more
+detail, see that episode,
+42:30 but right now,
+42:31 I'm just going to give you the top contour
+42:32 of how all that works.
+42:34 Your hypothalamus is an
+area of your forebrain,
+42:36 which tells you it's in the front,
+42:38 but it's at the base of your
+forebrain sits more or less
+42:40 above the roof of your mouth.
+42:41 The hypothalamus contains
+lots of different kinds
+42:44 of neurons, including neurons
+that stimulate sexual activity
+42:47 and desire, regulate your body temperature
+42:49 and control appetite and
+ceasing of eating and appetite.
+42:57 There are two types of neurons
+within a particular area
+42:59 of your hypothalamus
+that are relevant here.
+43:01 There are the so-called
+POMC neurons, okay?
+43:06 Pro-opiomelanocortin neurons
+that tend to act as more
+43:11 of a break on appetite,
+43:14 by way of another hormone
+43:15 called melanocytes stimulating hormone.
+43:17 And not so incidentally
+when you're getting
+43:19 a lot of sunlight and you're
+viewing a lot of sunlight,
+43:21 that system is ramped up.
+43:23 This is why appetite is
+lower in the summer months
+43:26 than it is in the winter months.
+43:27 This is true in animals.
+43:29 And this is true in humans.
+43:31 And you have a class of neurons
+called the AgRP neurons.
+43:34 The AgRP neurons are the
+ones that stimulate feeding,
+43:38 and they create a sort of
+anxiety or excitement about food,
+43:42 can be positive anxiety, or
+it can be negative anxiety.
+43:46 What do I mean by that?
+43:46 Well, if you ever seen kids
+heading in to get ice cream,
+43:50 they're absolutely excited.
+43:51 You see people getting raised,
+sit down and eat a big meal.
+43:54 They're excited to eat.
+43:56 Sometimes that's due to social factors,
+43:57 but they have an increase
+in overall levels
+43:60 of autonomic arousal.
+44:01 And depending on the context,
+44:03 they can feel excited or anxious,
+44:04 but it is a ramping up of energy.
+44:06 These AgRP neurons are what caused that,
+44:10 in fact so much so that if you eliminate
+44:12 or kill these neurons, which has been done
+44:15 in experimental mouse
+models in the laboratory,
+44:17 but also there are
+humans that have lesions
+44:19 or neurotoxic effects
+on these AgRP neurons.
+44:22 And what you find is that
+they don't want to eat.
+44:25 They essentially become anorexic,
+44:27 meaning they don't want to ingest food.
+44:29 They have no appetite for food whatsoever.
+44:31 Now that's not exactly what anorexia is,
+44:33 but these AgRP neurons
+are like an accelerator
+44:36 on wanting to eat.
+44:37 Whereas if you stimulate
+these AgRP neurons
+44:40 or in humans that have
+say a small tumor near
+44:43 these AgRP neurons,
+they become hyperphagic.
+44:45 They will eat to the point of bursting,
+44:47 both animals and humans
+that have elevated levels
+44:50 of these AgRP neurons are anxious.
+44:53 They want to eat,
+44:54 and they will ingest food to
+the point where they override
+44:57 those mechanical and
+chemical signals in the body.
+44:59 And I know it sounds
+horrible, and it is horrible.
+45:01 They will eat until the
+point that they burst.
+45:04 Now, there are signals
+coming back from the body
+45:07 to inform the brain about presence
+45:09 of different levels of nutrients.
+45:11 And that generally comes
+from three sources.
+45:13 First of all, is body fat.
+45:17 The more body fat we have,
+45:18 the more we secrete a hormone
+called leptin, L-E-P-T-I-N,
+45:22 leptin from body fat,
+45:23 leptin goes to the brain
+and suppresses appetite.
+45:27 This is a body to brain signaling
+mechanism that says, look,
+45:31 I've had enough,
+45:33 not incidentally, leptin
+signaling is disrupted
+45:37 in people that have bulimia and obesity
+45:40 and certain forms of
+binge eating disorder.
+45:42 So, that system has disrupted
+they have had enough signal
+45:46 or there's enough body fat
+here such that you don't need
+45:49 to eat more right here,
+I'm sort of in the voice
+45:51 of the body fat, trying to
+talk to the brain, that signal,
+45:55 that dialogue is mixed up or messed up.
+45:56 In some cases it's absent entirely.
+45:58 So, the body fat is signaling to the brain
+46:01 about how much reserve you have.
+46:03 It's sort of like a
+savings account for energy,
+46:05 'cause that's what body fat is.
+46:07 You've got lipids in there
+and through lipolysis,
+46:08 that can be metabolized.
+46:10 If you're interested in that process,
+46:11 both how to increase it.
+46:13 And just generally how it works.
+46:15 You can see the episode on
+the science of fat loss.
+46:18 The body fat is doing something
+else really interesting
+46:21 that relates to anorexia,
+46:23 when they're sufficient levels of body fat
+46:25 and leptin circulating in the blood.
+46:27 And that leptin signal gets to the brain,
+46:30 the hypothalamus and the pituitary gland
+46:33 register that signal.
+46:35 And in a completely subconscious way,
+46:37 trigger the deployment of eggs
+in females and the production
+46:43 of sperm in males.
+46:45 So, when body fat stores are very low,
+46:47 the reason why periods shut
+off or sperm production
+46:50 is reduced or even shut off
+is because there's not enough
+46:54 leptin getting to the
+hypothalamus and to the pituitary.
+46:58 And they shut off the
+signals, the hormones,
+47:01 things like
+gonadotropin-releasing hormone,
+47:02 luteinizing hormone,
+follicle-stimulating hormone,
+47:04 all these hormones.
+47:05 So, you don't have to remember the names
+47:06 of if you don't want to
+that travel to the ovary
+47:09 or to the testes and
+cause the ovary and testes
+47:12 to ovulate or to produce more sperm.
+47:16 So, the reason why anorexic
+stopped having periods,
+47:19 while they stopped cycling,
+47:21 is because there isn't sufficient
+leptin in the bloodstream.
+47:24 Now there have been attempts
+to give leptin to anorexics
+47:29 because leptin has been
+sequenced and the peptide
+47:32 has been synthesized.
+47:33 And so you can inject leptin into people.
+47:35 There are studies where they've done that,
+47:38 when that happens, it
+does not tend to alleviate
+47:42 the anorexia, does not cause
+47:43 people to start eating again.
+47:45 And that actually makes sense
+because leptin is also a way
+47:48 of shutting off the hunger signals saying,
+47:50 it's the body fats way of saying, hey,
+47:52 there's a lot of body fat here,
+47:53 or there is sufficient body fat.
+47:54 There doesn't even have
+to be a lot, but it has,
+47:57 in some cases been shown
+to rescue the menstrual,
+47:60 cycling in some anorexics, okay?
+48:02 So, body fat is signaling to the brain.
+48:05 The gut is signaling to the brain.
+48:06 There are neurons in your gut
+that are primarily responding
+48:11 to meaning they fire electrical signals.
+48:12 When there are sufficient
+fatty acids coming
+48:15 from fats you ingest, amino acids coming
+48:18 from proteins you ingest and sugars coming
+48:20 from carbohydrates and sugars.
+48:22 Things like fructose, glucose, et cetera.
+48:25 Those signals are being sent
+from the fat and from the gut
+48:28 up to the brain.
+48:30 And therefore your body
+has multiple signals
+48:34 of directing you toward
+eating more or eating less.
+48:39 So, you've got two categories of neurons.
+48:40 One that acts as an accelerator,
+the AgRP neuron saying,
+48:43 eat, eat, and get you excited to eat.
+48:47 And then you have a category of neurons.
+48:49 The POMC neurons that
+are suppressing hunger.
+48:52 They're acting like a break,
+and the body is informing
+48:55 the brain all the time about the status
+48:57 of the body and whether or
+not it needs more food or not.
+48:60 So, you might ask why is it
+that people who are overweight
+49:02 and have a lot of body fat,
+49:04 why they would continue to eat a lot,
+49:06 well past a certain
+threshold of body fat that's
+49:08 when you start getting
+49:10 into these so-called metabolic disorders,
+49:11 where blood glucose
+metabolism is disrupted,
+49:13 leptin signaling is disrupted
+and there are all sorts
+49:16 of changes on both the
+brain side and the body end
+49:20 of things, such that they're hungry,
+49:22 despite the fact that the body has plenty
+49:24 of energy on reserve.
+49:26 Okay, that I think is
+sufficient to explain the basics
+49:31 of hunger and satiety are kind
+of a biological mechanism.
+49:34 And the important thing again,
+49:35 to remember is that they're
+mechanical and chemical signals
+49:38 that come from fullness
+or absence of fullness
+49:40 that come in the presence
+of glucose in the blood
+49:42 or the absence of glucose in the blood.
+49:44 When you haven't eaten for a long time,
+49:45 glucagon levels go up, for instance,
+49:48 GLP1 levels go up and those will drive you
+49:51 to seek out food and want food.
+49:53 And then there are the signals
+that are coming from body fat
+49:55 and from neurons in the gut.
+49:56 So, there's a lot of convergence,
+in a lot of pathways.
+49:59 I don't offer you all those
+pathways to confuse you.
+50:01 I offer you those pathways
+to clarify the extent
+50:05 to which something as simple
+as eating or the decision
+50:09 to not eat is complicated.
+50:12 We've perhaps heard,
+50:13 or I've certainly heard
+that, oh, you know,
+50:16 it takes about 20 minutes
+for satiety to set in,
+50:18 so you should eat slowly that
+you won't realize that you're
+50:20 full until about 20 minutes.
+50:23 That's actually not true.
+50:24 I don't know where that got started,
+50:25 but we should probably
+all chew our food better
+50:27 and eat more slowly,
+50:28 be more mindful of what
+we're eating, et cetera.
+50:31 So, in anticipation of this episode,
+50:34 I consulted extensively with a colleague
+50:36 of mine at Stanford,
+50:37 who sadly for us is going off
+to University of Pennsylvania.
+50:41 So, our losses University
+of Pennsylvania's win.
+50:44 His name is Dr. Casey Halpern.
+50:46 He's a MD, Medical
+Doctor and Neurosurgeon,
+50:50 and a PhD who studies
+binge-eating disorder
+50:52 and other types of eating
+disorders and how they arise
+50:55 in the brain.
+50:56 And he's developed some
+50:57 really pioneering treatments for them.
+51:00 We'll talk more about his
+work a little bit later
+51:02 in the episode, but we
+got to the discussion
+51:04 of why a body that has
+sufficient energy levels
+51:10 would desire to eat more at all.
+51:13 And this is not just the case
+for binge eating disorder
+51:15 for bulimia, but why
+that would be the case.
+51:18 You know, this is primitive biology
+51:20 that evolved over many tens.
+51:21 If not hundreds of thousands
+of years, you see it in mice,
+51:23 you see it in humans,
+51:24 very similar types of
+pathways and effects.
+51:27 How is it that human
+beings who have plenty
+51:31 of fat on reserve and plenty of glycogen
+51:33 in their liver, et cetera.
+51:35 In other words, plenty of
+energy, why they would be hungry,
+51:38 why they would eat at all.
+51:39 It seems like that just shouldn't happen.
+51:42 And he had a very important,
+51:44 and I think clear and intuitive way
+51:48 of framing up all this stuff around eating
+51:50 and motivated behaviors
+and how they can go awry,
+51:53 not just in eating
+disorders, but in all of us.
+51:57 Basically what he said was,
+from an evolutionary standpoint,
+52:03 it makes sense that we should
+eat as often as we can,
+52:07 as much as we can, and as fast as we can.
+52:11 Well, that sounds crazy.
+52:12 I've was told to eat not
+too often, not too much,
+52:16 and to eat slowly and chew my food.
+52:19 But as Dr. Halpern pointed out,
+52:22 there are circuits in the
+brain to reward eating
+52:24 often eating fast and
+cramming as much food
+52:28 into you as possible.
+52:29 Because from a purely
+evolutionary standpoint,
+52:33 food was scarce, and
+seeking food was dangerous,
+52:36 whether or not it was from
+animal sources or not.
+52:39 And it's always been competitive,
+for those of you that grew
+52:43 up in families with a lot of siblings.
+52:44 This may resonate with you.
+52:45 I just one sibling,
+52:48 we were competitive about certain things,
+52:49 but typically not competitive about food,
+52:50 but I had friends that
+had a lot of siblings.
+52:53 It was really interesting to
+see how food was served up
+52:56 and how it was taken in those households.
+53:00 It was like food would hit
+the table and it was just
+53:03 an absolute war for
+portions and who got what
+53:07 and how much and who got
+a slightly bigger piece
+53:09 of cake, et cetera,
+53:10 turned out to be a frequent
+happening in these meals
+53:14 and that these birthday parties,
+53:17 whereas the only children
+perhaps were used
+53:19 to having more food presented
+to them without having
+53:21 to compete with other
+members of the species.
+53:22 Every animal, including
+humans has a hardwired circuit
+53:27 that we were born with that pays attention
+53:30 to how much food is available,
+how much we are getting now
+53:34 and how much we are likely
+to get in the future.
+53:36 And without going down the rabbit hole
+53:39 of arcuate nucleus
+biology, in two sentences,
+53:44 you have a hypothalamic area
+called the arcuate nucleus.
+53:47 It's a fascinating area.
+53:48 It's actually the area that houses,
+53:50 these PMOC neurons and
+these other types of neurons
+53:52 that regulate hunger and satiety.
+53:55 And these neurons
+53:57 in the arcuate nucleus
+start getting active.
+53:60 When we see food and think about food,
+54:02 they drive hunger, and they drive hunger
+54:06 in a way that's responsive
+to what the food looks like,
+54:09 what it smells like,
+54:11 but also our prior history of
+interactions with that food.
+54:14 And it takes into account social context,
+54:17 whether or not we are going
+to get the whole pizza
+54:20 to ourselves or whether or not
+there are going to be others
+54:23 that we are going to have to compete with.
+54:25 So, there are a lot of signals
+that this arcuate nucleus
+54:26 in your brain are paying attention to.
+54:30 So, Dr. Halpern pointed
+out that you actually
+54:32 have an accelerator that
+increases your level of awareness
+54:36 and anxiety and sort
+54:38 of constricts your field of
+view and all your senses.
+54:41 Anytime you interact
+with food and is driving
+54:43 a primitive reflex to ingest
+as much food as you can,
+54:46 as quickly as you can,
+54:48 and then move on from there,
+54:50 and presumably to do the same elsewhere.
+54:52 So, that changed the way that
+I think about eating behavior
+54:56 and eating disorders.
+54:58 In fact, we could think about
+eating disorders like bulimia
+55:02 as an unmasking of that mechanism
+55:04 without the so-called top-down control,
+55:06 without the mechanisms that we
+use to regulate our behavior.
+55:09 And indeed bulimia and
+binge-eating disorder
+55:12 are closely associated with impulsivity
+55:16 and with impulsive
+behaviors of other kinds,
+55:19 something that we also will discuss more.
+55:22 What's the pathway?
+55:23 How does this work?
+55:24 What is Dr. Halpern and his
+colleagues doing in order
+55:27 to try and treat things
+like binge eating disorder?
+55:29 Well, you can frame all of behavior,
+55:34 good decision making
+and bad decision-making.
+55:37 In a pretty simple box diagram model.
+55:40 And I realized that many of
+you are listening to this,
+55:42 not watching this.
+55:43 There is no diagram to look at.
+55:44 I'll just explain it so
+that you can conceptualize
+55:47 it in your mind.
+55:49 We have knowledge of what we
+should do, in one box, okay?
+55:53 We should eat that.
+55:54 We shouldn't eat that.
+55:54 We should wait for dinner.
+55:55 We shouldn't wait for dinner.
+55:58 And then we have what we
+actually do in another box, okay?
+56:02 Now this is true for all behaviors,
+56:04 we should say something or
+we want to say something,
+56:06 but we don't, we shouldn't say
+something, but we do anyway.
+56:08 That's the knowledge that
+kind of looping in your head.
+56:13 I should do my homework.
+56:14 I should go for a run.
+56:14 I shouldn't do this right now.
+56:16 I shouldn't be on social media,
+56:18 all those kinds of shoulds and shouldn'ts
+56:19 that are circulating your head.
+56:21 That's one box.
+56:22 Then there's what you actually do.
+56:23 The behavior, whether or not
+you suppress the behavior,
+56:26 you turn off your phone and
+you go read a book or you go
+56:28 to sleep or whether or
+not you stay up all night,
+56:31 or you stay up for another
+hour, even five minutes.
+56:34 In between those two boxes
+are two intervening forces.
+56:37 And those intervening forces
+are critically important.
+56:40 Those intervening forces
+are homeostatic processes,
+56:44 called by some processes, same thing,
+56:47 homeostatic processes,
+that regulate the balance
+56:52 of different systems in
+your body, hot and cold,
+56:54 awake or asleep, dopamine and
+the desire to pursue things,
+56:59 serotonin and the desire
+to just relax and chill.
+57:02 So, homeostatic processes
+and reward systems.
+57:07 And as we now move into
+discussion about anorexia,
+57:09 and bulimia specifically,
+57:12 what you'll see is that
+anorexia and bulimia
+57:15 are not a breaking of the
+mindset of what one should do
+57:20 or shouldn't do.
+57:22 It's a disruption of these
+homeostatic and reward processes,
+57:26 such that decision-making
+is completely disrupted.
+57:29 And in many cases is not available
+57:31 to the anorexic or bulimic.
+57:33 Now, I don't want to be abstract here.
+57:35 What I'm saying is that the
+person who starves themselves
+57:39 to the point where they
+might die and in some cases,
+57:41 sadly do die.
+57:42 They can know perfectly well
+that their behavior is leading
+57:47 to bad outcomes and possibly even death.
+57:52 And yet they are not
+able to intervene unless
+57:54 they get particular clinical help,
+57:57 because the homeostatic processes,
+the signals from the body
+58:01 and brain that say, you need food.
+58:04 Those aren't registering in the same way
+58:06 that they are for other individuals.
+58:08 and for the bulimic or
+the person that suffers
+58:10 from binge eating disorder.
+58:12 They don't necessarily
+want to eat that food.
+58:15 They simply cannot help it.
+58:17 It's like a reflex for them,
+58:19 because the homeostatic processes
+58:22 and the reward processes
+associated with food,
+58:25 are such that they can't intervene
+58:27 between the should do X, Y, or Z,
+58:30 or shouldn't do X, Y, or Z.
+58:31 And what their actual behavior is.
+58:33 Now, this isn't just a biological
+mechanistic explanation
+58:37 for what could have been
+summarized in two sentences.
+58:40 What this is,
+58:41 is a roadmap of where interventions
+58:44 can really make a difference.
+58:45 So, as we talk about different
+drug based interventions
+58:48 or behavioral interventions
+or social interventions,
+58:53 I'd like you to think
+58:54 about whether or not those
+interventions are breaking into,
+58:58 or tapping into this box of the thinking,
+59:00 the sort of pattern of
+thinking around food,
+59:04 whether or not it's the behavior,
+59:05 the actual ingestion or
+the restriction of food,
+59:07 or whether or not it's tapping
+into the homeostatic process,
+59:10 the balance of energy systems
+and kind of getting enough,
+59:13 but not too much, or it's
+tapping into the reward system.
+59:17 And just as a little teaser
+of where we're headed,
+59:20 what you'll find based on the
+data clinical data experiments
+59:24 done very carefully and very
+well by excellent groups.
+59:27 What you'll find is the
+anorexics have a sort
+59:30 of switch that's been flipped,
+59:33 such that their decision-making
+59:34 is actually pretty darn good.
+59:36 It might even be better
+than yours in terms
+59:38 of evaluating food, nutritional content,
+59:41 but their habits are disrupted.
+59:43 So, they're not even
+consciously aware of the fact
+59:46 that they're making terrible.
+59:47 And in some cases, very
+dangerous food choices,
+59:49 and turns out that habits.
+59:53 And the way that we build and
+break and rebuild new habits
+59:57 is one of the most effective
+treatments for anorexia.
+59:60 So, now let's talk about anorexia,
+60:01 this failure to consume enough energy,
+60:02 such that the individuals
+at risk of death,
+60:06 and if not death, then
+severe metabolic disorders,
+60:10 lack of bone density, et cetera.
+60:13 As I mentioned earlier,
+60:14 anorexia and things that
+almost certainly were,
+60:18 and are anorexia have
+been described as early
+60:20 as the 1600s.
+60:21 And maybe even earlier,
+60:22 there are some records from the saints,
+60:24 from the 1400s of people
+that refuse to ingest food.
+60:29 Another common myth is that
+anorexia is only the sort
+60:34 of thing that you see in rich societies.
+60:37 These are spoiled
+children with so much food
+60:40 that they decide they're
+only going to focus
+60:42 on how slim they are,
+60:44 how they look in bathing
+suits, et cetera, not true.
+60:47 A careful analysis through
+medical epidemiology has shown
+60:51 that you find anorexia even in cultures
+60:54 and societies where food is scarce.
+60:56 So, that really speaks
+to biological mechanism.
+60:59 Now it's hard to unveil in
+societies where food is scarce,
+61:02 because a lot of people
+are starving and hungry,
+61:05 but there are individuals that
+choose still to avoid food
+61:10 and seem to have some sort of
+reward mechanism that rewards
+61:13 them, where makes them feel
+better if they don't eat,
+61:17 despite the fact that their body
+61:20 is severely depleted of nutrients.
+61:22 So, that's very interesting
+and points again
+61:24 to some disruption in
+some biological mechanism.
+61:27 Now, I want to make sure
+that I'm emphasizing
+61:30 that I'm not in favor of people,
+61:33 in particular young children, adolescents,
+61:35 and teenagers being bombarded
+61:36 with unrealistic imagery about bodies.
+61:39 But the idea that that's the cause of,
+61:42 or is amplifying anorexia,
+the data just don't seem
+61:45 to support that, anorexia
+in its classic sense,
+61:50 requires that there be an endocrine,
+61:53 meaning a hormonal disruption,
+61:55 menstrual abnormalities,
+lack of sperm production,
+61:58 or low testosterone in
+males, in order to meet
+62:01 the classification for anorexia.
+62:04 But as I mentioned earlier,
+62:05 there are now nuanced and new
+classifications of anorexia
+62:09 that even for individuals
+that still menstruate
+62:12 or that maintain a sperm
+production anorexia,
+62:15 can still be considered
+62:17 a clinically diagnosable disorder.
+62:19 Now, typically anorexia
+starts in adolescence,
+62:23 right around puberty.
+62:24 Let's take a look at what puberty is.
+62:25 Puberty at a very broad
+level is the most significant
+62:30 and dramatic developmental step.
+62:32 Anyone goes through in their lifespan.
+62:34 The body changes, the
+brain changes, perceptions,
+62:36 change, one's own self
+perception, changes.
+62:39 And most of those changes are
+driven by changes in circuitry
+62:44 within the hypothalamus.
+62:45 So, neurons that are
+controlling the production
+62:47 of the so-called sex steroid hormones,
+62:50 things like testosterone,
+62:51 estrogen, and related
+hormones, prolactin, et cetera.
+62:53 Those are all changing
+at very rapid rates.
+62:58 Anorexia tends to show up
+around this time in a subset
+63:01 of individuals who on the
+face of it seem to find food,
+63:05 aversive, now the purely
+psychological theory
+63:08 of this is that they are
+fighting for autonomy.
+63:11 They want control.
+63:12 Puberty is also a time in
+which children and parents
+63:15 are in a tug of war over control.
+63:17 You were once a small child
+being told when to go to bed
+63:20 sent to your room.
+63:21 Now you're a child that
+can talk back and say,
+63:24 I don't want to, or I refuse to.
+63:26 And that happens a lot
+in various households,
+63:29 as I'm sure you're familiar with.
+63:31 Adolescence and puberty
+63:33 is also when girls start
+menstruating typically,
+63:38 or boys develop deeper voice,
+63:42 they start producing sperm, et cetera.
+63:44 So, there are a lot of bodily changes
+63:46 that also drive perceptual
+changes and perceptual changes
+63:48 that drive bodily changes.
+63:50 And it is a dramatic
+shift for a young girl
+63:54 or boy that doesn't nourish
+themselves sufficiently.
+63:57 During that period,
+63:58 there are a number of
+downstream negative effects.
+64:00 I'll list out some of them,
+64:02 these are just a subset of
+the effects, hypogonadism.
+64:05 That's the lack of sperm production
+64:08 or healthy egg production.
+64:10 There is amenorrhea,
+64:12 which is the lack of
+menstrual cycling, okay?
+64:15 So, a failure to have a menstrual cycle.
+64:18 Reduced insulin secretion,
+insulin is this hormone
+64:20 that's released in order
+to help shuttle glucose
+64:23 into various tissues
+for energy utilization.
+64:26 That's down because energy
+levels are down so much.
+64:28 One of the symptoms that's
+a little more cryptic,
+64:30 and that has actually
+interesting implications
+64:32 for sake of the cholesterol
+hypothesis is that anorexics
+64:38 who ingest very little
+food often have cosmically
+64:41 high levels of cholesterol, including LDL,
+64:44 low density, lipoprotein cholesterol.
+64:46 You say, well, how could that possibly be?
+64:47 We were all told and continue to be told
+64:50 from many sources that
+ingestion of dietary cholesterol
+64:53 is what drives high levels
+of bodily cholesterol.
+64:56 Cholesterol is manufactured
+by the liver and in anorexics
+65:00 who consume very little food.
+65:02 They often have cosmically
+high levels of cholesterol,
+65:06 which is one of the kind of wrinkles
+65:09 in the so-called dietary
+cholesterol hypothesis
+65:12 that all of our cholesterol
+that we see on a blood panel
+65:15 is due to what we eat.
+65:16 But the explanation for it
+is that under conditions
+65:20 where there's not sufficient cholesterol
+65:21 to synthesize the sex steroid hormones,
+65:23 things like testosterone and estrogen,
+65:25 which are required in
+both males and females,
+65:27 those are made from
+cholesterol that the body,
+65:31 the liver will start
+generating its own cholesterol
+65:34 will often overshoot the
+mark to a dramatic degree.
+65:37 So, the blood lipid profiles and anorexics
+65:40 are often very unhealthy despite the fact
+65:42 that they're eating very little food.
+65:45 In addition, they tend
+to have elevated levels
+65:47 of things like vasopressin,
+65:49 which are hormones that
+regulate body temperature
+65:51 and salt and blood volume.
+65:54 They tend to have low blood pressure.
+65:55 They can pass out.
+65:56 I mentioned some of the
+other symptoms earlier.
+65:60 In other words, there are a huge number
+66:02 of terrible things happening.
+66:03 Thyroid levels are down.
+66:05 Heart rates are down, if
+I'm painting a very bleak
+66:08 picture here is indeed a bleak picture.
+66:10 So, we have to ask
+ourselves what can be done
+66:13 for the anorexic, right?
+66:16 Let's say it's a failure
+of the AgRP neurons
+66:19 to stimulate appetite and feeding.
+66:22 Let's say it's too much
+anxiety around food.
+66:24 Let's say it's because of
+the way that food restriction
+66:27 was used for reward in
+the household, right?
+66:29 I'm making this up,
+66:30 but you can imagine a
+hypothetical scenario
+66:32 where let's just say the mother
+of a particular individual
+66:37 is very vocal about her avoidance of food.
+66:39 We've seen this before, right?
+66:40 You've probably seen
+somebody who loves to cook
+66:42 and prepare food, but then sits down
+66:44 and doesn't seem to eat.
+66:45 And they always seem to in
+air quotes have eaten earlier.
+66:49 I ate while I cooked, I
+ate while I cooked, right?
+66:50 These people that you
+never actually see eating,
+66:53 we all know people like
+this, are they anorexic?
+66:55 Possibly, we don't know.
+66:57 A child observes that kind of behavior.
+66:59 Maybe that individual is
+being always being told how
+67:01 beautiful they look or how
+wonderful or fit they look,
+67:04 what incredible meals they produce.
+67:07 And you could imagine a purely
+psychosocial set of events
+67:12 that could lead a child to be anorexic.
+67:15 That doesn't seem to be the case,
+67:17 at least not in terms of driving classic,
+67:20 anorexia, a really extreme
+deprivation of oneself from food.
+67:25 However, there is a strong
+genetic component for anorexia.
+67:29 So, you could imagine a mild
+form of anorexia in a parent
+67:33 that is supported or
+exacerbated by praise,
+67:38 so that the person feels
+good from the praise
+67:40 they're getting, that they
+want to be a low body weight
+67:44 for whatever reason,
+67:44 for aesthetic reasons or for
+whatever reasons that happened
+67:47 to appeal to them.
+67:48 And the child has a genetic
+predisposition, right?
+67:52 We never think about genes in
+terms of controlling behavior,
+67:55 genes, bias, probabilities
+for behavior, okay?
+67:60 So, you can have a gene for
+depression of schizophrenia,
+68:02 but it's not deterministic,
+in the same way
+68:04 that there are genes that
+determine your eye color,
+68:07 or your skin color or
+your hair color, okay?
+68:10 So, there's a genetic
+predisposition there.
+68:13 And that genetic predisposition
+could exist such that if one
+68:17 is rewarded enough times
+for a particular behavior,
+68:20 that behavior can start to ratchet in
+68:24 to our neural circuitry,
+68:25 because behavior drives neural changes,
+68:27 so called neuroplasticity.
+68:28 And you could imagine that
+that child could develop
+68:31 a full-blown case of anorexia.
+68:33 And this is why I raised at the
+beginning that no one really
+68:36 knows how to define healthy eating.
+68:38 And so therefore we have to
+rely on just identification
+68:43 of unhealthy behaviors,
+68:44 but what do we point people to in terms
+68:46 of what healthy replacement
+behaviors would be.
+68:49 So, rather than just look
+at anorexics and say,
+68:51 they're not eating enough.
+68:52 And there's this huge
+array of terrible things
+68:55 that they're doing to their
+body, and they need to eat more.
+68:57 We need to rescue them from themselves.
+68:60 Let's look under the hood.
+69:01 Let's look at, what's known
+about the neural circuitry
+69:03 and the sorts of perceptions and behaviors
+69:06 of the neural circuitry is driving,
+69:08 in order to understand what
+they are truly suffering from,
+69:12 at the level of cause ,not just symptoms,
+69:14 it's clear what they're
+suffering from at the level
+69:16 of symptoms, symptoms are how we diagnose.
+69:18 I listed off a number of those things,
+69:22 but let's look under the
+hood and try and identify
+69:25 where one could intervene in theory,
+69:29 in order to try and rescue the anorexic
+69:31 or help the anorexic rescue themselves.
+69:34 Because it turns out that
+the answer or at least one
+69:38 of the answers of how to do
+that is not intuitive at all.
+69:41 At least to me was very surprising.
+69:44 I would be remiss if I didn't
+start with the obvious,
+69:46 which is, is there a chemical defect?
+69:50 Meaning is there some
+disruption in one of the major
+69:54 chemical systems in the brain
+that makes anorexics anorexic
+69:57 and therefore, can we
+replace that chemical?
+69:60 Or can we reduce some chemical
+70:01 and essentially eliminate anorexia?
+70:04 And the answer is not
+really sort of maybe no,
+70:09 here's why, there are a
+lot of different chemicals
+70:11 in the brain and body,
+70:13 but there are a category of
+chemicals that are particularly
+70:17 important that if you've
+listened to this podcast before,
+70:19 even if you haven't are
+going to come up again
+70:22 and again and again,
+70:23 and that is the category
+of chemicals in the brain
+70:26 and body called the neuromodulators,
+70:28 neuromodulators are different
+than neuro-transmitters
+70:31 in the sense that
+neuromodulators modulator
+70:33 or change the activity of
+brain areas in neural circuits,
+70:36 you can think of them as
+microphones that are held
+70:39 between particular sets of
+connections in the brain
+70:41 that make those connections in the brain,
+70:43 more likely to be active
+relative to others, okay?
+70:47 They make them louder so to speak,
+70:50 there are many neuromodulators,
+70:51 but the ones that are important for sake
+70:53 of today's discussion
+are the classic ones,
+70:55 dopamine, acetylcholine,
+70:57 or epinephrin and serotonin.
+70:59 Let's focus on serotonin.
+71:00 Serotonin is a neuromodulator
+that tends to increase
+71:06 the activity of certain neural circuits,
+71:09 including within the hypothalamus,
+71:10 but also within the body that
+trigger a sense of satiety,
+71:14 of having enough, enough
+food, enough warmth,
+71:19 enough social connection,
+71:21 enough of any motivated goal
+or drive or any type of thing
+71:27 or behavior that one would want more of,
+71:30 serotonin tends to make
+those circuits quiet down.
+71:35 Now, there are many categories
+of drugs that emphasize
+71:39 the serotonergic circuitry,
+meaning they cause the release
+71:42 of, or the efficiency of
+serotonin in the brain and body.
+71:45 Things like Prozac, Zoloft,
+Paxil, things of that variety.
+71:50 Those drugs have been used
+to some degree of success.
+71:54 Although not much to treat
+things like anorexia nervosa.
+71:58 That should make sense,
+because if these drugs increase
+72:02 serotonin, if their general
+effect is to increase serotonin,
+72:06 it will be to lower anxiety.
+72:09 That sounds like a great thing.
+72:10 A lot of anorexics are
+really anxious around food.
+72:13 We'll talk about why, lowering
+anxiety you might think
+72:17 would lead to ingestion of more food,
+72:19 but that's not often what
+happens, increasing serotonin,
+72:23 by way of some drug regimen will tend
+72:26 to make one less hungry,
+because with heightened levels
+72:31 of serotonin in the blood and brain,
+72:33 there isn't the desire
+to go seek out the things
+72:36 that will raise serotonin on their own.
+72:38 Now, some anorexics do well or benefit
+72:41 from these serotonergic drugs,
+72:43 these drugs that increase the
+activity of these circuits
+72:46 that leads to satiety.
+72:47 But if you think about
+the major goal of treating
+72:51 an anorexic it's to get them
+72:53 to have more hunger, more appetite.
+72:56 So, now I want to focus on some
+of the work that's been done
+72:60 around the habits and
+behaviors of anorexics,
+73:01 because those turned
+73:02 out to be ideal places for intervention.
+73:07 The work I'm about to describe was done
+73:10 by Dr. Joanna Steinglass and colleagues
+73:12 at Columbia University in New York.
+73:14 And there are other groups as well.
+73:15 Of course, they're
+doing this type of work,
+73:17 but they did what I think
+are really some beautiful
+73:21 experiments and some
+beautiful explorations
+73:23 of potential treatments for anorexics.
+73:25 That seemed to have a quite high degree
+73:28 of effectiveness when they
+are applied correctly.
+73:32 First of all, there's a
+challenge in studying anorexia
+73:35 because in anorexia,
+73:36 what you're essentially
+studying is the absence
+73:39 of a behavior.
+73:40 It's very hard to study
+the absence of a behavior,
+73:43 as opposed to a behavior.
+73:46 So, they did some
+experiments with anorexics,
+73:48 giving them a gallery of
+pictures of different foods,
+73:52 and allowing those anorexia patients
+73:54 to arrange those foods,
+73:55 according to preference
+about what they would select,
+73:59 about food, nutrient content
+about caloric content.
+74:03 They essentially asked these
+anorexics to evaluate food,
+74:07 and in doing so,
+74:08 they were able to identify
+something that's very unique
+74:11 to anorexics at the level
+of their perception of food.
+74:15 What they found is the anorexics,
+74:18 rather than being anxious
+in the presence of food,
+74:20 and that anxiety driving
+and avoidance of food.
+74:23 What they found is that
+anorexics have a hyper acuity,
+74:27 a hyper awareness of the
+fat content of foods,
+74:30 almost to the point of being
+sort of fat content savant.
+74:34 Now they don't necessarily
+know that they're doing this.
+74:37 They're not looking at an
+avocado and thinking, okay,
+74:39 that's X number of grams of fat rather,
+74:41 or looking at an apple and
+saying, okay, that has no fat.
+74:44 They start to do this
+more or less reflexively.
+74:47 Now it's a well-known symptom of anorexia,
+74:50 especially young anorexics
+that they have kind
+74:53 of an obsession with
+food, caloric contents,
+74:56 macronutrient ratios, meaning fat protein
+74:59 and carbohydrate ratios.
+75:01 They know caloric numbers,
+75:02 but then they sort of
+pass that information
+75:05 into a memory system in
+their brain that allows
+75:08 their interactions with
+food, to be very reflexive
+75:11 in a way that they are actively
+avoiding high-fat content,
+75:16 foods, calorie rich foods,
+75:18 and defaulting towards
+very low calorie foods.
+75:21 If they have to eat.
+75:23 Now, this might seem like
+an almost trivial result
+75:26 on the face of it, you think, okay,
+75:28 they don't like to eat when they do eat.
+75:30 They eat low calorie, low fat foods, duh,
+75:31 but it's the way in which they
+are doing this subconsciously
+75:35 that they learn this
+information and then they pass
+75:37 it off to a reflexive habit.
+75:39 And that's very important
+because what that means
+75:42 is that we need to look at
+what processes in the brain,
+75:45 what brain areas,
+75:46 what chemicals drive
+decision-making and knowledge.
+75:50 And we also need to look
+at the areas of the brain
+75:52 that drive habit formation
+and habit execution,
+75:57 because for any of you that have habits.
+75:59 And that means all of you,
+76:01 the hallmark feature of a
+habit is that it's reflexive.
+76:04 You have a mosquito bite on
+your leg, you scratch it.
+76:06 You didn't necessarily even think, oh,
+76:08 I'm going to scratch that.
+76:09 In fact, just to take a little
+bit of a moment of respites
+76:13 and talk about habits in general,
+76:16 there's a beautiful
+study that was done out
+76:18 of Caltech University,
+76:20 looking at the parking
+lot of where people park
+76:24 in the morning, without
+designated parking spots,
+76:26 and the trajectories that they
+use to walk to their offices
+76:29 in the morning.
+76:30 So, they put cameras up
+on the roof of Caltech,
+76:30 is the kind of thing that
+the nerdy kids at Caltech do.
+76:33 I think at Caltech,
+76:34 if you call someone a nerdy
+is I think it's a compliment.
+76:36 So, my apologies to the
+non nerds at Caltech,
+76:38 I think there's one or two
+of you and for the nerdy ones
+76:41 of you at Caltech, you're welcome.
+76:44 They videotaped the
+behaviors of these faculty
+76:46 and students and staff.
+76:49 And what they found, is that
+people follow trajectories
+76:51 from their car that are
+remarkably stereotype.
+76:54 First of all, they tend to
+park always in the same spot.
+76:57 If they can, they tend
+to get out of their car.
+76:59 Of course, 'cause they're
+on the driver's side
+77:00 or passenger side in the same place.
+77:02 They turn and pivot their
+body at approximately
+77:05 the same rate every day.
+77:06 They close the door,
+77:07 they've put their bag on their shoulder
+77:09 or across their chest,
+77:10 or however it is that
+they carry their briefcase
+77:12 or whatever it is.
+77:13 And they follow trajectories onto campus
+77:15 that are so stereotyped.
+77:17 That you'd wonder if you just trace line,
+77:19 after line after line.
+77:20 What you'd find is that every
+day is almost exactly the same
+77:24 and you do this too.
+77:25 You don't realize it because
+if you're being videotaped
+77:28 in this kind of behavior, it's
+not being released to you,
+77:30 but your behaviors are so
+stereotyped to the point
+77:33 where if you were to see them
+laid out in front of you,
+77:35 in kind of diagrammatic
+format of the lines
+77:38 and the trajectories that you
+follow throughout the day,
+77:40 the lifting of your mug and how frequently
+77:43 you drink each hour,
+77:44 you would be amazed and
+probably a little bit scared
+77:48 by how much of a robot we all are.
+77:51 Now that robotic aspect of
+our neurocircuitry is vital,
+77:55 because it's what allows us
+to think about other things
+77:57 and do other things, and
+drive other behaviors.
+77:60 But the work of Dr. Steinglass
+and colleagues showed
+78:03 that in the case of the anorexic,
+78:05 those habits are exactly
+the place where things start
+78:09 to go awry.
+78:10 And that drive this very
+dysfunctional under-eating behavior
+78:14 that sadly often leads to death
+78:16 or certainly bad medical outcomes.
+78:19 And it turns out that the
+brain areas associated
+78:22 with habit formation and execution
+78:24 are the best point of intervention.
+78:27 So, what Dr. Steinglass
+and colleagues did,
+78:29 is they took anorexics and they
+of course had control groups
+78:33 and they put them in an FMRI scanner,
+78:36 which are these brain scanners
+that allow you to evaluate
+78:39 which brain areas are active,
+during particular tasks.
+78:42 And because when you're
+in one of those scanners,
+78:44 you actually, you know,
+78:46 I've actually been in one of these things.
+78:47 You're biting down on a
+bite bar and you're most
+78:50 of the time and most all of
+these scanners you're immobile.
+78:53 So, you're looking at
+things on a TV screen.
+78:54 Sometimes you can press
+buttons to select choices
+78:57 and so forth, but you can't
+really eat within those things.
+78:60 What they found was that
+reward based decision-making,
+79:06 the drive to pursue a
+particular food or the drive
+79:10 to perform a particular task,
+79:12 which is a lot of what
+we do throughout our day,
+79:15 that was controlled by a brain area called
+79:17 the ventromedial prefrontal cortex.
+79:19 Let me simplify a little bit of this,
+79:21 but I'm going to simplify it
+by giving you a little detail,
+79:24 because it's the Huberman Lab Podcast.
+79:25 And I believe in mechanism,
+79:27 mechanism is the way that
+you get true understanding
+79:30 and that you can then be
+very quick and give overviews
+79:34 of things, but you need the mechanism.
+79:36 So, you have reflexes and
+you have neural processes
+79:44 that include what are called duration path
+79:46 and outcome type processes,
+79:48 a duration path, outcome type process,
+79:50 we can shorten with DPO.
+79:52 DPO is for all types of
+goal related behaviors.
+79:57 So, for instance,
+79:58 if you want to get a
+particular grade on an exam,
+80:01 you want to learn something,
+you want to complete a workout.
+80:03 You want to go to the grocery
+store and pick some stuff up
+80:05 and then head home.
+80:06 You're going to think duration.
+80:08 How long do I have, okay,
+80:09 do I have 45 minutes to get to the store?
+80:11 How long does it take to
+get to the store path?
+80:13 Which way am I going to drive there?
+80:15 Which way am I going to navigate
+through the grocery store,
+80:17 outcome, was able to get
+in and get the items I need
+80:19 and get home in time, okay?
+80:21 DPO, duration path outcome.
+80:23 It's a very conscious process.
+80:24 You tend to take into account
+different criteria related
+80:27 to what's preventing
+you from accomplishing
+80:31 what you want to do
+80:31 and what's helping you or assisting you.
+80:34 So, of course,
+80:35 as you get to the checkout
+line in the grocery store,
+80:37 you're going to select the
+shortest line for instance.
+80:38 So, that's all DPO stuff.
+80:39 It requires decision-making
+and it's reward-based,
+80:43 you use these DPO type
+processes in the short term
+80:47 to pick up groceries and pick
+a line at the grocery store
+80:50 and decide which trajectory to take home.
+80:53 And you use them for navigating
+long extended processes
+80:57 in life, trying to get a
+degree or raise children
+80:59 or get through a particularly
+challenging year, et cetera.
+81:04 So, duration path outcome,
+81:05 and that entire process
+relies on your fore brain.
+81:09 This prefrontal cortex,
+81:12 the prefrontal cortex is what allows you
+81:14 to take information from memory,
+81:16 combine it with information
+about what's happening
+81:18 in the present context, and
+then to direct your behavior,
+81:22 your speech, et cetera,
+toward particular outcomes.
+81:26 And if all that sounds
+like a mouthful, it is,
+81:29 and it's very metabolically demanding,
+81:31 decision-making is
+metabolically demanding.
+81:33 It takes effort, okay?
+81:37 Reflexes on the other hand,
+81:39 don't involve the prefrontal
+cortex in the same way,
+81:42 habits and reflexes.
+81:43 Like once you know how to
+walk, you get up and you walk,
+81:46 you don't have to think
+about right foot, left foot,
+81:48 right foot, left foot.
+81:49 You just do it.
+81:50 That doesn't rely on prefrontal cortex.
+81:52 It's subconscious as
+it's sometimes called,
+81:54 but basically you don't have
+to use the parts of the brain
+81:57 that are involved in duration path
+81:58 and outcome type analysis.
+82:00 Okay, so, in this particular study,
+82:03 they examined brain activity in anorexics
+82:07 who are selecting different foods.
+82:10 And as I mentioned earlier,
+82:11 they have a hyper acuity or
+awareness of which foods contain
+82:16 more or less calories than other foods
+82:17 and what the fat content
+of particular foods is,
+82:20 in particular, et cetera,
+82:22 they're doing all this while in a scanner.
+82:25 And then they look at
+what sorts of brain areas
+82:28 are active after that task is done.
+82:32 And what they found
+was really interesting,
+82:34 what they found was that the
+dorsal lateral prefrontal
+82:36 cortex not surprisingly is
+involved in the decision-making
+82:42 and the evaluation of this food,
+82:44 which foods are going to be
+best to eat in this context,
+82:48 which foods are going to
+be appropriate for at least
+82:51 that anorexics framework
+about what's okay to eat
+82:54 and what's not okay to eat and how much.
+82:56 However, there are areas of the
+brain that were active after
+83:02 that decision-making process.
+83:04 And those are the brain
+areas that turn out to drive
+83:07 the habit of avoiding particular foods
+83:09 and approaching other foods.
+83:11 And in that case,
+83:12 it wasn't the dorsolateral
+prefrontal cortex.
+83:14 It was an area of the brain called
+83:16 the dorsal lateral striatum.
+83:18 Now the striatum is a
+big area in the brain.
+83:21 It's involved in a lot
+of different things.
+83:23 It includes areas like
+the caudate and putamen.
+83:25 And I just want to mention, as
+I throw out all these names,
+83:28 you do not need to remember the names
+83:30 of these different structures.
+83:31 They're just there,
+83:32 if you are interested
+in that level of detail,
+83:34 but basically you have a
+brain area and anorexics
+83:36 have a brain area that's
+involved in evaluating
+83:38 and decision-making around food.
+83:40 And then another brain
+area that's involved
+83:42 in the reflexive consumption
+of particular foods
+83:46 and the reflexive
+avoidance of other foods.
+83:51 If you remember way back at
+the beginning of the episode,
+83:54 I feel like that was a long time ago now.
+83:55 When we talked about how you
+have these sorts of processes
+83:59 in the brain,
+83:59 but there are always homeostatic
+84:02 and reward systems influencing
+this kind of thing.
+84:05 Well, in the brain of the anorexic,
+84:09 it turns out that the reward
+systems have been attached
+84:13 to the execution of habits
+in a way that is unhealthy
+84:17 for body weight,
+84:18 but at least from a purely
+neural circuit perspective,
+84:22 the reward is now given this
+chemical reward in the brain,
+84:26 is given for avoiding particular
+foods and only approaching
+84:30 these very low calorie, low fat foods.
+84:33 So, there really does seem
+to be a flip in the switch,
+84:37 in the anorexic brain that
+rewards them internally.
+84:41 They feel good when
+they avoid certain foods
+84:44 and they approach others.
+84:45 So, it's not a deprivation based model
+84:48 where they are flagellating
+themselves or masochistic
+84:51 or actively avoiding food in
+order to punish themselves,
+84:56 which is interesting because a
+lot of psychological theories
+84:58 support that idea.
+84:59 Rather, once this transitions
+into a set of habits,
+85:04 they are actually getting
+a sense of reward.
+85:06 They feel good, presumably
+from the release
+85:09 of a different neuromodulator
+called dopamine,
+85:12 by approaching foods that are
+low fat, low calorie content.
+85:16 And so their whole brain circuitry
+85:18 is skewed toward avoiding
+particular things.
+85:21 And they actually are rewarded
+for that, and they feel good.
+85:25 They feel better than if they were eating
+85:27 in a healthy weight supporting way.
+85:31 Now the dorsolateral
+striatum is a structure
+85:33 that we should think about
+in a little bit more depth.
+85:36 It's part of a set of
+circuits that are involved
+85:39 in what are called go no-go tasks.
+85:41 And I don't want to go into this in a lot
+85:42 of detail right now,
+85:44 because it would take us too far down
+85:45 the rabbit hole of neurocircuitry.
+85:47 But basically in terms of behaviors,
+85:52 we both have DPO type behaviors.
+85:55 So, decision-making,
+reward based behaviors.
+85:58 And we have habits that
+we learn and we acquire.
+86:02 And then we just start to
+reflexively, things like walking,
+86:05 things like yawning when we're tired,
+86:08 things like taking a particular route
+86:10 through the parking lot, right?
+86:11 We learned that the first time
+we go to a given parking lot
+86:14 and walk into a building.
+86:14 But after that, we tend to follow
+86:16 the exact same trajectory
+becomes very automatized.
+86:19 It's just like, we just
+do it without thinking.
+86:22 Well, the go no-go
+circuitry is another aspect
+86:28 of our behavior,
+86:29 where we both have to
+select behaviors to perform.
+86:31 And we have to select
+behaviors to suppress.
+86:35 And the anorexic brain
+seems to reward suppression
+86:40 of one set of behaviors,
+86:41 ingestion of high calorie
+foods, and to reward focus,
+86:46 or even hyper-focus and
+consumption of low fat,
+86:50 low calorie foods.
+86:52 So, this homeostatic process that we learn
+86:54 about from like high school onward,
+86:56 that, oh, everything in
+your body is designed
+86:58 to keep everything in balance.
+86:60 You stay awake for a
+certain amount of time.
+87:01 You want to sleep, you
+don't eat for a while.
+87:03 Then you want to eat to
+maintain weight, right?
+87:05 You eat too much.
+87:06 Then you want to eat less.
+87:07 Those systems are disrupted.
+87:09 And so what's so beautiful about this work
+87:13 from the Columbia group,
+is that what it says
+87:17 is the place to intervene
+has to be the habit.
+87:21 This stuff has already passed
+through all the learning,
+87:23 it's passed through
+all the reward systems.
+87:25 It's clearly not being overrun
+by the homeostatic processes
+87:28 of the body.
+87:29 There's very little body fat.
+87:30 There's no leptin,
+87:32 whatever neurons in the brain
+respond to leptin are starved
+87:34 for leptin, periods of
+shutdown, sperm production,
+87:37 and testosterone is lowered.
+87:39 Bone density is down.
+87:40 Clearly, this is overriding all
+those homeostatic processes,
+87:44 all the signals that
+would say eat, eat, eat.
+87:47 Those don't matter in the
+brain of the anorexic.
+87:51 In the brain of the anorexic
+is just performing habits
+87:54 and they're being rewarded for it.
+87:56 So, when you come along and say, look,
+87:58 you should really eat this
+whole pie or this whole pizza
+87:60 you'll feel better.
+88:01 That's how she aversive to them.
+88:02 So, since it appears to be a habit,
+88:05 a reflex that's perpetuating
+the anorexic phenotype.
+88:09 As we say, in science,
+88:10 it's perpetuating anorexia
+in this individual
+88:13 and telling them about
+all this terrible stuff
+88:15 that's happening in their body won't work,
+88:17 taking them away from all the images
+88:19 of thin people online, et cetera.
+88:21 That's not going to work.
+88:23 What's going to work.
+88:24 What's going to work is intervening
+in the neural circuitry.
+88:27 That's related to the habit itself.
+88:30 And it turns out that
+there are ways to do that.
+88:32 So, how do you break a habit?
+88:34 How do you rewire the brain circuitry
+88:36 that's literally causing a reflex?
+88:38 And in this case causing a reflex
+88:39 that is killing the individual,
+88:42 or at least leading to
+very bad health outcomes.
+88:46 The way that you do that is
+through a cognitive mechanism
+88:50 where you teach the individual,
+88:52 what is leading up to the habit?
+88:54 This is a little bit similar
+to the way that somebody
+88:56 who suffers from addiction starts to put
+88:59 in different constraint type behaviors,
+89:02 constraint type behaviors,
+89:03 are the sorts of things
+like where the alcoholic
+89:06 will call a hotel ahead
+of time and say, listen,
+89:08 I want the mini bar taken out of the room.
+89:11 I don't want a television
+in the room, et cetera,
+89:13 constraint type behaviors.
+89:14 Those are really ways of keeping oneself
+89:17 from the temptation.
+89:19 But with these habits,
+89:20 they work at such a subconscious level.
+89:22 That what seems to work best
+is a combination of teaching
+89:26 the individual about their internal state
+89:30 and how to register their internal state.
+89:32 What we call interoception this ability
+89:33 to perceive your internal state,
+89:35 so that they can start to learn,
+89:38 to associate the interactions
+with different types of food,
+89:42 with the sorts of cues that are
+occurring within their body,
+89:45 quickening of heart rate,
+89:47 hyper acuity of focus that
+we talked about earlier.
+89:50 Once they start to be able
+to notice that those things
+89:52 are happening, then they
+can start to intervene.
+89:55 So, let's talk about what
+those things are that lead
+89:58 into a habit,
+89:60 because those turn out to
+be the exact points of entry
+90:02 for changing and eliminating
+and rewiring habits,
+90:06 to a more healthy behaviors.
+90:08 And I should highlight that
+this isn't just about rewiring
+90:11 habits for sake of the anorexic.
+90:12 These are also the same types
+of mechanisms that one would
+90:15 want to incorporate in
+order to rewire any habit
+90:18 of any kind.
+90:19 There are two main features of thinking
+90:21 that go into the sorts of
+habits that anorexics execute.
+90:26 The first is something called
+weak central coherence.
+90:29 Weak central coherence is
+essentially an inability
+90:32 to see the forest through the trees.
+90:35 It's a hyper acuity and focus on details
+90:38 within a given environment.
+90:39 And there's actually an
+interesting probe test for anorexia
+90:43 that involves something akin
+to kind of a where's Waldo type
+90:46 of puzzle, where an image is put up.
+90:50 The one that I saw was one
+90:51 in which there is a big
+array of coffee beans.
+90:54 Actually, they're all brown coffee beans.
+90:56 And your job is to identify
+where in that array
+90:60 of coffee beans, there's a face.
+91:02 And indeed there's a
+face embedded in there.
+91:04 It looks a little bit like a coffee bean,
+91:05 but once you see it,
+you realize it's a face,
+91:07 not a coffee bean.
+91:08 And it becomes very hard to
+not notice the face after that.
+91:13 Anorexics, are very good
+at identifying the face.
+91:17 They find it much faster
+than do non-anorexics,
+91:21 which is really interesting, right?
+91:23 They somehow are able
+to hone in on details
+91:25 and find those details and
+fixate on those details.
+91:29 Now eventually, most, if not
+all people find the face,
+91:32 but once you do what you will
+find and what everyone finds
+91:36 is that you can't unfine
+the face, it just jumps out.
+91:39 So, what essentially
+you've lost is the ability
+91:41 to see the whole picture,
+91:42 because there's some
+detail within that picture
+91:45 that you're obsessed by.
+91:46 So, this has kind of elements
+91:47 of obsessive compulsive disorder,
+91:49 but it's not really obsessive
+compulsive disorder per se.
+91:53 So, we call that weak central coherence.
+91:56 It's a hyper acuity on
+one particular feature.
+91:59 You miss the big picture.
+92:00 The other is a challenge in set shifting
+92:02 that once you identify something
+92:04 that's of particular interest
+and that's driving some sort
+92:09 of reward, for the anorexic
+92:10 that would be identifying the
+high-fat foods or identifying
+92:13 the one food on the table that
+one could eat without anyone,
+92:16 hopefully noticing that they're
+eating just the green beans
+92:20 and not touching any of the other food.
+92:21 If you ever had a meal with an anorexic.
+92:24 You might be familiar with this.
+92:25 It's kind of uncomfortable to be around.
+92:27 Actually they go through a
+lot of elaborate procedures
+92:30 to kind of hide food too.
+92:32 They'll sometimes even chew food,
+92:33 hold it in their mouth and
+then go to the bathroom
+92:35 and discard it things, very elaborate,
+92:36 very troubling types of
+things to hear about,
+92:38 and to be around.
+92:39 But you'll notice that they push food
+92:40 around their plate a lot.
+92:41 They become masterful actually at trying
+92:44 to keep people's awareness
+away from what they're doing,
+92:47 which is to hone in on these
+low fat, low calorie foods.
+92:50 And they can't seem to set shift.
+92:52 They can't just relax and enjoy
+the meal, because the meal
+92:55 for them is essentially
+like this where's Waldo
+92:58 or find the face in the
+coffee being tasked.
+93:00 They're constantly monitoring
+how much people are observing
+93:04 them and trying to navigate this.
+93:06 What would otherwise be a
+really pleasant circumstance
+93:08 for most people they're trying to navigate
+93:10 through this because remember for them,
+93:12 the reward is in the
+avoidance of certain things
+93:15 and the acquiring of only the foods
+93:17 that their brain rewards them for,
+93:19 because those are the foods
+that have been preselected
+93:21 and are now habit.
+93:22 What's amazing.
+93:25 And frankly also important
+are these findings
+93:28 that once you teach anorexics,
+what's happening to them,
+93:32 that they're doing this,
+they are able to intervene.
+93:35 Now they need support, right?
+93:37 And another form of therapy
+that seems to work well
+93:40 for anorexics that ideally is combined
+93:43 with this habit rewiring,
+is a family-based model.
+93:48 Family-based models are
+starting to surface a lot now
+93:51 in various therapy settings,
+93:52 therapy based models
+in short are basically
+93:55 where the entire family is made aware
+93:58 of the individual's challenges
+93:60 with a particular eating
+disorder or other disorder.
+94:02 And in understanding some of
+the biology and psychology
+94:05 around it, they stopped
+condemning the individual.
+94:08 They start to support that
+individual through queuing them
+94:12 towards their own habits
+that they observe.
+94:14 They give them some autonomy.
+94:15 They realize that none of
+this changes overnight,
+94:17 but they're taught about
+things like neuroplasticity
+94:20 and the ability to change one's brain
+94:21 in response to experience.
+94:22 And so there's a whole
+internal support network.
+94:26 Now, for people that live alone,
+94:27 this isn't available to them.
+94:29 This isn't the kind of
+thing that you share
+94:30 with your coworkers.
+94:31 You might involve a
+close friend or a spouse,
+94:34 but it's not the sort of thing
+that people that don't live
+94:37 in a family context can
+really benefit from.
+94:41 All of these things
+fall under the umbrella
+94:43 of cognitive behavioral therapy.
+94:45 And I should mention that
+cognitive behavioral therapies
+94:47 are often done in conjunction
+with pharmacologic therapies.
+94:51 I think that there's this idea
+out there that it's either,
+94:54 or when often it's both.
+94:56 So, cognitive behavioral are
+often combined with this habit
+94:60 recognition and rewiring approach,
+95:03 which is starting to become
+more and more common.
+95:05 And I think the date on
+it looked really good
+95:08 that especially when it
+individuals are taught this early
+95:12 in adolescence, that there are
+positive outcomes over time,
+95:16 the relapse rate of
+anorexia is quite high.
+95:19 It's about 50% of individuals
+will relapse at some point
+95:22 often triggered by a
+stressful life circumstance.
+95:24 But the combination of
+cognitive behavioral therapy
+95:28 that includes this family model,
+95:29 or at least habit reformulation seems
+95:32 to be fairly effective.
+95:33 And at present might be the
+most effective treatment.
+95:36 Now there are additional
+treatments starting to surface,
+95:39 and that takes us into the realm
+95:41 of chemical treatments for anorexia.
+95:43 And I just want to mention
+that there are clinical trials,
+95:47 meaning legal clinical trials being done
+95:49 at Johns Hopkins School of
+Medicine by Matthew Johnson
+95:51 and others, exploring how drugs like MDMA,
+95:56 which increases dopamine and
+serotonin to very high levels
+95:59 or siliciden so-called magic mushrooms,
+96:02 which increases serotonin
+and other compounds
+96:05 to very high levels within the confines
+96:07 of a professionally supported
+therapeutic environment
+96:11 can help people rewire their brain,
+96:13 such that they can get
+relief from major depression
+96:16 and various forms of trauma.
+96:17 And now eating disorders
+are also being explored
+96:21 in the context of MDMA and
+siliciden clinical trials.
+96:25 I do want to emphasize that
+those are clinical trials,
+96:29 that those compounds are not yet legal.
+96:31 And in many cases, most
+cases they are still illegal.
+96:35 I do not think that
+they should be explored
+96:38 without a properly trained medical doctor,
+96:42 that the clinical trials are
+essential to complete before
+96:45 one explores those
+compounds in particular,
+96:49 because lately I get a lot of
+emails about these compounds.
+96:51 People telling me that they've
+had amazing experiences
+96:54 and relief from various things,
+not just eating disorders,
+96:57 but depression, et cetera.
+96:58 However, I get an equal number
+of emails from people saying
+97:03 that they worked with
+some self appointed guide.
+97:05 This would be outside the
+clinical trials I was referring
+97:08 to, and they are now experiencing
+chronic visual, snow.
+97:12 They're getting genuine
+visual field deficits.
+97:15 They are havering ticks that
+they have never had before,
+97:18 they have chronic insomnia.
+97:19 So, I'm not passing judgment
+on any of these compounds
+97:23 or the people that are
+doing this sort of thing.
+97:25 I just want to see the clinical data.
+97:27 And I do believe that we should
+wait until these clinical
+97:29 trials are done before people
+start approaching the stuff.
+97:34 And that's because they
+are serious compounds.
+97:37 They can open plasticity,
+97:38 but whether or not they work quote unquote
+97:42 for different types of eating disorders
+97:44 or depression and trauma, the
+data are looking promising,
+97:48 but that the clinical
+trials are still not done.
+97:50 And I know a number of people
+are going out of the U.S.
+97:52 and into other countries
+where this stuff is being done
+97:55 more regularly and there too.
+97:57 I've gotten reports back of people doing
+97:59 so-called ibogaine treatments.
+98:01 Some of you who are familiar
+with eating disorders
+98:03 will immediately be asking,
+well, what about ibogaine?
+98:05 Does it work?
+98:07 Does it work?
+98:07 Well, the clinical trials in
+this country are not complete.
+98:11 I've heard evidence direct.
+98:13 I've heard directly from
+people who have benefited
+98:17 from the sorts of things, for
+treatment of eating disorders.
+98:19 But I've also heard of people
+that have developed chronic
+98:22 seizure disorders from
+pursuing things like ibogaine
+98:26 for the treatment of eating disorders.
+98:28 So, again, I'm not passing judgment.
+98:30 I would just like to see more data.
+98:32 And it's very important
+that the safety aspects
+98:35 of safety be in place.
+98:37 So, this is definitely not
+something to get renegade about.
+98:39 So, it appears that once
+anorexia has established
+98:43 that habit breaking through self-awareness
+98:46 of what the habits are,
+98:48 is going to be a primary entry point.
+98:51 That might seem kind of trivial.
+98:52 You might say, well,
+98:54 could you have just told
+us that in one sentence,
+98:55 but I want to return us to this model
+98:58 about homeostatic processes,
+reward, processes, et cetera.
+99:03 That leads us to a place
+where the short answer is no,
+99:06 you can't simply say break the habit.
+99:09 An individual needs to be informed
+99:11 about where that habit comes from.
+99:13 And the fact that what currently seems
+99:16 like a rewarded habit should
+actually be a punished habit.
+99:20 Now, I don't mean by actual punishment,
+99:23 but what I mean is within the brain,
+99:25 there's been a switch
+and the anorexic needs
+99:27 to learn that there's been a
+switch such that what should
+99:31 be rewarding is now punished
+and what should be punished.
+99:34 Starvation is now rewarded.
+99:37 The beauty of being a human
+being is that knowledge
+99:41 of knowledge can allow you
+to make better decisions.
+99:46 I'll say that again,
+99:47 the beauty of being a human
+being is that knowledge
+99:49 of knowledge can allow you
+to make better decisions.
+99:51 Now, of course, when we are
+anxious, when we are tired,
+99:56 when we are intoxicated,
+99:58 we have less access to that
+ability to use knowledge
+100:02 of knowledge, to intervene.
+100:04 The anorexic will often do
+things that are in keeping
+100:07 with their habits, such as overexercising.
+100:09 This is a area that anyone
+who's treated anorexics
+100:13 or interacted with
+anorexics is well aware of,
+100:15 that they are constantly moving.
+100:17 They're constantly on the treadmill.
+100:19 They're constantly running.
+100:20 They always want to be
+moving and burning calories,
+100:22 so that they can feel
+okay about interacting
+100:24 with food or because they
+have the distorted body image.
+100:27 Well, does breaking a habit mean
+100:31 that they should stop moving
+around and exercising?
+100:33 No, not necessarily.
+100:35 There's some really
+interesting studies that show
+100:37 that shifting anorexics towards activities
+100:41 that for instance, build
+muscle resistance training
+100:45 and allow them to eat a bit more food
+100:48 without necessarily losing weight,
+100:52 but rather to put more
+muscle on their body
+100:55 can actually be beneficial.
+100:57 Now I'm not talking about
+anorexics becoming bodybuilders,
+100:59 has all body dysmorphia
+associated with bodybuilding,
+101:02 but certain forms of
+exercise are just catabolic.
+101:05 Meaning they break down
+the amount of muscle.
+101:07 They reduce body weight, overall,
+101:09 other types of exercises
+like resistance training
+101:12 or anabolic, they allow
+muscle to be put on.
+101:15 And there are some interesting
+studies, not a lot,
+101:18 but some interesting studies
+trying to encourage anorexics,
+101:22 not to stop exercising,
+101:23 but rather to stop exercising
+in this neurotic catabolic way
+101:27 of breaking oneself down,
+101:29 but rather getting them
+shifted toward breaking habits
+101:33 of only approaching low
+calorie, low fat foods,
+101:35 while also encouraging them to
+embark on resistance training
+101:38 and to start to learn and
+reward the relationship
+101:42 between exercise for sake
+of making one's body strong,
+101:46 including the bones, not just
+the muscles, but the bones,
+101:48 which is important,
+especially in anorexics.
+101:51 And then to see food as a
+way to nourish that process,
+101:54 to building a body that could
+be of the stable weight.
+101:57 Hopefully there, once the
+anorexic is of a healthy weight
+102:00 that they're maintaining that weight,
+102:02 but that they don't have to
+constantly be on this treadmill,
+102:04 no pun intended of balancing
+whatever food intake
+102:08 they have with activity.
+102:10 And along the lines of that.
+102:12 During the episode on fat
+loss and metabolism as well,
+102:15 I talked about this neat
+and non-exercise induced
+102:19 thermogenesis where people
+who tend to be thin,
+102:23 tend to bounce around a lot.
+102:24 They're kind of fidgety
+and that burns 1000
+102:27 of calories a day, anywhere
+from 800 to 2000 calories a day.
+102:29 Now that can be beneficial for
+the folks that are overweight
+102:32 and have a healthy mindset about food,
+102:34 but are trying to lose weight.
+102:35 And it turns out that by, you
+102:39 literally fidgeting and
+bouncing around, like,
+102:40 this is why I'm doing this.
+102:42 It looks ridiculous.
+102:43 You actually burn a lot
+of body fat and calories.
+102:45 That way provide you're
+in a caloric deficit,
+102:47 you'll burn body fat
+because body fat is not just
+102:50 a passive tissue.
+102:51 It actually receives input from neurons
+102:53 that release noradrenaline and adrenaline.
+102:55 And this neat.
+102:56 Has been described for
+several decades now.
+102:59 And it actually is a pretty terrific way
+103:01 to burn off more calories.
+103:04 So, with the anorexic,
+103:05 you actually want to encourage
+them to not constantly
+103:08 be trying to burn off calories.
+103:10 That can be very challenging.
+103:11 So, shifting them toward
+activities like weight bearing
+103:14 activities or resistance
+training that promote
+103:17 this more anabolic type of
+relationship to activity,
+103:20 as opposed to catabolic can be beneficial.
+103:22 Before we move on to talking
+about bulimia and some related
+103:25 disorders, I want to talk
+about an aspect of anorexia.
+103:28 That's very interesting,
+quite troubling in fact,
+103:31 but that has received a lot of attention
+103:34 and that's the distorted self image.
+103:38 Now, episode and depression,
+103:41 we talked about a very powerful
+aspect of major depression,
+103:46 which is this anti-self
+confabulation that people
+103:48 who are depressed seem
+to genuinely believe.
+103:51 And even confabulate about the fact
+103:53 that they are performing poorly in life
+103:55 and that they are no good or
+not, or worthless, et cetera.
+103:58 It's literally a lie that they
+believe and their statements
+104:02 and their feelings and
+their behaviors start
+104:04 to reflect that lie.
+104:06 They're not conscious of it.
+104:07 That's why we call it a confabulation.
+104:10 Anorexics often will see
+themselves as overweight
+104:15 or imperfect in ways that
+are of an obsession for them,
+104:19 they'll think, oh, you know,
+104:20 their arms are a little bit fat, you know,
+104:22 or, you know, the contour,
+104:24 their face makes they
+don't like the pictures
+104:27 of themselves or they.
+104:28 What I'm describing here is
+actually pretty typical behavior
+104:31 of a lot of people.
+104:32 I mean, how many people do
+you know that after you take
+104:33 a picture of them, they
+say, can I see the picture?
+104:35 And then they tell you that
+you have to throw it away.
+104:38 That doesn't necessarily
+mean they're anorexic
+104:39 or they're suffering from
+some sort of disorder.
+104:41 That just means that they're
+a human being that cares
+104:44 about how they appear in the world.
+104:46 We're not here to judge that
+in the case of the anorexic.
+104:49 The problem seems to be that
+they have a genuine distortion
+104:53 of their self image so much so
+that they don't actually see
+104:58 themselves accurately, their
+visual perceptions are off.
+105:02 And the reason we know this,
+105:03 it's because of some really important
+105:05 and beautiful studies that
+were done with my colleague,
+105:09 Jeremy Bailenson's lab at Stanford,
+105:10 he's in the department of communications,
+105:12 he's actually collaborated
+105:13 with a Dr. Halpern that
+I mentioned earlier.
+105:15 What's really interesting about
+these studies is they give
+105:17 us a window into the perceptual
+defect that anorexics have.
+105:21 I've actually done one
+of these experiments.
+105:24 I'm fortunate to not be anorexic,
+105:25 but I've done some work
+with the VR lab over there.
+105:28 And what you get to do is
+you get to adjust this avatar
+105:31 of yourself to the point
+where you think it's,
+105:32 as accurate as it could possibly be,
+105:35 and anorexics, really distort this avatar.
+105:39 In other words,
+105:40 they create this serious
+mismatch between their perception
+105:44 of themselves and the reality.
+105:45 So, indeed it does seem to be
+the case now what's relieving,
+105:49 or I should say what's encouraging
+105:51 about some of the therapies that we talked
+105:53 about before the family based model,
+105:55 the Connie behavioral treatments.
+105:57 Yes, and the drug treatments as well.
+105:60 But this habit intervention
+model is that as one starts
+106:04 to shift those things,
+106:06 it does appear that the
+perception of self seems
+106:08 to follow that the
+perception of self seems
+106:11 to shift along with the change in habits.
+106:14 And that's a relief,
+106:16 or at least I find that reassuring
+106:17 because changing one's
+perception is actually very hard,
+106:22 as somebody who's worked
+almost his entire career
+106:24 on visual perception and related things.
+106:27 The perceptual apparatus of
+the brain are not very amenable
+106:32 to neuroplasticity, meaning
+they don't change that easily.
+106:35 Whereas it appears that the circuitry
+106:37 that's related to habit
+formation, and decision-making
+106:39 and the reward, circuitry,
+that stuff can be rewired.
+106:43 And so anorexics as they progress
+106:45 out of their anorexic state into one,
+106:48 which they are intervening
+in their reflexes,
+106:51 gaining better habits
+around food, eating more,
+106:55 more accurately, assessing foods
+106:58 and environments that
+they're in related to food,
+107:00 as they change their behavior.
+107:02 And they start to put on healthy weight,
+107:03 maybe they're also doing the
+sorts of exercises that allow
+107:05 them to put on healthy
+weight and avoiding kind
+107:08 of extreme exercises of cannibalism
+107:10 and breaking themselves down.
+107:12 They also managed to somehow
+just as a consequence
+107:15 of all that rewire their
+perception of self.
+107:18 So, it doesn't seem that
+trying to tell someone,
+107:21 oh my gosh, you're so thin.
+107:22 You really need to eat.
+107:23 That doesn't seem to work.
+107:25 They just don't see
+themselves the same way
+107:28 that you see them.
+107:29 And so I offer that as a
+point of consideration,
+107:32 if you know someone that's anorexic,
+107:33 or if you look at an
+anorexic and you think,
+107:35 how is it that they are
+still critical of the small,
+107:39 even nonexistent amount of body fat
+107:41 on their triceps or something?
+107:42 How is that?
+107:43 Well, it's literally that their brain,
+107:45 as it relates to perceptions,
+107:47 visual perceptions in particular,
+they're completely off.
+107:50 And fortunately by changing habits,
+107:52 you rewire those circuits as well.
+107:54 Okay, so let's talk about bulimia,
+107:56 which is overeating and
+then purging typically
+108:01 by self-induced vomiting or by ingestion
+108:04 of laxatives, sometimes also in concert
+108:07 with people taking
+stimulants and fat burners,
+108:11 over ingestion of stimulus to
+try and burn off more energy.
+108:14 And then we'll also talk
+about binge eating disorder,
+108:17 which has a lot of the
+same features as bulimia,
+108:20 but typically no purging.
+108:23 I'm not going to list off
+all the clinical criteria
+108:26 that would allow someone
+to be diagnosed as bulimic
+108:30 or binge eating disorder.
+108:32 But the general features are
+that they ingest far more
+108:36 calories than they need,
+anywhere from 10 to 30 times,
+108:41 their daily caloric intake,
+108:42 oftentimes within a two hour period,
+108:45 which is just a staggering
+amount of food and nutrients
+108:49 in a short period of time.
+108:51 Oftentimes they're overriding
+those mechanical signals
+108:54 from the body that they're full.
+108:55 It's a really troubling
+thing to think about,
+108:59 but people are literally
+gorging themselves with food.
+109:01 This looks a lot like a laboratory animal
+109:05 that has these AgRP neurons stimulated,
+109:07 these neurons that will eat
+109:09 until they almost burst or burst.
+109:11 So, you wonder is that these
+AgRP neurons that are active
+109:14 almost certainly yes.
+109:15 That they're involved.
+109:16 Although I don't think that that's going
+109:18 to be the major point of intervention,
+109:21 but we're going to talk about
+other types of interventions.
+109:24 There are a number of clinical criteria.
+109:25 For instance, if somebody
+has one of these binges
+109:28 once a year, does that make them bulimic?
+109:31 Technically, no, but I certainly
+109:34 don't recommend people do this.
+109:36 If you are one of these people
+109:39 who has so-called cheat days, right?
+109:41 Some of you may be
+familiar with cheat days.
+109:43 I think they're a little less common now,
+109:44 but the idea is you eat clean for six days
+109:48 or five days a week or two weeks.
+109:49 And then you have a so-called
+cheat day where you just kind
+109:51 of go wild and eat whatever
+you want and whatever volumes
+109:54 is that bulimia.
+109:55 And it has some of the contour of bulimia.
+109:58 If you're vomiting afterwards
+or binge eating disorder,
+110:01 if you're not,
+110:02 does it constitute full blown bulimia
+110:04 or binge eating disorder?
+110:05 And it's pretty hard to say,
+110:06 the criteria that were described
+110:08 to me is that if somebody
+is doing this at least once
+110:11 a month, over a period of
+anywhere from two to three months,
+110:14 then it likely would qualify.
+110:16 And I certainly know people
+who do these cheat days
+110:19 and by those criteria,
+110:21 they have something like
+binge eating disorder.
+110:24 But in general,
+110:25 one of the hallmark features
+of bulimia binge eating
+110:29 disorder is that people are
+unable to control their eating.
+110:32 They're just simply,
+110:33 they're not making the
+decision to have a cheat day.
+110:35 They're not making the
+decision to overeat.
+110:38 They are simply driven from
+the inside without question
+110:43 by way of neurocircuitry.
+110:46 They are driven from the
+inside to ingest far more food
+110:50 than they need.
+110:51 And in some cases than
+they would want to eat.
+110:54 So, it's a lot like the habit
+110:57 that we described for anorexia,
+110:59 it's almost like it's
+turned into a reflux once
+111:02 they get going, all
+the homeostatic signals
+111:04 are being overridden, all
+the signals from the body,
+111:07 the leptin, the insulin, the glucose,
+111:10 all that stuff has cosmically sky high.
+111:12 And yet they're just what we,
+111:14 the nerds call hyperphagic,
+they're just eating like crazy.
+111:21 So, what's going on there?
+111:22 Well, there've been a lot of ideas,
+111:23 about why this arises.
+111:27 There's the so-called
+thyroid hormone hypothesis.
+111:31 That one's a tricky one.
+111:32 It turns out that cortisol
+111:34 and thyroid hormone
+concentrations vary according
+111:37 to when the binge purge happened.
+111:40 So, there were some studies that looked
+111:42 at thyroid hormone levels
+111:43 and they found elevated
+thyroid hormone levels.
+111:47 Thyroid hormone is involved in metabolism
+111:50 and not just the burning of energy,
+111:52 but the use of energy in
+converting it to different tissues
+111:56 of the body, cartilage bone,
+fat, and muscle, et cetera,
+112:00 did a whole episode on
+thyroid and growth hormone.
+112:03 By the way,
+112:04 if you're interested in learning
+more about thyroid hormone,
+112:07 but thyroid hormone can also
+be depleted at other phases
+112:11 of the binge purge cycle.
+112:13 Now, without listing off
+all the terrible things
+112:16 that happen with this binge purge cycle,
+112:18 there are a number of things
+112:19 that are really worth pointing out.
+112:21 One is that the vomiting itself,
+112:24 the use of laxatives that
+can cause severe disruption
+112:27 to the mucosal lining the mucus lining
+112:30 of the digestive tract
+can severely disrupt
+112:32 the gut microbiome.
+112:34 It can cause all sorts of even
+a ulceration of the esophagus
+112:39 and just really terrible stuff.
+112:42 There's a lot of shame
+associated with bulimia,
+112:46 oftentimes because people are
+vomiting and it's hard to hide
+112:50 that vomiting behavior,
+people are aware of it.
+112:53 There's some social isolation.
+112:55 So, you recall from the beginning,
+112:56 it does not appear that sexual trauma
+112:58 is a prerequisite for bulimia.
+113:01 Although sometimes it can
+occur the hallmark feature
+113:03 of bulimia that distinguishes
+it from anorexia,
+113:07 aside from the fact that
+it's overeating as opposed
+113:09 to under-eating is a lack
+113:11 of what they call inhibitory control.
+113:13 And that might come as no surprise.
+113:14 But first of all, the bulimic,
+113:19 unlike the anorexic is hyper
+impulsive and oftentimes
+113:25 has other types of impulse behaviors.
+113:27 They might have a little bit of alcohol
+113:29 and then start to eat like crazy.
+113:31 Whereas normally they're very restrictive.
+113:32 That's a common feature of bulimia,
+113:35 sometimes they over ingest
+alcohol during these binges.
+113:38 Sometimes they are sexually
+promiscuous, not always,
+113:42 but it's a general issue with satiety
+113:45 once they start eating and
+with impulse control generally.
+113:49 And for that reason,
+113:50 many of the treatments
+that you see for bulimia
+113:52 and binge eating disorder
+are the sorts of treatments
+113:55 that don't seem to work so well,
+113:58 or at least most of the time for anorexia.
+114:00 So, the drugs that increase
+the neuromodulator serotonin,
+114:03 for instance, fluoxetine
+114:07 also called Prozac, Paxil, et cetera.
+114:10 Those things oftentimes can
+be effective in bulimia.
+114:14 Some of the drugs that are
+used to treat attention deficit
+114:16 hyperactivity disorder an
+ADD, a topic that we're going
+114:19 to talk about in depth
+here on the podcast soon,
+114:22 some of those same drugs like Adderall,
+114:25 Vyvanse and things of
+that sort can also be used
+114:29 to treat bulimia and
+binge eating disorder.
+114:32 Why would that work?
+114:33 Well now you are familiar
+with the prefrontal cortex.
+114:35 You probably know more
+about prefrontal cortex
+114:37 than you ever wanted to,
+just from this episode,
+114:40 prefrontal cortex is involved
+in this analysis of duration
+114:44 path and outcome.
+114:45 Duration path and outcome
+is how we avoid impulsivity.
+114:50 It's how we think.
+114:51 Okay, if this, then
+that, if that, then this,
+114:53 you can imagine how for
+the obsessive compulsive
+114:55 or for the anorexic, these are
+circuits that are overactive.
+114:59 For the bulimic this is
+the circuit that's going
+115:03 to essentially be underactive
+and is under conditions
+115:06 where they think, oh, you
+know, I shouldn't eat anything.
+115:09 I shouldn't eat anything.
+115:09 And then they just tear
+the refrigerator open
+115:12 and plow through that.
+115:14 And then at that point they're
+plowing through the cupboards
+115:16 and then they're ordering food.
+115:17 And then they're feeling
+horrible about themselves.
+115:19 There do tend to be these cycles
+of binge and purge followed
+115:24 by feelings of real shame
+115:26 because they just can't
+control their behavior.
+115:29 And what is more embarrassing
+than not being able to control
+115:32 one's behavior as an
+adult or as a young adult.
+115:35 So, really the polar opposite
+of what you see in anorexia.
+115:39 So, this lack of impulsivity implies
+115:41 a lack of prefrontal control.
+115:43 What we call top-down control.
+115:44 Why do we call it top-down?
+115:45 Because the prefrontal
+cortex is suppressing
+115:47 the activity of deeper limbic
+and hypothalamic circuitry,
+115:52 and things of that sort.
+115:54 Anytime you feel like
+you want to say something
+115:57 really offensive and you
+don't, that's top-down control.
+116:02 That's your prefrontal cortex.
+116:03 Anytime someone says something
+116:05 and you like grow your teeth.
+116:07 'Cause you'd know you
+shouldn't say anything,
+116:09 gritting your teeth is
+top-dow control, okay?
+116:12 When you explode or burst
+or say the wrong thing,
+116:15 or say the thing that you
+shouldn't say or do the thing
+116:18 you shouldn't do, that's
+lack of prefrontal control.
+116:20 And indeed people who have
+frontotemporal dementia
+116:23 due to aging or head injuries,
+116:24 see this a lot and people play sports get
+116:27 a lot frontal damage.
+116:30 They become more impulsive.
+116:31 So, bulimics have an
+issue with impulsivity,
+116:36 and therefore drugs that
+can increase serotonin.
+116:40 And sometimes these drugs
+that increase dopamine
+116:42 and adrenaline also called epinephrin,
+116:45 will increase the tone as we
+call it the dopaminergic tone
+116:49 or the, it's called adrenergic,
+116:52 but norepinephrine
+levels in the brain allow
+116:55 for more top-down control.
+116:56 And that's also why
+they're used to treat ADHD
+116:59 and attention deficit disorder.
+117:01 They tend to create a hyper-focus.
+117:04 They tend to push the brain into,
+117:06 these drugs tend to create a hyper-focus,
+117:07 and tend to push the brain
+and general motor processing
+117:10 into one in which you think
+if this, then that, if this,
+117:13 then that, so anticipating outcomes.
+117:15 And for that reason, drugs
+like Wellbutrin, bupropion,
+117:20 which is an antidepressant,
+117:21 which mainly increases
+the amount of dopamine
+117:24 and norepinephrine and less serotonin,
+117:27 that can also be effective
+for certain types
+117:29 of binge-eating disorder is actually used
+117:32 to treat smoking, for
+promoting smoking cessation
+117:35 and for depression, but
+also for certain forms
+117:39 of obesity related to
+binge eating disorder.
+117:42 And the data are pretty good.
+117:43 And there are timed release forms
+117:44 of this and non-time release forms.
+117:46 And I think you have to consult
+with a psychiatrist in order
+117:49 to get these prescribed because
+they are prescription drugs,
+117:52 but it's a very different
+constellation of neurochemicals
+117:55 and brain areas and
+approaches for bulimia.
+117:59 The treatment of binge eating
+disorder has been explored
+118:03 from a new standpoint recently.
+118:05 And that's the work of this now,
+118:08 sadly, former colleague of
+mine, Dr. Casey Halpern,
+118:10 who's at University of Pennsylvania
+118:14 that I mentioned earlier,
+118:15 they are using deep brain stimulation
+118:17 in order to treat binge-eating disorder.
+118:20 Now why deep brain stimulation?
+118:22 Well work from Dr.
+Halpern and others while
+118:26 at Stanford showed that
+there are particular patterns
+118:29 of brain activity in both
+the prefrontal cortex,
+118:33 but also in an area of the brain
+118:35 called the nucleus accumbens,
+118:37 very important and very
+relevant area of the brain
+118:40 in this context,
+118:41 and in any discussion
+about motivated behaviors
+118:45 of any kind, feeding,
+sex, drug relay behavior,
+118:48 people exercise compulsively,
+118:51 the nucleus accumbens
+is in a ongoing dialogue
+118:55 with the prefrontal cortex
+and the nucleus accumbens
+118:57 has no mind of its own,
+but it's associated
+118:59 with dopamine release.
+119:00 It's part of this
+so-called reward pathway.
+119:04 And what Dr. Halpern and
+colleagues discovered
+119:07 is that there are particular
+patterns of activity
+119:09 that ripple through the brain,
+119:11 through these prefrontal
+networks and through
+119:13 this nucleus accumbens area,
+those areas are connected.
+119:17 It's called Delta oscillations,
+119:19 Delta, just being a particular frequency
+119:21 of electrical activity for your aficionado
+119:24 as wonderful heart activity.
+119:26 But in any case,
+119:28 those Delta oscillations
+in the nucleus accumbens
+119:31 are associated with food
+reward in both mice and humans.
+119:35 Somehow this reverberatory
+activity creates a perception
+119:40 in the individual that
+food is hyper rewarding.
+119:44 And that's interesting,
+and has allowed them
+119:47 to use a targeted deep
+brain stimulation approach
+119:49 to treat binge-eating disorder.
+119:51 And this deep brain
+stimulation is appearing
+119:54 to be an effective treatment.
+119:55 There's still more studies
+that need to be done.
+119:58 Actually, if you think you
+have binge-eating disorder,
+120:02 you can find the criteria for that.
+120:04 And you could contact Dr. Halpern he's.
+120:07 As I mentioned, he's moving
+to University of Pennsylvania.
+120:09 They are recruiting patients
+for these studies all the time.
+120:12 The studies are fairly invasive.
+120:14 They involve a FDA approved
+approach of literally placing
+120:18 a wire down into an
+area of the brain that,
+120:23 and allows the individual to
+stimulate a particular brain
+120:27 area to offset some of
+these activity patterns
+120:30 that lead to a elevated
+sense of reward from food
+120:35 and binge eating.
+120:36 And the data looked really promising.
+120:37 Now I realize that's a
+very invasive approach.
+120:40 Not everybody is going to be willing
+120:42 to have this wire inserted into the brain,
+120:45 but for people that suffer
+from binge-eating disorder.
+120:47 This is a great and very
+exciting potential treatment.
+120:52 Because what I didn't tell
+you is that many people
+120:55 have binge eating disorder are obese
+120:57 to the point where their
+health is greatly risk.
+120:60 Now, obesity causes all sorts
+of shifts in the dialogue
+121:05 between the brain and body.
+121:06 Some of which you'll
+recognize from earlier
+121:09 in the discussion, for instance,
+121:11 leptin signaling is disrupted.
+121:14 So, the fat there's lots of body fat,
+121:16 but even though that
+body fat is secreting,
+121:19 this hormone leptin in that
+signal should shut down
+121:22 the desire to eat.
+121:23 The receptors to leptin in the
+brain are totally screwed up.
+121:27 And so the signal to eat is there,
+121:29 but the signal to stop
+eating is not there.
+121:31 So, again, you have an
+accelerator and a brake,
+121:33 and it's like, the accelerator
+has always pushed down.
+121:35 Some of these brain
+stimulation approaches seem
+121:38 to be able to bypass some of that,
+121:40 and of course there all
+the metabolic syndromes
+121:42 and the problems with having
+excess levels of body fat,
+121:46 things like insulin
+resistance, type two diabetes.
+121:49 I mean, as disturbing as is to here,
+121:52 there are many individuals, actually,
+121:54 I know some who are so obese
+121:58 that they start getting bodily sores.
+121:60 They're not just bedsores,
+122:01 but they have skin sores that
+are very disruptive to them.
+122:05 They don't like having these sores.
+122:07 And in addition to that,
+122:10 they can get peripheral neuropathies
+122:11 because of some of these metabolic issues.
+122:13 They're not getting enough utilization
+122:16 of the nutrients in the tissue,
+122:18 because the way that insulin
+has disrupted insulin singling,
+122:22 and they actually have
+to have certain portions
+122:23 of their limbs amputated, and
+yet they continue to overeat.
+122:27 So, this is not an issue of
+self-control that can easily
+122:31 be dealt with simply by
+telling the person, look,
+122:33 you have to stop eating
+or you're going to die,
+122:35 or you're going to have
+your legs amputated.
+122:37 Like with anorexia,
+122:39 there's a distortion in
+the relationship to food,
+122:42 but the homeostatic and the
+reward aspects are disrupted.
+122:46 So, unlike anorexia,
+122:47 where it seems to be a
+habit based mechanism
+122:50 with bulimia and binge eating disorder,
+122:53 something deep within the
+neural circuitry is causing food
+122:57 to be hyper attractive
+and the break is off.
+123:00 So, if you want to develop some empathy
+123:02 for what these people are dealing with,
+123:04 consider this, it's like driving a car,
+123:06 you get onto a grade, maybe
+a 10 or 15 degree grade,
+123:11 and you're heading down
+and you figure, well,
+123:14 you'll just pump the brakes a little bit,
+123:15 but there is no break, right?
+123:17 So, you start going faster
+and faster and faster.
+123:19 And your only choice is
+to use the accelerator
+123:21 just to coach through it.
+123:22 That's essentially what's happening
+123:23 to these neural circuits.
+123:25 So, the work of Dr. Halpern and others,
+123:26 I think is really exciting.
+123:28 And even though it's highly invasive,
+123:30 I think is going to lead
+to not just some relief
+123:34 for the patients that do get
+that deep brain stimulation,
+123:36 but also the identification
+of what sorts of receptors
+123:38 are present in those brain areas.
+123:40 That could help.
+123:42 What that means is that once
+we understand which brain areas
+123:47 are involved in disorder, and
+we understand what receptors,
+123:49 those brain areas express,
+123:51 then there can start to be
+additional interventions
+123:54 by way of non invasive treatments,
+123:57 things like drug treatments,
+123:59 do behavioral interventions
+work for bulimia?
+124:01 In some cases, yes,
+124:02 provided that those interventions
+are done early enough.
+124:07 Regardless, behavioral interventions,
+124:09 coupled with drug based interventions
+124:11 are always more effective
+than either one alone.
+124:13 Fortunately, there is a
+decent size kit of drugs
+124:17 that can help with bulimia.
+124:18 I mentioned some of them before things
+124:20 like bupropion, Welbutrin
+some of the serotonergic drugs
+124:23 and some of the drugs
+used to treat impulsivity.
+124:26 So, we have on the one hand anorexia,
+124:30 which seems to be a disruption
+in habit and a coupling
+124:33 of unhealthy habits in this case,
+124:36 food restriction to the reward pathway.
+124:39 And on the flip side,
+124:40 we have binge eating disorder and bulimia
+124:43 where a very unhealthy
+habit of gorging oneself
+124:46 with food sometimes followed by purging,
+124:48 is not necessarily coupled to reward.
+124:50 They feel terrible when
+they do that, right?
+124:52 The anorexic feels great about restricting
+124:54 their food intake.
+124:55 They feel like they're
+winning some sort of game.
+124:57 The circuitry is flipped somehow that way.
+124:60 With bulimia they feel
+horrible about the fact
+125:04 that they're bingeing,
+there's immense shame.
+125:06 They can't control themselves.
+125:08 The reward is set up before the behavior,
+125:11 the reward is set up
+in drawing them to food
+125:15 and in making food look like something
+125:17 that's incredibly appetizing
+and there's no impulse break.
+125:21 There's no way for them to
+stop that kind of behavior.
+125:24 So, really kind of troubling
+thing to think about.
+125:26 In either case,
+125:28 I think for those of
+us that know anorexics
+125:30 or have observed anorexia,
+125:31 it's so hard to see
+somebody starved themselves
+125:34 to near death or to death.
+125:36 What more could be disturbing?
+125:38 Well, equally disturbing is
+somebody who has an abundance
+125:42 of food and is gorging themselves,
+125:44 and then feels terrible about it.
+125:45 So, these are heavy topics.
+125:48 These are topics that
+frankly no one really wants
+125:52 to talk about unless they
+know someone who is suffering
+125:54 from them, or they
+themselves suffer from them.
+125:57 What I've tried to do today
+is try and give you a window
+125:59 into what really underlies these things
+126:03 that we call eating disorders.
+126:05 I hope I've done that at the level
+126:06 of biology neurocircuitry
+mechanism endocrinology,
+126:10 and some of the psychology,
+126:12 as with any episode of this podcast.
+126:14 But especially in this
+month where we're talking
+126:16 about mental health issues
+and mental health disorders,
+126:19 behavioral disorders, there's
+no way that I can exhaustively
+126:23 cover all the different
+forms of treatment.
+126:25 You have the modely approach,
+126:26 you've got all these different
+approaches to depression,
+126:31 into anorexia, et cetera.
+126:32 What I've tried to do
+is give you a framework.
+126:34 And in doing that,
+126:35 I've tried to give you a
+framework of understanding
+126:37 that also applies to this question.
+126:39 That's I think equally
+important and goes alongside
+126:43 the treatment of eating disorders
+126:44 is what in the world is healthy eating.
+126:46 What in the world is a
+healthy relationship to food.
+126:49 I like to think that I have a
+healthy relationship to food.
+126:50 I know the foods I like.
+126:52 I enjoy them.
+126:53 They're 10 or 15 foods in
+particular that I liked very much.
+126:56 I've mentioned a few of
+them on the podcast before,
+126:58 and I was sort of amused,
+surprised and perplexed as to why.
+127:04 For instance, I do enjoy eating
+butter, not in huge amounts,
+127:08 but I do like butter.
+127:09 So, that seemed to be pretty
+triggering for folks out there.
+127:13 A small selection of people
+decided that the ingestion
+127:16 of butter was a health concern.
+127:18 Look to me,
+127:20 ingesting butter in small
+quantities is something
+127:23 that I'm comfortable with.
+127:24 And my blood lipid profiles feel good.
+127:26 They look good to me.
+127:28 For other people that
+might not be the case.
+127:30 For some people.
+127:31 The idea of eating an
+animal-based food is probably
+127:35 so repulsive that it actually
+127:38 can make them feel physically sick.
+127:39 And I think that we should
+be aware that that kind
+127:42 of mental phenotype exists.
+127:44 I'm not calling it a pathology
+for other people like myself,
+127:47 things like butter and meat feel healthy.
+127:49 Now, what quantities?
+127:50 Well, I enjoy eating very much.
+127:52 I'm not shy about this.
+127:53 I've talked about on the
+podcast before, I enjoy eating.
+127:56 Some people have a very
+complicated relationship to food.
+128:00 They don't think of it as nourishment.
+128:02 They don't enjoy it socially.
+128:03 It's a stressful thing for them based
+128:06 on their personal history,
+128:07 or maybe just general anxiety around food.
+128:11 And I hope that in sharing
+this information about the fact
+128:14 that anytime we approach food,
+these neurons in our hype,
+128:18 in the arcuate area of our
+hypothalamus actually increase
+128:22 our levels of anxiety.
+128:23 This is related to that
+point that Dr. Halpern made,
+128:25 which was that from an
+evolutionary standpoint,
+128:27 it is advantageous to ingest as much food
+128:30 as often as possible,
+as quickly as possible.
+128:33 We now know that to not be
+healthy in this age of abundance,
+128:35 where calories are essentially everywhere.
+128:40 And yet a lot of people
+feel anxious in anticipation
+128:45 of a meal.
+128:46 What could be useful to them?
+128:47 Well, whether or not they have
+an eating disorder or not.
+128:50 It's very clear that developing
+methods to calm oneself
+128:54 in the presence of any anxiety
+or fear inducing stimulus
+128:57 can be beneficial.
+128:58 I've talked about some of these
+episodes related to stress,
+129:01 things like the physiological
+side to inhale through
+129:03 the nose and a long exhale,
+129:04 things like mindfulness
+meditation certainly can help.
+129:07 There are data, a lot of
+studies out there showing
+129:09 that meditation practice
+can help people deal
+129:12 with eating related anxiety and disorders.
+129:15 I think as a general rule,
+129:16 trying to avoid approaching
+a meal or sitting down
+129:19 to eat in an anxious state
+is probably a good idea,
+129:22 but let's be realistic.
+129:23 How often can we do that?
+129:24 I think most of us are
+going to have circumstances
+129:27 where we're rushing around
+trying to just eat before we head
+129:30 out or get to a meal.
+129:31 And then we sit down and
+we find ourselves eating.
+129:32 This is one of the first
+times in human evolution
+129:36 where we mostly eat out of
+a desire to consume food,
+129:41 not out of a need for food.
+129:43 Most everybody could
+go a fairly long period
+129:47 of time, just ingesting
+water and electrolytes.
+129:49 And not that I'm
+suggesting people do that,
+129:51 but let's face it.
+129:52 We largely eat nowadays
+because of a desire to eat,
+129:55 not a need to eat,
+129:57 and yet we need to eat on
+a fairly regular basis.
+129:60 And so no topic is more complicated
+130:04 and nuanced than food and nutrition.
+130:07 And in particular, as it
+relates to eating disorders.
+130:09 So, the major takeaways today are,
+130:12 we should all be asking the question,
+130:13 what is healthy eating for us?
+130:15 How do we develop a relationship
+130:17 to food that we can enjoy
+food, hopefully both socially
+130:21 and on our own, but
+that we are not neurotic
+130:24 and compulsive about it.
+130:25 For those of you that intermittent fast,
+130:27 this also applies, right?
+130:28 What, you know, God forbid,
+130:31 if you eat 30 minutes before
+your eating window starts,
+130:32 what does that mean?
+130:33 If it means something catastrophic,
+130:35 do you have an eating disorder?
+130:36 I don't know.
+130:37 Maybe you have an anxiety disorder,
+130:39 that's for you to explore.
+130:41 If you don't manage to
+eat five meals a day
+130:44 and that's your obsession.
+130:45 Well, then, you know,
+the same thing applies.
+130:48 These are questions that
+we can all ask ourselves.
+130:50 Today, we focus on the extremes
+of food related behaviors
+130:55 that really qualify as genuine disorders.
+130:58 They are in the psychiatric
+manuals and they are diagnosable
+131:02 and they are serious health concerns.
+131:05 They're not just mentally
+troubling and concerning
+131:07 for the people suffering from them
+131:08 and the people around them,
+131:10 but they are genuine health concerns,
+131:11 just want to reiterate,
+131:13 that interaction nervosa is
+the most deadly psychiatric
+131:17 disorder by a huge margin.
+131:20 And if you look
+statistically at the number
+131:22 of people with eating
+disorders and that die
+131:24 of eating disorders,
+131:26 it's not far off from the number of people
+131:28 that die from automobile accidents.
+131:30 I know that that sounds
+like a ridiculous number,
+131:32 but you can look this up.
+131:33 This is particularly true in
+certain countries, why that is,
+131:36 we don't know, but again,
+this is not a new phenomenon.
+131:40 This is not just related
+to body image issues
+131:44 that are created through social media.
+131:46 And as a final point on that,
+131:49 many of you are probably asking
+what about plastic surgery?
+131:54 What about all the steps that
+people are going through?
+131:57 Excuse me, to preen themselves
+and change themselves.
+131:59 Are people addicted to plastic surgery?
+132:02 Is that a form of body dysmorphia?
+132:04 And indeed it is.
+132:06 And so we will do an
+episode on exercise related
+132:08 and plastic surgery
+related body dysmorphia.
+132:12 I think there is very little
+question that those types
+132:17 of disorders are clearly
+related to what we're observing
+132:22 in social media and in media,
+132:24 that this shift of, for
+instance, action heroes.
+132:27 If you look at action heroes in the '80s,
+132:29 there were very few men
+that were very large.
+132:32 You had your terminate,
+132:32 you had your stallone's
+in your shorts and eggers
+132:35 and a few others, but the
+men in movies tended to be,
+132:38 if they were muscular,
+132:39 they were far more
+svelte than they are now.
+132:42 There's this kind of, there's a,
+132:44 literally a hypertrophy of the imagery.
+132:45 And likewise there's been hypertrophy
+132:49 of the female body shape.
+132:50 As it's portrayed in the media.
+132:52 There are body dysmorphia that are related
+132:55 to those types of things.
+132:57 And that relate to things
+like plastic surgery,
+132:59 steroid abuse, diet,
+drug abuse, and so on.
+133:04 Definitely important to
+think about and consider,
+133:06 and definitely deserving
+of its own episode.
+133:09 You've learned a lot
+of neuroscience today.
+133:12 I hope that was useful in
+thinking about these disorders
+133:15 and in thinking about
+other aspects of feeding
+133:17 and motivated behaviors,
+133:19 I would love for you
+to take away this model
+133:22 that was handed off to me,
+133:23 that I think is so powerful for thinking
+133:25 about all sorts of
+things, not just eating,
+133:27 but all kinds of behaviors and perceptions
+133:28 that you have one box for what you think,
+133:32 one box for what you do
+133:33 and what is intervening between those?
+133:35 Why is it that you can know
+better and not do better?
+133:38 Well it's because you also have to cope
+133:41 with the subconscious
+homeostatic processes
+133:44 and reward processes.
+133:45 And those oftentimes
+can be disrupted in ways
+133:49 that we find ourselves doing
+things that are not good
+133:52 for us or not good for other people.
+133:53 But fortunately, there is this great gift,
+133:55 which is that knowledge
+of knowledge can allow you
+133:59 to do better without question.
+134:02 And that knowledge of knowledge
+allowing you to do better
+134:06 over time leads to this
+incredible phenomenon
+134:08 called neuroplasticity, which
+essentially is translated
+134:11 into doing better over time.
+134:13 Even if difficult eventually
+makes doing better reflexive.
+134:17 If you're enjoying this
+podcast and learning from it,
+134:20 please subscribe to our YouTube channel.
+134:21 That's Huberman Lab on YouTube.
+134:24 And there, you can also leave
+us comments and feedback
+134:26 and suggestions for future
+topics and future guests
+134:30 for the Huberman Lab Podcast.
+134:32 As well we hope that you will subscribe
+134:34 on both Apple and Spotify and on Apple,
+134:36 you have the opportunity to
+leave us up to a five star
+134:39 review and to give us
+feedback there as well.
+134:42 Please also check out
+the sponsors mentioned
+134:44 at the beginning of the podcast,
+134:45 that's a terrific way
+to support the podcast.
+134:47 And if you'd like to
+support research on stress,
+134:50 human performance, sleep and so forth,
+134:52 you can go to a hubermanlab.stanford.edu.
+134:56 And there there's a
+tab that you can click.
+134:58 If you'd like to make a
+tax deductible donation
+135:00 to the laboratory,
+135:02 to explore the sorts of things that relate
+135:04 to neurocircuits stress,
+sleep and human performance.
+135:07 Not today, but oftentimes on this podcast,
+135:09 we discuss various
+compounds and supplements
+135:12 that people could possibly
+take in order to help deal
+135:16 with anxiety, improve gut microbiome,
+135:18 improve their sleep, et cetera.
+135:20 We didn't discuss those today,
+135:22 but for those of you
+interested in those compounds,
+135:23 if you want to see the ones that I take,
+135:25 you can go to Thorne that's T-H-O-R-N-E
+135:29 .com/the letter U/huberman.
+135:34 So, it's thorne.com/u/huberman.
+135:36 See all the supplements that I take,
+135:37 you get 20% off any of those supplements.
+135:40 And if you enter the Thorne
+site through that portal,
+135:42 you can get 20% off any of the
+supplements that Thorne makes
+135:45 we partnered with Thorne
+135:47 because they have the highest levels
+135:48 of stringency with respect to
+the quality of ingredients,
+135:51 the precision of the amounts
+of those ingredients.
+135:54 And while supplements are
+certainly not required
+135:56 or necessary for anything really,
+135:58 you can always use behavioral tools.
+135:60 Many people benefit
+from taking supplements
+136:01 of various kinds.
+136:02 And we do believe that getting supplements
+136:04 of the very highest quality
+is going to be important
+136:06 if that's the decision for you.
+136:08 And last but not least,
+136:10 I want to thank you for
+your time and attention.
+136:13 And thank you for your
+interest in science.

@@ -1,0 +1,3251 @@
+00:00 welcome to the hubman lab guest Series
+00:02 where I and an expert guest discuss
+00:05 science and science-based tools for
+00:06 everyday
+00:08 life I'm Andrew huberman and I'm a
+00:10 professor of neurobiology and
+00:12 Opthalmology at Stanford school of
+00:14 medicine today marks the fifth episode
+00:16 in our sixth episode series all about
+00:18 sleep with expert guest Dr Matthew
+00:20 Walker today's episode focuses on the
+00:23 inextricable link between sleep and our
+00:25 mental health for instance a specific
+00:28 stage of sleep called rapid eye movement
+00:30 or REM sleep is critical for removing
+00:32 the emotional content of our previous
+00:34 days memories and in doing so provides a
+00:37 sort of therapy within sleep that allows
+00:39 us to feel emotionally restored when we
+00:41 wake the next morning we discuss what
+00:43 happens when you are deprived of REM
+00:45 sleep to a small or greater degree and
+00:48 we discuss how to improve the quality
+00:49 and quantity of your REM sleep in order
+00:52 to ensure mental health we also discuss
+00:54 science-based protocols for reducing
+00:56 rumination and negative thoughts before
+00:58 sleep the information shared by Dr
+01:00 Walker in today's episode is sure to be
+01:02 critical for anyone that is either
+01:05 struggling with mental health issues or
+01:06 who simply wants to bolster their
+01:08 overall mental health before we begin
+01:10 I'd like to emphasize that this podcast
+01:12 is separate from my teaching and
+01:13 research roles at Stanford it is however
+01:15 part of my desire and effort to bring
+01:17 zero cost to Consumer information about
+01:19 science and science related tools to the
+01:21 general public in keeping with that
+01:23 theme I'd like to thank the sponsors of
+01:25 today's podcast our first sponsor is
+01:27 eight sleep eight sleep makes Smart
+01:29 mattress covers with with cooling
+01:30 Heating and sleep tracking capacity many
+01:33 times on this podcast we discuss how in
+01:34 order to fall and stay deeply asleep
+01:36 your body temperature actually needs to
+01:38 drop by about 1 to 3° and in order to
+01:41 wake up feeling maximally refreshed and
+01:43 energized your body temperature needs to
+01:45 heat up by about 1 to 3° eight sleep
+01:48 makes it very easy to control the
+01:49 temperature of your sleeping environment
+01:51 so that it's easy to fall and stay
+01:52 asleep and wake up feeling refreshed I
+01:54 started sleeping on an eight- Sleep
+01:56 mattress cover several years ago and it
+01:58 has completely and positively
+01:59 transformed my sleep so much so that
+02:01 when I travel to hotels or airbnbs I
+02:04 really miss my eight sleep I've even
+02:05 shipped my eight sleep out to hotels
+02:07 that I've been staying in because it
+02:08 improves my sleep that much if you'd
+02:10 like to try eightsleep you can go to
+02:11 8sleep.com
+02:13 huberman to save $150 off their pod 3
+02:16 cover eights sleep currently ships to
+02:18 the USA Canada UK select countries in
+02:20 the EU and Australia again that's
+02:23 8sleep.com
+02:24 huberman today's episode is also brought
+02:26 To Us by element element is an
+02:28 electrolyte drink that has everything
+02:30 you need and nothing you don't that
+02:31 means plenty of the electrolytes
+02:33 magnesium potassium and sodium and no
+02:35 sugar as I mentioned before on this
+02:37 podcast I'm a big fan of salt now I want
+02:39 to be clear people who already consume a
+02:41 lot of salt or who have high blood
+02:44 pressure or who happen to consume a lot
+02:46 of processed foods that typically
+02:47 contain salt need to control their salt
+02:49 intake however if you're somebody who
+02:51 eats pretty clean and you're somebody
+02:52 who exercises and you're drinking a lot
+02:54 of water there's a decent chance that
+02:56 you could benefit from ingesting more
+02:57 electrolytes with your liquids the
+02:59 reason for that is that all the cells in
+03:01 our body including the nerve cells the
+03:02 neurons require the electrolytes in
+03:04 order to function properly so we don't
+03:06 just want to be hydrated we want to be
+03:08 hydrated with proper electrolyte levels
+03:10 with element that's very easy to do what
+03:12 I do is when I wake up in the morning I
+03:14 consume about 16 to 32 ounces of water
+03:16 and I'll dissolve a packet of element in
+03:18 that water I'll also do the same when I
+03:20 exercise especially if it's on a hot day
+03:22 and I'm sweating a lot and sometimes
+03:24 I'll even have a third element packet
+03:26 dissolved in water if I'm exercising
+03:28 really hard or sweating a lot or if I
+03:30 just noticed that I'm not consuming
+03:31 enough salt with my food if you'd like
+03:33 to try element you can go to drink
+03:35 element spelled LM nt.com huberman to
+03:38 claim a free element sample pack with
+03:40 your purchase again that's drink element
+03:42 lnt.com
+03:43 huberman today's episode is also brought
+03:46 To Us by betterhelp betterhelp offers
+03:48 Professional Therapy with a licensed
+03:50 therapist carried out entirely online
+03:52 I've been doing therapy for over 30
+03:54 years initially it was a requirement for
+03:56 being let back in school but I decided
+03:58 to keep up with that therapy because Ed
+04:00 the therapy has three essential
+04:01 components which are excellent rapport
+04:03 with the therapist support from the
+04:05 therapist and valuable insights from the
+04:07 therapist that we wouldn't otherwise be
+04:09 able to arrive at well then it's a
+04:11 terrific way to improve our mental
+04:13 landscape both our emotional state and
+04:15 our behaviors better help allows you to
+04:17 find a therapist with whom you have
+04:18 those three key components and it also
+04:20 makes it very easy to schedule again the
+04:23 sessions are carried out entirely online
+04:25 and even if you're extremely busy or
+04:26 traveling a lot or have a lot of family
+04:28 and business obligations better help
+04:30 allows you to access those therapy
+04:31 sessions regularly so that you can
+04:33 constantly improve there's just oh so
+04:35 much data supporting that quality
+04:37 therapy can improve our mental health
+04:39 and the overall landscape of our lives
+04:41 in fact I view quality therapy as
+04:43 important as physical exercise and I
+04:45 know many others do as well there
+04:46 certainly aren't a replacement for one
+04:47 another but if you're doing physical
+04:49 exercise meaning resistance training and
+04:51 cardiovascular training and you're doing
+04:53 regular quality therapy of the sort that
+04:55 better help can provide well then you're
+04:56 essentially doing as much as anyone
+04:58 possibly can to improve your mental
+05:00 health and physical health if you'd like
+05:02 to try betterhelp go to betterhelp.com
+05:04 huberman to get 10% off your first month
+05:07 again that's betterhelp.com
+05:10 huberman and now for my conversation
+05:12 with Dr Matthew Walker Dr Matthew Walker
+05:15 welcome back Dr Andrew huberman Delight
+05:19 to be back during the course of this
+05:22 series we've of course been talking
+05:23 about sleep and you've talked about the
+05:26 biology of sleep ways to improve maybe
+05:29 even optimize sleep you defined what
+05:31 optimizing one's sleep actually
+05:33 is talked about learning and memory
+05:37 creativity caffeine naps food exercise
+05:41 and so much more
+05:43 today I'm excited that you're going to
+05:45 teach us about the relationship between
+05:47 sleep and emotion regulation but also
+05:51 mental health mental health challenges
+05:53 but I sometimes like to remind people
+05:56 that mental health includes the word
+05:58 Health it's not all about mental illness
+06:00 it's also about how to improve one's
+06:02 Health as well as ways to combat certain
+06:04 forms of mental illness or challenges so
+06:08 to start things off maybe you could just
+06:10 give us the basics of the relationship
+06:12 between sleep and emotional states or
+06:15 one's ability to regulate their own
+06:17 emotions this is an area of work that
+06:19 we've been uh interested in and doing a
+06:22 lot of research on for about 20 or so
+06:26 years
+06:26 now and I would say that probably the
+06:31 most striking statement I can offer
+06:33 upfront is the following in that 20
+06:36 years of research we have not been able
+06:39 to discover a single psychiatric
+06:41 condition in which sleep is
+06:44 normal and to me it has taught me
+06:47 everything that I need to know about
+06:49 this very intimate bidirectional
+06:51 relationship between your sleep health
+06:53 and your mental health and you're right
+06:56 to emphasize that notion of mental
+06:58 health because we're not just going to
+06:60 speak about some of the sort of
+07:03 challenging aspects of sleep and
+07:05 psychiatric disorders but we'll speak
+07:07 about some of the benefits that sleep
+07:09 can provide when you get it to turn the
+07:11 tables and we move in the direction not
+07:14 of Mental Illness but we move in the
+07:16 direction of mental Wellness so I'm
+07:19 excited sort of make sure that I I don't
+07:21 fall prey to
+07:23 that stepping back still though what
+07:26 about this relationship between just
+07:28 sleep and our basic emotional regulation
+07:31 and our emotional
+07:32 stability I'm sure everyone has seen the
+07:35 example or had the example as a parent
+07:38 of that parent holding a child and the
+07:41 child is crying and they look at you and
+07:43 they say well they just didn't sleep
+07:45 well last night as if there's some
+07:47 miraculous parental knowledge that bad
+07:50 sleep the night before equals bad mood
+07:53 and emotional reactivity and regulation
+07:56 the next day and some years ago now we
+07:60 were fascinated by this but we couldn't
+08:02 really unearth basic science that would
+08:05 help us explain what was going on and
+08:07 why that was so clearly the case so we
+08:11 did an initial study where we took a
+08:12 group of healthy people no signs of
+08:15 psychiatric illness or emotional
+08:17 instability and we gave them a full
+08:19 night of sleep or we sleep deprive them
+08:22 and then the next day we put them inside
+08:24 of a brain scanner and we showed them a
+08:26 whole range of emotional visual images
+08:30 is ranging from very neutral all the way
+08:32 up to quite unpleasant and negative and
+08:35 we were looking at how the brain was
+08:38 reacting to those emotional experiences
+08:41 with versus without sleep and the
+08:44 structure that we'd initially focused on
+08:46 was a structure that you've spoken about
+08:48 before called the amydala and you
+08:50 actually have one on the left and the
+08:51 right side of your brain and the amydala
+08:54 is the centerpiece region for the
+08:56 generation of emotional reactions both
+08:59 positive and negative but here we're
+09:01 focusing on that aversive that negative
+09:03 aspect and when we looked at that
+09:06 structure in people who are sleep
+09:08 deprived what we saw relative to the
+09:10 people who'd had a full night of sleep
+09:12 was a 60% 60 60% increase in amydala
+09:19 responsivity under conditions of sleep
+09:23 deprivation that is quite a striking
+09:25 amplification in fact we to that date
+09:28 with all of us that these on sleep and
+09:30 sleep loss had not quite seen an effect
+09:32 size within the brain that was that was
+09:35 that big sorry to interrupt but just to
+09:37 make sure that everyone's on the same
+09:38 page so people are being shown images
+09:40 with varying degrees of emotionality
+09:42 including images that are known to evoke
+09:46 negative averse emotions as we call them
+09:48 in the laboratory um could be feelings
+09:51 of fear anger disgust revulsion what
+09:54 whatever negative
+09:56 veilance was it the case that sleep
+09:59 deprivation increased the activity in
+10:01 the amydala to such images by 60% only
+10:05 for the aversive images or for let's say
+10:08 a neutral image um presented to somebody
+10:11 who has had plenty of quality
+10:13 sleep um let's say it is I'm making up
+10:16 the units here gives us two out of 10
+10:18 units of Amal activation this isn't the
+10:20 way Neuroscience is done but for sake of
+10:22 discussion is it the case then that that
+10:24 neutral image would provide a you know a
+10:27 six out of 10 a level of activation or
+10:30 was it only for aversive images so the
+10:33 way we did the analysis first was we
+10:35 used almost a a correlation approach so
+10:38 we sort of told the brain Imaging
+10:41 analysis to say look here are the the
+10:44 ratings of these pictures and they go
+10:46 from very neutral to increasingly
+10:48 negative and aversive and show me what
+10:52 in the brain is reacting to that curve
+10:55 that gradient curve and sure enough
+10:57 you've got the magnitude overall was 60%
+10:60 but it's a very interesting point that
+11:01 you make because worthy amydala started
+11:05 to respond and that res responsivity
+11:08 started to hook up in the activation and
+11:11 the sort of aggravation Direction was
+11:14 much earlier in the curve of
+11:17 emotionality in other words things that
+11:19 previously when you've had a good night
+11:21 of sleep do not feel particularly
+11:24 emotional started to become rather
+11:27 emotional when you were not getting
+11:28 sufficient sleep
+11:30 so it heightened the sensitivity of the
+11:32 initial triggering of the emotional
+11:34 response and then the more emotional it
+11:37 became the more separate those two sort
+11:40 of reactivity curves became from the
+11:44 Amala when you had sleep versus when you
+11:47 had not sleep or had not slept I should
+11:50 say to us then the question became well
+11:54 why why is the amydala so reactive and
+11:59 controlled when you are absent sleep and
+12:03 we did another analysis and what we
+12:06 found was that there was a structure in
+12:08 your frontal lobe and the frontal lobe
+12:10 just sits directly sort of if you think
+12:13 about your eyes and you go directly up
+12:15 your in your frontal lobe and it was a
+12:17 particular part of the frontal lobe the
+12:19 middle part that sits right between your
+12:21 eyes something that we call the medial
+12:23 prefrontal cortex and what we found was
+12:27 that with a night of sleep the med Al
+12:29 prefrontal cortex was strongly connected
+12:33 to the amydala why is that important
+12:36 it's because that part of the your
+12:37 frontal lobe is very good at acting like
+12:41 a control rational mechanism on your
+12:45 deep sort of you know it's not
+12:48 Neanderthal but your deep emotional
+12:50 brain centers but without sleep we found
+12:53 that that connection had been
+12:56 severed and so it was almost as though
+12:58 without sleep you become all emotional
+13:00 gas pedal and too little regulatory
+13:03 control break and so you couldn't
+13:06 modulate those emotions anywhere near as
+13:10 effectively now some people may say well
+13:12 hang on a second you that was a total
+13:14 night of sleep deprivation and that's
+13:15 not really relevant for me because I I
+13:19 don't sleep enough I know that from all
+13:21 of the previous episodes that uh I've
+13:23 gone through here hopefully if you've
+13:25 listened to them but I'm usually maybe
+13:28 getting five or 6 hours of sleep is this
+13:30 really relevant so we started doing that
+13:33 study we wanted to say Let's do an what
+13:35 we call an ecological study more of a
+13:37 real world sleep restriction rather than
+13:39 total
+13:40 deprivation and we were about halfway
+13:42 through that study when a wonderful
+13:45 Japanese research group essentially
+13:47 published the study that we were doing
+13:49 and what was great is that they did it
+13:52 even in a more rigorous way and
+13:53 essentially what they were able to do is
+13:56 replicate exactly what we'd found but
+13:59 now by putting people on sort of less
+14:02 than 6 hours of sleep for five nights
+14:05 and sure enough you got the same
+14:08 response so that was very clear to us
+14:12 that there is some sensitivity there's a
+14:14 reason why you become so
+14:16 unbuckled emotionally when you are not
+14:19 getting sufficient sleep it's the reason
+14:22 that you have almost this sort of
+14:25 erratic pendulum like sort of
+14:27 responsivity when you're not getting
+14:29 sufficient sleep that notion of I just
+14:31 snap dot dot dot or you apologize and
+14:34 you say look I am so sorry I just bit
+14:36 your H off I just haven't been getting
+14:38 enough sleep and so we could start to
+14:41 understand what in the brain was
+14:42 happening when you didn't get sleep it
+14:45 such an important finding uh for a
+14:47 couple of reasons that maybe we can
+14:49 explore um previously on the podcast we
+14:52 had a guest um doctor he's a
+14:56 neurosurgeon Matt McDougall he's the
+14:58 lead neurosurgeon at um neurolink yeah
+15:01 he came up through Stanford works on
+15:03 deep brain stimulation Etc and I love
+15:05 his description of what the prefrontal
+15:07 cortex does it jbes perfectly with the
+15:10 way you describe it which is he said the
+15:11 main function of the prefrontal cortex
+15:14 is to
+15:16 say to specific brain areas under
+15:19 specific contexts so um the sh of course
+15:24 is a you know his way of describing
+15:26 neural inhibition so quieting of neural
+15:28 activity in certain brain circuits under
+15:31 certain conditions because there are
+15:32 conditions under which you want your
+15:33 amydala activation to be very robust you
+15:36 know fast and um there's time for uh you
+15:39 know protecting oneself maybe even
+15:41 certain situations for Swift violent
+15:43 action to protect your family Etc but
+15:46 the prefrontal cortex seems to be able
+15:48 to hold it in mind so to speak what the
+15:51 context is under which that would be
+15:52 appropriate versus when it would be
+15:54 inappropriate a great example of that
+15:56 people can think of if all of a sudden a
+15:58 gun is pointed in your
+16:00 face you would want your amigdala to
+16:04 react if it's in the real world but if
+16:08 you're at the movie theaters and you see
+16:10 a gun pointed in your face your igula
+16:12 doesn't really react as much why because
+16:15 you're prefontal cortex understood the
+16:17 word that you describe which is
+16:19 context but in some ways it seems as
+16:22 though you
+16:23 become almost regress to this more basic
+16:28 fundament mental
+16:30 Elemental you know emotional brain and
+16:34 the Red Mist descends and you really
+16:36 can't see much more because your
+16:37 prefrontal cortex seems to be absent you
+16:40 become very reflex driven and we don't
+16:42 want to um go too uh far a tangent of on
+16:47 prefrontal cortex but one of the most
+16:49 beautiful descriptions of prefrontal
+16:50 Cortex I ever heard was also from a
+16:53 colleague Eric nudson at Stanford who's
+16:56 now retired does beautiful work on
+16:58 neuroplasticity and he described how
+17:00 when people or animals have lesions to
+17:02 certain regions of the prefrontal cortex
+17:04 they become stimulus-driven machines
+17:06 such that you know if you if you go like
+17:08 this to a you know to a puppy or to Baby
+17:10 they'll look to the snapping finger but
+17:12 at some point you know we all learn that
+17:14 you know there must be a reason for us
+17:16 to follow the snapping of the fingers in
+17:18 different locations in space but with a
+17:20 prefrontal damage people and animals
+17:22 just become like machines whatever
+17:24 stimulus is there they Orient to and
+17:26 this has implications for ADHD Etc one
+17:28 of the things that I want to um ask
+17:30 about to take us back to the specific
+17:32 relationship between sleep reduced
+17:34 medial prefrontal activity and
+17:37 emotionality is this feeling when we're
+17:41 sleep deprived that certain things just
+17:43 great on us a bit more you know I had
+17:45 this experience recently unfortunately
+17:47 there was a night where I didn't get
+17:48 much sleep at all and then the next day
+17:50 I was on a phone call and the person I
+17:51 was talking to I I I'm quite fond of but
+17:53 they were they had a lot of energy and
+17:54 they were talking they were kind of
+17:55 coming at me with a bunch of stuff that
+17:57 they wanted to and it just felt like you
+17:60 know it was grading on my system and I
+18:02 knew because I was sleep deprived that
+18:04 you know they were entirely well-meaning
+18:06 and so you just kind of resist but it's
+18:08 incredible how cold water loud noises uh
+18:13 requests of our time things like that
+18:15 become very irritating and they grate on
+18:18 us yeah when we're sleep deprived
+18:20 whereas when we're rested it's like oh
+18:22 yeah okay they're you know talking kind
+18:24 of faster kind of loud okay somebody is
+18:26 requesting something else I'll put it in
+18:28 my list or maybe I'll the Ator or you
+18:30 know the the uh cold shower that you
+18:33 know feels like got to get over this
+18:34 threshold to get into like when you're
+18:36 rested you're like all right let's do
+18:37 this right you know maybe even let's go
+18:39 I I'm excited for it but when you're
+18:41 tired o it is as if the um the brain is
+18:46 fighting for any sense of Peace it can
+18:49 possibly get and that peace is
+18:51 interrupted by almost anything and
+18:53 everything it is a grim situation and
+18:57 we've certainly heard that from you know
+18:60 patients and individuals it's almost as
+19:03 though the world that they are
+19:06 experiencing they look at and they say
+19:08 you know what you're in an 11 and I need
+19:10 you at a seven right now it is just too
+19:14 much and this comes back to that result
+19:16 that we described that when the amydala
+19:19 crosses the threshold and says okay
+19:23 things are getting emotional things are
+19:24 getting unpleasant I'm going to be
+19:26 responding
+19:27 negatively in an angry way or a fearful
+19:30 way that starts much earlier so the
+19:33 threshold for triggering your emotional
+19:37 aversive reaction is much lower and
+19:41 that's why the person's voice when you
+19:43 hear it first normally if you had a
+19:45 great night of sleep you'd say gosh you
+19:47 know what today I really love your
+19:48 energy it's it's really it's so
+19:51 infectious versus a day when you're not
+19:53 sleeping you just think I just I'm
+19:56 lifting my earbuds out of my ears I
+19:59 don't know if I can take this much
+20:00 longer and so that was where we were
+20:05 able to manipulate sleep one way which
+20:07 is to say I dial sleep down and then I
+20:10 look at the emotional brain and you can
+20:11 see this ramping up of the emotional
+20:14 reactivity in these basic kind of gutur
+20:17 all centers but then we wanted to do the
+20:20 inverse we wanted to instead see if we
+20:23 could insert sleep back in in other
+20:25 words manipulate sleep and dial it back
+20:27 up could you get a disapp ation in the
+20:30 emotional
+20:31 reaction and here we decided to throw a
+20:34 second ingredient into the equation not
+20:37 just simply looking at your emotional
+20:39 reactivity but we wanted to look at
+20:42 emotional memory now in a previous
+20:45 episode we've spoken a lot about sleep
+20:47 and memory but there we were speaking
+20:50 about really quite neutral memory
+20:52 textbook like memory fact-based memory
+20:55 emotional memory is very different and
+20:58 if I were to ask you you Andrew cast
+20:60 your mind back to some of your earliest
+21:02 childhood memories or your team memories
+21:04 and if anyone listening were to do that
+21:07 my guess is that almost all of the
+21:08 memories that you recall are memories of
+21:12 an emotional nature positive or
+21:15 negative why is that it's because one of
+21:18 the functions of emotions when it comes
+21:20 to memory is to R flag and prioritize
+21:24 that experience that memory as being
+21:27 Salient because it's emotional and that
+21:30 instructs the brain that this
+21:32 information in particular is very
+21:35 relevant to us as an organism why
+21:38 because the rest of the brain is
+21:40 shouting at me this is emotional so
+21:43 there is something very privileged and
+21:45 very special about an emotional memory
+21:48 like a red flag that tags it for
+21:50 priority in the brain but something I
+21:54 started to notice when I would read the
+21:56 data both the neural data and the
+21:58 subjective data on emotional memory led
+22:01 me to get very interested in what
+22:03 happens with emotional memories over
+22:06 time because what you will hear is that
+22:09 if I were to ask you you know recall an
+22:12 emotional memory just try to remember it
+22:15 my guess is that now at the time of
+22:17 recollection much later on you are not
+22:21 having the same regurgitation of the
+22:24 same visceral emotional reaction that
+22:27 you had at the time of the experience
+22:30 what that sort of turned a light bulb
+22:33 moment on for me was that somewhere
+22:35 between the initial experience and the
+22:37 later recollection of that emotional
+22:41 memory the brain has done a very clever
+22:44 trick it has divorced the emotion from
+22:48 the memory so now when you come to
+22:50 recollect that emotional memory let's
+22:54 say days later or even months later in
+22:57 some ways it is a memory of an emotional
+23:00 event but it is no longer as powerfully
+23:04 emotional itself as it was at the time
+23:07 of the experience right and I started to
+23:10 wonder is that time or is that time
+23:13 asleep so we did a study and we had
+23:16 people experience these emotional
+23:19 memories sort of essentially make
+23:21 emotional memories and they were doing
+23:23 it inside of a scanner and then we gave
+23:26 them a night of sleep or even a nap and
+23:30 then we brought them back or we just had
+23:32 them learn those emotional memories in
+23:34 the morning and then bring them back
+23:36 after an identical amount of time to try
+23:40 to soften those emotional memories but
+23:43 without sleep and we put them back in
+23:45 the scanner and we were able to look to
+23:47 see when you come back later in that
+23:50 second session is your emotional and you
+23:53 recollect those experiences and you
+23:54 relive them is the emotional reactivity
+23:57 at that second session any different to
+23:60 the first session and is that different
+24:03 if that time elapse has contained a full
+24:06 night of sleep versus you've just been
+24:08 awake and what we found is that in those
+24:10 people who remained awake across the day
+24:12 having had those emotional memories
+24:15 essentially implanted implanted sounds a
+24:17 little bit sort of Big Brother I don't
+24:18 mean it that way but they'd learned them
+24:21 the amydala was just still as responsive
+24:24 as they were recalling and reliving and
+24:26 reexperiencing those emotional memories
+24:28 but in those people who had the same
+24:30 amount of time to process the memories
+24:32 but had had a full night of sleep we saw
+24:35 this incredible emotional amydala dep
+24:40 potentiation and what that taught me was
+24:42 that the sleeping brain was able
+24:47 to almost detox the emotional memory it
+24:50 is think about it like um an
+24:52 informational orange that the emotional
+24:55 memory Has This Bitter emotional rind
+24:58 around it and then you've got the
+24:59 informational orange in the middle and
+25:02 what sleep was doing was stripping the
+25:04 bitter emotional rind off the
+25:07 informational orange so that then when
+25:09 you came back the next day again it is
+25:12 now a memory of an emotional event but
+25:16 it's no longer triggering that strong
+25:19 visceral reaction in other words and we
+25:22 described this Theory as something
+25:24 called overnight
+25:26 forgetting which is that when it comes
+25:28 to an emotional memory you both sleep to
+25:33 forget and sleep to remember
+25:37 respectively which is that you sleep to
+25:39 remember the information the memory of
+25:42 the experience but it is no longer
+25:45 emotional
+25:47 itself and from there we built a
+25:50 biological model of exactly how this
+25:53 works because when we looked at the
+25:54 Sleep group who'd had that full 8-hour
+25:57 opportunity we asked the question
+25:59 because we'd measured their sleep what
+26:01 is it about that sleep that seems to
+26:04 provide this form of it's almost
+26:06 overnight
+26:08 therapy how is it doing that what stage
+26:10 of sleep is doing that and sure enough
+26:13 what we found was that it was REM sleep
+26:15 rapid eye movement sleep associated with
+26:18 dreaming and the greater the amount of
+26:21 REM sleep the greater the amount of
+26:24 emotional depotentiation the greater the
+26:27 amount of sort of emotion detox that you
+26:29 got the next
+26:31 day and one of the fascinating things
+26:34 that we didn't um quite mention in uh
+26:38 the episode where we described what is
+26:40 sleep and we described the different
+26:41 stages including RAM and we spoke about
+26:43 the brain
+26:45 changes something utterly unique happens
+26:48 during REM sleep levels of a brain
+26:51 chemical called noradrenaline are
+26:54 completely shut off it is the only time
+26:56 during the 24-hour period when you see
+26:59 the complete cessation of neur
+27:02 adrenaline in the brain and of course
+27:04 neur adrenaline is associated with many
+27:07 different functions and you've elegantly
+27:08 described them one of the functions is
+27:11 that it's associated with emotional
+27:14 responsivity and the focus and that sort
+27:16 of strong um sort of emotional energy
+27:19 and people will know we speak about it
+27:22 has two names noradrenaline or
+27:24 norepinephrine same thing us UK but
+27:27 people of course are familiar with the
+27:28 sister chemical in the body called
+27:31 adrenaline upstairs in the brain we can
+27:33 think about noradrenaline and during REM
+27:36 sleep neur adrenaline is completely shut
+27:38 off this stress Associated neurochemical
+27:41 it's not only associated with stress but
+27:43 it's associated with lots of things but
+27:45 stress included is noradrenaline shut
+27:47 off in the brain and body during uh
+27:50 rapid eye movement sleep no it's not it
+27:53 seems to be specifically within the
+27:55 brain that there is this blockade of
+27:57 noradrenaline and serot goes down too
+27:60 whereas another chemical called atile
+28:02 choline which is another
+28:04 neurotransmitter that ramps up in the
+28:07 brain so if there is a brain chemical
+28:09 that seems to be underlying REM sleep or
+28:11 dream sleep it seems to be acetal
+28:13 choline and in fact in some parts of the
+28:15 brain you can see almost a 30% greater
+28:18 amount of acetel choline in some brain
+28:20 regions than when we're awake yet on the
+28:24 other hand when we think about
+28:25 noradrenaline and serotonin they are
+28:27 both shut off so the stress related
+28:30 chemical within the brain is Switched
+28:33 Off during REM sleep however if you look
+28:35 at other parts of the brain the memory
+28:38 related centers of the brain such as the
+28:40 hippocampus that we've spoken about
+28:41 before and the amydala that I just
+28:44 mentioned too those are very active
+28:46 during REM sleep so we laid out this
+28:48 biological model that is almost
+28:51 beautiful that REM sleep is this perfect
+28:54 condition for emotional overnight
+28:56 therapy where you can re activate and re
+28:60 sort of experience and reprocess those
+29:02 emotional memories but you're doing it
+29:05 in a neurochemically quote unquote safe
+29:08 environment that allows you to strip
+29:10 away the emotion from the memory I'd
+29:14 like to take a brief break and
+29:15 acknowledge our sponsor ag1 ag1 is a
+29:18 vitamin mineral probiotic drink that
+29:20 also contains adaptogens and is designed
+29:23 to meet all of your foundational
+29:24 nutritional needs by now I'm sure you've
+29:26 all heard me say that I've been taking
+29:28 ag1 since 2012 and indeed that is true
+29:31 now of course I do consume regular Whole
+29:33 Foods every day I strive to get those
+29:35 Foods mostly from unprocessed or
+29:38 minimally processed sources however I do
+29:40 find it hard to get enough servings of
+29:42 fruits and vegetables each day so with
+29:44 ag1 I ensure that I get enough of the
+29:46 vitamins minerals Prebiotic fiber and
+29:48 other things typically found in fruits
+29:50 or vegetables and of course I still make
+29:52 sure to eat fruits and vegetables and in
+29:54 that way provide a sort of insurance
+29:56 that I'm getting enough of what I need
+29:57 in addition the ad adaptogens and other
+29:59 micronutrients in ag1 really help buffer
+30:01 against stress and ensure that the cells
+30:03 and organs and tissues of my body are
+30:05 getting the things they need people
+30:07 often ask me that if they were going to
+30:08 take Just One supplement what that
+30:10 supplement should be and I always answer
+30:12 ag1 if you'd like to try ag1 you can go
+30:15 to drink a1.com huberman to claim a
+30:18 special offer you'll get five free
+30:20 travel packs plus a year supply of
+30:22 vitamin D3 K2 again that's drink a1.com
+30:26 huberman in some ways it does resemble
+30:30 behavioral desensitization therapy
+30:33 whereby under the care of a qualified
+30:36 you know psychiatrist or psychologist
+30:38 somebody will um be encouraged to recall
+30:41 in a great degree of detail some very
+30:45 difficult maybe even traumatic event um
+30:48 and through repetition and of course
+30:51 through the knowledge that there's
+30:53 support in the immediate environment
+30:55 that will allow them to um you know
+30:59 safely move through that experience you
+31:00 know should their their heart rate go up
+31:02 they're sweating profusely having
+31:04 trouble getting the words out there very
+31:07 unfortunately common features of trauma
+31:09 and and negative memories but the idea
+31:12 as I understand is to repeat the recall
+31:16 many times often in that safe
+31:19 environment such that eventually what
+31:22 was initially a really
+31:25 terrible event remains a terrible event
+31:29 but the emotional load of that event is
+31:32 removed from the person's sort of neural
+31:35 understanding of the event the way I've
+31:37 heard it described is what starts as a
+31:39 tragic traumatic story eventually
+31:42 becomes a kind of a sad boring story
+31:46 boring to the person who's saying it
+31:49 meaning it doesn't evoke as much
+31:50 autonomic arousal exactly and in some
+31:53 ways that's the perfect description of
+31:56 this overnight therapy process
+31:59 that it becomes a memory that is no
+32:02 longer triggering an emotional reaction
+32:06 and in some ways that's what you want if
+32:09 you go back to my description from an
+32:11 evolutionary perspective I told you that
+32:12 one of the functions of emotions is to
+32:14 red flag and prioritize the memory at
+32:17 the time of learning to say that it's
+32:18 important that's a very adaptive process
+32:21 it helps us prioritize which things we
+32:24 really should be focusing on and
+32:26 remembering but it's not not adaptive
+32:29 for you to hold on to that emotion long
+32:32 term once you've started and there has
+32:35 been some suggestion in the literature
+32:38 before we were doing this work that
+32:39 maybe one thing you can do with trauma
+32:43 and Trauma memories is sleep deprive
+32:45 individuals the very first night after
+32:47 the trauma because we knew at the time
+32:50 sleep is important for memory and what
+32:52 you would like to do and it's very
+32:54 similar to that movie Sunshine Spotless
+32:56 Mind I always forget the Eternal Eternal
+32:60 Eternal Sunshine of the Spotless Mind
+33:01 thank you I didn't see the movie but I
+33:03 hear it's good yeah and what they try to
+33:05 do is Target in the brain these you know
+33:08 difficult painful experiences and just
+33:11 excise them from the brain and that was
+33:15 the suggestion could you pop those
+33:17 memories out of the biography of that
+33:20 individual and save them the trauma I
+33:23 would argue that's not really what you
+33:25 want to do because let's say that I am
+33:28 um I have a trauma experience where I
+33:30 was walking home at night from The Sleep
+33:32 laboratory late at night and I was
+33:35 coming down the kind of an alley to take
+33:38 a shortcut and someone sticks me up with
+33:40 a gun maybe some
+33:43 violence I don't want to remove that
+33:45 memory I would like to remove the trauma
+33:48 response associated with that memory but
+33:51 I would argue for me as an organism it's
+33:53 still very important for me to remember
+33:55 that that alley was associated with a
+33:59 bad experience and I should forego going
+34:02 down that very same route again I want
+34:04 to hold on to the memory the information
+34:07 I want to let go of the emotion I want
+34:10 to sleep to remember and I want to sleep
+34:14 to
+34:15 forget and I'll come on to why I think
+34:17 that's relevant to PTSD when we perhaps
+34:20 speak about that condition and it's very
+34:22 very relevant but coming back to REM
+34:25 sleep we looked back in the literature
+34:27 to see if we could find signs that REM
+34:30 sleep had this relationship with even
+34:32 just your basic emotional reactivity and
+34:36 there was some wonderful work by a
+34:37 gentleman that you will know from
+34:39 Stanford probably one of the founding
+34:41 fathers of modern day sleep research a
+34:44 gentleman called William DeMent yeah who
+34:47 passed away a few years ago he did um
+34:49 might have been one of the people who
+34:51 coined the term rapid eye movement sleep
+34:53 but I don't think he was the one who
+34:55 discovered it correct he was not but he
+34:57 was well up there in terms of
+34:59 understanding both sort of what its term
+35:02 was and also what its function
+35:04 was he Legend as he was very early on
+35:08 this was probably in the 60s he would
+35:12 take individuals because we didn't
+35:14 really have the first published report
+35:16 of these two types of sleep of REM and
+35:19 non-rem until they collected the data or
+35:22 found the data in 1953 it was published
+35:25 in 1954 so in other words we discovered
+35:28 that you know even up to then prior to
+35:31 then we just thought sleep was sleep we
+35:33 didn't have any knowledge that the these
+35:35 different stages so in the same year
+35:37 that um Francis Crick you know un
+35:40 unveiled this incredible helical
+35:43 structure that was called a DNA strand
+35:46 we also discovered the different stages
+35:48 of sleep but in the 60s then William
+35:51 DeMent knowing that there were these two
+35:54 types of sleep and knowing that there
+35:55 was something that was going on with REM
+35:57 sleep were people were dreaming and he
+35:59 would be waking people up from these
+36:01 different stages and found that it's far
+36:03 more likely to for people to report a
+36:05 dream he wondered what the consequence
+36:08 would be if you selectively deprive
+36:11 people of this stage of sleep of dream
+36:13 sleep so he brought individuals into his
+36:15 laboratory and every time they would go
+36:19 into REM sleep they would go into the
+36:20 room they would wake them up have them
+36:22 do some mathematical problems for 2 or 3
+36:24 minutes and then put them back asleep
+36:26 and they go back into nonr and then as
+36:28 soon as they went back into REM they
+36:30 would wake them up again and the first
+36:32 night they would have to go into the
+36:33 room maybe six or seven times still
+36:36 brutal for the uh for the person in the
+36:38 experiment not not too much fun and but
+36:41 by the end of the 5 days or six days I
+36:44 think they were going back into the room
+36:45 something like 17 18 times why because
+36:48 the people were building up this growing
+36:52 REM sleep debt and the Brain had such a
+36:55 hunger for it that by Night five of no
+36:58 sleep all it wanted to do was rock it
+37:01 into this thing called REM sleep and
+37:03 start devouring it with high volume but
+37:08 that wasn't the interesting part the
+37:09 interesting part was the consequence to
+37:12 these subjects they were all well
+37:13 adjusted perfectly normal individuals by
+37:16 about day three of selective R sleep
+37:19 deprivation they started to show signs
+37:22 of paranoia they started to believe
+37:24 people were out after them they started
+37:26 to have hallucinate ations and delusions
+37:30 and by day
+37:33 five they were bordering on having you
+37:36 know aspects of quite severe
+37:39 psychosis and so what all of this
+37:41 research has taught us in some ways is
+37:44 that it's almost as though REM sleep and
+37:47 again it's
+37:48 hyperbolic is the difference between
+37:51 sanity versus Insanity it's the thing
+37:53 that separates those two and there's a
+37:56 wonderful quote from an American uh
+37:59 entrepreneur called e Joseph Cosman and
+38:03 for all of the years of work that we've
+38:05 been doing in this field and I I've
+38:08 spilled so much ink over this including
+38:10 in the the book he summarized it in a
+38:12 single
+38:13 sentence the best bridge between Despair
+38:17 and hope is a good night of sleep and
+38:20 that's exactly what the data is
+38:22 demonstrating in terms of basic
+38:24 emotional brain
+38:26 function so a powerful link there and um
+38:30 I think it's appropriate therefore if we
+38:33 explore a little bit about what the link
+38:35 actually consists of um in a way that
+38:39 will provide people a a kind of a a
+38:42 compass for when they're feeling a
+38:44 little bit less emotionally regulated or
+38:47 if they would like to improve their
+38:48 levels of emotion regulation uh this is
+38:51 going to be a little bit of an
+38:52 exploration but uh you may recall this
+38:54 is an exploration that you and I had
+38:56 some years ago when we were talking
+38:57 about the Rel relationship between rapid
+38:58 eye movement sleep and
+39:01 emotionality
+39:03 and here you've described that the
+39:05 medial prefrontal cortex normally plays
+39:07 this kind of
+39:09 sh role uh this suppressive role over
+39:12 the amydala under conditions where there
+39:13 is something to consider is it averse is
+39:16 it not averse how averse is it right
+39:19 um but in terms of what we know about
+39:22 stress and emotion you the autonomic
+39:24 nervous system this incredible system
+39:26 that balances sympathetic meaning
+39:29 alertness arousal sometimes called the
+39:31 fight ORF flight system and
+39:32 parasympathetic activation sometimes
+39:34 called the rest and digest system it's
+39:35 the balance of the two that dictates
+39:38 one's emotional state and alertness um
+39:42 level of stress Etc and I've always
+39:44 imagined the autonomic nervous system
+39:45 the sympathetic and parasympathetic
+39:47 nervous system as sort of a seesaw yeah
+39:49 but on this seesaw sits us right and we
+39:54 can move back and forth across this
+39:56 seesaw but there's an component of the
+39:58 Seesaw that um in my mental model um
+40:02 which is the hinge how tight the Seesaw
+40:05 is meaning how easily or how challenging
+40:09 it is to tilt the Seesaw to one or the
+40:12 other side and I don't know if the
+40:14 mechanism has been discovered but I feel
+40:17 like what happens under conditions of
+40:19 REM deprivation or sleep
+40:22 deprivation that is sleep deprivation
+40:25 but you've beautifully described how
+40:26 it's REM deprivation in particular that
+40:29 can do this that the hinge becomes loose
+40:32 but the hinge doesn't become loose
+40:34 toward us becoming more parasympathetic
+40:36 and relax there's an asymmetry there
+40:38 it's as if the Seesaw now wants to flop
+40:40 to sympathetic activation until we're so
+40:42 exhausted that we just disappear into
+40:45 sleep so the question is this and maybe
+40:48 all we have here is is uh opportunity
+40:50 for speculation but is there any
+40:53 understanding of what the hinge might be
+40:57 and how sleep would adjust the tightness
+40:59 of that hinge and if people are
+41:01 following this what we're really trying
+41:03 to get to is you know you described a
+41:05 neural circuit mechanism within the
+41:06 brain but is this for instance the
+41:09 gating of the release of epinephrine
+41:11 adrenaline and cortisol I mean is that I
+41:14 could imagine that's regulated by the
+41:15 brain but when we're deprived of REM
+41:18 sleep that process becomes less poorly
+41:21 gated and then we just will punch out a
+41:24 bunch of adrenaline in response to you
+41:26 know a phone call from a close friend
+41:28 that you adore but is their voic is just
+41:29 a little bit loud and like H this is
+41:31 rough yeah Etc do we do we understand
+41:34 the nature of the hinge we do a little
+41:36 bit and it's something that we started
+41:39 off trying to test with one specific um
+41:42 belief and then we were beautifully
+41:45 course corrected by the data we thought
+41:47 that the hinge was going to be once you
+41:50 were sleep deprived and you started to
+41:51 slide down into that fight or flight
+41:53 Branch the more sympathetic and away
+41:56 from the the par sympathetic that the
+41:58 hinge would get ever tighter the further
+42:01 into that sympathetic stress related
+42:04 fight ORF flight dip that you had and
+42:07 there you would stay it wasn't quite
+42:10 that simple what we found was that when
+42:12 I challenge you or put you either under
+42:14 a very simple cardiovascular challenge
+42:17 let's say I'm just having you grip a bar
+42:19 for a long period of time or we have you
+42:22 under some other maybe even if it's a um
+42:25 an exercise regiment
+42:28 when you are in a sleep deprived State
+42:30 and you are largely inert and not
+42:33 interacting with the world you actually
+42:36 are in a more strong parasympathetic
+42:40 State it's almost as though you do not
+42:43 want to interact with the world per se
+42:46 and this comes on to
+42:48 motivation we and others have found that
+42:50 one of the earliest and strongest
+42:53 effects of a lack of sleep is just
+42:57 absence of motivation I don't want to
+42:59 interact with the world I don't want to
+43:01 be social I don't want to learn I don't
+43:04 want to exert effort I don't want to
+43:06 exercise I just don't want to do much of
+43:10 anything however when you provoke me and
+43:14 you force me to interact or there is a
+43:17 very strong emotional event that I
+43:19 experience I go all the way over into
+43:22 the strongly sympathetic so it's almost
+43:25 as though we had the prediction that it
+43:28 was going to be a very tight hinge and
+43:29 the screw was tightening the more
+43:32 sympathetic you became it was much more
+43:34 that you were in this sort of
+43:37 parasympathetic State this sort of
+43:40 non-motivational state and the the hinge
+43:45 was so loose however that even just the
+43:47 tiniest flick of a challenge whoosh you
+43:50 went straight over to the sympathetic
+43:53 there was no sweet spot of a tightening
+43:56 where you were nicely balancing between
+43:59 those two states and this comes back to
+44:02 something else that we found that's you
+44:05 switching flip-flopping back and forth
+44:07 between parasympathetic and
+44:10 sympathetic I spoke about the emotional
+44:13 reactivity to negative aversive events
+44:16 but that's only one half of what we call
+44:18 the affective veilance domain it's not
+44:22 just that you can have negative
+44:24 emotional reactions of course you can
+44:26 have positive emotional
+44:29 reactions so we did a sister study to
+44:32 that amigdala study and we asked rather
+44:35 than showing you increasingly negative
+44:38 images and how your amigdala would
+44:41 respond much more strongly to those as
+44:44 we provoked it we then started to show
+44:46 you much more positive rewarding images
+44:50 and because one hypothesis would be that
+44:53 you just simply slide down the scale and
+44:56 you move towards more negative and away
+44:59 from more reward-based
+45:02 reactivity or you could imagine that
+45:04 it's both that when you are sleep
+45:07 deprived you are equally excessively
+45:10 reactive to both of those domains and
+45:13 what we found was that it was the latter
+45:15 that you were very abnormally reactive
+45:19 overreactive to negative events but you
+45:21 were equally hyper sensitive to very
+45:25 reward-based stimuli and this fits
+45:27 beautifully with what we know from sleep
+45:30 deprivation you are much more impulsive
+45:32 you are much more reward seeking you are
+45:35 much greater in terms of your sensation
+45:38 seeking and your addiction potential
+45:41 when you are not getting sufficient
+45:42 sleep is significantly higher and sure
+45:45 enough when we looked in the brain many
+45:47 of these dopamine related circuits that
+45:49 you've described before were
+45:52 overactive when you were under slapped
+45:55 and so I bring this back because it
+45:57 relates to your seesaw sort of analogy
+46:01 yes you can think about the Seesaw from
+46:03 with sleep deprivation from a
+46:05 sympathetic parasympathetic you can also
+46:07 think about it from a positive versus
+46:10 negative veilance and once again our
+46:13 hypothesis was that you're just going to
+46:14 slide down into the negative and you're
+46:16 just going to be less responsive to the
+46:18 rewarding positive it was the opposite
+46:22 you were abnormally and excessively
+46:26 sensitive to both of the those domains
+46:28 which you could argue is perhaps the
+46:30 very worst of all adaptive responses
+46:33 absolutely as an organism you don't want
+46:35 to be non-reactive emotions are powerful
+46:38 and we've spoken about the benefits you
+46:39 need to have emotions to be a
+46:43 functioning human being or organism in
+46:45 the world they are designed to
+46:47 adaptively help us survive but you can't
+46:50 go to the extremes that's maladaptive
+46:53 rather than adaptive but that's where
+46:55 you go when you are sleep to Pride
+46:58 it's this loose hinge and you become
+47:00 very very erratically and extremely
+47:04 reactive from a neural
+47:08 perspective yeah my understanding is
+47:10 that um you know sleep deprivation
+47:14 definitely increases impulsivity and
+47:17 addictive potential it's um yes so best
+47:20 worst of Both Worlds in this case and
+47:22 and given that um now would probably be
+47:25 an appropriate time to just um cue
+47:28 people to some of the things that they
+47:29 can do to improve or maximize their
+47:31 rapid eye movement sleep this was
+47:32 covered in detail in episodes one and
+47:36 two um and to some extent in episodes uh
+47:39 three and four as well but they're in
+47:41 reference to um to other things um
+47:44 learning memory creativity the role of
+47:46 naps Etc and I'll refer people back to
+47:49 this um beautiful formula uh q qrt that
+47:53 it's not just about getting enough sleep
+47:55 it's about the quantity indeed but also
+47:58 the quality QQ regularity and timing of
+48:02 sleep and knowing one's chronotype that
+48:04 is the best time to go to bed and the
+48:07 best time to wake up in the morning for
+48:09 them is going to be critical here and
+48:11 and I can raise my hand I'll raise both
+48:13 hands in fact uh metaphorically and say
+48:16 that when
+48:18 I've gone to sleep early and woken up
+48:21 early so for me 8:30 9 p.m. and then
+48:23 waking up at 4:35 a.m. which for me
+48:25 matches my chronotype
+48:27 uh it has served as a powerful
+48:30 anti-depressant effect and when I've
+48:32 gotten an equal amount of sleep but
+48:34 going to bed too late for me that is you
+48:37 know midnight 1 a.m. and sleeping in
+48:39 until 8: or 9:00 a.m. um I always carry
+48:42 a low-level depression um fortunately
+48:45 not something that needed to be uh
+48:47 medicated but uh it's it's a striking
+48:50 effect in the positive direction when
+48:52 obeying qqr and in in the negative
+48:55 Direction when not so maybe just for
+48:57 because we can provide some links to um
+48:60 those segments in the show note captions
+49:01 but maybe just um for people that are
+49:04 here now um if we were going to list out
+49:06 you know two or three things that one
+49:09 can do to try and maximize um the
+49:12 quality and quantity of REM sleep uh
+49:15 without going on too much of a tangent
+49:16 but um at the same time we do want to
+49:20 highlight that addressing that Q qrt
+49:23 formula um for ourselves is going to be
+49:26 critical so maybe so for REM sleep um
+49:28 yeah you know in the domain of exercise
+49:30 temperature Etc are there any kind of
+49:32 quick quick bullet points that we can
+49:34 refer people to I would say just to keep
+49:37 it high level and and brief the single
+49:42 best way
+49:44 cheapest non-pharmacological way that
+49:46 you can enhance your REM sleep is to
+49:48 just sleep an extra 15 or 20 minutes
+49:52 later into the morning don't try to put
+49:56 if I tell you this is about by the way
+49:58 this is about the the quantity the your
+50:00 sleep
+50:01 opportunity don't try to add that 30
+50:04 minutes or 20 minutes if your goal is to
+50:06 increase real sleep at the start of the
+50:08 night at the front end instead take that
+50:11 desire that I've offered you of adding
+50:14 just 20 minutes or 25 minutes of extra
+50:17 sleep now to the last part of your night
+50:22 wake up that sort of much later 20 25
+50:26 minutes later
+50:28 that's the REM sleep Rich phase so if
+50:30 people go back and listen to episode one
+50:32 we'll describe to you exactly how the
+50:34 different stages of sleep unfold across
+50:36 the night and they're not evenly
+50:39 distributed it's not as though you get
+50:41 just as much REM sleep as well as deep
+50:43 non-rem sleep in the first half of the
+50:44 night as you do in the second you get
+50:47 most of your deep sleep in the first
+50:48 half and you get most of your REM sleep
+50:50 in the second half and particularly in
+50:52 the last quarter of the night and this
+50:56 leads us to understand that the later
+50:58 into the morning hours that we go the
+51:00 greater the hunger preference and The
+51:03 Taste desire there is of your brain to
+51:06 start sampling from the finger Buffet of
+51:09 all of those different stages this thing
+51:11 called REM sleep and the later that you
+51:14 sleep into the morning the more of that
+51:16 REM sleep that you will have and many
+51:18 people will have experienced this at the
+51:19 weekend where they have this pattern
+51:22 that we don't Rec recommend based on the
+51:24 qqr T um QQ our regularity go to bed at
+51:29 the same time wake up at the same time
+51:31 what we see often in society is
+51:33 something what we call social jetl where
+51:36 you're short sleeping during the week
+51:38 and then at the weekend you're out with
+51:40 friends or you're out sort of on the
+51:43 town you go to bed late and you wake up
+51:45 late and maybe you're doing that by 2
+51:48 hours maybe you're normally in bed by
+51:50 10: p.m. during the week but now at the
+51:52 weekends you're going to sleep maybe 12
+51:55 12:30 and you're waking up 2 3 hours
+51:58 later on a Saturday and Sunday and then
+52:01 the problem with that parenthetically is
+52:04 on Sunday evening you've now got to go
+52:07 back to work the next day so you have to
+52:09 push yourself back to 10:30 or 10:00
+52:12 whereas you were going to bed let's say
+52:14 at 1 a.m. on Friday and Saturday night
+52:18 that's a 3-hour Time shift and people
+52:20 are doing that very frequently that's
+52:22 the equivalent of you and I flying back
+52:25 and forth from Los Angeles to New York
+52:28 every single weekend in terms of oaan
+52:30 Rhythm and it's brutal on it but this is
+52:33 separate from this notion of your timing
+52:37 the final part of the Q qrt and by
+52:41 pushing your timing a little bit later
+52:43 into the morning when you wake up you
+52:45 will experience more REM sleep and as I
+52:48 said when people sleep later they go to
+52:51 bed later at night and they wake up much
+52:53 later in the morning at the weekend I
+52:56 strongly suspect that if they paid
+52:57 attention they would say at weekends I
+52:59 always dream more I always can remember
+53:02 my dreams and they're more intense it's
+53:05 not because there's something magical
+53:07 about how your memory recollection of
+53:09 Dreams operates on Saturdays and Sundays
+53:11 it's because you've slept in later
+53:13 you've gone into that REM sleep Rich
+53:15 preferential phase in the morning and
+53:18 therefore you've increased your REM
+53:19 sleep so I would say that that's
+53:21 probably the easiest way that you can
+53:22 start to modulate REM sleep so that's a
+53:24 terrific do and um I think we can
+53:27 probably summarize the the top don't as
+53:30 uh don't drink alcohol because it
+53:32 abolishes REM sleep alcohol and THC are
+53:35 both very potent ways that will remove
+53:40 or obliterate your REM sleep and we
+53:43 spoke about this in the episode on um on
+53:46 THC when we discussed this I think just
+53:50 yesterday I got a very long email and
+53:53 you know I'm sure you get lots of emails
+53:55 from um from delightful people in the
+53:57 public and a Gentleman just saying you
+53:59 know I was using cannabis for probably
+54:02 about 7 years and then I watched um or
+54:05 listen to some of your content and I
+54:07 stopped and I just had this
+54:10 explosion of dreams and I was never
+54:14 recollecting any of my dreams before but
+54:17 now they came back and goodness were
+54:19 they Vivid they were Rich they were and
+54:21 I could not believe it and that's REM
+54:24 sleep and that's because during the kind
+54:27 use by way of the THC not the CBD you've
+54:30 been blocking that REM sleep you've
+54:32 built up that pressure just as we
+54:33 described in the dementi these and then
+54:35 when you finally do take away the agent
+54:38 that is blocking the generation of REM
+54:41 sleep the THC all of a sudden your brain
+54:44 doesn't just go back to having its
+54:46 standard amount of REM sleep and
+54:47 dreaming it has that plus it tries to
+54:50 get back as much of it as it possibly
+54:53 can by having what we call a REM sleep
+54:55 rebound and that's why people when they
+54:58 they stop using they end up having this
+55:00 intense real sleep by the way to your
+55:02 point about reward and um addiction
+55:06 sensitivity with sleep deprivation one
+55:08 of the things that we um we did in a
+55:11 collaboration gosh this was years ago
+55:13 when I was at Harvard with Carl Hart who
+55:15 I think you I don't know if you colia
+55:18 yeah Colombia you know him yeah he's
+55:20 fantastic researcher very interesting
+55:21 man too um and what we found was that a
+55:26 lack of sleep was not only predictive of
+55:29 your addiction potential but when you
+55:33 went into a clinic to abstain and trying
+55:35 to come off some of those and here we
+55:37 were looking at cocaine um addiction a
+55:41 lack of sleep was a strong predictor of
+55:44 your abstinence and you falling off the
+55:46 wagon and going back to you so sleep is
+55:49 so critical not just for um maintaining
+55:53 or pushing you away from that addiction
+55:55 potential but once you are addicted and
+55:58 you're trying to abstain it gives you
+56:00 that lift of altitude to try to resist
+56:03 falling off the wagon and when sleep
+56:05 gets short that's when you become
+56:07 vulnerable again probably because your
+56:09 reward circuitry becomes enhanced and
+56:13 all of a sudden you just cannot resist
+56:16 the temptation anymore I want to take a
+56:19 brief break and acknowledge our sponsor
+56:21 insid tracker insid tracker is a
+56:23 personalized nutrition platform that
+56:24 analyzes data from your blood and DNA a
+56:27 to help you better understand your body
+56:28 and help you reach your health goals now
+56:30 I've long been a believer in getting
+56:32 regular blood work done for the simple
+56:33 reason the many of the factors that
+56:35 impact your immediate and long-term
+56:36 Health can only be analyzed from a
+56:38 quality blood test the problem with a
+56:40 lot of blood tests out there however is
+56:42 that you get information back about
+56:44 metabolic factors hormones Etc but you
+56:46 don't know what to do with that
+56:47 information with inside tracker they
+56:49 make it very easy to understand your
+56:50 results and they also point you to
+56:52 specific directives that you can follow
+56:54 in the realm of nutrition exercise
+56:56 supplement a even prescription drugs
+56:58 that can help bring the levels back into
+56:59 the ranges that are optimal for you
+57:01 insid tracker also offers insid Tracker
+57:03 Pro which enables coaches and health
+57:05 professionals to provide premium and
+57:07 personalized Services by leveraging
+57:09 inside trackers analysis and
+57:10 recommendations with their clients if
+57:12 you'd like to try insid tracker you can
+57:14 go to insid tracker.com huberman to get
+57:17 20% off any of insid tracker's plans
+57:20 again that's insidetracker
+57:22 docomo I think the takeaway is very
+57:24 clear in order to be your best Emotional
+57:28 Self that is in order to be able to
+57:30 access positive emotions to their full
+57:32 amplitude uh motivation um learning as
+57:36 we also covered in a previous episode
+57:37 but also to stay out of those um
+57:40 irritable emotional traps of life um and
+57:43 to be a regulated person calm and and
+57:45 joyful person um it stands to reason to
+57:50 uh minimize alcohol and cannabis use
+57:53 unless there's some I don't know medical
+57:55 reason why uh someone should otherwise
+57:57 but the the real take-home message here
+57:58 is get as much rapid eye movement sleep
+58:01 as possible and don't do anything to
+58:02 inhibit it yeah get as much sleep so
+58:04 focus on all of those four uh macros of
+58:07 sleep quantity quality regularity and
+58:09 timing and notice that if you want to
+58:12 try to optimize some of those that
+58:15 emotional reactivity and balance you may
+58:17 want to slightly over index on your REM
+58:21 sleep in that regard and one easy cheap
+58:23 way of doing that if you can lifestyle
+58:26 permitting an and again of course I
+58:28 understand everyone is has a life to
+58:29 live and pressures but that's the way
+58:33 that if you were to ask me can you do it
+58:34 and do it simply yes you probably can
+58:37 great but you touched on trauma a little
+58:40 bit already but um now would be the
+58:42 appropriate time I think to talk about
+58:44 PTSD post-traumatic stress disorder
+58:46 which um I think we can use the
+58:49 definition of PTSD and Trauma that the
+58:52 great Paul kti a former guest on this
+58:54 podcast who also did series
+58:57 yeah an incredible man what a what a
+58:58 what a mind on him and what a generosity
+59:01 of of sharing information in clear ways
+59:03 about mental health as he did in the
+59:05 four episode series on Mental Health
+59:06 here and he's been on other podcasts as
+59:08 well wrote A M marvelous book on trauma
+59:12 Paul defined trauma as some event that
+59:16 is aversive that changes the way that
+59:19 our nervous system works such that we
+59:22 function less well in the future it's
+59:24 not that every negative event
+59:27 every uh negative emotion Associated
+59:30 memory is trauma I think that's a a
+59:33 misconception um but there are things
+59:35 that happen to people um or that they
+59:37 observe happening to other people so
+59:40 there's you know first person trauma
+59:41 third person observational trauma Etc
+59:44 and these can be single events multiple
+59:46 events you know sadly this stuff happens
+59:49 um it can be neglect so sometimes it's
+59:51 the absence of an event right which
+59:53 becomes the traumatic event that
+59:54 fundamentally rewire some component of
+59:57 neur neural circuitry such that we don't
+60:00 function as well in terms of
+60:03 relationship to anything work food sex
+60:05 sleep relationships uh Baseline levels
+60:08 of emotionality and on and on so what is
+60:12 the relationship between sleep and
+60:14 post-traumatic stress disorder
+60:16 specifically I think some of what we've
+60:18 covered already certainly touches on
+60:20 this but PTSD seems to me that it it
+60:23 might be its own unique case
+60:27 it is because if you look at the
+60:29 diagnostic criteria for
+60:32 PTSD firstly you see sleep disturbance
+60:35 and as I said right at the top of this
+60:37 episode there is no major psychiatric
+60:40 disorder where there isn't some mention
+60:42 of sleep problems in its diagnostic
+60:44 criteria but something else was
+60:46 intriguing about PTSD that compelled me
+60:49 to think about it and then create a
+60:52 theory around it it's not just sleep
+60:55 problems it's also
+60:58 nightmares and specifically repetitive
+61:00 nightmares in fact repetitive nightmares
+61:03 form part of the diagnostic criteria for
+61:06 you to receive a diagnosis of PTSD
+61:09 that's how reliable they
+61:11 are and as I thought more about this
+61:14 model of overnight therapy this notion
+61:17 that sleep and particularly REM sleep
+61:19 provides a form of emotional first
+61:23 aid PTSD stood out to me as something
+61:26 think that I had to return to to explain
+61:29 why because if you think about PTSD and
+61:34 a veteran it is the perfect example of
+61:38 the process that I described of
+61:41 emotional deep potentiation
+61:44 failing because what I started to
+61:46 realize is that in PTSD there is this
+61:49 trauma
+61:50 experience and then perhaps what's
+61:52 happening is that sleep the brain goes
+61:56 back to sleep that night and says okay
+61:58 please do your elegant trick of
+62:00 stripping away the emotion from the
+62:02 memory and it fails so then what happens
+62:05 the next night the brain comes back and
+62:06 says I'm sorry but I still got this very
+62:09 emotionally charged memory please do
+62:12 your elegant dissipation depotentiation
+62:15 of the emotion from memory and it fails
+62:17 again almost like this broken record
+62:19 that was so indicative of these
+62:22 repetitive
+62:23 nightmares and then when you looked at
+62:25 PTSD I told you that REM sleep is a time
+62:29 of this remarkable decrease in
+62:32 noradrenaline but if you look at PTSD
+62:35 patients they actually have heightened
+62:38 levels of neur adrenaline and also in
+62:41 the body adrenaline as well in sleep in
+62:45 sleep and also when you look just as a
+62:47 basil State as well so there's something
+62:51 not quite right with the noradrenaline
+62:53 story in REM sleep in PTSD patients so I
+62:58 had just published this paper and I was
+63:00 up um at a conference in I think it was
+63:04 Portland and I presented the theory that
+63:07 or the data that we had on healthy
+63:08 people and I put forward this theory of
+63:12 um of PTSD and then later that afternoon
+63:16 a psychiatrist came on uh the stage
+63:19 called Murray Raskin and he was working
+63:21 a lot with PTSD
+63:23 vets and he describe data which I
+63:27 couldn't believe it's one of those
+63:28 moments Andrew where you're at a
+63:30 scientific
+63:31 conference and I think it happens maybe
+63:34 once in a career if you're lucky all of
+63:36 the hers on the back of my neck stood on
+63:40 Sharp end because he was saying we've
+63:43 got this data and we don't quite
+63:45 understand it we've been treating our
+63:48 veterans for blood pressure for
+63:50 hypertension using a generic drug called
+63:53 prasin and prasin blocked
+63:56 the um adrenergic response in the body
+63:60 because you're trying to sort of Tamp
+64:02 down that sympathetic activation in the
+64:04 body beta blocker so it's an it's an
+64:07 alpha
+64:08 adrenergic antagonist not a beta blocker
+64:11 so it's not a beta blocker but it's
+64:12 blocking the adrenergic
+64:14 system and so and it's a you know it's a
+64:18 generic pretty cheap drug but it turns
+64:21 out that it crosses the blood brain
+64:22 barrier so it doesn't just stay within
+64:25 the body it goes up into the brain and
+64:27 he said we don't really understand it
+64:29 because I've been giving patients this
+64:31 medication and it works to a degree but
+64:33 something else happens they come into
+64:35 the clinic and they say Doc I'm not
+64:38 having those nightmares anymore they
+64:41 seem to have gone away and these
+64:43 patients seem to start to show signs of
+64:48 resolution so all of a sudden I had had
+64:52 a model a clinical model that was in
+64:54 search of data and he had data that was
+64:57 in search of a theoretical
+64:59 model I couldn't believe it because it's
+65:02 exactly what I would predict which is
+65:04 that if neur adrenaline is too high in
+65:06 PTSD you're not processing and stripping
+65:09 the emotion from the memory so it keeps
+65:11 coming back over and over like this
+65:13 repetitive nightmare but then if you
+65:16 block and help bring back down that
+65:19 level of neur adrenaline to that which
+65:20 would be seen in a normal healthy person
+65:23 in other words completely blocking it or
+65:26 all of a sudden the emotional memory
+65:27 gets the chance to be processed and you
+65:30 finally start to get symptom resolution
+65:32 so we couldn't believe it he flew down
+65:35 to Berkeley we spent several days
+65:37 together we went out to dinner we just
+65:39 could not stop talking he subsequently
+65:42 did some incredible work in this area
+65:44 and presin went on to become the um an
+65:48 FDA approved medication for PTSD and
+65:51 repetitive nightmares that was approved
+65:53 by the Veterans Administration Bravo and
+65:56 so no it's not me it's all all of his
+65:58 work no you can't no this to me is the
+66:01 uh scientific collaborative um
+66:03 conceptual equivalent of the old rees's
+66:06 um peanut butter cup commercials for
+66:08 those of us old enough to remember it's
+66:10 two people running toward one another on
+66:12 the beach one with a jar of peanut
+66:13 butter one with a with a piece with a
+66:15 bar of chocolate and then they crash
+66:16 into one another and then they both you
+66:18 know share in the Delight of the the
+66:20 chocolate peanut butter combination
+66:22 which is an amazing combination um but
+66:25 here a far more um important example uh
+66:29 because it's led to a clinical relief in
+66:31 in patients with PTSD um so I'm not
+66:34 making light of that at all but um this
+66:37 is one of the reasons to go to
+66:38 Scientific meetings seriously this is
+66:40 one of the reasons why scientists need
+66:42 to talk this is one of the reasons to do
+66:43 podcasts is it is it uh Fosters
+66:46 hybridization of ideas which um is
+66:49 Central to to new discoveries um and in
+66:51 this case a clinical Discovery I I have
+66:54 a question about um this notion of
+66:57 blocking norepinephrine um in the brain
+66:59 and body um you know on the one hand it
+67:03 seems that during rapid eye movement
+67:05 sleep we know we're paralyzed um or we
+67:09 are paralyzed that's a fact of rapid eye
+67:10 movement sleep the um the brain is
+67:14 recalling memories often in in great
+67:16 detail sometimes through symbolic
+67:18 representation SpaceTime is disrupted
+67:21 it's either faster slower so because
+67:23 you're dreaming um and
+67:27 it seems that there's something powerful
+67:28 about being able to replay the
+67:30 memories and yet divorce them from
+67:33 certain
+67:34 neurochemical uh release in the brain
+67:37 and body to essentially uncouple them
+67:39 and then to me it makes perfect sense
+67:41 why taking a a drug that would reduce
+67:43 the amount of sympathetic arousal in
+67:45 sleep would help especially PTSD because
+67:47 you said with PTSD sort of an invasion
+67:51 of the noradrenaline response into rapid
+67:54 ey Moon sleep that is inappropriate so
+67:56 does that mean that rapid eye movement
+67:58 sleep in people with PTSD is not truly
+68:01 rapid eye movement sleep it's as if it's
+68:02 been abolished and replaced with
+68:04 something that's kind of pseudo waking
+68:06 stress invaded you know it's like a
+68:09 zombie REM um and it's not good is that
+68:13 is that is that correct it seems to be
+68:15 an and you can look at this in terms of
+68:17 the electrical activity of REM sleep the
+68:20 electrical brain waves of R sleep in
+68:22 these patients and you're right it
+68:23 doesn't seem to be of the same
+68:24 electrical quality but what was
+68:26 interesting in Marie Raskin studies when
+68:29 he started to treat patients with the
+68:31 pricin and Tamp down that
+68:34 noradrenaline one of the other things
+68:36 that returned back to normality was not
+68:39 just that the symptoms dissipated their
+68:42 REM sleep started to return with a
+68:45 greater amount and so I think it fits
+68:49 very well with this notion that whatever
+68:51 REM sleep that was going on may not
+68:54 necessarily have been electrical or
+68:56 neurochemically identical to normative
+68:59 REM sleep but when you assisted the
+69:02 system with a chemical to bring it back
+69:04 into normality REM sleep was gifted back
+69:08 to the brain and emotional resolution
+69:10 started to unfold now I should note that
+69:13 there have been um a number of studies
+69:15 that have replicated the finding some
+69:17 Studies have not though and so we still
+69:19 need to understand exactly why this is
+69:21 the case and there are other therapies
+69:24 that we'll probably discuss in a later
+69:25 episode on dreaming that are as if not
+69:28 more effective than that drug therapy
+69:31 for repetitive nightmares that is a
+69:34 psychological intervention rather than a
+69:37 pharmacological intervention and that
+69:38 seems to be very effective too in 2017
+69:43 as my laboratory was starting to explore
+69:45 some studies on humans on fear and
+69:47 Trauma I visited a a trauma Addiction
+69:50 Center on the East Coast um the guy who
+69:52 runs it will be a guest on this podcast
+69:54 in the future
+69:56 an amazingly talented uh trauma and
+69:58 addiction therapist by the name of Ryan
+70:00 Suave and there it
+70:02 was that I learned about Yoga Nidra
+70:05 non-sleep deep rest and here's why they
+70:08 were taking heroin addicts gambling
+70:10 addicts sex addicts alcoholics people
+70:13 with what they're call behavioral
+70:14 process addictions and substance abuse
+70:16 addictions um and every morning after
+70:19 they woke up the first thing that they
+70:22 would do was 1 hour of non-sleep deep
+70:26 bre you know placing people into this
+70:27 linal state and I asked why and um and
+70:31 Ryan said this is especially important
+70:33 to do with um addicts when they arrive
+70:35 in inpatient recovery in the first week
+70:38 and um even more so in the first three
+70:40 days because typically they are badly
+70:42 sleep
+70:43 deprived and in addition to that many of
+70:45 them are just not good at getting and
+70:47 staying asleep at night without the use
+70:50 of pharmacology or in some cases their
+70:53 behavioral addictions depending on what
+70:55 it what it was
+70:56 and so it was a a kind of a
+70:58 self-directed relaxation training of
+71:00 sorts uh first thing in the morning that
+71:02 in addition um perhaps could compensate
+71:06 partially for some of the sleep
+71:07 deprivation that they no doubt were
+71:08 experiencing when they arrived it's also
+71:10 novel environment and sleeping novel
+71:13 environments can be challenging so uh
+71:15 there is as far as I know no uh
+71:19 randomized control Trials of of this
+71:20 practice uh yet but there are a good
+71:23 number of um clinics and treatment
+71:25 centers that are now employing non-sleep
+71:28 deep breast AKA Yoga Nidra um for 30
+71:31 minutes to an hour first thing upon
+71:33 waking um as one of the you know core
+71:37 components of treatment for helping
+71:38 people get and stay sober I think it's
+71:41 absolutely fascinating because that
+71:44 morning time period as well can be for
+71:47 those who are struggling with sleep
+71:49 especially difficult and you and I have
+71:50 spoken on this podcast series about sort
+71:54 of Awakening at night or later in the
+71:56 morning when you really want to be
+71:58 asleep and it's just a struggle to get
+71:60 back and as you noted there he was
+72:03 saying they often come in underslept and
+72:06 my suspicion is that they're probably
+72:08 getting sleep at the front end in part
+72:10 because they're heavily medicated but
+72:13 self-medicating in terms of helping
+72:15 their sleep but then of course because
+72:17 they are asleep they can't continue to
+72:19 medicate so which part of sleep is
+72:21 fragile it's those morning hours and
+72:24 therefore if you have something that is
+72:25 a compensatory tool that is not going to
+72:28 be the trigger of saying just get back
+72:30 into bed get under those sheets and
+72:31 sleep you know sleep doesn't work like
+72:34 that sleep is not something that we do
+72:37 sleep is something that arrives to us
+72:40 with us and if it's not you can't force
+72:43 it and it's not it's a little bit like
+72:46 someone's name in fact quite the
+72:47 opposite that the harder you try to
+72:49 remember the further you push sleep away
+72:52 and when you stop it all of a sudden
+72:53 comes back but I love this idea of
+72:56 inserting something like that as a
+72:58 compensatory tool and that's why I think
+73:01 you and I have discussed um openly here
+73:03 in fact on this series at some point
+73:05 we're going to collaborate and we're
+73:07 going to look to see exactly what is
+73:10 happening electrically at High Fidelity
+73:13 mapping inside of the brain when we are
+73:16 going through these linal states and
+73:18 what is the benefit of that is it a very
+73:21 similar benefit for sleep and it's
+73:24 fascinating because it's Poss possible
+73:26 that what we find at the level of the
+73:28 brain is that it's not sleep like it's
+73:30 something else like maybe it's just a
+73:33 lional state like and what's also
+73:36 interesting is that it provides
+73:37 seemingly many of the benefits of sleep
+73:41 but it's not sleep in other words you
+73:43 can arrive at the same destination of
+73:46 mental and physical health through two
+73:49 different routs one thing called Sleep
+73:51 one thing called these lional states or
+73:54 they both op operate on the same Highway
+73:57 in terms of mechanistic transaction
+73:59 benefits there's so much that we
+74:01 need we could stay here all all night
+74:04 and all day hopefully not all night well
+74:06 well we will absolutely do those studies
+74:09 and um because I think that people are
+74:10 in desperate need of zero cost tools to
+74:14 try and um access the the the
+74:18 replenishment and Recovery that comes
+74:19 from sleep and when sleep is available
+74:22 to us when we can access it that's going
+74:24 to be the best option there's no
+74:25 question but then some of these tools um
+74:27 in theory and in practice provide a a
+74:30 portal to get better at sleeping as well
+74:33 so I was going to say one of the other
+74:34 things I I'd be fascinated for us to do
+74:36 is not just look at that model of what
+74:38 happens in the morning but can we use
+74:41 that for people who have the opposite
+74:43 insomnia problem which is that I can't
+74:45 fall asleep and we spoke about this in a
+74:47 previous episode of tools and techniques
+74:49 and methods to help you fall asleep
+74:52 could this be one of them where you just
+74:55 start to help move yourself into this
+74:58 Lial State you take the stress off one
+75:00 of the things I hear so much at the
+75:02 center when people come in and they say
+75:03 I've just I always struggle to sleep and
+75:06 you go into depth and it's because they
+75:09 their mind starts to roll it X through
+75:11 that anxiety of what I need to do and
+75:13 what I should do but also then the the
+75:16 later it gets and the the absent the
+75:19 Sleep becomes the more stress they get
+75:21 not just about the next day The more
+75:23 stress that they get about this thing
+75:25 called not being able to fall asleep and
+75:28 if there's something a practice that
+75:29 you've taught someone that says that's
+75:32 okay I know this place and I know this
+75:35 situation and there's a tool I have and
+75:39 it's
+75:40 called this ainal state and if you were
+75:44 to train people on that sort of that
+75:49 method is it a way that they finally can
+75:52 then cast themselves
+75:53 off and it's the it's the bridge not
+75:57 necessarily just between Despair and
+75:59 hope but the bridge between wakefulness
+76:01 and sleep so put it at the back end at
+76:04 the end of the day rather than the front
+76:06 end a lot for us to discover there and
+76:09 um you know at risk of of uh being
+76:12 hyperbolic I mean what what would be
+76:14 more useful than a zeroc cost
+76:16 non-pharmacologic tool for people to get
+76:19 um the rest and restoration they need
+76:21 and to get better at getting the
+76:23 ultimate form of rest and restoration
+76:25 which is sleep yeah and it you know I
+76:28 love the Paradox of it that non-sleep
+76:30 deep rest allows you to go into sleep
+76:34 deep rest right it is after all a
+76:37 transition or Lial State maybe this will
+76:39 become the the stage before stage one of
+76:41 sleep who knows who knows we Define off
+76:43 stage in criteria that's right okay so
+76:47 speaking of challenges sleeping because
+76:49 of one's concern AKA anxiety about the
+76:53 importance of sleep what about the
+76:56 relationship between sleep and anxiety
+76:58 meaning many people in the world
+77:01 experience low-level anxiety or have a
+77:03 low threshold to what could be a
+77:06 full-blown anxiety or panic attack but
+77:08 more often than not is this feeling of
+77:11 being tired and wired or um having a a
+77:15 quick uh you know prepulse startle as we
+77:17 call it in our business a nerd speak for
+77:20 um you know kind of a reactive um to
+77:23 input anxiety and I don't think there's
+77:26 any clean definition between anxiety
+77:29 stress um and PTSD these run along a
+77:32 Continuum and they PSD is an anxiety
+77:35 disorder it's one of many right they
+77:36 these things braid together in a way
+77:38 that it would be a waste of our time to
+77:40 try and disentangle those um but many
+77:42 people have anxiety that is anywhere
+77:45 from minor to debilitating um but that
+77:47 is separate from PTSD although people
+77:49 with PTSD can have
+77:51 anxiety so what do we know about the
+77:54 relationship between
+77:56 sleep and anxiety and perhaps we could
+77:58 frame this in the context of the
+78:01 qqr you know um I'll just toss out a
+78:05 question that perhaps highlights what I
+78:06 mean is it possible that somebody's
+78:08 getting eight hours of sleep a night
+78:10 which for them meets their quantity
+78:12 requirement in the um the quality
+78:16 is relatively high but it's not as high
+78:19 as it could be because the regularity
+78:20 and timing of their sleep isn't great is
+78:23 that person going to be more prone to
+78:25 anxiety than somebody who's really
+78:26 matched to their chronotype and is still
+78:28 getting enough sleep no one's done the
+78:31 head-to-head comparison where you kind
+78:33 of do the how I going do the Coke Pepsi
+78:37 Dr Pepper Sprite QQ RT challenge between
+78:41 all of those what we do know is that if
+78:43 you look at each one independently qqr T
+78:47 quantity quality regularity timing if
+78:49 any one of those is off it's very
+78:52 difficult not to see a coexisting anxiet
+78:55 disorder or increase in anxiety or a
+78:57 mood disorder and I think to me anxiety
+79:02 is part of that class of a broader class
+79:04 that I would call mood
+79:06 disorders it's relevant that we make
+79:08 that distinction at least in my eyes and
+79:11 I know some people may disagree because
+79:13 mood and anxiety are different than
+79:17 emotions and many of us Clump them
+79:19 together the way I think about the
+79:21 difference is the following time scale
+79:24 emot ions are short punctate events that
+79:28 usually last anywhere from seconds to
+79:31 too many minutes mood States however
+79:35 like anxiety or depression those operate
+79:39 on a slightly different time scale from
+79:42 minutes to hours to months to years and
+79:45 so it's very unlikely that we can
+79:48 experience an emotional reaction that
+79:51 from a sort of a chronometry point of
+79:54 view lack lasts for 2 years but you can
+79:57 certainly see someone who has a mood
+79:59 State abnormality of depression that
+80:02 lasts for several years or who has been
+80:04 chronically anxious for several years
+80:07 and I'll come back to why I think that
+80:09 distinction is is relevant for a second
+80:11 to your point though about the
+80:13 relationship with sleep here again it's
+80:15 a very strong bidirectional relationship
+80:18 and I would say that probably in the
+80:21 last eight or nine years we've been
+80:23 doing a considerable amount of work can
+80:25 sleep in anxiety rather than just sleep
+80:27 in basic emotional
+80:29 reactivity what we found is it's very
+80:32 strongly
+80:33 bidirectional that if you have anxiety
+80:36 it's very difficult to sleep and if you
+80:39 are having difficulty sleeping it's very
+80:43 likely that you will increase your
+80:45 anxiety but before we really unpacked
+80:49 that we started with a a very basic
+80:51 study similar to those we've described
+80:54 we took a group of people and we were
+80:55 very careful to make sure that they had
+80:58 um completely normative levels of
+80:60 anxiety they showed no signs of an
+81:02 anxiety related disorder and by the way
+81:04 anxiety disorders are it seems one of if
+81:08 not the most common of all psychiatric
+81:11 conditions just to put it in context for
+81:13 people listening and these individuals
+81:15 no signs of anxiety disorders whatsoever
+81:18 they were normative and then we had them
+81:21 go through a full night of sleep or we
+81:23 then sleep deprived them and the next
+81:27 day we were measuring their anxiety and
+81:30 in those people who were sleep deprived
+81:32 we were actually measuring the level of
+81:34 anxiety every hour so we could almost
+81:37 get this timelapse photography of what
+81:40 happened to the anxiety state as it
+81:42 unfolded across the sleep deprivation
+81:44 period it wasn't a linear response that
+81:48 the more and more hours that you were
+81:50 awake Beyond
+81:52 16 the more exponential
+81:55 that rise in anxiety became so it wasn't
+81:59 simply a linear dose response curve it
+82:01 was an exponential meaning that there
+82:03 was this hockey shaped swing up and in
+82:06 fact by the next morning compared to
+82:08 when you'd had a full night of sleep
+82:11 those individuals were so anxious that
+82:14 almost 50% of the participants in that
+82:17 group who had no signs of anxiety before
+82:20 had a level of anxiety that was so
+82:23 strong that they would reach the
+82:25 diagnostic threshold for having an
+82:27 anxiety disorder and that was simply by
+82:30 way of the absence of
+82:33 sleep but again that brought me back to
+82:36 this notion of this is a good
+82:39 experimental tool for us scientists to
+82:42 understand what is the benefit of sleep
+82:44 when it's present and the absence of
+82:45 sleep when it's not by taking sleep
+82:47 completely out of the equation by way of
+82:49 total deprivation but of course that's
+82:51 not real life so we did a slightly
+82:53 different study
+82:56 here what we did was we tracked
+82:57 individuals essentially in the wild as
+82:59 it were just going about their daily
+83:01 lives and we had different sleep
+83:03 tracking monitor uh monitoring equipment
+83:05 on them so we were tracking their sleep
+83:08 from one night to the next to the next
+83:10 to the next and from one day to the next
+83:12 to the next we were tracking their level
+83:14 of anxiety and what we found here was
+83:18 that even small perturbations in their
+83:21 sleep from one night to the next to the
+83:24 next
+83:25 accurately predicted the increase or
+83:28 decrease in their anxiety from one day
+83:31 to the next to the next what was the
+83:34 critical ingredient here well in the
+83:36 first experiment I'd essentially
+83:38 manipulated both quantity and quality
+83:41 the two qqs of the qqr had removed the
+83:45 quantity of sleep and also they had no
+83:47 quality of sleep why because they had no
+83:49 quantity of sleep but when we looked at
+83:52 that day to day to day night to night
+83:54 toight study it wasn't quantity that was
+83:58 the best predictor it wasn't shortening
+84:01 of quantity that determined next day
+84:04 increases in anxiety it was quality the
+84:06 worse the quality was night to night to
+84:09 night the worse their anxiety
+84:11 became so that started to lead us to
+84:14 think a lot more about what is it
+84:16 regarding the quality of sleep that
+84:19 seemed to offer when it was present what
+84:22 I would describe as an angio itic
+84:25 benefit in other words it's lessening
+84:27 anxiety a lack of sleep is an anxiogenic
+84:30 it's going to produce anxiety what in
+84:33 sleep is
+84:35 anxiolytic we started off with a
+84:37 hypothesis that was profoundly incorrect
+84:40 we thought well for emotions which are
+84:42 these short bursts of um of affective
+84:46 state it was REM sleep that seemed to be
+84:49 the Principal ingredient well wouldn't
+84:51 that be the case for mood States well
+84:54 here with anxiet it wasn't it was deep
+84:56 non-rm sleep and we couldn't get away
+84:58 from it and so what we found was that
+85:00 when we looked at the sleep in the
+85:02 laboratory and asked what was predictive
+85:06 from the night before so you measure
+85:07 your anxiety the night before and then
+85:09 we measure it the next morning and
+85:11 basically we calculate a change score
+85:14 has your anxiety the next morning
+85:15 increased stayed the same or decreased
+85:17 and then we correlate that with the
+85:19 different stages and what we found was
+85:21 that the electrical quality of your deep
+85:26 nonrem sleep was very much
+85:30 predictive of your dissipation of
+85:33 anxiety
+85:35 overnight and this helped me realize
+85:37 gosh it's much more complex these are
+85:39 beautiful surprises you get from
+85:40 research when you you have like you have
+85:43 this hypothesis and you look at you see
+85:45 REM sleep no signal of predictive
+85:47 relationship with anxiety and I say of
+85:50 course because I'm idiotic rerun the
+85:53 analysis just go back to Raw data and
+85:56 you know the r sleep signal was so
+85:58 strong rerun the analysis and you get
+86:02 exactly the same result it's deep non-rm
+86:04 sleep great okay then what is that deep
+86:07 non-rm sleep doing to help dissipate the
+86:10 anxiety but here again was a commonality
+86:13 with emotion what we found is that the
+86:15 greater the amount of Deep non-rm Sleep
+86:18 the greater the re-engagement of your
+86:21 frontal lobe was the next day and that
+86:24 was predicting the dissipation of your
+86:27 anxiety the next morning so we really
+86:31 started to understand this sort of
+86:33 critical bidirectional relationship but
+86:35 it was a very complex one that yes
+86:38 anxiety can disrupt your sleep and yes
+86:41 disrupted sleep can predict your next
+86:44 day anxiety but it wasn't the same stage
+86:47 of sleep that we thought before it was
+86:50 the the opposite it was deep non-rm
+86:52 sleep what we've come to realize is that
+86:54 deep nonr sleep in part seems to be
+86:58 almost shifting you from that
+87:00 sympathetic State over to the
+87:03 parasympathetic state it seems to engage
+87:06 that nice rest and digest it seems to
+87:10 reduce your heart rate it seems to drop
+87:13 levels of cortisol and we think that
+87:16 perhaps is a resetting brain body
+87:19 literally an embodied mechanism by way
+87:22 of Deep non-r Sleep helping you just
+87:25 relieve that anxiety pressure so it does
+87:29 come back to your question which is yes
+87:31 quantity if I manipulated quality if I
+87:34 manipulated regularity or timing
+87:37 manipulate any one of those I can change
+87:38 your anxiety but the story coming
+87:40 through here if anything was that it
+87:42 wasn't quantity it was quality I told
+87:45 you that from one night to the next to
+87:47 the next the quality of your sleep that
+87:50 we were measuring was predictive of your
+87:53 anxiety and then when we bring you into
+87:55 the laboratory and we look at the
+87:56 electrical activity of your brain I also
+87:59 mentioned in that episode on the first
+88:02 episode another way we measure quality
+88:04 is not just subjectively what's going on
+88:07 or objectively what is the efficiency of
+88:09 your sleep is it filled with lots of
+88:11 Awakenings which was the measure that we
+88:12 used in the day-to-day study and night
+88:14 to night study but we looked at the
+88:16 electrical quality of your sleep once
+88:18 again it was quality that was predicting
+88:20 it it's something about getting good
+88:23 continuous sleep that is replete with
+88:27 this deep non-rem electrical brain
+88:29 activity that provides an angiolytic
+88:32 benefit to your brain the next day and I
+88:35 think it's strategic CU so many of us
+88:37 deal with
+88:38 anxiety and some of us would prefer not
+88:41 to necessarily be on medication or even
+88:43 look to that well here again is a
+88:45 strategic tool think about your sleep it
+88:49 really does seem to be a buffer for
+88:51 anxiety along those lines maybe you can
+88:54 just recap a few of the things covered
+88:56 in previous episodes that are known to
+88:58 improve the quality and quantity of Deep
+89:02 nonm Sleep
+89:04 um I can think of a couple but I'm
+89:07 you're the expert here um not rush to
+89:10 judgment on that one well I think it's
+89:12 an established fact uh which is why
+89:13 you're here um so let's
+89:16 um perhaps list a few of those off in
+89:19 the domains of you know exercise
+89:21 temperature Etc what what what would you
+89:23 place in that you know is there top
+89:24 three like three greatest hits for uh
+89:27 for improving deep non-rem sleep for uh
+89:31 because of its important relationship to
+89:34 anxiety management or reducing anxiety I
+89:37 think there are the first thing I would
+89:39 tell you is that regularity is going to
+89:42 be key here when you are giving your
+89:44 brain the signals of regularity it
+89:47 understands exactly how to instigate
+89:50 that that deep sleep and that's one of
+89:53 the two qualitative measures of sleep
+89:57 that I spoke about so QQ the quality the
+89:59 second Q I spoke about it's regarding
+90:02 the continuity of your sleep and the
+90:04 electrical quality of your sleep
+90:06 regularity is probably best for the
+90:09 continuity of your sleep if you're very
+90:12 irregular with the timing of your sleep
+90:15 your brain almost doesn't know you know
+90:17 are we on are We off are we on and we
+90:18 off and your sleep can become quite
+90:21 fragmented because it's confused based
+90:23 on regularity when you give it
+90:25 regularity sleep starts to become more
+90:28 stable more stable means that it's less
+90:31 likely to be littered with Awakenings
+90:33 meaning that it's better quality of
+90:35 sleep in terms of electrical quality of
+90:38 sleep we did mention this um in a prior
+90:41 episode when we spoke about sort of food
+90:43 and exercise exercise seems to be one of
+90:46 those things that's very good at
+90:47 improving the quality of your deep sleep
+90:50 and here I'm talking about the
+90:52 electrical quality of your deep sleep
+90:56 try to make sure that you're physically
+90:58 active to a degree and and I think this
+91:01 is a protocol and I think it's a
+91:02 meaningful protocol but to go so to the
+91:05 extreme where I would to say you need to
+91:07 do at least 32 and a half minutes on a
+91:10 spin bike at this wattage or you know we
+91:13 can't prescribe quite at that point you
+91:15 know scientific prescription not MediCal
+91:17 and so I would say exercise is one then
+91:20 we spoke about another which was
+91:21 temperature and we said that getting
+91:24 your bedroom cool seems to be a way to
+91:27 promote the increase in deep sleep so
+91:30 these are two dos which is get regular
+91:34 get cool the don'ts we've already spoken
+91:38 a little bit about too one of the things
+91:40 that I probably didn't mention enough
+91:41 with alcohol not only does it seem to
+91:45 compromise your rapid eye movement sleep
+91:48 but it will fragment your sleep it will
+91:50 make your sleep more unstable and an
+91:53 indirect consequence of that is alcohol
+91:56 is going to be in highest concentrations
+91:58 in your system after drinking in the
+92:00 evening with sleep in the first four to
+92:03 5 hours now that depends on how quickly
+92:05 you metabolize it and how much you've
+92:06 had but let's assume some degree of
+92:08 standardization in other words I said
+92:10 that alcohol will not just block your M
+92:13 sleep it will fragment your sleep makes
+92:14 your sleep more vulnerable to you waking
+92:16 up well you're especially vulnerable in
+92:19 the first four or so hours because
+92:21 that's when alcohol concentration is
+92:23 highest in your system and therefore the
+92:25 first 4 hours can also fall prey to the
+92:28 greatest culling of your sleep quality
+92:32 and if you're removing or restricting
+92:35 some of that quality in the first four
+92:36 hours what type of sleep are you
+92:38 principally restricting you're
+92:40 restricting deep sleep because we've
+92:41 said deep sleep comes in the first half
+92:43 dream sleep REM sleep in the second half
+92:46 so don'ts would be try to stay away from
+92:50 you know excessive alcohol in the
+92:52 evening we also know that Al alcohol is
+92:54 associated
+92:56 with longer term chronic anxiety and the
+93:00 tragedy is that it's often used as a way
+93:03 to blunt the anxiety because alcohol is
+93:06 a sedative and it can help just
+93:09 alleviate take you know take the edge
+93:11 off but it's a short-term quote unquote
+93:14 win for a long-term loss because overall
+93:16 it will increase anxiety levels so I
+93:18 would say those are some dos and perhaps
+93:21 a don't if you want to try to optimize
+93:23 your sleep quality quality including the
+93:25 Integrity of your sleep and also the
+93:27 electrical quality of your sleep
+93:30 terrific I think um because so many
+93:32 people struggle with anxiety ranging
+93:34 from mild to severe anxiety the tips you
+93:37 just provided are going to be immensely
+93:40 beneficial and in addition to that the
+93:42 previous four episodes that we've
+93:44 recorded for this series each and all
+93:47 include tools that is protocols for
+93:50 improving the Q qrt aspects of sleep so
+93:54 um all the more reason for people to uh
+93:57 dig into those and and to glean the the
+93:59 gems that you've laid out for people
+94:01 because they're they really are very
+94:03 actionable and um you know most all
+94:06 perhaps even all of the tools that we've
+94:08 discussed in those episodes are zero
+94:10 cost they require a little bit of time
+94:11 investment some um thought and
+94:14 consideration but they're not really
+94:16 that difficult to implement they just
+94:18 require a little bit of um being one's
+94:21 own scientist of self and being your own
+94:24 own Corner when it comes to sleep and
+94:26 another lowcost method that we um
+94:28 mentioned was not just temperature in
+94:30 terms of keeping your room cool but warm
+94:33 bath or shower before bed I mentioned
+94:37 improved sleep but one of the things
+94:38 that improves most is deep non-rm sleep
+94:41 so there's another technique get your
+94:43 room cool to go into but warm up to cool
+94:47 down to fall asleep which then keeps you
+94:50 cool so that you stay asleep and you'll
+94:52 get more deep sleep very
+94:56 fantastic although it's a terribly um uh
+95:00 unhappy
+95:02 topic suicide is a is an important topic
+95:05 for us to to cover here um you know I
+95:07 can think of few things more tragic than
+95:10 suicide um and yet sadly it U it
+95:14 accompanies certain uh psychiatric
+95:17 conditions I think um people with manic
+95:19 bipolar have a 20 to 30 times greater um
+95:23 probability of suicide than others but
+95:26 you know suicide accompanies major
+95:28 depression anxiety PTSD you know again
+95:31 it's it's um a tough topic to to get
+95:34 into um but an important one to get into
+95:37 what is the relationship between
+95:39 suicidality and sleep um and I suppose
+95:43 we could look at this from the
+95:44 perspective of to what degree does sleep
+95:48 deprivation um correlate with suicide or
+95:50 attempted suicides and what sort of inoc
+95:54 ulatory effects does um sleep provide
+95:56 towards
+95:57 suicide unfortunately we don't know much
+95:60 about the second part of the question
+96:01 which is how can sleep be used as a risk
+96:05 mitigating tool when you know that there
+96:08 is the risk of suicide in place um
+96:11 there's been a number of people who are
+96:13 doing this work including my colleague
+96:14 Allison Harvey again at uh the
+96:16 University of uh of California Berkeley
+96:19 and Sher Johnson who's also there too I
+96:21 would say though that the first question
+96:23 is is quite answerable which is what do
+96:26 we know firstly about how a lack of
+96:28 sleep can impact suicide some of the
+96:31 earliest data that we found were
+96:33 associational relationships what we
+96:35 found is that short sleep or poor
+96:38 quality of sleep predicted three things
+96:41 it
+96:42 predicted suicidal ideation meaning that
+96:46 you had thoughts of
+96:48 suicide bad sleep seemed to predict
+96:51 suicide attempts and then tragically
+96:54 more recent data a lack of sleep
+96:57 predicts suicide
+96:60 completion and what makes me think more
+97:02 causely about it and we've been trying
+97:03 to get some grants and we've failed to
+97:05 do so so far to do more of this work
+97:08 because I'm I'm just so compelled by it
+97:10 and you're right it's one of the most
+97:12 tragic
+97:14 situations those sleep relationships
+97:17 aren't simply happening at the same
+97:20 moment in time what I mean is that the
+97:22 sleep disturbance that we see
+97:25 precedes the onset of having suicidal
+97:29 thoughts it precedes the onset of
+97:32 suicide attempt and it precedes the
+97:35 suicide completion so what this has been
+97:39 teaching me is I've been looking at the
+97:40 data and we've looked at a little bit of
+97:41 our own data sleep disruption when it
+97:44 comes to suicide is almost the canary in
+97:47 the coal mine it's almost like a tragic
+97:50 crystal ball that when you see that
+97:53 sleep start starting to
+97:55 dismantle it is a foreshadowing sign of
+97:59 a very dark series of events that will
+98:03 unfold in other words could we now start
+98:06 to think and this is one of the things
+98:07 that we want to do is sleep a biomarker
+98:12 is sleep disruption I should say a
+98:14 biomarker for upcoming suicide risk
+98:17 before it begins the idea of finding a
+98:20 biomarker or collection of biomarkers
+98:23 for SU side I think is one of the more
+98:25 important missions of Neuroscience Ai
+98:27 and mental health uh generally there's a
+98:30 brilliant young researcher up at the
+98:32 University of Washington named Sam
+98:33 golden he's um spent a lot of his career
+98:37 studying animal models of um aggression
+98:41 um and rage um and of course some forms
+98:45 of suicide are thought to be forms of
+98:48 self-directed aggression and rage it
+98:50 makes sense um some forms of suicide
+98:52 perhaps are different I don't think we
+98:55 quite understand what suicide represents
+98:58 in the brain just yet and I think
+98:60 they're having spoken to Paul kti and
+99:02 and others about suicide um it's clear
+99:06 that there are unfortunately many paths
+99:09 to Suicide there's in one brain State
+99:11 nonetheless um Sam's laboratory has been
+99:14 developing tools that help people with
+99:18 Suicidal Tendencies or people who have
+99:22 had suicidal ideation or plans in the
+99:25 past um with these AI based tools where
+99:28 it detects changes in their
+99:31 voice in their sleep patterns and in a
+99:35 few other metrics that I don't recall
+99:37 that together become very good
+99:39 predictors of um later suicidal ideation
+99:42 so the idea here is that um people who
+99:45 are prone to Suicide um often don't
+99:48 realize that they're drifting that way
+99:50 until it can sadly be too late so um
+99:54 the point here is uh a biomarkers are
+99:57 key B these biomarkers are being
+99:59 developed uh C AI is critical but that
+100:02 according to Sam um changes in sleep
+100:05 patterns is absolutely Central to these
+100:08 algorithms for allowing people to detect
+100:11 their own um potential for suicide I
+100:14 think it's it's critical and we've
+100:15 thought about this when we started to
+100:16 see these sleep signals that were
+100:18 preemptive that were almost precognitive
+100:21 in the sense of of prediction
+100:24 occurred to me that we're at the stage
+100:27 of
+100:27 technological
+100:29 Evolution that if we get consent to many
+100:32 individuals who become
+100:35 suicidal are they are interested in some
+100:38 degree of
+100:40 support and we often but of course some
+100:43 people will just recoil and go into
+100:46 themselves and that's that's when things
+100:48 can get very problematic as well but it
+100:51 would require some degree of consenting
+100:53 that if you have a history of suicide
+100:57 adiation in the past what if you were to
+100:60 be able to consent and say I would like
+101:02 to risk mitigate and you have a wearable
+101:05 like a watch and that watch is connected
+101:09 to your phone and there is a signal that
+101:11 can come from your watch that dials a
+101:14 series of phone numbers in order of
+101:16 preference and when your watch starts to
+101:19 detect that your sleep has this one the
+101:23 things we really want to understand is
+101:25 what is the specific signature of sleep
+101:28 abnormalities it's not just that your
+101:30 sleep gets short but is it that your
+101:33 sleep gets long and then short and then
+101:35 long and then short but it constantly
+101:37 has poor quality of sleep and the
+101:39 regularity is all over the place but the
+101:41 chronotype timing is still in place what
+101:45 sort of specific pattern of those things
+101:49 is the Hallmark that is most predictive
+101:51 of suicide let's say that I can come up
+101:54 with that algorithm finally and then we
+101:56 can implement it into a watch or a
+101:59 tracking device of some sort and when it
+102:02 starts to see that pattern it's
+102:04 constantly pattern matching and it
+102:06 starts to see that across whatever
+102:08 number of days we say if you see this
+102:10 across six nights or across 13 nights
+102:15 this is serious it then triggers that
+102:19 phone to send a message to those
+102:22 individuals who the designated support
+102:25 carers and those people then reach out
+102:28 and start to say how are you doing would
+102:31 you like to have a phone call can I come
+102:33 over can I make you some food and I'd
+102:37 love to have a chat with you can you
+102:39 find a way to bootstrap a condition
+102:41 where you constantly then otherwise
+102:43 become asocial or antisocial and lose
+102:47 all support network so that would be the
+102:50 the sort of the grandiose idea the other
+102:53 thing that's very interesting is that we
+102:55 could measure their activity and their
+102:57 wakefulness at night and the reason I
+102:60 bring this up is some great work by
+103:02 Michael peus and U Michael grandner
+103:05 who've looked at
+103:07 suicide um both attempts and suicide
+103:10 completion across the 24-hour period
+103:13 it's not constant it's not that you see
+103:17 suicide ideation and suicide attempts
+103:19 and completion in a distributed manner
+103:23 equally across the 24-hour period when
+103:25 do they principally occur they occur in
+103:28 the late middle of the night and there's
+103:31 this almost a four to five hour period
+103:34 you know somewhere on average and again
+103:36 it's just an average somewhere between
+103:38 let's say 1 a.m. and 4 a.m. which it
+103:42 turns out to be right at the lowest dip
+103:44 of your Cadian Rhythm and it could be
+103:46 Cadian Rhythm but I also think that
+103:48 there's something about of course the
+103:51 night ESS when no one else is around
+103:53 around and it is just you bad point
+103:56 number one second as we've spoken about
+103:59 before on this episode negative thoughts
+104:03 are 10 times worse in the darkness of
+104:07 night than they are in the light of
+104:11 day and third at that point if you're
+104:15 awake you're not asleep and we know
+104:18 sleep is providing this balast to your
+104:21 mental health so on all three of those
+104:24 counts you see this very strong spike in
+104:28 suicide ideation suicide attempt and
+104:31 also suicide completion in this
+104:34 bewitching hour in the middle of the
+104:36 night there's a final piece in the
+104:38 suicide story though that is only just
+104:40 emerging if you are not getting
+104:42 sufficient sleep you are somewhere
+104:45 between two to three times more likely
+104:48 to go into that suicidal state which is
+104:52 a very significant number however when
+104:55 people started to measure another factor
+104:59 of sleep and particularly dream sleep
+105:02 which was the dream content itself it
+105:06 became even more predictive and we've
+105:07 not really seen this very much in
+105:09 psychiatric conditions but what they
+105:11 found was that instead of using your
+105:14 sleep disruption or your lack of sleep
+105:16 as a predictor of your suicide risk we
+105:19 use nightmares as a predictor of your
+105:21 suicide risk that predictive value that
+105:25 risk went from about two to three times
+105:27 more likely to somewhere between 5 to8
+105:31 times more likely there is something
+105:35 special going on with bad dreams and
+105:38 specifically nightmares that is even
+105:41 more predictive than this physiological
+105:45 thing that we call Sleep itself and
+105:47 we'll probably come on to maybe some of
+105:49 the reasons why dreaming and
+105:51 particularly nightmares in the next
+105:53 episode on dreaming could explain
+105:56 exactly why that is but it's a new
+105:58 finding I don't think we can say much
+105:60 more about it now but it is one of the
+106:03 most I think novel findings in the
+106:05 psychiatric sleep story that now dreams
+106:09 have come above and beyond simply sleep
+106:12 itself as a predictor of mental illness
+106:15 and specifically a form that will take
+106:17 your life tragically very
+106:20 quickly when I think about depression
+106:24 I immediately associate that with
+106:26 excessive amounts of
+106:28 sleep after all it's called depression
+106:32 but what is the real link between major
+106:35 depression which is you know the
+106:38 classical um you know signs of you know
+106:41 mala's um one of the Hallmark features
+106:43 also being a uh a lack of optimism about
+106:48 the future or Andor ability to sense
+106:52 into the future that's what it's not the
+106:53 only criteria um when Dr Carl daero the
+106:57 great neuroscientist that he is was on
+106:60 this podcast and of course he's also a
+107:02 practicing clinical psychiatrist I when
+107:05 we were talking about depression he
+107:06 mentioned that another Hallmark of major
+107:09 depression is people waking up at 2: or
+107:11 3:00 a.m. and not being able to fall
+107:13 back asleep um this just seems like a
+107:15 recipe for disaster all around um that
+107:19 the very condition that you're trying to
+107:21 perhaps amarate with additional sleep is
+107:25 preventing you from sleeping it's like I
+107:27 couldn't imagine very cruel is a whole a
+107:29 whole lot of things more diabolical um
+107:32 in terms of the sleep sleep science so
+107:34 what's the relationship between sleep
+107:35 and depression and how how should one um
+107:38 untangle that like seemingly gordi and
+107:41 not it
+107:43 is like the other conditions
+107:46 bidirectional that depression can
+107:49 disrupt sleep very much and disrupted
+107:52 sleep can trigger depression depression
+107:54 is interesting by the way some people
+107:56 have conceptualized it as being
+107:58 different to anxiety based in some ways
+108:01 on memory which is that when you think
+108:04 about anxiety people consider anxiety a
+108:07 disorder of the future that you are
+108:10 constantly worried about what's coming
+108:13 up in the future I I didn't do this
+108:15 today so I need to do that tomorrow and
+108:17 then I've got that other thing next week
+108:19 or I'm fearful of going out to see them
+108:22 tomorrow I just I'm fearful of taking
+108:24 that flight tomorrow it seems to be so
+108:27 much about prospective future whereas
+108:31 other people have suggested depression
+108:33 is the opposite it's about rumination of
+108:36 the past I went through this event I had
+108:39 this bereavement I had this painful
+108:41 divorce I just can't get over my past
+108:46 now I don't necessarily know if that's
+108:48 entirely true but it it is interesting
+108:52 in the sense that both of those abnormal
+108:56 prospection worry of the future and
+108:59 abnormal
+109:01 retrospection sort of ruminating on the
+109:03 past seem to disrupt sleep before um you
+109:08 continue I just wanted to drill into
+109:10 that that idea just a little bit because
+109:11 I think it's a really interesting one
+109:13 worth exploring again I'm no
+109:15 psychiatrist but I have heard and I've
+109:18 experienced the I've had a depression I
+109:21 think it's my understanding is it's
+109:22 normal for um people to experience a
+109:25 major depressive episode at some point
+109:27 in their lives could be situationally
+109:29 triggered or not but that um for others
+109:34 Unfortunately they have repeating major
+109:37 depressive episodes and hopefully some
+109:39 people go through life never having had
+109:41 a depressive episode but as I recall
+109:43 that one of the more Salient um thought
+109:46 patterns was that I used to have
+109:49 something that somehow was lost and I
+109:50 couldn't quite figure out what it was it
+109:52 was this curring feeling of right like
+109:55 things were on track and then they got
+109:57 off track but not being able to to tack
+109:60 the uh progression from on track to off
+110:02 track to one particular event it was
+110:03 this sort of sense that like I had
+110:05 something that them was lost now
+110:06 fortunately for me it eventually lifted
+110:09 uh and you know it didn't get um
+110:11 dangerously bad um but I I've had some
+110:14 close friends who've gone through
+110:16 individual or several major depressions
+110:19 and I I hear this like this idea that
+110:21 they had they had it or they think
+110:23 something was there that then they lost
+110:24 so I think I I agree with well if you
+110:27 think about the word that you just used
+110:29 had is about right it's it's about it's
+110:32 the past right right it's past tense
+110:35 right and then if if we apply the
+110:37 criteria that is is indeed part of the
+110:39 criteria for determining if somebody has
+110:41 major depression which is a lack of
+110:43 optimistic outlook on the future one can
+110:45 see how one could be very much stuck in
+110:47 the present and focused on the past and
+110:49 you know just stuck in that spin cycle
+110:52 um anyway we're not here to um to uh
+110:55 decide what depression is or isn't in
+110:57 every case but I I'm I'm not a
+110:60 psychiatrist either right but but I
+111:02 think this distinction between anxiety
+111:03 being about the future in a way that
+111:05 disrupts one's present and depression
+111:07 being about often the past in a way that
+111:10 disrupts one's sense of the present and
+111:13 the future um makes a lot of sense it's
+111:15 just a a nice um not nice it's
+111:17 unfortunate but it's a um it could be a
+111:20 useful a useful contextualization yeah
+111:23 thank you and I to your question though
+111:27 about sleep it's it's been a little bit
+111:30 interesting with depression firstly what
+111:33 we know is that depression will disrupt
+111:35 your sleep and make your sleep shorter
+111:37 and it comes back to um your comment
+111:40 from uh from Carl from Carl di we often
+111:44 see that patients will have problems
+111:46 staying asleep they wake up in the
+111:48 middle of the night they can't get back
+111:49 to sleep it's
+111:52 problematic and therefore their sleep
+111:54 duration and their Sleep Quality
+111:56 decrease however on the other hand there
+111:59 is an interesting question by the way of
+112:01 can you get too much sleep which I
+112:03 should probably come back as there's a
+112:05 whole episode to do on that probably but
+112:08 one of the places where we see quote
+112:10 unquote too much sleep is in the
+112:13 depression literature and it's a
+112:15 condition that we call hypersomnia in
+112:17 other words increased or excessive
+112:20 degrees of sleep hypersomnia here but a
+112:25 a great PhD student at Berkeley looked
+112:28 at the data um Kate Kaplan who's a
+112:31 fantastic um cognitive behavioral
+112:33 therapist now and a clinical
+112:34 psychologist looked a little bit at the
+112:36 data and others have looked at this
+112:39 too when you examine what people were
+112:43 asking those patients where there is
+112:45 this conclusion that patients with
+112:47 depression can sleep too long really
+112:50 what they were asking in those studies
+112:52 was what time you go to bed and what
+112:54 time do you wake up and there what you
+112:58 clearly find is that people with
+112:59 depression will be in bed for
+113:02 significantly longer periods of time and
+113:04 the inference there and you could argue
+113:07 almost the conflation is that if you're
+113:10 in bed for longer then you're sleeping
+113:12 for longer and therefore depression is a
+113:15 condition of
+113:16 hypersomnia but when people looked at
+113:18 this a little bit more in a nuanced way
+113:20 and asked a different question what time
+113:23 did you go to sleep and what time did
+113:24 you wake up that hypersomnia phenomenon
+113:28 is nowhere near as strong as you would
+113:31 have been led to believe otherwise from
+113:33 the what time did you go to bed and what
+113:35 time did you wake up and I think part of
+113:38 the reason comes back to depression as a
+113:41 condition when you think about
+113:42 depression one of the aspects one of the
+113:44 features is that you're depressed to the
+113:47 point where you just don't want to
+113:49 interact with the world and what better
+113:53 place to spend if that's your mentality
+113:55 than this thing called bed I just don't
+113:58 want to get out of bed I'm just going to
+114:00 stay here and lie in bed I'm awake I'm
+114:02 not asleep and so we don't quite know
+114:05 yet if depression is a condition that is
+114:08 associated with long sleep we certainly
+114:10 Know It's associated with short sleep
+114:12 and disrupted sleep or that is
+114:15 masquerading as this thing called
+114:17 hypersomnia but when you really look at
+114:18 the data it's not quite so clear
+114:23 that was the first peculiarity in
+114:27 depression that there could be this
+114:28 Paradox of yes long sleep but also not
+114:31 enough sleep too short sleep one of the
+114:34 earliest findings in depression and
+114:35 sleep and has been quite well replicated
+114:38 is a change in REM sleep but now it
+114:41 wasn't necessarily that individuals who
+114:44 had depression slept or had excessive
+114:49 amounts of REM sleep they had a little
+114:51 bit more what was interesting is that
+114:53 when that REM sleep emerged during the
+114:56 night was much earlier and in the first
+114:59 episode I was telling you that when you
+115:02 your head hits the pillow you go down to
+115:03 the light stages of nonr then into the
+115:05 deeper stages and then maybe after about
+115:07 50 60 70 80 minutes you'll pop up and
+115:10 you'll have your short REM sleep period
+115:12 but that first REM sleep period in
+115:15 people with depression seem to have been
+115:18 called up by the brain abnormally or not
+115:22 much earlier so it's what we call REM
+115:26 sleep latency from the moment that you
+115:29 fell asleep what is the time what is the
+115:31 latency of the first arrival of REM
+115:34 sleep and that REM sleep latency was
+115:37 significantly shorter in those people
+115:40 with depression Ram sleep was arriving
+115:43 earlier now it's hard because you can
+115:46 argue and this is these are the most
+115:47 dangerous hypotheses you can argue both
+115:49 sides of it you can say well perhaps
+115:51 that's because Matt you also spoke to me
+115:54 that REM sleep may be important for some
+115:57 aspects of the emotional brain and when
+115:59 you are depressed the brain knows that
+116:01 REM sleep is required and it calls it up
+116:04 on the menu of the series of dishes that
+116:07 you're going to be served earlier on in
+116:10 the night because it's needed more
+116:14 significantly the other and that's the
+116:16 adaptive theory the other is the
+116:19 maladaptive Theory which is that
+116:21 arriving with your REM sleep too early
+116:25 does not do your brain good things and
+116:28 therefore it's some abnormality of
+116:30 emotional
+116:32 processing the data that's interesting
+116:34 there is that if you look at some
+116:37 anti-depressants many of them will
+116:39 either delay the onset of REM sleep or
+116:42 they will reduce it significantly now
+116:45 there's a huge debate about the efficacy
+116:47 and the utility of anti-depressants and
+116:50 I I don't have a horse in that race and
+116:52 I don't know know enough about that
+116:53 literature to comment I would simply say
+116:55 though that it's at least intriguing to
+116:57 me that some
+116:59 medications that are commonly prescribed
+117:02 as anti-depressants will alter
+117:05 specifically rem's sleep and push it
+117:07 later or try to reduce it down and that
+117:11 would fit with the maladaptive
+117:14 hypothesis that this arrival of REM
+117:16 sleep so early in depression and perhaps
+117:18 having a little too much REM sleep isn't
+117:21 optimal and when you push back against
+117:23 that with pharmacology I.E
+117:25 anti-depressants you seem to get some
+117:27 degree of resolution or reduction in the
+117:31 depression
+117:32 symptomatology again I don't think we've
+117:34 we clearly understand
+117:36 that the another strange thing that is
+117:40 has been often cited to me many times
+117:44 about sleep and depression is a
+117:47 literature that suggests that if you
+117:49 deprive people of sleep which time and
+117:51 again in this episode we've said leads
+117:54 to bad outcomes for mental health it
+117:56 does exactly the opposite in depression
+117:59 that if you sleep deprive a depressed
+118:03 patient you get a resolution of the
+118:06 depression and that is the claim that's
+118:08 often made to me now it is a very clear
+118:11 set of data in the literature but there
+118:14 are two potential concerns with it the
+118:17 first concern is that not all patients
+118:20 respond to sleep deprivation in fact if
+118:23 you look at the data it's somewhere
+118:24 between 30 to 55% of patients will be
+118:28 responders to sleep depravation the
+118:31 other proportion of those patients don't
+118:34 respond or if anything get worse when
+118:36 you sleep deprive them and then the
+118:38 question is well how would you know and
+118:41 right now and there have been some brain
+118:43 Imaging studies some pet studies done
+118:45 way back at UC irine U and other
+118:47 locations where they were trying to say
+118:49 is there something about the metabolic
+118:51 activity of your brain that can predict
+118:53 if you're a responder or not sleep
+118:55 deprivation because at least then we
+118:57 would know who should we push through
+118:60 this quote unquote treatment and who
+119:02 should we not because it's going to be
+119:04 bad for them that's the first issue and
+119:06 we don't have a clear understanding the
+119:08 second issue is that as soon as those
+119:11 patients with depression sleep after the
+119:14 deprivation the anti-depressant benefit
+119:16 goes away and they go right back to
+119:18 being depressed again so yes it's a
+119:21 mechanistic interesting process what is
+119:24 it about sleep deprivation that could
+119:26 alleviate depression and I'll explain
+119:28 why I think it
+119:30 can but it's not a sustainable one it's
+119:33 not a clinically viable
+119:36 one why would it have that effect if it
+119:40 does well you and I discussed earlier in
+119:42 this episode that when you are sleep
+119:44 deprived not only does your emotional
+119:46 brain become much more responsive to
+119:48 negative things also becomes much more
+119:51 responsive to rewarding
+119:53 positive things and one of the
+119:54 interesting things that I think people
+119:56 mistake about depression they just think
+119:58 that when I'm depressed I have sad mood
+120:02 I have negative mood that's not entirely
+120:05 true one of the principal features of
+120:07 depression is something that we call
+120:10 anhedonia which is an absence of having
+120:13 the ability to have honic responses in
+120:16 other words you can't get pleasure from
+120:19 normally pleasurable things it's not an
+120:22 issue about sliding down to the negative
+120:24 it's the absence of being able to
+120:27 experience the positive that puts you on
+120:30 a track towards depression and what you
+120:33 and I discussed earlier in this episode
+120:35 is some of the work that we've been
+120:36 doing where when you sleep deprive
+120:38 individuals but you show them very
+120:40 rewarding based stimuli they become much
+120:42 more reward sensitive and perhaps this
+120:46 is why patients will respond to sleep
+120:49 deprivation with depression because
+120:51 they're too far away from that positive
+120:53 end of the spectrum they're not reward
+120:55 sensitive enough they don't get a
+120:57 positive good feeling now if you're
+120:60 someone who is healthy and you're sleep
+121:02 deprived you go too far in the reward
+121:04 direction and you become vulnerable to
+121:06 reward and sensation seeking but if
+121:08 you're depressed and you're shifted to
+121:11 sort of away from that and sleep
+121:14 deprivation brings you back closer to a
+121:16 normative reward-based
+121:18 reactivity maybe that's the reason why
+121:21 you get this anti-press present benefit
+121:23 and why when you start sleeping again
+121:26 you take away that enhanced reward
+121:29 sensitivity and you lose the
+121:32 anti-depressant benefit so I think we
+121:35 still don't know enough
+121:37 about depression and sleep yet if you
+121:40 were to ask me of the four quantity
+121:43 quality regularity and timing which
+121:46 would be
+121:47 ideal I would say all four are
+121:50 definitely players but timing may have
+121:53 some of the best evidence because it's
+121:55 not just about sleep when it comes to
+121:58 depression it's also about your
+121:59 circadian rhythm that if you are not
+122:02 aligned with your natural chronotype
+122:05 your natural 24-hour Rhythm Cadian
+122:09 misalignment when you fall out of
+122:11 synchrony with your natural chronotype
+122:14 is a strong predictor of depression so
+122:18 if there is an actionable item first it
+122:21 would be to say from a big picture
+122:23 perspective understand that sleep is one
+122:26 of
+122:28 the least
+122:31 painful available options for you as a
+122:35 no cost to try to stabilize your mental
+122:38 health now I'm not suggesting that all
+122:40 psychiatric conditions are Sleep
+122:42 Disorders that's not true and I'm not
+122:45 suggesting that you should stop simply
+122:47 at the place of getting your sleep
+122:49 straight to help with your mental
+122:52 conditions not at all I am saying
+122:55 however that if you do get your sleep
+122:57 straight it's only going to help and may
+122:60 help quite a significant amount based on
+123:03 the data but when it comes to depression
+123:06 I would say of those four qqr T there's
+123:09 very strong emerging data that Cadian
+123:12 misalignment not matching your
+123:13 chronotype to the time when you are
+123:15 sleeping and the time you are awake is
+123:18 one of the strongest factors so if you
+123:20 want to say I can't do all of them Matt
+123:23 I can't do all of this Q qrt nonsense
+123:25 just tell me one of them to start with I
+123:28 would say don't worry we'll get to the
+123:29 three others let's just start with
+123:31 getting your timing right let's
+123:33 understand what type you are take the um
+123:36 go online you can take one of these
+123:37 tests the um meq the morningness
+123:40 eveningness questionnaire you can just
+123:42 Google it it's free you can we'll
+123:43 provide a link to it in the show note
+123:45 caption that's great um understand what
+123:47 type you are and then try to understand
+123:50 based on what time I'm currently
+123:51 Awakening sleep is it matched is it
+123:53 mismatched and if it's mismatched try to
+123:56 see what you can do with your lifestyle
+123:58 accommodating of course to match that
+124:00 things will more than likely start there
+124:03 getting
+124:04 better along those lines um and if I may
+124:09 uh I'd like to just mention a recent
+124:11 study that I think dovetails with what
+124:13 you just said beautifully and seems
+124:16 highly actionable to me this was a study
+124:18 published in um nature mental health
+124:21 which is a relatively new Journal um but
+124:25 it involved exploring the light exposure
+124:29 and dark exposure patterns of I believe
+124:31 it was more than 80,000 individuals I'll
+124:34 have to go back and check that but what
+124:36 was interesting is that um when they
+124:39 looked at light exposure in particular
+124:41 sunlight exposure and they looked at
+124:44 Darkness exposure across the 24-hour
+124:46 schedule what they concluded was that
+124:50 there was a near linear relationship
+124:52 between the amount of light that one
+124:54 gets in the morning and throughout the
+124:57 day and reduction in mental
+124:59 health challenges at the in terms of
+125:03 depression PTSD there were a few others
+125:05 some of the effects were less robust for
+125:08 certain psychiatric conditions than they
+125:10 were for say depression what was equally
+125:12 interesting is that Darkness the absence
+125:14 of light turned out to be as important a
+125:18 variable as light during the day Made
+125:21 Simple
+125:22 if people tended to be in dim or dark
+125:25 light at night they experien reductions
+125:28 in their suicidal depressive anxiety and
+125:32 PTSD symptoms independent of how much
+125:35 light they were getting during the day
+125:36 so what this says is get as much light
+125:39 as one can possibly and safely get in
+125:42 their eyes by the way in the morning and
+125:43 throughout the day and then do one's
+125:46 very best to be in very dim or dark
+125:48 environments at night yeah and even goes
+125:52 so far as to say that if you didn't get
+125:55 sunlight during the day then you would
+125:57 be especially well off being in a very
+125:60 dark environment at night and it's
+126:02 independent so don't worry yes it's
+126:04 always good to get that daylight but
+126:06 what that paper also teaches us is that
+126:09 because those things can be independent
+126:11 you can still get some benefit even if
+126:14 though you've not made it good on your
+126:17 daylight during the day getting that
+126:19 Darkness at night is still going to be
+126:21 beneficial and I should probably resolve
+126:23 what some people may think of as
+126:25 confusing we spoke about for example
+126:27 suicide risk and it being highest in
+126:29 that in the the depths of the Darkness
+126:32 at night I think what's clear from that
+126:34 paper comes on to one of the fundamental
+126:38 conventional tips that we spoke about in
+126:41 how to optimize your sleep not just an
+126:43 unconventional but the conventional
+126:44 which was I told you we are a dark
+126:47 deprived society and we need Darkness at
+126:50 night to help keep our sleep regular so
+126:54 the sort of the the r in the Q
+126:56 qrt and I think there in that paper the
+126:59 inference of course is that if you're
+127:01 getting dark at night it's going to give
+127:04 you a nice sleep onset signal so that
+127:07 you are asleep at night in the darkness
+127:11 and that sleep at night in the darkness
+127:14 provides this beneficial you know sort
+127:17 of not immunization but at least
+127:20 pallative help to certain psychiatric
+127:23 conditions we're not suggesting that
+127:25 Darkness at night if you're awake at
+127:28 night however is beneficial that seems
+127:31 to be not beneficial um but it was such
+127:34 a a great paper and very elegant in how
+127:37 it dissected the independent nature of
+127:40 these things which fits very well with I
+127:42 think your mission in part in life both
+127:44 as a scientist and as an educator which
+127:46 is how can I curate information gather
+127:50 it together and give you some type of
+127:52 actionable boots on the ground feet in
+127:55 the trenches advice as to what to do it
+127:58 was a great paper um so thank you for
+127:60 bringing it up yeah I only wish I had
+128:01 done that study but I'm so glad that
+128:04 others did one thing that's been helpful
+128:06 to me to um encourage uh more darkness
+128:09 and dim light at night uh for myself in
+128:12 my home environment is to think about uh
+128:16 artificial photons coming from
+128:18 artificial sources as sort of um empty
+128:20 calories
+128:22 and how sunlight provided one isn't
+128:24 getting a burn and you know people
+128:26 debate uh you know how best to do that
+128:28 physical barrier everyone agrees on
+128:29 certain sunscreens are are safer than
+128:31 others some are very safe some are
+128:33 perhaps less safe in any event the point
+128:36 is
+128:36 that trying to make one's home
+128:38 environment dark at night is in my mind
+128:41 now uh akin to trying to avoid eating
+128:45 sugary uh you know non-nutritious
+128:48 calories at night as well it just lends
+128:50 itself to a a um just overall feelings
+128:53 of well-being improved sleep and of
+128:55 course improved daytime wakefulness and
+128:57 then getting sunlight even on uh through
+129:00 cloud cover in one's eyes early in the
+129:02 day and as much as as safely possible
+129:05 throughout the day and if one can't get
+129:08 sunlight getting light from Bright
+129:10 artificial sources um seems to be the
+129:12 best alternative um but I think there's
+129:14 this asymmetry of Light Dark requirement
+129:17 in the same way that I think most
+129:18 everyone agrees that eating during one's
+129:21 active hours of the day is going to be
+129:22 the best way to go as opposed to eating
+129:24 during the Ina less active hours of of
+129:27 the late night and um and certainly
+129:29 prior to sleep such a good point and
+129:31 since it's only you and I here and no
+129:33 one else watching and witnessing this I
+129:36 am thoroughly going to steal that phrase
+129:38 of junk light and help educate people
+129:41 because that's a perfect description
+129:43 it's like empty photons yeah you've all
+129:45 heard of junk food well there's
+129:46 something called Junk light and if you
+129:49 get you know your whole foods during the
+129:52 day just like you get your whole kind of
+129:55 encompassed light during the day that's
+129:57 great but then if you start binging on
+130:01 junk light at night it's profoundly
+130:04 deleterious to your sleep and everything
+130:07 that sleep depends on it's lovely so
+130:10 when people hear me in future um public
+130:13 spheres talking about junk light you
+130:16 know where it came from I will give you
+130:17 full credit it's a delightful statement
+130:20 because I I may have I may have lifted
+130:21 from somebody else inadvertently um we
+130:23 all stand on the shoulders of other
+130:25 Giants that's right or other Twitter
+130:27 accounts or something like that well I
+130:29 place myself firly uh underneath a
+130:31 pedestal but yes we all try to stand on
+130:33 those shoulders of giants well wherever
+130:35 you place yourself the the information
+130:37 that that uh emerges from you and that
+130:39 emerged today is absolutely spectacular
+130:42 uh you know I can't think of topics U
+130:45 more interesting and important then
+130:47 emotion regulation anxiety PTSD suicide
+130:50 sadly depress all all these things are
+130:53 are tragic challenges that but they are
+130:57 a real part of of Life some argue even
+131:00 more so nowadays perhaps even because of
+131:03 um the Advent of so much artificial
+131:05 light and smartphone use in the middle
+131:06 of the night who knows it's um I think
+131:09 it's reasonable to assume it's at least
+131:10 one variable today you've provided a ton
+131:14 of depth of understanding about why
+131:18 sleep and these mental health and
+131:21 emotional states are linked just a
+131:23 really clear logical framework for both
+131:25 the non-rem sleep and and REM sleep and
+131:28 how it impacts mood and and reactivity
+131:30 during the daytime and also some really
+131:33 actionable tools um to improve one's
+131:36 mental health and emotion emotionality
+131:39 excuse me um and in addition to that
+131:41 we'll refer people back to episodes 1
+131:44 two 3 and four all of which include
+131:46 tools to improve every aspect of sleep
+131:49 and to really really nail down the QQ
+131:51 art T that quality do you put quality
+131:54 first or quantity quantity quantity I'm
+131:56 just making sure that Q qrt to really
+131:58 nail down the quantity quality
+131:60 regularity and timing of sleep um we can
+132:02 no longer consider sleep just uh 6 to
+132:05 eight hours or get your nine hours or
+132:07 get your um get your seven hours clearly
+132:09 there are other variables involved and
+132:12 you've made those variables very clear
+132:14 to us and you've given us the road map
+132:16 to plug in the best variables for
+132:18 ourselves so thank you Matt ever so much
+132:21 thank you for allowing me to both um
+132:24 voice and narrate the important story of
+132:27 sleep in mental health it's something
+132:28 I'm immensely passionate about both from
+132:31 a personal perspective but also from a
+132:33 professional um research perspective
+132:36 thank you for this opportunity well
+132:37 again thank you Matt and I'm very much
+132:40 looking forward to the sixth installment
+132:43 in this series on sleep which is about a
+132:46 topic that everybody is fascinated with
+132:49 which is dreaming I know you're going to
+132:51 tell us about dreams and what they mean
+132:54 perhaps what they don't mean uh we'll
+132:56 get into dream interpretation of all
+132:58 things lucid dreaming and much much more
+133:01 so I really look forward to that
+133:03 discussion in episode 6 thank you for
+133:05 joining me for today's episode with Dr
+133:07 Matthew Walker to learn more about Dr
+133:09 Walker's research and to learn more
+133:11 about his book and his social media
+133:13 handles please see the links in our show
+133:15 note captions if you're learning from
+133:17 Andor enjoying this podcast please
+133:19 subscribe to our YouTube channel that's
+133:20 a terrific zero cost way to support us
+133:23 in addition please subscribe to the
+133:24 podcast on both Spotify and apple and on
+133:27 both Spotify and apple you can leave us
+133:29 up to a festar review please also check
+133:31 out the sponsors at the beginning and
+133:33 throughout today's episode that's the
+133:34 best way to support this podcast if you
+133:37 have any questions for me or comments
+133:38 about the podcast or topics or guests
+133:40 that you'd like me to feature on the
+133:41 hubman Lab podcast please put those in
+133:44 the comment section on YouTube I do read
+133:46 all the comments on many episodes of The
+133:48 hubman Lab podcast we discuss
+133:50 supplements while supplements aren't
+133:51 necessary for everybody many people
+133:53 derive tremendous benefit from them for
+133:55 things like improving sleep for hormone
+133:57 support and for Focus to learn more
+133:59 about the supplements discussed on the
+133:60 hubman loud podcast go to live momentus
+134:02 spelled o us that's Liv mous.com
+134:05 huberman if you're not already following
+134:07 me on social media I'm hubman lab on all
+134:10 social media platforms so that's
+134:12 Instagram X LinkedIn Facebook and
+134:14 threads and on all those platforms I
+134:16 discuss science and science related
+134:18 tools some of which overlaps with the
+134:20 content of the hubman Lab podcast
+134:22 but much of which is distinct from the
+134:23 content covered on the hubman Lab
+134:25 podcast so again it's hubman lab on all
+134:27 social media platforms if you haven't
+134:29 already subscribe to our neural network
+134:30 newsletter our neural network newsletter
+134:33 is a zeroc cost newsletter that provides
+134:35 podcast summaries as well as protocols
+134:37 in the form of brief one to three-page
+134:39 PDFs that cover everything from
+134:40 neuroplasticity and learning to sleep to
+134:43 deliberate cold exposure and deliberate
+134:44 heat exposure we have a foundational
+134:46 Fitness protocol and much more all of
+134:49 which again is completely zero cost you
+134:51 simply go to to hubman lab.com go to the
+134:53 menu tab scroll down to newsletter and
+134:55 by supplying your email you can
+134:56 subscribe I want to point out that we do
+134:58 not share your email with anybody thank
+135:00 you once again for joining me for
+135:02 today's discussion all about sleep with
+135:04 Dr Matthew Walker and last but certainly
+135:07 not least thank you for your interest in
+135:09 science

@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Attention Map — full notes from the cognitive neuroscience conversation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F6F3;
+  --paper-2:#ECEEE9;
+  --ink:#0E1A2B;
+  --ink-soft:#3D4A5C;
+  --rule:#CDD2CB;
+
+  --l1:#1F6F8B;
+  --l2:#6C4A9C;
+  --l3:#8A5FB0;
+  --l4:#C07A00;
+  --l5:#B03A26;
+  --l6:#2E5FA3;
+  --l7:#3F7D4E;
+  --l8:#A63A6B;
+  --l9:#14606B;
+  --l10:#7A4E7E;
+  --l11:#4A6B8A;
+  --l12:#8A7A2E;
+  --l13:#5A5A66;
+
+  --line:var(--ink);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Newsreader",Georgia,"Times New Roman",serif;
+  font-size:18px;
+  line-height:1.62;
+}
+h1,h2,h3,h4,.ui{font-family:"Archivo",Helvetica,Arial,sans-serif}
+
+/* ---------- masthead ---------- */
+.masthead{
+  padding:56px 24px 36px;
+  border-bottom:2px solid var(--ink);
+  max-width:1180px;
+  margin:0 auto;
+}
+.masthead h1{
+  font-size:clamp(38px,7vw,74px);
+  line-height:.98;
+  letter-spacing:-.025em;
+  font-weight:700;
+  margin:0 0 18px;
+  max-width:16ch;
+}
+.standfirst{
+  font-size:clamp(18px,2.2vw,21px);
+  max-width:62ch;
+  color:var(--ink-soft);
+  margin:0 0 26px;
+}
+.masthead-meta{
+  font-family:"Archivo",sans-serif;
+  font-size:13.5px;
+  letter-spacing:.01em;
+  color:var(--ink-soft);
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 26px;
+  border-top:1px solid var(--rule);
+  padding-top:14px;
+}
+
+/* ---------- layout ---------- */
+.wrap{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 24px 90px;
+  display:grid;
+  grid-template-columns:230px minmax(0,1fr);
+  gap:56px;
+}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+}
+
+/* ---------- index ---------- */
+.index{
+  position:sticky;
+  top:28px;
+  align-self:start;
+  padding-top:44px;
+  font-family:"Archivo",sans-serif;
+}
+.index h2{
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.06em;
+  margin:0 0 14px;
+  color:var(--ink-soft);
+}
+.index ol{list-style:none;margin:0;padding:0}
+.index li{margin:0 0 3px}
+.index a{
+  display:grid;
+  grid-template-columns:16px 1fr;
+  align-items:baseline;
+  gap:9px;
+  padding:5px 0;
+  font-size:14px;
+  line-height:1.28;
+  color:var(--ink);
+  text-decoration:none;
+  border-bottom:1px solid transparent;
+}
+.index a:hover,.index a:focus-visible{border-bottom-color:var(--ink)}
+.index .dot{
+  width:11px;height:11px;border-radius:50%;
+  background:var(--c);
+  display:inline-block;
+  transform:translateY(1px);
+}
+@media (max-width:900px){
+  .index{position:static;padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+  .index ol{columns:2;column-gap:26px}
+}
+
+/* ---------- sections ---------- */
+section{
+  padding:44px 0 10px;
+  border-top:1px solid var(--rule);
+  scroll-margin-top:20px;
+}
+section:first-of-type{border-top:0}
+.route{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  font-family:"Archivo",sans-serif;
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.04em;
+  color:var(--line);
+  margin-bottom:10px;
+}
+.route .bar{
+  width:44px;height:7px;border-radius:4px;background:var(--line);
+}
+h2.sec{
+  font-size:clamp(26px,3.6vw,38px);
+  line-height:1.06;
+  letter-spacing:-.02em;
+  font-weight:700;
+  margin:0 0 20px;
+  max-width:22ch;
+}
+section p{max-width:68ch;margin:0 0 18px}
+h3{
+  font-size:20px;
+  letter-spacing:-.01em;
+  margin:32px 0 12px;
+  font-weight:600;
+}
+h4{
+  font-size:16px;
+  margin:24px 0 8px;
+  font-weight:600;
+}
+strong{font-weight:600}
+em{font-style:italic}
+
+ul.plain{max-width:68ch;margin:0 0 20px;padding-left:20px}
+ul.plain li{margin:0 0 9px}
+ul.plain li::marker{color:var(--line)}
+
+/* stops — only for true sequences */
+ol.stops{
+  list-style:none;
+  margin:0 0 24px;
+  padding:0 0 0 30px;
+  max-width:68ch;
+  border-left:3px solid var(--line);
+  counter-reset:stop;
+}
+ol.stops li{
+  position:relative;
+  margin:0 0 22px;
+  counter-increment:stop;
+}
+ol.stops li::before{
+  content:counter(stop);
+  position:absolute;
+  left:-46px;
+  top:2px;
+  width:26px;height:26px;
+  border-radius:50%;
+  background:var(--paper);
+  border:3px solid var(--line);
+  color:var(--line);
+  font-family:"Archivo",sans-serif;
+  font-size:13px;font-weight:700;
+  display:grid;place-items:center;
+}
+ol.stops li b{display:block;font-family:"Archivo",sans-serif;font-weight:600;font-size:16px;margin-bottom:2px}
+
+/* study callout */
+.study{
+  max-width:68ch;
+  background:var(--paper-2);
+  border-left:5px solid var(--line);
+  padding:20px 22px;
+  margin:0 0 22px;
+}
+.study .tag{
+  font-family:"Archivo",sans-serif;
+  font-size:12px;font-weight:600;letter-spacing:.05em;
+  color:var(--line);
+  display:block;margin-bottom:6px;
+}
+.study p{margin:0 0 10px;font-size:17px}
+.study p:last-child{margin-bottom:0}
+
+/* pull quote */
+blockquote{
+  margin:26px 0;
+  padding:0 0 0 22px;
+  border-left:3px solid var(--line);
+  max-width:60ch;
+  font-size:clamp(20px,2.6vw,25px);
+  line-height:1.32;
+  font-weight:400;
+}
+blockquote p{margin:0;max-width:none}
+
+/* numbers */
+.figures{
+  display:flex;flex-wrap:wrap;gap:34px;
+  margin:6px 0 26px;padding:18px 0;
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+}
+.fig .n{
+  font-family:"Archivo",sans-serif;
+  font-size:34px;font-weight:700;letter-spacing:-.02em;
+  line-height:1;color:var(--line);
+}
+.fig .lab{font-size:15px;color:var(--ink-soft);max-width:22ch;display:block;margin-top:6px}
+
+/* table */
+.tbl{width:100%;max-width:760px;border-collapse:collapse;margin:0 0 24px;font-size:16.5px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--rule)}
+.tbl th{font-family:"Archivo",sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.02em;color:var(--line);border-bottom:2px solid var(--line)}
+.tbl td:first-child{font-family:"Archivo",sans-serif;font-weight:500;font-size:15.5px;width:9.5em}
+
+/* split compare */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:760px;margin:0 0 26px;border-top:2px solid var(--line)}
+.compare > div{padding:16px 18px 14px 0}
+.compare > div + div{padding-left:22px;border-left:1px solid var(--rule)}
+.compare h4{margin:0 0 10px;color:var(--line)}
+.compare ul{margin:0;padding-left:18px;font-size:16.5px}
+.compare li{margin-bottom:7px}
+@media (max-width:640px){
+  .compare{grid-template-columns:1fr}
+  .compare > div + div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+}
+
+/* loop diagram */
+.loop{
+  max-width:660px;margin:0 0 26px;padding:20px 22px;
+  border:1px solid var(--rule);background:var(--paper-2);
+  font-family:"Archivo",sans-serif;font-size:15px;line-height:1.7;
+}
+.loop b{color:var(--line)}
+
+/* checklist */
+.check{max-width:70ch;margin:0;padding:0;list-style:none}
+.check li{
+  display:grid;grid-template-columns:22px 1fr;gap:12px;
+  padding:13px 0;border-bottom:1px solid var(--rule);
+}
+.check li::before{
+  content:"";
+  width:15px;height:15px;
+  border:2px solid var(--ink);
+  transform:translateY(7px);
+}
+.check b{font-family:"Archivo",sans-serif;font-weight:600;font-size:16px;display:block}
+
+footer{
+  max-width:1180px;margin:0 auto;padding:26px 24px 70px;
+  border-top:2px solid var(--ink);
+  font-family:"Archivo",sans-serif;font-size:14px;color:var(--ink-soft);
+  max-width:1180px;
+}
+footer p{max-width:64ch;margin:0 0 8px}
+a{color:var(--ink)}
+:focus-visible{outline:2px solid var(--l5);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <h1>The attention map</h1>
+  <p class="standfirst">Complete notes from a conversation with a cognitive neuroscientist on how focus, belief, habits, sleep and boredom actually work in the brain — and what she does with executives, students and herself because of it.</p>
+  <div class="masthead-meta">
+    <span>Every topic raised in the episode</span>
+    <span>13 routes</span>
+    <span>Exercises, studies and frameworks kept intact</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="index" aria-label="Contents">
+  <h2>Routes</h2>
+  <ol>
+    <li><a href="#laws"><span class="dot" style="--c:var(--l1)"></span><span>Biological laws</span></a></li>
+    <li><a href="#belief"><span class="dot" style="--c:var(--l2)"></span><span>Belief and the storyteller brain</span></a></li>
+    <li><a href="#story"><span class="dot" style="--c:var(--l3)"></span><span>Writing your story</span></a></li>
+    <li><a href="#intentions"><span class="dot" style="--c:var(--l4)"></span><span>Implementation intentions</span></a></li>
+    <li><a href="#habits"><span class="dot" style="--c:var(--l5)"></span><span>Habits, cravings, addiction</span></a></li>
+    <li><a href="#attention"><span class="dot" style="--c:var(--l6)"></span><span>Phones and switching cost</span></a></li>
+    <li><a href="#ideas"><span class="dot" style="--c:var(--l7)"></span><span>Boredom and ideas</span></a></li>
+    <li><a href="#media"><span class="dot" style="--c:var(--l8)"></span><span>Long form, short form, loneliness</span></a></li>
+    <li><a href="#city"><span class="dot" style="--c:var(--l9)"></span><span>The brain as a city</span></a></li>
+    <li><a href="#chrono"><span class="dot" style="--c:var(--l10)"></span><span>Chronotypes and sleep</span></a></li>
+    <li><a href="#burnout"><span class="dot" style="--c:var(--l11)"></span><span>Stress, burnout, the 3M breaks</span></a></li>
+    <li><a href="#study9"><span class="dot" style="--c:var(--l12)"></span><span>The nine-week experiment</span></a></li>
+    <li><a href="#personal"><span class="dot" style="--c:var(--l13)"></span><span>Powerlessness and the cost</span></a></li>
+    <li><a href="#toolkit"><span class="dot" style="--c:var(--ink)"></span><span>The toolkit</span></a></li>
+  </ol>
+</nav>
+
+<main>
+
+<!-- 1 -->
+<section id="laws" style="--line:var(--l1)">
+  <div class="route"><span class="bar"></span>Route 1 · The premise</div>
+  <h2 class="sec">Your brain runs on laws you didn't agree to</h2>
+
+  <p>She is a cognitive neuroscientist studying cognitive neuroplasticity and cognitive training — how to train a brain to be better, faster, stronger. Her lab is known informally as the "becoming superhuman" lab. A large part of her current work is on minds and machines, and how the two interact.</p>
+
+  <p>The thread running through everything she says is this: there are biological laws governing how brains and bodies work, and they are no more negotiable than gravity. Nobody wakes up and opts out of gravity for the day. Yet almost everyone lives and works against their own biology — and then feels the result as brain fog, exhaustion, burnout and goals that never arrive.</p>
+
+  <blockquote><p>Everybody says they're busy all the time. Ask if they consistently meet their goals and the answer is no. How could that be possible?</p></blockquote>
+
+  <p>The laws she means aren't blood tests. They are the mechanics of motivation, goal achievement, focus, distraction management and energy management. You can hold a brilliant goal and still fail it if you get those wrong — an aspiring Olympian who won't train, won't manage energy and stays motivated for three weeks is not going to the Olympics.</p>
+
+  <p>The difference between people who reach their goals and people who don't, she argues, isn't a different brain. Physics is physics wherever you go; the difference between her and someone launching rockets is not the laws, it's who learned and leveraged them. Learning your own laws is the whole of what she means by becoming superhuman.</p>
+</section>
+
+<!-- 2 -->
+<section id="belief" style="--line:var(--l2)">
+  <div class="route"><span class="bar"></span>Route 2 · Identity</div>
+  <h2 class="sec">Belief, and the part of the brain that tells you who you are</h2>
+
+  <p>Asked what separates the brain of a billionaire from the brain of someone broke — and she is most interested in people who started at zero — her answer is belief. Not intelligence, not luck. These people don't perceive limits. Where an average person sees a brick wall, they see a door, and they believe they can create doors anywhere. She calls it main character energy, and insists it isn't romantic fluff: it's trainable.</p>
+
+  <h3>The default mode network: your narrator</h3>
+  <p>A neural network is a pattern of electrical activation — a collection of brain areas that fire together like an orchestra. The default mode network (DMN) is the brain's storyteller: autobiographical narration, identity, the stories about who you are. Trauma, grievance, "people like me don't get this" — these are stories you collect and carry like baggage.</p>
+
+  <p>Her question for every story you're carrying: is it serving you? Is it making you happier, healthier, closer to the life you want? If not, rip it up and write a new one.</p>
+
+  <h3>Why repeating a story changes what you see</h3>
+  <p>Reviewing your story daily changes the DMN's activation pattern, which in turn influences brain areas governing attention and executive function. That's priming. You only see what your brain is primed to see — and your brain is built to hunt for data that confirms what it already believes.</p>
+
+  <blockquote><p>The "random" meeting, the door that opened, the idea that arrived — you can raise the statistical likelihood of things that feel random.</p></blockquote>
+
+  <p>The mechanism is neutral, which is why it's dangerous. It runs identically for negative beliefs: believe you are a victim and your brain will faithfully collect evidence. The host names his own version — an irrational belief in his work that keeps surfacing million-dollar opportunities out of thin air, sitting alongside a belief that he simply can't sleep, which finds a fresh excuse every single night even when he has ten hours available.</p>
+
+  <h3>Attentional redirection</h3>
+  <p>When the old story starts up — I'm a victim, look at my background, what if I fail — you interrupt it. Tell the brain to zip it, then move your attention deliberately back to the story you want. She calls this redirection: attention doesn't get to wander to the old narrative by default, you move it. Then repeat, obsessively, daily.</p>
+
+  <p>Her favourite line on the subject: anything is possible because nothing is real. All of it is man-made.</p>
+</section>
+
+<!-- 3 -->
+<section id="story" style="--line:var(--l3)">
+  <div class="route"><span class="bar"></span>Route 3 · Exercise</div>
+  <h2 class="sec">The main character exercise, in four parts</h2>
+
+  <p>Take paper and a pen. You do not have to believe it yet — if it helps, write from the perspective of a version of you that does exist and does believe. Worked live on the host's sleep, the template goes:</p>
+
+  <ol class="stops">
+    <li><b>Identity-based belief</b>Start from your values. "I prioritise my health because I know how important it is for my performance and my business." Something you already believe.</li>
+    <li><b>The data you already know</b>Stack the facts you're sure of. "I know the data on sleep and health." You're bridging identity to evidence.</li>
+    <li><b>What gets better</b>Name the payoff concretely. Smarter, better-looking, happier, sharper questions, more focus — the specific edge more sleep buys you.</li>
+    <li><b>The new habit, stated as identity</b>"I'm the type of person who makes sure I sleep at least six to seven hours a night, because I know what an edge it gives me in my business." You will not believe this line yet. Write it anyway — this is the fake-it-till-you-make-it step, and it's borrowed from one of her MBA students.</li>
+  </ol>
+
+  <p>Note the shift in step four from what you do to what kind of person you are — and implicitly, what kind of person your competitor is not. Then you review and rewrite it daily. Once is journalling; every day is training.</p>
+</section>
+
+<!-- 4 -->
+<section id="intentions" style="--line:var(--l4)">
+  <div class="route"><span class="bar"></span>Route 4 · Execution</div>
+  <h2 class="sec">Implementation intentions: goals are prayers, plans are cinema</h2>
+
+  <p>From the research of Peter Gollwitzer. An implementation intention is a situation–action plan: an old-school if-then statement, though when-then describes it better. When <em>this</em> happens, I do <em>that</em>.</p>
+
+  <p>"I'm going to try to get to bed earlier" is, in her word, adorable. It has no plan and no trigger. An implementation intention instead describes the situation in cinematic detail — where in the house are you, what are you wearing, what's in your hand, what does the room look like when the 11pm alarm goes off, what happens next in sequence.</p>
+
+  <h4>Make the behaviour absurdly small</h4>
+  <p>The trigger must be crystal clear; the action should be as easy and tiny as possible. Many people go to bed earlier simply by brushing their teeth earlier — once your teeth are brushed you've probably stopped eating and drinking, so the kitchen is cut off. Then pyjamas. Each small cut-off moves you one step closer without requiring willpower about "sleep" at all.</p>
+
+  <h4>The version for removing a behaviour</h4>
+  <p>"When I have a craving for another piece of chocolate / a cigarette / another reel, then I will do <em>this</em> instead." Same structure, aimed at subtraction rather than addition — and subtraction, as the next route explains, is the harder job by a wide margin.</p>
+</section>
+
+<!-- 5 -->
+<section id="habits" style="--line:var(--l5)">
+  <div class="route"><span class="bar"></span>Route 5 · Behaviour</div>
+  <h2 class="sec">Habit and addiction are the same machinery</h2>
+
+  <p>She deliberately collapses the distinction. A habit is a behaviour you do a lot. So is an addiction. People hear "addiction" as a moral verdict, but there are people addicted to exercise, to feeling healthy, to being kind, to their own success. Strip the drama: both words describe an entrenched association between a feeling, a craving and a behaviour.</p>
+
+  <h3>The craving is never for the behaviour</h3>
+  <p>The craving to scroll is not a craving to scroll. It's a craving to resolve or numb a feeling — usually overwhelm, stress, tiredness or lack of motivation. Nobody wants to sit in those feelings, so the brain reaches for an exit.</p>
+
+  <div class="loop">
+    <b>Feeling</b> — overwhelm about a work deadline<br>
+    → <b>Craving</b> — get me out of this<br>
+    → <b>Behaviour</b> — 45 minutes of scrolling, which genuinely feels good at first<br>
+    → <b>Aftermath</b> — the deadline is untouched, so now you have the overwhelm <em>plus</em> shame<br>
+    → <b>Stronger craving</b> — and around again
+  </div>
+
+  <p>Every trip round that loop deepens the path. Drawn on a whiteboard, the neural network thickens like the roots of a tree. Do it once, fine. A hundred times, a thousand, a million — that's a habit, an addiction, a behaviour you do a lot. All the same thing.</p>
+
+  <h3>Why quitting is harder than starting</h3>
+  <p>Because you're doing two jobs at once: pruning one network while building another. Her analogy is corporate — downsizing a department while simultaneously standing up a new one is far more work than just launching the new project and letting everything else run. The energy wants to travel the old road because you let it travel there a thousand times.</p>
+
+  <h3>Breaking the loop</h3>
+  <ol class="stops">
+    <li><b>Awareness first</b>You cannot change a system you don't understand and have no data on. You need self-knowledge: what is the feeling that starts this?</li>
+    <li><b>The cognitive pause</b>You've already grabbed the phone and opened the app. Stop. You're not banned from it — you just want to know why. What am I feeling right now?</li>
+    <li><b>Interrogate the answer</b>"I'm exhausted" isn't the end. Why are you exhausted? If it's night, go to sleep. If it's mid-afternoon, scrolling is not the break your brain needs.</li>
+    <li><b>Insert a tiny replacement</b>Sixty seconds of breathwork or just closing your eyes. If you still want to scroll afterwards, scroll — that permission is what makes it doable.</li>
+    <li><b>Let the old road narrow</b>After a month the new path is established, after three months the old one is thinner. Even when you scroll afterwards, you inserted a pattern interrupt and an opportunity to choose.</li>
+  </ol>
+
+  <p>The whole point of the sequence has one name: <strong>emotional regulation</strong>. Every behaviour — hard drugs, porn, midnight dessert, doomscrolling — starts at an emotion. Understand the emotion and the behaviour becomes something you can choose rather than something that drives the car while you sit in the passenger seat.</p>
+
+  <div class="study" >
+    <span class="tag">Nature, 2024 — what counts as a break</span>
+    <p>Three conditions were compared: no break at all; a break outdoors, in nature or on a walk; and a break spent scrolling.</p>
+    <p>Scrolling came out roughly equivalent to taking no break at all. It does not replenish energy. Her framing: treat yourself like an Olympic athlete — when the athlete says they're exhausted you send them to rest, hydrate and stretch, because they have to go back out. You do not hand them TikTok.</p>
+  </div>
+</section>
+
+<!-- 6 -->
+<section id="attention" style="--line:var(--l6)">
+  <div class="route"><span class="bar"></span>Route 6 · Attention</div>
+  <h2 class="sec">The phone on the table is costing you IQ points</h2>
+
+  <p>She names bad digital hygiene as the single most pervasive productivity problem she sees in people's lives and workplaces — a bad relationship with your devices and, specifically, your notifications.</p>
+
+  <div class="study">
+    <span class="tag">UT Austin — the dead phone experiment</span>
+    <p>Participants were tested on attention span and on general fluid intelligence, measured via a complex working memory task. General fluid intelligence is your ability to hold important information in mind, take in new information, and compute with it without dropping what you were already holding.</p>
+    <p>The phone was switched fully off in every condition — not silent, not airplane mode, dead. Three scenarios: phone in another room; phone in your pocket or bag; phone face down on the desk beside you.</p>
+    <p>When the phone was merely visible in the visual field — dead, face down, untouched — scores dropped significantly across the board. Same person, same brain, less capability. Attention span down. Fluid intelligence down.</p>
+  </div>
+
+  <p>Why should an inert object do that? Because of everything the brain has stored about it. Every memory, conversation, piece of good and bad news, payment, photo of your dog. If you can see it, part of you is remembering all of that and wanting to play. During this very conversation the host noticed he'd started anticipating a notification from a phone that was switched off.</p>
+
+  <p>The prescriptions: a parking lot, a box, a drawer — somewhere the phone goes out of sight. Not permanently, but whenever you want 100% of your intelligence. Game time, big decisions, team brainstorms. <strong>If you let people keep phones out in the room, you are lowering the IQ of your whole team.</strong></p>
+
+  <p>There's a social cost too. People who hold their phone or set it on the table when meeting someone come across as less trustworthy, less capable and less intelligent — because the message is that somebody more important than you might call. It lowers the quality of the conversation, the connection, and, she notes, your dates.</p>
+
+  <h3>The multitasking test — do it yourself</h3>
+  <p>Two lines on a sheet of paper. Top line: <em>I am a great multitasker</em>. Bottom line: the numbers 1 to 20. Go as fast as you can, timed.</p>
+  <p>Now flip the page, draw two more lines, produce the exact same output — but alternate. I, then 1. A, then 2. Letter, number, letter, number, until both lines are finished.</p>
+
+  <div class="figures">
+    <div class="fig"><span class="n">17.72s</span><span class="lab">Straight through, one line then the other</span></div>
+    <div class="fig"><span class="n">41.35s</span><span class="lab">Same output, alternating — more than double</span></div>
+    <div class="fig"><span class="n">More</span><span class="lab">Mistakes in the second round, too</span></div>
+  </div>
+
+  <h3>Multitasking doesn't exist; task switching does</h3>
+  <p>People use "multitasking" to mean doing two things at full fidelity simultaneously. You have one brain and one attention system. You cannot spend two hundreds; you have one hundred to split — 50/50, 80/20, 70/30, whatever, it's still split.</p>
+
+  <p>What actually happens is task switching, or context switching. And every switch is charged for, in two currencies:</p>
+  <ul class="plain">
+    <li><strong>Time</strong> — as the paper test demonstrates, potentially double.</li>
+    <li><strong>Energy</strong> — you exhaust yourself faster, and you make more errors.</li>
+  </ul>
+
+  <p>She's careful not to overstate it. Driving a familiar route while talking to her mother on speaker is genuinely two things at once — but she is honestly not 100% on the road, and she knows it. The point is to know the maths and be strategic, not to pretend the maths isn't there.</p>
+
+  <div class="study">
+    <span class="tag">Stanford — the confidence trap</span>
+    <p>Young, sharp, healthy brains were asked upfront whether they were good multitaskers. The ones who confidently said yes performed worse when tested. Her read: if you context-switch constantly, your thinking is foggy enough that you can't see straight — including about yourself.</p>
+  </div>
+
+  <p>She's blunt about the ADHD framing. Suddenly a huge share of the population believes they have it. Her view is that attention spans are genuinely degrading from short-form consumption, and that most people bouncing between tabs and pings have never once given their biology a fair test.</p>
+
+  <h3>The phone at both ends of the night</h3>
+  <p>Her dare to the host: switch the phone off 30 minutes before bed and leave it off until 30 minutes after waking. If that's too much, 15 minutes each side. Most people use the phone as an alarm, grab it the second it rings and start scrolling in bed, still horizontal — hunting stimulation and chasing the FOMO of whatever happened while they slept.</p>
+
+  <p>The morning window matters most. First thing, your brain is in a delicate and powerful state, and it's your chance to reinforce the new beliefs, set the mindset, choose the priorities. Open the phone and you hand that job to everyone else: news, notifications, can I see you Tuesday at 3pm, please confirm. All that noise displaces the idea your own brain was about to hand you. She thinks a whole generation is losing that window.</p>
+
+  <p>Then the desktop version of the same discipline. Watching CEOs work with a clipboard in hand, she'd see them open the board deck, get pinged, jump to Slack on the second monitor, phone out, Apple Watch buzzing. The brain is a focusing machine and every one of those jumps is billed.</p>
+</section>
+
+<!-- 7 -->
+<section id="ideas" style="--line:var(--l7)">
+  <div class="route"><span class="bar"></span>Route 7 · Creativity</div>
+  <h2 class="sec">You get ideas by being bored</h2>
+
+  <p>Ultra-successful people don't have better ideas. They have <em>more</em> ideas. It's fishing, and it's a numbers game — every inventor, artist and engineer will tell you that for one good idea there were a million bad ones. The idea muscle only grows if you exercise it, which means giving your mind time and space to wander and produce a lot of stupid ideas on the way.</p>
+
+  <h3>Two networks, opposed</h3>
+  <div class="compare">
+    <div>
+      <h4>Default mode network (DMN)</h4>
+      <ul>
+        <li>Storytelling, narration, daydreaming</li>
+        <li>Active when you are bored and mind-wandering</li>
+        <li>Where new ideas surface</li>
+        <li>Handles autobiographical planning</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Central executive network (CEN)</h4>
+      <ul>
+        <li>Largely frontal; the CEO, the operator, the project manager</li>
+        <li>What's the goal, what are we doing</li>
+        <li>Responsible for inhibition — suppressing anything distracting</li>
+        <li>Will shush an incoming idea because it's on target</li>
+      </ul>
+    </div>
+  </div>
+
+  <p>If you are permanently in get-stuff-done mode, there is no aperture through which an idea can arrive. So the space has to be cultivated deliberately. Some people call it think time. Bill Gates famously took a think week — no busy work, just thinking — and it was during one of those weeks that he concluded the internet was not a fad.</p>
+
+  <p>This requires discipline, because distraction is extremely profitable. Welcome, she says, to the distraction economy — one that keeps people stuck in their old loops, partly because the algorithm's job is to show you more of what you already are. If you want to become a different version of yourself, change your content. She teaches this as a <strong>content diet</strong>; the host's word for the good version is <em>bloom scrolling</em>, the counterpart to doom scrolling, and she adopts it immediately.</p>
+
+  <h3>The science of shower thoughts</h3>
+  <ol class="stops">
+    <li><b>Load the problem</b>Study the data, understand the problem, hold it in mind. The relevant networks light up in a fixed pattern — which is exactly why the solution isn't there. The gridlock <em>is</em> the problem state.</li>
+    <li><b>Walk away</b>Sitting there demanding a solution won't move the activation. Get up.</li>
+    <li><b>Introduce new variables</b>Drink water, change rooms, change the playlist, splash your face, cook, walk, shower, run. Anything you touch, smell, hear or move through counts. The problem's associations are partly bound to your desk.</li>
+    <li><b>Don't distract, decouple</b>Texting and WhatsApp are not this — that's just more tasks. Whatever you switch to must not be so immersive that the problem can't stay warm underneath. A film you've seen a thousand times works; a new film doesn't.</li>
+  </ol>
+
+  <p>Reruns are soothing precisely because you can mind-wander through them. New short-form content is all novelty, so nothing wanders anywhere. She notes with some discomfort that this stuff is designed by people with her training — cognitive neuroscientists hired to capture and hold attention, monetised.</p>
+
+  <h3>Scheduling wandering</h3>
+  <p>The host objects that scheduled wandering sounds like a contradiction. Her answer: if you never schedule it, you never do it — busy people don't accidentally get bored. Give yourself an hour and see how many usable ideas come out. If you care about something, put it in the calendar.</p>
+</section>
+
+<!-- 8 -->
+<section id="media" style="--line:var(--l8)">
+  <div class="route"><span class="bar"></span>Route 8 · Media</div>
+  <h2 class="sec">Long form builds you, short form eats you</h2>
+
+  <p>She's emphatic that this is about form, not just content — the cuts themselves, the length, the novelty rate. Junk food is fine occasionally; the question is whether your whole diet is junk food, and what that looks like a year in.</p>
+
+  <div class="compare">
+    <div>
+      <h4>Long form</h4>
+      <ul>
+        <li>Story and narrative — highs, lows, unanticipated turns</li>
+        <li>Feeds the DMN and autobiographical planning</li>
+        <li>Character building creates familiarity and then empathy; films have been shown to increase empathy</li>
+        <li>You remember it — and memory is another word for learning</li>
+        <li>Associated with connection</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Short form</h4>
+      <ul>
+        <li>Pure novelty, constant cuts, no arc</li>
+        <li>No memory, therefore no learning — try naming what you saw three reels ago</li>
+        <li>Increased depressive symptoms</li>
+        <li>Increased anxiety, driven by the jumpiness rather than the subject matter</li>
+        <li>Increased loneliness</li>
+      </ul>
+    </div>
+  </div>
+
+  <p>Her own upbringing complicates the easy story: unlimited television as a child, hours a day, at her immigrant parents' insistence so she would learn English. But all of it was long form. Go back to a show or a film from twenty or thirty years ago and count the scene changes, then compare with something recent. Producers, directors and editors all know that more cuts capture more attention — and it's true of children's programming too. Netflix, the host adds, now asks pitches whether a show works as second-screen viewing, because they assume the phone is already in the viewer's hand.</p>
+
+  <h3>Autobiographical planning</h3>
+  <p>Sitting down and thinking through the story of you and the future you're planning — the exact activity from route 2 and 3. It's a DMN function, it happens when you're bored, and children scrolling all day are handing that job to the outside world. The host notes it's not only children; he knows plenty of people a decade older than him with no idea what their story is.</p>
+
+  <h3>Why the news is like that</h3>
+  <p>News media knows what sells: bad news and rage bait. Once one channel uses it, everyone must or lose the ratings. The host frames it evolutionarily — threat is the most primitive human signal, so the reliable way to hold an audience is to keep them anxious, convinced everything is wrong and everyone is against them. She agrees you can't outvote your own biology on this; what you <em>can</em> do is cut yourself off. With executives whose minds are genuinely fogged she prescribes a total news blackout for a while, a rehabilitation period until they can hear their own thoughts again. Her line to them: the world will carry on whether you're watching or not — you're a CEO, you're not deciding the war.</p>
+
+  <h3>The loneliness hypothesis</h3>
+  <p>Start with a biological law that isn't a choice: humans are pack animals, designed for a collective, not for lone-wolf living. Human connection is a need like food or water — you get sick without it. Long-haul truck drivers who go days or weeks without conversation show brain degradation and atrophy resembling accelerated ageing or dementia, often while still young.</p>
+
+  <p>So why is a more connected world lonelier? Her hypothesis, from research she's doing now:</p>
+
+  <table class="tbl">
+    <tr><th>Chemical</th><th>Role</th></tr>
+    <tr><td>Dopamine</td><td>The brain's primary motivation molecule. Drives you towards the thing you need — here, social connection.</td></tr>
+    <tr><td>Oxytocin</td><td>The bonding hormone. What actually satisfies a connection need.</td></tr>
+    <tr><td>Serotonin</td><td>Contentment, feeling good and settled.</td></tr>
+  </table>
+
+  <p>Craving connection, you have two routes. Reach a real person — in life, by call, by video, at minimum a text — and you get the oxytocin and the serotonin, and the need is met. Or open social media, which she points out is no longer social: Instagram used to show your friends' photos and now shows strangers. You cannot bond with a stranger's reel. No oxytocin, no contentment, plus the documented rise in anxiety and depressive symptoms.</p>
+
+  <blockquote><p>It's eating candy when you're hungry. It tastes good, and an hour later you're hungrier than when you started.</p></blockquote>
+</section>
+
+<!-- 9 -->
+<section id="city" style="--line:var(--l9)">
+  <div class="route"><span class="bar"></span>Route 9 · Anatomy</div>
+  <h2 class="sec">Your brain, drawn as a city</h2>
+
+  <p>Shown a city map and asked to explain the brain through it, she maps the networks that matter most for performance. Not anatomically exact on locations, but the districts you need.</p>
+
+  <table class="tbl">
+    <tr><th>District</th><th>Structure</th><th>Job</th></tr>
+    <tr><td>Story studios</td><td>Default mode network</td><td>Makes the story — who you are, what you're building, why any of this means anything. Sends that meaning onward.</td></tr>
+    <tr><td>City hall</td><td>Central executive network</td><td>The CEO, front of the brain. Takes the goal, drives goal-directed attention, quiets everything else down.</td></tr>
+    <tr><td>Watchtower</td><td>Dorsal attention network</td><td>The spotlight. Shines your attention wherever it's told to — she likens it to the Eye of Sauron. It doesn't decide; it points.</td></tr>
+    <tr><td>Dispatch centre</td><td>Salience network</td><td>The 911 switchboard and satellite system. Something's happening — maybe important, maybe not. This is where external distraction enters and redirects the watchtower.</td></tr>
+    <tr><td>Alarm tower</td><td>Amygdala</td><td>Walnut-sized, deep in the centre. The alarm system. When it panics, the watchtower abandons your document.</td></tr>
+    <tr><td>Library and archive</td><td>Hippocampus</td><td>Memory. Sits close to the amygdala, which is why frightening and emotional things are more memorable.</td></tr>
+  </table>
+
+  <p>Run the working scenario. Story studios supply the meaning — you want to build the thing. City hall sets the goal and starts driving. The watchtower locks onto the research on your screen. As long as nothing interrupts, you keep focusing.</p>
+
+  <p>Now the real setup: a notification, another notification, five tabs, two people talking, a message to send, a quick scroll between. Every ping is dispatch shouting <em>look over here</em>, and the watchtower obediently swings the spotlight. You cannot switch dispatch off — it's there to keep you alive, it's a biological law like gravity. What you can do is <strong>control the environment so it isn't constantly triggered</strong>.</p>
+
+  <p>Her comparison is savage: if a school let children sit an exam with phones out, music playing, people chatting and walking in and out, every parent would demand a redo. Then ask what your own working environment looks like, and what your team's looks like — built for focus, or built for distraction?</p>
+
+  <h3>How to improve memory</h3>
+  <p>Counterintuitively, don't train memory — train attention. You can only remember what you attended to, so attention is the funnel. Widen the aperture and sharpen the focus, and more gets in to be stored. Heightened emotion also strengthens encoding; even anxiety about forgetting something makes you less likely to forget it.</p>
+</section>
+
+<!-- 10 -->
+<section id="chrono" style="--line:var(--l10)">
+  <div class="route"><span class="bar"></span>Route 10 · Sleep</div>
+  <h2 class="sec">Chronotypes, and why the 5am club is nonsense for most people</h2>
+
+  <p>The host confesses he keeps failing to become a 5am person despite genuine effort. Her first question back is simply: why do you want to be?</p>
+
+  <p>The foundation is not the hour. It's enough high-quality sleep — <strong>seven hours minimum as the goal</strong>. If you're not getting that, waking at 4:30 for push-ups, lemon water with cayenne, a cold plunge and a sauna achieves nothing. She calls the genre 5am club porn: endlessly written about, superficially appealing, and mostly false. That CEO isn't successful because he wakes at five. It's one of his strategies. Others do their best work between 8pm and midnight.</p>
+
+  <p>The reason waking late carries stigma is historical association with laziness, and she's glad modern leaders are coming out as night owls — Sundar Pichai has said some of his best thinking happens late at night, after dinner.</p>
+
+  <div class="study">
+    <span class="tag">Nobel Prize in Medicine, 2017</span>
+    <p>Three researchers established that humans do not share a single circadian rhythm. There are at least three genetic chronotypes — your biological optimum for energy, motivation, focus, even physical training, and for when you should wake and sleep.</p>
+  </div>
+
+  <table class="tbl">
+    <tr><th>Chronotype</th><th>Share</th><th>Energy shape</th></tr>
+    <tr><td>AM-shifted</td><td>Roughly a quarter</td><td>Wakes early and hormonally, no matter when they went to bed — the body will wake them at five even after a 3am night. Energy decreases linearly across the day; struggling by early evening.</td></tr>
+    <tr><td>Biphasic</td><td>The majority</td><td>Latin for two phases. Needs 45 minutes to an hour to ramp up, then a mid-morning peak in cortisol and epinephrine. Then the hardest afternoon crash of any type. If they take a real break — nap, workout, genuine rest — they get a strong second peak in late afternoon or evening. Skip the break and the second peak is much weaker.</td></tr>
+    <tr><td>PM-shifted</td><td>10–15%, and her own lab puts it nearer 10%</td><td>Prefers late nights and late mornings. Left alone, she'd naturally be up until 2–4am. Women who are PM-shifted are rarer still.</td></tr>
+  </table>
+
+  <p>She doesn't let her own chronotype run free — she shifts it back roughly three hours through behavioural adjustment, in bed around eleven, asleep by midnight, with blackout curtains and an eye mask holding the sleep in place. Knowing your type is not permission; it's information.</p>
+
+  <h3>Designing a day around a PM-shifted brain</h3>
+  <ul class="plain">
+    <li><strong>Morning — creative work.</strong> You're tired, therefore less inhibited, therefore more able to let the DMN run. Journal, brainstorm, read good input, see what surfaces.</li>
+    <li><strong>The dip — administration and training.</strong> Emails, calls, messages, shopping, the less important work. Put your workout here: exercising during the dip makes the later peak sharper. Most people save the workout for after work, which wastes it.</li>
+    <li><strong>Evening — the peak.</strong> This is protected focused work. She can't do it every night either, but when the next morning is free she gives herself the gift of working late and gets far more done.</li>
+  </ul>
+
+  <p>Everyone has roughly two to three hours a day when their brain is at its best. Most people's is mid-morning. The nine-to-five was not designed around any of this. Learn your type and protect that window whenever your obligations allow.</p>
+
+  <p>The host raises a common workaround — a multi-billionaire acquaintance who sleeps four hours, works, then sleeps four hours again. Her answer is unambiguous: that's split sleep, an old-school tactic that's hard on brain and body. The sleep research, including Matthew Walker's work at UC Berkeley, points clearly to sustained contiguous hours, with some added quality benefit from getting to sleep before midnight. It might be working for performance today; it isn't working for health, and there will be a bill.</p>
+
+  <p>Her lab makes its chronotype assessment freely available at <strong>mychronotype.com</strong>, with a PDF report covering all three types.</p>
+</section>
+
+<!-- 11 -->
+<section id="burnout" style="--line:var(--l11)">
+  <div class="route"><span class="bar"></span>Route 11 · Recovery</div>
+  <h2 class="sec">Stress isn't burnout, and stress isn't the enemy</h2>
+
+  <p>These are not the same thing, though enough of the first for long enough does produce the second. Stress has become a dirty word, and she pushes back: stress hormones mean focus, alertness, motivation. Remove all the cortisol from your body and you'd be in a coma. You need it.</p>
+
+  <p>What humans are designed for is <strong>stress cycles</strong>. Cortisol goes up; what goes up must come down. Get stressed about something, deal with it, done — dozens of times a day, no harm.</p>
+
+  <p>Modern life never closes the loop. The alarm goes off, which is the phone, so you're immediately into email, messages, confirmations, thumbs-up, news — before you've heard a single one of your own thoughts about priorities, goals or who you are. You've boarded a rollercoaster you didn't choose. Then work, then a meeting, then the next meeting, more email, more calls. The cycle never comes down; it just ratchets until you pass out, sleep, and start again.</p>
+
+  <blockquote><p>Stress doesn't kill. Never completing the stress cycle kills.</p></blockquote>
+
+  <p>She's also careful about the word burnout. Clinical burnout is serious and comparatively rare; a lot of what gets called burnout is stress and anxiety. She recounts a 22-and-a-half-year-old, one quarter into his first job out of college, already declaring himself clinically burned out — and asks how that could possibly be feasible. Chronic stress that never closes out over a long period is genuinely damaging. The goal is to close the cycles.</p>
+
+  <h3>The 3M framework</h3>
+  <p>Developed and tested in her lab, designed for people who work extremely hard and intend to keep doing so. Three kinds of break:</p>
+
+  <table class="tbl">
+    <tr><th>Break</th><th>Cadence</th><th>Length</th></tr>
+    <tr><td>Micro</td><td>Every day</td><td>A few minutes — at least ten, fifteen to twenty is comfortable</td></tr>
+    <tr><td>Meso</td><td>Every week</td><td>Two to four hours; focus on the two if four feels impossible</td></tr>
+    <tr><td>Macro</td><td>Every month</td><td>Half a day to a full day; the half-day is enough</td></tr>
+  </table>
+
+  <h3>The condition that makes them work</h3>
+  <p>All three only count if you achieve <strong>complete psychological detachment</strong> — the mental equivalent of being off the grid. Not thinking about deadlines, not thinking about the people you're responsible for. Which is very hard, because resting is exactly when the mind returns to all of it.</p>
+
+  <p>So her practical answer is not to rest passively but to do something active and challenging enough that thinking about your problems is impossible:</p>
+  <ul class="plain">
+    <li><strong>Make it novel.</strong> Don't run the same route every day — you'll go on autopilot and tune straight back into your worries. Change the workout, mix it up, make your brain ask <em>where are we, what are we doing</em>.</li>
+    <li><strong>She uses cooking.</strong> A recipe she's made a hundred times lets her chop vegetables while worrying. A recipe she's never attempted forces the watchtower to stay right here.</li>
+    <li><strong>Force a hobby.</strong> Something new and skill-based — she's learning the harmonica; juggling and hacky sack get mentioned. You don't even have to be interested. If you're a high-performance junkie worried about burnout, treat the hobby as part of peak performance and impose it on yourself.</li>
+    <li><strong>Flow counts.</strong> They agree that hosting and appearing on the podcast is itself detachment for both of them — cognitively demanding enough that neither can drift, so for a few hours the rest of the world is genuinely gone.</li>
+  </ul>
+</section>
+
+<!-- 12 -->
+<section id="study9" style="--line:var(--l12)">
+  <div class="route"><span class="bar"></span>Route 12 · Evidence</div>
+  <h2 class="sec">Nine weeks, 450 students, and results she didn't expect</h2>
+
+  <p>She shares unpublished data — analysed the previous night — from a class she teaches at UC Berkeley called <em>Mind, Machine and Meaning</em>. It's a living experiment: rather than only learning about behaviour change and neuroplasticity, 450 undergraduates go through it while the course runs, and are measured throughout.</p>
+
+  <h4>Measured before and after</h4>
+  <p>Attention span, complex working memory (a proxy for general fluid intelligence), loneliness, meaning and life satisfaction, depression, anxiety, stress levels.</p>
+
+  <h4>The nine-week protocol</h4>
+  <ul class="plain">
+    <li>A digital detox — nobody surrendered their phone. Limits on scrolling, aimed specifically at short-form social media. Six-hour-a-day users came down to about two; two-hour users to around thirty minutes.</li>
+    <li>Social accountability: exceed your limit and a text goes to a friend, and to her. Everyone finds out.</li>
+    <li>A therapist brought in to teach healthier emotional regulation — because removing the coping mechanism without replacing it leaves people sitting in feelings they were numbing, and it feels terrible.</li>
+    <li>Speakers who had been through serious digital addiction, telling their stories.</li>
+    <li>Content diet work: turn doom scrolling into bloom scrolling. Audit the accounts that teach you nothing, research and find ones that challenge you — different for the artists, the founders, everyone.</li>
+    <li>Homework one week: watch a film, minimum ninety minutes, with no second screen. Long-form podcasts allowed.</li>
+    <li>Replace digital connection with the real thing: a large party with food, games and live music; hikes; students set up on blind dates.</li>
+    <li>Final project: pick up a hobby and work at it across the semester.</li>
+  </ul>
+
+  <p>It was hard. There were tears. Four hundred and fifty people going through withdrawal simultaneously, buffered with connection and play. And she's blunt that the film homework was genuinely difficult — if you're addicted to candy, you don't want the mapo tofu, however nutritious it is.</p>
+
+  <h4>The results after nine weeks</h4>
+  <ul class="plain">
+    <li>Significantly less lonely</li>
+    <li>Significantly less depressed</li>
+    <li>Significantly less anxious</li>
+    <li>Attention spans up significantly</li>
+    <li>Complex working memory — the fluid-intelligence proxy — up significantly</li>
+  </ul>
+
+  <p>And the timing worked against the result: the baseline was taken when students returned from break feeling good, while the follow-up landed in the middle of midterms when they were maximally stressed. It still came out that strongly. Her honest reaction is that she expected benefits, not this many this fast.</p>
+
+  <p>Pressed on self-report bias — wouldn't students just tick the good boxes after nine weeks of this? — her answer is that attention span and working memory are cognitive assessments, not questionnaires. You sit at a machine and try to stay focused on something boring; the score is how long you last before you slip. You can't game that. The surveys are anonymous with no incentive to flatter, and her actual worry was the opposite: students rushing the answers during exam season.</p>
+
+  <blockquote><p>Neuroplasticity is real. Young people do not have to be this isolated, this anxious, or this unable to pay attention.</p></blockquote>
+</section>
+
+<!-- 13 -->
+<section id="personal" style="--line:var(--l13)">
+  <div class="route"><span class="bar"></span>Route 13 · Personal</div>
+  <h2 class="sec">Powerlessness, addiction, and what it cost</h2>
+
+  <p>Asked when she felt most powerless, she names her own struggle with addiction — and calls it a cruel joke from the universe that someone who studies addiction, neuroplasticity and attention got caught by it anyway. She has been addicted to smoking, drinking, scrolling and sugar among other things, and describes a lifelong sweet tooth she still manages with systems rather than willpower. Studying it prevented nothing. What works is awareness, discipline, and building systems because balance doesn't arrive naturally.</p>
+
+  <p>Her point in telling it: everyone is susceptible, nobody is above the biology, and shame makes the loop worse rather than better. What matters is the choices, the intention about how you spend your time, and care about what you let into your mind.</p>
+
+  <p>The reversal is that the most powerless period produced the most powerful feeling she's had — overcoming it left her feeling unstoppable, so the powerlessness turned out to be the opportunity.</p>
+
+  <h3>Her framework when powerlessness returns</h3>
+  <p>She flags it as bordering on spiritual. She believes a great deal of her reality is a construct of her own mind, which means she can influence her life through what happens in there — so she protects it, audits what it's doing and thinking, and doesn't let bad material in. When she feels powerless she reminds herself that she creates everything in her life.</p>
+
+  <p>The mechanism underneath the mysticism: rehearsal and visualisation. Research repeatedly shows the brain can barely distinguish vividly daydreaming about something from doing it. So when you feel powerless, deliberately daydream yourself as the most powerful person in the world, and the feeling starts to follow.</p>
+
+  <h3>The cost of ambition</h3>
+  <p>Her family and friends know the cost because they watched it. Relentless focus on building what she wanted to build left no room for distraction — and she sacrificed fun, personal travel, holidays and leisure. She avoided social media entirely until recently. She lost friendships and important relationships to hyperfocus on work. The addictions came out of the same relentless drive. She says she has nearly lost her life in pursuit of her goals.</p>
+
+  <p>She doesn't call it regret, even though regrettable things happened, because she learned from it, can now teach it, and has corrected course — she's become deliberately community-oriented, with her people around her constantly. What she lost, she learned from, which she offers as all any of us can do.</p>
+
+  <p>The episode closes with a topic they ran out of time for and promised for next time: the ten laws of becoming superhuman.</p>
+</section>
+
+<!-- 14 -->
+<section id="toolkit" style="--line:var(--ink)">
+  <div class="route"><span class="bar"></span>Every practice, in one place</div>
+  <h2 class="sec">The toolkit</h2>
+
+  <ul class="check">
+    <li><div><b>Run the multitasking test</b>Two lines, straight through, then alternating. Feel the switching cost in your own handwriting before you argue with it.</div></li>
+    <li><div><b>Build a phone parking lot</b>A box or drawer out of your visual field for focused work, meetings, brainstorms and decisions. Off, not face down.</div></li>
+    <li><div><b>Close the notification taps</b>Desktop too. One document, one screen, nothing pinging into the dispatch centre.</div></li>
+    <li><div><b>Phone off 15–30 minutes before bed, back on 15–30 minutes after waking</b>Protect the morning window for your own thoughts before the world assigns you its priorities.</div></li>
+    <li><div><b>Write your identity story</b>Values-based belief, then the data you know, then what improves, then "I'm the type of person who…". Review and rewrite it daily.</div></li>
+    <li><div><b>Redirect the old narrative</b>When the victim story starts, interrupt it and move your attention back to the story you chose.</div></li>
+    <li><div><b>Convert every goal into an implementation intention</b>When <em>this</em> happens, I do <em>that</em> — described in cinematic detail, with the smallest possible action.</div></li>
+    <li><div><b>Install a cognitive pause</b>Before the craving becomes the behaviour, ask what you're feeling and why. Then 60 seconds of something else, with permission to proceed afterwards.</div></li>
+    <li><div><b>Take breaks that are actually breaks</b>Outside, moving, away from the screen. Scrolling measures roughly the same as no break at all.</div></li>
+    <li><div><b>Schedule think time</b>Bored, unstimulated, wandering — put it in the calendar or it will never happen.</div></li>
+    <li><div><b>Use the shower method deliberately</b>Load the problem, walk away, change your environment, avoid anything too immersive to think under.</div></li>
+    <li><div><b>Audit your content diet</b>Cut what teaches you nothing, add accounts and long-form that challenge you. Bloom, not doom.</div></li>
+    <li><div><b>Watch a film with no second screen</b>Ninety minutes, single screen. If that's hard, that's the diagnosis.</div></li>
+    <li><div><b>Find your chronotype and defend your peak</b>Two to three prime hours daily. Creative work in the low-inhibition window, admin and training in the dip, focused work at the peak.</div></li>
+    <li><div><b>Seven hours of contiguous sleep, minimum</b>The hour you wake matters far less than this. Split sleep isn't a hack.</div></li>
+    <li><div><b>Close your stress cycles</b>Micro daily, meso weekly, macro monthly — with complete psychological detachment, via something novel and demanding enough to occupy you.</div></li>
+    <li><div><b>Force a hobby</b>New, skill-based, slightly difficult. Treat it as part of your performance, not a reward for it.</div></li>
+    <li><div><b>Choose real connection over the feed</b>The craving is for bonding. Only people supply the oxytocin.</div></li>
+  </ul>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <p>Notes compiled from the full episode transcript. Studies referenced: UT Austin on phone presence and fluid intelligence; Stanford on self-assessed multitaskers; Nature 2024 on break types; the 2017 Nobel Prize in Medicine on circadian chronotypes; Peter Gollwitzer on implementation intentions; Matthew Walker on contiguous sleep; and her own unpublished nine-week UC Berkeley data.</p>
+  <p>Chronotype assessment: mychronotype.com</p>
+</footer>
+
+</body>
+</html>

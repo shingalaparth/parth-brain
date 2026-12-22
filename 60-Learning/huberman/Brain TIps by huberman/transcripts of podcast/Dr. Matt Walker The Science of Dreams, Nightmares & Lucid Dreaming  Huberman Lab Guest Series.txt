@@ -1,0 +1,3716 @@
+00:00 welcome to the hubman lab guest Series
+00:02 where I and an expert guest discuss
+00:05 science and science-based tools for
+00:06 everyday
+00:08 life I'm Andrew huberman and I'm a
+00:10 professor of neurobiology and
+00:12 Opthalmology at Stanford school of
+00:14 medicine today marks the sixth episode
+00:16 in our sixth episode series all about
+00:18 sleep with expert guest Dr Matthew
+00:21 Walker today's episode focuses on sleep
+00:24 and dreaming as well as lucid dreaming
+00:26 we talk about what's happening in your
+00:28 brain when you dream both mundane dream
+00:30 as well as heavily emotionally Laden
+00:32 dreams and we discuss how to think about
+00:34 and perhaps even interpret the content
+00:36 of your dreams and we talk about lucid
+00:38 dreaming which are dreams that occur
+00:40 while in sleep of course in which you
+00:42 are aware that you are dreaming and
+00:44 because Unfortunately they are
+00:45 relatively common we also talk about
+00:47 nightmares and both what to do about
+00:50 nightmares as well as how to think about
+00:52 nightmares this being the final episode
+00:54 in the six episode series all about
+00:55 sleep I put the call out on my social
+00:57 media handles for any and all questions
+00:60 about sleep that I could direct to Dr
+01:02 Matthew Walker so as today's episode
+01:04 closes I ask him those questions
+01:06 focusing specifically on the questions
+01:08 that were most frequently asked by you
+01:10 the audience and he answers them in
+01:12 Rapid succession before we begin I'd
+01:15 like to emphasize that this podcast is
+01:16 separate from my teaching and research
+01:18 roles at Stanford it is however part of
+01:20 my desire and effort to bring zero cost
+01:22 to Consumer information about science
+01:24 and science related tools to the general
+01:26 public in keeping with that theme I'd
+01:28 like to thank the sponsors of today's
+01:29 podcast our first sponsor is better help
+01:32 better help offers Professional Therapy
+01:34 with a licensed therapist carried out
+01:36 online now I've been doing therapy for
+01:38 well over 30 years initially I had to do
+01:40 therapy against my will but of course I
+01:42 continue to do it voluntarily over time
+01:44 because I really believe that doing
+01:46 regular therapy with a quality therapist
+01:48 is one of the best things that we can do
+01:50 for our mental health indeed for many
+01:52 people it's as beneficial as getting
+01:53 regular physical exercise the great
+01:55 thing about better help is that it makes
+01:56 it very easy to find a therapist that's
+01:58 optimal for your needs and I think it's
+02:00 fair to say that we can define a great
+02:02 therapist as somebody with whom you have
+02:04 excellent Rapport somebody with whom you
+02:07 can talk about a variety of different
+02:08 issues and who can provide you not just
+02:10 support but also insight and with better
+02:13 help they make it extremely convenient
+02:15 so that it's matched to your schedule
+02:16 and other aspects of your life if you'd
+02:18 like to try betterhelp you can go to
+02:20 betterhelp.com huberman to get 10% off
+02:23 your first month again that's
+02:25 betterhelp.com
+02:26 huberman today's episode is also brought
+02:29 To Us by element element is an
+02:31 electrolyte drink that has everything
+02:32 you need and nothing you don't that
+02:34 means plenty of the electrolytes
+02:35 magnesium potassium and sodium and no
+02:37 sugar as I mentioned before on this
+02:39 podcast I'm a big fan of salt now I want
+02:42 to be clear people who already consume a
+02:43 lot of salt or who have high blood
+02:46 pressure or who happen to consume a lot
+02:48 of processed foods that typically
+02:49 contain salt need to control their salt
+02:51 intake however if you're somebody who
+02:53 eats pretty clean and you're somebody
+02:54 who exercises and you're drinking a lot
+02:56 of water there's a decent chance that
+02:58 you could benefit from ingesting more
+02:59 Electro ltes with your liquids the
+03:01 reason for that is that all the cells in
+03:03 our body including the nerve cells the
+03:05 neurons require the electrolytes in
+03:07 order to function properly so we don't
+03:08 just want to be hydrated we want to be
+03:10 hydrated with proper electrolyte levels
+03:12 with element that's very easy to do what
+03:15 I do is when I wake up in the morning I
+03:16 consume about 16 to 32 ounces of water
+03:18 and I'll dissolve a packet of element in
+03:20 that water I'll also do the same when I
+03:23 exercise especially if it's on a hot day
+03:24 and I'm sweating a lot and sometimes
+03:26 I'll even have a third element packet
+03:28 dissolved in water if I'm exercising
+03:30 really hard or sweating a lot or if I
+03:32 just notied that I'm not consuming
+03:33 enough salt with my food if you'd like
+03:35 to try element you can go to drink
+03:37 element spelled El
+03:39 mn.com huberman to claim a free element
+03:41 sample pack with your purchase again
+03:43 that's drink element LM nt.com huberman
+03:46 today's episode is also brought To Us by
+03:48 Helix sleep Helix sleep makes mattresses
+03:50 and pillows that are customized to your
+03:52 unique sleep needs it's abundantly clear
+03:55 that sleep is the foundation of mental
+03:56 health physical health and performance
+03:58 when we're getting enough quality sleep
+04:00 everything in life goes so much better
+04:02 and when we are not getting enough
+04:03 quality sleep everything in life is that
+04:05 much more challenging now one of the key
+04:07 things to getting a great night sleep is
+04:09 to have the appropriate mattress
+04:10 everyone however has slightly different
+04:12 needs in terms of what would be the
+04:13 optimal mattress for them Helix
+04:16 understands that people have unique
+04:17 sleep needs and they've designed a brief
+04:19 two-minute quiz that asks you questions
+04:21 like do you sleep on your back your side
+04:23 or your stomach do you tend to run hot
+04:24 or cold during the night or maybe you
+04:25 don't know the answers to those
+04:26 questions if you go to the Helix site
+04:28 and take that brief quiz they'll match
+04:29 you to to a mattress that's optimal for
+04:31 you for me it turned out to be the dusk
+04:33 D mattress it's not too hard not too
+04:36 soft and I sleep so much better on my
+04:37 Helix mattress than on any other type of
+04:39 mattress I've used before so if you're
+04:41 interested in upgrading your mattress go
+04:43 to helixsleep.com
+04:45 huberman take their brief two-minute
+04:47 sleep quiz and they'll match you to a
+04:48 customized mattress for you and for this
+04:50 month only May 2024 you can get up to
+04:53 30% off all mattresses and two free
+04:56 pillows again that's helixsleep.com
+04:58 huberman to get 30% off and two free
+05:02 pillows and now for my conversation with
+05:04 Dr Matthew Walker Dr Walker my day good
+05:08 fellow Dr
+05:10 hubman today is the Sixth and final
+05:13 episode in the six episode series that
+05:15 we've been recording on sleep during
+05:18 episode one you told us about the
+05:19 biology of sleep and some actionable
+05:21 items to get the basics of sleep well
+05:24 worked out for each of us and it's
+05:26 highly particular to our individual
+05:29 needs and you explained to define those
+05:31 needs then you beautifully described
+05:34 in-depth protocols for let's call it
+05:37 optimizing one sleep and then a third
+05:39 episode focused on caffeine napping and
+05:43 also food intake and its impact on
+05:45 sleep we talked about the relationship
+05:47 between sleep and learning and memory
+05:50 and
+05:51 creativity and then of course in the
+05:53 fifth episode just prior to this one you
+05:55 beautifully described the literature and
+05:57 actionable tools for connecting sleep
+05:60 sleep to emotional health and mental
+06:02 health as well as the relationship
+06:04 between lack of sleep and certain mental
+06:06 health challenges or
+06:08 conditions today we are going to dive
+06:10 into a truly exciting and fascinating
+06:14 topic which is dreaming I can think of
+06:18 fewer topics more intriguing than dreams
+06:21 I know there's a lot of interest in
+06:22 lucid dreaming that is one dreaming
+06:26 while being aware that one is dreaming
+06:28 you'll tell us more about that but I
+06:30 think Dreams Just Intrigue and Fascinate
+06:32 us for so many reasons but not the least
+06:34 of which is that at some point we all
+06:36 seem to have them and they seem to have
+06:39 a relevance for our lives they're not
+06:42 just epip phenomena as we say so today I
+06:44 know you're going to explain what they
+06:46 do and do not provide for us and I'm
+06:48 really excited to dive into this topic
+06:50 it's something that I've been fascinated
+06:51 by and I know many people are fascinated
+06:53 by so just to kick things off how do we
+06:57 Define dreaming what is a dream what is
+06:59 a dream
+07:01 state you would think it's fairly simple
+07:04 because when people say oh I had the
+07:06 strangest dream last night everyone
+07:09 seems to know what a dream and by the
+07:11 way dreaming is is we take it for
+07:14 granted we say oh I had a strange dream
+07:16 last night just think about it though
+07:18 last night both you and I and everyone
+07:21 listening as long as they slept we all
+07:23 became flagrantly
+07:26 psychotic now now before you reject my
+07:30 my diagnosis of your nightly psychosis
+07:35 I'll give you five good reasons first
+07:37 when we start to dream we see things
+07:39 which are not there so we hallucinate
+07:42 second we believe things that could not
+07:44 possibly be true so we're delusional
+07:48 third we get confused about time place
+07:51 and person so we're suffering from
+07:54 disorientation fourth we have these
+07:57 wildly fluctuating emotions something
+07:59 think that's psychiatrists called being
+08:01 affectively
+08:03 labile and then how wonderful you woke
+08:06 up this morning and you forgot most if
+08:09 not all of that dream experience so you
+08:11 are suffering from
+08:13 Amnesia if you were to experience any
+08:15 one of those five symptoms while you're
+08:17 awake we'd probably be seeking
+08:19 psychological or psychiatric treatment
+08:22 but for reasons that we still don't
+08:24 fully understand that seems to be a
+08:26 normal biological and psychological and
+08:29 in fact and I'll describe the data
+08:32 absolutely necessary life support
+08:34 perhaps necessary set of experiences to
+08:38 go
+08:39 through so that's the peculiarity of
+08:43 dreaming but how do we Define it one of
+08:46 the loose definitions that we often use
+08:48 in sleep science is that a dream is any
+08:51 report of mental activity upon Awakening
+08:55 so I'll come into the laboratory and
+08:56 I'll wake you up and I'll say what was
+08:58 going through your mind and if you just
+09:00 say nothing think really then we note
+09:03 that down as no dream
+09:06 report but if you were to say well you
+09:10 know what I was actually just thinking
+09:12 about the next time you're going to come
+09:14 in and wake me
+09:15 up um then we would report that as a
+09:18 dream but that's not really what most
+09:21 people mean when they say I had this
+09:25 strange dream what they're referring to
+09:28 is dreaming that takes place during the
+09:31 stage of sleep called rapid eye movement
+09:32 sleep or REM sleep and during REM sleep
+09:36 there we have these bizarre
+09:39 hallucinogenic these Vivid these
+09:42 narrative these emotion filled story
+09:46 experiences those are the types of
+09:49 reports that we get principally from Ram
+09:51 sleep so if I were to go back to episode
+09:54 one and say think about those different
+09:56 stages of sleep light non-rm sleep deep
+09:59 non-rm sleep and REM sleep when does
+10:02 dreaming occur well if I wake you up
+10:06 during stage two nonrem sleep that's one
+10:09 of the lighter forms of non-rm early in
+10:12 the night but especially later in the
+10:13 night you typically will report a dream
+10:17 maybe about 50% probability 50% of the
+10:20 time I wake you up out of that stage no
+10:22 report the other half yes if I wake you
+10:26 up out to a deep non-r sleep stages
+10:28 three and four we down to a 0 to 20%
+10:31 chance that you'll report a dream so
+10:34 very very unlikely if I wake you up out
+10:37 of REM sleep somewhere between 80 to 90%
+10:41 probability that you were going to
+10:44 report a dream there's Nuance in that
+10:46 REM sleep Story by the
+10:48 way rapid eye movement sleep is defined
+10:52 by those rapid eye movements but when
+10:54 you're in that stage of sleep you're not
+10:56 always having the eye movements they
+10:58 come in these strange phases so though
+11:01 you will be in REM sleep and we can
+11:03 Define that with lots of different um
+11:06 sensors on your brain and your body but
+11:08 then there will be times when your eyes
+11:10 are darting back and forth and times
+11:12 when your eyes are not and when those
+11:14 eyes are moving during REM sleep we call
+11:16 that phasic REM sleep and when they're
+11:19 not we call it tonic REM sleep don't
+11:22 worry about the the
+11:23 terminology when I wake you up out of
+11:26 tonic R sleep when the eyes aren't
+11:28 moving I'm around that 80% probability
+11:32 if I wake you up out of real sleep when
+11:34 your eyes are darting back and forth
+11:36 there is 95 to 100% probability that
+11:40 you're going to report a
+11:42 dream some people theories in the past
+11:45 have said well if that's the case then
+11:48 presumably those eye movements are
+11:50 tracking something in the dream if you
+11:53 do careful analyses that just does not
+11:56 seem to hold up there is some evidence
+11:58 that that may be the case
+11:60 but your eyes are moving back and forth
+12:03 it seems that these are impulses that
+12:05 are going to your eyes that don't have a
+12:07 strong correlation with what it is that
+12:09 you're dreaming visually in the scene
+12:12 that's that's not the case but that's a
+12:15 little bit of a definition of what
+12:17 dreaming is and also when dreaming
+12:20 occurs I should probably note by the way
+12:23 that we human beings we seem to be
+12:27 special in our REM sleep dreaming
+12:30 amounts now I've just done a little bit
+12:32 of a slight of hand when I say REM sleep
+12:35 I'm going to infer that it's dreaming
+12:38 but Charles nun um wonderful scientist
+12:43 has looked at the proportion of REM
+12:46 sleep across different mammals and what
+12:50 he found was that we human beings are a
+12:54 complete anomaly when it comes to our
+12:56 relative amounts of REM sleep in other
+12:59 words our dream
+13:00 sleep he found that across most other
+13:04 primates REM sleep was usually averaging
+13:07 about 9% of the sleep
+13:11 period however we human beings on
+13:14 average including When We're Young will
+13:17 have a REM sleep proportion of about 20%
+13:20 so if you plot the amount of REM sleep
+13:23 of primates in a graph they're all sort
+13:26 of clustered around this mean and then
+13:28 all of a sudden on the our right hand
+13:30 side you've got this one single data
+13:32 point that sticks out that's us human
+13:35 beings and we don't fully understand why
+13:38 it is that we have such exceptional
+13:41 amounts of REM sleep now I've done a lot
+13:43 of hand waving and written some theories
+13:45 about why that is but it's still it's
+13:47 still very
+13:49 unclear the other thing and that's a
+13:51 very I I can go very philosophical about
+13:54 the functions of REM sleep and how it
+13:56 changed as we made the transition as a
+13:59 species from tree to ground because
+14:01 don't forget as we mentioned in one of
+14:02 our episodes when you're hanging like a
+14:06 bird on a tree or you're resting on a
+14:10 branch as a primate up in the trees and
+14:13 you go into REM sleep you lose muscle
+14:15 tone so it's quite a fragile state when
+14:18 you're 30 foot up in the air and you've
+14:20 got um gravity desperately wanting to
+14:23 bring you and your your limbs down to
+14:25 the ground but when we made the
+14:27 transition down from tree to ground we
+14:30 no longer had to worry about that did
+14:33 that open up the opportunity for more
+14:35 REM sleep to occur and that explains why
+14:38 we human beings have that we don't know
+14:41 REM sleep however does seem to be quite
+14:45 fundamental and fundamental from a life
+14:48 necessary perspective there were some
+14:51 studies done back in the 1980s and there
+14:54 are studies that have not really been
+14:56 replicated and I I think I agree as to
+14:58 why because ethically and and you know
+15:01 they're right in that Gray Zone in fact
+15:04 for me I find them quite uncomfortable
+15:05 when I speak about them or even teach
+15:07 them in class they took rats and they
+15:09 deprived them of sleep totally and what
+15:13 they found was that Rats on average will
+15:15 die somewhere between about 13 to 17
+15:20 days after total sleep deprivation in
+15:23 other
+15:23 words rats will die almost as quickly
+15:26 from sleep deprivation as they will from
+15:28 food deprivation it's that that
+15:30 essential brutal but then they did
+15:32 something different they said well what
+15:34 about the different stages of sleep so
+15:36 they selectively deprived them of either
+15:38 non-rem sleep and REM
+15:42 sleep the hypothesis was perhaps that
+15:45 non-rm sleep is from an evolutionary
+15:48 perspective a much older form of sleep
+15:50 the first stage of sleep that came into
+15:53 being was non-rm sleep and the way we
+15:55 answer that is we look across philogyny
+15:58 and these sort of different branches and
+15:60 what we find is that in insects and in
+16:03 reptiles amphibians and
+16:05 fish they all seem to have non-rem sleep
+16:09 but for the most part with a few
+16:11 exceptions they don't seem to have REM
+16:12 sleep but if you look at birds and
+16:15 mammals they do have REM sleep and in
+16:18 fact it seems as though REM sleep
+16:19 evolved twice independently once in
+16:22 Birds once in mammals which tells us
+16:25 probably that it it's essential if it's
+16:27 being forced through the evolutionary
+16:28 pipe twice
+16:30 independently so you would argue well if
+16:33 I selectively deprived you of nonr the
+16:35 older stage of sleep presumably that's
+16:38 more life support necessary and REM
+16:41 sleep REM sleep is the new kid on the
+16:43 Block
+16:44 evolutionarily they found the opposite
+16:46 they found that if they selectively
+16:47 deprive rats just of non-rem sleep they
+16:51 did die but it took them longer they
+16:53 died after about 60 days if you deprive
+16:57 them of REM sleep dream sleep they died
+16:60 after 40 days versus 60 days other words
+17:03 this this new type of sleep REM sleep
+17:06 seems to be on that basis maybe even
+17:09 more important to supporting life than
+17:12 non-r sleep it's super interesting and
+17:15 as I recall from graduate school there
+17:17 are certain patterns of brain activity
+17:19 that occur during a rapid eye movement
+17:21 sleep um maybe we could go a little bit
+17:24 deeper into those patterns of activity I
+17:26 know you touched on some of these
+17:28 patterns in the first EP episode um the
+17:30 thing that comes to mind here is PG
+17:32 waves pawns geniculate occipital um pwns
+17:35 being an area of the brain stem that is
+17:38 chocka block full of different neurons
+17:40 involved in basic functions rhythmic
+17:43 breathing um eye movements um and basic
+17:47 reflexive functions that preserve the
+17:49 the well-being and life of the animal
+17:52 and that the neurons there then um do
+17:55 indeed connect to the thalamus this is
+17:57 like egg like a shaped structure in the
+17:60 middle of the brain where you have
+18:01 something called the geniculate which is
+18:02 a uh there's a auditory geniculate and a
+18:06 and a visual geniculate but it projects
+18:08 to this relay station for vision mainly
+18:10 and hearing and then it goes up to the
+18:13 occipital lobe the area in the back of
+18:15 our brain that incited people as
+18:17 responsible for conscious perception of
+18:19 images and I was taught and I don't know
+18:21 if this is um still true uh that based
+18:26 on the work of people like um mer stad
+18:28 and um folks like that that these Pon
+18:30 geniculate occipital waves of activity
+18:33 that were ongoing during sleep I think
+18:35 during REM sleep um were essential for
+18:38 resetting uh something essential about
+18:41 brain function and wakefulness so that
+18:42 you needed these pggo waves and that
+18:45 maybe even the activation of the visual
+18:48 pathway was part of the reasons why we
+18:50 um often experience such robust uh
+18:53 visual hallucinations during dreams um
+18:56 what is thought about PG
+18:59 are they related to rapid eye movement
+19:01 sleep and um are they somehow the reset
+19:05 um that we need um and indeed is
+19:08 essential for life because as you
+19:09 pointed out in the absence of rapid eye
+19:11 movement sleep we
+19:13 die it's a great demonstration of the
+19:17 uniqueness of your brain I mean
+19:20 essentially what we're asking is um this
+19:22 is your brain on dreams explain and REM
+19:27 sleep has many different brain features
+19:30 to it the first of which is as we spoke
+19:33 in the first episode your electrical
+19:35 brain wave activity at the top of the
+19:37 brain the cortex looks almost identical
+19:40 to that which you have when you're awake
+19:42 which is stunning because you're not
+19:45 conscious you're lying completely still
+19:47 no presence of muscle tone whatsoever
+19:50 yet your brain seems to be just as on
+19:53 fire with electrical activity as it is
+19:55 when you're
+19:56 awake coming down a step though there
+19:59 are these unique pulses of electrical
+20:02 almost like lightning bursts that come
+20:05 up from the brain stem up to this
+20:07 sensory relay Center in your brain
+20:10 called the thalamus and then they were
+20:12 initially recorded out in the back of
+20:14 the brain in the visual cortex hence
+20:16 this pgo waves describes the three sites
+20:20 that I've just mentioned goes from the
+20:21 brain stem the ponds up to the thalamus
+20:24 a part of it called the geniculate and
+20:27 then out to the back of the brain called
+20:28 the ocip cortex
+20:30 pgo what they found was that those
+20:34 bursts of pgo wave activity were very
+20:37 much linked to these rapid eye movements
+20:40 so once you got this burst of a pgo wave
+20:43 um this sort of brain Stam up into the
+20:46 brain burst then you got one of these
+20:48 rapid eye movements so it was linking
+20:51 something there with the eye movements
+20:53 and I told you that when you're having
+20:54 these eye movements that's a state where
+20:56 there's a high probability of dreaming
+20:59 and is it a surprise then that the final
+21:01 destination of that lightning bolt where
+21:03 it sort of strikes is at the back of the
+21:05 brain in the visual cortex probably not
+21:09 there's also been some links with those
+21:11 PJ waves and
+21:13 learning not so much that those PG waves
+21:16 seem to consolidate memories in other
+21:18 words they may not be critical for sleep
+21:21 after learning but they seem to be
+21:24 related almost to sleep and initial
+21:28 learning and the more that animals learn
+21:31 the greater the amount of pgo wave
+21:33 activity they have when they go to
+21:36 sleep so pjo waves are unique PJ waves
+21:41 don't simply just hit the back of your
+21:43 brain that we've now measured them in
+21:45 all sorts of different cortical areas
+21:47 and they seem to light up the lightning
+21:49 splits as it were and it strikes all
+21:52 sorts of cortical areas so then the
+21:55 question was well let's take humans and
+21:58 let's put them inside of brain scanners
+22:01 let's allow them to fall into REM sleep
+22:03 and then we'll start scanning the
+22:06 brain what did we find it was very
+22:09 interesting when you look at the brain
+22:11 during REM sleep compared to let's say
+22:13 non-rem sleep you see motor regions of
+22:17 the brain lighting up you see visual
+22:19 regions of the brain lighting up just as
+22:21 we described you see memory related
+22:24 structures lighting up like the
+22:26 hippocampus and you see emotional
+22:28 related structures like the amydala and
+22:31 something called the anterior uh cortex
+22:34 uh the anterior singular cortex I should
+22:36 say so if I were to just show you an
+22:40 expert a brain Imaging map with memory
+22:43 centers related uh in terms of their
+22:46 activity emotion centers visual centers
+22:50 motoric centers and I were to say to you
+22:52 Andrew this is a scan that we got from
+22:54 an individual just describe the type of
+22:57 experience that you think this this
+22:59 person was having in the scanner you
+23:01 would probably look at it and say well
+23:03 they were probably recollecting things
+23:05 from their past memory structures they
+23:08 seem to be having a visual experience
+23:10 but there was also probably movement
+23:12 involved in that brain scanning
+23:14 experiment and also there seems to be
+23:17 some degree of emotionality to
+23:20 it that
+23:21 sounds strikingly similar to what we
+23:24 know dreams are like with one exception
+23:27 though and another part of the brain
+23:30 bucked the trend of increased activation
+23:33 during REM sleep that part of the brain
+23:35 with a far left and right sides of your
+23:37 frontal lobe something that we call the
+23:40 dorsal lateral prefrontal cortex
+23:42 terrible mouthful of word salad
+23:45 essentially just means the far left and
+23:46 right sides of your prefrontal cortex
+23:48 those are very important for logical
+23:51 rational thinking and decision making
+23:54 those parts of the brain went down in
+23:58 their activity almost as though they
+23:60 were suppressed during REM sleep
+24:02 dreaming so now let's go back to our map
+24:06 you're having a visual experience it's
+24:07 filled with movement and memories and
+24:11 emotions but it's utterly bizarre
+24:14 completely illogical and totally
+24:18 irrational if that's not a perfect
+24:21 neural definition of this thing called
+24:24 Dreaming I don't know what is it's so
+24:27 interesting we think of dreams or at
+24:29 least I think of dreams as a
+24:31 fragmented representation of real world
+24:34 experiences from our recent past maybe
+24:36 even the previous day you know sort of
+24:39 meshed with um our distant past
+24:43 experience and then of course our brain
+24:47 is also a very good anticipatory machine
+24:49 and somehow you know puts that into a
+24:51 movie that um for all purposes when
+24:54 we're in it we feel as if it's happening
+24:57 in real time yeah then of course uh we
+24:59 try and untangle what the meaning of all
+25:01 that is uh I think people are really
+25:03 intrigued by dreams um because they're
+25:05 they just feel so real to us and yet we
+25:08 know they're not of the same real that
+25:11 is our waking experience and um and you
+25:14 know throughout history people have um
+25:17 alluded to the idea or have been
+25:19 convinced of the idea that dreams are
+25:22 meaningful and something we're going to
+25:23 get into and I I should mention by the
+25:26 way that your dreams based on those
+25:28 brain pain scans still remained your own
+25:32 you were the only person privy to the
+25:35 experience of the dream itself I could
+25:38 stick you in a scanner and I could say
+25:39 you know were you having a visual dream
+25:41 and was it you know filled with motor
+25:43 activity and emotions and memories that
+25:46 tells me how you're dreaming it doesn't
+25:48 tell me what you're dreaming so at that
+25:53 point you still had this degree of
+25:56 security in privacy
+25:59 no longer it seems there was a great
+26:02 study done by a Japanese group using
+26:05 very Advanced Brain imaging technology
+26:07 and techniques such as multivoxel
+26:10 pattern analysis again word salad but
+26:13 it's a very clever technique and they
+26:16 were able to start to understand exactly
+26:20 what you Andrew huberman were dreaming
+26:23 and they would know what you were
+26:24 dreaming even before you woke up and
+26:27 told us what you were dreaming and they
+26:30 did a two-part experiment first they
+26:32 showed you lots of very specific images
+26:36 images of cars of women of houses of men
+26:42 of dogs of cats of just a whole category
+26:45 of different visual elements and your
+26:48 brain was being scanned as you were
+26:50 awake watching each of these and then
+26:52 using this clever analysis they were
+26:54 able to build up this very specific
+26:57 pattern this very specific template of
+26:59 activity that for you Andrew huberman
+27:02 said he is now looking specifically at a
+27:06 set of keys or he was looking at a car
+27:10 or he was looking at a woman or a man or
+27:13 a house and we knew ground truth in
+27:17 terms of what your brain looks like when
+27:20 it is seeing these different categories
+27:23 and then they did something clever then
+27:25 they let those individuals sleep and go
+27:28 into sleep and then they started waking
+27:30 them up and getting dream reports but
+27:33 once they got the dream reports the
+27:35 analysis sort of Team remained blind to
+27:39 those reports what they did was almost
+27:41 like a forensic team that goes hunting
+27:43 for DNA at a crime scene they had the
+27:46 DNA and they started going around and
+27:48 searching to see if they could find a
+27:50 DNA match but here they weren't using
+27:52 the DNA they were using these templates
+27:55 of a woman's face or a car or a house
+27:59 and they would search through this
+28:01 electrical this brain activity sort of
+28:03 static of your dreams at night and find
+28:07 these matches and then we could wake you
+28:10 up get the dream report and see how well
+28:13 did our brain performing a sort of
+28:16 algorithm match with your actual
+28:19 subjective report when you came out and
+28:21 it was stunning how close so I could
+28:25 tell you were dreaming but you were also
+28:27 dreaming about a house and a car you're
+28:32 dreaming about a woman turns out and we
+28:37 started to want your dreams as I said
+28:40 were your own but
+28:42 now no longer because science can start
+28:45 to reveal those what we can't yet do is
+28:49 understand which specific woman in which
+28:52 specific house so what you would
+28:54 probably see my brain based on my uh own
+28:57 proclivities lighting up is it would
+28:60 just be full of cars probably sports
+29:02 cars and then maybe another special uh
+29:05 individual woman those two things would
+29:07 be dominant but you wouldn't know that
+29:10 I'm dreaming about the new Porsche
+29:13 911 GT2 RS you can't tell that you can
+29:17 just simply tell me he was dreaming
+29:19 about a car so there is still some
+29:21 distance to go I can't help but ask
+29:24 based on what you just described when
+29:27 people say things in their dreams when
+29:29 they sleep talk um how Faithfully does
+29:31 that report what's in the dream it
+29:33 doesn't at all and the reason is because
+29:36 when you sleep talking or sleep walking
+29:39 or even sleep eating you're not dreaming
+29:42 because you're not in dream sleep this
+29:44 is one of the fallacies that
+29:46 sleepwalking or sleeptalking you're you
+29:49 know stop dreaming wake up you're
+29:51 dreaming you're waking someone out of
+29:53 the very depths of deep non-rm sleep and
+29:57 these different things sleep walking
+29:58 sleep talking sleep eating um sleep um
+30:03 there's sleep Associated sex behavior
+30:05 all of these things are what we call
+30:09 parasomnias Par meaning sort of around
+30:12 somnia obviously sleep so these are
+30:15 things that happen around sleep but
+30:17 they're not quite in sleep because when
+30:20 you have those you are launched from
+30:23 Deep non-rm Sleep up to wakefulness but
+30:26 you don't make it all the way to
+30:27 wakefulness and so you act out these
+30:29 very rote routine reflexive behaviors
+30:32 you just repeat certain words you lift a
+30:35 cup to your mouth go over to the
+30:37 refrigerator
+30:38 so they are not faithful to the dream
+30:42 because if I were to gently wake you as
+30:44 you're sleeptalking and say what was
+30:46 going through your head you'll say
+30:48 nothing at all and you don't report a
+30:50 dream I'd like to take a brief break and
+30:53 acknowledge our sponsor ag1 ag1 is a
+30:56 vitamin mineral probiotic drink that
+30:58 also can contains adaptogens and is
+30:59 designed to meet all of your
+31:01 foundational nutritional needs by now
+31:03 I'm sure you've all heard me say that
+31:05 I've been taking ag1 since 2012 and
+31:07 indeed that is true now of course I do
+31:09 consume regular Whole Foods every day I
+31:12 strive to get those Foods mostly from
+31:14 unprocessed or minimally processed
+31:16 sources however I do find it hard to get
+31:19 enough servings of fruits and vegetables
+31:20 each day so with ag1 I ensure that I get
+31:23 enough of the vitamins minerals
+31:25 Prebiotic fiber and other things
+31:26 typically found in fruits or vegetables
+31:28 and of course I still make sure to eat
+31:30 fruits and vegetables and in that way
+31:32 provide a sort of insurance that I'm
+31:33 getting enough of what I need in
+31:35 addition the adaptogens and other
+31:36 micronutrients in ag1 really help buffer
+31:39 against stress and ensure that the cells
+31:41 and organs and tissues of my body are
+31:43 getting the things they need people
+31:44 often ask me that if they were going to
+31:46 take Just One supplement what that
+31:47 supplement should be and I always answer
+31:49 ag1 if you'd like to try ag1 you can go
+31:52 to drink a1.com huberman to claim a
+31:55 special offer you'll get five free
+31:57 travel packs plus a year supply of
+31:59 vitamin D3 K2 again that's drink a1.com
+32:04 huberman earlier in this series You
+32:07 describ Beautiful experiments by Matt
+32:08 Wilson others at MIT um who explored
+32:13 neural activity within the brain within
+32:15 the hippocampus in particular an area
+32:17 associated with memory
+32:19 formation in which the
+32:21 neurons in the hippocampus fire in the
+32:24 same sequence as they did during a
+32:27 particular daytime activity that
+32:28 preceded that night's sleep but they do
+32:30 so at a much more rapid rate sometimes
+32:32 they play in Reverse Etc yeah um this
+32:35 raises the question of first of all is
+32:39 that sort of neural replay of events
+32:42 from the prior day is that also
+32:44 associated with Dreaming or more
+32:46 specifically is that Dreaming or is
+32:48 dreaming that and that's really to raise
+32:50 the larger question which is what is
+32:53 dreaming for what is the function of
+32:55 dreaming so what we know is that Matt
+32:58 Wilson's data during nonrapid ey move
+33:01 and sleep the brain was replaying those
+33:03 memories 10 to 20 times faster
+33:08 so but when you go into REM sleep it's
+33:10 down to 0 five times so listening to
+33:13 this podcast now and you hit that speed
+33:15 button and you drop it down to 0.5 that
+33:17 seems to be the replay speed during REM
+33:20 sleep we've not yet been able to confirm
+33:23 that in human beings but if we did does
+33:26 that mean we can explain the time time
+33:28 differences that seem to happen in the
+33:30 dream state that time is longer in the
+33:33 dream world than it is in the waking
+33:35 world I think that's
+33:37 fascinating but you're right it does
+33:40 point us more towards the question
+33:42 though of what are the functions of this
+33:45 state called Dreaming and we can get on
+33:47 to whether or not dreaming is a very
+33:51 faithful recapitulation of our waking
+33:55 experiences and I'll give you a spoiler
+33:57 now
+33:59 no but I'll give you the data in a
+34:01 second but the functions of dreaming
+34:05 come back to some of the functions of
+34:07 REM sleep that we described in an
+34:09 earlier episode those two related
+34:12 functions in the episode on learning in
+34:15 memory um was that one function of REM
+34:18 sleep seems to be creativity associating
+34:21 memories together so that you can come
+34:23 up with these wonderfully Divine
+34:26 solutions to problems you couldn't
+34:28 answer when you're awake the second came
+34:30 in our last episode about emotional and
+34:32 mental wellness and we spoke about this
+34:35 theory that we put forward that REM
+34:37 sleep is a form of overnight therapy and
+34:40 we described the evidence supporting
+34:41 that
+34:42 therapy so I would say that those are
+34:44 the two leading theories of REM sleep
+34:48 and Associated dreaming but I perhaps
+34:52 didn't give you the full story there
+34:55 there is a Twist in both of those
+34:57 stories I told you that when you are in
+35:01 REM sleep and you're dreaming the next
+35:03 day you are better able to assimilate
+35:05 and Associate memories and come up with
+35:07 these creative Insight
+35:09 Solutions it turns out that sleep is
+35:12 necessary for that and not just sleep
+35:15 but dream related sleep REM sleep is
+35:17 necessary for that but it's not
+35:20 sufficient you not only have to be
+35:22 asleep and dreaming to get those
+35:24 benefits you also have to be dreaming of
+35:26 the very things
+35:28 that you are trying to solve the next
+35:30 day there's a great study by a scientist
+35:33 called Robert stick gold at Harvard and
+35:36 he had a whole group of individuals
+35:38 learn a virtual Maze and they were
+35:41 dropped down in different locations of
+35:43 the Maze and they had to try to get out
+35:45 of the Maze and gradually when you're
+35:46 dropped down in different locations you
+35:48 do that enough times you start to build
+35:50 up this mental map of the Maze and then
+35:54 he let one half of those participants
+35:56 take a 9 minute nap and the other half
+35:59 remained awake and then some hours later
+36:02 they tested them on the Maze and they
+36:04 measured how quickly were you able to
+36:07 navigate and get out of the maze that
+36:09 was the outcome measure and sure enough
+36:11 just as we described those people who
+36:13 slept versus those who didn't they were
+36:16 better able to navigate The Maze after
+36:20 they had slept versus those who remained
+36:22 awake but then they went back and they
+36:25 separated those individuals who were
+36:28 napping into two classes because as they
+36:32 were napping they were waking them up
+36:34 intermittently and getting dream reports
+36:37 from them and what they found was that
+36:39 those people who slept and still had
+36:42 dream reports but those dreams were not
+36:45 related to The Maze they didn't show an
+36:48 improvement but those individuals who
+36:51 slept and who dreamt but also dreamt of
+36:55 the specific maze elements themselves
+36:57 they were the only subset of people of
+37:01 participants who showed the benefit and
+37:04 that's a beautiful demonstration that
+37:07 yes you need to sleep to get creative
+37:08 benefits and in fact seemingly have
+37:11 dream sleep but you also need to be
+37:13 dreaming about specific
+37:16 things is that rule true for the second
+37:19 function of REM sleep dreaming this
+37:21 overnight therapy benefit yes it does
+37:24 seem to be true there were some great
+37:26 Studies by a scientists who sadly passed
+37:28 away now Rosaline cartright and she was
+37:32 looking at different patient populations
+37:34 who had undergone really painful
+37:38 difficult emotional experiences for
+37:40 example a very bitter painful
+37:42 divorce and she would at the time that
+37:46 those individuals were going through
+37:48 this difficult challenge she would be
+37:50 recording their sleep looking at their
+37:52 different stages of sleep and she was
+37:54 collecting dream reports from them and
+37:56 then she would track them and their
+37:58 progression clinically over the next
+38:01 year and what she found was that some of
+38:05 those participants about 50% of them
+38:08 ended up getting clinical remission from
+38:11 the depression that was instigated by
+38:15 the painful experience they'd gone
+38:16 through the other half did not get
+38:19 clinical remission from their depression
+38:21 they remained depressed and then she
+38:23 used those two classes to go back and
+38:26 have a look at the sleep and dream
+38:28 reports and what she found was some
+38:31 differences in REM sleep but more
+38:32 interestingly were the differences in
+38:34 the dreams both of those sets of
+38:37 individuals were dreaming at the time of
+38:40 going through those difficult emotional
+38:42 experiences some of them however were
+38:44 dreaming of that challenging experience
+38:47 others were not those who dreamt but
+38:51 also dreamt of the problematic
+38:54 experience were the ones who went on to
+38:56 get clinical resolution from their
+38:58 depression those who dreamed but did not
+39:01 dream of those events seem to be the
+39:03 ones who did not get clinical remission
+39:06 from their depression in other words
+39:08 here once again is this new rule that
+39:10 when it comes to Dreaming it's not just
+39:12 about sleep and it's not just about
+39:14 dreaming it's about dreaming of the
+39:17 specific things that you're trying to
+39:19 get the functional benefit from whether
+39:22 that's creativity and insight or whether
+39:25 it's emotional resolution and over night
+39:28 therapy both of them seem to depend very
+39:31 much on the expression of dreaming of
+39:36 specific things itself and we'll come on
+39:38 to why that's maybe relevant when we
+39:40 speak about Lucidity too what you just
+39:43 said is very reassuring at least to me
+39:45 because uh when I'm going through a
+39:46 challenging phase um which somehow seems
+39:49 to happen periodically in my life at a
+39:51 frequency that uh let's just say keeps
+39:53 me dreaming um about things um You're
+39:56 Not Alone by the way I'm sure I'm not
+39:58 which is no no I didn't mean that I just
+39:60 mean that there are lots of people who
+40:02 can resonate with that so thank you for
+40:03 being vulnerable and sharing yeah yeah
+40:05 it's um one of these things where I you
+40:08 know put my head down on the pillow fall
+40:10 asleep and um on you know assuming I can
+40:13 get good sleep amidst those those real
+40:15 life events which is something that um
+40:18 sometimes is the case sometimes is not I
+40:20 always dream about things related to
+40:23 those events or those events in
+40:24 particular and I'm a longtime
+40:27 practitioner of of um writing down my
+40:29 dreams when I wake up from them um or as
+40:32 we discussed in an earlier episode I'll
+40:34 um my phone is on airplane mode at night
+40:36 typically I'll grab my phone and I'll
+40:38 hit the voice memo um button yeah or
+40:42 function rather and I'll just you know
+40:44 in my groggy state with my eyes closed
+40:47 so I'm not getting any light in my eyes
+40:48 I'll say you know I'll describe what I
+40:50 can recall of the dream then I'll
+40:52 sometimes go back and listen to those um
+40:54 those recordings and they've provided me
+40:56 Insight um
+40:58 and in some cases a path to Solutions so
+41:01 I'm 100% on board the fact that our
+41:04 dreams can help us resolve challenges in
+41:07 our waking day what's always fascinating
+41:09 to me though is how the dreams are not a
+41:11 one forone representation of what
+41:13 happened during the day it's you know I
+41:14 think symbolism is a is a is a Hallmark
+41:17 feature of of dreams you know um and
+41:20 that's uh something I know we're going
+41:22 to talk about you know in terms of dream
+41:23 interpretation and much has been made of
+41:25 this um throughout history um so it
+41:28 seems that when we're asking what are
+41:31 the functions of dreaming one of them is
+41:33 to resolve uh challenges from our
+41:35 daytime experience um it's emotional
+41:38 first aid yeah that's beautifully put
+41:41 and in an earlier episode on learning
+41:43 memory and creativity you uh described
+41:47 how specific sleep stages and perhaps
+41:50 dreams themselves are involved in the
+41:53 consolidation of of memories from
+41:55 daytime experiences or things that we're
+41:57 trying to learn from daytime experiences
+41:59 and then in the episode on sleep and
+42:01 emotions it was made very clear that
+42:04 rapid eye movement sleep is a time in
+42:05 which we get a a sort of um therapy that
+42:09 is a disentangling of the emotional load
+42:11 of a given experience from The
+42:12 Experience um so to me it just seem so
+42:16 clear like dreams are critical sleep is
+42:19 critical but I think one question that
+42:22 Still Remains unresolved at least for me
+42:23 is are dreams really there to just be a
+42:27 replay our waking lives with some
+42:29 Distortion because when the conscious
+42:31 mind is asleep the unconscious mind can
+42:34 kind of throw things up to the surface
+42:35 in ways that U you know don't seem so
+42:38 obvious like you know symbolism analogy
+42:40 some of us are more visual than others
+42:42 um you know are there any rules about
+42:46 the way that dreams convert our waking
+42:49 experiences into dream content there are
+42:54 and the short answer to your question do
+42:57 we
+42:58 simply go into sleep start dreaming and
+43:01 then rewind the videotape and Replay in
+43:05 a faithful
+43:07 recapitulation the waking day in our
+43:10 dreaming night and the answer is no and
+43:14 here again uh the scientist I mentioned
+43:16 before Robert stickgold um with uh raw
+43:19 fossy they looked at this question and
+43:22 it was a very difficult study to do they
+43:24 did what we call experience sampling
+43:26 during the day
+43:28 and they would give you sort of like a
+43:29 little beeper and they would set it to
+43:33 go off multiple times throughout the day
+43:34 and then you would write down what it is
+43:36 that you were experiencing right in that
+43:38 moment and again they were trying to
+43:40 build up this sort of time lapse
+43:42 photography as it were of your waking
+43:45 day experience and then they would bring
+43:47 people in and they would start to record
+43:49 their dreams at night and then they
+43:52 would match those two and ask what is
+43:55 the degree of overlap what is the ven
+43:58 diagram proportion or percentage of
+44:01 those two things aligning and what they
+44:04 found was that there was really only
+44:07 about
+44:08 2% of your dreaming life that was a very
+44:12 faithful replay and reiteration of your
+44:16 Waking
+44:18 Life however what they did find was
+44:20 something even more interesting to me
+44:22 which comes back to this idea of
+44:24 overnight therapy they found that there
+44:26 is something that runs through like a
+44:29 red thread narrative from your Waking
+44:31 Life into your dreaming life that is
+44:35 emotional concerns and people of
+44:38 significance if there is anything in
+44:41 terms of an algorithm that seems to
+44:43 overlap and predict where those two vend
+44:46 diagrams sort of collide it really is in
+44:49 the emotional personal significance
+44:52 space once again pointing us to perhaps
+44:57 a re
+44:58 affirmation that a key function of
+45:00 dreaming is about dealing with our
+45:03 waking experiences and particularly the
+45:06 things that are Salient to us okay so
+45:09 clearly there's a functionality to
+45:11 Dreaming but what should we make of the
+45:14 specific content of our dreams really
+45:17 meaning should we interpret our dreams
+45:20 or should we allow anyone else to
+45:23 interpret our dreams there are scores of
+45:25 books out there websites programs
+45:27 there's a long history of this in
+45:28 classic
+45:30 psychoanalysis what about this dream
+45:32 interpretation
+45:34 business I mean it really started you
+45:36 have to give credit in some ways to
+45:38 Freud although if you look back at very
+45:41 ancient cultures so much of their
+45:44 artwork so much of the sort of left
+45:48 imprint on the world suggests that they
+45:50 were fascinated by dreams and use dreams
+45:53 and gods of dreams so we've always been
+45:56 thinking about what are these things
+45:58 called dreams and can we interpret them
+46:01 but it was really Freud who put his
+46:04 seminal works together in
+46:07 1899 and then published it in
+46:10 1901 um called the interpretation of
+46:12 dreams and it's probably one of his if
+46:14 not his most famous text
+46:18 and you can unfairly sum it up as um you
+46:22 know if it's not one thing it's your
+46:23 mother when it comes to to Freud but in
+46:28 some ways Freud with his interpretation
+46:31 attempt in my mind was 50% right and a
+46:35 100%
+46:37 wrong because until the moment that
+46:40 Freud came
+46:41 along we left the interpretation and the
+46:46 instigation of our dreams to things
+46:49 outside of us maybe it was there were
+46:52 comments that it was due to our soul or
+46:54 it was from the gods on high that they
+46:56 would descend down these these dream
+46:59 manifestos to us but Freud full credit
+47:03 was the first person to put dreams front
+47:06 and center into this thing called the
+47:09 brain the mind so in some ways Freud
+47:12 shifted dream science from really more
+47:15 of a sort of spiritual
+47:18 philosophical you know condition to very
+47:21 much a
+47:23 neuroscience it was of the mind and
+47:25 therefore of the brain and earlier he
+47:28 had he had tried to describe the neural
+47:30 patterns and he had these beautiful
+47:33 drawings of neuronal circuits that could
+47:36 try to explain what was going on but
+47:38 Neuroscience was so anemic at the time
+47:40 in terms of its knowledge he had no
+47:42 chance to do what we can do now so in
+47:45 some ways it's very unfair of me to
+47:47 criticize him as his theory being
+47:49 non-scientific it is also non-scientific
+47:53 in the very strict sense of the word
+47:56 when we create create a scientific
+47:58 theory just as though he created his
+48:01 interpretation of Dreams
+48:04 Theory we allow that theory to be
+48:08 testable which is to say that a
+48:10 scientific theory is only a scientific
+48:12 theory if it can be falsified or
+48:16 supported but Freud's theory was not a
+48:20 scientific theory it was not something
+48:23 that you could test and therefore it was
+48:26 not
+48:27 able to be falsified or affirmed and in
+48:31 some ways it was
+48:32 Freud's simultaneous downfall and his
+48:36 utter genius it's the reason that Freud
+48:39 remains to this day because we we can't
+48:43 put him in way in a box and say we've
+48:46 disproven him but we equally will never
+48:48 be able to prove him and therefore he's
+48:50 been in some ways let go in hard science
+48:54 as being representative
+48:57 his theory which we don't need to get
+48:59 into which was um called disguised
+49:02 censorship was really a very
+49:06 interesting proposition which was that
+49:09 there was something about our dreams
+49:11 that was veiled and masked and Freud
+49:14 believed that he understood the
+49:17 decryption code to our dreams and if you
+49:21 tell him your dream he has the special
+49:23 filter that he can pull that dream
+49:26 through the filter and magically out on
+49:28 the other side is the true meaning of
+49:31 that
+49:32 dream there are several problems with
+49:35 that uh Theory not least of which I
+49:38 think you know at the time if you look
+49:39 at his writings it seemed that Freud was
+49:41 probably doing enough cocaine to kill a
+49:43 small horse at the time but we'll put
+49:44 that aside for a second uh the the issue
+49:49 there is that it's not very replicable
+49:51 as an analysis method and there was a
+49:53 fascinating um study that was I remember
+49:56 from a conference I I should check to
+49:58 see if it's been fully published and
+49:59 they did something clever they took the
+50:02 Freudian method and they took a single
+50:05 Dream from one individual and they had
+50:09 three Freudian
+50:11 psychoanalysts analyze that dream so it
+50:14 was the same dream but three different
+50:16 analysts now in a scientific protocol if
+50:18 it's a scientifically rigorous
+50:21 assessment tool you would get back the
+50:24 very same answer from that measure
+50:27 mement technique all three times or very
+50:29 similar so for example a carbon dating
+50:31 machine if I were to take a fossil and
+50:35 put it in a carbon dating machine and
+50:37 then another another one and another one
+50:39 for the most part they're probably going
+50:40 to return something that's much more
+50:42 similar than different in terms of the
+50:44 carbon date of that fossil why because
+50:48 it's been very well validated and
+50:50 replicated that's what you want from a
+50:52 scientific method and Tool but when they
+50:55 gave this single dream the f as it were
+50:58 to these three different interpreters
+50:60 the three different carbon dating
+51:01 machines as it were they all came up
+51:03 with completely different
+51:05 interpretations and so that's not
+51:07 necessarily a reliable valid method so
+51:11 in that sense we've abandoned and let go
+51:15 of Freud as being relevant or
+51:18 meaningful however I personally and I
+51:20 think if you look at the
+51:22 data I don't mean that to suggest that
+51:25 you should not try to think about and
+51:29 quote unquote interpret your dreams and
+51:33 the term interpret when it comes to
+51:34 dreams is so loaded so I tend to I would
+51:37 just simply say see if you can
+51:40 really deconstruct some of your dreams I
+51:44 think dreaming just as we've spoken
+51:46 about is a very solid window into the
+51:50 things that you should be concerned
+51:52 about from your Waking Life it's very
+51:55 obvious that what whatever it is that we
+51:58 typically dream are the things that our
+51:60 brain is telling us the human being this
+52:04 is the stuff that's essential this is
+52:06 the stuff you need to work through this
+52:09 is please pay attention to me and any
+52:12 amount of journaling or deliberation
+52:16 digestion citation of that specific
+52:19 dream is going to be beneficial to you
+52:22 because in my mind a life unexamined is
+52:26 not a life life well- lived and that
+52:28 isn't just applicable to your Waking
+52:30 Life it's especially applicable to your
+52:33 dreaming life now does that mean I
+52:36 suggesting that everyone should race out
+52:37 and start cataloging and and uh
+52:41 interpreting their dreams not
+52:43 necessarily but I am saying that if you
+52:45 wish to do that I as a scientist based
+52:48 on the data I'm not telling you that
+52:50 that's whoy and non-scientific I think
+52:52 it's very valid it's just that some of
+52:54 the Freudian principles I think we've
+52:57 being able to dislocate ourselves from I
+53:00 wholeheartedly agree with what you just
+53:02 said um and I've spoken about dreams and
+53:05 their possible relevance to clinician
+53:07 psychiatrist such as Paul KY and others
+53:09 um some who have more of a
+53:10 psychoanalytic training than others but
+53:13 certainly folks like Paul um know a ton
+53:16 of Neuroscience they understand
+53:18 pharmacology they understand family
+53:20 systems models uh dialectical uh therapy
+53:24 and so many other man is he's
+53:25 extraordinary
+53:27 he's not extraordinary he's
+53:28 extraordinary he is extraordinary and um
+53:31 in part because he can synthesize across
+53:33 all these different domains of
+53:34 Psychiatry psychology Neuroscience Etc
+53:38 as opposed to just be existing in one
+53:40 Silo like psychoanalysis or um or
+53:43 psychopharmacology so and there are
+53:45 others um although few as um as as
+53:48 extraordinary as Paul which is why we
+53:50 hosted him on the series here and one of
+53:52 the things that has come up in the
+53:54 discussions with Paul and others um with
+53:57 similar training about dreams is
+54:00 that dreams seem to present us with
+54:04 emotional states and scenarios for which
+54:07 there's a lot of um swapping in and out
+54:10 of of identity so for instance the
+54:12 notion of symbols within dreams is a
+54:14 long-standing conversation and I think
+54:16 one of the mistakes as I understand it
+54:18 is to assume that every time there's an
+54:20 animal in your dream that it represents
+54:22 children or that every time it's a
+54:23 particular kind of animal it represents
+54:26 you know uh you know your boss or
+54:28 something right sometimes a cigar is
+54:29 just a cigar right right uh on the other
+54:32 hand it's very clear that within our
+54:35 dreams there's rarely a completely
+54:38 linear one forone relationship with what
+54:40 happened in the daytime um of real
+54:43 experience so there seems to be a
+54:45 swapping in and out and there I just
+54:47 sort of zoom out and forgive me for
+54:48 going long here but I think um this
+54:50 would be a good fod for for exploring
+54:52 this a bit more deeply you know one of
+54:54 the best um descriptions of brain
+54:56 function that I've ever heard is from
+54:58 the Nobel prize winning neuroscientist
+54:59 Richard Axel at Columbia who often talks
+55:02 about the brain creating abstractions of
+55:05 the outside world so if I were to take a
+55:07 photo of your face for instance and then
+55:08 show you that photograph you'd say yeah
+55:10 that's me but if I Were A Painter I
+55:12 might um you know swap some of the
+55:14 positions of of um components of your
+55:17 face and show it to you and you might
+55:18 say well that doesn't look like me and
+55:19 I'd say but that's my abstraction of
+55:21 your face so to me it makes sense
+55:22 because I understand the rules by which
+55:24 I made those swaps and moves there's
+55:26 some algor gorithms or rules that are
+55:27 are known to me so there's a s
+55:30 preservation of real world to the
+55:32 abstraction and that's really what our
+55:33 brain does all the time it attempts to
+55:35 Faithfully represent the the uh the
+55:37 world around us but it is indeed an
+55:39 abstraction and when it comes to the
+55:41 colors of things or the position of
+55:43 objects it's as one for one as our brain
+55:46 is capable of um but when it comes to
+55:49 ideas to feelings to our relationships
+55:52 to other people the brain abstracts
+55:55 those in a in its own little neural
+55:57 Symphony of this is the relationship to
+55:59 my dog this is the relationship to my
+56:01 friend and colleague Matt Walker so it
+56:03 makes sense that in dreams those
+56:04 algorithms could be different they could
+56:06 be faster or slower um but they could
+56:08 also be entirely different and I don't
+56:10 think we yet know what the algorithms of
+56:13 transformation of real world experience
+56:15 to dream experience are and once we do
+56:20 and I think somebody we will understand
+56:22 those through electrical recordings and
+56:23 MRI type um uh experiments and some of
+56:27 the experiments you talked about earlier
+56:28 point to this and so I think it's
+56:30 entirely reasonable to assume that we
+56:33 each have our own unique abstraction
+56:36 algorithms so that indeed we can have
+56:38 consistent representation of real world
+56:40 experiences in symbols but that it's not
+56:42 going to be the same for everybody
+56:44 correct right your way of abstracting
+56:46 your real life to your dream life could
+56:49 be entirely unique to you and mine could
+56:52 be entirely unique to me making it very
+56:53 difficult for a third party to come in
+56:55 and say okay Matt here's what your dream
+56:57 means but you can know what your dream
+56:59 means if you explore your dreams over
+57:01 time not just that one dream does that
+57:03 make sense it makes total sense because
+57:05 in some ways there is no one who knows
+57:07 your own
+57:08 autobiography by definition than you
+57:12 than yourself now I'm not suggesting
+57:14 that having that interpretation Guided
+57:17 by someone who also understands the
+57:20 emotional problems that you're having
+57:22 and also sees your blind spots which is
+57:24 what a really good therapist can do can
+57:27 then help with that interpretation but
+57:29 you're right because my representation
+57:32 of information in the brain is going to
+57:35 be very biased by also what I've
+57:38 experienced in the past and how that
+57:39 past experience augments and modulates
+57:43 the current representation of that
+57:45 information and thus the meaning of it
+57:47 for me the unique
+57:49 individual and you're also right to say
+57:51 that it's
+57:53 somehow you know it's almost as though
+57:56 you're squ inting your eyes when you're
+57:58 in dream sleep in terms of the true
+58:01 vision of things things get a little bit
+58:04 wacky and distorted this bizarre nature
+58:07 We There is some very interesting data
+58:09 and it comes back to what we described
+58:12 earlier the neurochemistry of the REM
+58:14 sleep State I told you that during REM
+58:17 sleep levels of neur adrenaline are at
+58:20 Flor levels neur adrenaline is shut off
+58:22 one of the things if you sort of drop
+58:24 neur adrenaline onto neural Circ
+58:27 it will very much increase what we call
+58:29 the signal to noise and this is why
+58:33 noradrenaline when it's released or if
+58:35 you administer it to an animal you can
+58:37 become very you can become almost um
+58:40 more directed you're much more Divergent
+58:43 you're focused in attending and it's
+58:47 really there you're very blinkered
+58:48 you're very focused but when that goes
+58:51 away the neural circuits become a little
+58:53 bit more Loosey Goosey and I also told
+58:56 you that the other chemical if there is
+58:58 a neurochemical that defines REM sleep
+58:60 dreaming it's this thing called
+59:02 acetycholine and acetycholine seems to
+59:04 do the opposite it seems to inject a
+59:07 little bit more noise relative to the
+59:10 signal so in other words your brain
+59:13 circuits are neurochemically modulated
+59:17 when you dream to inject almost what we
+59:20 would think of as fuzzy logic and this
+59:23 is why I think the analogy that we spoke
+59:25 about in a previous EP episode holds
+59:27 that when you are awake and you're given
+59:30 some information you produce the most
+59:32 obvious links and obvious associations
+59:34 because you're very much blinkered and
+59:37 you have nor adrenaline on board but
+59:39 when you go into dream sleep the it's
+59:43 almost like the Google search when
+59:44 you're awake you go straight to page one
+59:46 and it's very related but do that same
+59:50 search when you're in the dream state
+59:52 and it you know you go straight to page
+59:54 you know 35
+59:56 and it's an utterly bizarre page and you
+59:59 think hang on a second this got nothing
+60:01 to do with the search term when you read
+60:03 it you think well a squint my eyes kind
+60:06 of does it's very distant very
+60:08 non-obvious but that's a very smart
+60:10 connection that as a waking brain I
+60:14 never would have put together so I think
+60:16 neurochemically we can start to
+60:18 understand it but I think this is a very
+60:20 good important Point were you could
+60:22 almost say the very best person to
+60:24 interpret your dreams
+60:26 it's probably
+60:27 you I want to take a brief break and
+60:30 acknowledge our sponsor whoop whoop is a
+60:32 fitness wearable device that tracks your
+60:34 daily activity and sleep but also goes
+60:36 beyond that by providing real-time
+60:38 feedback on how to adjust your training
+60:39 and sleep schedule to perform better as
+60:42 a whoop user I've experienced the health
+60:43 benefits of their technology firsthand
+60:45 for sleep tracking for monitoring other
+60:47 features of my physiology and for giving
+60:49 me a lot of feedback about metrics
+60:51 within my brain and body that tell me
+60:53 how hard I should train or not train and
+60:55 basically point to the things that I'm
+60:56 doing correctly and incorrectly in my
+60:58 daily life that I can adjust using
+61:00 protocols some of which are actually
+61:02 within the whoop app given that many of
+61:04 us have goals such as improving our
+61:06 sleep building better habits or just
+61:08 focusing more on our overall health
+61:10 whoop is one of the tools that can
+61:11 really help you get personalized data
+61:13 recommendations and coaching toward your
+61:15 overall health in addition to being one
+61:17 of the most accurate sleep trackers in
+61:18 the world whoop allows you to recover
+61:20 more quickly and fully from physical
+61:22 exercise and other kinds of stress and
+61:24 thereby to train more effectively and
+61:26 sleep better if you're interested in
+61:28 trying whoop you can go to join.
+61:29 woop.com huberman today to get your
+61:32 first month free again that's join.
+61:35 woop.com
+61:36 huberman some dreams we'd rather not
+61:40 have here I'm specifically referring to
+61:44 nightmares uh I've had one
+61:48 nightmare countless times throughout my
+61:50 life um it's I won't share what it is um
+61:56 it's not a real world experience or at
+61:58 least it's not a one for one of real
+61:59 world experience but I've had this
+62:00 nightmare since I was a kid I have it
+62:02 seldom these days but every time it
+62:04 starts again I'm like oh no and there's
+62:06 a bit of Lucidity to it where I'm like I
+62:08 hear him again been working on this one
+62:10 a while um as you can imagine but given
+62:15 what we understand about the
+62:16 relationship between real world
+62:17 experiences and dreams what should we
+62:19 make of the fact that we have nightmares
+62:22 so let's just start there the phenomenon
+62:24 of nightmares does it represent
+62:26 something that troubled Us in the
+62:28 daytime and that we're trying to work
+62:29 out in our sleep um and then maybe we
+62:32 can get into some of the specifics
+62:34 around
+62:36 why regardless of whether or not the
+62:38 answer to that question is yes or no
+62:40 that we would have this thing called
+62:41 nightmares especially given that there's
+62:43 all this Machinery to make sure that we
+62:44 don't move and the nor adrenaline is low
+62:46 in the brain While We're Dreaming um
+62:49 seems like there's all all sorts of
+62:50 mechanisms to try and ensure that our
+62:52 dreams are very pleasant or at least
+62:54 neutral but um nightmares suck but um so
+62:58 I'd love to know me that t-shirt please
+62:60 so I'd love to know that they uh serve
+63:02 some utility so nightmares how do we
+63:06 Define a nightmare in sort of science
+63:08 clinically it's a little bit tricky but
+63:10 usually the way we Define it is it's a
+63:13 strongly unpleasant dream that causes
+63:16 some time of
+63:17 daytime um
+63:19 displeasure so in other words some type
+63:22 of daytime dysfunction or
+63:24 distress so everyone can have a bad
+63:27 dream but when you go up into your
+63:29 Waking Life and about your waking day it
+63:32 doesn't seem to bother you too much and
+63:34 maybe we'll just say that's a bad dream
+63:36 when it really becomes a nightmare is
+63:38 when I almost think of it as though you
+63:41 wake up and that blanket of strong
+63:45 nightmare emotion is still wrapped
+63:47 around you and you can feel it you can
+63:50 just know that my emotional state is
+63:53 still heavy and I know exactly where it
+63:56 came from and it was from that Nightmare
+63:59 and throughout the day you don't seem to
+64:01 be able to drobe yourself from that
+64:04 cloaked affect of The Nightmare it
+64:08 drenches you almost that's where it
+64:10 really starts to become unpleasant and
+64:13 we actually do have a clinical category
+64:14 it's called nightmare disorder and the
+64:17 way we typically Define that is the same
+64:21 thing as I said a very unpleasant dream
+64:23 that causes some type of daytime
+64:25 distress and it's happening at least
+64:29 once a week at that point we start to
+64:31 move it into this category of nightmare
+64:36 disorder what are nightmares doing if
+64:40 anything at all there are at least two
+64:42 theories one is that it's simply the
+64:45 system failing the system gone wrong and
+64:49 we're not processing we're not moving
+64:51 through things and therefore nightmares
+64:54 are maladaptive they're not warranted
+64:58 they're not normative the other is that
+65:00 no they are adaptive and they are
+65:04 meaningful and it's us really trying to
+65:06 go to a very specific pain point and we
+65:10 continue to process it over and over
+65:13 perhaps to the point where we get
+65:15 resolution but sometimes we just don't
+65:18 so it keeps cropping
+65:19 up we don't have good data to
+65:22 disambiguate those two right now so I
+65:24 think it still remains at least I don't
+65:27 know of any data that tells me are they
+65:30 functional or are they
+65:35 maladaptive even when we get that answer
+65:38 in some ways it doesn't change the fact
+65:41 that it still leaves a patient with
+65:44 nightmares with recurring
+65:46 nightmares so then what do you do about
+65:49 that how do we is there any treatment
+65:51 for people out there if they're under
+65:53 this distress is there hope and for a
+65:57 long time there really wasn't very much
+65:58 hope at all you just had to go through
+66:01 it but recently there was a a method
+66:04 that was developed and it's very
+66:06 effective and it is called
+66:09 IRT which stands for image rehearsal
+66:13 therapy and its basis comes back to
+66:16 something that in fact we um I think
+66:18 hopefully published the first evidence
+66:20 and humans of um some years ago now
+66:23 called memory reconsolidation
+66:26 so in our episode on learning and memory
+66:28 we said that there is at least sort of
+66:31 two main steps of memory first you have
+66:32 to imprint and learn the memory lay down
+66:35 that memory Trace but then that memory
+66:37 is very fragile and vulnerable to being
+66:40 overwritten by competing information
+66:42 knocked out of place and for you to hold
+66:45 on to that memory you have to go through
+66:46 a second step called memory
+66:48 consolidation a very slow process it's
+66:51 like a very slow pressing of the save
+66:53 button because it's biological it
+66:55 requires Pro prot synthesis and all of
+66:57 that good stuff but that always struck
+67:01 me as a strange model because it's the
+67:04 equivalent of opening up a Word document
+67:06 you type out all of the information into
+67:09 it and then you hit the save Buton so
+67:11 I've encoded imprinted the information
+67:13 that I've hit save and saved it and then
+67:16 I close that file and then the next day
+67:18 I come back or some days later and I
+67:20 double click on that file again because
+67:22 I want to edit it I either want to add
+67:24 to it or I want to revise it and change
+67:27 it but according to that model it's been
+67:29 logged in place and you could never edit
+67:32 that word document that seems like a
+67:34 profoundly useless way to store
+67:36 information and what we learned is that
+67:39 every time in subsequent days when you
+67:42 reactivate which is to say when you
+67:45 recollect the memory that has been
+67:48 Consolidated it opens that memory file
+67:51 back up to once again being plastic and
+67:54 malleable so you can go in and update
+67:58 the information in that memory store and
+68:01 then the next night you consolidate it
+68:03 again in other words you reconsolidate
+68:06 it so it's memory updating and there is
+68:09 a very clear mechanism in the human
+68:11 brain that allows us to do this memory
+68:13 updating iteratively time and time
+68:17 again this comes back to nightmare uh
+68:21 disorders this therapy image rehearsal
+68:23 therapy or IR will have you sit down
+68:27 with a therapist and at first you'll
+68:28 describe the nightmare that you're going
+68:30 through and you'll write that narrative
+68:32 down and then working with a therapist
+68:35 you will agree to think about a more
+68:39 neutral ending to that that nightmare so
+68:43 let's say that I was involved in a very
+68:46 um very difficult car crash was just
+68:50 horrific and every night since I'd say
+68:53 at least once a week I just continue to
+68:55 have the the nightmare of the car crash
+68:58 I know that I'm traveling towards the
+68:60 junction I apply the brakes the brakes
+69:02 have failed I am just looking around I'm
+69:06 trying to maneuver but nothing is going
+69:09 to change this I go through the red
+69:11 light and someone sideswipes me and
+69:15 that's the end and I relive that time
+69:17 and time again and it's awful so you
+69:21 with the therapist or I with a therapist
+69:23 would then start to say well what about
+69:25 the alternative iio I depress The Brak
+69:28 and the brakes don't work but gradually
+69:30 I think well I'm just going to reach
+69:31 over to the handbrake and I'm going to
+69:34 gradually apply the handbrake and that
+69:36 slowly is going to bring the car to a
+69:39 nice safe stop and then I'm going to
+69:42 call the emergency services the car is
+69:45 going to get towed I don't go through
+69:47 the
+69:48 junction I survive everything's
+69:51 fine so you rehearse this alternate
+69:54 ending and you keep going through that
+69:56 rehearsing that and then you go to sleep
+70:01 the next night and you'll probably have
+70:03 a high chance of that nightmare again
+70:05 but if you keep doing that once you've
+70:07 got that alternative ending essentially
+70:10 what you're trying to do is every time
+70:12 you reactivate the memory of the trauma
+70:14 car crash and then you rehearse this
+70:17 alternate ending it's like me going into
+70:20 the word document and editing the
+70:23 section that was really horrific and bad
+70:25 and replacing it with something that's
+70:27 neutral or even positive and over time
+70:31 then I sleep and I will consolidate that
+70:33 memory I'll come back back the next day
+70:35 and I'll do some more editing and more
+70:38 updating and Time After Time After Time
+70:41 gradually you dissipate the narrative
+70:44 that is fixed inside of the brain and
+70:47 the nightmare frequency decreases in
+70:50 proportion now it's not effective for
+70:54 100% of patients if if you look at the
+70:56 data on average it's about two out of
+70:59 every three people so about 66% of
+71:01 people will benefit which if you look at
+71:03 some Medical Treatments that's that's a
+71:05 great treatment that's still very
+71:08 effective there was a very recent study
+71:11 from um uh Sophie Schwarz and her
+71:14 colleagues at the University of Geneva
+71:16 that did an even more ingenious study
+71:20 and they were able to nudge the
+71:22 effectiveness of that treatment from 66%
+71:26 up to
+71:28 92% and they used an additional memory
+71:32 related research tool we've uh come up
+71:34 with in sleep science and it's called
+71:37 TMR or targeted memory reactivation and
+71:41 here's how it goes I'm going to have you
+71:43 learn a set of associations have you
+71:46 ever played that card game I think in
+71:48 America it's called memory which is very
+71:50 apt where you get a deck of cards and it
+71:54 has two of the same items two houses two
+71:56 cars two fire engines two cattles and
+71:59 you Shuffle the cards and then you put
+72:01 them face down in a big Square in a big
+72:03 Matrix and over time you have to turn
+72:06 over one card and it's a kettle and then
+72:08 I'm just going to randomly pick another
+72:09 card and it's a fire engine uh okay but
+72:13 gradually you start to learn where each
+72:15 one of the purs are
+72:17 located so what's clever about that is
+72:21 we would do that type of what's called a
+72:23 Pur Association me memory test you have
+72:27 you you learn these Pur Associates and
+72:30 then we test you after night of sleep
+72:32 and you're better however if for as
+72:36 you're turning those items over I play a
+72:39 congruent sound so let's say you turn
+72:42 over the fire engine and then when you
+72:44 turn over the other fire engine I'm
+72:46 going to start playing a fire engine
+72:48 noise in the background so I'm bonding
+72:52 the association of the memory card purs
+72:55 with this tone with this congruent sound
+72:58 and then a kettle I turn over a kettle I
+72:60 turn over the other Kettle and it's
+73:02 whistling and then when you let people
+73:05 sleep at night if you start replaying
+73:08 those same tones at a subway sub
+73:12 Awakening threshold so you're not waking
+73:13 people up and you bring them back and
+73:16 let's say that you only do those sound Q
+73:20 reactivations for half of the memories
+73:22 that you've done and the other half you
+73:24 leave untouched so with within an
+73:25 individual you have a unique within
+73:27 individual control you test them on the
+73:29 things that you didn't reactivate at
+73:32 night and those that you
+73:34 did it's almost like uh creating a
+73:37 bespoke playlist at night where you say
+73:40 look I learned all of this information
+73:42 during the day or wouldn't this be
+73:43 wonderful and then here is the stuff
+73:45 that I really think personally to me I
+73:47 want to remember well it turns out I'd
+73:50 been tagging that with particular music
+73:52 and then at night I replay that music
+73:53 and the next day it turns out that those
+73:56 things I reactivated are much more
+73:59 strongly Consolidated by way of sleep
+74:01 than those things I didn't so that's the
+74:04 basic method of what we call TMR
+74:06 targeted memory
+74:08 reactivation what they did was something
+74:10 very clever they had them go through
+74:12 this process of the image rehearsal
+74:14 therapy they were rehearsing the
+74:16 alternate ending but about every 10
+74:18 seconds they were playing them this very
+74:20 pleasing piano chord in the background
+74:24 and they were just bonding the
+74:26 association of the new outcome ending to
+74:29 the nightmare with this Pleasant piano
+74:33 chord and then sure enough in the
+74:35 subsequent weeks afterwards Not only was
+74:38 that person day after day doing the
+74:40 diligent therapy practice of rehearsing
+74:43 the memory whilst the piano tone was
+74:45 playing but then at night they would
+74:47 wait until they went into REM sleep
+74:50 which is the state we think the
+74:51 emotional therapy begins and they would
+74:54 start to Replay that same piano chord
+74:59 over and over again and sure enough
+75:02 those people who had image rehearsal
+75:04 therapy standard they improved by about
+75:06 60% in their nightmare frequency
+75:08 reduction those people who did that plus
+75:11 the memory reactivation at night it
+75:13 drove it from 66% all the way up to
+75:18 92% so now modern-day Neuroscience with
+75:22 its techniques is starting to overlap
+75:24 with classical Clinical Psychology and
+75:27 we're developing these next Forefront of
+75:30 methods that really harness and
+75:32 fine-tune the brain's ability to undergo
+75:36 effective therapy it's incredible I mean
+75:39 I think that we've known about classical
+75:41 conditioning for a long time and the uh
+75:43 you know the the case of Pavlov's dogs
+75:46 is the most you know known of those um
+75:50 am I right in recalling that um this
+75:53 pair dissociation
+75:55 way of bringing about certain memories
+75:58 or strengthening certain memories in
+75:59 sleep can also be accomplished with
+76:01 odors um that it's not just the playing
+76:03 of tones during specific experiences but
+76:06 also for instance if one were to pair a
+76:10 particular odor with a certain uh novel
+76:13 memory event in the daytime or attempt
+76:15 to learn something new that if that odor
+76:18 is then infused into the room of the
+76:20 sleeping person later that night that
+76:22 somehow the the memories would be
+76:24 strengthened do I have that correct
+76:26 there's nothing wrong I've said it
+76:27 before I'll say it again nothing wrong
+76:28 with your memory that was one of the
+76:30 seminal papers that started this whole
+76:32 movement and what they did was they had
+76:34 them learn this kind of Pur associate
+76:36 card test but they were wearing this
+76:39 Mass almost looks like a fighter pilot
+76:41 mask and they were either puffing up
+76:44 inert air that was that didn't smell at
+76:48 all or they were perusing this very
+76:51 pleasant Rose scent because smell in
+76:54 particular has a very unique
+76:56 relationship with our memory in part
+76:58 because we emerged you know from animals
+77:02 that would principally use smell as
+77:04 their navigational tool I think everyone
+77:07 has had this experience where you Bond a
+77:09 certain cologne or a certain perfume
+77:12 with a particular individual so they
+77:15 were puffing The Rose perfume up the
+77:17 nose of these participants and then when
+77:20 they went into sleep they started to
+77:22 reperfuse that Rose odor
+77:25 now what was clever also about the
+77:27 experiment you could say well look just
+77:28 anytime you get something that smells
+77:30 puffed up your nose your memory is going
+77:32 to be better now the initial experiment
+77:35 had them learning the information when
+77:37 they're awake with the rose scent
+77:39 getting pushed up the nose and then when
+77:42 they slept they had the rose odor again
+77:44 another group did had learning but they
+77:47 had no rose smell pushed up their nose
+77:50 to bond with the information at the time
+77:53 of learning when they were awake and
+77:55 then when they slept they also had Rose
+77:57 odor stuffed up their nose and they
+77:59 showed no additional benefit so it's not
+78:01 just enough to have Rose odor at night
+78:04 you need to have made the initial bonded
+78:06 familiar connection with the novel
+78:09 information that you're learning to get
+78:11 the subsequent targeted memory
+78:13 reactivation benefit and you could then
+78:15 think well practical tools what should I
+78:17 do maybe you know when I'm learning for
+78:20 studying for a test I should blaze up my
+78:23 you know my most preferred incense and
+78:26 I'm I have a particular proclivity to
+78:28 green tea incense it turns out and maybe
+78:32 then before I go to bed at night I get a
+78:35 couple of sticks and I you know Blaze
+78:37 them back up took my head on the pillow
+78:39 turn the light out however do not do
+78:42 that because it's probably a desperate
+78:44 fire hazard so do not listen to me but
+78:47 you could think about doing something
+78:49 along those lines perhaps anyway um so
+78:52 that's targeted memory reactivation yeah
+78:54 um it's a perf segue for what I wanted
+78:57 to talk about next which is lucid
+78:59 dreaming um but um before we move to
+79:03 lucd Dreaming I'm wondering whether or
+79:05 not there's a an opportunity here to
+79:07 construct an experiment maybe even a
+79:09 protocol of sorts to
+79:14 uncouple the negative experience of
+79:16 nightmares to our daily experience could
+79:18 you so for instance we're talking about
+79:19 pair dissociation based on odors or
+79:21 sound replayed in sleep to um sort of
+79:24 nudge um or conjure particular daytime
+79:27 memories to the surface in the form of
+79:30 dream sleep yeah but we also know that
+79:33 one can uncouple um associations so for
+79:37 instance um if one experienced something
+79:41 negative and maybe this is being
+79:43 attempted in the in the realm of of
+79:45 trauma therapy um and that experience
+79:49 was paired with a particular odor it
+79:52 would be hard to do with visual cues and
+79:53 sleep or sound
+79:56 um could one um attempt to introduce a
+80:01 sort of a competing sound you know set
+80:03 up a sort of a collision um uh stimulus
+80:08 so that in sleep the the dream would no
+80:11 longer contain the the scary content or
+80:14 it would be less scary or is this
+80:17 exactly the wrong approach because if we
+80:19 believe that the nightmares are serving
+80:21 some functional purpose allowing us to
+80:22 work through what you really don't want
+80:24 to do right okay great then we answer
+80:26 the question well no I I think it's I
+80:28 think it's unclear right now but you're
+80:32 on the right line because there is
+80:35 something that we have in in learning in
+80:37 memory called fear
+80:39 Extinction and let's say that I were to
+80:42 sort of classic pavlovian learning
+80:44 Pavlov's dogs let's say I show you a
+80:46 specific image on the screen and then
+80:49 you hear a specific tone and then you
+80:51 get an electric shock I show you the
+80:54 stimulus on the screen you hear the
+80:55 specific tone and then you get an
+80:57 electrical shock that I don't show you
+80:59 the S stimulus on the screen but you do
+81:02 still hear the tone and then what
+81:06 happens is that you have a braced
+81:08 response to the electrical shock and
+81:10 there's all sorts of combinations in
+81:11 between of that but essentially I
+81:14 condition you to learn that these things
+81:17 seem to be associated with a negative
+81:19 outcome the inverse being the pavlovian
+81:21 dog which is that you ring a bell you
+81:24 show the dog some food and it salivates
+81:26 you ring the bell show the dog some food
+81:28 and it salivates and then you ring the
+81:30 bell you don't give it some food and it
+81:32 still salivates because it knows that
+81:34 the Bell precedes the the meat being
+81:37 shown and I actually mixed my um my
+81:40 order around there in my own experiment
+81:42 to begin with but then there's something
+81:45 different that you can do you can start
+81:47 to perhaps change the sound or the
+81:50 bonded connection and then you don't
+81:53 start getting the shock anymore so that
+81:56 same ringing of the Bell now is no
+82:00 longer consistently associated with the
+82:02 food and gradually you decondition the
+82:05 dog such that after some time it learns
+82:08 oh I started to learn that the Bell
+82:10 predicted food but now it no longer does
+82:13 and it takes some time to remove that
+82:15 and that's what we call Extinction
+82:18 you've induced an association and then
+82:20 you gradually extinguish it by way of
+82:23 that alternate Training Method
+82:25 so the question then became could we use
+82:28 that type of method but during sleep
+82:31 could we train you up on a fear memory
+82:33 and then just begin the early signs of
+82:37 extinguishing of deconditioning you but
+82:41 then we don't do that very much we wait
+82:44 until sleep and we continue the
+82:46 deconditioning protocol and sure enough
+82:49 sleep seems to be as if not more
+82:51 effective at extinguishing those fear
+82:54 memories than when you enact the
+82:56 protocol during wakefulness so here is a
+82:60 very good example of where you can use
+83:02 this sleep dependent memory processing
+83:06 tapestry this opportunity to harness not
+83:10 just to strength memories that you wish
+83:12 to keep but start to extinguish memories
+83:16 you wish to remove and so I think it's a
+83:18 very exciting it's right on the cusp of
+83:20 what we're starting to do right now but
+83:22 I love it because I think some people
+83:24 would like to experience certain dreams
+83:26 and other people would like to uh not
+83:28 experience certain nightmares which
+83:29 reminds me of a a tool that Rick Rubin
+83:32 taught me um I don't know of any
+83:34 experiments that uh support this
+83:36 directly but I've tried this and and it
+83:38 certainly has worked first time and
+83:39 every time which is Rick said um if you
+83:43 wake up from a dream and you want to
+83:45 remember your dream and you or and or
+83:48 you found it Pleasant or interesting lay
+83:50 there completely still with your eyes
+83:53 closed and it will come to you um
+83:57 whereas if you wake up from a nightmare
+83:59 which many people do and um in a state
+84:01 of anxiety and you have a hard time kind
+84:03 of shaking the the disturbing AFF effect
+84:06 associated with that nightmare to move
+84:08 your body get up and move your body and
+84:10 maybe even flip some lights on something
+84:12 that normally I don't suggest in the
+84:13 middle of the night but waking up from a
+84:15 nightmare can be quite quite um
+84:17 disturbing and it can be um disturbing
+84:20 enough that it makes it difficult to
+84:21 fall back asleep um so and by the way
+84:24 he's he's he's right I I don't know if
+84:26 he's read the science or it's he's just
+84:28 it's knowing Rick he's probably just
+84:30 because he's so Yoda likee he's probably
+84:33 intuited Supernatural levels of insight
+84:35 tens of thousands of scientific articles
+84:38 but he's absolutely right one of the
+84:39 ways if you really wish to remember your
+84:42 dreams is not just jump up out of bed
+84:45 and start trying to write them down
+84:47 don't lie in bed keep your eyes closed
+84:51 and gradually rehearse that dream over
+84:54 and over in your mind almost as though
+84:56 you're scoring it into the etched
+84:59 surface your memory Trace more and more
+85:01 and gradually when you've re sort of
+85:04 capitulated and pieced back the jigsaw
+85:07 puzzle then gradually open your eyes
+85:10 start to dictate start to write down but
+85:13 don't do it immediately because as soon
+85:15 as you start doing it it begins to float
+85:18 away it begins to dissolve in a way
+85:20 that's you you sort of you know you're
+85:22 running and you're trying to reach your
+85:23 hand out F exactly that's why I use the
+85:27 The Voice Memos last night I woke up in
+85:29 the middle of the night from a dream and
+85:30 I decided to turn on voice memos and I
+85:32 remember thinking I'll remember this in
+85:34 the morning and I remember you never
+85:35 remember this in the
+85:37 morning that is a perfect segue for
+85:40 lucid dreaming which is uh the awareness
+85:43 that we are dreaming well in a dream uh
+85:46 is lucid dreaming real can we train
+85:48 ourselves to lucid dream and what is the
+85:50 value of lucid dreaming is it just a fun
+85:53 um game we can play is there any
+85:55 is there any reason we should attempt to
+85:58 lucid dream if we don't already or
+85:59 encourage more lucid dreaming or even
+86:02 any reason we shouldn't perhaps um lucid
+86:06 dreaming you beautifully gave the
+86:07 definition Loosely defined lucid
+86:09 dreaming is that you simply know that
+86:12 you're dreaming whilst you are dreaming
+86:16 so in other words as the dream is
+86:18 unfolding you gain awareness of ah this
+86:23 is a dream but I'm still dreaming at
+86:26 that moment by science definition you
+86:28 are in a state of Lucidity but most
+86:32 people don't really mean that when they
+86:34 say oh I'm a lucid dreamer they mean yes
+86:38 I'm I become aware that I'm Dreaming as
+86:40 I am dreaming and then I take over the
+86:43 Reigns of control and then starting to
+86:46 decide exactly what it is you dream and
+86:49 how you dream so now I'm on the ground
+86:52 and I'm walking through a park and I
+86:55 decide that I just want to take off and
+86:57 I want to fly over the river or I want
+86:59 to fly out over San Francisco Bay and
+87:01 take a tour so I decide to start flying
+87:05 that is what most people think of as
+87:08 lucid
+87:09 dreaming if you were to think about it
+87:12 this thing called Dreaming as we've
+87:14 described is utterly absurd as a state
+87:18 based on its psychotic kind of Nature
+87:21 and characteristics to then start to say
+87:25 it's that idiotic and strange and
+87:28 bizarre but PS I can also take control
+87:31 of it and decide what I want to do with
+87:33 it injects a whole dose of disbelief
+87:37 into a process that's already
+87:40 unbelievable by itself so science for a
+87:43 while just thought this is charlatan
+87:45 type stuff that these people claim that
+87:49 they can control their dreams how can
+87:51 you ever prove that because don't forget
+87:55 when you go into rem's sleep and you
+87:56 dream you are paralyzed so I can't just
+87:60 wake up and say I was lucid dreaming
+88:02 that's not proof I have to in some ways
+88:04 be able to demonstrate that I'm lucid
+88:06 dreaming as I begin to become Lucid but
+88:09 I can't because I can't communicate with
+88:12 you as the
+88:13 scientist well it turns out that you can
+88:16 one of the things we spoke about in the
+88:18 first episode is that yes you get these
+88:20 rapid eye movements but think about what
+88:22 that means I told you that when you
+88:24 dream your brain paralyzes all of your
+88:26 voluntary muscles so that you can dream
+88:29 and dream safely and you don't act out
+88:31 your dreams with the exception that at
+88:33 least two muscle groups your extraocular
+88:36 muscles that move your eyes and your
+88:38 inner ear muscles for some reason they
+88:40 are spurred from the paralysis so you
+88:42 can still move otherwise you could never
+88:44 have rapid eye
+88:46 movements so the eyes all of a sudden
+88:49 because we have electrodes up top and
+88:51 below and left and right sides we can
+88:55 measure what you're doing with your eyes
+88:57 during sleep in fact we have to do this
+88:59 to determine are you awake or are you in
+89:02 REM sleep the brain activity by itself
+89:04 doesn't tell us that we measure your
+89:06 muscle activity and if you lose muscle
+89:08 activity and your brain is very active
+89:11 and the eye channels that we're
+89:12 recording start to show these darting
+89:15 back and forth signals we know you're in
+89:17 Ram sleep that's how we Define it so
+89:20 that then suggested to us we can use the
+89:22 eye movements to create a form of Morse
+89:25 code signaling from the participant to
+89:29 the
+89:29 experiment and so let's say that with
+89:32 this claimed Lucid dreamer who comes to
+89:35 my sleep center we'll create a very
+89:37 specific greed upon code which is that
+89:40 as you start dreaming I can see that and
+89:42 when you become Lucid in that dream
+89:44 firstly give me three leftward flicks of
+89:47 your eyes we never see that in dreaming
+89:50 it's a very deliberative act and then
+89:53 when you say okay I'm I've started the
+89:57 lucid dreaming and you've agreed with
+89:59 the experiment that you're then going to
+90:01 start um moving your hands you're going
+90:03 to start to move your right hand well
+90:06 when you start to move your right hand
+90:07 give me four flicks to the right and
+90:11 when you're moving your left hand in the
+90:13 dream give me four flicks to the left
+90:16 and so there we create this very
+90:19 specific instigation
+90:21 code but then how does that help help us
+90:25 well we can have you sleeping in a brain
+90:28 scanner and before the brain scanning
+90:30 session when you sleep I have you just
+90:33 go into the brain scanner awake and I
+90:35 say move your left hand and your right
+90:38 motor cortex is going to be lighting up
+90:40 and then I'm going to say move your
+90:42 right hand and your left motor cortex is
+90:45 going to be lighting up and for you and
+90:48 me I build up a very unique map of your
+90:51 left hand motor memory representation
+90:53 and your right hand motor memory
+90:55 representation and if it's the left hand
+90:57 as I said it's the right side of the
+90:58 brain if it's the right hand it's the
+90:60 left side of the brain so now I've got
+91:02 ground truth as to where your hand
+91:04 representation is on your motor cortex
+91:07 in my brain scanner and then I'm going
+91:09 to put you back in the brain scanner let
+91:11 you go into sleep let you start dreaming
+91:14 then you give me three left flicks good
+91:17 this person has now become lucid and now
+91:20 he's doing four rightward flicks which
+91:24 which means he's clasping his right hand
+91:27 over and over again and then he gives me
+91:29 four leftwood flicks which means he
+91:32 switched over he's now using his left
+91:34 hand in his dream by the way I'm looking
+91:36 at the participant inside of the brain
+91:38 scanner through the glass and of course
+91:40 they're not moving their hand why
+91:42 because they're paralyzed but in the
+91:44 dream they are claiming based on their
+91:46 eye movements that they are moving their
+91:49 hands we bring them back out of the
+91:51 brain scanner and we analyze their brain
+91:53 scans during the period when they said
+91:55 I'm moving my right hand I'm moving my
+91:57 left hand what did we see sure enough we
+92:00 saw the same and we being the Royal wi
+92:03 it's a great study by a German group
+92:05 sure enough you see exactly the same
+92:07 pattern it was scientific groundtruth
+92:10 evidence that when a lucid dreamer
+92:13 claims they are doing something in the
+92:15 dream the brain scans that we received
+92:18 confirmed that indeed that's exactly
+92:21 what was happening it's just that none
+92:24 of the signal is being sent out to the
+92:25 periphery to the limbs because there's
+92:27 that that um cut off at the spinal cord
+92:29 descending inhibition yeah at the level
+92:31 of the alphao neurons if your spinal
+92:33 cord incredible so here we are talking
+92:35 about lucid dreaming which is a kind of
+92:38 mixed level of Consciousness dreaming of
+92:41 course but also Lucidity that is an
+92:44 awareness that one is dreaming now in
+92:47 just about every one of the five
+92:49 episodes leading up to this sixth
+92:51 episode in this series you emphasize the
+92:54 key importance of deep sleep and rapid
+92:56 eye movement sleep and in many ways some
+92:59 of the problems that arise from waking
+93:02 up in the middle of the night too many
+93:04 times or being in Shallow sleep as
+93:06 opposed to Deep Sleep lucid dreaming it
+93:09 seems is a kind of a case of light sleep
+93:14 because of one's awareness or is it so
+93:17 that's one the first question and then
+93:19 just very quickly an anecdote when I was
+93:20 a kid I used to read these like boy life
+93:22 magazines and those kind of things I for
+93:24 what they called but in the back they
+93:26 would have these um these ads for for
+93:28 products like x-ray glasses or you know
+93:31 or um or sea monkeys which turned out to
+93:33 be Brian shrimp what a disappointment
+93:35 that was um and um I thought they were
+93:38 monkeys on the on the package they were
+93:39 little monkeys but they were Brian
+93:41 shrimp
+93:42 um there was a product advertised that I
+93:46 in fact purchased which was an ey mask
+93:48 that had a little blinking red light in
+93:50 one corner and it said learn to lucid
+93:53 dream and the idea was that you would
+93:55 put this thing on and look at the red
+93:57 light just prior to going to sleep and
+93:58 then you go to sleep with this thing on
+93:60 and then at some point in your sleep you
+94:02 would see or think that you saw the red
+94:06 light flashing and the idea was that
+94:09 because you were in the ey mask you're
+94:10 in enough of a dream that you would be
+94:12 able to link the waking State
+94:14 recognition of the light Etc okay people
+94:16 get
+94:17 it I purchased that product I used it I
+94:22 thought perhaps there was an effect
+94:24 quote unquote where I could lucid dream
+94:26 but I wouldn't consider myself an avid
+94:28 Lucid dreamer although sometimes I am
+94:30 aware that I'm dreaming and usually it's
+94:32 in um pleasant dreams in which case I'm
+94:36 usually like yeah let's keep this going
+94:38 things like flying and and being you
+94:40 know particularly talented in a sport
+94:41 that in my Waking Life I had minimal
+94:44 Talent things like that okay so is lucid
+94:47 dreaming a case of shallow sleep and
+94:49 therefore something to
+94:50 avoid or is lucid dreaming something
+94:53 quite different and is there any
+94:56 advantage to learning to lucid dream or
+94:58 enhancing one's amount of lucid dreaming
+95:00 and if so how should one go about that
+95:03 so I'll take the question should you be
+95:06 lucid dreaming and I think I can argue
+95:09 it both sides right now and we don't
+95:11 have a very clear answer yet the first
+95:14 side is if you take a step back and ask
+95:16 from an evolutionary perspective let's
+95:19 assume for for want of a better worth
+95:22 that lucid streaming is helpful it's
+95:26 meaningful and that we should engage in
+95:28 it if that's the case that it confers
+95:31 some type of evolutionary benefit then
+95:34 you would expect that a lot of people
+95:37 would be doing it but if you look at the
+95:39 statistics somewhere between maybe just
+95:43 10 to 20% of the population are natural
+95:46 lucid dreamers and so from an
+95:48 evolutionary perspective I could say
+95:50 well if it was so powerful it was so
+95:53 meaningful because we know everyone
+95:55 sleeps and for the most part we can say
+95:57 that almost everyone
+95:59 dreams if that's the case then those
+96:02 must clearly serve a purpose but the
+96:04 fact that very few people are lucid
+96:07 dreamers doesn't that tell us that it
+96:09 isn't necessarily beneficial so from
+96:12 that perspective I can play those
+96:14 numbers there is an inherent flaw in my
+96:18 argument there however because that
+96:22 assumes based on the argument I've just
+96:24 given you that we have stopped evolving
+96:27 and of course we have not and so perhaps
+96:30 that 10 to 10 to 20% of the population
+96:33 who are natural lucid dreamers are at
+96:36 the Forefront of homonid
+96:38 evolution and they're the next Super
+96:43 rate we shouldn't be worried about AI we
+96:44 should be worried about the lucid dreams
+96:46 because they're going to come and take
+96:47 over the world so I can argue it from
+96:50 that perspective which is just a
+96:53 philosophical argument it doesn't have
+96:55 weighted data to it but there is some
+96:58 data some individuals have asked the
+97:01 question is there any changes to your
+97:05 sleep or even the benefits of sleep when
+97:08 you are a lucid dreamer versus not and
+97:10 what's interesting is that for some
+97:13 papers that have been published after
+97:15 nights when people report lucid dreaming
+97:18 they wake up and they don't feel as
+97:19 restored they don't feel as refreshed by
+97:22 their sleep in the morning suggest just
+97:24 as you sort of hinted at the that the
+97:27 lucid dreaming state is associated with
+97:30 perhaps a less deep or more shallow form
+97:33 of REM sleep or a more active state of
+97:37 REM sleep perhaps too active so that
+97:40 it's fatiguing and depleting and upon
+97:43 Awakening you don't get that memory and
+97:46 that body that brain and body
+97:49 reset there are however a few papers
+97:52 that have not found
+97:54 that result so I think right now we
+97:56 don't truly know if the Lucid state is
+97:60 associated with unrefreshing sleep and
+98:02 unrest of sleep but if that proves true
+98:04 then I think that that's one argument
+98:07 the other argument I would put forward
+98:09 against it from that perspective would
+98:11 be think about what we've said regarding
+98:14 the functions of dreaming memory
+98:15 processing but particularly emotional
+98:18 therapy to gift us mental
+98:22 health if we then come along and say
+98:25 presumably you know nature through
+98:29 millions of years of evolution has come
+98:31 up with this this blueprint Manifesto of
+98:35 exactly what should be served up on the
+98:39 dream menu this
+98:42 evening that's there's a reason for that
+98:45 and that reason has been sculpted over
+98:48 millions of years to become wonderfully
+98:51 optimal for us and our emotional mental
+98:54 health and then we come along in the
+98:56 space of a lifetime and perhaps you
+98:58 could argue a little bit humoristic we
+99:01 think h i perhaps know a little bit
+99:04 better than a couple of million years of
+99:06 evolution I'm going to push those things
+99:08 off the rank ordering chart of what gets
+99:11 served up into my dreams and I'm going
+99:13 to supersede that and decide what I
+99:16 would prefer to be dreaming about and
+99:19 again I think that there's no good
+99:21 evidence that you could argue that that
+99:23 isn't true but equally that it is true
+99:26 we just don't know yet it if that is the
+99:30 case that lucid dreaming does produce
+99:32 unrest of sleep in some ways it also
+99:35 begs the question well what is happening
+99:38 in your brain during lucid dreaming is
+99:40 there anything in your brain that would
+99:42 explain why you don't feel
+99:45 refreshed and early studies looking at
+99:48 lucid dreamers when we put them inside
+99:49 of a brain scanner I told you at the
+99:51 start of this episode dream sleep has a
+99:54 unique brain signature memory regions
+99:57 emotion regions motor regions and visual
+100:00 Regions they're all lighting up but then
+100:03 there's this one part of your brain that
+100:04 does the opposite which is the lateral
+100:07 uh left and right sides of your
+100:08 prefrontal cortex The Logical rational
+100:11 thinking controlling regions of your
+100:14 brain those go
+100:16 offline but early studies demonstrated
+100:18 that the activity including the
+100:20 electrical activity over those frontal
+100:23 regions
+100:24 would be down as you were in non lucid
+100:28 dreaming but then when people rise back
+100:30 up and said now I'm lucid dreaming with
+100:32 those leftward flicks that activity was
+100:36 brought back
+100:38 online which makes a lot of mechanistic
+100:41 sense which is all of a sudden the part
+100:43 of your brain that prevented you from
+100:45 having rational logical control has been
+100:49 re-engaged and as a consequence you
+100:51 yourself can re-engage in volitional
+100:55 dictation of the outcome of what you're
+100:58 dreaming some studies however have not
+101:01 replicated that finding because when
+101:04 they looked at it and they took out some
+101:07 uh sort of what we call these um
+101:09 covariates or these confounding factors
+101:12 and I can bore you with what that
+101:14 principle is it removed that result and
+101:17 all of a sudden the prefrontal cortex
+101:19 went back to seemingly being nonactive
+101:23 they did find an alternate result what
+101:25 they found is that the electrical
+101:27 activity of the brain when you go into a
+101:30 lucid dreaming State seems to be a bit
+101:33 more frenetic a bit more active versus
+101:37 non-lucid dreaming states of electrical
+101:39 brain activity and if that's the case if
+101:42 the cortex which is already active is
+101:45 forced to become even more frenetically
+101:47 active when you are in this lucid dream
+101:50 state is that part of the reason that
+101:52 when you wake up from the lucid dreaming
+101:54 and you go about your day your brain
+101:57 just doesn't seem to be at the same
+102:00 operating ability because it's being
+102:03 fatigued above and beyond it's like
+102:05 saying I do a standard workout and I
+102:07 always go to you know one or two reps
+102:10 before failure but now as I'm lucid
+102:13 dreaming I am constantly going to
+102:15 complete muscle failure and then the
+102:18 next few days if you go and do a workout
+102:21 and I've been listening you and I have
+102:22 been trading workouts I don't want to do
+102:24 an Andrew hubman workout trust me you
+102:27 are this man is mine are short short and
+102:29 sweet this I I'm well let we'll work out
+102:31 at some point together but it's it's
+102:33 almost as though then no big surprise
+102:35 that after you do a legs day if I were
+102:38 to wake you up the next day and say
+102:40 you're back doing legs she said I can't
+102:42 do that I'm toast I'm host my legs are
+102:44 done and that's what we think could
+102:47 perhaps explain why you get that fatigue
+102:50 does that make some sense makes very
+102:52 good sense and you know in the absence
+102:55 of of better language to put to it I've
+102:57 long thought that one of the best things
+102:59 about sleep is that we are not engaging
+103:02 our frontal cortex that much in sleep um
+103:07 and as we talked about in an earlier
+103:08 episode The frontal cortex during waking
+103:11 is responsible for things such as the
+103:13 suppression of reflexes I mean it has to
+103:15 do that according to context of a
+103:17 situation it's a lot of work um and the
+103:20 frontal cortex does a great number of
+103:22 other things as well but
+103:24 I think one of the most wonderful things
+103:25 about sleep is that we get re release
+103:29 and um a break from all of that analysis
+103:32 of duration path and outcome you know
+103:35 what's how long is something going to
+103:36 take what path is it do I need to take
+103:37 in order together what's the outcome
+103:39 going to be all that analysis of things
+103:40 past present and future it's work it's
+103:42 it's mental it's mental work and I think
+103:45 that if if you tell me and I think you
+103:47 just did that lucid dreaming involves
+103:50 any kind of um encroachment of
+103:53 duration path outcome type of analysis
+103:56 into my sleep my personal preference is
+103:58 going to be to not lucid dream I'd
+103:60 rather just have very robust perhap you
+104:03 know dreams of different kinds and try
+104:05 to make sense of them once I wake up but
+104:08 it's so tempting though isn't it because
+104:10 like you I've had those experience I
+104:12 remember an amazing dream where I was
+104:14 snowboarding and I'm I am a below
+104:18 average
+104:19 snowboarder and all of a sudden I was
+104:22 just taking jump and I was doing all
+104:24 sorts of X game you're sha white I was
+104:28 it was unbelievable and I felt so and I
+104:31 was so happy in the moment and I
+104:34 remember waking up and just thinking
+104:37 firstly I'm sad I'm waking up right and
+104:39 second that was
+104:42 Sublime and all I want to do tomorrow
+104:45 night is go back and now I'm going to
+104:47 switch my snowboard out for a dirt bike
+104:50 and I'm going to do the dirt bike X
+104:52 Games version of it and going to be
+104:54 doing all sorts of Superman can't get
+104:56 greedy with Mother Nature know know she
+104:58 body slams you I get it I know if people
+104:60 out there are are you know enjoying it
+105:02 or wanting to do that um and by the way
+105:05 I didn't answer I'm so sorry your um red
+105:07 light question which is if you wanted to
+105:10 do it how can you do it if you're not
+105:12 doing it already there are in fact two
+105:16 scientific methods that have been
+105:18 developed one of them actually has a
+105:20 vague whiff of relationship ship to the
+105:24 light device although that's one of
+105:26 those things where if you know if a
+105:28 friend sent it to me or a random person
+105:30 said oh Dr I've seen this in the back of
+105:33 a magazine do you think it works I would
+105:36 just say please go and spend your $199
+105:39 on something that is going to yeah I
+105:40 think I was about 11 or 12 years old I
+105:42 think it cost something like I $10.99 or
+105:45 something which at the time for me was a
+105:47 lot of money but I had a paper rout I
+105:49 had a paper route back then and I had a
+105:50 little little bit of of a a disp I
+105:53 income but um it was cool cuz it was it
+105:56 was probably one of my first experiments
+105:58 I've been running experiments since I
+105:59 was a kid but but I I think self
+106:01 experimentation can be fun provided you
+106:03 can see that but sorry coming back to
+106:05 your red light the two methods one of
+106:07 them is something called the mild
+106:09 technique which stands for the pneumonic
+106:12 induction of lucid dreaming m i l d
+106:16 pneumonic just meaning a memory based
+106:19 technique induction obviously what we're
+106:21 trying to induce something and what is
+106:23 it we're trying to induce lucid dreaming
+106:25 and it's a very simple technique which
+106:28 is that you consistently rehearse before
+106:31 bed this notion that I will remember my
+106:35 dreams and I will instigate control in
+106:39 my dreams and you do this and it sounds
+106:42 just so hokey and non-scientific sure
+106:45 enough you do this over and over again
+106:47 the probability that you will loci a
+106:49 dream increases I think the better one
+106:53 maybe the more effective one is called
+106:55 the reality testing method and it was
+106:58 probably made famous in a brilliant
+107:01 movie if you haven't seen it everyone
+107:02 should watch it it's called Waking Life
+107:05 and it is an amazing Richard linklater
+107:08 uh the director it just for the
+107:11 philosophy alone in it it will blow your
+107:15 mind it's exceptional but it's a
+107:19 beautiful tretis on dreaming and lucid
+107:22 dreaming
+107:24 and in that they describe a method where
+107:26 during the waking day you are constantly
+107:29 perhaps you can set an alarm and you're
+107:32 constantly reminded to go over to let's
+107:34 say the wall and flip the light switch
+107:36 on and off on and off on and off and
+107:39 sure enough what happens the lights go
+107:40 on and off why because it's the real
+107:42 world and it complies and it's complicit
+107:44 with the laws of
+107:46 physics so you do this time and time
+107:48 again and you start to train yourself
+107:50 that at unique moments throughout your
+107:53 waking experience you always go over and
+107:55 you test some version of reality and it
+107:57 or it could just be I'm going to press
+107:59 my hand into something solid and this
+108:01 table is resisting my hand right now as
+108:03 I'm pressing and I just keep doing that
+108:06 and then at some point it becomes
+108:08 routine enough that you start to do that
+108:11 same thing when you are dreaming but now
+108:13 when I press my hand against the table
+108:15 or press my hand against the wall my
+108:18 hand goes straight through the wall or I
+108:20 flip the light switch on and off and the
+108:23 lights do nothing and all of a sudden
+108:25 that's my cue to
+108:27 say I'm not awake am I I'm I'm dreaming
+108:32 and therefore at that point I gain
+108:34 Lucidity and it increases the
+108:36 probability so those are the two methods
+108:38 that people have used and statistically
+108:40 scientifically they do seem to have some
+108:43 degree of success I love it I love it I
+108:46 personally I'm going to opt to not
+108:49 encourage lucid dreaming because I'm and
+108:51 myself because I'm I'm working on
+108:53 getting my sleep deeper and longer uh
+108:57 through the night with uh fewer waking
+108:60 episodes we will get that we will get
+109:01 there using the tools described in the
+109:04 previous and this episode of the uh of
+109:07 the series that we're doing here my
+109:09 sleep's been excellent at times pretty
+109:11 good at other times and and lousy at
+109:13 others which I think makes me well
+109:14 qualified um to talk about tools for
+109:17 sleep because I feel like I've come at
+109:18 it from every level of of performance
+109:21 very much and by the way um Shield swort
+109:23 in hand I'm right there by your side
+109:25 we'll we'll make it happen don't worry
+109:27 well thank you uh
+109:28 truly okay so
+109:31 sadly we are nearing the end of this six
+109:34 episode series and here we are in the
+109:36 sixth
+109:37 episode however last night before
+109:40 leaving the studio I decided to put out
+109:43 a word on social media on X AKA Twitter
+109:47 and on
+109:49 Instagram asking people what questions
+109:51 they have about sleep and I made it very
+109:54 Broadband you know I said ask anything
+109:55 you want about sleep Matt Walker will
+109:58 will do his best to answer and of course
+110:00 we had thousands and thousands and
+110:02 thousands of questions um and we're
+110:05 grateful let's push on through till dawn
+110:07 which completely violates every one of
+110:09 the six EP I'm they'll benefit we'll
+110:11 we'll struggle however we were able to
+110:14 um bin those responses into most
+110:17 frequently Asked uh most frequently
+110:19 liked Etc and so while we can't ask
+110:22 every question of you uh what I thought
+110:24 would be fun and very informative uh for
+110:26 the listeners is to ask 10 of the most
+110:30 popular questions um and fingers on
+110:33 buzzers no confering here we go and
+110:35 these are questions for which I I think
+110:37 there are practical answers um and so
+110:39 we'll do this not in Rapidfire Q&amp;A but
+110:41 in uh let's just say a bridged format
+110:44 and then um perhaps we have you back
+110:46 another time um to uh answer more of the
+110:50 the questions before we get into these
+110:51 questions I will say that many of the
+110:53 questions that were asked uh of the uh
+110:57 by the audience in those comments um
+110:60 were in fact answered in the earlier
+111:02 five episodes of this podcast series
+111:06 with Matt Walker as well as the one that
+111:08 that we held today on on dreams and
+111:10 lucid dreaming so if you don't hear the
+111:14 answer to these uh to your question here
+111:16 and you have a burning question chances
+111:18 are your question was answered in a
+111:20 previous episode and all of those
+111:21 episodes are um time stamped in a lot of
+111:24 detail so people can navigate quickly to
+111:26 the topics most of interest to them so
+111:29 without further Ado questions from the
+111:33 audience first question is about best
+111:37 practices for managing rumination and
+111:39 negative thoughts when trying to fall
+111:41 asleep meaning if somebody is ruminating
+111:44 and they're having negative thoughts
+111:45 when they're trying to fall asleep what
+111:46 should they do in order to get past that
+111:49 and fall asleep short circuit you need
+111:53 to Short Circuit that situation and the
+111:56 way that you can do that is through a
+111:58 variety of methods there are multiple
+111:60 methods for short circuiting rumination
+112:02 the first I would recommend and it's
+112:04 something I practice meditation but
+112:07 really all of these that I'll describe
+112:09 are about getting your mind off itself
+112:11 that's the biggest problem regarding
+112:14 anxiety and sleep onset insomnia which
+112:16 is what I think this person is
+112:18 describing so meditation allows you it's
+112:22 either guide Ed and you're speaking
+112:24 about what you should be doing with your
+112:26 breathing or relaxation uh guided
+112:29 meditations all of those stop your mind
+112:32 from being able to play on itself and go
+112:35 through that Rolodex of anxiety you can
+112:38 do breathing techniques you can listen
+112:40 to sleep stories you can do your own
+112:44 type of body scan anything that you can
+112:47 you can do and something we described
+112:48 which is seems to be a quite effective
+112:50 method is taking yourself on a mental
+112:52 walk
+112:53 close your eyes and a walk that you know
+112:56 intensely well with Vivid 4K detail
+113:00 replicate that to the L I left foot on
+113:04 the first step down the steps take a
+113:06 right at the driveway up I go walk up
+113:09 the hill look to the left the bay is out
+113:12 there it's 5:00 p.m. the sun is starting
+113:14 to set that level of detail and usually
+113:18 when you do any one of these things the
+113:20 next thing that you remember is that
+113:23 you're waking up in the morning because
+113:25 you are able to Short Circuit that would
+113:28 be the best advice terrific and I must
+113:31 say the other night I woke up in the
+113:32 middle of the night and was having a
+113:34 little bit of trouble falling back
+113:35 asleep and I used this mental walk
+113:37 approach and it and it worked um oh very
+113:39 very well so thank you I um the next
+113:42 question is what is the best position to
+113:45 sleep in best body
+113:47 position best body position is probably
+113:50 the absence of the worst that would be
+113:53 your back and it's ill advised mostly
+113:57 for people who snore when you are on
+113:60 your back the likelihood of you you
+114:02 snoring and that Airway collapsing
+114:05 entirely and you having what's called a
+114:07 hypoxic event where you stop breathing
+114:10 entirely is significantly higher than if
+114:13 you sleep on your side or on your front
+114:16 so I would say that for most people if
+114:18 you know that you don't snore if your
+114:20 partner says I don't hear you snoring
+114:22 that's partial confirmation that you do
+114:24 not snore if you are curious and
+114:27 everyone should be everyone should be
+114:29 curious as to whether they snore I would
+114:32 say download an app and we can link to
+114:34 it I have no affiliation with whatsoever
+114:37 I pay my money I think it's like Pennies
+114:39 on the dollar it's like $2 a month or
+114:41 something and it is called snore lab so
+114:44 the word snore and then
+114:46 lab and you download it and it's an app
+114:50 and it is uh something that you install
+114:53 on your phone and then you say start
+114:55 recording and you place your phone face
+114:58 down and it listens to you all night and
+115:01 it records your breathing nothing more
+115:03 can't know what you're doing or saying
+115:05 don't worry there's privacy but it
+115:08 assesses your breathing and then it will
+115:10 show you a distribution of your snoring
+115:12 throughout the night and it categorizes
+115:15 that snoring from quiet no snoring to
+115:19 mild snoring to moderate to Epic
+115:23 and it literally is like a RTO shock and
+115:25 you will see very clearly if you are
+115:29 snoring or not wor still and impactful
+115:32 most is that you can go to those spikes
+115:35 when you are snoring and you can replay
+115:37 it and it is quite frightening to hear
+115:40 yourself struggling for breath if you
+115:44 see a confirmation of snoring by way of
+115:47 that snor La go and see your doctor that
+115:50 is the best advice 80% of people who
+115:53 have sleep apnea or snoring or in
+115:56 sensation of breathing are undiagnosed
+115:58 right now and it will take years off
+116:00 your life and when you get treated it is
+116:03 transformational patient once told me
+116:05 when I got treated with with my sleep
+116:07 app device I felt like I was 10 years
+116:11 younger it was almost as though and I'll
+116:12 remember it to the day I die it was
+116:15 almost as though someone came along and
+116:17 wiped a fogged glass clear and I could
+116:20 finally see that was the trans
+116:23 so my advice is if you think you are
+116:25 snoring stay away from back sleeping
+116:28 from sleeping on your back from sleeping
+116:29 on your back and even if you don't
+116:32 suspect you are a snorer just download
+116:34 this app you get a couple of nights for
+116:35 free just do it for a couple of nights
+116:37 consistently and then ask also by the
+116:39 way if you take on board alcohol and you
+116:41 have mild snoring it is very clear I
+116:44 would be highly surprised if on the
+116:46 nights that you drink you don't get a
+116:48 significant increase in your score of
+116:51 snoring terrific
+116:54 the next question is why does my body
+116:56 wake up at 3:30 a.m. and I'm presuming
+116:58 their mind as well no matter what time I
+116:60 go to sleep so to that question and we
+117:05 will have spoken about this before my
+117:07 first response is how do you know it's
+117:09 3:30 and their response is because I
+117:12 look at the clock that's the first
+117:13 problem take all clock faces away from
+117:17 your sight when you are sleeping it is
+117:19 only going to reinforce it the second is
+117:22 that 3:30 can sometimes or if it's a
+117:25 consistent time it's not there's no sort
+117:27 of special thing about 3:30 it's just
+117:29 for this person people wake up at very
+117:31 specific times quite reliably so part of
+117:34 that is because they're going through
+117:35 very reliably timed sleep cycles and
+117:38 every time we finish a REM sleep period
+117:41 we wake up but it's normally very brief
+117:43 and the reason is because we've been in
+117:45 paralysis and the body needs to move so
+117:48 we wake up we make a postural shift we
+117:51 move in our bed just slightly and then
+117:52 we go back to sleep it happens to us all
+117:55 for some of us we will wake up and then
+117:57 we will stay awake and that's why it
+117:59 seems to be so religiously timed to
+118:02 certain specific moments in our night
+118:04 but this other sort of individual
+118:07 mention no matter what time I go to bed
+118:09 I seem to always wake up there that to
+118:12 me smells of a suggestion of reinforced
+118:16 learning that you've woken up a couple
+118:18 of times you've checked the clock and
+118:20 now you have taught your brain very very
+118:22 quickly that I always wake up at 3:30 in
+118:26 the morning and lo and behold what
+118:28 happens is that you start to do that
+118:30 more frequently the more frequently it
+118:33 happens the more times that you check
+118:34 the stronger that memory Association
+118:36 becomes the more likely it is to happen
+118:39 remove the clock face from the bed
+118:43 room terrific uh can we Bank sleep or
+118:47 catch up on Lost
+118:49 sleep it's a great question you you can
+118:53 and you cannot Bank sleep and it is
+118:57 directional so what we found is that for
+119:00 certain things such as let's say um an
+119:04 immune um vaccination or learning in
+119:07 memory if you are sleep deprived let's
+119:10 say the night after learning a specific
+119:13 task and lots of people have done this
+119:16 so you are deprived the first night
+119:18 after learning and that first night we
+119:20 know is critical for consolidating
+119:22 saving those memories but then the next
+119:25 day I don't test you in the way I would
+119:27 normally do instead I give you a full
+119:29 recovery night of sleep or maybe I give
+119:31 you two full recovery nights of sleep
+119:34 and then I test you do you show any
+119:37 evidence of a memory consolid
+119:38 consolidation benefit and the answer is
+119:41 no you don't in other words if you don't
+119:44 sleep the first night after learning you
+119:46 lose the chance to consolidate those
+119:49 memories so there sleep in that sense is
+119:51 an all in nothing think phenomenon if
+119:53 you don't snooze you lose in that regard
+119:56 and there are other examples of that
+119:57 downstairs in the
+119:59 body that is what happens when you go
+120:02 into a debt and then you try to pay it
+120:06 back with later credit and it fails you
+120:10 can't seem to do that with sleep so in
+120:12 that sense sleep is not like the bank in
+120:14 that direction you can't accumulate a
+120:16 debt and then let's say at the weekend
+120:17 after short sleeping during the week see
+120:19 if you can pay off that debt at some lat
+120:22 pointed time it doesn't work like that
+120:24 so for example if I deprive you Andrew
+120:25 hubman of sleep tonight let's say it's
+120:28 an 8 Hour opportunity and then tomorrow
+120:31 I give you all of the recovery sleep
+120:33 that you want and then on a second night
+120:35 third night fourth night do you sleep
+120:37 longer those subsequent nights yes you
+120:39 do but you only sleep back about 50%
+120:42 about four extra hours in fact if you
+120:45 look at the data it's usually less it's
+120:46 usually around two so only about 25% of
+120:50 the eight hours that you lost so you are
+120:52 all always running a debt and if that's
+120:55 the case if you can't truly pay back
+120:57 your sleep debt and you're constantly
+120:60 running that short sleep cycle you are
+121:02 it's like compounding interest on the
+121:04 loan it just escalates dramatically and
+121:07 that's why I think we see that short
+121:09 sleep really does predict ill health
+121:12 outcomes and more an early mortality the
+121:16 later and later in life that you go
+121:20 however there is a different form of
+121:21 sleep banking I told you that here
+121:24 you're going into a debt and you're
+121:25 trying to pay it off with credit later
+121:28 what if you had the inverse let's say
+121:30 that you are a a doctor or a nurse or um
+121:36 you are working in the emergency
+121:37 services and you know that you have two
+121:40 nights where you're on nights and it
+121:42 you're going to be probably very busy
+121:45 and you're not going to be sleeping well
+121:47 for the next two nights and that's going
+121:49 to be next Monday and Tuesday and I'm
+121:52 Curr L on Wednesday in the week prior
+121:55 there is something that has been
+121:56 demonstrated called Sleep banking which
+121:58 is where I know I'm going to go into
+122:01 debt so I sleep longer and I create
+122:05 credit to begin with and then I spend
+122:07 that credit as I go into debt and it
+122:10 seems to lessen the impact of that debt
+122:14 it doesn't remove the impact entirely
+122:16 but it does lessen it so here it's the
+122:19 inverse I'm not going into debt and then
+122:21 trying to pay it off later I build up
+122:25 credit and then I can spend that credit
+122:27 with debt so there is a form of sleep
+122:30 banking that seems to be present but
+122:32 it's not the Sleep banking that most
+122:34 people think about does that make I know
+122:36 it's very confusing but I tried to be
+122:37 clear about made it very clear that you
+122:39 can um buffer some of the Sleep loss
+122:42 that you
+122:43 anticipate um but there's no there's no
+122:45 retroactive saving of of what you lost
+122:48 that's right um what are some of the
+122:51 best practices is for getting back to
+122:53 sleep after waking up in the middle of
+122:55 the
+122:56 night there I would say there are
+122:58 several things first don't try too hard
+123:05 because trying to get back to sleep and
+123:09 become frustrated is very much like
+123:11 trying to remember someone's name sleep
+123:14 is just like this that the harder you
+123:16 try the further you push it away and as
+123:20 soon as you stop up all of a sudden that
+123:24 name just pops back into your head and
+123:27 it's the same way with sleep now
+123:30 previously I've said you don't want to
+123:32 spend a lot of time awake in bed because
+123:35 you learn the association that your bed
+123:37 is the place of wakefulness and every
+123:39 time you come in at night you're always
+123:41 wide awake and you don't know why
+123:43 despite having fallen asleep watching
+123:45 television just 20 minutes
+123:48 earlier the other suggestion however is
+123:51 most people don't want to get out of bed
+123:54 it's dark it's cold I get it I
+123:56 understand it the other thing to do in
+123:59 this situation is enjoy the concept of
+124:03 rest so wouldn't it be wonderful if in
+124:06 the middle of your working day someone
+124:09 said look just come away from your desk
+124:11 now and here is a beautiful calm bedroom
+124:15 it smells very nice nice dim light I
+124:18 would like you to lie down no need to
+124:21 fall asleep don't fall asleep just lie
+124:23 down on the bed or on the couch and just
+124:26 rest for the next 30 or 40 minutes just
+124:30 have a wonderful good old rest that
+124:34 sounds
+124:35 lovely and if you are struggling to fall
+124:37 back asleep and you've listened to me
+124:40 and the idiocy of what I've been
+124:41 describing over the past six episodes
+124:43 you you could start to get very stressed
+124:45 and say gosh well sleep is doing this
+124:47 and this and this and and I'm now and
+124:49 it's been 20 minutes and I can't fall
+124:51 back you just get more and more stressed
+124:53 instead take a different approach at
+124:55 that point instead of if you all the
+124:58 techniques that we've spoken about
+124:59 getting your mind off itself and we list
+125:01 them just now and we've listed them in a
+125:03 previous episode if none of those are
+125:05 working and you just can't catch it
+125:09 don't worry just say to yourself you
+125:10 know what tonight is not my night and he
+125:13 told me it's okay and it really is it's
+125:16 it's fine tomorrow night is going to be
+125:18 a better night tonight instead rather
+125:21 than trying to force myself to sleep I'm
+125:23 just going to lie here maybe with my
+125:26 eyes open I'm just going to rest I'm
+125:28 just going to enjoy and not stress I'm
+125:31 just going to enjoy a good old rest in
+125:33 my bed and once again the next thing
+125:36 that happens is that the sun has emerged
+125:40 it's bright in your room despite the
+125:42 blackout curtains and your alarm is
+125:44 going off because as soon as you relaxed
+125:46 out of the state of
+125:48 trying sleep came back in a resplendant
+125:52 didn't way
+125:54 terrific someone asks quote I used to be
+125:57 a great sleeper but as I've gotten older
+125:60 and then they mention that they're 65
+126:02 currently I find that I wake up much
+126:04 earlier than I did previously and it's
+126:07 difficult for me to get more than six
+126:09 hours of sleep what do you think is
+126:10 going on and what are some
+126:13 remedies the first question I would want
+126:15 to ask is how do you feel on 6 hours of
+126:18 sleep and we can go from there if you
+126:20 are imper and you're struggling during
+126:22 the day and this person sounds as though
+126:24 they are unhappy with that 6 hours then
+126:26 we can start to have a conversation what
+126:28 would that conversation sound like I
+126:30 want to understand perhaps the reason
+126:31 that you can't get back asleep and we'll
+126:33 begin these techniques that we've spoken
+126:35 about for trying to get back to sleep
+126:37 let's say that you've gone to bed at
+126:39 10:00 and you normally would like to
+126:41 wake up at 6:00 but you're always waking
+126:43 up at 4:00 and there's just nothing you
+126:44 can do at that stage you just don't feel
+126:47 the sleepiness over you weighing you
+126:49 down and there's no amount of these
+126:52 methods are going to help you you just
+126:53 have to get up we see this a lot in
+126:56 older adults sleep late in the night is
+126:58 very fragile much greater probability of
+127:01 them waking up in the second half of the
+127:03 night and the last
+127:05 quarter it's also miserable because most
+127:08 older adults the Cadian Rhythm shifts
+127:10 earlier I told you that as we go through
+127:12 our teen years our Cadian Rhythm shifts
+127:15 it gets sort of pushed into the the
+127:17 future and we like to go to bed much
+127:19 later and wake up much later and then
+127:21 into older adult sort of into well
+127:23 adulthood it drags back a little bit and
+127:26 we find our sweet spot but then as we
+127:27 get older it starts to regress back to
+127:30 what happened when we were children we
+127:32 want to stay up late but we can't we go
+127:34 to bed so early and we wake up early
+127:37 some regression happens as we get older
+127:39 by the way it's the reason that there is
+127:40 the quote unquote early bird special in
+127:42 Florida where a lot of people retire
+127:44 it's the early bird special because most
+127:46 people are to bed by you know 9:00 p.m.
+127:48 and they want to be eating starting to
+127:50 eat at 4 p.m. so how do you deal with
+127:54 that one way is you can use one of the
+127:56 four methods the four sort of macros of
+127:60 good sleep that we spoke about Q qrt
+128:02 quantity quality regularity timing here
+128:05 I would say see if you can delay your
+128:07 bedtime as best you can if your bedtime
+128:10 is 10: and you would like and you're
+128:12 normally waking up at 6:00 but you're
+128:14 consistently waking up at 4:00 start
+128:16 trying to go to bed at 11 p.m. push push
+128:20 push as hard as you can until you are so
+128:24 sleepy you sleep and then you will it
+128:27 will take a couple of days to build up
+128:29 that sort of remembering of from your
+128:31 brain and the de that to begin with
+128:33 you'll go to bed now at 11: and you'll
+128:35 wake up at 4: again and things are even
+128:37 worse but after a while you're building
+128:39 up this pressure to sleep and all of a
+128:41 sudden you're going to bed again at 11:
+128:44 but your brain thinks I have had four
+128:46 nights of now just 5 hours of
+128:49 sleep this I'm not doing this anymore
+128:51 I'm going to sleep through until 5: and
+128:54 you can keep moving your schedule later
+128:56 because when older adults are waking up
+128:58 at 4:00 and they can't get back it's
+128:59 also miserable because the rest of the
+129:01 world is asleep and the people they want
+129:03 to engage with have a social life you
+129:06 know call the kids uh speak with their
+129:08 grandkids they can't do any of that so
+129:10 it's a very difficult situation if those
+129:13 things don't work you can also speak to
+129:15 a board-certified sleep medicine
+129:17 clinician cbti cognitive behavioral
+129:20 therapy for insomnia which you we've
+129:22 spoken about in this episode is also
+129:24 effective for older adults to help them
+129:26 stay asleep if that doesn't work and you
+129:28 don't like to think about a
+129:30 psychological treatment there are some
+129:32 medications people think I'm probably a
+129:34 bit anti-m medication because I've been
+129:36 very vocal about classic sleeping pills
+129:39 but there are some sleeping medications
+129:41 that I think do show promise I'm not
+129:43 anti- pharmacology by any means one of
+129:45 them that's been shown to be effective
+129:47 for older adults is something called
+129:49 dopin and and trazadone 2o although
+129:53 there is some sort of push back a little
+129:54 bit by the community against trazadone
+129:56 and there's a new class of drugs that
+129:58 we've spoken about in a previous episode
+129:59 called the Doras the jeel orexin
+130:02 receptor antagonists d r a small s so
+130:08 I've spoken about three there trazodone
+130:09 dopin the Doras by the way I'm a
+130:12 scientist not a medical doctor this is
+130:14 scientifically descriptive not medically
+130:16 prescriptive tesone has perhaps been
+130:19 used more so if anything to help people
+130:21 who strug to fall asleep doyin if you
+130:24 look at the data is a medication that's
+130:25 much more helpful for keeping people
+130:27 asleep and including in a especially it
+130:30 seems for older adults and there it's
+130:33 lower dose doxin I think if you look at
+130:35 the data 3 milligrams and 6 milligram
+130:38 doses have been effective you can get it
+130:41 in pill form although usually not in
+130:43 those Doses and you have to end up
+130:44 cutting pills in half because it comes
+130:46 in 12 milligram there is a liquid
+130:48 solution that is provided and there I
+130:52 think the standard dose starts at around
+130:53 half a milliliter so you get a little
+130:56 syringe and it's a 1 mm syringe and you
+130:59 suck up that um half a milliliter and
+131:03 then you just put it in a drink in the
+131:04 last half an hour before bed it's
+131:06 tasteless and it helps you stay asleep
+131:09 so there are a variety of different
+131:11 things you can do just go try for rest
+131:14 and just give yourself the chance push
+131:16 your bed to a later time point you can
+131:18 also try cognitive behavioral therapy
+131:20 for insomnia and you can speak with your
+131:22 physician about some sleep medications
+131:25 terrific there were a good number of
+131:27 people that asked about sleep and
+131:28 menopause um one question was quote
+131:33 since entering menopause I have not
+131:34 gotten a good night's sleep in years um
+131:37 I think this question dovetails with the
+131:39 previous question I mean it could be age
+131:41 related right could be directly related
+131:43 to menopause um so are you aware of any
+131:49 specific treatments that you haven't
+131:52 covered in the course of this uh Q&amp;A
+131:55 that are unique to menopause I think the
+131:56 answer you just gave um to whom ever
+131:60 asked uh the question about you know how
+132:02 to get more sleep or better sleep as one
+132:04 has gotten older should probably handle
+132:06 the answer to this question but what of
+132:08 the um men and paa's specific
+132:12 requirements for getting um better sleep
+132:15 it is a huge problem in um premenopausal
+132:19 and perimenopausal uh women and of
+132:21 course women going through uh menopause
+132:24 it's principally because of what we call
+132:26 the vasom motor symptoms of of menopause
+132:30 which is to say these hot flashes where
+132:33 you just get EX sort of really for the
+132:35 body at Le quite extreme increases in
+132:37 temperature you get so hot and don't
+132:39 forget in our um episode two we spoke
+132:42 about how you need to regulate
+132:44 temperature and there's a very beautiful
+132:46 and complex relationship between
+132:48 temperature and sleep and we said you
+132:49 need to stay cool to stay as sleep but
+132:52 here is a situation where when you're
+132:54 asleep you're not staying cool you're
+132:56 doing the opposite you're getting warm
+132:58 and that is the adversarial thermal
+133:00 situation for staying asleep and so
+133:03 individuals wake up and then they
+133:05 struggle to get back to
+133:07 sleep I would say and we know the
+133:09 reasons why too some of the other issues
+133:12 with sleep are problematic it has to do
+133:13 with some of the sex hormone changes and
+133:16 uh I think I've myself have released a a
+133:19 podcast on this um specific issue and I
+133:22 won't go into the mechanisms as to why
+133:24 I'll speak about the treatments one
+133:26 treatment which is non-medication based
+133:29 is trying to make your bedroom cool but
+133:31 also using these smart mattresses now
+133:34 I've spoken to Mato the CEO of eight
+133:37 sleep another fantastic product and he
+133:41 has had a huge amount of feedback from
+133:43 menopausal women saying that that
+133:45 cooling mattress has been very helpful
+133:47 for their vasom motor symptoms so that's
+133:49 one method you can go down the the other
+133:51 is a medication method and here I need
+133:54 to be very careful I'm going to speak
+133:56 about bioidentical hormone replacement
+133:59 therapy for menopause now there is a lot
+134:01 of controversy again I don't have a
+134:03 horse in the race I would simply say if
+134:05 you want to think about this you have
+134:07 done a fantastic podcast on female
+134:09 health and female reproductive health I
+134:11 know our friend Petra Tia has got a very
+134:15 clear stance on female hormone
+134:17 replacement therapy and the absence of
+134:20 fear one has to have around the risk of
+134:23 breast cancer and if you listen to him
+134:25 he will excise or at least he has
+134:29 disabused I think many people of the
+134:31 belief that that is a concern but it's a
+134:34 very personal choice it's a woman's
+134:35 choice no one but a woman can decide but
+134:38 I would say that when women have gone
+134:41 into bio bioidentical hormone
+134:44 replacement therapy one of the things
+134:46 that benefits is also sleep because it
+134:49 brings back under control some of the
+134:51 these symptoms it reinstates some of the
+134:55 uh renormalization of aspects of um
+134:58 reproductive hormones and those are
+135:00 things that can promote sleep which when
+135:03 they become absent through menopause are
+135:05 causing sleep disruption great someone
+135:09 asks what does it mean if I can remember
+135:11 my dreams conversely what does it mean
+135:13 if I cannot remember my dreams does this
+135:16 have any reflection on my Sleep Quality
+135:18 well some of this was addressed during
+135:19 today's episode but maybe um just to
+135:21 give a a short recap um response uh how
+135:25 would you respond to this so I would say
+135:28 that just because you remember your
+135:30 dreams or you don't remember your let's
+135:32 say you don't remember your dreams many
+135:33 people will ask me then does that mean
+135:35 that I don't get REM sleep or I don't
+135:37 get enough REM sleep no absolutely it
+135:39 doesn't there seems to be no correlation
+135:42 between how much REM sleep that you're
+135:43 getting and whether or not you remember
+135:46 your dreams that's I think Point number
+135:48 one point number two is that there
+135:50 doesn't seem to be a strong correlation
+135:51 between you remembering your dreams and
+135:53 the quality of the waking day that
+135:57 ensues as a consequence of that dream
+136:01 remembered sleep from the night before
+136:04 versus dream nonrem remembered the only
+136:07 time that we've got a little bit of data
+136:09 comes on to what we've spoken about
+136:10 today which is Lucidity which is a
+136:12 different sort of oneup level of
+136:14 dreaming there maybe there's some unrest
+136:17 sleep argument but for the most part I
+136:19 would say do not worry if you're not
+136:21 remembering your dreams it doesn't mean
+136:23 that you are not Dreaming by the way
+136:26 I've got a wacky Theory it doesn't mean
+136:27 that you are also not storing those
+136:30 dreams and being influenced by them
+136:32 there is something called implicit
+136:34 memory and it was long sort of held you
+136:36 know these versions of you go into a
+136:38 movie theater and for very brief
+136:41 milliseconds of periods of time you're
+136:42 shown images of Pepsi cans or Coke cans
+136:45 and then during the intermission you
+136:46 track people's purchasing of soda and
+136:49 sure enough they will buy more Pepsi see
+136:51 if they get flashed sort of so we can
+136:53 actually embed implicit information into
+136:56 people and it changes their behavior
+136:58 they have no recollection of the memory
+137:00 but it's clearly there and it's clearly
+137:02 influencing the behavior what does this
+137:04 have to do with dreaming I have a theory
+137:06 of dreaming where people and I told you
+137:08 most of us forget most of our dreams and
+137:12 we think when we forget those dreams
+137:14 have gone they've evaporated from our
+137:16 brain what if it's not the case have you
+137:19 ever had that experience where you are
+137:22 waking up and you know you are dreaming
+137:24 and you just cannot capture it and you
+137:27 think it's gone that's it I've forgotten
+137:29 it and then 2 days later you're in the
+137:31 shower you're looking at the shampoo
+137:32 bottle and the label all of a sudden
+137:34 just unlocks the memory of that dream
+137:36 and it comes flooding back as a
+137:38 neuroscientist that tells me an
+137:40 important thing that memory is in
+137:43 existence but previously it was
+137:45 unavailable this is the difference
+137:47 between availability versus
+137:49 accessibility the memory was available
+137:51 able but you'd lost the IP address to go
+137:53 and retrieve it available not accessible
+137:57 now if most of our dreams are still
+138:01 always quote unquote implicitly
+138:03 remembered but we always fail to have
+138:07 accessibility those memories arguably
+138:10 according to my theory are always
+138:12 available they're always in our brains
+138:14 we just don't have conscious
+138:16 accessibility to them that doesn't
+138:18 change the fact that our dreams may
+138:20 shape huge amount of our Behavior
+138:24 implicitly and to me that's a wild crazy
+138:27 Theory and someday when I retire I'll do
+138:30 the study and try and disprove it anyway
+138:33 love
+138:34 it what are the key supplements for
+138:37 sleep and I just have to say that's a
+138:39 huge topic that that's an entire episode
+138:41 Into You and I should probably do
+138:43 intellectual jazz on that at some point
+138:45 yeah we should do that but um let's um
+138:48 constrain the question a bit um for sake
+138:51 of time um what if any supplements do
+138:55 you personally take or recommend to
+138:58 people um with the understanding that
+139:01 many people perhaps do not need
+139:03 supplements all right we never want to
+139:04 give the impression that that's the
+139:05 first lined um approach to dealing with
+139:08 sleep issues get your sunlight get your
+139:11 Darkness get your qqr right all of that
+139:13 if it's mysterious to you all of that as
+139:15 in the previous episodes of this of this
+139:17 podcast series um but assuming that
+139:20 someone wants to explore this supplement
+139:21 space and uh what do what do you
+139:25 recommend what do you take and please
+139:27 here I'm going to encourage you to not
+139:29 take into consideration at all what I've
+139:31 ever said about supplements for sleep
+139:33 because I think it's actually most
+139:34 useful if people get a uh a tapestry of
+139:37 opinions um please I'm just going to say
+139:40 that outright I don't say maybe you you
+139:42 could say a little bit more about those
+139:45 that you would recommend and and I think
+139:47 they're going to probably overlap
+139:49 because I already sort of know some of
+139:51 them but sure um the recommend again I
+139:55 just want to say that um never take
+139:58 anything or remove anything from your
+139:59 regimen without talking to your doctor
+140:01 first but uh and all always always make
+140:04 sure that you're doing all the behaviors
+140:05 correctly first but um and there's so
+140:08 many of them you know don't eat too
+140:09 close to bedtime get your morning
+140:10 sunlight on and on you know um but the
+140:13 supplements that I recommend when people
+140:16 ask and for supplement recommendations
+140:18 specifically are magnesium 3 and
+140:21 yep um it's more or less interchangeable
+140:25 with magnesium bisglycinate it has a
+140:27 slight sedative property a lot of people
+140:30 are deficient in magnesium anyway um and
+140:33 this is Magnesium taken about 30 to 60
+140:36 minutes before bedtime the other one is
+140:38 appenine which is a essentially a
+140:41 derivative of chamomile yep um and then
+140:44 the third is theanine which is known to
+140:47 have a a mild uh anti-anxiety uh
+140:51 component to it um the one caveat is
+140:54 that theanine can be problematic for
+140:57 people that have very vivid dreams it
+140:58 can often people say that it makes their
+140:60 dreams even more Vivid and so if you
+141:02 suffer from that or it's waking you up
+141:04 then I suggest leaving out the theanine
+141:06 actually recommend people start with
+141:08 just one thing and then see how it
+141:09 affects them and then and then um bring
+141:11 more in I'll put a link in the show note
+141:13 captions to the dosages that were
+141:16 contained within a zero cost newsletter
+141:18 about sleep rather than listof dosages
+141:20 here and can link to that in the show
+141:22 note captions those are the main three
+141:24 and then there's one other which and I
+141:26 use those by the way um most every night
+141:29 before sleep and it has improved my
+141:31 sleep dramatically the other thing that
+141:33 I sometimes use is 900 milligrams of
+141:36 inositol um which for whatever reason
+141:39 has I find again this is anic data makes
+141:41 it easier for me to fall back asleep
+141:43 when I wake up in the middle of the
+141:44 night especially if I haven't eaten very
+141:47 many starchy carbohydrates in the days
+141:50 preceding I try and some starches after
+141:52 hard training and things of that sort
+141:54 but sometimes if I'm on a lower
+141:56 carbohydrate regimen then I find it
+141:59 extra difficult to sleep so I'll throw
+142:00 in some um some anoco um I will say
+142:04 there have been nights where I forget my
+142:06 supplements and just fall asleep and uh
+142:08 and so you know it's tough to say
+142:10 exactly what each of those is doing and
+142:12 in what combinations you always need to
+142:13 think about how much disposable income
+142:15 somebody has again get your behaviors
+142:17 right get the dos and don'ts that Matt
+142:19 described during the course of this
+142:21 podcast series write and then consider
+142:24 supplementation but yeah that's pretty
+142:26 much what I rely on yeah I like what
+142:28 you're saying um both the philosophy of
+142:30 it too because the things that we've
+142:31 spoken about the qqr and all the
+142:33 different methods they are a log order
+142:35 magnitude greater in terms of how they
+142:38 will cause correct your sleep than
+142:40 probably any supplement effect that I
+142:41 know of to go back to your um magt mag 3
+142:45 and8 I think there is some evidence
+142:47 definitely interesting evidence it was
+142:49 more so in older adults and were able to
+142:51 show increases in the total amount of
+142:54 deep sleep I think it was somewhere
+142:55 around about um 15 to 20% although
+142:59 that's the relative percent difference
+143:01 if you look I think it was only about
+143:03 six or seven minutes of total deep sleep
+143:06 but there is some evidence there the
+143:08 evidence by way of you've heard the
+143:10 story of that magnesium is good for
+143:11 sleep it's principally derived from
+143:14 evidence of people who are magnesium
+143:16 deficient and when you make them
+143:18 magnesium normative they start sleeping
+143:20 better that's a very different question
+143:22 than saying I am magnesium normative I
+143:24 am in normal ranges and then I add to it
+143:27 how do I expect any greater benefit
+143:29 that's like me saying you know you're at
+143:31 an oxygen saturation of
+143:33 99.9 and I'm going to give you pure
+143:36 oxygen it's not going to move you above
+143:38 100 you're already at ceiling whereas if
+143:40 you are at 85% and I give you oxygen
+143:43 you're going to get a lovely benefit
+143:45 from that so but I like mag 3 and8 um
+143:48 because it is based on the evidence the
+143:50 only one that does cross the blood brain
+143:52 barrier people have said well then why
+143:54 do I get a benefit from things like the
+143:56 other one that I would speak about is
+143:58 probably um slow mag because it can be
+143:60 tough on some people's tummy and it's a
+144:02 coated uh form of magnesium that doesn't
+144:05 necessarily cross the bloodb brain
+144:06 barrier but um magnesium I would say
+144:10 want to focus on would maybe be
+144:12 magnesium
+144:13 chloride that seems maybe Petra has
+144:16 released a podcast on this too that
+144:18 seems to be I think an effective one for
+144:20 bio
+144:21 bioavailability but if it doesn't cross
+144:23 the blood brain barrier how can it be
+144:25 affecting sleep because sleep is of the
+144:27 brain by the brain and for the brain one
+144:29 of the reasons is because of muscle
+144:30 relaxation so if you're to tense in your
+144:33 body it feeds signals of stress to your
+144:35 brain and if you're stressed as we've
+144:37 spoken about you're not going to sleep
+144:38 well so I think there could be indirect
+144:41 effects of forms of magnesium that do
+144:44 not cross the blood brain barrier again
+144:46 assuming that you are magnesium
+144:48 deficient I think epogen um chamomile
+144:51 has some good evidence valaran root
+144:53 unfortunately if you look at the state
+144:55 the data it doesn't seem to hold up in
+144:57 terms of any sleep benefit whatsoever
+144:60 probably two that I would add to that
+145:01 list the first is glycine and here we're
+145:04 talking about doses of maybe 1.5 to two
+145:08 Gams of glycine has quite a reliable
+145:11 robust literature now it's not
+145:13 randomized control Trials of a level of
+145:15 a drug because these are supplements you
+145:17 don't get those studies but it does seem
+145:19 to have quite a reli will benefit based
+145:21 on what I've seen in the literature the
+145:23 final one I would say which has very
+145:25 good data to support its action is
+145:29 something called phosed sarine phosph
+145:34 serine and again I've got no association
+145:37 with any supplement company whatsoever
+145:39 but this has been reliably demonstrated
+145:42 to Tamp down the cortisol response now
+145:45 that data you've got to be careful if
+145:47 you look at it and read the studies
+145:48 which I have it's principally in
+145:50 athletes and they use an athletic
+145:52 performance intervention to Brute Force
+145:54 cortisol to go up and then they use this
+145:57 medication and it brings it back down
+145:59 but it is reliable I bring this up
+146:01 because we spoke about in our one of our
+146:03 episodes insomnia patients as they're
+146:05 trying to fall asleep cortisol is coming
+146:08 down just like it is in all healthy
+146:10 people and it drops low just as we're
+146:12 about to fall asleep but in insomnia
+146:14 patients it spikes back up again and
+146:15 then it does in the middle of the night
+146:17 so here is a medication that one could
+146:19 try to try to temp down that cortisol
+146:22 specifically as you're going into sleep
+146:24 and that may be of helped too so those
+146:26 are the only two that I would give with
+146:28 the same caveat that get everything else
+146:32 straight stop worrying about buying
+146:34 supplements and thinking it's going to
+146:35 be a quick fix get the basics in place
+146:38 and then we can think about fine-tuning
+146:40 you for the final couple of percent
+146:43 optimization that you get from
+146:45 supplements terrific
+146:47 answer the final question h of this
+146:51 Sixth and
+146:52 final episode of this podcast series on
+146:56 sleep with Dr Matthew Walker I'm so sad
+146:58 I don't want to leave I don't want to
+146:59 stop speaking about we can always do
+147:01 another I would love the literature
+147:03 changes it evolves it um we can do
+147:06 another and another is the following if
+147:10 you could give just one tip for getting
+147:12 better sleep what would that
+147:14 be
+147:17 regularity just keep things regular if
+147:20 you get regular sleep a lot of things
+147:23 will start to take care of themselves
+147:26 and after that if they don't we'll have
+147:28 another conversation and we'll go back
+147:29 to the other three keys the other three
+147:32 of the four macros of sleep quantity
+147:34 quality and regularity as I've spoken
+147:37 about in timing and then all of the
+147:38 other protocols that we've mentioned but
+147:41 start with regularity get that straight
+147:45 and I would also say you're timing to
+147:47 the r and the T of qqr T figure out your
+147:51 chronotype get good with your chronotype
+147:53 as best you can and then get regular if
+147:56 you do those two things sleep in
+147:59 synchrony with your chronotype rather
+148:00 than against it and you are being
+148:02 regular weekdays and weekends you will
+148:06 get a long way to getting better sleep
+148:09 fantastic well I'll put one in if you
+148:11 could give just one tip for getting
+148:13 better sleep what would it be I suggest
+148:15 you listen to all six episodes of The
+148:18 hberman Lab podcast guest series with Dr
+148:20 Matthew Walker about sleep and ways to
+148:23 improve sleep because episode one covers
+148:25 the biology and the basics of how to get
+148:27 better sleep and what sleep is episode
+148:31 two gets into the more advanced tools
+148:32 although I think they are tools that
+148:34 everyone I know they are tools that
+148:36 everyone can and should consider episode
+148:39 three gets into the power of naps
+148:42 caffeine food and the timing of those oh
+148:44 so
+148:45 powerful episode four gets into the role
+148:49 of sleep in learning memory and
+148:50 creativity what's more interesting than
+148:53 that episode 5 we discussed sleep and
+148:57 its impact on emotional health and
+148:59 mental health and today we were
+149:01 discussing dreaming and lucid dreaming
+149:05 and here is where I get to say Dr
+149:10 Matthew Walker thank you oh so much oh
+149:14 so much for giving us a absolutely
+149:17 worldclass grand tour of this incredible
+149:21 aspect of Our Lives that we call
+149:24 sleep and in doing so also making it
+149:28 extremely clear extremely actionable at
+149:31 every step and very very thorough in a
+149:34 way that really honors the interest and
+149:37 intellect
+149:38 and just real sincere interest in this
+149:42 topic on the part of the audience so I
+149:45 could not think of a single better
+149:48 person for this series than you alive or
+149:51 dead fortunately you're alive and I just
+149:54 want to say on behalf of
+149:56 myself everyone else here at The
+149:58 huberman Lab podcast and the many many
+150:03 millions of people listening to are
+150:05 watching this series thank you ever so
+150:08 much for having me on for giving me this
+150:11 opportunity firstly thank you but also
+150:15 for for the generosity of your heart
+150:20 your your intellect and you're willing
+150:22 to disseminate knowledge to millions of
+150:25 people myself
+150:27 included it is my privilege to sit next
+150:30 to you across from you and I've received
+150:33 so much wisdom and knowledge from you as
+150:36 so many others have you are an
+150:38 international treasure thank you Andrew
+150:42 Well thank you I'll try and take that in
+150:45 I'm grateful for you uh being a
+150:48 colleague and a friend and my favorite
+150:51 sign off with people I love is more
+150:54 soon take care thank you for joining me
+150:57 for today's episode with Dr Matthew
+150:59 Walker to learn more about Dr Walker's
+151:01 research and to learn more about his
+151:03 book and his social media handles please
+151:05 see the links in our show note captions
+151:07 if you're learning from and or enjoying
+151:09 this podcast please subscribe to our
+151:11 YouTube channel that's a terrific zeroc
+151:13 cost way to support us in addition
+151:15 please subscribe to the podcast on both
+151:17 Spotify and apple and on both Spotify
+151:19 and apple you can leave us plus up to a
+151:21 fstar review please also check out the
+151:23 sponsors at the beginning and throughout
+151:24 today's episode that's the best way to
+151:26 support this podcast if you have any
+151:28 questions for me or comments about the
+151:30 podcast or topics or guests that you'd
+151:32 like me to feature on the huberman Lab
+151:33 podcast please put those in the comment
+151:35 section on YouTube I do read all the
+151:38 comments on many episodes of The hubman
+151:40 Lab podcast we discuss supplements while
+151:42 supplements aren't necessary for
+151:43 everybody many people derive tremendous
+151:45 benefit from them for things like
+151:47 improving sleep for hormone support and
+151:49 for Focus to learn more more about the
+151:50 supplements discussed on the hubman loud
+151:52 podcast go to live momentus spelled o us
+151:55 that's Liv mous.com huberman if you're
+151:58 not already following me on social media
+151:60 I'm hubman lab on all social media
+152:02 platforms so that's Instagram X LinkedIn
+152:05 Facebook and threads and on all those
+152:07 platforms I discuss science and science
+152:09 related tools some of which overlaps
+152:11 with the content of the hubman Lab
+152:12 podcast but much of which is distinct
+152:14 from the content covered on the huberman
+152:16 Lab podcast so again it's hubman lab on
+152:18 all social media platforms if you have
+152:20 haven't already subscribed to our neural
+152:21 network newsletter our neural network
+152:23 newsletter is a zeroc cost newsletter
+152:25 that provides podcast summaries as well
+152:27 as protocols in the form of brief one to
+152:29 three page PDFs that cover everything
+152:31 from neuroplasticity and learning to
+152:34 sleep to deliberate cold exposure and
+152:35 deliberate heat exposure we have a
+152:37 foundational Fitness protocol and much
+152:40 more all of which again is completely
+152:41 zero cost you simply go to hubman
+152:43 lab.com go to the menu tab scroll down
+152:45 to newsletter and by supplying your
+152:47 email you can subscribe I want to point
+152:49 out that we do not share your email with
+152:51 anybody thank you once again for joining
+152:53 me for today's discussion all about
+152:54 sleep with Dr Matthew Walker and last
+152:57 but certainly not least thank you for
+152:59 your interest in science

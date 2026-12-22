@@ -1,0 +1,3607 @@
+00:00 welcome to the huberman Lab podcast
+00:02 where we discuss science and
+00:04 science-based tools for everyday life
+00:09 I'm Andrew huberman and I'm a professor
+00:11 of neurobiology and Ophthalmology at
+00:13 Stanford School of Medicine
+00:15 today we are discussing MDMA sometimes
+00:18 referred to as ecstasy or Mali MDMA
+00:21 stands for methylene dioxy
+00:23 methamphetamine that's right you heard
+00:25 the word methamphetamine in there and
+00:28 MDMA has properties similar to
+00:30 methamphetamine but also properties that
+00:33 are very distinct from methamphetamine
+00:35 just as a side note methamphetamine is a
+00:38 commonly used drug of abuse it is an
+00:41 illicit drug and it produces some of the
+00:44 greatest and fastest increases in the
+00:46 neuromodulator dopamine of any available
+00:48 drugs on the street or in the clinic and
+00:51 believe it or not methamphetamine is
+00:53 prescribed as a prescription drug in
+00:55 some very limited clinical uses
+00:57 MDMA methylene dioxy methamphetamine has
+01:01 properties similar to methamphetamine in
+01:03 that it powerfully promotes the release
+01:05 of dopamine and it is a stimulant and
+01:09 yet it also powerfully controls the
+01:11 release of Serotonin and in doing so
+01:14 makes MDMA a distinct category of
+01:17 compound from either classic
+01:20 psychedelics like psilocybin or LSD
+01:23 which largely work on the serotonin
+01:25 system and tend to produce mystical
+01:28 experiences and it's also distinct from
+01:31 Pure stimulants such as methamphetamine
+01:33 because MDMA by producing big increases
+01:37 in both dopamine and serotonin acts as
+01:40 what's called an empathogen it actually
+01:43 can increase one sense of Social
+01:45 connectedness and empathy not just for
+01:47 other people but for oneself and in that
+01:50 way MDMA is commonly used as a
+01:53 recreational drug but also is now being
+01:56 tested and is a achieving incredible
+01:59 early results in clinical trials for its
+02:02 use as an empathogen for the treatment
+02:04 of PTSD in clinical therapeutic settings
+02:07 I want to be very clear that at this
+02:09 point in time June 2023 MDMA is still a
+02:13 schedule one drug that is it is highly
+02:16 illegal to possess or sell in the United
+02:19 States and today we are going to talk
+02:21 about some of the path to legality
+02:23 that's underway we are also going to
+02:25 talk about the history of MDMA and why
+02:27 it became illegal and we are going to
+02:30 talk about the key difference between
+02:31 recreational use and therapeutic use and
+02:34 the important components of the studies
+02:36 exploring MDMA in the clinical setting
+02:39 for the treatment of PTSD so during
+02:41 today's discussion we will talk about
+02:42 what MDMA really is how it works at the
+02:45 level of neurons which brain circuits it
+02:48 activates and deactivates and in doing
+02:51 so you will come to understand why it is
+02:53 so exciting as a treatment for PTSD will
+02:55 you will also of course talk about the
+02:57 results of of these clinical trials
+02:59 using MDMA for the treatment of PTSD
+03:02 they are incredibly exciting in fact the
+03:05 field of Psychiatry has never before
+03:06 seen the kind of success in treatment of
+03:09 PTSD with any other compound that they
+03:11 are seeing and achieving with the
+03:14 appropriate safe use of MDMA and when I
+03:18 say appropriate that means in
+03:19 conjunction with nine therapy sessions
+03:21 so this is an area that really deserves
+03:24 some time for us to discuss because
+03:26 again there is a distinct difference
+03:27 between the recreational and the
+03:29 therapeutic use of MDMA we will also
+03:31 talk about the toxicity of MDMA this is
+03:33 a very important issue because many of
+03:36 you have perhaps heard that MDMA quote
+03:38 unquote puts holes in your brain or
+03:40 kills serotonin neurons or kills
+03:42 dopamine neurons and indeed MDMA because
+03:45 of its similarity to methamphetamine
+03:48 which is highly neurotoxic MDMA can be
+03:51 neurotoxic however there are ways to use
+03:54 MDMA therapeutically that avoid avoid
+03:58 its toxicity and yet there are still
+03:60 questions about its toxicity and its
+04:03 long-term effects both after acute use
+04:04 meaning just one to three times as well
+04:07 as chronic use meaning people who have
+04:09 taken it many many times we'll talk
+04:11 about the spacing between sessions of
+04:12 MDMA we will talk about dosages we will
+04:14 also talk about things that people do
+04:17 and that can be done to offset some of
+04:19 the potential toxicity of MDMA so by the
+04:22 end of today's discussion you will have
+04:24 a thorough understanding of what MDMA is
+04:26 what it isn't what is known about what
+04:29 it does
+04:30 what is known about what it doesn't do
+04:32 as well as some of the still outstanding
+04:34 questions about MDMA that remain to be
+04:37 resolved before we begin I'd like to
+04:39 emphasize that this podcast is separate
+04:41 from my teaching and research roles at
+04:42 Stanford it is however part of my desire
+04:44 and effort to bring zero cost to
+04:46 Consumer information about science and
+04:48 science related tools to the general
+04:49 public in keeping with that theme I'd
+04:52 like to thank the sponsors of today's
+04:53 podcast our first sponsor is Helix sleep
+04:56 Helix sleep makes mattresses and pillows
+04:58 that are the absolute highest quality I
+05:01 started sleeping on a helix mattress
+05:02 over two years ago and since starting to
+05:05 sleep on a helix mattress I've had the
+05:07 best sleep of my life and that's because
+05:09 the mattress is tailored to my unique
+05:11 sleep needs everybody has unique sleep
+05:14 needs and if you go to the Helix website
+05:16 you can take a very brief two minute
+05:17 quiz we'll ask you questions such as do
+05:20 you tend to sleep on your back your side
+05:21 or your stomach are you somebody who
+05:24 tends to run warm or cold during the
+05:26 night Etc perhaps you don't know the
+05:28 answers to those questions that's fine
+05:29 you can simply put that response and
+05:31 Helix will match you to a mattress
+05:33 that's ideal for your sleep needs this
+05:36 is so critical because sleep is the
+05:38 foundation of mental health physical
+05:39 health and performance and when we are
+05:41 sleeping well consistently everything in
+05:43 life goes that much better and when we
+05:45 are not sleeping well consistently
+05:46 everything suffers there's a ton of
+05:48 science to support those statements so
+05:50 if you're interested in upgrading your
+05:51 mattress go to helixsleep.com huberman
+05:55 take their two-minute sleep quiz and
+05:57 they'll match you to a customized
+05:58 mattress and you'll get up to 350 off
+06:00 all mattress orders and two free pillows
+06:03 again if you're interested you can go to
+06:04 helixsleep.com huberman for up to 350
+06:07 off and two free pillows today's episode
+06:10 is also brought To Us by Roca Roca
+06:12 Mike's eyeglasses and sunglasses that
+06:14 are the absolute highest quality the
+06:16 company was founded by two All-American
+06:18 swimmers from Stanford and everything
+06:19 about Roca eyeglasses and sunglasses
+06:21 were designed with performance in mind
+06:23 I've spent a lifetime working on the
+06:25 biology the visual system and I can tell
+06:27 you that your visual system has to
+06:28 contend with an enormous number of
+06:29 different Channel challenges in order
+06:31 for you to be able to see clearly Roka
+06:33 understands those challenges and has
+06:35 designed their eyeglasses and sunglasses
+06:36 accordingly so that you always see with
+06:38 perfect clarity their eyeglasses and
+06:40 sunglasses were initially designed for
+06:42 sports performance and as a consequence
+06:44 they are very lightweight which is great
+06:45 they also won't slip off your face if
+06:47 you get sweaty however even though they
+06:49 were designed for sports performance
+06:50 they now also include a lot of styles
+06:52 that are designed to be worn to work out
+06:55 to dinner essentially recreationally so
+06:57 that you could wear anywhere if you'd
+06:58 like to try Roca eyeglasses or
+06:60 sunglasses go to Roka that's roka.com
+07:03 and enter the code huberman to save 20
+07:05 off your order again that's Roca
+07:08 roka.com and enter the code huberman at
+07:10 checkout today's episode is also brought
+07:12 To Us by hvmn Ketone IQ Ketone IQ is a
+07:16 ketone supplement that increases blood
+07:18 ketones I know most people are familiar
+07:20 with or at least have heard of the
+07:22 so-called ketogenic diet it's used for
+07:24 weight loss it's used to control
+07:25 epilepsy it's used for mental health
+07:26 reasons however most people including
+07:28 myself do not follow a ketogenic diet
+07:31 nonetheless increasing your blood
+07:33 ketones can improve the function of your
+07:35 brain and the function of your body and
+07:37 that's because ketones are preferred use
+07:39 of fuel for the brain and body so even
+07:41 though I follow an omnivore diet that is
+07:43 I'm not in a ketogenic State I use
+07:45 Ketone IQ to increase my blood ketones
+07:47 prior to doing preparation for podcasts
+07:50 or writing grants or doing research as
+07:52 well as prior to workouts especially if
+07:54 I want to work out fasted I'll take some
+07:56 Ketone IQ to increase my blood ketones
+07:58 which gives me a lot of energy during
+07:60 workouts or during bouts of cognitive
+08:02 work even if I haven't eaten in the
+08:04 preceding hours it really increases my
+08:06 focus and my energy levels if you'd like
+08:08 to try Ketone IQ you can go to hvmn.com
+08:11 huberman to save 20 off again that's
+08:15 hvmn.com huberman to save 20 let's talk
+08:19 about MDMA MDMA or ecstasy is a
+08:23 fascinating compound and I say
+08:25 fascinating from the perspective of its
+08:27 chemical structure which is highly
+08:29 unusual
+08:30 I say fascinating because it has an
+08:32 incredible set of subjective effects in
+08:35 terms of how it makes people feel and it
+08:37 has a fascinating history so let's just
+08:39 briefly start with the history of MDMA
+08:40 MDMA was synthesized by the drug company
+08:43 Merck in the early 1900s but it actually
+08:45 was never applied to any particular
+08:47 clinical use and it wasn't really
+08:49 explored much in any Laboratories at all
+08:51 and then it was later rediscovered by a
+08:55 guy named Alexander shulgin
+08:57 who was a bit of a renegade drug chemist
+08:60 who was designing different drugs for
+09:03 the purpose of understanding their
+09:04 subjective effects on humans so there's
+09:07 a long history of Shogun designing drugs
+09:09 he was after all a chemist and then
+09:12 taking those drugs himself and then if
+09:15 he liked the effects of a particular
+09:17 drug or rather if he thought that it had
+09:20 potential clinical utility he would give
+09:22 it to his wife then she would give him
+09:25 her notes about those drugs and then
+09:27 they would share them with their friends
+09:28 and it was a small group of friends who
+09:30 consisted of therapists and Physicians
+09:33 so this was a really underground kind of
+09:36 operation it was technically not illegal
+09:39 when it started because MDMA wasn't
+09:41 illegal when it started but over the
+09:44 several decades that Shogun and his wife
+09:46 and this group were doing this kind of
+09:48 exploration MDMA did become illegal and
+09:51 he fell under well let's just say
+09:53 scrutiny by the DEA
+09:55 now here's the important thing to
+09:57 understand about MDMA and its history
+09:59 first of all
+10:01 MDMA is a synthetic compound as far as
+10:03 we know it does not exist anywhere in
+10:06 nature so unlike similar compounds such
+10:08 as mescaline because MDMA and masculine
+10:11 are very similar in their chemical
+10:13 properties and to some extent their
+10:15 subjective properties
+10:16 unlike mescaline which can be found in
+10:19 the plant kingdom or LSD which comes
+10:21 from ergot or psilocybin which of course
+10:24 can be found in magic mushrooms MDMA is
+10:26 a unique chemical in that again as far
+10:28 as We Know
+10:29 only exists in its synthetic form it is
+10:32 human made and as we get into the
+10:35 chemical effects and the subjective
+10:36 effects of MDMA a little bit later in
+10:38 the episode I think you'll understand
+10:40 why it is such a unique and to some
+10:42 extent exciting compound from the
+10:44 perspective of clinical treatment put
+10:46 differently there's really no other
+10:47 compound that we know of in nature or in
+10:51 the pharmaceutical industry shelf or
+10:54 options of drugs that are prescription
+10:57 drugs that produce the kinds of effects
+10:59 that MDMA does and by the way if you're
+11:01 interested in the story of Alexander
+11:03 Shogun and the drugs he synthesized and
+11:06 the group that he built up to take these
+11:08 drugs and try them and actually had
+11:11 several members of this group using
+11:13 these drugs in therapy with their
+11:14 patients
+11:15 for a long period of time both before
+11:18 and after MDMA became illegal
+11:20 there's a wonderful book called pikal
+11:23 that stands for
+11:25 p-i-k-h-a-l p call is the title of the
+11:28 book which Shogun wrote which describes
+11:31 his discovery of MDMA I confess it also
+11:34 describes the synthesis of MDMA and for
+11:37 that reason was a book that for a long
+11:38 time was not available but is now
+11:40 available again in audible form and in
+11:43 printed form pcall stands for
+11:46 phenylethylamines I have known and loved
+11:49 phenylethylamines is the category of
+11:51 drug for which MDMA belongs to and it's
+11:54 a long book but a very interesting one
+11:56 both from the perspective of
+11:58 understanding the history of MDMA and
+11:60 what MDMA is and the effects that it
+12:03 produces but it's also an interesting
+12:05 book because it will teach you a lot
+12:06 about the history of the pharmaceutical
+12:08 industry the War on Drugs in the United
+12:10 States and the interaction between
+12:12 illegal drug exploration and drugs for
+12:16 clinical treatment of psychiatric
+12:18 challenges so right now this is a very
+12:21 important issue because MDMA is
+12:24 currently granted breakthrough status
+12:27 which means it's now something that
+12:29 scientists and clinicians can study if
+12:32 they have authorization to do that it is
+12:34 as I mentioned earlier still a schedule
+12:35 on drugs so it's illegal to possess
+12:37 unless you are one of these scientists
+12:39 who has been granted permission to study
+12:41 it in the clinical setting or the
+12:43 laboratory setting and right now we are
+12:45 on the cusp of MDMA becoming legal but
+12:48 again it is not yet legal and this is
+12:51 something I'm going to touch back on a
+12:52 few times during today's episode
+12:54 later for instance when we talk about
+12:56 the potential toxicity of MDMA its
+12:59 ability potentially to kill neurons
+13:03 the neurons it has been hypothesized to
+13:05 kill are neurons of the serotonin and
+13:08 dopamine type so this is something you
+13:09 would not want let's just recall that
+13:11 killing off of or death of dopamine
+13:14 neurons is the underlying basis for
+13:16 Parkinson's Disease which is a movement
+13:18 disorder where people have difficulty
+13:20 generating smooth movements and in very
+13:21 severe form they can't move at all they
+13:25 sort of become locked in to some extent
+13:26 and it also has cognitive effects so you
+13:29 don't want to lose dopamine neurons and
+13:30 loss of serotonergic neurons is known to
+13:32 impact mood negatively mood regulation
+13:35 negatively Etc
+13:37 the story of MDMA and its potential
+13:40 neurotoxicity comes slam right up
+13:43 against this issue of legality and what
+13:45 we'll get into a little bit later is
+13:47 that there has been a sort of race in
+13:49 the scientific Community consisting of
+13:50 two groups one set of groups trying to
+13:55 establish the toxicity of MDMA so that
+13:57 it does not become legal again and
+14:00 another group trying to establish the
+14:02 utility and the lack of toxicity in MDMA
+14:05 so that it does become legal again for
+14:07 the treatment of PTSD so even though the
+14:11 story P call relates to events that took
+14:13 place largely in the 1970s 80s and 90s
+14:17 right now MDMA and its toxicity or lack
+14:21 of toxicity its legality or lack of
+14:24 legality are really key issues so as
+14:27 you're listening to this I'm giving you
+14:28 a real-time blow-by-blow of what led up
+14:31 to where we are now but we will also
+14:34 want to think about how what's happening
+14:36 right now including the description of
+14:38 these data on MDMA may or may not impact
+14:42 the potential legal status of MDMA okay
+14:45 so what is MDMA MDMA is 3 4 methylene
+14:50 dioxy methamphetamine but unless you're
+14:52 a chemist that's not going to mean much
+14:54 to you nor should it
+14:55 MDMA has some very interesting
+14:58 properties the first of which is that
+15:00 methamphetamine component which because
+15:03 it's a methamphetamine and acts like
+15:06 other amphetamines what it does is it
+15:08 blocks the reuptake of dopamine from
+15:10 neurons after dopamine is released so
+15:12 for those of you that heard the episode
+15:14 that I did on drugs to treat ADHD I
+15:17 discussed the biology and mechanisms of
+15:19 drugs like Adderall and Vyvanse which
+15:22 basically are either combinations of
+15:24 amphetamines or single types of
+15:27 amphetamines that have either a quick
+15:28 release or a long release
+15:30 now MDMA because it has this
+15:34 methamphetamine component prevents the
+15:37 reuptake of dopamine and in doing so
+15:39 creates net increases in dopamine so for
+15:43 those of you that don't have a
+15:44 background in neurobiology let me just
+15:45 briefly explain I'll make this very
+15:46 simple neurons or nerve cells release
+15:49 chemicals at their sites of
+15:52 communication which are called synapses
+15:54 synapses are little gaps between neurons
+15:56 and what happens is the neurons spit out
+15:59 these little spherical balls which we
+16:02 call vesicles or vesicles depending on
+16:05 where in the world you live they'll
+16:06 either be called vesicles or vesicles
+16:07 and those little vesicles contain
+16:09 neurotransmitter or what's technically
+16:12 referred to as a neuromodulator dopamine
+16:14 is a neuromodulator can modulate the
+16:15 activity of other neurons it can either
+16:17 increase or decrease the activity of
+16:19 other neurons now at the end of the
+16:22 neuron that what we call the axonal
+16:23 Bouton okay axon is the wire component
+16:26 of the neuron that can reach to another
+16:28 side in the brain and then release the
+16:30 neurotransmitter or neuromodulator there
+16:31 at those axonal boutons which are the
+16:34 sites of release
+16:35 the vesicles literally fuse with the
+16:38 edge of the neuron and vomit their
+16:41 neuromodulator out into the synapse and
+16:43 then the neuromodulator in this case
+16:45 dopamine will bind to receptors on the
+16:47 postsynaptic side that means to another
+16:49 neuron and then depending on how much
+16:51 binds and depending on what else is
+16:53 going on in that local neighborhood of
+16:56 neuronal connections the neuron will
+16:58 either increase its neural activity and
+17:00 itself release neuromodulator and
+17:03 neurotransmitter someplace else so sort
+17:05 of a chain reaction or else it will
+17:07 suppress its activity and the flow of
+17:10 communication from one neuron to the
+17:11 next will be stopped okay so MDMA
+17:14 doesn't prevent the release of dopamine
+17:16 at the synapse it does quite the
+17:18 opposite it actually prevents the
+17:20 sucking up of the dopamine that's been
+17:23 released and that does not bind to The
+17:25 receptors so basically what it does is
+17:27 it blocks these things called dopamine
+17:29 Transporters and the Transporters are
+17:31 the things that suck back up the
+17:34 dopamine that's been released that has
+17:35 not bound to receptors so because it
+17:38 blocks that sucking up process
+17:41 there's more dopamine around in the
+17:42 synapse to hang out and then bind to
+17:45 receptors once some become available
+17:47 okay the other thing that the
+17:49 methamphetamine component of MDMA does
+17:51 just like methamphetamine is that it
+17:54 actually gets into what we call the
+17:56 presynaptic neuron the neuron that
+17:57 releases the dopamine and it interferes
+18:00 with the repackaging of dopamine into
+18:03 those vesicles now you might think oh it
+18:05 interferes with the repackaging of
+18:07 dopamine into vesicles and therefore
+18:08 less will be released but actually what
+18:10 happens is as a consequence of that
+18:13 a bunch of dopamine builds up in the
+18:15 presynaptic neuron so that when an
+18:17 electrical impulse comes down that
+18:19 neuron and dopamine is released a huge
+18:22 amount of dopamine is released and this
+18:24 is one of the characteristic properties
+18:25 of methamphetamine end of MDMA which is
+18:29 that it leads to enormous increases in
+18:32 the amount of dopamine released and the
+18:34 amount of dopamine that hangs around in
+18:36 the synapse and therefore it increases
+18:38 what we call dopaminergic Tone or
+18:40 dopaminergic drive that's just a bunch
+18:42 of different ways to describe increases
+18:43 in dopamine okay so that's the main way
+18:47 that MDMA and by extension
+18:50 methamphetamine increase dopamine
+18:52 however MDMA is not just methamphetamine
+18:55 it's methylene dioxide methamphetamine
+18:57 and it has another incredible property
+18:59 which is that it doesn't just lead to
+19:03 huge increases in dopamine it also leads
+19:05 to huge increases in serotonin and
+19:07 that's because there are other neurons
+19:09 that release serotonin and they have
+19:11 serotonin transporters which are
+19:14 sometimes called certs s-e-r-t-s's
+19:16 serotonin Transporters and they work
+19:18 very much in the same way that dopamine
+19:20 Transporters do right they basically
+19:22 control the sucking backup of Serotonin
+19:25 that's been released into the synapse
+19:27 and that has not bound to serotonin
+19:31 receptors on the other neurons yet and
+19:34 in doing so allow more serotonin to hang
+19:36 out and have its effects as those
+19:39 receptors become available for serotonin
+19:41 to bind to them the other thing MDMA
+19:43 does is it also gets into the
+19:45 presynaptic neuron to impact the
+19:47 packaging of Serotonin into something
+19:51 called the vesicle monoamine transporter
+19:53 for serotonin and in doing so it leads
+19:56 to a big buildup of serotonin in
+19:58 presynaptic Terminals and then massive
+20:00 increases in serotonin release okay so
+20:03 what we've got with MDMA is a really
+20:05 interesting compound unlike
+20:06 methamphetamine or other amphetamines
+20:08 such as adderall Vyvanse Etc that cause
+20:11 increases in dopamine by blocking
+20:14 reuptake and increasing release of
+20:16 dopamine MDMA does that but it also does
+20:19 the same thing for serotonin and here's
+20:21 a really key point
+20:23 the increases in serotonin that MDMA
+20:26 creates are at least three times and
+20:30 maybe as much as eight times greater
+20:32 than the amount of dopamine released
+20:35 that MDMA causes but when you put those
+20:38 two things together what you basically
+20:39 have is a drug that causes huge
+20:42 increases in dopamine and even bigger
+20:44 increases in serotonin
+20:46 and remember earlier when I said that
+20:49 MDMA is a purely synthetic compound as
+20:51 far as we know it does not exist in any
+20:53 plants or fungus or anything else in
+20:55 nature well
+20:56 this is a very unusual circumstance of
+20:60 having big increases in dopamine and big
+21:02 increases in serotonin caused by the
+21:05 same compound and that combination of
+21:07 big increases in dopamine and big
+21:09 increases in serotonin are what lead to
+21:11 these highly unusual and yet what seem
+21:14 to be potentially clinically very
+21:17 beneficial effects of having people feel
+21:19 a lot of mood elevation and a lot of
+21:23 stimulation from the stimulant
+21:24 properties of the methamphetamine
+21:26 component and so that's the dopamine
+21:28 effect the dopaminergic tone goes way up
+21:30 so it's a stimulant people feel really
+21:33 alert they feel like talking a lot they
+21:35 feel very excited they feel a lot of
+21:38 positive motivation these are classic
+21:41 effects of drugs that promote the
+21:42 release of dopamine including
+21:44 amphetamine cocaine Etc but ordinarily
+21:47 that's not such a good thing because
+21:49 what happens is there's then a crash in
+21:52 the dopamine levels and then people feel
+21:54 depressed they feel lethargic they they
+21:57 don't feel good at all MDMA seems to
+21:60 cause these increases in dopamine and
+22:02 all the accompanying effects I just
+22:03 described but by also causing big
+22:06 increases in serotonin it activates
+22:09 neural networks that are associated with
+22:12 feeling more socially connected in fact
+22:14 we'll talk about data in a little bit
+22:16 where people have had their brains
+22:18 imaged while under the influence of MDMA
+22:20 and it's very clear that people who have
+22:23 taken MDMA
+22:25 look at faces that ordinarily they would
+22:28 rate as fearful and rate them as less
+22:31 fearful they see faces that are smiling
+22:34 and they rate those smiling happy faces
+22:36 as more positive than they would off the
+22:39 drug the big increases in serotonin
+22:41 create what we call a pro-social effect
+22:44 and that combined with the dopaminergic
+22:47 increase in mood and the stimulation
+22:49 effect creates this thing that we call
+22:51 an empathogen where and this is very
+22:53 important the empathy isn't just for
+22:55 other people it's also for oneself and
+22:57 one's own experiences happening in the
+22:60 moment as well as empathy for
+23:02 experiences from the past which so you
+23:04 can imagine could be very beneficial for
+23:06 the treatment of PTSD Okay so
+23:09 hopefully the way I describe the biology
+23:11 of MDMA makes some sense if you didn't
+23:13 get anything out of the description I
+23:15 provided except the understanding that
+23:17 MDMA is unusual in that it causes big
+23:20 increases in dopamine and even bigger
+23:22 increases in serotonin then you have
+23:24 more in your knowledge base now about
+23:27 MDMA than you need in order to
+23:29 understand the rest of our discussion
+23:30 before we go any further I do want to
+23:33 separate MDMA out from some other
+23:36 compounds which are referred to as
+23:37 psychedelics and I recently did a
+23:40 podcast episode all about psilocybin and
+23:43 its therapeutic exploration and it's
+23:45 chemical basis Etc you can find that
+23:48 like all episodes at hubermanlab.com I
+23:50 also did an episode with expert guest Dr
+23:52 Robin Carhart Harris who's at University
+23:56 of California San Francisco who's
+23:57 pioneering a lot of the studies on the
+23:59 clinical application of psilocybin
+24:01 psilocybin and LSD
+24:04 are mainly going to increase serotonin
+24:09 activation in the brain in fact they
+24:12 very closely resemble serotonin itself
+24:14 and they activate What's called the
+24:17 5ht2a or serotonin 5hd just stands for
+24:20 serotonin the 5ht 2A receptor to create
+24:23 very mystical type experiences they are
+24:26 considered
+24:27 classic psychedelics and are very
+24:29 introspective
+24:31 and as I described in those episodes are
+24:33 being explored extensively now for the
+24:35 treatment of major depression a
+24:37 different compound that's being used for
+24:39 the treatment of depression is ketamine
+24:41 I will do an entire episode all about
+24:43 ketamine ketamine
+24:44 is actually a n methodaspartate receptor
+24:48 blocker nmda receptor blocker that
+24:50 shouldn't mean anything to most of you
+24:51 but it is a dissociative anesthetic not
+24:55 unlike PCP what used to be called angel
+24:57 dust on the street ketamine is being
+25:00 used as a treatment for depression it is
+25:02 currently legal so unlike psilocybin and
+25:05 LSD which are granted breakthrough
+25:07 status for the study of depression but
+25:10 are not yet legal they are still illegal
+25:12 and of course as I mentioned earlier
+25:13 MDMA has breakthrough status but is
+25:16 still illegal ketamine is being used for
+25:19 the treatment of depression and it does
+25:21 so as its name suggests a dissociative
+25:24 anesthetic by creating a sense of
+25:26 dissociation from emotions okay now I
+25:29 raise this distinction between
+25:30 psilocybin and LSD which are mystical in
+25:34 their effects
+25:35 ketamine which is dissociative in its
+25:38 effects with MDMA which is an empathogen
+25:41 or sometimes called an anactogen but as
+25:44 an empathogen or an enactogen it's
+25:46 creating more affiliation it's
+25:48 affiliative okay so it's a very distinct
+25:50 compound and I think this is important
+25:53 to understand because when we hear the
+25:54 word psychedelic a lot of people tend to
+25:56 lump together LSD psilocybin and MDMA if
+26:00 you talk to researchers in these areas
+26:03 they will tell you that MDMA really
+26:05 isn't that much of a psychedelic it's an
+26:08 empathogen with stimulant properties and
+26:11 it also has the serotonergic component
+26:13 that makes it an empathogen or an
+26:15 actogen
+26:17 so MDMA is very different than the other
+26:20 psychedelics and my hunch is that over
+26:23 the next few years we will stop talking
+26:25 about MDMA as a psychedelic because it
+26:27 does not tend to produce visual
+26:29 hallucinations or auditory
+26:31 hallucinations of the sort that classic
+26:33 psychedelics do and in general it is
+26:36 more of a mood impacting drug than it is
+26:41 Mystical okay so we'll get into some of
+26:43 the brain networks and which ones are
+26:44 activated while under the influence of
+26:47 MDMA but I do think it's very important
+26:48 to segment out MDMA from the other
+26:51 so-called classic psychedelics and also
+26:53 segment it out from ketamine thanks to
+26:55 some really terrific studies both in
+26:56 animal models and in humans We Now
+26:59 understand a lot of what makes MDMA
+27:02 produce these incredibly unique effects
+27:05 and when I say unique I mean unique from
+27:07 drugs like psilocybin and LSD and
+27:09 ketamine and from methamphetamine for
+27:11 that matter and it's really the
+27:14 combination of big increases in dopamine
+27:15 and even bigger increases in serotonin
+27:18 that create a situation where people
+27:21 have more energy and yet
+27:23 despite having more energy they don't
+27:26 feel irritated
+27:27 they feel a lot of pleasure they seem to
+27:31 want to be in the state of having a lot
+27:33 of energy this will become important as
+27:35 we talk about anxiety and the anxiety
+27:38 symptoms of PTSD it also because of the
+27:41 big increases in serotonin produces a
+27:43 sense of emotional warmth towards others
+27:46 and towards oneself that's the
+27:48 empathogen component and for reasons
+27:51 that we still don't understand it seems
+27:52 to increase trust and the increases in
+27:56 trust turn out to be vital because as
+27:59 you will you will also learn later when
+28:00 we look at the clinical trials exploring
+28:02 MDMA for the treatment of PTSD
+28:05 the major effect of MDMA for the
+28:07 treatment of PTSD is not to cure PTSD
+28:11 but rather to make the therapy the talk
+28:14 therapy for PTSD much more effective
+28:17 this is a very important point in fact
+28:19 so important I'm going to repeat it at
+28:21 least three times during today's episode
+28:22 MDMA taken on its own does not cure PTSD
+28:27 MDMA can augment or boost the effects of
+28:31 talk therapy for PTSD and it does that
+28:36 through the engagement of specific
+28:37 neural circuits but before we talk about
+28:39 what those neural circuits are
+28:41 I want to emphasize that the increases
+28:43 in serotonin that MDMA produces
+28:46 seem to act on different receptors
+28:49 then the big increases in serotonin the
+28:52 LSD and psilocybin produce so if you
+28:55 listen to the episode that I did on
+28:56 psilocybin we haven't done yet one on
+28:58 LSD but the mechanisms are very similar
+29:00 for psilocybin and LSD
+29:02 whereby psilocybin and LSD
+29:05 very closely mimic the molecule
+29:07 serotonin itself but seem to have a more
+29:10 selective activation of just the
+29:12 so-called serotonin 2A receptor
+29:15 abbreviated 5ht2a and that leads to
+29:19 more interconnectedness between
+29:20 different brain areas more consideration
+29:22 of new possibilities about events from
+29:25 the past present and future and also the
+29:28 opening of so-called neuroplasticity of
+29:30 rewiring of neural connections that
+29:32 persist long after the psilocybin or LSD
+29:34 effects have worn off
+29:36 now MDMA can activate the serotonin 2A
+29:41 receptor but it seems that it largely
+29:44 activates the serotonin 1B receptor now
+29:47 what does that mean activation of the
+29:50 serotonin 1B receptor seems to be what
+29:53 gives MDMA its very strong impact on the
+29:56 neural circuits of the brain that relate
+29:59 to trust and to social engagement not
+30:02 just the willingness to engage socially
+30:04 and to confide in a therapist or another
+30:06 person but the intense desire to do so
+30:09 and when I say intense desire that takes
+30:12 us back to the dopamine system remember
+30:14 dopamine even though
+30:16 when increased in the brain can increase
+30:18 our mood
+30:20 it is largely responsible for increasing
+30:23 our sense of motivation and desire for
+30:25 something and to do something so the
+30:27 increase in dopamine that's created by
+30:29 MDMA seems to make people
+30:32 what I call forward Center of mass you
+30:33 know they want to do something they're
+30:35 very motivated to do something and the
+30:37 increases in serotonin acting on the
+30:39 serotonin 1B receptor
+30:41 seems to be what creates this desire to
+30:44 bond or create trust or to have a
+30:46 discussion of real things both things
+30:48 that are positive but also to explore
+30:50 things that are difficult and this I
+30:53 realize is going to be a little bit of a
+30:55 mind Bend for people to to understand
+30:56 but one of the key things that
+31:00 quality MDMA therapy consists of is not
+31:04 just having a very good rapport and
+31:07 communication with a therapist that's
+31:08 guiding the PTSD treatment
+31:11 but also Rapport and a willingness to
+31:15 engage in conversations with oneself
+31:17 yeah I think that most of us can relate
+31:20 to the fact that we have experiences
+31:22 some of which are hard some of which are
+31:23 great and everything in between trauma
+31:26 is I believe best defined by the words
+31:29 that a former guest on this podcast
+31:30 who's a world expert in trauma Paul
+31:32 Conte explained as trauma is an event
+31:36 that fundamentally changes the way that
+31:38 our brain works
+31:40 for the worse okay so not every bad
+31:42 event of our past is trauma
+31:45 but events that change the way that we
+31:48 think our emotional tone or our behavior
+31:50 in ways going forward that are not
+31:53 adaptive for us They don't serve us well
+31:55 either because they are highly
+31:57 distracting or because
+31:59 um they create anxiety or because they
+32:01 disrupt sleep or any number of different
+32:02 things that are maladaptive consequences
+32:05 that's what really defines trauma and
+32:08 when under the influence of MDMA because
+32:10 of those parallel increases in dopamine
+32:12 and serotonin people seem far more
+32:15 willing to both trust the therapists
+32:18 that they're talking about that trauma
+32:20 with but also to trust their own ability
+32:23 to quote unquote go internal and think
+32:25 about the challenging thing or things
+32:28 because oftentimes trauma can consist of
+32:30 many events not just one event and the
+32:33 thought patterns around that and the
+32:34 context around that and therein to be
+32:36 able to explore new possibilities to
+32:39 essentially rewire their relationship to
+32:41 that trauma so I promise that a little
+32:44 bit later we'll talk about the the
+32:46 direct application of MDMA for the
+32:47 treatment of PTSD but now I'd like to
+32:49 shift off of the chemical changes that
+32:51 MDMA produces and some of the subjective
+32:53 changes these increases in trust and
+32:55 pleasure and energy and emotional warmth
+32:57 to some of the brain circuits that are
+32:59 activated and Modified by MDMA use and
+33:03 then we will explore the toxicity issue
+33:05 and then we will explore the clinical
+33:07 studies of which I can promise you are
+33:09 extremely exciting but until we
+33:11 understand the neural circuit phenomena
+33:13 and of course until we consider the
+33:15 neurotoxicity issues I don't think those
+33:17 clinical findings can be appreciated in
+33:19 their full value but now I'd like to
+33:21 talk about what MDMA really does in the
+33:23 brain both in the short term while
+33:25 someone is under the influence of the
+33:26 drug and in the long term what sorts of
+33:29 neuroplastic or rewiring changes does
+33:31 MDMA produce and how can those be
+33:34 beneficial or perhaps not beneficial I'd
+33:37 like to take a quick break and
+33:39 acknowledge one of our sponsors athletic
+33:41 greens athletic greens now called ag-1
+33:43 is a vitamin mineral probiotic drink
+33:46 that covers all of your foundational
+33:48 nutritional needs I've been taking
+33:50 athletic green since 2012 so I'm
+33:52 delighted that they're sponsoring the
+33:54 podcast the reason I started taking
+33:55 athletic greens and the reason I still
+33:57 take athletic greens once are usually
+33:59 twice a day is that it gets to be in the
+34:01 probiotics that I need for gut health
+34:03 our gut is very important it's populated
+34:05 by gut microbiota that communicate with
+34:08 the brain the immune system and
+34:09 basically all the biological systems of
+34:11 our body to strongly impact our
+34:13 immediate and long-term health
+34:15 and those probiotics and athletic greens
+34:17 are optimal and vital for microbiotic
+34:20 health in addition athletic greens
+34:22 contains a number of adaptogens vitamins
+34:24 and minerals that make sure that all of
+34:25 my foundational nutritional needs are
+34:27 met and it tastes great if you'd like to
+34:30 try athletic greens you can go to
+34:32 athleticgreens.com huberman and they'll
+34:35 give you five free travel packs that
+34:36 make it really easy to mix up athletic
+34:38 greens while you're on the road in the
+34:40 car on the plane Etc and they'll give
+34:42 you a year's supply of vitamin d3k2
+34:44 again that's athleticgreens.com huberman
+34:47 to get the five free travel packs and
+34:49 the year supply of vitamin D3 K2 so in
+34:52 order to understand what MDMA does to
+34:54 the human brain we need to take a step
+34:56 back and really Define the sorts of
+34:59 experiments that one could do so for
+35:01 instance you could take a person who's
+35:02 never ingested MDMA and put them into an
+35:06 fmri machine which is functional
+35:08 magnetic resonance imaging put them into
+35:11 the fmri machine and just have them sit
+35:13 there with their eyes closed what we
+35:14 would call resting functional
+35:16 connectivity
+35:17 or arresting State functional
+35:19 connectivity and simply look at how
+35:22 interconnected certain brain areas are
+35:24 which brain areas are active which brain
+35:26 areas are less active at rest this is an
+35:29 important thing to do not just to
+35:31 provide a baseline for understanding
+35:33 what the drug MDMA will subsequently do
+35:36 but also because it addresses What's
+35:38 called the default mode Network the
+35:40 default mode Network or dmn is the
+35:43 network that is active in our brains
+35:45 when we aren't really attending to
+35:46 anything specific outside us and we're
+35:49 not trying to think about anything
+35:50 specific or accomplish anything specific
+35:52 it actually relates to our sense of
+35:54 imagination and daydreaming it has a lot
+35:57 to do with our self-referencing you know
+35:59 what we're thinking about ourselves this
+36:00 may come as no surprise but if you're
+36:02 just sitting there on the bus or you
+36:05 know around the dinner table and you're
+36:07 not paying attention to what's going on
+36:08 in large part your brain is in this
+36:10 default mode Network and you're thinking
+36:13 about yourself okay so we can get a
+36:15 sense of what the default mode Network
+36:17 activation is we can get a sense of
+36:20 which brain areas are more or less
+36:21 active simply by putting somebody into
+36:23 an fmri machine
+36:25 then of course you could give somebody
+36:28 MDMA while they are in the fmri machine
+36:31 and see how the activation of different
+36:33 brain networks changes and then of
+36:35 course you could analyze how the default
+36:38 mode networks and other brain networks
+36:40 change in the days and weeks and even
+36:43 years after the drug has worn off
+36:45 so-called neuroplasticity effects what
+36:48 changed in a permanent or pervasive way
+36:50 okay so that's sort of one basic
+36:52 Paradigm for exploring the effects of
+36:54 drugs like MDMA on the brain the other
+36:56 way that you can explore the effects of
+36:58 MDMA on the brain is to ask people in
+37:01 the general population hey who out there
+37:03 is taking MDMA how many times have you
+37:05 taken it and come on into the laboratory
+37:08 and we will image your brain and compare
+37:11 people who have for instance taken MDMA
+37:13 zero times to people who have taken MDMA
+37:16 one time or five times or believe it or
+37:20 not there's some studies sitting right
+37:21 here in front of me on my desk of people
+37:24 who have taken MDMA more than 200 times
+37:27 and ask the same sorts of questions
+37:29 which brain areas are more or less
+37:30 active those Studies have been done as
+37:32 well and of course one can do studies
+37:34 where you give people different dosages
+37:36 of MDMA as well as giving people MDMA
+37:39 and then giving them specific stimuli
+37:41 meaning not just asking them to sit
+37:43 there in the fmri scanner with eyes
+37:45 closed looking at the resting state
+37:46 functional connectivity
+37:48 but also how the brain responds to the
+37:51 presentation of happy faces or sad faces
+37:53 or images of oneself or even images that
+37:56 recall memories of traumatic events and
+37:59 so on so fortunately all of those sorts
+38:02 of Studies have been done in humans and
+38:04 there are also a large number of studies
+38:06 in animal models exploring how the
+38:09 social activity of laboratory mice
+38:11 changes when they are under the effects
+38:13 of MDMA or even studies believe it or
+38:16 not on the effects of MDMA encephalopods
+38:19 cephalopods include octopuses as well as
+38:23 cuttlefish and other Aquatic animals
+38:26 that are known for having complex
+38:28 Behavior some people believe that the
+38:29 cephalopods are extremely intelligent
+38:31 you know the obsession with cephalopods
+38:34 is something that really intrigues me I
+38:36 actually used to have cuttlefish in my
+38:37 laboratory we did not put them on MDMA
+38:39 but there is a study that's been
+38:40 published in the journal current biology
+38:42 it's a cell Press Journal excellent
+38:44 Journal this is from Google Dolan's
+38:46 laboratory at Johns Hopkins school of
+38:48 medicine showing that if you give
+38:50 octopuses MDMA they like to spend more
+38:53 time with other octopuses than they do
+38:55 if they are not on MDMA and that might
+38:58 sound like kind of a um kind of a
+39:00 playful experiment just done uh in order
+39:03 to entertain oneself and the octopuses
+39:05 perhaps but actually in that study they
+39:08 identified the serotonin transporter in
+39:11 octopuses and show that it has a lot of
+39:13 homology similarity to human serotonin
+39:16 transporter receptors and so what that
+39:18 really speaks to is the fact that the
+39:19 pro-social effects of MDMA that are
+39:21 observed in mice and in humans and in
+39:24 octopuses all have a common basis which
+39:26 is the activation of more serotonin
+39:30 release in particular brain networks
+39:32 okay so that interesting study on
+39:34 octopuses aside I think what most of us
+39:36 are interested in is how MDMA impacts
+39:39 the brain and so I'm going to spell out
+39:40 the three major ways in which MDMA
+39:43 changes the activation of the brain in
+39:46 the short and long term and here I'm
+39:47 pooling across a number of different
+39:49 studies but one of the key sets of
+39:51 studies in this area comes from the what
+39:53 I consider very beautiful work of
+39:55 Harriet DeWitt Harriet DeWitt runs the
+39:58 human behavioral pharmacology lab in the
+40:01 department of Psychiatry and behavioral
+40:02 neuroscience at the University of
+40:04 Chicago in her laboratory has a long
+40:06 history of giving people certain drugs
+40:08 in very specific dosages and then
+40:11 measuring their effects on the brain
+40:13 using different types of Imaging
+40:14 including fmri
+40:16 and one particular study that I'll
+40:18 highlight is entitled effects of MDMA on
+40:21 sociability and neural responses to
+40:23 social threat and social reward so what
+40:26 the study looked at is how MDMA impacts
+40:28 people's perceptions of others emotional
+40:31 Expressions on their face what they
+40:34 found is that when people are on MDMA
+40:37 their response to threatening faces or
+40:39 other threatening stimuli is reduced and
+40:42 it's reduced in a very specific way
+40:43 which is reductions in activity of the
+40:45 amygdala the amygdala is a structure
+40:47 that some of you may be familiar with it
+40:50 is known to be involved in the threat
+40:52 detection systems or networks of the
+40:54 brain it is sometimes called the fear
+40:57 area of the brain although I want to
+40:58 caution people against assigning any one
+41:01 particular subjective experience to any
+41:03 one particular brain area the amygdala
+41:05 is actually a complex it's actually
+41:06 called the amygdaloid complex and has a
+41:09 lot of different sub areas and it's
+41:10 involved in a lot of things besides fear
+41:12 and threat detection nonetheless when
+41:14 people are under the influence of MDMA
+41:16 and you show them a face that is
+41:19 grimacing or would otherwise be rated as
+41:22 quite threatening they tend to rate it
+41:24 as less threatening in addition they
+41:26 tend to respond to happy faces or even
+41:29 slightly happy faces as more
+41:33 kind or more generous or happier than
+41:36 they would when they are not on MDMA
+41:38 again the faces that are being shown are
+41:42 not of people on MDMA that would be an
+41:44 interesting experiment but that's not
+41:45 what they did here what's Happening Here
+41:47 is people are being given MDMA and then
+41:48 they are raiding in a subjective way the
+41:52 friendliness or the level of threat that
+41:55 they detect in these facial expressions
+41:57 and of course they have extremes of
+41:60 friendly and threatening but then they
+42:02 also grade them right they titrate them
+42:05 so that they also have mildly
+42:06 threatening and mildly happy faces Etc
+42:09 so everything from a grin to a smirk to
+42:11 a giant smile everything from a from a
+42:14 sort of a you know somebody looking a
+42:16 little bit of scans at somebody to
+42:17 really you know wide-eyed and looking
+42:19 angry like they're you know gonna attack
+42:20 you and things of that sort so what's
+42:22 discovered in the study is that MDMA has
+42:25 a bi-directional effect on our
+42:27 perception of others emotions making
+42:30 people more likely to rate something as
+42:33 positive if it's initially positive or
+42:35 even a little bit positive and less
+42:38 likely to rate a threatening face as
+42:40 more threatening now one thing I have
+42:43 not mentioned thus far are the dosages
+42:45 of MDMA used in this and in other
+42:47 studies unfortunately despite the
+42:49 studies that we're going to talk about
+42:50 using a lot of different types of people
+42:52 different ages different Sexes so male
+42:55 and female located in different parts of
+42:57 the world even some with PTSD some not
+42:59 with PTSD Etc there's been fairly tight
+43:02 dosage control of MDMA in these studies
+43:05 it's not perfectly matched from study to
+43:07 study but it's pretty darn close which
+43:10 makes interpreting results across
+43:12 studies a lot easier for me and
+43:14 therefore for you
+43:17 the typical dosages of MDMA used in
+43:20 these neuroimaging studies and in the
+43:22 clinical studies of PTSD that we're
+43:25 going to talk about later
+43:26 range anywhere from 0.75 milligrams per
+43:29 kilogram of body weight to 1.5
+43:32 milligrams per kilogram of body weight
+43:34 so for somebody like me I weigh 220
+43:37 pounds that's 100 milligrams
+43:39 1.5 milligrams per kilogram of body
+43:42 weight would therefore be 150 milligrams
+43:44 in a single dose okay
+43:47 a dosage of one milligram per kilogram
+43:50 of body weight would mean 100 milligrams
+43:53 for my 100 kilograms okay somebody
+43:56 lighter than 100 kilograms would
+43:59 obviously take less MDMA in one of these
+44:01 studies but in general the range of MDMA
+44:04 that's been explored is 0.75 to 1.5
+44:07 milligrams per kilogram of body weight
+44:09 the exception being in the clinical
+44:12 studies that we'll talk about a little
+44:13 bit later there's a tendency to explore
+44:16 both an initial dose of 1.5 milligrams
+44:19 per kilogram of body weight so again for
+44:22 a hundred kilogram person that would be
+44:24 150 milligrams or so and then a
+44:26 so-called booster of half that amount
+44:29 about 90 minutes to two and a half hours
+44:31 into the session so another 75
+44:34 milligrams later and I should point out
+44:36 that there is not always the inclusion
+44:38 of the so-called booster and in some
+44:39 cases lower doses of MDMA such as the
+44:42 0.75 milligrams per kilogram dosages are
+44:45 used why am I getting so into the
+44:47 details of dosages well
+44:49 if we are going to talk about toxicity
+44:51 of MDMA we absolutely have to talk about
+44:53 dosages because
+44:56 like any drug the toxicity of MDMA does
+45:00 scale with the dosage that's applied not
+45:02 just the frequency of MDMA use
+45:06 we hear a lot about that you know
+45:07 someone has taken MDMA one time or four
+45:10 times or 200 times we hear about
+45:12 frequency of use but rarely do we hear
+45:14 about the specific dosages that are
+45:17 taken in any one particular session so
+45:20 when we talk about the subjective
+45:21 effects or the brain networks that are
+45:23 activated when people take MDMA in
+45:25 general we're talking about
+45:27 dosages somewhere between 0.75
+45:29 milligrams per kilogram of body weight
+45:31 and 1.5 milligrams per kilogram of body
+45:34 weight although typically you're going
+45:36 to see studies both clinical and more
+45:39 research explorative using anywhere from
+45:42 1 to 1.5 milligrams of MDMA per kilogram
+45:46 of body weight so that's important to
+45:48 highlight I told you about the
+45:49 subjective effects of MDMA engaging the
+45:52 responses of people's faces but I didn't
+45:54 tell you about the brain areas that are
+45:56 responsible except for the reduction in
+45:59 amygdala activity now one of the key
+46:01 features of PTSD seems to be that there
+46:05 is a heightened connectivity between the
+46:07 amygdala and a brain area called the
+46:09 insula the insula is a brain area that's
+46:12 very important for something that's
+46:13 called interoception
+46:15 interoception is one's perception of our
+46:19 feelings both pure Sensations but also
+46:22 our emotional states and our feelings of
+46:25 well-being or lack of well-being for
+46:27 everything from our skin inward okay so
+46:29 that's interoception you actually can
+46:32 intercept now even though you're always
+46:34 intercepting a little bit you can
+46:36 intercept now to a great degree if you
+46:38 were to for instance close your eyes or
+46:40 simply focus on the contact points
+46:42 between your body and any surface that
+46:44 you happen to be contacting so maybe the
+46:46 backs of your legs against a chair or
+46:48 your feet against the floor or the
+46:50 bottoms of your shoes or sandals your
+46:52 nervous system is constantly sensing
+46:54 those contact points but normally
+46:56 they're not under your conscious
+46:58 awareness unless you direct Your
+47:00 interceptive Capacity to them which is
+47:03 just fancy nerd speak for saying you
+47:06 normally don't notice what's going on
+47:07 from your skin inward unless you focus
+47:09 on it that focus is interception
+47:13 it can be about the fullness of your gut
+47:15 it can be about how happy or sad you are
+47:18 it can be about how tired or alert you
+47:20 happen to feel but that's interception
+47:22 and it is distinctly different from
+47:24 exteriorception which is your ability
+47:26 and tendency to focus on things beyond
+47:29 the confines of your skin so this could
+47:31 be visual attention auditory attention
+47:33 it could be paying attention to events
+47:37 like birds flying by whether or not your
+47:38 Uber is showing up these kinds of things
+47:40 and we are always in a balance a
+47:43 push-pull of interoception and extra
+47:44 reception the insula is a brain area
+47:47 that is absolutely critical for
+47:48 interception so much so that it has a
+47:51 map of the complete body surface
+47:53 including our internal organs
+47:56 in other words if you put somebody into
+47:58 an fmri machine or you were to record
+48:02 from the insula with electrodes as has
+48:04 been done in humans many times now
+48:06 during the course of neurosurgery for
+48:08 other purposes what you would find is
+48:09 that if you stimulate neurons in one end
+48:11 of the insula the person will say oh you
+48:12 know I I feel something going on in my
+48:16 gut and on my left side and then as you
+48:18 were to March that stimulation across
+48:19 the insula you would find that they
+48:21 would now be paying attention to their
+48:23 legs or just to one leg or to their
+48:26 whole body or to the sensations in their
+48:29 face or their head so there's a
+48:30 systematic map of interoception in the
+48:33 insula and there are direct connections
+48:36 between the amygdala and the insula and
+48:39 the amygdala despite getting this
+48:41 reputation as just being a fear Center
+48:44 or a threat detection Center is actually
+48:46 part of a much larger set of networks
+48:47 that include inputs from the hippocampus
+48:49 an area of the brain that's involved in
+48:51 memory formation and Storage
+48:53 and what is observed is that people who
+48:56 have PTSD tend to have greater or rather
+48:59 stronger connections between the
+49:01 amygdala and the insula than is normally
+49:04 observed in people who do not have PTSD
+49:07 okay so there seems to be heightened
+49:10 input from the threat detection centers
+49:12 of the brain to this area of the brain
+49:14 the insula that is responsible for our
+49:17 sense of interception which provides a
+49:19 logical explanation for why people with
+49:21 PTSD often will feel the memory or sense
+49:25 the discomfort or just feel agitation or
+49:29 even other types of bodily Sensations
+49:31 like back pain or just perhaps just a
+49:34 sense within their body that's more
+49:36 generalized it doesn't even have to be
+49:37 pain doesn't even have to be negative
+49:39 but that's associated with the negative
+49:41 memory of some traumatic event or series
+49:43 of events okay so this is a really
+49:45 interesting brain Network that I should
+49:47 mention exists in everybody but that in
+49:50 people with PTSD seems to have
+49:52 heightened connectivity and those brain
+49:54 networks can be revealed by putting
+49:56 people with PTSD into functional Imaging
+49:59 machines
+50:01 getting them to recall a traumatic event
+50:03 or even looking at the resting state of
+50:05 connectivity between the amygdala and
+50:06 the insula so those experiments have
+50:08 been done and what's also been done is
+50:10 to give people 1.5 milligrams per
+50:13 kilogram of MDMA and to look at the
+50:15 connectivity between the amygdala and
+50:18 the insula and between the hippocampus
+50:19 the amygdala and the insula and so
+50:22 what's observed over time in people that
+50:24 have been given MDMA and this is a very
+50:26 important
+50:27 and and have done therapy for PTSD both
+50:32 before during and after
+50:36 the drug there's a weakening of
+50:38 connections between the amygdala and the
+50:41 insula and that scales very directly
+50:43 with the relief of symptoms from PTSD so
+50:47 this is really exciting because it's one
+50:49 thing to see a brain Network get
+50:50 activated or inactivated or you say okay
+50:52 in one person a certain connection
+50:54 between threat centers and the
+50:56 interceptive centers of the brain was
+50:58 let's say arbitrary units let's say it
+50:60 was level eight out of ten for that
+51:02 person right these things are normalized
+51:03 for a particular person and then after
+51:05 taking MDMA and doing PTSD therapy it
+51:08 was five out of ten or four out of ten
+51:10 that's a good experiment but what's far
+51:14 more powerful is to observe that in that
+51:16 patient or that person and then to see a
+51:20 change that's perhaps less dramatic so a
+51:23 shift from 8 out of 10 to 7 out of ten
+51:26 in another person and to see less shift
+51:30 in brain connectivity in the same
+51:32 network and then perhaps in the person
+51:34 that went from full-blown PT PSD to full
+51:37 remission of PTSD something that believe
+51:38 it or not has been observed in single
+51:40 sessions with MDMA
+51:43 if that person demonstrates an even
+51:45 greater reduction in the connections
+51:47 between the amygdala and the incilla
+51:49 well then that gives even more
+51:51 confidence that this connection between
+51:53 the amygdala and the insula is actually
+51:55 perhaps causally related to the
+51:57 reduction in symptoms of PTSD or even if
+52:01 it's just correlated with reduction in
+52:02 symptoms of PTSD the fact that the
+52:04 degree of reduction of connection of
+52:07 this circuit scales with the reduction
+52:10 in clinically relevant symptoms that's a
+52:13 very powerful finding because it moves
+52:14 things away from Pure correlation
+52:16 although this brain area is active or
+52:18 less active over time and you know this
+52:20 person has more or fewer symptoms of
+52:22 PTSD to something that starts to look
+52:24 like a mechanistic and logical framework
+52:26 for understanding
+52:28 PTSD as well as the effects of MDMA and
+52:32 for understanding how changes in the
+52:34 brain underlie relief from PTSD okay so
+52:37 again even if you just could grasp the
+52:39 idea that you have a brain area the
+52:42 amygdala that's involved in threat
+52:43 detection and it provides inputs to
+52:45 another brain area called the insula
+52:47 which is involved in this thing called
+52:48 interoception and that reductions in
+52:50 those connections between the amygdala
+52:52 and the insula scale with or correlate
+52:55 with reductions in PTSD symptoms as a
+52:58 consequence of people taking MDMA so if
+53:00 you have that under your mental belt I
+53:02 promise you you understand far more
+53:03 about how MDMA impacts the brain in the
+53:05 short and long term the 99.9 percent of
+53:08 people out there
+53:09 however it's also important you
+53:11 understand a few other things that MDMA
+53:12 does to the brain as well as what it
+53:14 doesn't do to the brain first of all
+53:17 classic psychedelics like psilocybin and
+53:20 LSD as I mentioned earlier are known to
+53:23 create more lateral connectivity between
+53:25 different areas of the so-called
+53:27 neocortex and these are long-lasting
+53:29 changes that are thought to underlie
+53:30 both some of the relief from major
+53:33 depression but also some of the enhanced
+53:35 creativity and some of the other things
+53:37 that have been observed with psilocybin
+53:39 treatment and again if you're interested
+53:41 in psilocybin treatments and psilocybin
+53:43 itself please check out the episode that
+53:44 I did on psilocybin and the guest
+53:46 episode with Dr Robin Carhartt Harris
+53:49 those episodes like all other episodes
+53:50 of The huberman Lab podcast can be found
+53:52 at hubermanlab.com it's a fully
+53:54 searchable site so you can put keywords
+53:56 into the search function it will take
+53:57 you to specific time stamps every
+53:59 episode is time stamps you can navigate
+54:01 to topics of particular interest to you
+54:04 feel free to go there and listen to
+54:05 those episodes about psilocybin MDMA by
+54:09 contrast does not seem to produce long
+54:11 lasting increases in lateral
+54:13 connectivity between those same brain
+54:15 networks probably because it impacts a
+54:17 different serotonin receptors it does
+54:19 however seem to change resting state
+54:21 functional connectivity Within These
+54:23 limbic structures like the amygdala and
+54:26 related structures that are associated
+54:28 with threat detection now this is
+54:30 interesting and it actually was
+54:31 highlighted very nicely in a study I'll
+54:32 provide a link to in our show note
+54:33 caption which actually has Dr Robin
+54:36 Carter Harris as the first author so not
+54:38 only has he done incredible work on
+54:40 psilocybin and LSD and DMT in Ayahuasca
+54:43 in his laboratory but also on MDMA and
+54:46 the particular study I have in mind here
+54:49 showed that people who take MDMA
+54:53 at more or less the dosage that we
+54:54 talked about earlier
+54:56 report Mark increases in positive mood
+54:58 as well as decreased blood flow to the
+55:01 amygdala and hippocampus so again these
+55:03 threat detection centers of the brain
+55:05 and brain areas associated with
+55:07 memory and those changes are seen both
+55:11 while under the influence of MDMA and
+55:13 afterwards when the brain is simply at
+55:15 rest so it really does appear that MDMA
+55:18 creates neuroplasticity that changes the
+55:22 overall level of activation of these
+55:23 threat detection networks and their
+55:25 connections to memory systems in a way
+55:27 that's pervasive over time and that
+55:29 doesn't require any particular probe
+55:31 with a negative
+55:33 stimulus I'll translate to English what
+55:36 that means is that during the MDMA
+55:38 session
+55:39 people report feeling less threatened
+55:42 more pro-social towards others more
+55:46 empathic towards others and themselves
+55:47 and then after the session they have
+55:50 less of a threat response to memories
+55:52 that before the session were more
+55:54 troubling and those changes in the brain
+55:56 do seem to be pervasive so there are
+55:58 both short-term and long-term effects of
+56:00 MDMA all of which point in the direction
+56:03 of lowered levels of threat detection
+56:05 heightened levels of positivity
+56:08 pro-social components of the brain more
+56:11 active threat detection centers of the
+56:13 brain less active now earlier we talked
+56:16 about MDMA as a drug that potently
+56:18 increases dopamine and even more
+56:21 potently increases serotonin largely
+56:24 acting through this serotonin 1B
+56:27 receptor now without getting into too
+56:30 many more details before moving on to
+56:31 issues of toxicity around MDMA I do want
+56:34 to touch on what I think is perhaps the
+56:36 finest of the animal model studies of
+56:39 MDMA that explored which brain networks
+56:42 and
+56:43 which chemical that is serotonin or
+56:46 dopamine is responsible for say the
+56:49 motivational components of MDMA versus
+56:51 the pro-social effects of MDMA and then
+56:53 it also raises a really important point
+56:55 which I haven't mentioned yet in this
+56:57 episode which is the role of oxytocin
+57:00 something that many of you have perhaps
+57:02 heard of
+57:03 the paper that I'm going to describe is
+57:06 from the laboratory of Dr Robert malenka
+57:09 he's a colleague of mine at Stanford
+57:10 University School of Medicine Psychiatry
+57:12 and Behavioral Sciences
+57:14 he is both a Pioneer and luminary in the
+57:17 field of neuroplasticity of how the
+57:19 brain wires and forms memories and can
+57:21 change itself over time in response to
+57:23 experience as well as the study of drugs
+57:25 of abuse as well as the study of drugs
+57:28 like MDMA and now additional compounds
+57:31 that can provide therapeutic support in
+57:34 certain conditions the study which I
+57:37 will provide a link to in the show note
+57:38 caption is entitled distinct neural
+57:41 mechanisms for the pro-social and
+57:42 rewarding properties of MDMA and I'm
+57:45 just going to summarize the major
+57:46 results of this study it's a study that
+57:48 was done on mice and I realized that a
+57:50 lot of people will hear that and think
+57:51 ah what relevance does that have to
+57:52 humans but when thinking about the
+57:53 effects of dopamine and serotonin in the
+57:56 types of circuits that we've been
+57:57 talking about thus far
+57:58 these circuits that are subcortical as
+58:01 we refer to them so these are limbic
+58:02 circuits these are hypothalamic circuits
+58:04 these are what are called mesolymbic
+58:06 circuits these are all names for
+58:07 circuits that are highly conserved
+58:09 between mice and humans
+58:11 and so results in mice really do
+58:14 translate quite well to results in
+58:15 humans at least insofar as the effects
+58:19 of MDMA and which neurochemicals are
+58:21 involved is concerned so what they found
+58:23 in the study using a huge array of
+58:25 beautiful techniques such as
+58:27 inactivation of specific brain areas
+58:29 activation of specific brain areas drug
+58:31 antagonists to prevent oxytocin function
+58:34 or drug antagonist to prevent specific
+58:36 receptors involved in the serotonin
+58:38 pathway lots and lots of tools in their
+58:41 toolkit what they found is that MDMA
+58:43 causing the release of dopamine
+58:46 is what really establishes the rewarding
+58:49 effects of an experience this isn't
+58:51 really a surprise
+58:53 we've known that MDMA just like cocaine
+58:57 or Methamphetamine or Adderall for that
+58:60 matter or Vyvanse for that matter
+59:01 creates big increases in dopamine that
+59:05 tend to couple an experience with a
+59:08 sense of reward
+59:09 and lead to changes in the neural
+59:11 circuitry that make the animal or human
+59:13 more likely to seek out that same
+59:15 experience again okay these are the
+59:17 rewarding or sometimes called
+59:18 reinforcing properties of dopamine that
+59:20 take place in the so-called mesolimbic
+59:22 reward pathway if you want to learn
+59:24 about mesolimic reward Pathways and
+59:25 dopamine and how they control everything
+59:27 from your level of motivation to your
+59:29 tendency to procrastinate or overcome
+59:30 procrastination I've done two episodes
+59:32 about dopamine you can simply go to
+59:34 hubermanlab.com put dopamine into the
+59:36 search function and you'll find at least
+59:38 two episodes on that topic and you'll
+59:41 also find a number of different tools
+59:42 related to how one can better regulate
+59:45 their own patterns of dopamine release
+59:47 for sake of motivation Etc
+59:50 so MDMA is increasing dopamine to
+59:52 increase reward to a particular
+59:54 experience what's the experience well
+59:56 this paper beautifully parses
+59:59 the fact that it is serotonin release
+60:02 within a structure called the nucleus
+60:03 accumbens which is part of the reward
+60:05 pathway which is rewarding the
+60:07 experience of social interaction now
+60:10 they do this by putting mice in arenas
+60:12 where they have the option of either
+60:13 spending time with other mice or not
+60:14 spending time with other mice and
+60:15 blocking the activation of certain brain
+60:17 areas and again using drug antagonists
+60:19 Etc and what they find is that it really
+60:22 is the activation of the serotonin 1B
+60:24 receptor
+60:25 in the nucleus of Commons by MDMA that
+60:29 leads to this pro-social effect of MDMA
+60:33 so that's really nice to know because
+60:34 there's always been this conundrum of
+60:36 okay psilocybin and LSD are basically
+60:40 like serotonin they activate the
+60:41 serotonin 2A receptor MDMA has this huge
+60:44 serotonergic component tons of Serotonin
+60:47 released when one takes MDMA but very
+60:50 different effects in the short and long
+60:51 term
+60:52 very different subjective effects very
+60:54 different patterns of change activity in
+60:56 the brain in the short and long term
+60:57 well that's because MDMA is activating
+61:00 the serotonin-1b receptor not the
+61:02 serotonin 2A receptor and it's doing so
+61:04 in a completely different set of brain
+61:05 networks as is LSD and psilocybin so
+61:08 what happens when an animal or a person
+61:10 takes MDMA is that social connection is
+61:14 strongly rewarded and reinforced making
+61:17 social connection more likely after the
+61:19 drug wears off
+61:21 now that's one component of social
+61:24 connection but in addition
+61:26 people who take MDMA in the clinical
+61:28 therapeutic setting for the treatment of
+61:30 PTSD often report feeling more empathy
+61:33 and compassion for themselves during the
+61:35 session but also for long periods of
+61:38 time maybe even indefinitely after the
+61:40 session
+61:41 so it really seems that the addition of
+61:44 this huge release of Serotonin by MDMA
+61:47 on top of the release of dopamine sets
+61:51 in motion two parallel circuits one for
+61:53 rewarding something anything that's the
+61:56 dopamine component and then fortunately
+61:58 because the increase in serotonin caused
+61:60 by MDMA
+62:02 increases empathy and sociability for
+62:06 and with others but also for oneself
+62:09 the motivation that's reinforced that's
+62:11 wired into the brain seems to be a
+62:13 motivation to perceive others as more
+62:15 kind but also to be kinder to oneself
+62:18 now I realize that for some of you who
+62:20 are listening to this you're probably
+62:21 saying well of course right you know
+62:24 serotonin is pro-social and dopamine is
+62:26 motivation so you put the two together
+62:28 and people become more motivated to be
+62:30 social and kinder to themselves ah but
+62:34 it didn't necessarily have to be that
+62:36 way right it is very hard to go from a
+62:40 statement like drug a produces effects b
+62:44 c and d to neurochemicals b c and d
+62:48 cause motivation and sociability and
+62:50 therefore when you take that drug you're
+62:52 going to get all of that stuff in fact
+62:54 we have to go back to our understanding
+62:55 the MDMA despite causing a big increase
+62:59 in serotonin also causes huge increases
+63:02 in dopamine and it does so with this
+63:05 molecule that is methamphetamine now
+63:08 methamphetamine is not known to be a
+63:10 pro-social drug in fact a study I just
+63:12 referred to as well as some human
+63:14 Studies have explored how the
+63:16 application of methamphetamine so not
+63:18 MDMA but pure methamphetamine impacts
+63:21 social interactions and what it does to
+63:24 social interactions it's very profound
+63:26 it dramatically reduces one's tendency
+63:28 to engage in social interaction so this
+63:32 really speaks to the poly pharmacology
+63:34 as it's called of MDMA the fact that
+63:37 serotonin and dopamine are released
+63:39 together has distinctly different
+63:41 effects than if just dopamine or just
+63:45 serotonin is increased so much so that
+63:48 it's worth taking a step back and
+63:50 talking about another class of drugs
+63:52 which dramatically increases serotonin
+63:54 which are the ssris The Selective
+63:56 serotonin reuptake Inhibitors ssris such
+63:60 as fluoxetine Prozac as well as Zoloft
+64:03 and of course there are many other
+64:04 accessories out there citalopram Etc
+64:07 they block the reuptake of Serotonin and
+64:10 thereby lead to net increases in the
+64:12 amount of Serotonin and yet those drugs
+64:15 are not known to create
+64:18 even close to the same sorts of effects
+64:20 as MDMA
+64:22 in fact there have been human and animal
+64:25 studies showing that if you give
+64:26 somebody an SSRI prior to them taking
+64:29 MDMA you actually block the pro-social
+64:32 and empathogenic effects of MDMA now you
+64:36 might say why in the world would that be
+64:37 aren't these drugs just increasing
+64:39 serotonin and the increase in serotonin
+64:42 is pro-social ETC ah well that speaks to
+64:45 the complexity of all this poly
+64:47 pharmacology and the fact that it's
+64:49 really the activation of Serotonin at
+64:52 particular receptors in this case the
+64:54 serotonin 1B receptor in particular
+64:56 brain areas in this case the nucleus
+64:59 accumbens a brain area associated with
+65:01 motivation and reward
+65:03 that largely explains the effects of
+65:06 MDMA in making people and animals and
+65:09 octopuses included for that matter more
+65:12 pro-social and more empathic towards
+65:15 themselves
+65:16 it's not just an issue of raising the
+65:19 levels of one neurochemical it's really
+65:22 about raising levels of a particular
+65:24 neurochemical acting in particular
+65:25 receptors in particular brain areas and
+65:28 in the case of MDMA the fact that
+65:30 there's also dopamine increased in those
+65:32 very same brain areas right I don't
+65:34 think I mentioned this before but the
+65:35 nucleus accumbens is part of that
+65:37 mesolimbic reward pathway that is
+65:39 essentially establishing a reward for
+65:41 whatever is happening at the moment
+65:43 so the way to conceptualize MDMA and its
+65:46 effects on the brain both subjectively
+65:49 and mechanistically is that it's an
+65:51 empathogen for which empathy and social
+65:54 connection is very strongly reinforced
+65:57 while under the influence of the drug
+65:59 and in a way so intense and Powerful
+66:02 that those neural networks get stronger
+66:04 and persist in being more active for
+66:07 long periods of time after the drug has
+66:09 worn off I'd like to just take a brief
+66:12 break and thank one of our sponsors
+66:13 which is element element is an
+66:15 electrolyte drink that has everything
+66:17 you need and nothing you don't that
+66:19 means plenty of salt sodium magnesium
+66:21 and potassium the so-called electrolytes
+66:23 and no sugar now salt magnesium and
+66:27 potassium are critical to the function
+66:28 of all the cells in your body in
+66:30 particular to the function of your nerve
+66:32 cells also called neurons and we now
+66:34 know that even slight reductions in
+66:36 electrolyte concentrations or
+66:38 dehydration of the body can lead to
+66:40 deficits and cognitive and physical
+66:42 performance element contains a
+66:44 science-backed electrolyte ratio of 1000
+66:46 milligrams that's one gram of sodium 200
+66:49 milligrams of potassium and 60
+66:50 milligrams of magnesium I typically
+66:52 drink element first thing in the morning
+66:54 when I wake up in order to hydrate my
+66:56 body and make sure I have enough
+66:57 electrolytes and while I do any kind of
+66:60 physical training and after physical
+67:01 training as well especially if I've been
+67:03 sweating a lot and certainly I drink
+67:05 element in my water when I'm in the
+67:07 sauna and after going in the sauna
+67:09 because that causes quite a lot of sweat
+67:10 setting if you'd like to try element you
+67:12 can go to drink element that's lmnt.com
+67:15 huberman to claim a free element sample
+67:18 pack with your purchase again that's
+67:19 drink element lmnt.com huberman now one
+67:23 of the things that's been explored in
+67:25 both the animal literature and the human
+67:26 literature is that MDMA doesn't just
+67:30 increase dopamine and doesn't just
+67:32 increase serotonin but it also
+67:33 profoundly increases levels of oxytocin
+67:36 release in the brain now oxytocin is
+67:39 considered what's called a neuro hormone
+67:41 because it acts as both a
+67:43 neurotransmitter or I guess if we were
+67:45 going to be really specific we'd say a
+67:47 neuromodulator because it tends to
+67:49 modulate the activity of a bunch of
+67:50 other circuits and a hormone how can we
+67:53 say it's a hormone or a modulator or
+67:55 transmitter well hormonal effects tend
+67:57 to be effects that act not just locally
+67:59 but on many sites within the brain and
+68:02 body as well and oxytocin is known to do
+68:04 that as well as to work locally so
+68:05 that's why we call a neuro hormone it
+68:08 activates neurons and is associated with
+68:10 neural networks related to pair bonding
+68:13 both between parent and child both
+68:15 mother and child and father and child or
+68:18 caretaker and child not just biological
+68:20 parent
+68:21 as well as bonding between friends
+68:24 bonding between lovers and it's thought
+68:27 to actually be involved in the process
+68:29 that is the painful process of breaking
+68:32 of bonds when people are no longer
+68:35 available to us as caretakers or as
+68:38 partners either by way of breakup death
+68:40 departure Etc in fact there are even
+68:43 data suggesting that humans can have
+68:45 strong oxytocin responses to their pets
+68:47 in particular dogs and their dogs can
+68:49 have strong oxytocin
+68:51 patterns of release in response to their
+68:53 owners I think for any dog lovers or dog
+68:56 owners certainly includes me I'm raising
+68:58 my hand
+68:59 that comes as no surprise anyone that's
+69:01 ever had to put down a dog or has lost a
+69:04 dog and hear no disrespect to the cat
+69:05 owners but I'm just referring to the
+69:07 studies that have been done on humans
+69:09 and dogs
+69:10 you can certainly relate to the
+69:13 incredible pain of that loss oxytocin is
+69:16 thought to be involved in bonding
+69:17 between people and other creatures as
+69:20 well as the breaking of those bonds
+69:22 MDMA is known to powerfully increase
+69:26 oxytocin release in fact there's a
+69:28 really nice study on this done in humans
+69:30 this is a study I'll provide a link to
+69:32 in the show note captions entitled
+69:33 plasma oxytocin concentrations following
+69:35 MDMA or intranasal oxytocin in humans
+69:39 nowadays oxytocin is available by nasal
+69:42 inhaler
+69:43 to be honest I don't know the legality
+69:45 around it I don't know if it's a gray
+69:46 Market or but what I'm about to tell you
+69:48 will basically discourage you from
+69:50 wanting to take it because what they
+69:52 found in the study was
+69:55 people given either 0.75 or 1.5
+69:58 milligrams per kilogram of body weight
+70:01 of MDMA experienced increases in
+70:04 oxytocin however it was only the group
+70:06 that took 1.5 milligrams per kilogram of
+70:10 body weight of MDMA that experienced the
+70:13 really big significant changes in
+70:14 oxytocin and when I say really big
+70:16 really highly statistically significant
+70:19 what they observed is that in the
+70:20 placebo group
+70:22 because of course they include a placebo
+70:23 group the amount of circulating oxytocin
+70:27 was 18.6 picograms per milliliter which
+70:32 to you probably means nothing and to me
+70:33 also sort of means nothing because those
+70:35 units of oxytocin can't be directly
+70:38 related to any kind of direct experience
+70:40 of feeling bonded or not bonded that's
+70:42 just a number but nonetheless it
+70:43 provides a baseline to compare to the
+70:46 average levels of oxytocin in the
+70:49 bloodstream of people that were given
+70:50 1.5 milligrams per kilogram of MDMA
+70:52 which is 83.7 picograms per milliliter
+70:57 that equates to nearly a five-fold
+70:59 increase in the amount of circulating
+71:01 oxytocin when people are under the
+71:03 influence of MDMA
+71:04 now this study had a bunch of different
+71:06 conditions not just MDMA of different
+71:09 doses not just placebo
+71:12 they also had people take oxytocin by
+71:15 nasal spray which we know can change
+71:18 levels of circulating oxytocin and
+71:20 indeed when measured in the study it did
+71:22 change levels of circulating oxytocin
+71:24 and the end point in the study was to
+71:26 have people
+71:28 give subjective ratings of their
+71:30 feelings of
+71:31 connectedness to one another as well as
+71:33 rate and here I'm just drawing directly
+71:35 from the paper of how much they like the
+71:37 feeling how much they felt high they
+71:39 measure their heart rate their systolic
+71:41 pressure their diastolic blood pressure
+71:43 Etc and they looked at how
+71:46 social people felt they looked at how
+71:48 insightful people felt and the key
+71:51 takeaway from the study for sake of our
+71:53 discussion here today is that it does
+71:56 not again it does not appear that the
+71:59 increases in oxytocin produced by taking
+72:02 MDMA
+72:04 are the source of the pro-social effects
+72:06 of MDMA
+72:08 and that's also what was found in the
+72:10 animal studies of MDMA where in those
+72:13 studies
+72:14 mice were given MDMA at comparable doses
+72:17 the doses were a little bit higher than
+72:19 used in the human studies but at
+72:21 comparable doses
+72:23 big increases in oxytocin were observed
+72:26 increases in sociability
+72:28 of those mice were observed just as they
+72:30 are in humans that take MDMA but in
+72:33 those mice they were also given a drug
+72:35 to block the oxytocin receptor and lo
+72:38 and behold no changes in sociability
+72:40 were observed
+72:42 in humans that take oxytocin by nasal
+72:44 spray
+72:45 you can see big increases in oxytocin
+72:47 that's not surprising gets across the
+72:48 blood-brain barrier oxytocin goes up
+72:52 and levels of sociability do not
+72:54 increase
+72:56 so what this points to is a situation
+72:57 where MDMA is increasing dopamine to
+73:00 increase motivation and to reward
+73:03 something what gets rewarded well what
+73:05 gets rewarded is the serotonin
+73:06 activation of particular brain networks
+73:09 associated with sociability and the
+73:12 dramatic increases in oxytocin that are
+73:14 very very real when people take MDMA do
+73:18 not appear to underlie any of the known
+73:21 short or long-term subjective effects of
+73:24 MDMA now a conclusion like that needs to
+73:28 have a caveat and the caveat is that as
+73:30 far as we know the big increases in
+73:32 oxytocin that are produced by MDMA
+73:34 aren't doing anything for the sorts of
+73:37 effects that we've been talking about
+73:38 here sociability empathy Etc but there
+73:42 could be other effects of oxytocin that
+73:43 we're just not aware of that said the
+73:46 data from both animal models and in
+73:47 humans really point to the fact that the
+73:50 increases in oxytocin that are produced
+73:51 by MDMA are not directly related to any
+73:55 of the short and long-term effects of
+73:56 MDMA that we are most familiar with
+73:58 namely motivation sociability increase
+74:02 empathy or the long-standing changes in
+74:05 neural circuitry that underlie for
+74:07 instance reduce threat detection or
+74:09 reduce connectivity between threats
+74:11 detection centers of the brain and in
+74:12 terreception so is the big increase in
+74:15 oxytocin produced by MDMA completely
+74:18 irrelevant in the context of this
+74:20 discussion we don't know it appears that
+74:23 it's not very relevant is oxytocin a
+74:27 meaningless molecule right after all
+74:28 they gave these people nasal infusions
+74:30 of oxytocin oxytocin and went way up
+74:33 they didn't observe anything very
+74:35 interesting or significant in the
+74:37 context of sociability but we do know
+74:39 that oxytocin can play a powerful role
+74:41 in pair bonding and in human human
+74:43 animal bonding of various kinds from
+74:46 other experiments that have been done so
+74:47 I don't want to diminish the incredible
+74:49 power that oxytocin has in our brains
+74:51 and bodies but it doesn't appear that
+74:54 the MDMA induced increases in oxytocin
+74:58 which are enormous have much to do with
+75:01 anything related to the value of MDMA as
+75:03 a treatment for PTSD or for its
+75:06 subjective effects on empathy
+75:07 sociability or any of those other
+75:09 factors either now perhaps the one
+75:11 caveat to that is that hair Harriet
+75:14 Dewitt's laboratory which I referred to
+75:15 earlier has looked at how variations in
+75:19 oxytocin receptor genes vary between
+75:22 people so it turns out that some people
+75:24 have an allele a basically a version of
+75:27 the oxytocin receptor that is different
+75:30 from other people that makes oxytocin
+75:32 work differently and actually less
+75:34 effectively in activating certain brain
+75:35 networks and it does appear that when
+75:38 those people take MDMA they actually it
+75:41 experience less of a pro-social effect
+75:44 of the drug now that spits in the face
+75:48 of everything I just said about oxytocin
+75:49 not being involved in the effects of
+75:51 MDMA on pro-sociability and empathy
+75:54 I think the bulk of the data really
+75:56 points to the fact that it's the
+75:58 serotonin increases combined with the
+75:60 dopamine increases caused by MDMA that
+76:03 lead to most of the understood effects
+76:05 and that oxytocin if it's playing a role
+76:07 is going to play a more minor role let's
+76:11 talk about the safety and potential
+76:12 neurotoxicity of MDMA and here I really
+76:16 want to highlight that our discussion
+76:17 today is couched in a discussion about
+76:20 the application of pure MDMA to animals
+76:25 or humans in the context of laboratory
+76:27 or clinical studies this is really
+76:30 important to point out because I would
+76:32 be remiss if I didn't note that
+76:35 there is a lot of recreational use of
+76:37 MDMA in fact it was the recreational use
+76:40 of MDMA in the 1980s but really that
+76:44 took off even exploded in the 1990s with
+76:47 so-called Rave culture that created the
+76:50 massive attention on illegality of MDMA
+76:54 and put the drug enforcement agencies
+76:56 onto MDMA as a drug that they wanted to
+76:59 and indeed do restrict in fact just
+77:01 today in anticipation of this episode I
+77:04 put MDMA into the search function on
+77:07 Google and clicked news and there were
+77:09 at least two reports of major MDMA
+77:11 seizures and bus so again I want to
+77:14 highlight the fact that MDMA is still
+77:16 illegal to possess or sell and certainly
+77:18 to traffic I also want to highlight the
+77:21 fact that nowadays all recreational
+77:23 drugs but certainly MDMA included
+77:26 are often in fact very often
+77:28 contaminated with fentanyl and while
+77:31 fentanyl has certain clinical uses
+77:33 fentanyl is highly deadly the current
+77:36 estimates are as much as 60 percent
+77:38 maybe even 80 percent of drugs that are
+77:40 sold on the gray Market are being
+77:42 repackaged or reformulated with fentanyl
+77:45 and there have been a lot of fentanyl
+77:46 related deaths both in kids and adults
+77:49 so the sourcing of MDMA is extremely
+77:51 important and the safety issues simply
+77:53 cannot be overlooked
+77:56 and I say that not to protect me I say
+77:58 that to protect you right the last thing
+78:01 any of us want is for someone to take a
+78:03 compound thinking it's one compound and
+78:05 it contains another compound and I'm
+78:07 getting hurt or even dying and that is
+78:10 happening a lot a lot and it is
+78:12 certainly happening a lot for people
+78:13 that think that they're buying MDMA
+78:17 the use of MDMA in the laboratory or in
+78:20 the clinical setting
+78:22 with pure MDMA has also been explored
+78:25 for the potential neurotoxicity of MDMA
+78:27 so how would methamphetamine and MDMA be
+78:30 neurotoxic well that's because they
+78:31 increase dopamine in the case of
+78:33 methamphetamine and dopamine and
+78:35 serotonin in the case of MDMA and they
+78:37 do so to a very high degree
+78:40 the big increases in dopamine and
+78:42 serotonin but in particular the big
+78:44 increases in dopamine tend to promote
+78:46 electrical activity of other neurons
+78:48 remember these are after all
+78:50 neuromodulators they modulate up or down
+78:52 the activity of other neurons and
+78:53 dopamine tends to modulate the activity
+78:55 of other neurons up
+78:57 so dopamine itself is not neurotoxic but
+78:59 when a lot of dopamine is released it is
+79:02 neurotoxic and it's well known that even
+79:04 a single dose of methamphetamine can be
+79:06 neurotoxic not just for dopamine neurons
+79:09 but for other types of neurons as well
+79:11 including serotonergic neurons
+79:13 put differently we know that the brains
+79:15 of people that take methamphetamine
+79:17 degenerate to a smaller or to a large
+79:20 degree depending on how often they take
+79:21 the drug how potent the drug is and
+79:23 whether or not they combine it with
+79:24 other drugs and yes
+79:26 if you heard that combining caffeine
+79:28 with amphetamines can increase the
+79:30 neurotoxicity of amphetamines such as
+79:32 methamphetamine that is true if you've
+79:34 heard that taking caffeine within the
+79:36 hours or same day as MDMA can increase
+79:40 the toxicity of MDMA that does appear to
+79:42 be true based on animal studies now
+79:45 there are not a lot of studies looking
+79:47 at the toxicity of MDMA in humans but
+79:49 there are a few
+79:50 there are also studies looking at the
+79:52 toxicity of MDMA in animal models
+79:54 including non-human primate models now
+79:57 this is a very complex literature a lot
+79:59 of results not all over the place but
+80:01 they're scattered in a number of ways
+80:03 first of all some of the animal Studies
+80:05 have used dosages of MDMA as high as two
+80:08 milligrams per kilogram of body weight
+80:10 as high as three milligrams per kilogram
+80:13 of body weight and even in upwards of
+80:15 that
+80:15 but even for the animal studies that
+80:18 used a range of dosages from 0.75 to 1.5
+80:22 milligrams per kilogram of body weight
+80:23 there is some evidence that in
+80:26 laboratory Miser rats there can be some
+80:29 loss of serotonergic tone in the brains
+80:33 of animals that have been administered
+80:35 MDMA now notice I said serotonergic tone
+80:38 I didn't say serotonin neurons
+80:40 because of the way that MDMA Works in
+80:43 encouraging or promoting big releases in
+80:46 dopamine big releases in serotonin it's
+80:48 not surprising that if the animals that
+80:50 were given MDMA are subsequently
+80:51 sacrificed say later that day or the
+80:54 next day or maybe even a week or two
+80:55 weeks later and those brains are stained
+80:58 for proteins that are related to the
+80:60 synthesis or release of Serotonin it's
+81:02 not surprising that there would be
+81:03 reductions in those sorts of proteins
+81:05 right after all a lot of dopamine and
+81:08 serotonin is released and it can be
+81:10 depleted but I should point out
+81:13 depletion of a neuromodulator in the
+81:15 short term is not the same thing as
+81:17 depletion of that neuromodulator in the
+81:19 long term nor is it the same as loss of
+81:21 the neurons that release dopamine and
+81:23 serotonin itself
+81:25 so there are data pointing to the fact
+81:27 that repeated administration of MDMA
+81:30 at dosages that are very much within
+81:32 lines with what we're talking about
+81:33 today 1.5 milligrams per kilogram of
+81:35 body weight
+81:36 can lower total amounts of Serotonin or
+81:39 other proteins in the serotonin
+81:41 synthesis pathway or dopamine or
+81:44 proteins that are in the dopamine
+81:45 synthesis pathway in specific areas of
+81:47 the brain related to reinforcement
+81:49 related to mood related to motivation
+81:52 Etc however
+81:54 the primate studies or I should say the
+81:56 non-human primate studies which are the
+81:58 sorts of animal studies that most
+81:59 closely mimic what one expects to see in
+82:02 the human brain because after all mice
+82:04 and the effects of these drugs and mice
+82:06 do translate to humans but it's thought
+82:08 that non-human primates provide a model
+82:09 that's far more similar to humans
+82:13 there the data start to get kind of
+82:15 complicated in a way that suggests that
+82:18 MDMA might not be as neurotoxic as is
+82:22 thought based on the rodent studies and
+82:24 this gets into a whole history of back
+82:27 and forth between different Laboratories
+82:29 and governing bodies who are trying to
+82:31 keep MDMA legal as well as people such
+82:34 as the Sasha Shoguns of the world and
+82:36 people in the therapy community that are
+82:38 excited about the potential for MDMA
+82:40 becoming legal for the treatment of PTSD
+82:42 and it really centers around one or two
+82:45 studies
+82:46 both of which were published in very
+82:48 high profile journals and the one that
+82:49 I'll highlight because the results are
+82:52 now very clear and conclusive is a study
+82:55 that was published back in 2002 which
+82:59 was entitled severe dopaminergic
+83:01 neurotoxicity in primates after a common
+83:03 recreational dose regimen of MDMA
+83:06 or ecstasy
+83:08 this paper was published in the journal
+83:10 science which is one of the three Apex
+83:12 journals for publishing scientific
+83:14 research so there's science nature and
+83:17 cell those are the top top journals most
+83:19 stringent journals to get scientific
+83:21 manuscripts into
+83:23 the paper received a lot of attention
+83:25 because as you can imagine based on the
+83:27 title it suggested that even
+83:28 recreational doses of ecstasy even if
+83:30 it's pure ecstasy and it doesn't have
+83:31 contamination from additional
+83:33 methamphetamine or other things in it is
+83:36 neurotoxic to serotonergic and or
+83:38 dopaminergic neurons this is largely
+83:40 where MDMA got the reputation for quote
+83:43 unquote putting holes in your brain
+83:46 however
+83:47 this study came under a lot of scrutiny
+83:49 for a couple of reasons first of all and
+83:51 I'm certainly not saying this but it was
+83:54 argued that the authors of the study
+83:56 were perhaps trying to prevent the
+83:58 legalization of MDMA for the treatment
+84:01 of PTSD as far as I know there's no
+84:04 direct evidence that that statement is
+84:05 true but you will actually find that in
+84:07 some of the scientific journals in fact
+84:08 I was able to find a an editorial that
+84:11 was published in the biomedical journal
+84:13 in 2003 which argued
+84:16 somehow that Dr riccarte was accused of
+84:21 quote rushing his results into print
+84:23 because of legislation designed to curb
+84:24 ecstasy use before U.S Congress so you
+84:27 know there were some uh connotations or
+84:30 I'd rather there were some strong
+84:31 suggestions that there was a political
+84:32 backing to trying to get this study done
+84:34 quickly and into print and so forth I
+84:37 don't think that ever really got
+84:38 resolved what did get resolved however
+84:40 is that
+84:42 the very study in question was retracted
+84:45 okay so the authors themselves published
+84:48 a letter of retraction
+84:49 that unfortunately is not as well
+84:51 recognized as the paper that stimulated
+84:55 this idea that MDMA is neurotoxic in
+84:57 primates and keep in mind that we are
+84:59 human primates non-human primates being
+85:01 the closest model to human primates that
+85:03 we are aware of but to make a long story
+85:05 short
+85:06 there were some issues of labeling of
+85:09 MDMA versus other drugs in the
+85:11 laboratory there were some issues of
+85:13 mislabeling all of which were eventually
+85:15 acknowledged by the authors of the study
+85:16 and they concluded in fact they verified
+85:19 based on some very detailed analysis
+85:22 that what these monkeys were injected
+85:25 with was not actually MDMA but rather
+85:28 was methamphetamine itself
+85:31 so what's not often acknowledged is the
+85:34 retraction of the paper on neurotoxicity
+85:36 and unfortunately the neurotoxicity
+85:39 issue is often what's mentioned now keep
+85:41 in mind there are studies in rodents
+85:43 showing neurotoxicity of MDMA perhaps
+85:45 even at recreational doses but to date
+85:48 at least to my knowledge
+85:49 there don't seem to be any data in
+85:52 either non-human primates or in humans
+85:54 showing toxicity of MDMA at clinically
+85:57 relevant doses provided it is pure MDMA
+86:00 I want to be very clear I'm not saying
+86:03 that if you can get pure MDMA that you
+86:05 should take it or that it won't be
+86:06 neurotoxic certainly we can expect that
+86:09 because of the huge known variation in
+86:12 dopamine receptors in serotonin
+86:14 receptors and of course because of the
+86:17 known interactions between MDMA and
+86:19 other compounds in particular caffeine
+86:21 but also drugs such as cocaine or other
+86:25 stimulants
+86:26 that some people might experience more
+86:28 toxicity to a given dose of MDMA
+86:30 compared to somebody else and there's
+86:33 really no way to detect that
+86:34 susceptibility to neurotoxicity now what
+86:36 we do know is that there are people in
+86:39 the general population that have taken a
+86:41 lot of MDMA anywhere from 1 to 200 or
+86:45 sometimes even in excess of 400 doses of
+86:47 MDMA and they're now our studies that
+86:49 have explored
+86:50 the neurotoxicity and perhaps even more
+86:53 importantly the neurocognitive and
+86:55 behavioral effects of
+86:58 taking MDMA either zero times one time
+87:01 five times forty times 200 times etc etc
+87:05 and one of the what I would consider
+87:08 Landmark studies in this area is a study
+87:11 entitled residual neurocognitive
+87:13 features of long-term ecstasy users with
+87:15 minimal exposure to other drugs and
+87:18 those words with minimal exposure to
+87:20 other drugs is really key in the context
+87:22 of this conversation
+87:24 because as I mentioned before
+87:26 interactions between drugs what's called
+87:28 polypharmacology can create
+87:30 neurotoxicity it's unclear if MDMA is
+87:32 neurotoxic but we know methamphetamine
+87:35 on its own is neurotoxic we also know
+87:38 that people often will combine MDMA and
+87:41 methamphetamine we also know that a lot
+87:43 of so-called MDMA out there is mostly
+87:46 methamphetamine with only a little bit
+87:48 of MDMA so a study of the sort that I'm
+87:51 about to describe where it is
+87:53 essentially confirmed that people were
+87:55 taking pure MDMA and not taking any
+87:57 other drugs is of immense value this
+88:00 study
+88:01 has been a little bit controversial in
+88:04 fact I've talked about it before I
+88:06 talked about the Joe Rogan podcast I've
+88:07 talked about it briefly with a guest on
+88:09 this podcast Dr Nolan Williams who's a
+88:11 triple board certified physician
+88:13 psychiatrist and neurologist at Stanford
+88:14 School of Medicine
+88:15 and it's an interesting study and a
+88:17 little bit controversial because it
+88:19 relied on a population of people who
+88:21 have taken MDMA anywhere from one to two
+88:25 hundred times and who've not taken any
+88:29 other drugs including caffeine and the
+88:32 population in mind here is a population
+88:36 of people living in Utah who
+88:39 self-identify as members of the Church
+88:41 of Latter-day Saints sometimes referred
+88:43 to as Mormons sometimes referred to as
+88:45 LDS or of the Church of Latter-day
+88:47 Saints
+88:48 the Church of Latter-day Saints as I
+88:50 understand does not allow for
+88:52 taking of certain compound certain drugs
+88:55 certain certainly most recreational
+88:57 drugs alcohol even caffeine and I'm sure
+89:01 there's some variation on some of those
+89:02 themes depending on where people live
+89:04 and the certain communities that they
+89:06 happen to be in I am in no way shape or
+89:08 form
+89:09 um declaring that I'm an expert on
+89:11 Latter-Day Saints I have a couple of
+89:14 friends who are LDS
+89:15 happen to be very nice people as far as
+89:17 I know they were not the people in this
+89:19 study but this study really emphasized
+89:21 ecstasy users they're called who have
+89:24 not taken other drugs who self-identify
+89:26 as LDS
+89:28 and the major takeaway of this study was
+89:31 that for moderate meaning people who
+89:34 have taken ecstasy anywhere from 22 to
+89:38 50 times
+89:39 in their lifetime as well as heavy users
+89:42 of MDMA so these are people who have
+89:44 taken MDMA anywhere from 660 to 450
+89:47 times in their lifetime
+89:49 there was little evidence of decreased
+89:52 cognitive performance in standard assays
+89:56 for cognitive performance now there were
+89:59 some effects showing poorer here I'm
+90:02 quoting from the findings poor strategic
+90:04 self-regulation
+90:06 quote possibly reflecting increased
+90:08 impulsivity however when you see a
+90:10 conclusion like that you should
+90:12 immediately be thinking chicken versus
+90:13 egg right it could be that people that
+90:15 are more impulsive and that have
+90:18 less strategic self-regulation are more
+90:21 likely to take ecstasy 450 times you
+90:24 could conclude that or you could
+90:26 conclude that people who have taken
+90:27 ecstasy 75 times or 25 times Etc
+90:32 are degrading their levels of
+90:35 self-control and thereby increasing
+90:37 impulsivity the direction of the effect
+90:38 is not known these are purely
+90:40 correlations nonetheless this study and
+90:42 a few others like it really stand as our
+90:45 best evidence believe it or not as to
+90:49 how ecstasy taken many times because
+90:52 after all these people are taken
+90:53 anywhere from 22 to 450 doses of ecstasy
+90:56 in their lifetime
+90:57 is producing severe detriments in
+91:00 cognitive performance and that simply
+91:01 does not appear to be the case now
+91:03 unfortunately there are no data looking
+91:05 at the brains of these individuals
+91:08 looking at for instance which brain
+91:10 structures are active or less active or
+91:11 perhaps even looking at levels of
+91:13 Serotonin or dopamine all things that
+91:15 can be done with positron emission
+91:17 tomography Imaging functional MRI
+91:20 Etc hopefully those studies will be done
+91:22 in the not too distant future but if we
+91:24 were to just take a step back from all
+91:26 the data the data in mice in rats and
+91:27 non-human primates the retraction of the
+91:29 study in non-human primates which showed
+91:32 that
+91:33 the primates that showed
+91:34 neurodegeneration were not given MDMA as
+91:37 it was thought by the researchers but
+91:38 rather as later was acknowledged we're
+91:40 actually given methamphetamine and we
+91:42 take into account these moderate and
+91:44 heavy users of MDMA who as far as we
+91:47 know are being honest and haven't taken
+91:48 any other drugs
+91:49 and we look at the clinical studies
+91:52 where people who have never taken MDMA
+91:54 are given one or two or three defined
+91:57 doses of pure MDMA we'll talk about
+91:59 those studies in a moment I think the
+92:01 Gestalt the top Contour the overall view
+92:06 of those studies is that provided it as
+92:09 pure MDMA
+92:10 and provided the individual is not
+92:13 consuming other drugs which have the
+92:15 potential to be neurotoxic
+92:17 and provided that it's being done in a
+92:20 controlled clinical setting the risk for
+92:23 toxicity seems quite a bit lower than
+92:26 the popular press has promoted and yet
+92:29 there is still the risk of neurotoxicity
+92:32 if people are taking high doses of MDMA
+92:34 or taking it very frequently or
+92:36 certainly if they are taking it in
+92:38 conjunction with other drugs or or I
+92:41 should say and or taking MDMA in
+92:44 settings that can promote neurotoxicity
+92:47 and the settings I'm referring to are
+92:49 any settings in which blood pressure or
+92:51 body temperature have the propensity to
+92:54 be greatly increased every study in mice
+92:57 in non-human primates and in humans in
+92:59 which MDMA is administered has observed
+93:02 significant increases in blood pressure
+93:04 and heart rate MDMA is after all a
+93:06 psychostimulant it's a sympathomimetic
+93:09 talked about sympathomimetics and what
+93:11 that means in the episode on Adderall
+93:12 and Vyvanse and ADHD but basically it's
+93:15 ramping up the activity of the
+93:16 sympathetic nervous system which is your
+93:18 fight or flight system okay this is why
+93:20 people who take these drugs get big
+93:22 pupils you know big pupils of the eyes
+93:23 that's why they feel agitated they want
+93:25 to talk a lot they feel like they want
+93:26 to move a lot that's why people take it
+93:28 to dance at Raves Etc but when people
+93:31 take sympathomimetics whether or not
+93:32 it's MDMA or amphetamine or cocaine or
+93:35 even caffeine there's an increase in
+93:37 blood pressure and heart rate but also
+93:39 body temperature and if that's done in
+93:41 an environment in which there's very
+93:44 little temperature regulation so people
+93:45 aren't for instance drinking enough
+93:47 fluids and electrolytes it's very hot in
+93:49 the room
+93:50 you can get neurotoxicity based on
+93:53 temperature effects and that's because
+93:54 serotonin and dopamine also act on the
+93:57 so-called medial pre-optic area of the
+93:58 hypothalamus which is involved in
+93:60 temperature regulation if you're curious
+94:01 about temperature regulation I covered a
+94:03 lot of that in the episodes of the
+94:04 Hebrew and Lab podcast on deliberate
+94:06 coal exposure and deliberate heat
+94:07 exposure this is an area I used to work
+94:09 on many years ago as a research
+94:11 scientist before moving on to other
+94:13 topics to research in my laboratory
+94:17 big increases in body temperature are
+94:19 not good the body and in particular your
+94:21 brain can tolerate
+94:23 decreases in body temperature that are
+94:25 pretty robust and you can still stay
+94:28 safe
+94:29 you're not going to kill neurons but
+94:31 even an increase of three or four
+94:33 degrees in body temperature can start to
+94:36 kill off neurons so when thinking about
+94:37 the potential neurotoxicity of MDMA the
+94:40 conditions that is the environmental
+94:42 conditions the behavioral conditions
+94:44 under which somebody takes MDMA are
+94:47 vitally important at least important I
+94:49 would argue as any other compounds they
+94:51 might be ingesting with MDMA so that's
+94:53 something really serious to consider so
+94:56 if somebody says MDMA puts holes in your
+94:57 brain you would be correct in being
+95:00 skeptical or at least giving them some
+95:02 counter Arguments for that statement but
+95:05 if somebody says MDMA is not toxic well
+95:07 then you would be equally valid in
+95:10 saying ah wait but we need to think
+95:12 about the conditions under which MDMA is
+95:14 being taken is it pure MDMA or is it
+95:15 mostly methamphetamine in which case it
+95:17 would be very toxic is it MDMA alone or
+95:20 in conjunction with caffeine within that
+95:23 same 24-hour period is it MDMA while
+95:26 moving around a lot or being outdoors or
+95:28 being in an environment perhaps a rave
+95:30 or dance type environment where
+95:31 temperature is going up well in that
+95:32 case it could be very neurotoxic so
+95:35 pharmacology of MDMA counts but so does
+95:38 poly pharmacology the ingestion of other
+95:40 compounds
+95:41 not just during the MDMA session but
+95:44 also in the 24 hours before and after
+95:46 that MDMA session and behaviors will
+95:50 certainly impact temperature which will
+95:52 impact whether or not MDMA is neurotoxic
+95:54 or not and despite my efforts I couldn't
+95:56 find out whether or not the LDS
+95:59 Community has officially sanctioned the
+96:01 use of MDMA certainly that's one
+96:03 possibility but I have no evidence for
+96:05 that or rather whether or not certain
+96:08 people within the LDS Community have
+96:10 allowed themselves given themselves
+96:12 permission to use MDMA and they are not
+96:15 using other drugs what I do understand
+96:16 to be the case is that people within the
+96:19 LDS Community are discouraged from using
+96:22 drugs like caffeine or cocaine or
+96:24 alcohol and this particular population
+96:26 of people that was explored in this
+96:29 study
+96:30 self-identify as LDS and self-identify
+96:33 as having taken MDMA anywhere from 22 to
+96:36 450 times but where they got permission
+96:39 for that whether or not it was from
+96:40 someone else or from themselves I do not
+96:42 know what I do know is that within the
+96:44 acknowledgments of the paper there's
+96:46 actually a thank you to the person that
+96:50 identified this quote unique population
+96:52 for our study
+96:54 so I welcome you to take a look at the
+96:56 paper and if any of you know more about
+96:59 if and how a particular subgroup within
+97:02 the LDS Community is allowed to take
+97:04 MDMA perhaps you want to put those in
+97:06 the comment section on YouTube before
+97:08 moving to our discussion about what MDMA
+97:11 is doing and the effects that people are
+97:13 seeing in the clinical studies for the
+97:15 treatment of PTSD which by the way are
+97:17 extremely exciting I can't wait to share
+97:19 these data with you I do want to touch
+97:21 on something that anyone who's heard
+97:24 about MDMA or perhaps used MDMA
+97:27 is familiar with and that's the
+97:28 so-called crash that people experience
+97:30 after MDMA there are a lot of myths
+97:33 about the post-mdma crash and there's a
+97:36 lot of lore out there on the internet
+97:37 about how to offset the crash and a lot
+97:40 of lore about how to prevent the
+97:42 potential neurotoxicity of MDMA earlier
+97:44 we talked about some of the major points
+97:46 around offsetting neurotoxicity so
+97:49 certainly making sure that any MDMA that
+97:51 one takes is in the legal clinical
+97:53 setting that it's therefore pure MDMA
+97:56 right that it's not cut with other
+97:58 things which certainly can increase
+98:00 toxicity controlling the temperature of
+98:03 one's environment restricting caffeine
+98:05 intake
+98:06 at least on the day of MDMA ingestion
+98:11 but certainly the day before and the day
+98:14 after would be advantageous well simply
+98:16 because of the way that caffeine and
+98:18 activation of the adenosine receptor as
+98:20 well as caffeine's effects on dopamine
+98:22 receptors can interact with the
+98:24 potential again potential neurotoxicity
+98:26 of MDMA but the crash that one
+98:28 experiences after MDMA is actually a
+98:31 phenomenon very common to the crash that
+98:33 one experiences after ingestion of any
+98:35 type of stimulant cocaine amphetamine
+98:38 Etc
+98:39 and the crash that we're referring to is
+98:41 a drop in mood increase in lethargy
+98:44 feelings of lack of motivation many
+98:47 people have wrongly assumed that the
+98:49 crash was due to quote unquote depletion
+98:52 of Serotonin or depletion of dopamine or
+98:54 maybe even death of serotonergic and
+98:56 dopaminergic neurons and while certainly
+98:58 that could be the case it's very
+98:60 unlikely that that would be the case in
+99:02 the immediate 24 or 48 hours after MDMA
+99:05 ingestion
+99:07 that said you will see protocols that
+99:10 people put out on the internet such as
+99:12 oh you know after taking MDMA you should
+99:14 take a bunch of you know 5-HTP or other
+99:17 precursors to serotonin or dopamine
+99:20 which come in amino acid forms so
+99:22 L-tryptophan for instance is the
+99:24 amino acid precursor to serotonin it's
+99:28 in the serotonin synthesis pathway
+99:29 you'll hear that people will take
+99:31 l-tyrosine which is the amino acid
+99:33 precursor to dopamine as a way to try
+99:35 and buffer or increase dopamine during
+99:38 the so-called period of the crash
+99:39 there's really no evidence that any of
+99:42 those things can be beneficial and there
+99:45 is actually some reason to believe that
+99:47 it might be detrimental because if
+99:49 anything taking L-tryptophan and taking
+99:52 l-tyrosine would actually further
+99:54 deplete serotonin and dopamine so the
+99:56 logic there is simply not very good what
+100:00 is clear however is that MDMA can cause
+100:04 not just profound increases in dopamine
+100:06 serotonin and oxytocin but that anytime
+100:09 there's a big increase in dopamine there
+100:12 is going to be a post-dopominergic
+100:14 increase in prolactin release and
+100:17 prolactin is a hormone sometimes
+100:19 considered a neural hormone but it's
+100:20 really a hormone that's involved in a
+100:22 lot of things milk let down in lactating
+100:24 women it's involved in setting the
+100:26 refractory period to sexual arousal
+100:30 and erection and ejaculation in males
+100:32 after ejaculation it's involved in lots
+100:36 of different functions in the brain and
+100:38 body including the laying down of body
+100:39 fat stores and it's also associated with
+100:42 increases in lethargy decreases in
+100:45 dopamine this is why drugs that increase
+100:48 dopamine are known to decrease prolactin
+100:51 at least in the short term this is wise
+100:55 drugs like cabergoline for instance that
+100:57 increase dopamine are used as ways to
+100:60 suppress prolactin now MDMA ingestion is
+101:02 known to dramatically increase prolactin
+101:05 and people are starting to realize that
+101:08 it perhaps is the increase in prolactin
+101:11 that occurs both during and for some
+101:13 period of time probably hours or days
+101:15 after ingestion of MDMA that leads to at
+101:19 least some components of the so-called
+101:21 crash that feeling of lethargy and lack
+101:24 of motivation maybe diminished mood Etc
+101:26 and for that reason some people have
+101:28 started to explore the use of things
+101:30 like p5p which is essentially a
+101:33 metabolite of vitamin B6 which is known
+101:36 to suppress prolactin
+101:38 as a way to try and buffer some of that
+101:40 crash to my knowledge there are no human
+101:43 data yet exploring the use of p5p or
+101:47 other vitamin B6 derivatives or
+101:49 capergoline or things of that sort to
+101:51 reduce prolactin in a controlled
+101:54 standardized clinical trial kind of
+101:56 manner but I've spoken to some of the
+101:59 clinicians that are using MDMA legally
+102:02 within the context of the treatment of
+102:04 PTSD and this is an area that's starting
+102:06 to receive some additional attention so
+102:09 I just mentioned it briefly here because
+102:10 for instance there's a lot of ideas out
+102:12 there that people should be taking
+102:14 L-tryptophan they should be taking
+102:16 l-tyrosine they should be taking
+102:17 magnesium other things Etc after taking
+102:20 MDMA in order to recover from the
+102:22 post-mdma crash more quickly
+102:24 but it's really the increase in
+102:26 prolactin which speaks most directly to
+102:29 the subjective effects of the so-called
+102:31 crash so by my read of the mechanisms of
+102:34 MDMA the neurochemicals it releases the
+102:36 neural hormones that it promotes the
+102:38 release of prolactin in particular this
+102:40 p5p suppression of prolactin is perhaps
+102:44 the one that's most intriguing and that
+102:45 really has any kind of mechanistic basis
+102:47 so I promise that going forward as the
+102:49 scientists and clinicians that are using
+102:51 MDMA for the treatment of PTSD and other
+102:53 conditions such as alcohol use disorder
+102:55 Etc
+102:56 start to explore the use of post-mdma
+102:59 session p5p and other modes of
+103:02 suppressing prolactin for the hours and
+103:04 days after MDMA promise to update you on
+103:06 those findings throughout today's
+103:08 episode I've been referring to clinical
+103:10 studies that is clinical trials
+103:13 exploring the use of MDMA in order to
+103:16 augment treatment for PTSD
+103:19 so let's just take a moment and talk
+103:20 about what PTSD is PTSD is
+103:23 post-traumatic stress disorder
+103:26 trauma is anything that modifies the
+103:29 brain to function less well going
+103:32 forward you know physical trauma you can
+103:35 have emotional trauma typically PTSD is
+103:38 used to refer to emotional trauma caused
+103:41 by either single events so you can
+103:43 imagine you know car accident sexual
+103:45 assault
+103:46 these could be first person experiences
+103:49 so things that happen to somebody that
+103:51 leads to trauma and then PTSD these can
+103:55 also be third person events where
+103:57 someone observes something that is
+103:59 traumatic to them
+104:00 maybe somebody being killed dismembered
+104:02 any number of different things that
+104:04 could be very traumatic in the immediate
+104:06 and long term and of course
+104:08 PTSD need not be caused only by single
+104:11 event traumas but by multiple event
+104:14 traumas entire relationships entire
+104:16 childhoods wartime experiences
+104:19 combinations of different traumas and on
+104:22 and on there are so many different forms
+104:24 of trauma if any of you are interested
+104:26 in trauma and its treatment I highly
+104:29 recommend the book trauma by Dr Paul
+104:31 Conte he's an MD medical doctor
+104:33 psychiatrist he was featured as a guest
+104:35 on this podcast he's been on a number of
+104:37 other prominent podcasts we will provide
+104:39 a link in our show note captions to the
+104:41 book trauma I consider that book to be
+104:43 the best book in terms of describing
+104:46 what trauma is and isn't and how it
+104:48 leads to PTSD it also describes some of
+104:51 Dr Paul Conti's own experiences with
+104:53 trauma and his own treatment of trauma
+104:56 in his patient population which is quite
+104:58 wide-ranging men women young people
+104:60 older people and a variety of traumatic
+105:02 experiences so excellent book for those
+105:04 of you interested in trauma
+105:06 now the treatment of trauma has been met
+105:09 with some degree of Success Through
+105:11 quality talk therapy
+105:14 let's Define quality talk therapy in the
+105:16 way that Dr Paul Conti did on this
+105:17 episode that's talk therapy for which
+105:20 the patient sometimes referred to as the
+105:22 client but more traditionally referred
+105:24 to as the patient and the therapist so a
+105:26 psychologist or psychiatrist has Good
+105:29 Rapport and as a consequence of that
+105:31 Rapport there is the feeling of support
+105:34 that there is a safe place in which to
+105:36 explore the trauma and what's happening
+105:39 in one's current life in order to
+105:41 understand how that trauma is fitting
+105:42 into adaptive and maladaptive behaviors
+105:45 and emotional states
+105:47 now in addition to Rapport and support
+105:49 being critical there's a third component
+105:51 of effective talk therapy for trauma
+105:54 which is Insight or one's ability to
+105:57 come to an understanding of why one
+105:59 feels the way they do
+106:01 and to link that to some larger context
+106:04 that brings about some degree of relief
+106:07 and that's where things start to get a
+106:08 little bit abstract and that's also
+106:11 where we start to see that while trauma
+106:14 therapy in the form of talk therapy can
+106:17 be very effective about half of people
+106:20 that undergo talk therapy and talk
+106:23 therapy alone for the treatment of PTSD
+106:25 achieve no long-lasting relief of
+106:28 symptoms and an even smaller number of
+106:31 them undergo complete remittance of
+106:34 their PTSD okay so their symptoms can
+106:38 lessen they can get some improvement but
+106:42 that Improvement is often slight or is
+106:45 transient and for those that do achieve
+106:47 relief it's often not complete remission
+106:50 of the PTSD itself
+106:52 now in addition to talk therapy for PTSD
+106:56 there is of course prescription drug
+106:58 therapies and most often these fall
+106:60 under the category of ssris selective
+107:02 serotonin reuptake Inhibitors and it's
+107:05 well known that ssris can be in limited
+107:08 circumstances effective for the
+107:10 treatment of PTSD
+107:12 it has been shown for instance that as
+107:14 many as 40 maybe as many as 60 of people
+107:16 that take ssris for the treatment of
+107:18 PTSD get some symptom relief
+107:20 now that is not to say that ssris don't
+107:23 have side effects they can have side
+107:24 effects some of you are probably
+107:26 familiar with these side effects things
+107:28 like blunting of libido blunting of
+107:30 appetite or increases in appetite in
+107:32 some cases disruption of sleep wake
+107:34 rhythms motivation Etc so there's often
+107:37 an exploration for the so-called minimal
+107:38 effective dose that provides some
+107:40 symptom relief to PTSD but that doesn't
+107:43 introduce unwanted side effects and of
+107:46 course there's a third situation where
+107:48 people are taking ssris and doing talk
+107:50 therapy for PTSD and what's very clear
+107:52 is that anytime you add quality talk
+107:54 therapy to a drug treatment you're going
+107:57 to improve the outcomes for that drug
+107:59 treatment
+107:60 the reverse is not always true it's not
+108:02 always the case that adding prescription
+108:03 drug treatment to talk therapy improves
+108:05 outcomes for talk therapy although that
+108:07 has been observed in a number of studies
+108:09 now the whole idea of exploring the use
+108:11 of MDMA for the treatment of PTSD stem
+108:15 from the fact that even in people who
+108:17 are getting quality talk therapy and
+108:19 again we can Define quality talk therapy
+108:21 as
+108:22 Good Rapport between patient and
+108:25 clinician as well as feelings of support
+108:28 as well as potential insight
+108:30 and even when ssris are combined with
+108:33 that quality talk therapy there's still
+108:36 a large number of people who simply do
+108:38 not achieve significant or long-lasting
+108:41 relief from their PTSD and an even fewer
+108:44 number who go into full remittance of
+108:47 their PTSD that is despite being
+108:49 diligent and hardworking in their talk
+108:50 therapy despite the therapist being very
+108:52 committed despite the use of ssris in
+108:55 conjunction with a talk therapy those
+108:57 people often still qualify as having
+108:59 PTSD and the goal of course is for
+109:02 somebody to receive treatment that
+109:04 allows them to no longer meet the
+109:06 criteria for having PTSD
+109:09 not just in terms of a clinical
+109:11 evaluation but that they themselves
+109:12 report feeling much better not feeling
+109:15 overwhelmed with the symptomology of
+109:17 PTSD now the symptomology for PTSD is
+109:20 vast and it's far too vast to go into
+109:22 into a lot of detail right now I think
+109:24 most people are familiar with a
+109:26 stereotyped example of PTSD this is the
+109:29 soldier that comes back from overseas
+109:31 that has been in gun fights or in
+109:34 battles of different kinds has likely
+109:36 seen casualties and severe injuries and
+109:39 that upon return to a safe environment
+109:41 is still experiencing a lot of anxiety
+109:44 and sometimes panic attacks that occur
+109:45 seemingly at random or they can be
+109:47 sparked by you know the classic
+109:49 stereotyped example is you know a car
+109:50 backfires and then the person suddenly
+109:52 feels as if they're back in battle that
+109:54 sort of thing does happen certainly but
+109:57 there are a whole other category of
+109:59 symptoms of PTSD which include
+110:01 dissociative symptoms of PTSD people who
+110:04 have PTSD from very intensely traumatic
+110:07 experiences that um are checked out they
+110:10 don't feel like they can engage they
+110:12 have brain fog they are distracted they
+110:15 go from feeling anxious to feeling
+110:17 exhausted they have sleep issues not
+110:20 surprisingly then people with PTSD of
+110:23 either the dissociative type or other
+110:26 symptomology of PTSD and keep in mind
+110:28 that one can have both dissociative and
+110:30 non-dissociative symptoms of PTSD such
+110:32 as anxiety and panic
+110:35 are at a far greater risk of substance
+110:37 abuse so the current estimates are that
+110:39 people with PTSD no matter what type of
+110:42 PTSD dissociative symptoms or or
+110:44 otherwise you know panic attacks or both
+110:46 are at a much greater risk of having
+110:50 addictions to either illicit drugs or
+110:53 prescription drugs or both so things
+110:55 like alcohol use disorder is very common
+110:58 in people with PTSD opioid use disorder
+111:00 is very common stimulant use disorder
+111:03 and on and on so people with PTSD suffer
+111:06 at a number of different levels and
+111:08 there are all these what are called
+111:09 comorbidities with PTSD including
+111:12 addiction but also depression anxiety
+111:15 and so you can start to see how ptst
+111:17 sets up a whole Cascade of things that
+111:20 make living life extremely problematic
+111:22 at the level of basic relationships
+111:24 functioning in the workplace
+111:26 and even when mental health appears to
+111:28 be in check oftentimes people are
+111:30 holding a lot in so they have
+111:31 cardiovascular and cerebral vascular
+111:33 deficits that cause a lot of problems in
+111:36 their immediate and long-term physical
+111:37 health so PTSD is a very serious issue
+111:41 the current estimates are that as many
+111:42 as eight percent of people in the United
+111:44 States have PTSD and again the estimates
+111:48 around comorbidities range anywhere from
+111:50 you know 17 to 46 or as high as 65
+111:53 percent of people with PTSD having
+111:55 comorbidities for other mental health
+111:57 issues and addiction in particular
+111:59 so finding lasting relief to PTSD is
+112:02 extremely important and made even more
+112:04 important by the fact that many people
+112:06 with PTSD sadly end up committing
+112:08 suicide so suicide rates are far greater
+112:11 in people with PTSD the exact rates of
+112:14 increase and suicidality in people with
+112:15 PTSD
+112:17 are a little bit hard to arrive at in
+112:19 the statistics because of all the
+112:20 comorbidities but suffice to say that
+112:23 suicide is far more likely in people
+112:25 with PTSD along with all the other
+112:26 issues that PTSD brings about now PTSD
+112:30 creates all the problems that it does
+112:32 largely through changes in brain
+112:35 circuitry as well as neural
+112:36 communication between the brain and body
+112:38 many people have perhaps heard of the
+112:40 book the body keeps the score which is a
+112:43 very successful and popular book about
+112:45 the idea that trauma can be quote
+112:47 unquote stored in the body to be clear
+112:49 traumas can't actually be stored in the
+112:51 body you don't actually store memories
+112:53 in the body
+112:55 what you store are activation of neural
+112:58 circuits that include brain and body and
+113:00 they all seem to Center back into the
+113:04 insula that structure that we talked
+113:05 about earlier this structure in our
+113:07 brain that has a map of our body's
+113:08 surface so contrary to popular belief we
+113:12 don't store memories in the body or
+113:14 trauma in the body in a way that for
+113:16 instance working out a knot or a pain in
+113:18 one's lower back will relieve the trauma
+113:20 it sometimes can activate a memory of
+113:22 the trauma but when one is doing that
+113:24 what you're really doing is activating
+113:26 neural circuits that reside within the
+113:28 brain within the insula that correspond
+113:30 to Sensations within the body now I
+113:33 don't want to diminish the role of the
+113:34 body and the formation and the
+113:35 Persistence of PTSD and I certainly
+113:37 think the book the body keeps the score
+113:39 is a pioneering book it's in fact an
+113:42 important book uh but I want to
+113:45 emphasize that the modern Neuroscience
+113:46 really points to the fact that PTSD is
+113:49 caused by the exact sorts of brain
+113:52 Network activations that we were
+113:54 discussing earlier things like
+113:55 heightened levels of activation in the
+113:57 amygdala to insulate pathway which of
+113:59 course would exacerbate bodily
+114:02 Sensations related to the trauma or
+114:04 heightened activation of the hippocampus
+114:06 this memory Center in the brain too
+114:07 amygdala to insula circuitry now
+114:10 therefore it should come as no surprise
+114:12 that if MDMA can reduce the levels of
+114:16 activity in the hippocampal to amygdala
+114:18 to insula circuitry and can do so both
+114:21 while someone is under the effects of
+114:22 MDMA but then lead to persistent
+114:24 long-lasting reductions in the
+114:26 activation of those brain networks well
+114:28 then it stands to reason that MDMA could
+114:31 be a valid therapeutic for the treatment
+114:33 of PTSD and of course this has been
+114:36 explored and here we can really give a
+114:39 nod and
+114:40 large debt of gratitude to the so-called
+114:43 maps group the maps group is a group
+114:46 that's operating mainly out of Santa
+114:47 Cruz California but they have a number
+114:49 of different satellite Laboratories and
+114:50 clinical groups both in the US in Canada
+114:53 and abroad where they've worked with
+114:55 government organizations to get legal
+114:57 authorization
+114:59 to give MDMA to patients who have PTSD
+115:03 to also give them talk therapy and then
+115:05 to compare the effects of talk therapy
+115:08 with MDMA to talk therapy with Placebo
+115:10 alone and there are about three to five
+115:13 studies in this area now that stand as
+115:15 large-scale clinical trials that are
+115:18 showing what can only be described as
+115:20 remarkable results for the treatment of
+115:22 PTSD so rather than going to any one of
+115:24 those studies in immense detail I'm
+115:26 going to summarize across those studies
+115:27 I will provide links to those in the
+115:29 show note captions
+115:30 the two that I think are most
+115:33 interesting are the study entitled MDMA
+115:36 assisted therapy for severe PTSD a
+115:39 randomized double-blind
+115:39 placebo-controlled phase three study as
+115:43 well as the study entitled the effects
+115:44 of MDMA assisted therapy on alcohol and
+115:47 substance use in a phase 3 trial for the
+115:49 treatment of severe TSD so as the title
+115:51 suggests both clinical trials involve
+115:53 giving people talk therapy and MDMA or
+115:56 talk therapy and placebo
+115:58 talk about exactly how that was done in
+115:60 a moment and then to look at relief of
+116:02 PTSD symptoms but also relief of some of
+116:05 the addictive symptoms that are commonly
+116:06 associated with PTSD so just to give you
+116:09 an overview of what's happening with
+116:12 these trials and why there's so much
+116:14 excitement and why we really are on the
+116:16 cusp of legalization of MDMA for the
+116:19 treatment of PTSD in the sorts of
+116:22 clinical context I described
+116:26 when people are given just talk therapy
+116:28 alone or talk therapy with ssris
+116:31 they will often as I mentioned earlier
+116:33 experience reductions in their severity
+116:36 of PTSD symptoms and rarely they will
+116:39 experience complete remittance of their
+116:42 PTSD that is they will no longer qualify
+116:44 for PTSD after receiving a number of
+116:46 talk therapy sessions
+116:48 so let's compare that to what happens
+116:50 when people do talk therapy in
+116:51 conjunction with MDMA and I'll explain
+116:53 exactly what that means in a moment but
+116:55 it essentially means taking MDMA while
+116:58 doing talk therapy however this is a
+117:01 very important however the people who
+117:03 are taking MDMA in these trials have
+117:04 already done talk therapy without MDMA
+117:07 then they're doing talk therapy under
+117:10 the influence of MDMA and then they are
+117:12 doing sessions of talk therapy not under
+117:15 the influence of MDMA and the entire
+117:17 time they're doing that with the same
+117:18 two therapists okay in the placebo group
+117:20 people are doing talk therapy with two
+117:23 therapists
+117:24 but they're not taking MDMA okay so
+117:26 they're doing the same number of therapy
+117:27 sessions but they're not taking MDMA so
+117:29 to just get to the key numbers first
+117:32 the overall rate for clinically
+117:33 effective response to MDMA assisted
+117:36 therapy is 88 that's what's emerging
+117:39 from these trials versus 60 for the
+117:43 placebo
+117:44 and therapy alone so on the face of it
+117:47 you might say okay wow 88 of people who
+117:50 do talk therapy and here I might as well
+117:52 just finally explain how this is done
+117:53 patients are selected because they have
+117:56 PTSD they meet the clinical criteria for
+117:58 PTSD
+117:60 they do three 90-minute therapy sessions
+118:03 with two therapists talking about their
+118:05 PTSD symptoms talking about to the
+118:08 extent that they can the incident that
+118:10 or incidents the life events that led to
+118:12 that PTSD
+118:14 none of that is done under the influence
+118:16 of any drug okay so everyone in the
+118:18 experiment does that then
+118:21 the group divides into two where half
+118:24 are taking MDMA
+118:26 they take that
+118:28 three times
+118:31 during those three times they are also
+118:33 receiving therapy sessions with the same
+118:35 therapists that they were working with
+118:36 before they took MDMA
+118:39 the first session they're taking 80
+118:41 milligrams of MDMA and then a 40
+118:43 milligram booster about an hour and a
+118:45 half to two hours in
+118:46 the second session they are taking a
+118:48 higher dose of MDMA it's 120 milligrams
+118:51 and then if they elect to they can take
+118:54 a 60 milligram booster about an hour and
+118:57 a half to two hours into the session
+118:59 and then there's a third session where
+119:02 they take again 120 milligrams of MDMA
+119:04 and have the option to take a 60
+119:06 milligram booster about an hour and a
+119:09 half to two hours into the session again
+119:12 anytime they're on MDMA they have
+119:14 therapists there
+119:16 that they're talking to about their
+119:18 trauma they are either spending time
+119:21 with their eyes closed lying down
+119:22 sometimes in an eye mask and thinking
+119:24 about the trauma thinking about their
+119:26 current state and experience
+119:28 also thinking about what happened before
+119:30 then they're exiting the eye mask or
+119:32 talking to the therapist therapist is
+119:35 taking notes asking questions remember
+119:36 they've established a strong Rapport
+119:39 supportive relationship with these
+119:41 therapists prior to taking MDMA in the
+119:44 therapy session
+119:45 and then they also undergo three
+119:48 90-minute therapy sessions with the two
+119:50 therapists spaced one week apart after
+119:53 the final MDMA session now those that
+119:56 were placed into the placebo condition
+119:58 do everything exactly the same as I just
+120:01 described so three 90-minute sessions as
+120:03 prep then three
+120:05 eight hour sessions with those two
+120:07 therapists
+120:08 and then three 90-minute follow-up
+120:09 sessions one week apart but they take a
+120:12 placebo
+120:13 not MDMA so you can see that in these
+120:17 so-called Maps studies these clinical
+120:18 trials for PTSD the conditions are very
+120:21 similar except for the inclusion of the
+120:24 drug MDMA
+120:25 so those rates of success with talk
+120:28 therapy and MDMA again overall rate for
+120:31 clinically effective response to MDMA
+120:32 assisted therapy was 88 compared to 60
+120:35 percent for therapy and placebo
+120:39 what's even more impressive however is
+120:42 that 67 percent of the people in the
+120:45 MDMA plus therapy treatment group no
+120:48 longer met the criteria for PTSD by the
+120:51 end of the treatment so in other words
+120:53 their PTSD went into remittance now we
+120:56 could say they are quote unquote cured
+120:58 but typically for things like PTSD
+121:01 that's not the language that's used
+121:03 rather what's used is statistical
+121:05 evaluation of how the different symptoms
+121:07 like dissociation or anxiety or Sleep
+121:10 Disorders are explored so while to some
+121:14 of you a difference between 60 percent
+121:16 success with talk therapy and Placebo
+121:19 versus 88 success with talk therapy plus
+121:22 MDMA might not seem like that big of a
+121:25 difference it is indeed quite an
+121:26 enormous difference in fact to my
+121:28 knowledge there is no other example of a
+121:31 treatment for a psychiatric disorder
+121:34 that is successful to the same magnitude
+121:37 I could be wrong about that I'm sure
+121:38 some psychiatrists out there are going
+121:40 to jump on me about this and please do I
+121:43 would encourage you if you are aware of
+121:45 any therapy plus drug treatment that is
+121:47 effective at rates of greater than 88
+121:50 percent for the treatment of a major
+121:52 psychiatric disorder please do put that
+121:55 information in the comments on YouTube
+121:57 and perhaps a reference to a study would
+121:59 be even better but even if not just put
+122:00 a reference to that that would be great
+122:02 for sake of future episodes Etc but
+122:05 nonetheless an 88 percent
+122:08 success rate and here I'm referring to
+122:09 success rate as a significant reduction
+122:11 in clinical symptoms for PTSD and 67 of
+122:15 those people going into full remittance
+122:17 for PTSD by the end of the treatment is
+122:19 pretty spectacular which is why you're
+122:21 hearing so much these days about the
+122:23 potential transition of MDMA from a
+122:26 schedule one drug for which there are
+122:28 quote unquote No clinical applications
+122:29 to potentially a legal within the
+122:32 context of clinical use application of
+122:36 MDMA which it does appear the
+122:38 legislature is at least considering for
+122:40 as early as 2024 maybe even later in
+122:44 2023 it remains to be seen now a number
+122:47 of other important results have emerged
+122:49 from this and other clinical trials for
+122:51 instance
+122:53 remember earlier I talked about how many
+122:55 people with PTSD also suffer from
+122:57 alcohol use disorder what's interesting
+122:60 is that for people that were in the MDMA
+123:03 plus talk Therapy Group in this and
+123:05 other studies
+123:07 who also had patterns of alcohol use
+123:09 disorder and even some other substance
+123:11 use disorders the MDMA plus talk therapy
+123:14 treatment
+123:15 in many cases resolved their addiction
+123:18 to alcohol or other symptoms as well and
+123:21 perhaps that shouldn't be surprising if
+123:23 we think about the addictions as
+123:24 stemming directly from their PTSD but it
+123:28 is surprising if you think about the
+123:29 fact that alcohol use disorder and some
+123:31 other addictive disorders
+123:33 oftentimes will stem from disruptions in
+123:37 neural circuitry that
+123:39 are the same disruptions in neural
+123:40 circuitry that occur in PTSD but often
+123:42 are the consequence of entirely other
+123:45 brain wiring phenomenon what I'm saying
+123:47 here is that just because addiction and
+123:49 PTSD are often co-morbid with one
+123:51 another
+123:51 it was not necessarily the case that
+123:54 treating and resolving PTSD would
+123:56 resolve the alcohol or substance abuse
+123:59 disorder and yet that seems to be the
+124:00 case often not always but often in these
+124:02 successful treatments of PTSD so that's
+124:04 very exciting some of the other
+124:06 particularly exciting results from these
+124:08 clinical trials on MDMA plus talk
+124:10 therapy is that the dissociative form of
+124:14 PTSD has traditionally proved to be
+124:16 especially hard to treat and that's
+124:19 thought to stem from the fact that
+124:20 successful treatment of PTSD whether or
+124:22 not it's by talk therapy or talk therapy
+124:24 combined with ssris or talk therapy
+124:27 combined with any drug treatment or
+124:29 behavioral treatment like EMDR eye
+124:31 movement desensitization reprogramming
+124:33 or other forms of treatments that are
+124:37 designed to rewire neural circuitry
+124:39 almost always involve the patient
+124:43 getting very close to or at least
+124:45 reporting the traumatic experiences in a
+124:48 lot of detail and you can imagine why
+124:50 for somebody who's dissociating from
+124:51 that very experience who's quote unquote
+124:53 checked out and can't really seem to
+124:55 access the emotional states and the
+124:57 memories
+124:58 because they're blocked off from them or
+125:00 because they're unwilling to access
+125:01 those memories and really think about
+125:03 the full emotional capacity of those
+125:05 memories that it would be particularly
+125:07 hard to bring them through any kind of
+125:09 treatment for PTSD so it appears that
+125:12 MDMA in providing this pro-social
+125:14 empathic again empathic for others and
+125:17 empathic for self chemical and kind of
+125:20 mental environment as well as the
+125:23 presence of two trusted therapists which
+125:25 one has a really good rapport
+125:27 allows patients with PTSD to really get
+125:32 close to those experiences that were
+125:33 traumatic to talk about them and to
+125:36 think about them and in many ways to
+125:37 reframe them in a context that often
+125:40 involves empathy for others and empathy
+125:43 for self now here we're not necessarily
+125:44 talking about forgiveness of
+125:46 perpetrators although that's sometimes
+125:48 the case that people will forgive the
+125:50 person that inflicted the trauma on them
+125:52 but more often than not it's about tying
+125:55 their feelings of trauma and their
+125:57 feelings of depression anxiety
+125:59 dissociation Etc to some sort of larger
+126:02 context that allows them to see
+126:03 themselves in the role of agency to be
+126:07 in the role of knowing that yes these
+126:11 things happened and yet by getting close
+126:13 to the emotional load of those things
+126:15 and really being in many ways unafraid
+126:19 to get close to the emotional load of
+126:20 that and having support around that that
+126:22 the emotional load seems diminished and
+126:25 that they experience the emotional load
+126:26 of those experiences as diminished both
+126:28 within the MDMA treatment session and
+126:30 afterwards for long periods of time so
+126:33 essentially what happens is these people
+126:35 feel that what once burdened them they
+126:38 can still remember but it no longer
+126:39 burdens them it no longer feels like
+126:41 it's in their body and in their mind or
+126:43 on Loop or on repeat in a way that's
+126:45 invasive in a way that interferes with
+126:48 other aspects of normal functioning so
+126:51 when one hears about these kinds of
+126:52 results and when you hear about some of
+126:54 the patient reports and I invite you to
+126:56 do that you can go to the map site which
+126:58 by the way is recruiting subjects for
+126:60 these clinical trials and you'll also
+127:02 find reports of individuals who
+127:05 participated in these clinical trials
+127:06 and of course we will provide links to
+127:08 these incredible clinical trials that
+127:10 Maps has spearheaded what you find is
+127:13 that
+127:14 the combination of MDMA and talk therapy
+127:18 in many ways is not about the drug
+127:21 having a particular effect it's really
+127:24 about the drug having a particular
+127:25 effect that allows the motivations and
+127:28 the results of talk therapy to really be
+127:31 heightened and I think that's a really
+127:33 key point to make because up until now
+127:34 we've really been talking about the
+127:35 neurochemistry of MDMA the potential
+127:37 toxicity or lack thereof of MDMA we've
+127:40 been talking about that brain networks
+127:42 Etc but when one thinks about the valid
+127:46 clinical use of MDMA for the treatment
+127:47 of PTSD and I should mention
+127:50 it also had some success in dealing with
+127:53 not only alcohol use disorders and other
+127:55 use disorders associated with PTSD but
+127:57 also relieving the depression associated
+127:59 with PTSD so now MDMA is being explored
+128:02 for treatment of not just PTSD but also
+128:04 for depression for alcohol use disorder
+128:06 and for eating disorders as well
+128:09 MDMA seems to be a compound that
+128:11 produces the right kind of subjective
+128:13 and neurochemical milieu in the brain
+128:15 that allows therapy to be that much more
+128:18 potent within a limited number of
+128:20 sessions and when one thinks about the
+128:22 cost of mental health care you know how
+128:24 expensive it is to get therapy over and
+128:26 over and over again which in ideal
+128:28 circumstances people are able to do that
+128:30 either by way of insurance or by their
+128:32 own finances or you know I I don't want
+128:35 to say that the cost of therapy should
+128:36 be reduced because of course therapists
+128:38 have to survive also but the idea here
+128:42 is that people who are suffering would
+128:44 be able to achieve relief from their
+128:46 PTSD their depression their addiction
+128:47 and to be able to do so by hopefully
+128:51 persisting in their therapy over
+128:52 whatever period of time is required but
+128:54 also to assume a circumstance in which
+128:56 somebody only has
+128:58 10 or 15 or maybe even just three
+129:02 opportunities to undergo treatment for
+129:04 PTSD and nonetheless is able to achieve
+129:07 tremendous relief during the session and
+129:09 after the session and it really does
+129:11 seem to be the case that for reasons
+129:14 that you now understand the activation
+129:16 of particular brain networks the
+129:18 suppression of other brain networks in
+129:20 particular this amygdala to
+129:21 insulopathway that when people are under
+129:23 the influence of MDMA in these very safe
+129:26 and therapeutic supportive settings they
+129:28 are able to look at traumatic events and
+129:30 the ways that those traumatic events
+129:32 impact them in ways that really allow
+129:34 them to cognitively reframe those events
+129:36 and somatically reframe those events to
+129:39 really change the way that it lives in
+129:41 their body and mind so that it's no
+129:43 longer invasive and then they can go on
+129:45 and Lead productive adaptive lives and
+129:47 as a final Point related to these
+129:49 clinical studies I of course would be
+129:51 remiss if I didn't touch on some of the
+129:53 so-called adverse effects because
+129:54 anytime there's a drug or talk therapy
+129:56 for a mental health issue Adverse Events
+130:01 have to be considered and I think it's
+130:03 quite reassuring that in the case of
+130:05 MDMA therapy there were no increases in
+130:09 the number of suicide attempts or
+130:11 suicidality or obsession with suicide
+130:14 contrast that with the group that
+130:16 received Placebo where there were a
+130:19 certain number of Baseline and predicted
+130:22 obsessions with suicide fortunately at
+130:25 least to my knowledge there was no
+130:26 actual suicide attempt or successful
+130:28 suicide thankfully but the point being
+130:30 that the addition of MDMA drug therapy
+130:33 to PTSD talk therapy does not seem to
+130:36 increase the quote-unquote side effects
+130:38 that are sometimes associated with PTSD
+130:40 talk therapy because indeed there can be
+130:42 side effects to exploring PTSD and
+130:44 Trauma as one would expect
+130:47 so overall I would say it's very
+130:48 exciting times for the exploration of
+130:50 MDMA as an augmented talk therapy for
+130:53 the treatment of PTSD and these other
+130:54 conditions again I think the maps group
+130:57 has done a remarkable job of keeping
+130:60 this within the realm of legal and
+131:02 trying to move things forward in terms
+131:03 of legislation to make sure that MDMA
+131:05 isn't simply made legal and then abused
+131:08 recreationally I know people out there
+131:10 have different views on whether or not
+131:11 drugs like MDMA should be legal or not
+131:13 that's not what this episode is about
+131:15 what I am very excited about as you can
+131:18 probably tell what I think a lot of
+131:19 people in the psychology and Psychiatry
+131:21 Community are very excited about you say
+131:23 the Mental Health Community at large is
+131:25 that these compounds that for many years
+131:28 we're only associated with their
+131:30 recreational uses and therefore
+131:32 were not well understood because they
+131:34 were often contaminated or taken in
+131:36 combination with other things or by
+131:38 people that never
+131:39 should have been taking them in the
+131:40 first place
+131:41 taken by young kids which is a whole
+131:44 other matter you know a lot of issues
+131:46 and problems associated with these
+131:47 compounds and yet
+131:49 we're now seeing from these clinical
+131:50 trials when used
+131:53 say properly because really when safety
+131:56 Protocols are obeyed when there's
+131:59 clinical support it is very clear that
+132:01 when MDMA is combined with quality talk
+132:03 therapy that the outcomes are looking
+132:06 tremendously positive it's by no means a
+132:09 miracle cure it is by no means perfect
+132:12 and time will tell what problems if any
+132:15 arise from the short or long-term use of
+132:17 mdama in this context but I think it's
+132:20 remarkable that anywhere from two to
+132:22 three sessions with MDMA and talk
+132:24 therapy have been shown to significantly
+132:26 reduce PTSD symptoms and in some cases
+132:29 completely eliminate PTSD symptoms in
+132:32 such a wide range of patients and in
+132:35 patients that have experienced both PTSD
+132:37 and these other comorbid disorders I
+132:39 think it's really remarkable it's very
+132:40 exciting and I look forward to seeing
+132:42 what the next round of data produce so
+132:44 as is often the case on this podcast
+132:46 today we went into a lot of detail about
+132:49 a subject MDMA is this incredible
+132:51 compound synthesized as far as we know
+132:54 first by humans not by plants not by
+132:56 aliens but by humans
+132:58 and that produces big increases in
+133:00 dopamine and serotonin to create these
+133:03 highly motivated pro-social empathic
+133:06 States
+133:07 meaning both empathy for others and for
+133:09 self and that when applied in the
+133:12 context of psychiatric challenges like
+133:14 PTSD and addiction is proving to create
+133:18 a lot of relief for a lot of people
+133:20 where other forms of drug therapy or
+133:22 combination drug and talk therapy had
+133:25 failed before
+133:26 we talked about some of the potential
+133:28 neurotoxicity issues I don't think that
+133:31 is a resolved issue just yet although
+133:34 the bulk of data in humans and non-human
+133:36 primates point to the fact that at
+133:38 reasonable Doses and we talked earlier
+133:40 about what those are at reasonable doses
+133:43 when not combined with other drugs it
+133:46 does not appear that MDMA is exceedingly
+133:48 neurotoxic and it may not be neurotoxic
+133:50 at all of course one needs to be
+133:53 exceedingly cautious when thinking about
+133:54 the use of any sympathomimetic
+133:57 they of course can be neurotoxic
+133:60 anything with methamphetamine in it has
+134:02 a potential to be neurotoxic but of
+134:04 course dosage matters context matters we
+134:07 talked about that and of course
+134:09 the purity of drug matters and again I
+134:12 just want to re-emphasize the fentanyl
+134:14 contamination of MDMA that sold on the
+134:16 street and that is being used
+134:18 recreational is of very serious
+134:20 potentially lethal concern I also expect
+134:22 that there will be a lot of interest in
+134:24 these clinical trials that Maps is doing
+134:26 so again you can find links to that in
+134:27 the show note captions and I think in
+134:30 general
+134:31 we should acknowledge that we are a very
+134:33 interesting and important time in human
+134:35 history for the treatment of psychiatric
+134:38 disorders and for Neuroscience generally
+134:41 because whether or not we're talking
+134:42 about psilocybin or LSD or Ayahuasca or
+134:45 ketamine or today's topic of MDMA
+134:49 regardless of what drug and
+134:51 neurotransmitter neuromodulator systems
+134:53 are involved what we're really talking
+134:55 about are ways to access neuroplasticity
+134:57 the nervous system's incredible ability
+134:59 to modify itself in response to
+135:01 experience ideally to be modified in
+135:04 adaptive ways that make it function
+135:06 better so that's really the Crux of what
+135:08 talk therapy and drug therapies are
+135:09 about that's what the goal of using MDMA
+135:12 as a clinical tool is all about and in
+135:16 that sense I find MDMA to be an
+135:18 incredibly interesting and important
+135:20 topic and I hope you did as well if
+135:23 you're learning from and or enjoying
+135:24 this podcast please subscribe to our
+135:26 YouTube channel that's a terrific zero
+135:28 cost way to support us in addition
+135:30 please subscribe to the podcast on both
+135:32 Spotify and apple and on both Spotify
+135:34 and apple you can leave us up to a
+135:36 five-star review if you have questions
+135:38 for me or comments about the podcast or
+135:41 guests that you'd like me to interview
+135:42 on The huberman Lab podcast please put
+135:44 those in the comment section on YouTube
+135:45 I do read all the comments please also
+135:48 check out the sponsors mentioned at the
+135:50 beginning and throughout today's episode
+135:51 that's the best way to support this
+135:53 podcast
+135:54 not so much during today's episode but
+135:56 on many previous episodes of The
+135:58 huberman Lab podcast we discuss
+135:59 supplements while supplements aren't
+136:01 necessary for everybody many people
+136:03 derive tremendous benefit from them for
+136:05 things like improving sleep for hormone
+136:07 support and for Focus the huberman Lab
+136:10 podcast is proud to have partnered with
+136:11 momentous supplements if you'd like to
+136:13 see the supplements discussed on the
+136:14 huberman Lab podcast you can go to live
+136:16 momentous spelled ous so that's
+136:18 livemomentis.com huberman if you're not
+136:21 already following me on social media I
+136:23 am a huberman lab on Instagram Twitter
+136:25 Facebook and Linkedin and at all those
+136:27 places I discuss science and science
+136:29 related tools for mental health physical
+136:30 health and performance some of which
+136:32 overlap with the science and tools that
+136:34 are discussed on the huberman Lab
+136:35 podcast but much of which is distinct
+136:37 from the information covered on the
+136:38 huberman Lab podcast so again it's
+136:40 huberman lab on all social media
+136:42 platforms if you haven't already
+136:44 subscribed to our neural network
+136:45 newsletter the neural network newsletter
+136:47 is a monthly newsletter it's completely
+136:49 zero cost where we provide podcast
+136:51 summaries as well as toolkits the tool
+136:54 kits are short lists in PDF form of
+136:58 things that you can do to improve for
+136:60 instance sleep or neuroplasticity or
+137:03 dopamine regulation or deliberate cold
+137:05 exposure or Fitness and on and on again
+137:07 all of that is available at zero cost
+137:08 you simply go to hubermanlab.com go to
+137:11 the menu scroll down to newsletter and
+137:13 provide your email we do not share your
+137:15 email with anybody so if you're
+137:16 interested in those toolkits and the
+137:17 neural network newsletter again that's
+137:19 available at hubermanlab.com thank you
+137:22 again for joining me for today's
+137:23 discussion all about MDMA and last but
+137:26 certainly not least thank you for your
+137:28 interest in science

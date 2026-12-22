@@ -6,7 +6,7 @@ summary: "Every mistake Parth corrected about how the brain is run, why it happe
 up: "[[System]]"
 status: active
 created: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-22"
 visibility: private
 ---
 Up: [[System]]
@@ -54,3 +54,4 @@ Up: [[System]]
 | 2026-12-22 | I changed words in five of his six married-video scripts: a price line reworded, a whole problem line added, small words dropped or swapped | I put "script fixes" inside a big plan and took his yes to the plan as a yes to each wording; the smallest changes were never told to him | His script word for word; suggest line by line and wait for his answer | `CLAUDE.md` hard rule; `script_check.py` fails on any changed word; the three video skills |
 | 2026-12-22 | Married videos: a clip where the mangalsutra was hard to see, a mirror clip that did not fit the line, and a face with changing expressions | I checked captions, repeats and faces, but not whether each clip shows what its line says | Judge every clip with its line: product large and clear, action matches, one calm expression | skill `diorin-video-editing` section 8, item 10 |
 | 2026-12-22 | Six Diorin married videos went out with the AI marks (Veo text, Gemini star) visible in the locker, market and office clips, two inside the hook | I saw the small mark, wrote it in the note as a fact and did not treat it as a fault | No maker's mark in any video: generated clips are zoomed so the corner is out of frame (kit does it: `MARKS` in `build_video.py`), and the `ai_marks.py` corner sheet is looked at before every render. Anything I notice that a viewer could see as "AI" or as a fault is fixed or told to Parth, never only noted |
+| 2026-12-22 | Asked to add the Huberman knowledge base to the brain, I added only a note that pointed to a folder outside it; deleting that folder would have lost everything | I read "add" as "connect" and did not ask what happens if the source is deleted | "Add it to my brain" means the content itself goes in; only big media and money files stay outside, and then say so | [[2026-12-22-huberman-knowledge-base-lives-inside-the-brain]] |

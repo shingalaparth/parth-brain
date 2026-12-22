@@ -1,0 +1,4548 @@
+00:00 - [Andrew Huberman] Welcome
+to the Huberman Lab Podcast,
+00:02 where we discuss science
+and science-based tools
+00:05 for everyday life.
+00:09 - I'm Andrew Huberman,
+00:10 and I'm a professor of
+neurobiology and ophthalmology
+00:13 at Stanford School of Medicine.
+00:15 Today, we're going to talk
+about the Neuroscience of fear.
+00:18 We are also going to talk about trauma
+00:21 and post-traumatic stress disorders.
+00:23 The Neuroscience of fear has
+a long history in biology
+00:27 and in the field of psychology.
+00:30 However, I think it's fair to
+say that in the last 10 years,
+00:33 the field of Neuroscience has
+shed light on not just the
+00:37 neural circuits, meaning
+the areas of the brain
+00:40 that control the fear response
+and the ways that it does it,
+00:43 but some important ways
+to extinguish fears
+00:46 using behavioral
+therapies, drug therapies,
+00:49 and what we call brain machine interfaces.
+00:51 Today, we are going to
+talk about all of those,
+00:54 and you're going to come away
+with both an understanding
+00:56 of the biology of fear and trauma,
+00:59 as well as many practical tools
+to confront fear and trauma.
+01:03 In fact, we are going to discuss
+01:05 one very recently published study
+01:07 in which five minutes a day
+01:10 of deliberate exposure to stress
+01:13 was shown to alleviate
+longstanding depressive
+01:16 and fear related symptoms.
+01:18 We will get into the details
+of that study and the protocol
+01:21 that emerges from that study
+a little later in the podcast.
+01:24 But it stands as a
+really important somewhat
+01:26 counter-intuitive example of
+how stress itself can be used
+01:31 to combat fear.
+01:32 To give you a sense of where we are going,
+01:35 I'll just lay out the
+framework for today's podcast.
+01:37 First, I'm going to teach
+you about the biology of fear
+01:40 and trauma.
+01:41 Literally the cells and circuits
+and connections in the body
+01:45 and chemicals in the body that
+give rise to the so-called
+01:48 fear response.
+01:49 And why sometimes, but not
+always fear can turn into trauma.
+01:54 I will also describe the
+biology of how fear is unlearned
+01:58 or what we call extinguished.
+02:00 And there too, you're going
+to get some serious surprises.
+02:04 You're going to learn for instance,
+02:05 that we can't just eliminate fears.
+02:07 We actually have to replace
+fears with a new positive event.
+02:11 And again, there are tools
+with which to do that,
+02:13 and I will teach you those tools today.
+02:15 Before we begin, I'd like to
+emphasize that this podcast
+02:18 is separate from my teaching
+and research roles at Stanford.
+02:21 It is however, part of
+my desire and effort
+02:23 to bring zero cost to consumer
+information about science
+02:25 and science related tools
+to the general public.
+02:28 In keeping with that theme,
+02:29 I'd like to thank the
+sponsors of today's podcast.
+02:32 Our first sponsor is Athletic Greens.
+02:34 Athletic Greens is an all-in-one
+02:36 vitamin mineral probiotic drink.
+02:38 I've been taking Athletic
+Greens every day since 2012.
+02:41 So I'm delighted that they're
+sponsoring the podcast.
+02:44 The reason I started
+taking Athletic Greens
+02:45 and the reason I still
+take Athletic Greens
+02:47 is that it covers all
+of my vitamin mineral
+02:49 and probiotic needs.
+02:51 Nowadays, there's a lot of data out there
+02:53 pointing to the fact that
+a healthy gut microbiome,
+02:56 literally little microbes
+that live in our gut
+02:58 that are good for us
+is important to support
+03:00 our immune system, our nervous
+system, our endocrine system,
+03:03 and various aspects of our
+immediate and long-term health.
+03:07 With Athletic Greens,
+03:07 I get all the vitamins
+and minerals that I need.
+03:09 Plus the probiotics ensure
+a healthy gut microbiome.
+03:13 It also tastes really good.
+03:14 I mix mine up with some water,
+a little bit of lemon juice.
+03:17 I'll have that early in the day,
+03:18 and sometimes a second time
+later in the day as well.
+03:20 It's compatible with intermittent fasting,
+03:22 it's compatible with vegan diets,
+03:24 with keto diets and essentially every diet
+03:27 that you could possibly imagine out there.
+03:30 It's also filled with
+adaptogens for recovery.
+03:32 It has digestive enzymes for gut health
+03:34 and has a number of
+other things that support
+03:35 the immune system.
+03:37 If you'd like to try Athletic Greens,
+03:39 you can go to athleticgreens.com/huberman,
+03:41 to claim their special offer.
+03:43 They'll give you five free travel packs
+03:44 that make it really easy
+to mix up Athletic Greens
+03:46 while you're on the road.
+03:47 And they'll give you a year
+supply of Vitamin D3 K2.
+03:51 There's now a lot of
+evidence that vitamin D3
+03:53 supports a huge number
+of metabolic factors,
+03:57 immune system factors, endocrine factors.
+03:59 Basically we need vitamin D3.
+04:01 We can get it from the sun,
+04:02 but many people are
+deficient in vitamin D3
+04:05 even if they are getting what they think
+04:07 is sufficient sunlight.
+04:08 And K2 is important for
+cardiovascular health.
+04:10 So again, if you go to
+athleticgreens.com/huberman.
+04:13 You can claim their special offer,
+04:15 the five free travel packs
+04:16 plus the year supply of vitamin D3 K2.
+04:19 Today's podcast is also
+brought to us by InsideTracker.
+04:22 InsideTracker is a
+personalized nutrition platform
+04:25 that analyzes data from your blood and DNA
+04:27 to help you better understand your body
+04:28 and help you reach your health goals.
+04:30 I've long been a believer in
+getting regular blood work done
+04:33 for the simple reason that
+many of the factors that impact
+04:36 your immediate and long-term
+health can only be analyzed
+04:39 from a quality blood test.
+04:41 And now with the advent
+of modern DNA tests,
+04:43 you can also get information
+about how your specific genes
+04:46 are impacting your immediate
+and long-term health.
+04:48 Now a problem with a lot of blood tests
+04:50 and DNA tests out there is
+you get the numbers back
+04:52 but you don't know what
+to do with those numbers.
+04:54 With InsideTracker,
+they make it very simple
+04:57 to figure out what to do
+to bring those numbers
+04:59 into the ranges that are right for you.
+05:01 They have a dashboard
+that's very easy to use.
+05:04 You can see the numbers from
+your blood and or DNA tests.
+05:07 And it will point to
+specific lifestyle factors,
+05:10 nutritional factors, as
+well as supplementation,
+05:13 maybe even prescription factors
+05:14 that would be right for you to
+bring the numbers into range
+05:17 that are ideal for your immediate
+05:19 and long-term health goals.
+05:20 Another feature that InsideTracker has
+05:22 is their inner age test.
+05:24 This test shows you what
+your biological age is
+05:26 and compares that to
+your chronological age
+05:28 and what you can do to
+improve your biological age,
+05:31 which of course is the important number.
+05:33 If you'd like to try InsideTracker,
+05:34 you can visit insidetracker.com/huberman
+05:37 to get 25% off any of
+InsideTracker's plans.
+05:40 Just use the code huberman at checkout.
+05:42 Today's episode is also
+brought to us by Helix Sleep.
+05:45 Helix Sleep makes mattresses and pillows
+05:47 that are of the absolute highest quality.
+05:49 I've been sleeping on a Helix mattress
+05:51 for close to a year now,
+05:52 and it's the best sleep
+that I've ever had.
+05:54 Helix has a quiz that takes
+about two minutes to complete
+05:57 and matches your body
+type and sleep preferences
+05:60 to the perfect mattress for you.
+06:02 Some people sleep on their side,
+06:03 some people sleep on their backs,
+06:04 some people sleep on their stomach.
+06:05 Some people run hot, some people run cold.
+06:07 Some people don't know
+which part of their body
+06:09 they sleep on.
+06:10 You take this test, it's
+very brief, two minutes.
+06:13 And after that test Helix we'll match you
+06:15 to the mattress that's ideal for you.
+06:17 I match to the so-called
+Dusk, D-U-S-K mattress,
+06:20 because I wanted a mattress
+that wasn't too firm,
+06:22 not too soft.
+06:23 And I like to sleep sort of on my stomach
+06:25 and kind of a crawling soldier position.
+06:28 That seems to be always how I
+wake up in the morning anyway.
+06:31 So if you're interested in
+upgrading your mattress,
+06:33 go to helixsleep.com/huberman,
+06:35 take their two minutes sleep quiz
+06:36 and they'll match it to
+a customized mattress
+06:38 and you'll get up to $200
+off all mattress orders
+06:41 and you'll get two free pillows.
+06:43 Again, if you're interested,
+06:45 please go to helixsleep.com/huberman
+for up to $200 off
+06:48 and two free pillows.
+06:50 So what is fear?
+06:52 Well, fear falls into a category
+06:54 of nervous system phenomenon
+that we can reliably call
+06:58 an emotion.
+06:60 And it is hotly debated nowadays.
+07:02 And it's been hotly debated
+really for centuries
+07:06 what an emotion is and
+what an emotion isn't.
+07:09 Now that's not a debate that
+I want to get into today.
+07:12 I think it's fair to say
+that emotions include
+07:15 responses within our body.
+07:18 Quickening of heart rate,
+changes in blood flow,
+07:20 things that we experience as a warming
+07:22 or a cooling of our skin.
+07:24 But that there's also
+a cognitive component.
+07:26 There are thoughts, there are memories.
+07:28 There's all sorts of stuff
+that goes on in our mind
+07:30 and in our body that
+together we call an emotion.
+07:35 And there's a vast amount of
+interest in literature devoted
+07:38 to try and understand how many
+different emotions there are,
+07:41 how different people experience emotions.
+07:43 And that's certainly a
+topic that we will embrace
+07:46 in a future podcast episode.
+07:48 But today I just want to talk
+about fear as a response.
+07:52 Because when we talk about fear
+as a physiological response
+07:56 and as a cognitive response,
+07:58 then we can get down to some
+very concrete mechanisms
+08:01 and some very concrete and practical tools
+08:04 that can be used to deal with
+fear when fear is not wanted.
+08:09 So let's talk first about what fear isn't.
+08:15 Most people are familiar with stress,
+08:17 both as a concept and as an experience.
+08:20 Stress is a physiological response.
+08:23 It involves quickening of the heart rate.
+08:24 Typically quickening a breathing,
+08:27 blood flow getting
+shuttled to certain areas
+08:29 of the brain and body and not to others.
+08:31 It can create a hypervigilance
+or an awareness.
+08:33 Typically that awareness is narrower,
+08:36 literally narrower in space,
+08:38 like a soda straw view of the world
+08:40 than when we are relaxed.
+08:42 And it is fair to say
+that we cannot have fear
+08:46 without having several,
+08:48 if not all of the elements
+of the stress response.
+08:51 However, we can have
+stress without having fear.
+08:55 Likewise, people are
+familiar with the phrase
+08:58 or the word rather, anxiety.
+09:01 Anxiety tends to be stress
+about some future event,
+09:05 although it can mean other things as well.
+09:08 We can't really have fear
+without seeing or observing
+09:11 or experiencing some of
+the elements of anxiety,
+09:14 but we can have anxiety
+without having fear.
+09:18 So what you're starting to
+realize is that fear is built up
+09:21 from certain basic elements
+that include stress and anxiety.
+09:26 And then there is trauma.
+09:28 And trauma also requires a specific,
+09:31 what we will call operational definition.
+09:33 An operational definition is
+just a definition that allows
+09:36 us to have a conversation
+because we both agree on
+09:39 or mostly agree on what the
+meaning of a given word is.
+09:42 It makes conversations much easier.
+09:44 In fact, I would argue if we
+all had operational definitions
+09:47 for more things in the world,
+09:49 that there would be fewer
+misunderstandings and arguments
+09:51 and we'd all move a lot
+further as a species.
+09:53 But that's another topic entirely.
+09:56 The operational definition of trauma
+09:59 is that some fear took place,
+10:03 which of course includes
+stress and anxiety.
+10:06 And that fear somehow gets embedded
+10:09 or activated in our nervous system,
+10:11 such that it shows up at
+times when it's maladaptive.
+10:15 Meaning that fear doesn't serve us well
+10:17 and it gets reactivated at various times.
+10:20 Like when you first
+wake up in the morning,
+10:22 if you're not in the presence
+of something that scared you,
+10:25 but you suddenly have what
+feels like a panic attack
+10:28 and you're in deep fear.
+10:29 Well, that's post-traumatic stress.
+10:32 That's post-traumatic fear.
+10:34 So I don't want to get bogged down
+10:36 too much in the nomenclature
+10:37 but what I'm doing here is building up
+10:39 a sort of a series of layers
+where stress and anxiety
+10:42 form the foundation of what
+we're calling fear and trauma.
+10:45 And then there are other phrases out there
+10:48 that we would be remiss if
+we didn't mention things
+10:51 like phobias and panic attacks.
+10:53 Panic attacks are the
+experience of extreme fear
+10:56 but without any fear inducing stimulus.
+10:58 So it's kind of like trauma.
+11:00 And a phobia tends to be extreme
+fear of something specific.
+11:06 Fear of spiders, fear of
+heights, fear of flying,
+11:08 fear of dying, these
+kinds of things, okay?
+11:12 The reason for laying all that
+out there is not to create
+11:14 a word soup to confuse us rather
+it is to simplify the issue
+11:17 because now that we
+acknowledge that there are many
+11:20 different phrases to describe
+this thing that we call fear
+11:22 and unrelated phenomenon.
+11:24 We can start to just focus
+on two of these issues,
+11:27 fear and trauma.
+11:29 As it relates to specific
+biological processes,
+11:32 specific cognitive processes.
+11:34 And we can start to dissect
+how fears are formed,
+11:37 how fears are unformed
+and how new memories
+11:41 can come to replace previously
+fearful experiences.
+11:45 So in this effort to
+establish a common language
+11:47 around fear and trauma,
+11:49 I want to point out autonomic arousal.
+11:52 Autonomic arousal relates to this aspect
+11:56 of our nervous system,
+11:57 that we call the autonomic nervous system.
+11:58 Autonomic means automatic
+that somewhat of a misnomer,
+12:01 because there are aspects of
+your autonomic nervous system
+12:04 that you can control.
+12:05 But your autonomic nervous
+system controls things like
+12:07 digestion, urination,
+sexual behavior, stress.
+12:12 When you want to be awake,
+when you want to be asleep,
+12:15 it basically has two branches to it.
+12:17 Two branches, meaning
+two different systems.
+12:20 One is the so-called sympathetic
+autonomic nervous system.
+12:23 Has nothing to do with sympathy,
+12:25 it has everything to do
+with increasing alertness.
+12:27 Think of the sympathetic nervous system
+12:30 as the alertness nervous system.
+12:32 It's what ramps up your
+levels of alertness,
+12:34 ramps up your levels of vigilant.
+12:36 Think about it as the
+accelerator on your alertness
+12:39 and attention.
+12:41 The other branch of the
+autonomic nervous system
+12:43 is the so-called,
+12:44 parasympathetic branch of
+the autonomic nervous system.
+12:48 I know that's a mouthful.
+12:49 The parasympathetic branch of
+the autonomic nervous system
+12:52 are the cells and neurons and chemicals
+12:55 and other aspects of your brain and body
+12:57 that are involved in the
+calming nervous system.
+12:59 So sympathetic is alerting,
+parasympathetic is calming.
+13:03 And it acts as sort of a seesaw
+13:04 to adjust your overall level of alertness.
+13:07 So for instance, right now I'm alert,
+13:09 but I feel pretty calm.
+13:10 I'm not ready to go to
+sleep or anything like that.
+13:11 I don't feel like I need a nap.
+13:13 I'm alert, but I'm calm.
+13:15 I'm not in a state of stress or panic.
+13:17 So that seesaw we could
+imagine is more or less level.
+13:20 Maybe it's tilted up a little bit
+13:22 to the side of increased
+sympathetic or alertness
+13:26 rather than parasympathetic
+because I feel wide awake.
+13:28 If I were sleepy, the
+opposite would be true.
+13:30 The parasympathetic side
+would be increased relative
+13:33 to the sympathetic side.
+13:35 There are many different aspects
+13:37 of the autonomic nervous system,
+13:38 but one of the main aspects is an aspect
+13:40 that's going to come up again
+and again and again today,
+13:42 it's very important that
+you understand what it is.
+13:44 It's called the HPA axis.
+13:47 The HPA axis stands for
+Hypothalamic-Pituitary-Adrenal Axis.
+13:52 The hypothalamus is a
+collection of neurons.
+13:55 It's an area of your brain real estate,
+13:57 that's deep in the brain
+at the base of the brain
+13:60 that contains many, many different areas
+14:02 that control things like temperature,
+14:04 and desire to have sex,
+desire to eat, thirst.
+14:08 It also controls the desire
+to not mate, to have sex,
+14:13 not to eat, not drink more water
+or any other type of fluid.
+14:17 So it has accelerators and
+brakes in there as well.
+14:21 The hypothalamus connects
+to the so-called pituitary,
+14:24 the pituitary lives close
+to the roof of your mouth.
+14:27 It releases hormones
+into your bloodstream.
+14:29 And so the hypothalamus
+has this ability to trigger
+14:33 the release or prevent the
+release of particular hormones
+14:36 like cortisol or the hormones
+that go stimulate ovaries
+14:41 to produce estrogen or testes
+to produce testosterone
+14:45 or adrenals to produce Adrenaline.
+14:48 And speaking of the adrenals
+that [indistinct] and the HPA
+14:51 are the adrenals.
+14:52 You have two glands that
+sit above your kidneys
+14:55 and your lower back.
+14:56 They receive signals by
+way of nerve cells neurons,
+14:60 and by way of hormones and other things
+15:01 released from the brain
+and elsewhere in the body.
+15:04 And they release different hormones
+15:06 and other types of
+chemicals into the body.
+15:09 And the two main ones that
+you need to know about today
+15:11 are Adrenaline also called
+Epinephrine and Cortisol.
+15:15 Both of those are
+so-called stress hormones,
+15:17 but they're not always involved in stress.
+15:19 They're also involved in
+waking up in the morning
+15:22 when you arrive...
+15:23 Excuse me, when you rise from sleep.
+15:26 And so this HPA axis,
+15:28 should be thought of in the following way.
+15:30 The HPA axis includes
+a piece of the brain,
+15:33 the hypothalamus, the
+pituitary, and the adrenals.
+15:36 So it's a beautiful three part system
+15:39 that can use your brain to
+alert or wake up your body
+15:43 and prepare it for action.
+15:45 And it can do that in the short term,
+15:47 by triggering the release
+of hormones and chemicals
+15:50 that make you alert and
+ready to go right away
+15:53 and by triggering the
+release of neurotransmitters
+15:56 and hormones and other chemicals
+15:58 that give that alertness a very long tail,
+16:01 a very long latency before it shuts off.
+16:05 And that's important because
+one of the hallmarks of fear
+16:08 and one of the hallmarks of trauma
+16:11 is that they involve fear
+responses that are long lasting.
+16:15 Even if those fearful events,
+16:17 the events in the world
+that trigger the HPA axis
+16:21 can be very brief, like a
+car that almost hits you
+16:23 as you step off the curb or something...
+16:26 A gunshot that goes off suddenly,
+16:28 and it's just a very quick,
+16:29 like, you know, 500
+millisecond or 1 second event.
+16:33 The fear response can
+reverberate through your system
+16:36 because the chemicals that
+are involved in this HPA axis
+16:40 have a fast component and
+a longer-lasting component.
+16:44 And the longer-lasting
+component can actually change
+16:48 not just the connections of
+different areas of the brain
+16:52 and the way that our
+organs work like our heart
+16:54 and the way that we breathe.
+16:55 It actually can feed back to the brain
+16:58 and literally control gene expression.
+17:00 Which can take many days
+and build out new circuits
+17:04 and new chemicals that can embed
+fear in our brain and body.
+17:08 And that might sound very
+depressing but there's a reason.
+17:11 And there's an adaptive
+reason why there's the slow
+17:13 and fast phase of the HPA
+axis and the fear response.
+17:17 And fortunately, that gene expression
+17:20 and the long arc of the fear response,
+17:24 the way it kind of lives in our system
+17:25 kind of like a phantom in some
+ways can also be leveraged
+17:30 to undo the fear response,
+17:32 to extinguish the fear
+response and replace it
+17:34 with non fearful associations.
+17:37 So let's dig a little deeper
+into the neural circuits
+17:40 and biology of fear.
+17:42 Because in doing that,
+17:43 we can start to reveal the
+logic of how to attack fear
+17:47 if that's the goal.
+17:49 We can't have a discussion about fear
+17:51 without discussing the famous amygdala.
+17:54 Famous because I think most people by now
+17:56 have heard of the amygdala.
+17:58 Amygdala means almond.
+17:60 It's an almond shaped structure
+on both sides of the brain.
+18:03 So you have one on the
+right side of your brain,
+18:04 and one on the left side of your brain.
+18:06 The amygdala is part of what
+we can call the threat reflex.
+18:10 And this is very important
+to conceptualize fear
+18:13 as including a reflex.
+18:15 So much as you have
+reflexes that cause you
+18:18 to lift your foot up
+if you are just step on
+18:21 something sharp.
+18:21 You literally have a reflex
+within your spinal cord
+18:24 that causes you to lift up one
+foot and extend the other one
+18:27 toward the ground.
+18:28 Believe it or not,
+18:29 you always think you
+step on something sharp
+18:31 you pull your foot up.
+18:32 But you actually step on something sharp,
+18:34 you pull your foot up and in pulling it up
+18:35 there's another reflex that's activated
+18:37 that as you extend your other legs
+18:39 so that you don't fall over.
+18:41 Similarly in the process
+of experiencing fear,
+18:45 you have a reflex for particular events
+18:48 in your brain and body.
+18:50 And that reflex involves things like,
+18:52 quickening of your heart
+rate, hypervigilance,
+18:54 your attentional systems pop on,
+18:57 increased ability to access
+energy stores for movement
+19:02 and thought and so forth.
+19:04 But just like that step on
+the tack reflex example,
+19:08 all of the neural circuits
+that are associated
+19:11 with being calm, with
+being able to go to sleep,
+19:14 with being able to
+visualize the full picture
+19:17 of your environment,
+19:18 literally to see your entire environment,
+19:20 or to hear other things around you.
+19:22 All of those get shut down when
+the so-called threat reflex
+19:25 gets activated.
+19:27 And the amygdala is part
+of the threat reflect
+19:30 so much so that we can really say,
+19:31 that it's the final common pathway
+19:34 through which the threat reflex flows.
+19:36 In other words,
+19:37 the amygdala is essential
+for the threat response.
+19:41 But the threat reflex
+and the threat response
+19:45 is kind of a dumb response.
+19:46 It's not a sophisticated
+thing, it's very generic.
+19:49 And this is also a very important point.
+19:52 One of the beauties of the fear system
+19:55 is that it's very generalizable.
+19:57 It's not designed for you to
+be afraid of any one thing.
+20:00 Sure, there are some debates
+20:02 and probably some good data out there
+20:05 that support the fact that
+human babies are innately,
+20:09 meaning requires no learning.
+20:10 Innately afraid of certain
+things like heights,
+20:13 or snakes or spiders.
+20:14 There's debate about this.
+20:15 And they depends on the
+quality of the experiment,
+20:19 et cetera.
+20:20 But the real capacity of the fear system
+20:22 is that we can become afraid of anything
+20:25 provided that this threat
+system is activated
+20:28 in conjunction with some
+external experience.
+20:31 So the way I'd like you to
+think about the amygdala
+20:33 is not as a fear center,
+20:34 but that it's a critical
+component of the threat reflex.
+20:39 I'd like you to also internalize the idea
+20:41 that the threat reflex involves
+20:43 this activation of certain systems
+20:44 and suppression of all the systems
+20:46 for calming the parasympathetic system.
+20:48 And now I'm going to describe
+the way that information flows
+20:52 into and through this threat reflex.
+20:55 And in doing that, it will
+reveal how specific things,
+20:58 like a spider, like a snake,
+like a physical trauma,
+21:01 like a car accident, like
+a fear of public speaking,
+21:04 whatever happens to scare
+you or scare somebody,
+21:08 how that gets attached to this reflex.
+21:12 Because this reflex is very generic.
+21:14 It doesn't really know
+what to be afraid of.
+21:17 It only knows how to
+create this sensation,
+21:20 this internal landscape
+that we think of as fear.
+21:23 So while the amygdala
+might look like an almond,
+21:26 it's actually part of
+a much bigger complex
+21:28 or collection of neurons
+called the amygdaloid complex.
+21:33 That complex has anywhere
+from 12 to 14 areas
+21:37 depending on who's...
+21:38 Which neuroanatomist is naming
+things and carving it up
+21:41 in Neuroscience and in much of biology.
+21:44 We like to joke that there are lumpers
+21:45 and there are splitters.
+21:46 So some people like to draw boundaries
+21:48 between every little distinct difference
+21:50 and say, "Oh, that's a separate area
+21:51 and other people are lumpers."
+21:52 And they say, "Well, listen,
+you know why complicate things?
+21:54 Let's lump those together."
+21:56 I'm neither a lumper nor a splitter,
+21:58 I'm somewhere in between.
+21:60 I think the number 12 is a good number
+22:02 in terms of the number of
+different areas of the amygdala.
+22:05 Why is that important to us?
+22:06 Well, it turns out that
+the amygdala is not just
+22:09 a area for threat,
+22:11 it's an area for generating
+threat reflexes that integrates
+22:15 lots of different types of information.
+22:17 So for those of you that want to know,
+22:19 I'm going to give you some
+names, some nomenclature,
+22:21 for those of you that don't,
+you can tune out for this.
+22:23 But basically information
+from our memory systems,
+22:26 like the hippocampus and
+from our sensory systems,
+22:30 our eyes, our ears, our
+nose, our mouth, et cetera.
+22:33 So taste information, vision,
+22:35 auditory information, touch, et cetera.
+22:37 Flow into the so-called lateral
+portion of the amygdala.
+22:41 Flows into...
+22:42 Or the amygdaloid complex.
+22:43 It flows into the lateral portion.
+22:45 And then there are multiple
+outputs from the amygdala.
+22:47 And this is where things
+get particularly interesting
+22:50 because the outputs of the amygdala
+22:52 have a lot of different areas,
+22:53 but there are two main pathways.
+22:54 One involves the hypothalamus,
+22:58 which you heard about before
+this collection of neurons
+22:60 that control a lot of our
+primitive drives for sex,
+23:03 for food, for thirst and
+for warmth, et cetera.
+23:06 And it also feeds out to our adrenals.
+23:10 Those glands that you learned
+about a few minutes ago
+23:12 to create a sense of alertness and action.
+23:15 It also feeds out what I mean
+by feeds out, by the way,
+23:19 is there are neurons that send wires.
+23:21 We call those wires axons connections.
+23:23 Where they can release chemicals
+and trigger the activation
+23:26 of different brain areas.
+23:26 So it feeds out to other
+brain areas such as the PAG.
+23:30 PAG is very interesting
+for our discussion today.
+23:33 It's the periaqueductal gray.
+23:35 The periaqueductal gray contains neurons
+23:38 that can trigger freezing,
+can trigger the...
+23:43 Some people talk about
+the fawning response,
+23:45 which has kind of an appeasing
+response to traumatic events.
+23:49 But some people outright freeze
+in response to fear, right?
+23:52 We've heard of fight or flight.
+23:54 And indeed the pathway that I'm describing
+23:56 can create a sense of fight
+23:57 and cause people to want to lean in,
+23:60 in an aggressive way to combat
+things that they're afraid of
+24:03 or flight to run away.
+24:05 Essentially to avoid
+by mobilizing the thing
+24:08 that they feel they're threatened by.
+24:10 Now, even in the absence of some threat,
+24:12 somebody that has say a
+fear of public speaking
+24:16 might hesitate or move away from a podium
+24:19 or hesitate or move away
+from raising their hand.
+24:22 If raising their hand meant
+that they might be called on
+24:24 and would be public speaking.
+24:26 So there's fight and flight,
+24:27 but there's also the freeze response.
+24:29 And the freeze response is controlled by
+24:31 a number of brain centers,
+24:32 but the periaqueductal gray, the PAG,
+24:35 is central for this freeze
+response and neurons.
+24:38 They're also create what are
+called Endogenous opioids.
+24:41 Many of you have heard
+of the opioid crisis,
+24:43 which is a crisis of
+prescription medication
+24:47 given out too broadly for
+people that don't need it,
+24:48 who are become addicted to opioids.
+24:51 Those are Exogenous opioid.
+24:53 But Endogenous opioids
+24:56 are chemicals released
+from neurons in the PAG
+24:59 and from elsewhere in the body
+24:60 that give us a sense of numbing.
+25:02 They actually numb us against pain.
+25:03 And you can imagine why biology
+would be organized this way.
+25:07 A threat occurs or something
+that we perceive as a threat,
+25:09 we're afraid of it.
+25:11 And a natural analgesic
+is released into our body
+25:13 because there's likely
+to be an interaction
+25:15 that's very uncomfortable.
+25:16 That's physically uncomfortable.
+25:18 So it's like we have our
+own Endogenous release
+25:20 of these opioids and that's
+occurring in the PAG.
+25:24 The other area and again,
+25:26 sorry to litter the conversation
+25:27 with these names of structures,
+25:29 but some people seem to enjoy
+knowing these structures.
+25:32 You're fine if you just
+understand what the structures do.
+25:35 If you want to know the names that's fine.
+25:36 But the other structure
+is the locus coeruleus.
+25:39 The locus coeruleus
+creates a sense of arousal,
+25:42 by releasing Adrenaline,
+Epinephrine and Norepinephrine,
+25:45 or related chemical into the brain.
+25:46 So basically the activation
+of the amygdaloid complex
+25:50 could be from any number
+of different things,
+25:52 a memory of something fearful.
+25:54 An actual sensory experience
+of something that's fearful.
+25:57 And but then the fear
+response itself is taking part
+26:02 because of the threat
+reflex gets activated.
+26:05 And that threat reflex
+then sends a whole set
+26:08 of other functions into action.
+26:10 Freezing, activation of the adrenals,
+26:12 activation of locus coeruleus
+for arousal and alertness,
+26:16 activation of this endogenous pain system
+26:19 or anti-pain system in the PAG.
+26:22 That's one pathway out of the amygdala.
+26:24 The other pathway out of the amygdala
+26:26 is to a very interesting
+area that typically
+26:28 is associated with reward
+and even addiction.
+26:31 So this might come as a
+surprise to many of you.
+26:34 In fact, it came as a surprise to me.
+26:35 I remember when these data were published,
+26:36 but the amygdala complex
+actually projects to areas
+26:40 of the Dopamine system.
+26:42 The so-called nucleus accumbens,
+26:43 the mesolimbic reward pathway,
+26:45 for those of you that want to look that up
+26:47 or that remember from
+the Dopamine episodes.
+26:50 We have pathways in our
+brain that are associated
+26:52 with pursuit, motivation and reward.
+26:54 And the neuromodulator
+Dopamine is largely responsible
+26:57 for that feeling of
+craving, pursuit and reward.
+26:59 And this threat center is
+actually able to communicate with
+27:03 and activate the Dopamine system.
+27:05 And later you will realize
+why that is very important
+27:08 and why you can leverage
+the Dopamine system
+27:11 in order to wire in new memories
+to replace fearful ones.
+27:15 So I've been hitting you with
+a lot of names of things,
+27:17 but for the moment,
+27:18 even if you're interested in
+all the Neuroscience names
+27:20 and structures and so forth.
+27:22 I'd like you to just conceptualize
+27:25 that you have a circuit in your brain,
+27:27 meaning a set of cells and connections
+27:30 that are arranged in the following way.
+27:32 You have a threat reflex that
+can be activated at any time
+27:36 very easily, but what
+activates that threat reflex
+27:40 can depend on two things.
+27:42 One are prior memories
+coming from brain areas
+27:46 that are involved in storage of memories,
+27:48 or it can be immediate experiences.
+27:51 Things are happening in the now, okay?
+27:53 So were something fearful
+to happen right now,
+27:55 your threat reflux could be activated.
+27:57 Where you to remember something very scary
+27:59 that happened to you in the past?
+28:00 Your threat reflex could be activated.
+28:02 And that threat reflex
+circuit has two major outputs.
+28:07 One of the major outputs is
+to areas that are involved in
+28:10 the threat response, freezing
+pain management and alertness.
+28:15 And the other major output
+is to areas involved
+28:17 in reward, motivation
+and reinforcement, okay?
+28:24 There's a fourth component.
+28:25 And I promise this is the last component
+28:27 that we need to put into this picture
+28:29 of the neural circuits for fear.
+28:30 And this is a circuit that
+involves an area of the brain
+28:33 called the prefrontal cortex
+and some of its subdivision.
+28:36 So literally in the front.
+28:39 And it's involved in what
+we call top-down processing.
+28:42 Top-down processing is the way
+that your prefrontal cortex
+28:47 and other areas of the brain
+can control or suppress
+28:52 a reflex, okay?
+28:55 A good example of this would
+be the step on the tack example
+28:59 that I gave before.
+28:60 So when you step on a tack,
+29:01 you immediately pull up your foot
+29:02 and you extend the other leg.
+29:04 That's the reflex that prevents
+you from injuring yourself
+29:08 and from falling over.
+29:10 However, if you wanted,
+not that you would want to.
+29:15 But if you wanted, you could for instance,
+29:18 place your foot onto a tack
+29:20 and decide not to pull your foot away.
+29:22 It would be difficult.
+29:23 And again, I don't
+recommend that you do that,
+29:25 but you could override that reflex, okay?
+29:28 There are other examples of reflexes,
+29:30 like for instance,
+getting into cold water,
+29:32 most people will start
+to huddle their body.
+29:35 Most people won't want to
+get into the cold water.
+29:37 Many people will jump out.
+29:39 But all of that is reflexive.
+29:42 And should you want to, you
+could override that reflex
+29:46 through top-down processing.
+29:47 You could tell yourself,
+29:48 "Oh, I heard on a previous
+Huberman Lab Podcast,
+29:50 or on an Instagram post
+that cold water exposure
+29:53 can be beneficial for metabolism
+and resilience, et cetera."
+29:56 And indeed it can, and you can
+decide to get into the water
+29:59 and to stretch out your
+body, not to huddle,
+30:02 and you can fight those reflexes, okay?
+30:05 The fighting of reflex
+is carried out through
+30:08 top-down processing, largely
+through the prefrontal cortex.
+30:11 You provide a narrative.
+30:13 You tell yourself, "I want to
+do this or I should do this.
+30:16 Or even though I don't want
+to, I'm going to do it anyway."
+30:20 So top-down processing
+30:22 is not just for getting into cold water,
+30:24 and it certainly isn't
+for overriding reflexes
+30:27 that can damage us like a
+stepping on the tack example.
+30:30 It is the way in which we can override
+30:33 any number of internal reflexes,
+30:35 including the threat reflex.
+30:38 And the way that we do that
+is by giving a new story
+30:43 or a new narrative to this
+experience that we call threat.
+30:47 And you know the threat response,
+30:49 the threat response is
+quickening of the heart rate,
+30:51 quickening of the breathing.
+30:52 We don't generally like the feeling
+30:54 of Adrenaline in our system.
+30:55 Some people are so-called
+Adrenaline junkies,
+30:57 and they get a mixture of
+Dopamine and Adrenaline
+31:01 from certain high intensity events.
+31:03 I confess in previous aspects of my life,
+31:06 I've tended to like Adrenaline.
+31:08 I don't think I was at the
+extreme of thrill seeking,
+31:12 but I'm somebody that for
+instance, I tend to like...
+31:15 I like roller coasters,
+I've done various things
+31:18 where I'm familiar with
+31:20 and I enjoy the sensation
+of Adrenaline in my body.
+31:23 But I enjoy it because of
+the alertness that it brings
+31:25 and the hyperacuity that it brings,
+31:27 many people don't feel that way.
+31:29 In fact, most people
+don't like the sensation
+31:32 of a lot of Adrenaline in their system.
+31:34 That it makes them feel very uncomfortable
+31:35 and out of control.
+31:37 We will do an entire
+episode about Adrenaline
+31:39 and Adrenaline junkies
+and Adrenaline aversives
+31:42 in the future.
+31:43 But the threat reflex inevitably involves
+31:46 the release of Adrenaline into the system.
+31:49 And then it becomes a
+question of whether or not
+31:51 you remain still, move forward or retreat
+31:55 from that Adrenaline experience.
+31:57 And when I say the Adrenaline experience,
+31:59 I mean the threat reflex.
+32:00 So this fourth component of
+fear is really our ability
+32:04 to attach narrative, to attach a meaning
+32:08 and to attach purpose to
+what is by all accounts
+32:11 and purposes, a generic response.
+32:14 There's no negotiating
+what fear feels like.
+32:17 There's only negotiating what it means.
+32:19 There's only negotiating
+whether or not you persist,
+32:22 whether or not you pause or
+whether or not you retreat.
+32:24 So this is usually the
+point in the podcast
+32:26 where I think people start asking,
+32:27 "Okay, well, there's the biology,
+32:29 there's the mechanism, there's the logic.
+32:31 How do I eliminate fear?"
+32:32 Well, it's not quite that simple.
+32:35 Although by understanding
+the logic and the mechanisms
+32:37 by which these circuits are built,
+32:39 we can eventually get to that place.
+32:42 I do want to plant a flag
+around a particular type of tool
+32:47 or a logical framework around a particular
+32:49 set of tools rather,
+32:51 that we are going to build
+out through this episode.
+32:54 And based on what you now
+know that the threat reflex
+32:59 gets input and it has outputs
+33:02 and it's subject to these
+top-down processing events,
+33:06 these narratives.
+33:08 You should be asking yourself,
+33:10 what sort of narratives should
+I apply to eliminate fear?
+33:14 Well, first let's take a step back
+33:17 and just acknowledged the reality,
+33:19 which is that fear is in some
+cases, an adaptive response.
+33:24 We don't want people eliminating fears
+33:27 that can get them
+injured or killed, right?
+33:29 The reason that the fear threat response
+33:32 and reflex exists at all
+is to help us from dying,
+33:37 to help us from making
+really bad decisions.
+33:39 It just so happens that a
+number of things happened to us
+33:42 that are not lethal, that don't harm us,
+33:45 but that harm us from the inside.
+33:47 And I think that and here
+I'm borrowing language
+33:51 from an excellent researcher
+33:53 who's done important work
+in this area at Harvard.
+33:56 His name is Dr. Kerry Ressler.
+33:58 He's both a medical doctor
+and a PhD, so an MD-PhD.
+34:01 He's the chief scientific
+officer at McLean Hospital.
+34:03 He's a professor of psychiatry
+at Harvard Medical School,
+34:05 and he's done extensive
+and important work on fear.
+34:08 I'm going to refer back
+to Dr. Ressler's work
+34:12 several times during this podcast,
+34:14 including important and
+super interesting work
+34:16 on transgenerational passage of trauma.
+34:19 He's a absolutely world-class biologist,
+34:22 absolutely world-class clinician.
+34:24 And Dr. Ressler has described
+fear before as containing
+34:31 a historical component.
+34:33 So it's not just about a
+readiness for things that might
+34:36 injure us or kill us in
+the immediate circumstance
+34:39 but also protecting us for the future
+34:42 because of our important need
+and ability to anticipate.
+34:45 And what he describes our
+memories as protective
+34:49 or memories as dangerous.
+34:51 You know, some memories,
+34:53 even if they evoke a sense
+of fear in us are protective.
+34:56 They protect us from making bad mistakes
+34:58 that could get us injured or killed,
+34:60 or put us into really
+horrible circumstances.
+35:03 Other memories are dangerous
+35:05 because they create a
+sense in us of discomfort,
+35:09 and they tend to limit our behavior
+35:11 in ways that are maladaptive.
+35:13 That prevent us from having
+healthy relationships to others,
+35:16 healthy job relationships,
+35:18 healthy relationship
+to ourselves, frankly.
+35:20 So this language of memories as protective
+35:23 or memories as dangerous
+in the context of fear
+35:25 is not something that I said,
+35:26 it's really something that
+I lifted from Dr. Ressler
+35:30 in one of his many impressive lectures.
+35:34 And it's an important aspect of fear
+35:36 because much of the fear
+system is a memory system.
+35:40 Is designed to embed a memory
+35:43 of certain previous experiences in us.
+35:46 Such that the threat reflex is activated
+35:50 in anticipation of what
+might happen, okay?
+35:53 So let's talk for a second
+about how certain memories
+35:55 get attached to this fear system.
+35:56 And this brings us to a beautiful
+35:59 and indeed Nobel Prize winning aspect
+36:01 of biology and physiology,
+which is Pavlovian conditioning.
+36:05 Many of you are probably
+familiar with Pavlov's dogs
+36:07 and the famous Pavlovian
+conditioning experiments.
+36:10 They go something like this.
+36:13 And Pavlov did these
+experiments and ring a bell,
+36:17 a dog doesn't do much
+in response to a bell.
+36:19 It might attend to it
+36:20 but it doesn't salivate typically
+in response to the bell.
+36:23 However, if you pair the ringing of a bell
+36:25 with a presentation of food enough times,
+36:27 the dog will salivate
+in response to the food.
+36:30 Eventually you take away the food,
+36:31 you just rang the bell
+and the dog will salivate
+36:33 in response to the bell, okay?
+36:35 So in the context of so-called
+Pavlovian conditioning,
+36:38 these things have names
+like conditioned stimulus,
+36:40 and unconditional stimulus and responses.
+36:42 People often get these mixed up
+36:43 and it can be a little confusing,
+36:45 but I'm just going to make
+it really simple for you.
+36:47 The unconditioned stimulus
+is the thing that evokes
+36:51 a response unconditionally.
+36:54 So food is the unconditioned stimulus
+36:56 in the example I just gave.
+36:57 A foot shock or a loud bang
+37:00 would be the unconditioned
+stimulus in a...
+37:03 For instance say,
+37:03 an experiment geared
+toward exploring fear.
+37:07 That unconditioned
+stimulus is unconditional.
+37:09 It unconditionally evokes a startle
+37:11 or in the case of food salivating.
+37:14 The bell in the previous
+example is what we call
+37:19 the conditioned stimulus or
+the conditioning stimulus.
+37:22 Sometimes people mix these up.
+37:24 The condition stimulus is
+paired with the thing that
+37:29 naturally creates a response.
+37:30 And then eventually the condition stimulus
+37:33 creates the response itself.
+37:35 You might think, well,
+that just seems endlessly
+37:38 boring and simple, but
+this is actually the way
+37:40 that our fear systems work.
+37:42 Except unlike Pavlov's
+dogs, you don't need many,
+37:46 many pairings of a bell with
+some unconditioned stimulus
+37:52 in order to get a response.
+37:53 You can get what's called
+one trial learning.
+37:55 And in this circuit that
+involves the amygdala,
+37:58 the threat reflex,
+37:58 and all this other stuff that
+I was talking about earlier,
+38:03 the system is set up for learning.
+38:06 It's set up to create memories
+and to anticipate problems.
+38:10 It's a very good system
+38:11 because it was designed to keep us safe.
+38:13 And so the way to think about
+this is that for many people,
+38:18 one intense experience,
+one burn, one bad breakup,
+38:22 one bad experience, public speaking.
+38:26 One bad experience with somebody pet snake
+38:29 or whatever it happens to
+be can cause intense fear
+38:32 in the moment, a long
+[indistinct] experience of fear,
+38:36 like trouble sleeping that
+night and the following night.
+38:38 Memories of the experience
+that are troubling,
+38:40 physiological responses
+that are troubling.
+38:44 Essentially it gets wired
+in as a fear with one trial.
+38:48 Which is quite different
+than the other forms
+38:50 of neuroplasticity.
+38:51 Neuroplasticity, of course,
+38:52 just being the nervous
+system's ability to change
+38:54 in response to experience.
+38:55 Other forms of neuroplasticity
+38:56 like learning a language, learning music,
+39:00 learning math, those take a while.
+39:03 We don't generally get one trial learning
+39:05 to positive or neutral experiences.
+39:07 We get one trial learning
+to negative experiences.
+39:09 So there's this asymmetry
+in how we're wired.
+39:11 So now you should understand
+how classical conditioning
+39:15 as it's called occurs.
+39:17 You go to give a piano recital as a kid,
+39:20 you sit down and you freeze up
+39:23 and it's horribly embarrassing.
+39:24 And even if you just freeze
+up for a few seconds,
+39:27 the heart rate increase
+and the perspiring,
+39:30 the sweating and the shame that you feel
+39:33 leads you to want to
+avoid playing instruments
+39:36 or public displays of performances
+39:40 for a long period of time
+39:42 unless you do something to overcome it.
+39:45 That's one trial learning.
+39:46 Some people,
+39:47 it tends to be more an
+accumulation of experiences.
+39:50 They have a bad relationship
+that lasts an entire summer,
+39:54 an entire year, or God forbid a decade.
+39:56 And then they have what they feel
+39:58 is of a general sense of fear
+about closeness to others,
+40:01 an attachment.
+40:02 These are common fears
+that people experience.
+40:04 Fears can be in the short-term,
+40:07 fears can be in the long-term,
+40:08 they can be in the medium term.
+40:09 Again, the fear system is very generic.
+40:12 It's wired to include
+memories that are very acute,
+40:15 that happened within a
+moment, or that include many,
+40:19 many events in long periods of time.
+40:20 That kind of funnel into a general sense
+40:23 of relationships are bad
+or this particular city
+40:27 or location is bad.
+40:29 So there's a key what we
+call temporal component.
+40:32 There's a component of the fear system
+40:35 being able to batch many events in time
+40:38 and create one specific fear
+40:41 or take one very specific
+isolated incident
+40:44 that happened very briefly
+and create one very large
+40:47 general sense of fears.
+40:48 And I'll give an example of the latter,
+40:51 just to kind of flesh
+this out a little bit.
+40:54 I had a friend come
+visit me in San Francisco
+40:57 some years ago, and their
+car got broken into.
+40:60 Unfortunately, a frequent
+occurrence in San Francisco
+41:02 even in the middle of the day.
+41:03 Never leave anything
+your car in San Francisco
+41:04 they'll break in, in the middle
+of the day, doesn't matter.
+41:07 Police can be having coffee right there
+41:08 in front of them they'll still do it,
+41:10 for reasons we could
+discuss, this is a problem.
+41:14 They got their belongings
+taken and they decided
+41:16 they were never coming
+back to San Francisco.
+41:19 This was an isolated
+incident that forever colored
+41:23 their view of the city.
+41:25 Which I frankly,
+understanding the fear system,
+41:28 I can understand.
+41:29 We can have isolated
+incidents that wick out
+41:32 to broad decisions about entire places,
+41:35 or we can have many experiences
+that funnel into very
+41:38 specific isolated fears about
+particular circumstances,
+41:41 places and things.
+41:43 So I like to think that by
+now you have a pretty good
+41:45 understanding of the
+circuits that underlie
+41:48 the threat reflex, the fear response,
+41:51 and how we have top-down control,
+41:53 meaning we can attach a
+narrative to the fear response.
+41:57 And that the fear response can be learned
+41:60 in association with
+particular events, okay?
+42:05 I haven't really talked about
+how the learning occurs.
+42:07 And so I just want to take
+a moment and describe that
+42:09 because it leads right into our discussion
+42:11 about how to eliminate fears,
+42:14 and indeed how to replace fears
+42:15 with more positive experiences.
+42:17 There's a process in our nervous system
+42:19 that we call neuroplasticity.
+42:20 Neuroplasticity broadly defined
+42:22 is the nervous system's ability to change
+42:24 in response to experience.
+42:26 But at a cellular level,
+42:28 that occurs through a couple
+of different mechanisms.
+42:31 One of the main mechanisms
+is something called
+42:33 long-term potentiation.
+42:35 Long-term potentiation
+involves the strengthening
+42:38 of particular connections between neurons.
+42:40 The connection sites between
+neurons we call synapses,
+42:42 actually technically synapses are the gaps
+42:44 between those connections.
+42:46 But nonetheless, synapses are
+the point of communication
+42:50 between neurons and
+those can be strengthened
+42:52 so that certain neurons
+can talk to other neurons
+42:54 more robustly than they
+happened to before.
+42:58 And anytime we talk
+about a particular event,
+43:00 the car, the snake, the
+public speaking, the trauma,
+43:04 the horrible experience,
+wiring into the fear system.
+43:09 What we're talking about is a
+change in synaptic strengths.
+43:12 We're talking about
+neurons that previously
+43:15 did not communicate well,
+communicating very well.
+43:18 It's like going from a old
+school dial up connection,
+43:22 or even an old school telephone connection
+43:24 or Morse code connection of communication
+43:26 to high speed ethernet, okay?
+43:28 To a 5G connection.
+43:30 It gets faster, it gets more robust,
+43:32 and it's very, very clear.
+43:34 That's what happens when you
+get long-term potentiation.
+43:37 And long-term potentiation involves
+43:39 a couple of cellular mechanisms
+43:40 that are going to be
+relevant to our discussion
+43:42 about treatments to undue fear.
+43:45 And I'll just throw out
+a couple of the names
+43:47 of some of those cellular
+elements right now.
+43:49 The main one is the
+so-called N-M-D-A receptor,
+43:52 N-methyl-D-aspartate receptor.
+43:55 And what this is, is this
+is a little docking site,
+43:57 like a little parking slot on a neuron.
+44:00 And when a neuron gets
+activated very strongly
+44:04 like from an intense event
+in the example of my friend,
+44:07 the intense event.
+44:09 Almost certainly activated
+and NMDA receptors
+44:11 related to their concept of
+protecting their property
+44:13 in their cars, the break into their car
+44:17 caused the NMDA receptor to be activated.
+44:20 Normally that NMDA receptor
+is not easily activated
+44:23 when it is activated
+it sets off a cascade,
+44:26 a series of signals within those neurons
+44:29 that change those neurons.
+44:30 It changes the genes they express,
+44:32 it shuttles more parking spots
+to the surface of those cells
+44:36 so that the communication to
+those cells becomes easier,
+44:39 it becomes faster.
+44:41 And so the way to think
+about the NMDA receptor
+44:43 is it's used sometimes for normal things
+44:46 that we do every day,
+making cups of coffee
+44:48 and things like that.
+44:49 But it's often used for learning.
+44:51 It's used for creating a new associations
+44:54 in our nervous system.
+44:55 And so the activation of
+the NMDA receptor and LTP,
+44:59 and it involves some other things
+45:01 that you may have heard of like,
+45:02 brain-derived neurotrophic
+factor and calcium entry,
+45:05 things that we can leave for a
+discussion for a future time.
+45:08 But basically a whole cascade
+of events happen within cells
+45:12 that then make just even the
+mere thought of something
+45:16 or somebody or some event that happened
+45:19 able to activate that threat reflex, okay?
+45:23 So long-term potentiation is
+one of the main mechanisms
+45:26 by which we take formerly
+innocuous or irrelevant events,
+45:30 and we make them scary.
+45:32 We make them traumatic.
+45:34 Our neurons have mechanisms to do this.
+45:36 Now, fortunately, the NMDA receptor
+45:38 and long-term potentiation
+45:40 can also run the whole system in reverse.
+45:43 You can get what's called
+a long-term depression,
+45:46 and that doesn't have anything
+to do with the depression
+45:49 associated with low mood.
+45:51 What we're talking about is
+a weakening of connections.
+45:53 You can go from having a very
+high speed ethernet connection
+45:56 between neurons, so to speak,
+45:58 to a connection that's
+more like Morse code,
+46:01 or as like a poor dial up
+connection or really weak signal.
+46:04 And that's what's happening
+when you extinguish a fear,
+46:08 when you unlearn a fear.
+46:10 So now I'd like to talk about
+therapies that are carried out
+46:14 in humans that allow fears to be undone,
+46:17 that allow traumas to be reversed,
+46:20 such that people no longer feel bad about
+46:23 a particular person, place or thing.
+46:26 Either real interactions with
+that person, place or thing,
+46:29 or imagine interactions with
+that person, place or thing.
+46:33 That process as I just mentioned
+46:35 also involves things
+like the NMDA receptor
+46:38 but rather than
+strengthening the connections
+46:42 the first thing that has
+to happen is there needs
+46:44 to be a weakening of
+connections that associate
+46:46 the person, place or thing
+with that threat reflex.
+46:50 Subsequent to that,
+46:51 we will see there needs
+to be a strengthening
+46:53 of some new experience
+that's positive, okay?
+46:57 This is a key element
+of where we are headed
+46:59 contrary to popular belief,
+47:02 it is not going to work to
+simply extinguish a fear.
+47:06 One needs to extinguish
+a fear and or trauma
+47:11 and replace that fearful
+or traumatic memory
+47:15 or idea or response with
+a positive response.
+47:19 And this is something
+that's rarely discussed
+47:21 both in the scientific literature,
+47:23 but certainly in the general discussion
+47:25 around fear and trauma.
+47:27 There's this idea that
+we can extinguish fears,
+47:29 we can rewire ourselves, we
+can eliminate our traumas
+47:32 and indeed we can.
+47:33 But that process has to
+involve not just becoming
+47:38 comfortable with a particular
+fearful event or trauma,
+47:40 but also attaching a
+new positive experience
+47:44 to that previously fearful
+or traumatic event.
+47:48 There are a lot of different
+approaches out there
+47:50 that are in clinical
+use to try and alleviate
+47:54 fear and trauma and indeed PTSD,
+47:56 post-traumatic stress disorder.
+48:00 It might be surprising to learn
+48:02 that many of those
+treatments such as SSRIs,
+48:06 the selective serotonin
+reuptake inhibitor.
+48:09 Things like Prozac and Zoloft and similar
+48:12 and other antidepressants.
+48:13 Or things like Benzodiazepines,
+48:16 which are essentially like painkillers.
+48:19 They create elevation in certain
+transmitters in the brain
+48:23 like GABA among others.
+48:24 They can have a pain relieving effect.
+48:28 They are generally however,
+considered anxiolytics,
+48:30 they reduce anxiety and
+even antipsychotic drugs
+48:36 or Beta blockers sometimes
+called adrenergic blockers.
+48:39 Drugs that are designed
+to prevent the heart
+48:42 from beating too fast or
+to reduce blood pressure,
+48:44 to reduce some elements
+48:46 of the hypothalamic-pituitary
+axis response
+48:48 that we talked about earlier.
+48:50 Many people experienced
+some degree of relief
+48:53 from the symptoms of
+anxiety and fear and PTSD
+48:58 in taking these various compounds.
+48:59 Indeed, that's why they're
+prescribed so broadly.
+49:02 But you may find it interesting to note
+49:06 that none of those current treatments
+49:08 are based on the neurobiology of fear,
+49:11 at least not directly, right?
+49:13 People that take SSRIs
+oftentimes will experience
+49:16 a reduction in anxiety.
+49:18 It depends on the dosage
+49:19 and the individual of course, right?
+49:21 And you have to work with
+a doctor, a psychiatrist,
+49:22 to determine whether or
+not they're right for you
+49:24 in the correct dosage, if
+they are right for you.
+49:27 But that modulation of
+anxiety can indirectly
+49:32 reduce the likelihood that
+one will have a panic attack
+49:35 or experience of fear, an
+intense experience of fear
+49:38 or reliving of a trauma.
+49:40 But the SSRIs themselves are not plugging
+49:43 into some specific mechanism
+related to how fear
+49:47 comes about in the system.
+49:48 It's an indirect support.
+49:51 That's important because if
+the goal of modern psychiatry
+49:56 and the goal of modern
+biology is to provide
+49:60 mechanistic understanding
+that leads to treatments.
+50:02 We need to think about what
+are the sorts of treatments
+50:05 that tap into the very fear circuits
+50:07 that we described before.
+50:08 The fact that there are memories attached
+50:10 to a generic threat reflex and response.
+50:13 And the threat reflex and
+response can be linked up
+50:16 with the Dopamine system
+50:17 and can be linked up with other systems
+50:18 that are involved in pain,
+relief and anxiety and so forth.
+50:21 And so that brings us to which treatments
+50:25 are directly related to the fear circuitry
+50:28 and the circuitry related to trauma?
+50:30 And the primary one to
+begin with is the so-called
+50:34 behavioral therapies.
+50:36 Now, oftentimes we all wish
+I think from time to time
+50:40 that there's some specific
+pill that we can take
+50:42 or there's some machine or device
+50:44 that we can plug our finger into
+50:45 or that we can put on a headset
+50:47 and all of a sudden we just
+rewire our nervous system.
+50:49 Fear has gone, trauma's gone,
+but it doesn't work that way.
+50:52 And when we think of language
+and narrative as a tool
+50:57 to rewire our nervous system
+50:60 in comparison to those
+kinds of ideas about pills
+51:02 and machines and potions,
+51:04 it starts to seem a
+little bit weak, right?
+51:06 If we just think, "Oh,
+well, how could talking
+51:09 actually change the way that
+we respond to something?"
+51:13 But actually there are
+three forms of therapy
+51:16 that purely through the use of language
+51:18 have been shown to have
+very strong positive impact,
+51:22 meaning reduce fears and traumas.
+51:24 And those three are
+prolonged exposure therapy,
+51:28 cognitive processing, or CPT
+51:30 and cognitive behavioral therapy.
+51:32 And I not going to go
+into the entire literature
+51:34 around prolonged exposure,
+cognitive processing,
+51:37 and cognitive behavioral therapy.
+51:39 But I will just illustrate
+the central theme
+51:41 that allows them to work.
+51:43 Now, remember that the circuit for fear,
+51:47 the circuit for trauma
+involves this generic reflex.
+51:50 And then there are those top-down elements
+51:52 coming from the forebrain.
+51:54 It's very clear because it's been measured
+51:57 that if you look at the amount of anxiety,
+52:01 the pure physiological anxiety response
+52:05 of quickening of heart
+rate, flushing of the skin,
+52:09 sometimes quaking of the hands,
+52:11 that the experience of fear over time
+52:14 when people recount or retell their trauma
+52:18 that the first time they do that
+52:20 especially when it's
+recounted in a lot of detail
+52:25 there's a tremendous anxiety response.
+52:27 Sometimes even as great or
+greater than the actual exposure
+52:31 to the fearful event or trauma.
+52:33 And obviously this is
+something that is done
+52:36 with a clinician present,
+52:37 because it is very
+traumatic to the person.
+52:40 They're literally reliving the
+trauma in full rich detail,
+52:43 and they are encouraged to
+provide full rich detail.
+52:47 They're often encouraged to
+speak in complete sentences
+52:50 to flush out details about
+how they felt in inside,
+52:54 to flush out details about their memories
+52:56 going into this traumatic
+or fearful event,
+52:60 going through it.
+53:01 And after really digging
+into all the nuance
+53:05 and contours of these
+horrible experiences.
+53:09 But what's remarkable is that
+in the second and the third
+53:14 and the fourth retelling
+of these traumatic
+53:17 or fearful events that anxiety response
+53:20 and the amount of the
+physiological response,
+53:23 I should say that the
+amplitude of the physiological
+53:26 becomes progressively
+diminished with each retelling.
+53:30 Now, some of you might be saying,
+53:32 "Well, duh, you know, you
+tell a story enough times,
+53:36 that eventually it wears off."
+53:38 Just like if you watch
+a movie enough times
+53:39 and you hear the same joke enough times
+53:41 eventually it doesn't
+have the same impact.
+53:45 But that [indistinct] be the case, right?
+53:46 You could imagine that this
+high amplitude anxiety response,
+53:51 this high amplitude activation
+53:52 of the sympathetic nervous
+system in retelling
+53:55 would actually create a even
+deeper routed fear response
+54:00 and trauma but that's not what happens.
+54:03 And every clinician I
+spoke to in anticipation
+54:06 of this episode which include
+clinical psychologists,
+54:08 psychiatrists and people who actually
+54:10 work on the fear system
+at a biological level
+54:13 said the exact same thing which is that,
+54:15 "A detailed recounting of the traumatic
+54:19 and fearful events is absolutely essential
+54:22 in order to get the positive
+effects of prolonged exposure,
+54:26 cognitive processing and
+cognitive behavioral therapy."
+54:28 Again, this has to be done
+with the appropriate support.
+54:31 This isn't something that
+should be taken lightly
+54:33 because as we've mentioned before
+54:35 the fear response can
+have a very long lasting
+54:38 contour to it.
+54:39 People can sometimes have trouble sleeping
+54:41 for days and days.
+54:42 And afterwards we'll talk
+about sleep in a little bit.
+54:44 But the point is that the
+retelling is important.
+54:49 And the idea here is to
+take what was a terrible
+54:53 and extremely troubling,
+54:56 meaning physiologically troubling,
+54:58 psychologically troubling story,
+54:60 and turn it into what
+is essentially a boring,
+55:05 bad story, okay?
+55:07 It never really becomes a
+good story at this point
+55:10 in the treatment process
+that we're describing.
+55:12 So a terrible event is
+a terrible event period.
+55:16 But there's a way in which
+the retelling of that event
+55:19 starts to uncouple the threat
+reflex from the narrative.
+55:24 And with each successive
+retelling in detail
+55:28 of these traumatic events,
+of these fearful events,
+55:32 the threat reflex is
+activated at a progressively
+55:37 lower and lower amplitude.
+55:39 Such that eventually it
+just becomes a really bad,
+55:42 really boring story.
+55:44 Now that's one part of the
+process of getting over a fear.
+55:48 It's what we call fear extinction.
+55:51 And we can bring ourselves
+back to our earlier example
+55:53 of Pavlovian conditioning,
+55:55 because many studies have been done
+55:57 both in animals and in
+humans showing that,
+55:59 for instance, if you pair
+a tone, a bell or a buzzer
+56:04 with a foot shock that
+an animal or a person
+56:07 will brace themselves for the foot shock.
+56:10 Eventually you can just
+give the bell or a tone
+56:13 and the person will experience
+that same freezing up
+56:15 or the same fight or
+flight or freeze response.
+56:18 So you conditioned that.
+56:20 But if you give the tone
+or the bell over and over,
+56:23 and there's no foot
+shock, there's no pain,
+56:26 and in human [indistinct]
+sometimes I'm with foot shocks,
+56:28 sometimes believe it
+or not with mild burn,
+56:30 even some studies, there is older studies
+56:31 you couldn't do those now,
+nor would you want to.
+56:34 But eventually what happens is the tone...
+56:37 The bell no longer evokes
+that response, okay?
+56:41 So you see this as a reversal
+of the classical conditioning
+56:46 and we call that reversal extinction.
+56:48 So the retelling of this traumatic
+56:50 or fearful narrative, excuse me,
+56:52 fearful narrative is essentially
+an extinction process.
+56:58 Now, how is this done?
+56:60 One can do this in a
+therapist office face-to-face,
+57:03 that's sometimes done.
+57:04 It's sometimes done in group type settings
+57:06 where people actually stand up
+57:07 or sit in front of a group small or large
+57:10 and recount in detail
+their traumatic experience.
+57:13 It's sometimes done by people writing out
+57:17 the experience in detail.
+57:19 And which one of these
+is the most effective?
+57:22 Isn't really clear.
+57:23 The literature points to the
+fact that a feeling of trust
+57:26 obviously between the
+patient and the clinician
+57:29 or the person and the group is essential.
+57:32 Some people don't have
+access to because of finances
+57:34 or other limitations to
+therapy of that sort.
+57:37 In that case, journaling in detail
+57:39 has been shown to be effective.
+57:42 Although, again, I want to caution people
+57:44 about reactivating traumas
+without consideration
+57:47 for the kinds of social
+support they might need
+57:49 around that reactivation.
+57:51 And we will talk a little bit later about
+57:52 some of the chemicals
+involved in social support
+57:54 and why those help extinguish fears.
+57:57 So the thing to embed in
+your mind is that recognition
+58:01 of the early traumatic or
+fearful event in detail
+58:05 over and over is key to forming
+58:07 a new non-traumatic association
+with that event or person.
+58:14 So that's part one, you need
+to diminish the old experience.
+58:19 And when I say diminish,
+58:20 I mean, reduce the amplitude
+of the physiological response.
+58:24 Now this is just but one approach.
+58:26 I'm going to talk about other approaches
+58:28 to eliminating fear and
+trauma as we go forward.
+58:31 But I want to emphasize that
+diminishing the amplitude
+58:34 of the physiological
+response is the first step.
+58:36 So it's like a clearing
+away of the association
+58:39 between the person, place or
+thing and that threat reflex.
+58:43 But even after that's occurred,
+58:47 there's an essential need
+to relearn a new narrative.
+58:51 Why is their essential need
+to relearn a new narrative
+58:54 or create a new association?
+58:56 Well, that has to do with
+that fear reflect circuitry.
+58:59 As you recall, there outputs
+two areas of the brain
+59:03 that are associated with Dopamine
+release and reinforcement.
+59:06 And that we now know offers the capacity
+59:09 for these fear circuits
+59:10 in these circuits that underlie trauma
+59:12 to be mapped onto new experiences
+59:15 that are of positive association.
+59:19 So I'm going to give a
+kind of basic example.
+59:20 It's a kind of a silly example,
+59:22 but I'm giving it as a
+template for what could be
+59:26 any number of other different examples.
+59:29 Example I'll give is
+let's say a kid is biking
+59:32 to play soccer, soccer practice,
+59:35 and they get into a
+bad car accident, okay?
+59:39 Terrible thing to
+happen, but they survive.
+59:41 They recover.
+59:42 And somehow...
+59:44 And we really don't know
+why certain fear memories
+59:47 get wired in more
+broadly or more narrowly.
+59:50 Somehow this kid just doesn't
+even want to bicycle anymore.
+59:54 And they actually don't
+even want to play sports.
+59:56 And they actually just
+don't want to go anywhere.
+59:57 They're kind of isolating and
+not interacting with friends
+60:00 very much at all.
+60:01 It's a pretty broad response.
+60:02 It didn't have to be that way.
+60:04 Some kids would just decide they
+don't want to cycle any more
+60:07 down that particular street.
+60:09 Well, the process of
+retelling the narrative
+60:12 to a clinician would allow an extinction
+60:16 of the fear response, right?
+60:18 So a reduction in the heart rate,
+60:19 a reduction in the narrowing of focus,
+60:21 a reduction in all the
+things that we consider fear.
+60:24 But a really good cognitive
+behavioral therapist
+60:27 or somebody that understands
+the Neuroscience of fear
+60:31 and trauma would understand
+that that's not sufficient.
+60:34 That's what it's really
+important is that this child,
+60:37 this hypothetical child
+relearn a new narrative
+60:40 that they don't just manage
+to bike to soccer practice
+60:43 or manage to spend time with friends,
+60:45 but that they actually start
+60:47 wiring in new positive associations
+60:51 with biking to practice,
+with playing soccer,
+60:54 with social events.
+60:55 And, and this is the somewhat
+surprising feature of this
+60:58 and that they link that back
+61:00 to that early traumatic experience.
+61:03 That it's not just that they're replacing
+61:05 that bad experience and memory
+61:07 with a good experience and memory,
+61:09 but they're actually holding in mind
+61:12 in these top-down narrative
+circuits, if you will.
+61:15 They're holding in mind,
+61:16 "Ah, I'm not just biking
+to soccer practice.
+61:19 I'm actually biking to soccer
+practice and I'm enjoying it
+61:22 despite the fact that I
+was in a bad car accident.
+61:26 Despite the fact that two
+months ago or two years ago,
+61:29 or maybe even 10 years ago,
+61:30 I couldn't even leave my room
+61:32 or I didn't want to
+associate with anybody."
+61:34 So the building up of the
+positive associations are key.
+61:37 And the linking of those
+positive associations with the
+61:41 earlier traumatic event is
+key for the following reason,
+61:46 the top-down circuitry
+from the prefrontal cortex
+61:49 to this threat reflex circuit
+61:52 is not like the other
+connections in that circuit.
+61:55 The other connections in that circuit
+61:57 are what we call
+glutamatergic and excitatory.
+61:60 They are all about
+activating other neurons,
+62:03 like a chain reaction.
+62:04 One neuron activates, the next activates,
+62:06 the next like dominoes falling.
+62:09 These top-down circuits that
+feed into the threat reflex
+62:14 and all its parts is
+what we call inhibitory.
+62:18 It tends to prevent activation
+of those given circuitries.
+62:24 It tends to prevent activation
+of the threat reflex.
+62:26 So it's acting as a break.
+62:28 And so when we think
+of positive experiences
+62:31 being associated with what was previously
+62:33 a negative experience,
+we're not talking about
+62:36 forgetting that the car
+accident was horrible
+62:39 or forgetting that the assault
+was absolutely dreadful.
+62:42 We're talking about attaching
+a new positive memory
+62:47 to the circuitry so that
+the previous fear response
+62:52 is far less likely to occur
+62:54 and that it remains extinguished.
+62:56 So just to make sure
+this is absolutely clear,
+62:58 there's a first step which
+involves retelling and reliving
+63:01 in order to extinguish
+the fear and the trauma,
+63:03 to reduce the amplitude of the response.
+63:05 Then there's a need to replace or attach
+63:09 positive experiences to the earlier
+63:12 what would be traumatic response.
+63:14 The extinction has to
+go first, this is key.
+63:17 You can't simply say, "Oh, you know,
+63:19 the car accident was actually a good thing
+63:20 because I stayed home a lot
+that year and I got to study."
+63:23 You can tell yourself that
+and that could also be true.
+63:26 But that won't necessarily
+and probably won't
+63:30 eliminate the fear or
+the traumatic association
+63:33 of the car accident.
+63:35 And again, I'm using car
+accidents as a general example
+63:38 or a generic example here, okay?
+63:40 So there's a three-part process.
+63:42 One diminished the old experience through
+63:44 repetitive narrative.
+63:46 And almost inevitably
+the initial repetition
+63:50 of that is going to be very high amplitude
+63:52 and quite troubling.
+63:53 But over time it will reduce, right?
+63:54 You're turning that terrible
+really upsetting story
+63:58 into a terrible boring story.
+64:01 That's the extinction process.
+64:02 Then there's a relearning
+of a new narrative
+64:04 that includes some sort
+of sense of reward.
+64:06 And that sense of reward
+has to be tacked back
+64:09 on to the traumatic event
+64:12 or what was previously a traumatic event.
+64:14 And that is all through narrative.
+64:16 It's all through cognition.
+64:18 And I think this is a
+very important point.
+64:20 Oftentimes I think we tend to undervalue
+64:24 the importance of rationalization
+64:26 and of story and of narrative.
+64:28 But the prefrontal cortex
+is this amazing capacity
+64:32 of our brain real estate
+to create meaning,
+64:35 to attach meaning and purpose
+to things that otherwise
+64:38 are just reflexive.
+64:40 And in the example of an ice bath,
+64:41 it might be a little trivial.
+64:43 In the example of the
+kid with a car accident,
+64:45 it becomes a little more relevant.
+64:47 And in the example of things
+like people surviving,
+64:50 you know, genocide or attaching
+stories of great victory
+64:56 to what were previously thought
+of as stories of great loss
+65:01 of time, of people, of
+any number of things.
+65:04 That process of narrative
+is one of the major ways
+65:07 that the human brain rewires itself.
+65:10 Narrative should not be
+undervalued as a tool
+65:14 for relieving fear and trauma.
+65:16 In fact, narrative is one of the best
+65:19 and most potent ways that we
+can rewire our fear circuitry.
+65:23 And that indeed we can form
+completely new relationships
+65:26 to things over time.
+65:27 So basically narratives
+should not be undervalued
+65:31 as a tool to rewire our nervous system
+65:34 but it has to be engaged
+in the correct sequence.
+65:36 And that correct sequence
+is first extinction,
+65:39 then relearning a new narrative
+with positive associations
+65:43 and attaching those positive associations
+65:45 to the formerly traumatic
+or fearful event.
+65:48 Now I mentioned prolonged
+exposure therapy,
+65:50 cognitive processing, and
+cognitive behavioral therapy.
+65:53 For those of you that are
+seeking relief from fear
+65:56 and traumatic events,
+65:58 you can look up licensed
+clinicians that can carry out
+66:02 those one or several of
+those types of therapies.
+66:05 I get a lot of questions
+about other forms of therapy.
+66:08 One of the ones that comes
+up a lot is so-called
+66:11 EMDR, Eye Movement
+Desensitization and Reprocessing
+66:14 developed by Francine Shapiro in the 80s.
+66:18 Eye Movement Desensitization
+and Reprocessing involves
+66:21 moving the eyes side to side
+while recounting a traumatic
+66:25 or fearful narrative typically
+with a clinician present.
+66:30 Why would that work?
+66:31 Well, basically when I
+first heard about EMDR
+66:36 from my stance as a vision scientist
+66:37 I thought the whole
+thing was kind of crazy
+66:39 and half-baked frankly.
+66:41 I heard these theories that,
+66:42 "Oh, it recreates the eye movements
+66:45 in rapid eye movement sleep or REM sleep."
+66:48 And that's completely false.
+66:49 It does not.
+66:51 I heard the argument EMDR
+activates both sides of the brain,
+66:56 which I guess hypothetically
+66:57 was thought to be important somehow.
+67:02 And frankly, there's
+no evidence whatsoever
+67:04 that EMDR activates
+both sides of the brain
+67:06 in a way that's beneficial.
+67:07 I mean, by looking from side to side,
+67:09 just because of the way that
+binocular vision circuits
+67:11 are organized it will do that.
+67:13 But it never made any sense
+to me why EMDR would work
+67:15 until several years ago when I saw.
+67:19 Because I reviewed no
+fewer than five papers.
+67:22 Some in animal models, others in humans
+67:26 looking at lateral eye movements.
+67:28 Meaning I moving from side
+to side with eyes open,
+67:30 not eyes up or down.
+67:32 And what was observed in these experiments
+67:35 in all of them actually,
+67:36 all five of those papers
+was a dramatic reduction
+67:40 in the activation and
+actually an inhibition
+67:43 a suppression of the fear
+or threat reflect circuitry
+67:48 which was a jaw dropper for me.
+67:50 I thought, "Wow, it
+actually was a jaw dropper."
+67:53 I widened that.
+67:54 For me, I thought, "Oh my goodness,
+67:56 maybe this EMDR stuff works
+according to some mechanism.
+68:00 And maybe this is the mechanism."
+68:02 And indeed many laboratories, not mine,
+68:04 but many laboratories are
+now pursuing that idea.
+68:06 And it's looking very likely.
+68:08 Why would that happen?
+68:09 Well, just very briefly,
+68:11 a lateralized eye movements of
+the sort that I'm describing
+68:14 and I'm moving my hand like this
+68:15 but I'll just do it with my eyes
+68:16 even though it's a little
+embarrassing to do that.
+68:19 Cause I know it looks
+strange, I don't mind
+68:21 cause I'm doing EMDR and
+EMDR reduces activation
+68:25 of the amygdala and related circuitries
+68:28 which reduces anxiety
+and reduces the amplitude
+68:32 of the threat reflex.
+68:34 Reduces sympathetic autonomic arousal.
+68:37 In other words, we feel
+calmer or we feel less alert,
+68:40 less stressed when moving
+our eyes from side to side.
+68:45 I just heard a story about this is that
+68:47 these are the sorts of
+eye movements that we do
+68:49 when we are ambulating,
+moving through space,
+68:51 through some sort of
+self-generated motion.
+68:53 And one can make up a
+pretty reasonable story
+68:58 in the evolutionary context
+or ecological context
+69:01 that forward movement and fear
+69:05 are generally incompatible
+with one another.
+69:07 That generally a fear
+response involves a freezing
+69:09 or a retreating.
+69:11 Some people will advance,
+69:12 but that's usually a trained
+advance in response to fear
+69:15 so first responders and so forth.
+69:16 Most people freeze or
+retreat when they're afraid.
+69:19 Forward movement generates
+these eye movements.
+69:21 It does seem to suppress
+activation of this threat reflex
+69:25 and the amygdala in particular.
+69:27 So for the many EMDR
+practitioners out there
+69:32 these papers I think
+are a great celebration.
+69:35 And I think there is now
+increasing excitement about EMDR
+69:40 in the psychiatric and
+psychological community
+69:43 for its utility, for treating
+fear, trauma and PTSD.
+69:48 However, I should point
+out that in discussing EMDR
+69:51 with various colleagues of
+mine at Stanford and elsewhere,
+69:53 I was told that EMDR has
+been shown to be beneficial
+69:57 in particular for single
+event type traumas
+70:00 or fearful experiences.
+70:02 Not so much for relieving the trauma
+70:06 or feelings of fear associated.
+70:07 For instance, with an entire bad marriage
+70:10 or an entire childhood.
+70:11 But more for single more acute
+events that can be described
+70:15 within a very kind of brief narrative.
+70:18 Brief, not necessarily in time,
+but that the car accident,
+70:22 the bad interaction
+with another individual,
+70:25 the assault, God forbid,
+these sorts of things.
+70:27 And I realize we're down
+in the weeds of topics
+70:31 that are unpleasant.
+70:33 And so I have great sensitivity to that
+70:35 but I think it's also
+important that we be realistic
+70:37 about the kinds of things
+that traumatize people.
+70:39 So is EMDR useful?
+70:42 Well, it seems like it
+works for these single event
+70:46 or kind of constrained event type traumas
+70:49 that people can describe
+70:50 while moving their eyes from side to side
+70:52 generally in the presence of a clinician.
+70:54 However, if we think back to the model
+70:57 of how you extinguish and
+then replace a trauma or fear,
+71:01 remember you have to
+diminish the old experience
+71:04 the amplitude of that.
+71:05 You need to...
+71:06 That's the extinguish portion.
+71:08 Then you need to relearn a new narrative
+71:10 and attach reward to
+the old traumatic event.
+71:14 EMDR only really taps into the extinction
+71:19 of the physiological response
+to the old experience.
+71:23 I'm sure that there are
+EMDR practitioners out there
+71:26 that are thinking about the attaching
+71:28 of the new narrative and reward,
+71:30 but there I've heard less
+71:33 and I've seen fewer
+peer-reviewed papers on that.
+71:36 So let's think about this logically.
+71:37 Let's say, and indeed it's the case
+71:40 that I'm sitting down in a chair
+71:42 and moving eyes side to side deliberately
+71:44 for some period of time
+71:45 reduces activation of the threat reflex.
+71:48 I or the patient in this case,
+71:51 recites or repeats over and
+over the traumatic event
+71:56 or the fearful event.
+71:57 I'm doing that in the presence
+71:59 of a lower amplitude response.
+72:04 Remember back to where we
+talked about how the retelling
+72:08 works best if the first time it's done
+72:11 there's a huge amplitude response.
+72:13 And then with each successive
+repeat that response
+72:15 the threat response gets lower and lower.
+72:19 With EMDR, you're sort of short circuiting
+72:21 you're kind of sneaking around the corner
+72:22 of that high amplitude response.
+72:24 And so it's taking a
+somewhat different approach
+72:27 of trying to extinguish the bad feelings
+72:32 in body and mind associated
+with an experience
+72:34 by reducing the physiological response.
+72:38 So it's somewhat different.
+72:39 And at least to my knowledge
+and EMDR practitioners
+72:43 please correct me, but
+at least to my knowledge,
+72:45 there isn't an active component to EMDR
+72:48 of relearning a new narrative
+and attaching reward.
+72:52 Now reward and attaching reward requires
+72:56 a somewhat high amplitude
+sympathetic arousal.
+72:60 It requires a feeling of a
+victory which is arousal, okay?
+73:04 It's positive arousal,
+not negative arousal,
+73:05 but it is arousal.
+73:07 So I'm not focusing on
+this to try and diminish
+73:09 the potential impact of EMDR.
+73:11 I know many people have
+achieved great relief from EMDR
+73:15 but it doesn't tap into all
+the aspects of the extinction
+73:18 and relearning that we
+talked about previously.
+73:21 And therefore, I think on its own
+73:23 at least in many cases is
+unlikely to be a complete therapy
+73:27 for fear and trauma.
+73:29 If there are people out there
+who've had terrific results
+73:32 with the EMDR, please let us
+know in the comment section,
+73:35 on YouTube would be the ideal place.
+73:36 If you've had bad experiences with EMDR
+73:39 or it didn't work for
+you also let us know.
+73:41 I think that EMDR practitioners
+like most practitioners
+73:44 in the psychiatric and psychological space
+73:46 are eager to expand their practices
+73:49 in order to make them more effective
+73:50 rather than clinging
+ardently to something that
+73:55 perhaps is incomplete or that doesn't work
+73:56 for certain individuals.
+73:57 So I think they would appreciate
+that feedback as would I.
+74:00 So, as I mentioned before,
+74:01 most of these therapies
+are done in conjunction
+74:03 with a skilled often one would
+hope credentialed clinician.
+74:09 There are many people however,
+74:11 that don't have access to that
+74:13 or who are working through stuff.
+74:15 They have things in their past
+74:17 that are very uncomfortable to them.
+74:19 And I'm aware that many people are working
+74:21 through those things.
+74:22 Through journaling, through
+talking to a friend,
+74:26 through any number of different
+74:27 sort of non-traditional approaches.
+74:30 One thing that really
+pertains to everybody
+74:32 who's working through fear
+and trauma of any kind
+74:37 is the importance of social connection
+74:39 as it relates to the chemical systems
+74:42 and the neural circuits
+associated with fear and trauma.
+74:44 And this is a emerging
+literature in Neuroscience
+74:48 that is really a beautiful one because
+74:50 it's a very conserved biology.
+74:52 We see it, believe it or not
+in flies and fruit flies,
+74:55 a commonly used model system.
+74:57 In mice and indeed in humans as well.
+74:60 And this is the work of David
+Anderson's group at Caltech,
+75:04 again, of Dr. Ressler's
+group at Harvard Medical
+75:09 and elsewhere, of course.
+75:11 And this is the work as
+it relates to Tachykinin.
+75:14 Tachykinin is a very interesting
+molecule in our brain
+75:19 and it turns out the
+Tachykinin is activated
+75:23 in neurons of what's
+called the central amygdala
+75:26 and some nearby structures.
+75:28 So really smack dab within the
+middle of this threat reflex.
+75:34 Very soon after some traumatic
+75:37 or fear inducing event occurs.
+75:39 And it actually sets in motion
+a number of other things
+75:42 including changes in gene
+expression and potentiation
+75:47 meaning long-term potentiation,
+75:48 activation of an NMDA receptors and so on.
+75:51 In the circuits that
+reinforce that fearful
+75:54 or traumatic experience.
+75:55 Now what's interesting about Tachykinin
+75:57 is also that it's been shown to lead
+75:60 to low to moderate levels of anxiety
+76:03 and even kind of aggression, irritability.
+76:07 Tachykinin levels are further
+increased by social isolation.
+76:14 And that social isolation is
+oftentimes what can exacerbate
+76:18 pre-existing traumas or fearful events.
+76:21 And in a kind of
+beautiful symmetry to that
+76:24 kind of dark and depressing story,
+76:27 social connection with
+people that we trust.
+76:31 And it doesn't have to be
+direct physical contact
+76:33 but just social connection
+conversing with,
+76:37 sharing a meal with,
+76:39 it could be physical touch
+if that's appropriate.
+76:41 Those sorts of connections
+actually serve to reduce
+76:46 the effectiveness or even
+the levels of Tachykinin.
+76:49 So the important point here is that
+76:52 trauma is traumatic in and of itself.
+76:55 Fearful events are hard
+in and of themselves.
+76:58 And if people are working through them
+76:60 either through clinical work
+or through individual work.
+77:03 It is important and in ideally
+77:06 one would still be trying
+to access social connection
+77:11 outside of that specific
+work-related to the trauma.
+77:15 Now it doesn't necessarily
+have to be outside of that.
+77:17 For instance, if you
+have a good relationship
+77:20 with a clinician or therapist
+77:21 to the point where there's real trust
+77:23 and you feel a social
+connection with them, wonderful.
+77:26 But for many people,
+77:27 they have a more
+transactional relationship
+77:30 to the EMDR practitioner
+or to their therapist,
+77:34 or they're working through
+things on their own.
+77:36 And it's really important to understand
+77:38 that regular social connection,
+77:41 trusting social connection of any kind
+77:44 is going to be very
+beneficial for that process.
+77:46 And so this is not the
+kind of just hand-wavy,
+77:49 a new agey stuff like,
+77:50 "Oh, you know you need social connection."
+77:52 There's a actual neurochemical
+basis for social isolation
+77:56 that has an amplifying
+effect on fear and trauma.
+77:59 And there is a neurochemical
+basis for the relief
+78:03 from fear and trauma and isolation.
+78:06 And in the ideal circumstance,
+78:08 one is working through
+these traumas and fears
+78:10 very intensely in a very dedicated way.
+78:12 But then is also engaging
+78:14 in the sorts of social interactions
+78:16 that are going to diminish
+the amount of Tachykinin
+78:18 and going to suppress those very circuits
+78:21 that would otherwise be amplified.
+78:23 So next I'd like to talk
+about some really interesting
+78:27 and almost kind of eerie
+scientific findings.
+78:30 And that's the transgenerational
+passage of trauma
+78:34 or predisposition to fear and trauma.
+78:37 This is a scientific
+literature that's been debated
+78:40 many times over the last
+really 50 plus years.
+78:43 But in more recent
+studies have really proven
+78:48 that we as humans have
+the capacity to inherit
+78:52 a predisposition to trauma or fear.
+78:56 Now that doesn't necessarily
+mean that we will become
+78:59 traumatized or experience extreme fear
+79:02 just because our parents or
+grandparents experienced that.
+79:05 It's a predisposition, it's a bias.
+79:08 Let me explain the
+papers that focus on this
+79:11 for a little bit.
+79:12 And then we'll talk about what
+this means for each of us.
+79:14 One of the most important
+papers in this area
+79:17 comes to us from someone
+I mentioned earlier,
+79:20 Dr. Kerry Ressler at Harvard.
+79:22 And the title of the paper is,
+79:23 Association of FKBP5
+polymorphisms and childhood abuse
+79:28 with risk of posttraumatic
+stress disorder symptoms
+79:31 in adults.
+79:32 And there are other papers as well.
+79:35 Another one from the Ressler's Lab,
+79:36 first author, Brian Dias, D-I-A-S.
+79:40 Parental olfactory experience
+influences behavior
+79:43 and neural structure in
+subsequent generations.
+79:45 I'm going to summarize these
+papers and their general contour
+79:47 and papers related to them.
+79:49 Although, feel free to look up
+the papers I just described.
+79:52 We will provide a link
+to them in the caption
+79:54 if you'd like to go further.
+79:55 But basically these explorations involve
+79:58 looking at the histories
+of human individuals
+80:03 who had trauma or abuse of
+some kind in their childhood.
+80:08 And then looking at the likelihood of fear
+80:12 and PTSD type symptomology
+in their offspring.
+80:16 And essentially what they
+identified is that indeed,
+80:19 if you had a parent and there does seem
+80:21 to be a kind of a bias
+toward an effect where
+80:24 if the father had abuse
+and it's severe abuse
+80:31 or moderate abuse.
+80:33 That abuse causes a
+change in his genetics,
+80:39 in his sperm that can be
+passed on to offspring
+80:44 such that the offspring
+have a lower threshold
+80:47 to develop trauma or extreme fear
+80:50 to certain types of events.
+80:52 Now what's important to point
+out is that predisposition
+80:55 or bias is not necessarily
+to the same sorts of events.
+80:59 It's not that the abuse itself gets passed
+81:02 from one generation to the
+next it's a predisposition.
+81:05 And the title of that paper mentioned,
+81:07 FKB5, excuse me, FKBP5 polymorphisms.
+81:13 And the FKBP5 polymorphisms
+maps to a location
+81:18 in the genome that's associated
+81:20 with the so-called glucocorticoid system
+81:22 with cortisol release.
+81:24 So the predisposition
+that one might inherit
+81:28 from having a parent father or mother
+81:30 but stronger tendency to
+inherit it from the father.
+81:33 Who experienced abuse is one in which
+81:36 the glucocorticoid system,
+the cortisol system,
+81:39 and that HPA axis that
+we talked about before
+81:41 the hypothalamic-pituitary-adrenal
+axis is sensitized
+81:47 or reactive in a way that
+sets a lower threshold
+81:51 to become traumatized or very afraid
+81:53 of certain types of events.
+81:54 But it's not unique to
+the specific type of abuse
+81:58 that the parent experienced.
+82:01 Now, this is really, really important
+82:02 because a lot of times out there
+82:03 I will hear that there's passage
+82:06 or transgenerational
+passage of actual trauma,
+82:09 the specific trauma.
+82:10 Now that could be through
+narrative telling,
+82:14 if somebody is exposed
+to a lot of narrative
+82:17 about their parents' trauma
+in one form or another.
+82:20 It may be that they start to internalize
+82:22 some of that trauma.
+82:23 And there could be because we
+obviously can't rule it out.
+82:27 There could be some other signatures
+82:29 of prior specific traumas they
+get passed on to offspring.
+82:32 But more likely and
+certainly what these data
+82:35 about these polymorphisms point to
+82:37 is that what gets passed
+on is a propensity
+82:41 for the threat reflex to
+get activated and attached
+82:45 to a wider variety or to
+less intense types of inputs
+82:51 and experiences.
+82:52 And the important point
+to take away from this
+82:54 is that it's not some magical, mysterious,
+82:59 and mystical thing
+that's being transplanted
+83:02 from parent to child.
+83:03 It's a gene or it's a
+modification in a set of genes
+83:08 that gives a heightened
+level of responsivity
+83:12 to fearful type events.
+83:13 Or even a high level of responsivity
+83:15 such that things that
+wouldn't be fear inducing
+83:18 or trauma inducing to certain individuals
+83:21 can trigger fear and
+trauma in these children
+83:24 that inherit this particular gene.
+83:26 Now that doesn't necessarily
+mean that they are faded
+83:29 to forever be traumatized or live in fear.
+83:31 It's simply not the case.
+83:32 It's just a genetic predisposition
+83:35 regardless of whether or not
+you had a parent or parents
+83:38 that were traumatized or not.
+83:41 There's no evidence, at
+least as far as I'm aware
+83:44 that the treatments for trauma
+should be any different.
+83:47 As far as I know there
+aren't gene therapies
+83:50 currently aimed at these
+particular variants,
+83:53 like FKBP5 and so forth that
+could reverse those particular
+83:59 genetic underpinnings of
+the trauma predisposition.
+84:04 So this transgenerational
+passage of trauma,
+84:06 I think is extremely
+interesting in large part
+84:10 because it brings us back to this idea
+84:12 that the threat reflux is part
+of a larger sensory system.
+84:17 You know, normally we think
+of seeing as a sensory system
+84:19 or hearing as a sensory system.
+84:21 But the threat detection
+and threat learning system,
+84:25 the fear learning system is
+in many ways a sensory system.
+84:28 It's just a sensory system
+that is very generic
+84:31 in its response.
+84:32 That generic response again is good
+84:33 because it allows for flexibility
+84:35 but it's bad because it
+reduces specificity, right?
+84:39 We can essentially become fearful
+84:40 or traumatized by anything if
+the circuit gets activated.
+84:43 And these particular children
+inherit a predisposition
+84:47 for more things and less intense
+things to traumatize them.
+84:50 In a few minutes, we are going to discuss
+84:53 some of the behavioral treatments
+84:54 including some really
+new exciting protocols
+84:57 for dealing with fear and trauma.
+84:59 But for a few minutes,
+85:01 I'd like to discuss some
+of the drug treatments
+85:03 that are starting to emerge
+as potential therapeutics
+85:06 in particular for PTSD.
+85:09 The two drug treatments
+I'd like to focus on
+85:11 are Ketamine-Assisted Psychotherapy,
+85:14 and MDMA-Assisted Psychotherapy.
+85:17 Currently Ketamine-Assisted
+Psychotherapy is legal.
+85:20 It is approved, provided it is prescribed
+85:23 by a board certified physician
+in the United States.
+85:26 I'm not certain about
+other areas of the world.
+85:30 MDMA also sometimes called Ecstasy therapy
+85:34 is in clinical trials in the U S,
+85:37 it is still an illegal
+drug to possess or to sell.
+85:41 So I want to be very clear about that.
+85:43 However, MDMA is being explored
+85:45 as a potential therapeutic for PTSD
+85:49 and other forms of trauma.
+85:51 And of course, Ketamine and MDMA
+85:53 are also both being explored
+for chronic depression,
+85:56 eating disorders and a number of other
+85:58 psychiatric disorders.
+86:00 But for the moment I would
+just like to touch on
+86:04 Ketamine and MDMA as they relate
+86:07 to the fear circuitry and trauma circuitry
+86:10 that we've described in the
+early part of the episode
+86:13 and throughout the episode.
+86:14 Because I think that in
+viewing them through that lens,
+86:18 we can gain some additional insight
+86:19 into how they might be
+providing the sorts of relief
+86:22 that some of the early clinical studies
+86:24 are starting to point to.
+86:25 Ketamine is a dissociative anesthetic.
+86:29 That's right.
+86:30 It's a dissociative anesthetic.
+86:31 It's main function is to
+create a state of dissociation.
+86:35 And I've never taken ketamine personally
+86:37 so I can't describe the experience of it.
+86:40 But a colleague of mine in psychiatry
+86:44 shared their experience with
+a patient's experience of it
+86:48 as making that patient feel as if,
+86:52 "They were getting out of
+the cockpit of a plane,
+86:56 but that they were observing
+themselves doing it."
+86:59 And this was of course,
+86:60 during a approved therapeutic session
+87:03 that they were doing this
+87:05 and they were in some sort
+of intense visualization
+87:08 about a traumatic experience.
+87:10 They were describing some
+of their depressive symptoms
+87:12 as well as the trauma.
+87:13 And their narrative that
+they basically created
+87:17 or took away from this.
+87:18 And that was relayed
+to me was one in which
+87:20 the patient felt like they
+were in their own body
+87:23 but they were also viewing
+their own body from the outside.
+87:26 So dissociative, in other words.
+87:29 Again, I've never had this experience.
+87:31 Some of you may have with
+Ketamine or through other means.
+87:35 But we might want to just
+take a moment and think about
+87:38 what Ketamine actually does
+87:40 and what dissociation actually does
+87:42 at the level of neurocircuits?
+87:44 And for that, we can look to
+this really beautiful paper
+87:47 that was published by my colleagues,
+87:48 Karl Deisseroth in psychiatry,
+87:51 Robert Malenka, also in
+psychiatry, Liqun Luo,
+87:53 also at Stanford.
+87:55 They paired up or teamed
+up rather to explore
+87:59 how systemic Ketamine adjust
+circuitries in the brain.
+88:03 And what they discovered was that
+88:06 it changes the rhythm of cortical activity
+88:09 in certain layers of the cortex.
+88:11 The cortex is like a layered sandwich.
+88:14 The cortex of course, being
+the outside of the brain.
+88:17 And there was a particular rhythm
+88:18 a one to three hertz rhythm.
+88:19 One to three hertz just
+means a particular frequency
+88:21 of electrical activity.
+88:23 In this case,
+88:24 in these layer 5 neurons
+of Retrosplenial cortex.
+88:27 So you don't need to know much
+about Retrosplenial cortex
+88:30 or a one to three hertz rhythms.
+88:32 I think the important thing
+to just take away from this
+88:35 is that there is now starting
+to be an understanding
+88:39 of how drugs like Ketamine work
+88:41 to create this subjective
+experience that this patient
+88:46 and other patients
+describe as dissociation.
+88:50 You know, dissociation in its essence
+88:53 is really about not
+feeling what's happening.
+88:57 It's about viewing what's happening
+88:59 from a different perspective
+than what normally
+89:02 one would view that experience from.
+89:04 And so if we add a plug that
+general notion of dissociation
+89:08 and Ketamine induced
+association into the circuit
+89:12 that we talked about before,
+89:13 where we have this threat
+reflex involving the amygdala.
+89:16 These outputs for freezing or
+for reward and the accumbens.
+89:19 And we've got this prefrontal
+narrative coming down
+89:22 as top-down processing.
+89:24 It brings us right to that
+prefrontal cortical input
+89:28 to the threat system and that narrative.
+89:30 What seems to be the case
+in my review of the paper
+89:34 I just described,
+89:34 plus a review on how
+Ketamine-assisted trauma relief
+89:39 might work is that it
+somehow allows the patient,
+89:43 the individual to recount
+their trauma while feeling
+89:47 either none or a very different
+set of emotional experiences
+89:53 that they experienced in the actual trauma
+89:56 or fearful experience.
+89:57 So it's a remapping of new onto old.
+90:01 New meaning new feelings onto
+old feelings while staying
+90:04 in the exact same narrative.
+90:05 So it's a little bit
+like EMDR of suppressing
+90:08 the threat reflex but it seems
+to bring in a replacement
+90:13 of previous emotional
+experiences and sensations
+90:17 in the body with new ones.
+90:20 And so in that way we can sort of view
+90:23 or we can try and view
+Ketamine-Assisted Psychotherapy
+90:26 for the treatment of
+trauma as bringing together
+90:29 the three elements that
+we talked about before.
+90:31 You want to diminish the intensity,
+90:33 the potency of the old
+original trauma experience
+90:37 or fear experience.
+90:38 So that seems to be accomplished
+through this dissociation
+90:41 and maybe through the kind
+of anesthetic component.
+90:43 So it's a reduction in pain
+in the body, a dissociation,
+90:47 a kind of observing of the self
+that leads to the extinction
+90:51 of the trauma and the fear.
+90:52 But then there also
+seems to be an automatic
+90:55 or kind of built in a
+relearning of a new narrative,
+90:58 a new set of experiences
+which is the next step
+91:01 that we described earlier.
+91:03 So it's an intriguing therapy.
+91:05 It's one that's really catching on
+91:07 and there are many, many
+clinics around the U S
+91:09 that are now doing it.
+91:11 Whether or not it turns out
+to be the ultimate treatment
+91:14 for trauma and for fear isn't clear.
+91:18 My colleagues in psychiatry
+tell me that that's unlikely,
+91:21 although it does seem to be beneficial
+91:23 for a number of people.
+91:24 Especially people that
+are experiencing trauma
+91:27 or have existing traumas and fear
+91:29 that are coupled with depressive symptoms.
+91:31 Because the data on
+Ketamine and depression
+91:33 seems to be quite strong.
+91:35 So now let's talk about MDMA.
+91:37 MDMA also sometimes
+called Ecstasy or Molly
+91:41 in its recreational form is
+a powerful synthetic drug
+91:47 that at least as far as we know,
+91:49 creates a state in the brain
+and body that is unlike
+91:53 any other chemical state
+in the brain and body
+91:56 that's normally experienced.
+91:57 What do I mean by that?
+91:58 Well, we have several
+Neuromodulator systems in our body.
+92:01 Neuromodulators are chemicals
+that change the likelihood
+92:04 that certain neural
+circuits will be active.
+92:06 Meaning they can make it very
+likely that certain circuits
+92:09 will be active and make it
+very unlikely that other
+92:11 neural circuits will be active.
+92:13 Good examples of neuromodulators
+are dopamine, serotonin,
+92:16 acetylcholine, norepinephrine.
+92:18 These tend to work on different systems
+92:20 in the brain and body but
+they tend to be activated
+92:23 more or less in parallel, right?
+92:25 You can have Dopamine
+released in your brain
+92:27 and also Norepinephrine.
+92:29 You can have Serotonin
+released in your brain
+92:31 and also Acetylcholine.
+92:32 So it's not an all or none kind of thing,
+92:34 but the degrees to which
+these things are activated
+92:37 tends to vary.
+92:38 And there is a little bit
+of a seesaw type phenomenon
+92:43 with Dopamine and Serotonin.
+92:44 Dopamine most commonly
+associated with activating
+92:48 neurocircuits related to
+motivation, craving, and reward.
+92:51 And Serotonin more typically activated
+92:54 in response to situations or conditions
+92:58 in which we are very happy
+and content with what we have.
+93:00 So Dopamine is more about
+pursuing and seeking.
+93:02 Serotonin is more about kind
+of pleasure and satisfaction
+93:08 with resources that we have
+in our immediate sphere.
+93:10 They don't tend to...
+93:12 Serotonin doesn't tend to
+place the brain and body
+93:14 into a mode of action
+93:16 quite as much as Dopamine
+does, more or less.
+93:20 MDMA is a unique compound in that it leads
+93:24 to very large increases
+in the amount of both
+93:27 Dopamine and Serotonin in the
+brain and body simultaneously.
+93:32 And that's a unique circumstance
+that is just simply not
+93:36 seen under normal conditions.
+93:38 From a subjective standpoint,
+93:40 people under the influence of MDMA
+93:42 in the therapeutic setting,
+93:44 tend to report immense feelings
+of connection or resonance
+93:48 with people or even things
+with music, with objects.
+93:52 Certainly if it's being
+done in conjunction
+93:56 with a family member or a
+partner or with a therapist,
+93:60 they will feel extremely
+connected to that person.
+94:03 They'll feel a very close
+understanding and association.
+94:06 Oftentimes that goes beyond words.
+94:09 There is a chemical reason for that.
+94:12 It turns out that MDMA causes
+massive release of oxytocin.
+94:18 This neuropeptide that's
+associated with pair bonding
+94:21 and with bonding generally.
+94:23 The oxytocin system and
+the Serotonin system
+94:25 are closely linked to one
+another in the brain and body.
+94:28 And they tend to be co-released
+often at the same times
+94:32 and by the same sorts of events.
+94:34 So MDMA is one mechanism by
+which oxytocin is released
+94:40 in these massive amounts.
+94:42 And I should just relay some
+of the levels of oxytocin
+94:46 because they're really quite striking,
+94:47 gives a kind of a more vivid
+picture of why it is the MDMA
+94:51 would make people feel so
+associated in a positive way
+94:56 with the various things
+that are happening them
+94:58 while they're under the
+influence of the drug.
+94:60 So the paper related to this
+that I'd like to highlight
+95:03 is in the journal
+Psychoneuroendocrinology.
+95:07 The title of the paper is
+Plasma oxytocin concentrations
+95:10 following MDMA or intranasal
+oxytocin in humans.
+95:14 And just remarkably MDMA
+increased plasma oxytocin levels
+95:21 to 83.7, this is an average,
+83.7 picograms per milliliter.
+95:28 About 90 to 120 minutes
+into the MDMA session
+95:31 compared to a typical level of 18.6.
+95:35 So this is a massive increase in oxytocin.
+95:37 And I think that massive
+increase in oxytocin
+95:40 is part of the reason
+why people have these
+95:43 feelings of close
+resonance and association.
+95:47 Now, the Dopamine increases
+are generally what lead
+95:50 to the feelings of euphoria
+inside of the MDMA session.
+95:54 And then the Serotonin
+increases it is thought
+95:57 are what lead to the feelings
+of safety and comfort.
+95:59 So again, a very unusual chemical cocktail
+96:01 that would never be seen at
+least not at this amplitude
+96:05 under any normal conditions
+outside of an MDMA
+96:09 clinical psychotherapeutic session.
+96:12 Why would this state of mind
+and body be potentially useful
+96:16 for the treatment of trauma?
+96:18 Well, indeed it is revealing
+itself to be useful
+96:21 for the treatment of trauma.
+96:22 Again, these are legal clinical trials
+96:25 where people are doing
+this and discovering this.
+96:28 What it seems to allow
+is a very fast relearning
+96:33 or new associations to be tacked on
+96:37 to the previously traumatic experience.
+96:39 So again, it brings us
+back to the same model
+96:42 of how people extinguish fears and traumas
+96:45 and replace them with new experiences
+96:47 when there is no drug treatment involved.
+96:50 There needs to be a diminishing
+of the old experience,
+96:53 meaning an extinction
+and then a relearning
+96:55 of a new narrative.
+96:56 What the chemical [indistinct] of MDMA
+96:59 seems to be doing is
+creating an opportunity
+97:03 for all that to happen very fast
+97:05 without the need for many
+repetitions of the original trauma
+97:09 and reliving of the original trauma.
+97:11 Probably because the reliving of it inside
+97:14 of one of these MDMA sessions
+is very acute, very intense,
+97:19 plus it seems to be
+offering the opportunity
+97:23 to extinguish and rewrite in or write in
+97:26 a new narrative associated
+with that trauma
+97:29 very quickly as well.
+97:30 So what this means is
+that treatments like MDMA
+97:34 that are under investigation
+in these clinical trials
+97:36 are unlikely to be magic
+potions, if you will,
+97:41 that allow access to a particular process
+97:45 that would otherwise not be accessible.
+97:49 It's more that the
+typical process of trauma
+97:52 and fear reduction that's
+carried out in things like
+97:54 prolonged exposure, cognitive processing,
+97:56 cognitive behavioral therapy
+seems to be compacted
+97:59 into a much shorter session.
+98:00 And that session is performed
+at a much higher intensity.
+98:04 Higher intensity because
+the chemical [indistinct]
+98:06 of the brain is completely different.
+98:09 I mean, the experience of
+MDMA is one in which people
+98:13 have a very heightened sense of euphoria,
+98:15 very heightened sense of connection.
+98:17 So those positive experiences
+are essentially primed
+98:20 to be written in and over
+the traumatic experience
+98:23 and because of the high levels
+of Serotonin in the system
+98:26 and probably oxytocin as well,
+98:28 there's a safety that's
+written into the situation
+98:31 that allows people to lean
+into perhaps narratives
+98:35 or components of narratives
+98:36 that they would otherwise
+be holding back from.
+98:39 So these are powerful compounds,
+98:41 and I think the future of
+MDMA-assisted psychotherapy
+98:44 for a trauma in particular
+is holding great promise.
+98:49 As of now, meaning at
+the time of the recording
+98:51 of this podcast.
+98:52 Again, I want to reiterate
+that these are clinical trials
+98:55 are being done legally.
+98:56 These drugs are still
+illegal to possess or sell
+98:59 outside of clinical trials.
+99:02 Doing this sort of thing is punishable.
+99:05 But it does seem that the FDA
+and some of the related bodies
+99:10 that control these sorts of things
+99:13 are eyes open to this stuff.
+99:15 And I think it's very likely
+in the next few years,
+99:17 things like MDMA and
+certainly Ketamine has already
+99:20 in widespread use within
+the psychiatric community.
+99:23 And I think we're going to
+be seeing a lot more of that.
+99:25 One thing we have not touched on yet
+99:28 is how do you know if you're traumatized?
+99:31 How do you know if you have chronic fear
+99:34 or a debilitating fear?
+99:36 You know, much of the
+psychiatric community
+99:39 focuses on how many other
+problems people might have.
+99:43 Trouble sleeping, trouble eating,
+99:47 trouble maintaining
+quality work, or schoolwork
+99:51 and so forth.
+99:51 And all of those are
+certainly very valid criteria
+99:55 and necessary criteria for determining
+99:56 whether or not somebody meets
+a clinical diagnosis or not.
+100:01 But there's a biological component
+100:04 that I think we can all
+assess for ourselves.
+100:07 And that's one of
+100:09 interoceptive versus
+exteroception balance.
+100:12 And that sounds confusing,
+100:13 but it's actually really
+easy to understand.
+100:16 We can focus our perception
+on the external world,
+100:21 events going on around us,
+beyond the confines of our skin
+100:24 or within the confines of our skin.
+100:27 A focus and a perception
+on the external world
+100:29 is what's called exteroception
+100:32 and a focus on what's happening
+inside us is interoception.
+100:35 And we have the capacity
+to build mental appraisal
+100:40 into that, right?
+100:41 I can for instance, stop
+for a moment and assess
+100:43 how my stomach feels, how hungry I feel,
+100:46 how quick my heart is beating.
+100:48 Some people by the way
+are much better at sensing
+100:50 whether or not their heart is
+beating at a particular rate
+100:52 and others, not so much.
+100:54 Some people can actually
+count their heartbeats without
+100:56 having to take their
+pulse by placing pressure
+100:59 on their wrist or their neck.
+101:01 Some people can't.
+101:02 In other words, some people have very high
+101:03 interoceptive awareness
+and other people less so.
+101:07 This whole business of fear
+and trauma relates to taking
+101:11 external experiences and
+funneling those experiences
+101:16 into this thing that I'm
+calling a threat reflux
+101:20 or the fear circuitry.
+101:22 A recent paper published
+in the journal Science.
+101:25 So absolutely spectacular
+journal, science, nature and cell
+101:29 being the apex journals
+of scientific publishing.
+101:32 Gets at this issue of where in our mind
+101:36 and how do we assess whether or not
+101:39 what we are feeling
+internally is reasonable
+101:43 given what's going on externally.
+101:45 And it's a really fascinating study.
+101:47 I'm just going to highlight
+a little bit of it for you
+101:49 and then I'll touch on some
+of the relevant aspects
+101:52 and how that can be
+adopted into a practice
+101:55 to assess and reduce fear and anxiety.
+101:59 The title of this paper
+published just a few weeks ago
+102:02 in Science is,
+102:03 Fear balance is maintained
+by bodily feedback
+102:06 to the insular cortex in mice.
+102:09 We've not talked too
+much about the insular,
+102:11 also called the insular cortex.
+102:12 This is a brain area
+that my lab has worked on
+102:15 and other labs have worked on.
+102:16 It's a brain area that has within it
+102:19 a map of our internal
+interoceptive landscape.
+102:24 It's a map of our internal
+bodily sensations.
+102:29 And it's a really interesting structure.
+102:32 So the way this study
+was carried out is that
+102:35 subjects were taught or conditioned
+102:36 to a particular danger signal
+102:38 through repeated presentation
+of a sound with a foot shock.
+102:42 So there's a sound and
+there's a foot shock.
+102:43 And as you know, from
+our earlier discussion
+102:46 about Pavlovian learning,
+conditions stimulate,
+102:48 an unconditioned stimulate.
+102:49 Eventually the sound alone comes
+to evoke the fear response.
+102:54 And that's just classic,
+classical conditioning.
+102:58 The insular is this brain
+area that's associated
+103:01 with determining whether or
+not one's internal sensations,
+103:07 gut, heart, lungs, et cetera,
+103:10 are reasonable or not given
+the external circumstances.
+103:14 It can even measure or is associated with
+103:18 our understanding of what are
+called arterial baroreceptors.
+103:21 These are blood pressure sensors.
+103:23 So believe or not, when you
+know your pulse rate increases
+103:26 or you feel like you're stressed out,
+103:28 your arterial baroreceptors
+are sending a signal
+103:30 to your insular cortex and
+your insular cortex is saying,
+103:33 wow, like I'm really stressed out,
+103:34 my blood pressure is up, right?
+103:35 You don't actually have to
+measure your blood pressure
+103:37 with a cuff, your insular
+is doing it for you.
+103:39 It's not getting a quantitative readout,
+103:42 but it's getting a qualitative readout.
+103:44 The main effect of inhibiting
+or reducing the activity
+103:47 of the insular was that the intensity
+103:52 of an outside world
+experience led to a range
+103:56 of different internal effects.
+103:59 In other words, for most people
+104:02 a mild shock would induce a
+mild increase in heart rate,
+104:06 a mild increase in blood pressure.
+104:07 Whereas an intense shock to the skin
+104:10 would lead to a big increase in heart rate
+104:12 and a big increase in blood pressure.
+104:15 Turns out the insular is
+important for establishing
+104:18 that match of intensity.
+104:21 And when the insular is inhibited,
+104:23 what ends up happening
+is that a mild shock
+104:27 can create a big increase
+in blood pressure.
+104:29 And that can be maintained
+such that anything
+104:31 that's paired with that shock like a bell,
+104:34 or a tone would lead to a big
+increase in blood pressure.
+104:38 You've probably seen examples
+of this in the real world.
+104:41 Maybe this is even you.
+104:42 Some people are very jumpy in response
+104:45 to just even small changes
+in their environment.
+104:47 So if somebody is working and you walk in
+104:49 and you say, "Hello."
+104:50 And they'll go, they're jumpy.
+104:52 They have a low threshold to a
+big anxiety or fear response.
+104:57 Other people are really calm.
+104:59 I recall my bulldog,
+unfortunately passed away,
+105:01 but before he passed away,
+105:03 if you walked in the room
+and he said, "Hey, Costello."
+105:06 He might turn his eyes in your direction.
+105:09 He had a very high threshold to respond.
+105:11 He was pretty low anxiety animal.
+105:14 A lot of people are like that.
+105:15 You'd come up behind
+someone you say, "Hello."
+105:18 And they just turn around real slow,
+105:20 or they might just turn
+around at normal speeds
+105:22 and say, "Hello."
+105:23 Whereas other people
+jump out of their seat.
+105:25 The insular seems to be
+involved in calibrating
+105:27 how big or how high amplitude
+105:31 a given physiological response is.
+105:33 So it's pairing the internal landscape
+105:36 with the external world.
+105:38 And this might seem
+like just a mechanistic,
+105:40 but non-actionable point.
+105:42 But what you'll see from the next study
+105:44 that I'm going to describe
+is that recalibrating
+105:47 the relationship between outside events
+105:50 and internal responses,
+105:52 which is the job of the
+insular is actually something
+105:55 that's under our control.
+105:56 And through a very simple,
+very short protocol,
+106:00 we can actually recalibrate
+that system so much so
+106:04 that we can potentially reduce the amount
+106:07 of fear and trauma that we experience,
+106:09 in response to a memory
+or to a real event.
+106:12 And the entire process
+can occur very quickly.
+106:15 So I'm really excited to tell
+you about this next study
+106:18 for a number of reasons.
+106:19 First of all, it's extremely recent.
+106:20 Second of all, it's very well grounded
+106:23 in our current understanding
+of the mechanisms of stress,
+106:26 trauma and PTSD and unlearning
+of stress, trauma and PTSD.
+106:31 And third, it points to
+a actionable protocol
+106:36 that while certainly is
+not the only approach
+106:39 that I think people could or should take
+106:41 for fear, trauma and PTSD.
+106:45 Is one that I think we are
+going to see implemented
+106:48 into the clinical setting very soon
+106:50 if it's not happening already.
+106:53 Now, there's a fourth reason
+I'm very interested in it,
+106:56 which is that my lab works on stress,
+106:57 stress-relief and tools for managing sleep
+107:01 and improving focus, et cetera.
+107:03 And one of the hallmarks of the studies
+107:05 we've been doing lately is
+very brief five minute a day
+107:10 interventions of the sort that was used
+107:13 in this particular study.
+107:14 Although I should emphasize,
+107:15 I had nothing to do with
+this particular study.
+107:17 Now this particular study was carried out
+107:19 in an animal model in mice.
+107:21 The work in my laboratory
+focuses on human subjects.
+107:24 But the similarities of the stress system
+107:27 at least at the level that
+it was explored in this study
+107:30 I think have great relevance
+107:31 maybe even direct relevance to humans.
+107:35 So the title of this study is,
+107:36 Repeated exposure with
+short-term behavioral stress
+107:39 resolves pre-existing stress-induced
+107:42 depressive-like behavior in mice.
+107:44 Again, this study was in mice.
+107:46 And basically what they did
+is they stressed out mice,
+107:50 got them depressed, and you
+actually can do that in a mouse
+107:54 using a restraint protocol.
+107:55 And that's a long lasting
+restraint protocol,
+107:58 a 15 minutes or more.
+107:59 Mice Don't like it,
+you do it often enough.
+108:02 They stop working so hard in their life,
+108:05 in their mouse life to
+gain food, to gain mates.
+108:09 They show depressive symptoms
+in a number of levels.
+108:11 They show elevated glucocorticoids.
+108:12 You see the same thing in humans, Okay?
+108:14 Chronic stress in humans
+lasting weeks or more
+108:18 does the same exact thing.
+108:20 So again, a very close match here in terms
+108:22 of mechanism overall.
+108:23 And then what they did was a
+very counterintuitive thing.
+108:27 Rather than give these
+animals stress relief
+108:32 at the level of reducing their anxiety
+108:34 with Benzodiazepines,
+108:36 or giving them a nice
+little mouse vacation,
+108:38 or enriched environment.
+108:41 Things that have been done
+in a lot of previous studies.
+108:43 What they did is they subjected
+them to five minutes a day
+108:46 of intense stress, but
+only five minutes a day.
+108:50 And what they found was miraculously,
+108:53 but also very convincingly.
+108:55 Daily short bouts of intense
+stress actually undid,
+108:60 reversed the effects of chronic stress.
+109:03 And it did this at the
+level of glucocorticoids,
+109:05 of hormones, of neurotransmitters
+109:07 and a number of other
+different mechanisms.
+109:09 Now, I find this very exciting
+for a number of reasons
+109:12 but in particular, because my
+laboratory in collaboration
+109:15 with David Spiegel laboratory,
+109:17 our associate chair of
+psychiatry at Stanford.
+109:19 Been exploring how five minute
+a day respiration protocols
+109:23 can alleviate stress.
+109:24 And while those data
+are not yet published,
+109:27 they are at the stage
+where I'm comfortable
+109:29 talking about them.
+109:30 And we are seeing some very impressive
+109:32 and significant effects
+on stress reduction
+109:35 not just from respiration
+protocols that allow people
+109:38 to calm themselves but
+also respiration protocols
+109:42 that bring people into a heightened state
+109:43 of autonomic sympathetic
+arousal, AKA stress.
+109:48 As my colleague, Dr. David Spiegel,
+109:51 he's an MD psychiatrist and PhD.
+109:54 Likes to say, "When it comes
+to trauma, anxiety and PTSD,
+109:60 and the treatment of
+trauma, anxiety, and PTSD,
+110:02 it's not just the state that
+you are in or that you go into.
+110:06 It's how you got there and
+whether or not you had anything
+110:10 to do with it."
+110:11 And this brings us right back to those
+110:13 top-down mechanisms and the narrative
+110:15 around what we are
+experiencing internally.
+110:17 So let's zoom out and I'll
+explain how this works
+110:20 and what to do about it.
+110:22 We have this brain structure
+called the insular.
+110:24 We talked about the
+insular a few minutes ago.
+110:26 The insular is calibrating
+how we feel internally
+110:29 versus what's going on externally.
+110:31 It's involved in setting whether or not
+110:34 what we are feeling is appropriate
+given what's happening.
+110:39 We have a system that can
+generate threat responses.
+110:43 And in the case of trauma,
+PTSD, and extreme stress,
+110:46 chronic stress, that system gets ramped up
+110:48 so that it takes very little,
+maybe even just a memory
+110:50 or maybe even an association
+that we're not even aware of,
+110:54 our location trigger something,
+we're not even aware of it.
+110:56 And we start experiencing
+that symptomology.
+110:59 How do we recalibrate the system?
+111:01 Well, most of the approaches
+that are out there
+111:04 involving drug treatments,
+111:05 typical drug treatments would
+involve suppressing the level
+111:10 of internal arousal.
+111:11 Just trying to bring that down.
+111:13 Now, some of those drug treatments work.
+111:15 But oftentimes they don't.
+111:16 And if you think about it,
+111:18 it's probably not
+surprising that they don't
+111:20 because by taking a drug
+111:22 that just lowers your anxiety overall
+111:26 you're creating a different
+sort of miscalibration
+111:30 of the system.
+111:32 So what we've been doing in human subjects
+111:35 is having them do either breathing
+protocols that calm them,
+111:38 and I'll explain what that is in a moment,
+111:40 or doing breathing protocols that increase
+111:42 their level of autonomic arousal
+111:44 and seeing how that impacts their response
+111:47 to stress overall not just
+during that particular
+111:49 breathing protocol.
+111:51 So the calming protocol that we use
+111:53 involves these physiological size.
+111:55 I've talked about these
+previously on the podcast
+111:57 and elsewhere but if you
+just need a reminder,
+111:60 if you haven't heard about it.
+112:01 There's a pattern of breathing
+that we all do in sleep.
+112:03 When our carbon dioxide
+levels in our bloodstream
+112:05 get too high.
+112:06 And we do this when we get claustrophobic,
+112:08 meaning we do it reflexively.
+112:09 And that's a double
+inhale through the nose
+112:11 followed by a long exhale.
+112:12 So it's,
+112:14 And yes, the inhales
+should be through the nose
+112:16 and yes, the exhales should be done
+112:18 through the mouth, ideally.
+112:19 So it's a big filling of the
+lungs through two breaths
+112:22 back to back.
+112:24 Inhales.
+112:26 Even if you could only
+sneak in a little air
+112:27 on that second one,
+112:28 no talking to if you're
+going to do it right.
+112:30 And then a long exhale,
+112:31 which allows you to offload
+a lot of carbon dioxide
+112:33 in the exhale.
+112:34 And we have people doing that in real time
+112:38 anytime they experienced stress
+112:39 but the particular breathing protocol
+112:41 that we've been giving human subjects
+112:43 is for them to do the repeated...
+112:46 What we call cyclic sign.
+112:47 So double inhale, exhale,
+double inhale, exhale,
+112:49 double inhale, exhale
+repeatedly for five minutes.
+112:52 Which is actually a pretty
+long time to repeat that.
+112:53 But you can do it pretty
+slowly and people report
+112:56 and the data point to the
+fact that it's very calming.
+112:59 People feel more relaxed afterwards
+113:01 and that relaxation wicks
+out into other aspects
+113:05 of their life.
+113:06 Now, we did not look at stress
+and trauma in that condition.
+113:08 We also have another
+condition where people do
+113:10 what's called cyclic hyperventilation,
+113:12 which is very different and
+creates a very different
+113:15 internal state and is somewhat stressful.
+113:19 It's five minutes a day of stress
+113:21 much like the study that I just described.
+113:24 And involves basically doing this,
+113:27 what I'll do in a moment for five minutes
+113:30 which is hyperventilating.
+113:31 Which is,
+113:36 But not continuously for the five minutes
+113:39 because many people would pass out
+113:41 or feel extremely uncomfortable.
+113:42 It involves inhale,
+exhale, inhale, exhale,
+113:45 very deep inhale through the
+nose, exhale through the mouth.
+113:47 And then every 25 or 30 breaths
+or so doing a full exhale
+113:51 and holding one's breath, lungs empty
+113:53 for about 25, maybe 30,
+maybe even 60 seconds.
+113:57 And then continuing
+until five minutes is up.
+114:00 Subjects report and our
+data indicate that people
+114:03 feel a heightened level
+of autonomic arousal.
+114:06 In fact, I can feel it right now
+114:08 even from a very brief
+cyclic hyperventilation about
+114:11 I just did.
+114:12 You feel a heating up, you feel a...
+114:15 Some people will perspire,
+some people get wide-eyed,
+114:17 some people feel agitated.
+114:18 That's Adrenaline being
+released into your system.
+114:21 Now I'm not suggesting
+everyone run out and do this.
+114:23 And if you have a
+predisposition to panic attack
+114:25 or anxiety attacks please
+don't do this because
+114:28 it is very stimulating
+114:29 and can trigger those sorts of attacks.
+114:31 But this five minute a day protocol
+114:35 of cyclic hyperventilation
+does lead to big increases
+114:38 in autonomic arousal.
+114:39 So it's "Stressful" but to bring us back
+114:42 to my colleague, David Spiegel's quote.
+114:45 It really was him that said it, not me.
+114:47 It's not just about the
+state that you're in.
+114:49 It's about the state that
+you're in plus how you got there
+114:52 and whether or not you
+directed entry into that state.
+114:56 And that point one directs
+their own entry into a state
+115:01 deliberately is really key.
+115:03 And I think has an important
+implications for whether or not
+115:08 their stress relief and fear
+relief and trauma relief
+115:11 from bringing oneself into a state
+115:13 of increased autonomic arousal.
+115:15 Why?
+115:15 Because of the way that that
+fear and trauma circuitry
+115:19 is organized.
+115:20 If you recall, it's got these components
+115:22 of how external events can trigger
+115:24 an internal stress
+response and fear response
+115:26 and trauma response.
+115:28 But there's that top-down
+prefrontal component
+115:31 that can inhibit certain
+aspects of that fear
+115:36 and threat circuitry.
+115:38 Now, earlier we were talking about
+115:40 that prefrontal circuit being
+engaged through narrative,
+115:44 through self-directed
+deliberate narrative.
+115:47 It's the person deliberately
+retelling the story?
+115:50 Here we're talking about
+a deliberate reactivation
+115:53 of the sensations in the body.
+115:56 So where I think this is all going,
+115:58 meaning where my laboratory
+and the Spiegel laboratory
+116:00 and other laboratories
+out there are taking this.
+116:03 Is you can imagine a very
+brief five minutes a day,
+116:08 two weeks was the time that they did this
+116:10 for five minutes a day for two weeks.
+116:12 Intervention in which people,
+116:14 with the support of a
+clinician we would hope,
+116:17 would deliberately induce
+a physiological state
+116:20 that's very stressful, right?
+116:22 Not shying away from the stress response
+116:24 but increasing their own
+stress response deliberately.
+116:27 And maybe in conjunction
+with recounting the traumatic
+116:31 or fearful circumstance.
+116:33 This is far and away different
+116:35 than the kind of state of mind and body
+116:37 that would come about
+116:38 in a Ketamine-assisted trauma
+induced psychotherapy session,
+116:41 or a MDMA-assisted trauma
+psychotherapy session.
+116:46 Or in a purely narrative
+based psychotherapy session
+116:51 aimed at alleviating fear or trauma.
+116:54 The reason I like these sorts
+of interventions is that,
+116:56 A, they are very low cost
+or even zero cost, right?
+116:59 One you could imagine
+doing this while journaling
+117:03 or while recounting a
+particular experience.
+117:06 Again, they're very
+compact five minutes a day
+117:09 for two weeks is what was done
+117:11 in this particular mouse study.
+117:12 We don't know if that translates directly
+117:14 to the human study or not.
+117:16 What was interesting is that if they use
+117:18 the longer daily bouts of
+stress, like 15 minutes a day,
+117:22 that actually exacerbated the trauma
+117:25 and exacerbated the fear.
+117:27 So one has to be very careful.
+117:29 Stress and deliberate entry into stress
+117:33 and self stressing are very potent tools.
+117:35 They're very sharp blades
+that it does appear
+117:38 or it's likely can help
+alleviate trauma and fear.
+117:43 But how long to do this?
+117:45 Exactly what the protocol should be
+117:47 is still something that
+needs to be cultivated.
+117:49 I know there are going to
+be people out there that
+117:51 that nonetheless are going
+to want to experiment
+117:53 with some of this.
+117:54 I will say that I do not think it matters
+117:58 how one gets into that stressed state
+118:01 provided it as self-directed
+118:04 and that therefore could be cold shower.
+118:08 It could be ice bath.
+118:09 It could be anything
+that induces an acute,
+118:12 meaning a sudden onset of
+Adrenaline and is self-directed
+118:18 that's really the key feature here.
+118:20 So I'm very excited about these data
+118:22 both the five minute intervention data
+118:23 from the animal study.
+118:25 The work that's ongoing in my laboratory
+118:26 and Dr. Spiegel's laboratory,
+118:28 and the work that's being
+done on the insular.
+118:30 Because I think what
+we're starting to see now
+118:32 is a picture of fear and trauma and PTSD
+118:36 that has the sensory component,
+118:38 what's happening in the world around us.
+118:40 This internal interoceptive component,
+118:43 how appropriate are the signals
+118:45 that are occurring in my body?
+118:46 I mean, let's face it.
+118:47 If you almost get hit by
+a car and your heart rate
+118:48 is 140 beats per second.
+118:50 And that lasts for a little
+while and you're stressed out,
+118:52 you don't get the best night's
+sleep, that's pretty normal.
+118:55 That means you have a healthy fear system.
+118:57 If that persists and you're
+dealing with a lot of issues
+118:60 a week later, six weeks
+later, two years later.
+119:02 Then it's moved into the
+realm of trauma and PTSD.
+119:06 So we need to always
+be taking into account
+119:09 the different components of the circuitry.
+119:11 I do think that deliberate
+self-directed entry
+119:14 into these short bouts of stress
+119:16 is a very promising approach.
+119:17 And it's one that if people
+are going to experiment
+119:20 I just again, want to
+caution people with anxiety
+119:22 or panic disorders be very
+cautious, probably don't do it.
+119:25 Ideally you would do this
+in conjunction with support
+119:28 from a clinician.
+119:30 But I'm also aware that there
+are a lot of people out there
+119:32 that are dealing with trauma
+119:33 and dealing with post-traumatic
+stress of various kinds.
+119:37 And that they're desperate for various
+119:40 self directed intervention approaches.
+119:42 So just very briefly, I want to
+touch on some of the lifestyle
+119:45 and supplementation factors
+that can impact things
+119:49 like fear and trauma and
+getting over fear and trauma.
+119:53 To make a long story short.
+119:55 There are many things that
+we all can and should do
+119:58 to support our overall
+mental and physical health.
+120:01 And these are the foundational elements
+120:03 of quality nutrition.
+120:05 What that means to you?
+120:07 Quality sleep on a regular basis,
+120:09 ample sleep on a regular basis.
+120:10 We have an episode on how
+to master sleep in bed.
+120:14 We have four episodes that
+you can go to hubermanlab.com
+120:16 or elsewhere and scroll down
+120:18 and you can find those episodes
+in order to get your sleep
+120:22 really dialed in as they say.
+120:24 If you're sleeping regularly
+and for sufficient duration,
+120:28 all of the systems of your fear circuitry
+120:32 are going to function better.
+120:33 Mainly because the
+autonomic nervous system
+120:35 becomes very dysregulated
+120:37 when we are not getting good
+sleep on a regular basis.
+120:42 Dysregulated means that out of nowhere
+120:46 we can have a higher propensity
+120:48 to have sympathetic activation
+120:50 or we can feel really tired and wired.
+120:52 That seesaw that I described
+earlier of alertness
+120:54 and calmness of sympathetic
+and parasympathetic.
+120:57 In that analogy we can imagine that seesaw
+120:60 has a hinge and that hinge
+can neither be too tight
+121:03 nor too loose.
+121:04 If it's too tight,
+121:05 you can get locked into
+chronic activation of alertness
+121:08 or chronic fatigue.
+121:10 If it's too loose, you're
+bouncing all over the place
+121:12 and you might be [indistinct]
+tired and wired one moment
+121:14 and then really hyper alert.
+121:17 Sleep resets that balance
+and resets that hinge
+121:20 to the appropriate tightness, if you will.
+121:23 So that all these circuits
+121:25 and not just the circuits related to fear
+121:28 but also the circuits
+related to cognition,
+121:29 clear thinking to be able to spell out
+121:32 very clear detailed narratives,
+121:34 to feel like you are in control.
+121:35 You are deliberately bringing
+yourself into these protocols
+121:38 if that's what you intend to use.
+121:39 All of that functions much better
+121:41 when you're sleeping well and eating well.
+121:43 We talked about social connection.
+121:45 Those are all indirect
+supports of trauma relief
+121:49 and of getting over fear
+but they are essentia, okay?
+121:51 I think of them sort of like the tide.
+121:54 When the tide is high enough
+a boat can leave harbor.
+121:57 And if the tide is not high enough,
+121:59 then that boat is going
+to be stranded on shore.
+122:02 And in this analogy,
+122:03 the boat stranded on shore is your attempt
+122:06 or anybody's attempt to try
+and work through something.
+122:08 Very hard to do when we're sleep deprived,
+122:10 very hard to do when we're not fed enough
+122:13 or fed the proper foods for you.
+122:16 And that's a highly individual thing.
+122:17 And social connection as
+we talked about earlier,
+122:20 creates a general sense
+of support for the ability
+122:23 to move through things.
+122:24 But also chemical support at the level
+122:26 of suppressing Tachykinin, okay?
+122:27 So those foundational
+elements are absolutely key,
+122:30 but they are indirect.
+122:31 I just want to briefly
+mention a few of the things
+122:34 that some people find great benefit from
+122:37 in the supplementation realm
+as it relates to anxiety,
+122:42 stress, fear and PTSD.
+122:44 But I want to point out that again,
+122:46 these are somewhat
+indirect in their support
+122:48 and most of them focus on
+reducing anxiety overall.
+122:53 The two that I want to focus
+on are two that I've never
+122:56 talked about on this podcast before
+122:58 because I've done
+podcasts before on stress
+123:00 and managing stress in
+the kind of shorter term.
+123:03 So we've talked about Ashwagandha
+in a previous podcast,
+123:05 check out the podcast on stress,
+123:08 if you're interested in
+how that might be relevant
+123:11 as well as other tools.
+123:12 But the two are interesting ones.
+123:16 The first one is Saffron of all things.
+123:19 But there are 12 studies,
+believe it or not.
+123:22 That orally ingested
+Saffron at 30 milligrams
+123:26 seems to be a reliable
+dose for reducing anxiety
+123:29 on the standard inventories.
+123:30 The Hamilton Anxiety Rating Scale,
+123:32 for those of you that want to know.
+123:33 And these are significant effects.
+123:35 And these were carried out in
+both male and female subjects.
+123:38 Here I'm only referring to human studies.
+123:41 Several of these were
+double-blind studies.
+123:43 There's a meta analysis
+of the positive effects.
+123:46 Meaning anxiolytic affects,
+123:49 anxiety reducing effects that
+is of things like Saffron.
+123:53 Definitely have to check with your doctor
+123:55 and make sure it's right for you.
+123:56 But they're fairly impressive effects
+123:58 when you really think about it
+123:60 given that these are legal
+over the counter substances.
+124:03 Again, check with a doctor.
+124:04 The other one is a Inositol.
+124:07 Inositol has been shown to
+create a very notable decrease
+124:12 in anxiety symptoms.
+124:13 It's a fairly high dose that's
+used but believe it or not,
+124:17 the potency of this
+effect is on par with many
+124:20 of the prescription antidepressants.
+124:22 That's pretty impressive.
+124:24 These studies again are
+double-blind studies
+124:26 that all showed decreases in anxiety.
+124:30 These were done in males and females.
+124:32 The age range is very broad,
+124:33 which is great 18 all the way up to 64
+124:36 across the studies that I at.
+124:38 One of the more important things is that
+124:41 the dosages are quite
+high 18 grams of Inositol
+124:44 taken for a full month.
+124:46 And it does take some
+time for these symptoms
+124:49 of anxiety to be improved.
+124:52 The low dose range was
+about 12 grams of Inositol,
+124:55 so as high as 18 as low as 12 grams.
+124:59 But then again, pretty impressive results
+125:01 considering that these
+are over the counter
+125:04 supplement compounds.
+125:06 There's even some evidence,
+I should just mention
+125:08 that the Inositol is
+also used for things like
+125:10 obsessive-compulsive disorder.
+125:12 We will do a full episode
+on OCD in the future,
+125:15 you can count on that.
+125:16 But in the meantime, Inositol does seem
+125:19 to have some positive effects on anxiety.
+125:23 And therefore it might
+provide a kind of supportive
+125:26 indirect effect for people that are trying
+125:28 to work through trauma and PTSD.
+125:31 Now, the question is
+when would you take it?
+125:33 Well, by the logic of
+what we spelled out today,
+125:36 you probably would not want
+to take it during a session
+125:40 or prior to a session where
+you were trying to amplify
+125:44 the intensity of an
+experience and the recounting
+125:46 of an experience in efforts to eventually
+125:49 extinguish that experience, right?
+125:50 Because if you put a drug
+or a compound of any kind
+125:53 prescription drug or
+supplement or any kind
+125:56 into your system you are
+essentially short-circuiting
+126:00 the extinguishing effect, right?
+126:04 So you could imagine doing
+this outside of that session
+126:06 as a way to kind of bring your system
+126:08 back to baseline, perhaps.
+126:10 So if you're going to
+use these sorts of things
+126:11 you want to think about them logically.
+126:13 And this also really
+points to the fact that
+126:15 many of the things that
+people are doing out there
+126:16 to self-medicate over use of alcohol
+126:19 or other substances to
+try and calm themselves
+126:21 because they have fear, anxiety and PTSD
+126:23 are actually driving that
+fear, anxiety and PTSD
+126:27 deeper into their system.
+126:28 Or at least is not allowing
+it to relieve itself
+126:30 through any attempts to recount or replay
+126:33 and using these top-down
+narrative circuits
+126:35 or other approaches.
+126:37 And the last compound I want to mention
+126:38 is a particularly interesting one,
+126:40 because it's neither an anxiolytic,
+126:42 nor is it something that increases
+126:45 overall levels of stress and alertness.
+126:48 But it has some kind of MDMA
+ish light contour to it.
+126:53 It does not produce as far as we know,
+126:56 the same mental effects or
+physical effects as MDMA
+126:60 by any stretch but that's...
+127:02 The substance I'm referring
+to rather is Kava.
+127:05 Kava has been shown in eight
+studies to have a very potent
+127:10 effect on reducing anxiety.
+127:12 But what's interesting about
+kava is that kava functions
+127:16 by increasing GABA,
+127:17 this inhibitory
+neurotransmitter in the brain.
+127:19 Remember GABA is the
+inhibitory neurotransmitter
+127:22 that is used, that's
+employed by the very neurons
+127:25 in the prefrontal cortex
+that serve to inhibit
+127:28 the threat reflex.
+127:31 So it seems to increase GABA,
+127:33 but it also increases Dopamine.
+127:36 And that's a somewhat unusual compound.
+127:38 I'm not aware of many compounds
+that simultaneously increase
+127:41 GABA and increase Dopamine.
+127:43 And as you recall, that
+threat reflex has outputs
+127:45 that tap into the Dopamine system.
+127:47 Now that's a big leap
+to go from a compound
+127:51 that increases GABA and Dopamine
+127:52 and look at a circuit spelled out on paper
+127:54 in front of us and say,
+127:55 "Oh, there's GABA and
+Dopamine in this circuit
+127:57 and therefore this is a
+good compound to take."
+127:59 But the effects of Kava in human studies
+128:02 are pretty interesting
+as it relates to anxiety,
+128:06 stress, PTSD and fear.
+128:09 I'm not going to summarize
+all of these because
+128:11 there are eight studies that I'm aware of.
+128:14 But I'll just mention, again,
+128:15 these are double blind studies.
+128:16 So the trial design is solid.
+128:17 The age ranges are anywhere from 18 to 64
+128:20 which is a nice broad age range.
+128:22 The number of subjects is
+quite high both men and women.
+128:27 No signs of hepatotoxic signal
+so meaning liver toxicity,
+128:32 although of course,
+check with your doctor.
+128:34 But what was interesting
+is that after a period
+128:37 of about three weeks of treatment
+128:39 with anywhere from 150 milligrams
+128:42 of what are called active
+kava lactones, okay?
+128:47 So there are dosages
+that relate to that kava.
+128:49 So a hundred milligrams of extract of Kava
+128:51 is a kind of a reasonable
+typical dose in these studies.
+128:54 But that spells out to a
+certain amount of Kava lactone.
+128:58 So you have to kind of boil down
+129:00 to what is the appropriate dosage.
+129:03 And it turns out it's extremely broad.
+129:05 You'll see evidence of 50 milligrams,
+129:07 you'll see evidence of 300 milligrams,
+129:08 is kind of all over the place.
+129:10 But each of these studies
+alone and together
+129:13 point to the fact that
+Kava does seem to produce
+129:16 a very potent anxiolytic and
+general kind of improvement
+129:21 in depressive symptoms and
+reduction in generalized anxiety
+129:26 across the board.
+129:27 So it's an interesting compound.
+129:28 I've never actually tried
+any of the compounds
+129:30 I just mentioned.
+129:32 Kava, Saffron or Inositol.
+129:36 So I can't report on them personally.
+129:38 I just know that a number
+of listeners of this podcast
+129:41 are interested in supplements
+129:43 and legal over the counter
+approaches to their biology
+129:46 and psychology.
+129:47 And so that's why I mentioned them.
+129:48 Those were the three for which I found
+129:50 the most convincing evidence
+129:51 and the largest bulk of evidence.
+129:53 So if you're interested in exploring those
+129:55 proceed with caution but they
+do seem quite interesting.
+129:59 So today we've reviewed a
+large amount of information
+130:01 about the biology of pathways
+in the brain and body
+130:05 that underlie the fear response.
+130:07 And they give rise to chronic fear
+130:09 and in some cases to trauma and PTSD.
+130:13 We also touched on a large
+variety of approaches
+130:16 to dealing with fear, trauma and PTSD
+130:20 that currently exist in the
+clinical landscape out there.
+130:24 I also touch on some
+of the emerging themes,
+130:26 for instance, this short five minute a day
+130:29 deliberate self-directed
+stress of any kind
+130:33 through respiration or other approaches
+130:35 of increasing Adrenaline.
+130:36 As an approach that might be viable,
+130:39 I should emphasize might,
+130:40 be viable for enhancing the speed
+130:43 or the potency of
+treatments to reduce fear
+130:48 or eliminate trauma.
+130:50 Most important I believe is to understand
+130:52 and really think about
+the logical structure
+130:54 of the circuits that
+underlie fear and PTSD.
+130:58 Because in doing that
+each of us, all of us,
+131:01 can think about what sorts
+of treatments and approaches
+131:03 make the most sense for them.
+131:05 I also hope that it will help people
+131:07 lean into certain practices
+involving re-exposure,
+131:12 provided that's done in
+a supportive environment.
+131:14 Re-exposure to a given traumatic event
+131:17 in an attempt to extinguish that.
+131:19 Obviously you want to do that safely,
+131:20 meaning psychologically
+safely and physically safely.
+131:23 There are great practitioners out there
+131:26 that can help you with that work.
+131:28 There are also a number
+of people out there
+131:30 I am certain that are
+carrying certain traumas
+131:33 or certain fears that they
+would like to alleviate
+131:35 that are not in the
+extreme clinical realm.
+131:38 And that's the reason why I
+touched on a number of things
+131:41 including some self-directed practices
+131:43 that might be useful and
+reasonable for them to explore.
+131:46 I realize we covered a
+lot of information today.
+131:48 If you're enjoying and are
+learning from this podcast
+131:50 and you're not traumatized
+131:52 by the amount of information covered,
+131:53 please subscribe to our YouTube channel.
+131:55 That's a terrific zero
+cost way to support us.
+131:58 In addition, please subscribe
+to the podcast on apple
+132:00 and Spotify.
+132:01 And on apple, you have the opportunity
+132:03 to leave us up to a five star review.
+132:05 If you have suggestions of guests
+132:07 you'd like us to host on the podcast
+132:08 or you have topics that
+you'd like us to cover.
+132:10 Please put that in the
+comment section on YouTube.
+132:13 Also, please check out the
+sponsors that we mentioned
+132:15 at the beginning of this episode.
+132:17 That's a terrific way to support us.
+132:19 We also have a Patreon, it's
+patreon.com/andrewhuberman.
+132:23 And there you can support this podcast
+132:25 at any level that you like.
+132:27 On this podcast episode
+132:28 and in many previous podcast episodes,
+132:30 I describe supplements.
+132:31 While supplements aren't necessary
+132:33 and perhaps aren't right for everybody
+132:35 many people derive great
+benefit from supplements.
+132:38 It is important however,
+132:39 that if you're going to use supplements
+132:40 that they be a very high quality
+132:42 and that you can trust that
+the amounts of supplement
+132:45 listed on the supplement bottle
+132:46 are actually what's
+contained in the bottle.
+132:48 That's a serious issue with a
+lot of supplements out there.
+132:50 For that reason, we partnered
+with Thorne, T-H-O-R-E.
+132:53 Because Thorne has the
+highest levels of stringency
+132:56 with respect to the quality
+of their supplements
+132:58 and the amounts of the
+supplements listed on the bottle
+133:01 are actually what's are
+contained in the bottle.
+133:03 They've partnered with
+all the major sports teams
+133:05 as well as the Mayo Clinic.
+133:06 So we have a very high degree
+of trust with Thorne products.
+133:09 If you want to see the Thorne products
+133:10 that I take you can go
+to Thorne, T-H-O-R-N-E,
+133:13 .com/u/huberman.
+133:16 And there you can see the
+supplements that I take.
+133:18 You can get 20% off any
+of those supplements.
+133:20 And if you navigate deeper
+into the Thorne site,
+133:23 through that portal,
+thorne.com/u/huberman,
+133:27 you can also get 20% off
+any of the other supplements
+133:30 that Thorne makes.
+133:31 If you're not already
+following Huberman Lab
+133:33 on Twitter and Instagram,
+133:35 there I do short neuroscience tutorials.
+133:37 I offer a lot of tools
+oftentimes that don't overlap
+133:40 with the content of the podcast.
+133:42 And last but not least,
+133:43 thank you for your interest in science.

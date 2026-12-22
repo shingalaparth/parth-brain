@@ -1,0 +1,5900 @@
+00:00 ANDREW HUBERMAN: Welcome to
+the Huberman Lab podcast,
+00:02 where we discuss science
+and science-based tools
+00:05 for everyday life.
+00:09 I'm Andrew Huberman,
+and I'm a professor
+00:11 of neurobiology
+and ophthalmology
+00:13 at Stanford School of Medicine.
+00:15 Today, my guest is Dr.
+Robin Carhart-Harris.
+00:18 Dr. Carhart-Harris is a
+distinguished professor
+00:20 of neurology and psychiatry
+at the University
+00:23 of California, San Francisco.
+00:25 He is one of the
+leading researchers
+00:26 in the field of psychedelics
+and how they change
+00:29 neural circuitry in the brain.
+00:30 His laboratory is responsible
+for understanding,
+00:33 for instance, how
+psilocybin, also sometimes
+00:35 referred to as magic
+mushrooms change
+00:38 neural circuitry in the
+brain, such that new ideas
+00:40 and new forms of learning occur.
+00:43 His laboratory is also
+responsible for carrying out
+00:45 various clinical
+trials, some of which
+00:47 have demonstrated that
+appropriate dosages
+00:49 of psilocybin can alleviate
+major depression in more
+00:52 than 67% of people
+that take the drug.
+00:55 Now, this is not to say
+that everybody should take
+00:57 psilocybin, and today's
+discussion describes both
+01:00 the clinical trials and why
+treatments with psychedelics
+01:03 in some cases work
+and in some cases
+01:05 do not work in order to
+treat major depression.
+01:07 As well as discussions around
+psilocybin, lysogenic acid
+01:11 diethylamide,
+sometimes also referred
+01:12 to as LSD, as well as DMT.
+01:15 And how these change the brain,
+and how those brain changes
+01:19 can relate to changes
+in mental health,
+01:21 as it relates to depression and
+other psychiatric challenges,
+01:24 as well as how psychedelics
+are being applied
+01:26 in order to change neural
+circuitry for sake of expanding
+01:29 different aspects
+of the human mind,
+01:31 including creativity,
+intelligence, and much more.
+01:34 During today's discussion
+Dr. Carhart-Harris
+01:36 teaches us about the history of
+the study of psychedelics, as
+01:40 well as how the legislature,
+that is the laws surrounding
+01:43 psychedelics, are evolving
+in the United States
+01:45 and elsewhere for the
+use of psychedelics
+01:48 to treat psychiatric challenges.
+01:49 By the end of
+today's discussion,
+01:51 you will have a
+thorough understanding
+01:52 of how psychedelics work.
+01:54 Both in the short-term during
+the actual journey or trip.
+01:57 In fact, much of my discussion
+today with Dr. Carhart-Harris
+01:60 talks about the
+different aspects
+02:01 of the psychedelic
+journey and how those
+02:03 relate to therapeutic outcomes.
+02:05 And, of course, by the
+end of today's discussion,
+02:07 you will also understand
+the long-term effects
+02:09 of psychedelics, that
+is, how they can actually
+02:11 rewire the brain.
+02:13 Before we begin, I'd
+like to emphasize
+02:14 that this podcast is separate
+from my teaching and research
+02:17 roles at Stanford.
+02:18 It is, however, part
+of my desire and effort
+02:20 to bring zero cost to
+consumer information
+02:22 about science and
+science-related tools
+02:24 to the general public.
+02:25 In keeping with
+that theme, I'd like
+02:26 to thank the sponsors
+of today's podcast.
+02:29 Our first sponsor
+is Eight Sleep.
+02:31 Eight Sleep makes smart mattress
+covers with cooling, heating,
+02:34 and sleep tracking capacity.
+02:36 I've talked many times
+before on this podcast
+02:38 about the fact that
+sleep is the foundation
+02:40 of mental health, physical
+health, and performance.
+02:42 One absolutely critical variable
+to getting excellent sleep
+02:45 is the temperature of
+your sleeping environment.
+02:47 That is, in order to fall and
+stay deeply asleep at night,
+02:50 your body temperature
+needs to actually drop
+02:52 by about 1 to 3 degrees.
+02:53 And in order to wake
+up in the morning
+02:55 feeling refreshed and
+alert, your body temperature
+02:57 has to increase by
+about 1 to 3 degrees.
+02:59 There are a lot
+of ways to control
+03:01 the temperature of your
+sleeping environment,
+03:02 but one of the best
+ways is to control
+03:04 the temperature of
+your actual mattress--
+03:06 the surface that
+you're sleeping on.
+03:07 With Eight Sleep, you
+can do this very easily.
+03:09 There's a
+simple-to-use app where
+03:11 you can program in the
+temperature of your mattress
+03:13 across the night.
+03:14 So you can make it slightly cool
+at the beginning of the night,
+03:16 getting cooler, putting you
+into deep sleep, and then
+03:18 rapid eye movement sleep.
+03:20 And all of that, in terms
+of its impact on your sleep,
+03:23 can be tracked
+within the same app.
+03:24 I've been sleeping on
+an Eight Sleep mattress
+03:26 cover for more
+than two years now,
+03:28 and it has completely
+transformed my sleep.
+03:29 If you'd like to
+try Eight Sleep,
+03:31 you can go to
+eightsleep.com/huberman
+03:33 for their exclusive Memorial
+Day savings now through June 5
+03:37 2023.
+03:38 Eight Sleep currently
+ships in the USA,
+03:40 Canada, United Kingdom,
+select countries in the EU,
+03:43 and Australia.
+03:44 Again, that's
+eightsleep.com/huberman.
+03:46 Today's episode is also
+brought to us by Levels.
+03:49 Levels is a program
+that lets you
+03:50 see how different foods affect
+your health by giving you
+03:53 real-time feedback on your
+diet using a continuous glucose
+03:55 monitor.
+03:56 One of the most important
+factors in terms of your energy
+03:59 levels and your immediate
+and long term health
+04:01 are your blood glucose
+or blood sugar levels,
+04:03 as they're commonly called.
+04:04 With Levels, you can assess how
+different foods and activities
+04:07 impact your blood
+glucose levels.
+04:09 When I did this, it
+taught me several things.
+04:11 First of all, it taught me
+that certain foods really
+04:13 spike my blood glucose levels.
+04:15 And while spikes
+in blood glucose
+04:16 aren't always a bad thing,
+I was able to assess
+04:19 how certain foods were spiking
+my blood glucose too much, such
+04:22 that I would have post-eating
+dips in energy levels.
+04:25 And by removing those foods and
+substituting in other foods,
+04:28 it really evened out
+my energy levels.
+04:30 So if you're interested in
+learning more about Levels
+04:32 and trying a continuous
+glucose monitor yourself,
+04:34 go to levels.link/huberman.
+04:37 Right now, Levels is offering
+an additional two free months
+04:40 of membership.
+04:41 Again, that's
+levels.link/huberman.
+04:43 Today's episode is also brought
+to us by HVMN Ketone-IQ.
+04:47 Ketone-IQ is a ketone supplement
+that increases blood ketones.
+04:51 Now, most people have heard of
+the so-called ketogenic diet.
+04:53 But most people,
+including myself,
+04:55 are not on the ketogenic diet.
+04:56 That is, I and most people eat
+complex carbohydrates, fruits,
+04:60 and things of that
+sort in addition
+05:01 to quality proteins, et cetera.
+05:03 It turns out that even if you're
+not following a ketogenic diet,
+05:05 increasing your blood ketones
+can still have benefits.
+05:08 So for instance, I use
+Ketone-IQ anytime I
+05:11 want to do extended
+bouts of focused work.
+05:13 Preparing for podcast,
+research, writing grants,
+05:15 and if I ever want to exercise
+but I don't have time to eat
+05:19 or I don't want to have
+my gut full of food.
+05:21 Taking Ketone-IQ and thereby
+increasing my blood ketones
+05:25 allows me to do cognitive
+work or physical workouts
+05:28 without getting hungry and with
+plenty of energy and cognitive
+05:31 focus.
+05:32 If you'd like to try Ketone-IQ,
+you can go to hvmn.com/huberman
+05:36 to save 20% off.
+05:38 Again, that's hvmn.com/huberman.
+05:41 I'm pleased to announce that I
+will be hosting two live events
+05:44 in September of 2023.
+05:46 The first live event will
+take place in Toronto
+05:48 on September 12.
+05:50 The second live event
+will take place in Chicago
+05:52 on September 28.
+05:54 Both live events will include
+a lecture and a question
+05:57 and answer period
+and are entitled,
+05:58 The Brain-Body Contract, during
+which I will discuss tools
+06:01 and science related to mental
+health, physical health,
+06:04 and performance.
+06:04 And I should mention that
+a lot of that content
+06:07 will have absolutely no overlap
+with content covered previously
+06:10 on the Huberman Lab
+podcast or elsewhere.
+06:12 If you're interested in
+attending either or both
+06:14 of these events, please go
+to hubermanlab.com/tour,
+06:18 and enter the code "Huberman"
+to get early access to tickets.
+06:21 Once again, that's
+hubermanlab.com/tour and use
+06:25 the code "Huberman"
+to access tickets.
+06:27 I hope to see you there.
+06:28 And now for my discussion
+with Dr. Robin Carhart-Harris.
+06:31 Dr. Carhart-Harris, welcome.
+06:35 I've been wanting to talk
+to you for a long time.
+06:37 I certainly have known who
+you are for quite a while,
+06:40 because I place you in
+this very small but very
+06:45 special and important
+category of researchers
+06:48 who has been pioneering
+the use of psychedelics
+06:52 for the treatment of
+specific clinical conditions,
+06:54 and really carrying the
+torch for, essentially,
+06:57 the entire field.
+06:58 So I want to start with
+a voice of gratitude
+07:02 and say thank you for doing
+this incredibly important work.
+07:05 Could you tell us a little bit
+about what psychedelics are?
+07:08 In fact, I'm curious as to
+how the name psychedelic ever
+07:11 came to be.
+07:11 ROBIN CARHART-HARRIS: Mhm.
+07:12 ANDREW HUBERMAN: And what
+you think they potentially
+07:15 reveal about the
+workings of the brain.
+07:17 And then we'll talk about
+the clinical applications.
+07:19 ROBIN CARHART-HARRIS: Sure.
+07:21 Well, even that one
+is kind of hot one,
+07:26 because opinions differ on
+how to define psychedelic.
+07:31 But perhaps, a
+good starting place
+07:33 is to start with the etymology,
+where did the word come from?
+07:36 And it was a Brit
+excommunicated living
+07:42 in Canada Humphry Osmond
+who was due to present
+07:48 a paper at a National
+Academy of Sciences meeting
+07:53 on psychotomimetics--
+07:55 drugs that mimic aspects of
+psychosis in their action.
+08:00 And certain drugs
+like mescaline--
+08:03 let's see, 1956-- and
+LSD were on the bill.
+08:08 And he felt
+dissatisfied with them
+08:12 being under this category
+of psychotomimetics,
+08:15 and felt that the signature
+psychological effects
+08:19 of these compounds
+went beyond just
+08:22 mimicking psychotic symptoms.
+08:24 And so he wanted to
+find a more apt term
+08:27 to speak to, in a sense,
+the principal component
+08:31 of their action.
+08:32 And he jotted down a few
+different possibilities
+08:37 about a dozen or so, I think.
+08:39 And one of them was
+psychodelic, actually
+08:41 it started as and ended
+up being psychedelic.
+08:46 And he had a correspondence
+going on with another Brit
+08:51 also living in the US,
+Aldous Huxley, where
+08:55 they were playing
+with some terms
+08:59 to refer to these compounds.
+09:01 And in the end, Osmond
+won with psychedelic,
+09:05 and he had this little ditty of,
+to fathom hell or soar angelic,
+09:12 just take a pinch
+of psychedelic.
+09:16 That's where you put
+the disclaimer in.
+09:19 And so what does that mean?
+09:21 It's two ancient Greek words
+psyche, means the human mind
+09:26 or if we're being actually
+true to the ancient Greek it
+09:32 means soul.
+09:34 And then the other component
+means to make clear
+09:40 or to make visible or to
+make manifest or to reveal.
+09:44 So all of those work.
+09:47 And it's a neologism.
+09:49 It's a made up word.
+09:50 But it does have that
+ancient Greek origin.
+09:54 And it's speaking
+to this principle
+09:58 that these compounds reveal
+aspects of the psyche,
+10:02 of the human mind, the soul
+that are ordinarily not
+10:07 entirely visible.
+10:10 And so that's the etymology,
+and it's wonderfully poetic.
+10:13 But I happen to think
+it's also very accurate.
+10:16 It's a useful term,
+because it's sort of,
+10:20 you might say
+valence nonspecific.
+10:22 It doesn't say, you're
+going to have a great time
+10:25 or that you're going to go mad.
+10:27 It's more that-- it reveals a
+psyche, and it could be hellish
+10:31 but it could be heavenly.
+10:34 So that's the etymology and
+also a bit of the psychology.
+10:39 And sort of pointing
+to the phenomenology,
+10:43 the subjective experience.
+10:45 But there's also a
+pharmacology here.
+10:48 And quite recently, there was
+put out a consensus statement
+10:54 about psychedelics
+that's really referring
+10:57 to what we call the classic
+psychedelics to say that these
+11:01 are all compounds that work
+on a particular receptor
+11:05 in the brain, the
+serotonin 2A receptor.
+11:08 And that's another way that we
+could define these compounds.
+11:12 I said this one's a little
+hot, because I'm of the view
+11:16 that while the pharmacology
+is really useful, how
+11:20 the drugs work chemically, you
+can't avoid the phenomenology.
+11:25 And if we're true
+to the etymology,
+11:27 where the term came from,
+then we must recognize,
+11:31 and we cannot neglect the
+subjective experience.
+11:34 ANDREW HUBERMAN: Thank you
+for that beautiful description
+11:37 of what brought us
+to today in terms
+11:41 of using the word psychedelics.
+11:42 And now, it's thrown
+around all the time.
+11:44 ROBIN CARHART-HARRIS: Yeah.
+11:44 Too much.
+11:45 ANDREW HUBERMAN: Yeah.
+11:45 Too much.
+11:46 And I'm guessing--
+well, not guessing.
+11:48 I'm certain that it's also used
+to describe many compounds that
+11:52 don't touch the 5-HT2A,
+the serotonin 2A receptor.
+11:57 So there is a broader
+categorization by most people.
+12:01 And it'll be interesting to
+see where all the nomenclature
+12:04 and naming goes.
+12:05 For the time being, I'd
+love for you to tell us
+12:08 a bit more about this idea
+that psychedelics, however
+12:12 one defines them, can reveal
+something about the mind that
+12:16 can't be revealed otherwise.
+12:18 Are you talking about
+the subconscious?
+12:20 I mean, psychologists and most
+famously, Freud but also Jung
+12:25 and also neuroscientists, I
+think, think about subconscious
+12:29 processing.
+12:30 I think, perhaps, the
+most salient example
+12:31 for me that's outside the
+realm of anything psychedelic
+12:36 would be blindsight.
+12:37 This phenomenon that you take
+people that are blind but still
+12:41 have some connectivity
+in their brain
+12:43 and you present
+them a board with--
+12:45 or a computer screen with
+different number of dots
+12:48 on each side and you
+say how many dots
+12:49 are on each side of the screen,
+and they say, what do you mean?
+12:51 I can't see the screen.
+12:52 I'm blind.
+12:53 And you say, well, just guess.
+12:54 And their guess rate
+is accurate far more
+12:58 than chance would predict.
+13:00 ROBIN CARHART-HARRIS: Mhm.
+13:00 ANDREW HUBERMAN: So they
+have so-called blindsight,
+13:02 and people have said, well,
+this is the subconscious
+13:05 revealing itself.
+13:06 There's no psychedelic
+drug involved.
+13:08 But what you're describing is
+a pharmacologic-induced state
+13:14 that reveals something that
+normally should we assume is
+13:18 masked or that we
+are oblivious to--
+13:22 even though it's
+expressing itself.
+13:25 What does it mean
+for these drugs
+13:26 to be revealing something about
+the workings of the mind that
+13:30 would not be obvious
+to us, otherwise.
+13:32 ROBIN CARHART-HARRIS: Yeah.
+13:33 So the example of blindsight is
+interesting but it's different.
+13:38 Blindsight would be referring to
+non-conscious processing, maybe
+13:43 implicit processing.
+13:45 So stuff going on in
+the mind in perception
+13:48 in a sense that is
+below the threshold
+13:50 of conscious awareness.
+13:52 But yet is influencing you.
+13:54 So it's sort-- it's kind of
+related, but it's different.
+13:58 So in depth, psychology,
+psychoanalysis, psychodynamic,
+14:02 psychology, Sigmund Freud,
+Carl Jung, and so on.
+14:07 We talk about the unconscious.
+14:10 And there, it's more
+about the kind of blood
+14:14 and guts of the human
+condition, the human nature--
+14:19 both the personal unconscious.
+14:21 So things that
+you might not want
+14:24 to necessarily be conscious
+of, because it's painful.
+14:27 So that's the repression
+aspect pushing it out
+14:31 of conscious awareness.
+14:32 ANDREW HUBERMAN: Repressed
+memories in particular?
+14:33 ROBIN CARHART-HARRIS: Yeah.
+14:35 Like traumatic memories,
+difficult relationships.
+14:39 It could be complex
+trauma, not necessarily
+14:42 just a specific index trauma,
+but a series of trauma.
+14:48 And then you have the
+collective unconscious,
+14:50 which was really Carl
+Jung's contribution
+14:53 to say that there's a
+transpersonal quality
+14:58 to the unconscious.
+14:60 There's aspects about humans,
+not just this individual human.
+15:06 There's aspects to our
+minds, our psyches that
+15:09 are not fully available
+to conscious awareness,
+15:13 but can come up
+in certain states.
+15:16 Psychoanalysis went crazy for
+dreaming as their royal road
+15:20 to a knowledge of
+the unconscious.
+15:22 That was Freud.
+15:24 But we now with
+psychedelics, and this
+15:29 was what drew me into the area.
+15:31 Was discovering
+literature that was
+15:34 speaking to this particular
+action, the psychedelic action.
+15:39 And was saying that
+when these drugs--
+15:43 like LSD, psilocybin
+found in magic mushrooms,
+15:48 when they're used
+in psychotherapy,
+15:52 material comes up that may be
+may have been repressed that
+15:59 is of therapeutic value
+and awareness and insight
+16:05 of this material
+seems to catalyze
+16:07 the therapeutic process with
+strong emotional release.
+16:11 These cathartic
+experiences and insights.
+16:16 Whether they're insights
+that are personal
+16:20 or whether they're
+transpersonal.
+16:23 But for me, this is really
+where the meat of it
+16:27 is with psychedelics and classic
+psychedelics, in particular.
+16:31 The likes of compounds
+like LSD and psilocybin.
+16:35 I would say that if it
+wasn't for this action
+16:39 by classic psychedelics,
+we wouldn't be
+16:42 so interested in psychedelics.
+16:45 I think, if we only had
+compounds like ketamine, MDMA
+16:49 cannabis, that could be
+said, broadly speaking,
+16:53 to be psychedelic-like.
+16:55 I don't think it
+necessarily would
+16:57 have captured the world's
+attention as psychedelics
+17:01 are right now.
+17:03 I actually think it's
+a major gap to fill.
+17:06 Is this principal action of
+the classic psychedelics.
+17:11 What does this mean
+that I'm referring to?
+17:13 Psyche-revealing.
+17:15 What is that?
+17:16 And I suppose where
+I'm going with this
+17:19 is, what is that in terms
+of the biology as well?
+17:23 What's going on in
+the brain and the body
+17:25 when people become
+aware of things
+17:28 that previously they
+weren't fully aware of.
+17:32 ANDREW HUBERMAN: I'd
+like to talk about some
+17:34 of the clinical trials that
+you've been involved with.
+17:37 In particular,
+looking at psilocybin.
+17:40 As you mentioned, the principal
+hallucinatory psychedelic agent
+17:45 in magic mushrooms.
+17:47 I'd like to start with a kind
+of nuts and bolts question
+17:50 just so that everyone's
+on the same page.
+17:54 I've read the papers
+that you've published
+17:56 and that others have
+published in this area.
+17:58 And typically, the dosages
+used in these trials
+18:02 are 25 milligrams of psilocybin.
+18:06 And we talk about
+one recent trial,
+18:08 in particular, that
+compared 25 to 10 milligrams
+18:11 to more frequent use
+of very small amounts.
+18:13 1 milligram over 3
+weeks, for instance.
+18:17 However, when people talk
+about magic mushrooms,
+18:21 they often talk about gram
+doses of the mushroom,
+18:25 because I'm assuming that
+they contain milligram
+18:28 dosages of psilocybin.
+18:30 Here, we're not encouraging
+use of any kind.
+18:33 These are clinical trials.
+18:34 But for clarity of
+understanding, what
+18:39 is the conversion, typically?
+18:40 Like 1 gram of
+magic mushrooms will
+18:43 contain how many milligrams
+of psilocybin on average.
+18:48 Because what I'm
+trying to do here
+18:50 is calibrate people to
+this idea of microdosing
+18:54 versus macrodosing.
+18:55 And that's fairly
+straightforward
+18:57 to do with respect to
+the clinical trials.
+18:59 But then in a lot of the
+lay discussion around this,
+19:02 you hear about heroic
+doses versus microdoses.
+19:06 And so I think there's
+a lot of confusion.
+19:08 So if you would,
+educate us on this idea
+19:12 of what's a microdose.
+19:14 And perhaps, also how many
+milligrams of psilocybin
+19:19 are contained in a gram of quote
+unquote, "magic mushrooms?"
+19:22 ROBIN CARHART-HARRIS: Sure.
+19:24 Well, a microdose is
+neither of these are that.
+19:27 Simple.
+19:27 But they're fun.
+19:29 It's a fun challenge.
+19:30 But microdose, one
+definition is that it's
+19:34 a dose of typically a
+classic psychedelic like LSD
+19:39 or psilocybin that has some
+perceptible psychedelic
+19:47 effects.
+19:48 It doesn't put you into a
+noticeable altered state
+19:51 of consciousness that
+feels like you're tripping.
+19:55 And if that was LSD, it
+looks as though the threshold
+20:00 is around about, let's
+see, 10, 11, 12 micrograms.
+20:06 ANDREW HUBERMAN: Micrograms.
+20:07 ROBIN CARHART-HARRIS:
+Micrograms.
+20:07 ANDREW HUBERMAN: Want
+to be very clear here.
+20:09 Micrograms.
+20:09 ROBIN CARHART-HARRIS: Yeah.
+20:11 ANDREW HUBERMAN: So
+10 micrograms of LSD,
+20:14 are you saying will not induce
+visual hallucinations in most
+20:17 people?
+20:18 ROBIN CARHART-HARRIS: So
+that's threshold level.
+20:21 That's about the level that
+some people who are sensitive
+20:25 could feel it.
+20:27 But if you were to talk
+to the microdosing gurus,
+20:31 they might say that that's
+the ballpark for an LSD dose
+20:36 that you would
+consider a micro dose,
+20:39 and then you would
+take semi-regularly.
+20:42 It's typically
+something like one day
+20:44 on, one day off or one
+day on, two days off.
+20:48 This kind of thing.
+20:49 There's different protocols.
+20:51 And yeah.
+20:53 So some like Jim Fadiman--
+20:57 one of the popularizers
+of microdosing, I think
+21:02 would say that a true microdose
+should be sub-perceptible.
+21:06 You shouldn't feel
+it, yet the assumption
+21:10 is it's going to change you
+in some way on a kind of trait
+21:13 level more than a state
+level, and maybe behaviorally.
+21:18 And the typical story goes,
+it will improve well-being.
+21:23 And maybe, maybe,
+it could improve
+21:26 certain aspects
+of cognition, say,
+21:28 related to creative thinking.
+21:32 I emphasize the maybe
+there because that's
+21:34 another angle with microdosing.
+21:36 We're waiting for some
+compelling evidence.
+21:40 As things stand
+right now, I'd say,
+21:42 we lack that
+compelling evidence.
+21:45 There's some suggestive stuff,
+but often the study designs
+21:49 aren't that strong.
+21:51 It's really hard to do a
+study with microdosing,
+21:53 because you need to have
+permission to give people
+21:57 a microdose that for
+practical reasons,
+22:01 they would go home with,
+otherwise, you're requiring
+22:09 them to be in the lab, say
+three times a week for x number
+22:13 of weeks to meet the criteria
+of a course of microdosing,
+22:18 which might be two or three
+times a week for say, a month.
+22:23 And that's a hard thing
+to do in a lab study.
+22:26 It's expensive.
+22:28 You'd need to do that
+against a suitable control,
+22:32 so a placebo control.
+22:34 And there is a study
+that's been done
+22:37 in New Zealand that has some
+interesting preliminary data
+22:41 that did--
+22:42 I think did the design right.
+22:46 But it hasn't been
+published yet.
+22:50 I've seen some positive
+findings presented
+22:53 around improvements in mood.
+22:55 But it's a bit early to
+get too excited about that.
+22:60 It needs to go through
+peer review and all that.
+23:03 But as things stand, the
+evidence is pretty thin.
+23:08 And we have to be
+honest about that.
+23:11 We did quite a creative study
+with my colleagues at Imperial.
+23:16 The guy leading that, Balazs
+Szigeti, a Hungarian chap,
+23:21 did a really creative design.
+23:23 Very much his brainchild.
+23:25 He instructed people to
+do their own blinding,
+23:29 their own
+placebo-controlled blinding
+23:32 of their own microdosing.
+23:34 So this was a classic
+citizen science study
+23:36 like do it yourself science
+where they would get their LSD
+23:40 tabs and chop them up, put
+them into gel capsules,
+23:43 opaque, and have other capsules
+that are the placebos that they
+23:48 just close empty capsule.
+23:50 And then there was a whole
+barcode scan technique
+23:54 so that you kind
+of shuffle them up.
+23:57 But they've got the
+barcode in, the QR code.
+24:00 So you can break
+the code later on,
+24:03 but once you've
+shuffled them up,
+24:04 you no longer know which
+ones had the microdosing
+24:08 and which ones are empty.
+24:09 ANDREW HUBERMAN: Was this LSD?
+24:10 ROBIN CARHART-HARRIS:
+This was LSD.
+24:11 Also tried it with
+mushrooms, but the issues
+24:13 with the mushrooms was
+people would burp sometimes.
+24:16 They'd belch.
+24:17 And then they'd have
+this mushroom taste.
+24:20 So then he instructed
+people to get
+24:22 some non-psychoactive
+mushroom material to put in.
+24:27 So it's really--
+24:27 ANDREW HUBERMAN:
+Not an easy study.
+24:28 ROBIN CARHART-HARRIS:
+--not an easy study.
+24:30 And it was-- I love
+that kind of science.
+24:34 Real creative first
+mover kind of science.
+24:37 And the results
+were fascinating,
+24:39 because the short story is
+that the microdosing didn't
+24:45 compellingly beat the placebo.
+24:46 ANDREW HUBERMAN: It did not.
+24:47 ROBIN CARHART-HARRIS: It didn't.
+24:49 And he controlled,
+because he asked.
+24:52 He controlled for expectancy.
+24:55 So people's positive expectancy,
+which is, in a sense,
+24:58 the vehicle that carries
+the placebo response.
+25:01 It's why you have a placebo.
+25:02 Is that positive expectancy
+can drive a therapeutic effect
+25:06 to a large extent.
+25:09 So you measured that
+pre-trial and then used
+25:12 it to correct for the response.
+25:15 And how did it work?
+25:17 Those who got a
+placebo but thought
+25:21 they got a microdose
+did as well as those
+25:24 who thought they got a microdose
+and did get a microdose.
+25:27 So it was the bigger effect--
+25:30 the majority of the
+effect was in thinking
+25:34 that you got a microdose.
+25:35 So in a sense, it was a victory
+for the power of the placebo
+25:39 response.
+25:40 And it's created all
+sorts of controversy.
+25:43 People don't want to believe
+it, that kind of thing.
+25:45 But that's the beauty
+of science, isn't it?
+25:47 That science is not about
+what you want to believe.
+25:51 That right there is
+the beauty of science.
+25:54 ANDREW HUBERMAN: I
+love that experiment.
+25:57 Kudos to them.
+25:59 I'm not going to attempt to
+say his last name correctly.
+26:02 ROBIN CARHART-HARRIS: I tried.
+26:03 Yeah.
+26:03 Probably you made a mess of it--
+26:04 ANDREW HUBERMAN: No.
+26:05 No.
+26:05 I think you got it.
+26:08 You were involved in
+a clinical trial that
+26:11 was published last
+year comparing
+26:13 25 milligrams of psilocybin
+to 10 milligrams of psilocybin
+26:19 to a drug called escitalopram.
+26:23 ROBIN CARHART-HARRIS: Yeah.
+26:24 ANDREW HUBERMAN: Yeah.
+26:25 ROBIN CARHART-HARRIS: Lexapro.
+26:26 Yeah.
+26:26 ANDREW HUBERMAN: Lexapro?
+26:26 ROBIN CARHART-HARRIS: Mhm.
+26:27 ANDREW HUBERMAN: And this 1
+milligram over a 3-week dosage.
+26:33 I'm wanting to discuss the
+results of that study a bit
+26:36 and some of the other
+trials that you've
+26:38 done involving psilocybin
+for depression,
+26:40 the treatment of depression.
+26:42 Could we calibrate ourselves?
+26:44 25 milligrams of
+psilocybin, is that what--
+26:48 it's going to be a
+perceptible dose presumably.
+26:50 Hallucinations and all that.
+26:51 And is that what
+one would find in--
+26:54 I'm guessing here,
+if I'm accurate,
+26:56 this does not mean that
+I have experience here.
+26:58 But 2 grams of mushrooms?
+27:00 ROBIN CARHART-HARRIS: It's
+more than that we think.
+27:02 Yeah.
+27:03 Sorry.
+27:03 I missed that--
+27:04 ANDREW HUBERMAN: No, no.
+27:05 ROBIN CARHART-HARRIS:
+I missed that one.
+27:06 Went off on a tangent.
+27:07 But yeah.
+27:08 25 milligrams of
+psilocybin would be--
+27:12 we don't know,
+and it's important
+27:14 that I say that because
+I wouldn't want people
+27:16 to hear my answer
+here, and then use
+27:19 it to calibrate their
+own dosing of mushrooms
+27:21 and get it way off.
+27:23 So it's guesswork.
+27:24 And I would love to see someone
+do a proper study on it.
+27:27 And look at the
+psilocybin content
+27:33 in a given mass of psilocybin
+mushrooms, magic mushrooms.
+27:38 But to my knowledge, that
+hasn't really been done.
+27:43 Someone like Paul Stamets would
+give a better answer here.
+27:47 But I think the percentage
+within the mushroom mass is--
+27:52 of psilocybin in the
+mushroom mass and psilocin
+27:55 which is the metabolite
+of psilocybin
+27:58 is something in the 1%, a
+little bit higher, maybe, range.
+28:04 ANDREW HUBERMAN: OK.
+28:05 So 1 gram, 1000 milligrams
+of magic mushroom
+28:10 would contain about 10
+milligrams of psilocybin.
+28:14 Is that right?
+28:15 ROBIN CARHART-HARRIS:
+Broadly speaking, yeah.
+28:16 ANDREW HUBERMAN: OK.
+28:16 Great.
+28:17 That helps calibrate.
+28:18 And I think, again, just
+allows the layperson
+28:22 to understand a
+bit more of where
+28:24 we're headed with
+these psilocybin
+28:26 trials and the results.
+28:27 So we don't have to
+restrict our discussion
+28:30 to just that I clinical trial.
+28:31 But if we include that
+one and compare it
+28:34 to some of the other
+trials that you've done,
+28:36 I mean, your laboratory
+is seeing phenomenal--
+28:40 in my opinion,
+phenomenal results
+28:42 in the treatment of, otherwise,
+intractable depression,
+28:46 major depression, which so
+many people suffer from.
+28:50 From two-- I suppose
+there two sessions
+28:56 of using psilocybin in these
+ranges of 10 to 25 milligrams.
+28:60 Do I have that correct?
+29:01 ROBIN CARHART-HARRIS: Yes.
+29:01 ANDREW HUBERMAN: OK.
+29:02 Could we talk a little bit
+about what people typically
+29:05 experience during
+those sessions that
+29:09 allows this phenomenal
+transformation of mood
+29:12 and state and trait as well?
+29:16 And I'm especially
+interested in whether or not
+29:20 it is the experience
+during those sessions that
+29:23 is the trigger that's necessary
+for the transformation
+29:28 from a depressed to a
+non-depressed state.
+29:30 Because the impulse
+is to think it is.
+29:33 That what one thinks and
+sees and hallucinates is--
+29:37 and hears is so vital.
+29:38 But of course, these drugs can
+create neuroplasticity changes
+29:42 in our neural wiring, presumably
+for long periods of time.
+29:45 So what are your thoughts
+on the experience itself?
+29:49 And maybe for those who have
+not done these compounds before,
+29:52 you could explain a
+little bit about what's
+29:53 typical for people,
+and what you think
+29:56 is leading to that incredible
+positive and pervasive change
+30:00 in mood, state, and trait.
+30:02 ROBIN CARHART-HARRIS: I would
+say that it's more than impulse
+30:05 that is leading us to think that
+the experience is important.
+30:09 It's really data and
+converging evidence now.
+30:14 So independent teams,
+independent studies
+30:18 are converging on the magnitude
+of certain kinds of experience
+30:24 rated, yes, with
+subjective rating scales
+30:27 is predicting
+therapeutic outcomes.
+30:30 Pretty strongly
+and very reliably.
+30:35 And so that's guiding us.
+30:37 Now, could you say, well,
+maybe those experiences
+30:39 are some kind of epiphenomenon
+of say, a central brain action?
+30:44 Well, absolutely.
+30:45 But then all experience
+are epiphenomenon
+30:48 by that principle.
+30:49 And yet we care
+about it, you know?
+30:51 And it matters to us and
+in our human relations
+30:55 with each other.
+30:56 So I think it does
+matter to a human being
+30:59 when they're in say, a
+psilocybin therapy session,
+31:03 and as the drug effects
+begin to come on
+31:06 and the body starts to feel
+a little strange and tingly
+31:11 and there's some
+initial anxiety.
+31:16 And then in their
+mind's eye, they
+31:19 start to notice patterns
+and maybe colors
+31:23 and then, maybe, those patterns
+deepen and they're dynamic
+31:27 and they have this
+fascinating organic quality.
+31:29 ANDREW HUBERMAN: Are they--
+31:31 patients in your studies
+typically using an eye mask?
+31:34 ROBIN CARHART-HARRIS: Yes.
+31:35 ANDREW HUBERMAN: So
+they're in the eye mask?
+31:37 So eyes closed?
+31:37 ROBIN CARHART-HARRIS: Yeah.
+31:37 ANDREW HUBERMAN: That's why
+you said mind's eye as opposed
+31:39 to looking out into
+the clinical setting.
+31:41 ROBIN CARHART-HARRIS: Yes.
+31:42 And that's one of
+the major differences
+31:44 to psychedelic therapy
+versus taking a psychedelic.
+31:47 Is you shut your eyes.
+31:49 And it's a world away
+from taking a psychedelic.
+31:53 Yeah.
+31:54 A rave or something.
+31:55 In a sense, good luck with that.
+31:58 But in psychedelic
+therapy, yeah.
+32:01 It's settled conditions.
+32:05 There's music playing.
+32:06 And what I'm describing here
+is very much the default.
+32:10 There's actually very
+little variability
+32:14 between the different
+sites that have done
+32:16 this work on these conditions.
+32:19 Typically, it's two people.
+32:23 Ideally, mental health
+professionals, at least one
+32:26 who's a psychiatrist or
+a clinical psychologist
+32:29 or some other kind of
+psychotherapist or psychiatric
+32:32 nurse.
+32:34 But ideally, two who
+meet those criteria
+32:37 with a individual who's ingested
+the drug and music playing
+32:43 throughout.
+32:44 A kind of runway into taking
+the drug and then throughout,
+32:47 so there's continuity.
+32:49 ANDREW HUBERMAN: They're music
+with lyrics or without lyrics?
+32:52 ROBIN CARHART-HARRIS: Without
+lyrics, to begin with,
+32:54 and the music typically
+is spacious to begin with.
+32:60 And then builds and
+becomes atmospheric.
+33:05 There might be, I don't
+know, some tribal drums
+33:08 in the distance or
+something as it develops
+33:12 or like the sound of a
+bird in the distance.
+33:16 A call.
+33:17 And then as it gets into
+more stronger drug effects,
+33:23 the music starts
+to coax emotion,
+33:30 and very intentionally, strings,
+for example, would come in
+33:35 and it would be an
+interesting experiment and one
+33:41 that we'd love to do actually
+to see whether if you were
+33:44 to pull that out, whether the
+psychedelic experience would
+33:48 be as emotionally intense as
+it is in psychedelic therapy
+33:54 when you have music
+there as a default.
+33:56 And across the board, people
+should find this remarkable,
+33:59 because it kind of is.
+34:00 All of the published
+studies that
+34:02 are now having such an impact
+on psychiatry and beyond
+34:08 have music there as
+a staple component.
+34:12 And we just take it as
+assumption that it needs to be.
+34:16 I tend to share that assumption.
+34:18 But it's remarkable that it
+hasn't been tested properly.
+34:21 But it's there.
+34:22 And if you were
+to run with that,
+34:24 and if you had a critical
+agenda, you would say,
+34:29 well, this is music therapy.
+34:33 Why are you making all this
+fuss about psychedelics
+34:35 when it's music that's there
+in all of these trials with all
+34:39 these fantastic findings.
+34:40 So there is something to that.
+34:42 And this will tee me
+up probably to talk
+34:45 about psychedelic-therapy
+being a combination treatment.
+34:50 We have a hyphen
+between the two,
+34:52 because I share the hypothesis.
+34:57 The assumption that
+should be tested better.
+35:00 There is a positive
+interaction between the two.
+35:02 That there's a synergy
+between the two.
+35:05 ANDREW HUBERMAN: That's why
+it's psychedelic-therapy
+35:08 with a hyphen, just
+like Carhart-Harris.
+35:10 ROBIN CARHART-HARRIS: OK.
+35:12 Yeah.
+35:12 ANDREW HUBERMAN: I'd like
+to take a quick break,
+35:14 and acknowledge one of our
+sponsors, Athletic Greens.
+35:17 Athletic Greens, now called AG1,
+is a vitamin mineral probiotic
+35:21 drink that covers all of your
+foundational nutritional needs.
+35:25 I've been taking Athletic
+Greens since 2012.
+35:27 So I'm delighted that they're
+sponsoring the podcast.
+35:30 The reason I started taking
+Athletic Greens and the reason
+35:32 I still take Athletic Greens
+once or usually twice a day
+35:35 is that it gets
+me the probiotics
+35:37 that I need for gut health.
+35:39 Our gut is very important.
+35:40 It's populated by
+gut microbiota that
+35:42 communicate with the brain, the
+immune system, and basically
+35:45 all the biological
+systems of our body
+35:47 to strongly impact our
+immediate and long-term health.
+35:50 And those probiotics
+in Athletic Greens
+35:52 are optimal and vital
+for microbiotic health.
+35:56 In addition, Athletic
+Greens contains a number
+35:58 of adaptogens,
+vitamins, and minerals
+35:59 that make sure that all of my
+foundational nutritional needs
+36:02 are met.
+36:03 And it tastes great.
+36:05 If you'd like to
+try Athletic Greens,
+36:06 you can go to
+athleticgreens.com/huberman,
+36:09 and they'll give you five
+free travel packs that make it
+36:12 really easy to mix up
+Athletic Greens while
+36:14 you're on the road, in the
+car, on the plane, et cetera.
+36:16 And they'll give you a year's
+supply of vitamin D3 K2.
+36:20 Again, that's
+athleticgreens.com/huberman
+36:22 to get the five free travel
+packs and the year supply
+36:25 of vitamin D3 K2.
+36:27 This is extremely
+useful to hear because I
+36:30 think most people think, OK.
+36:32 Psychedelic.
+36:33 Whether or not they
+have experience
+36:34 with psychedelics or not, get
+some visual hallucinations,
+36:37 some auditory hallucinations,
+some synesthesia,
+36:39 some visual auditory blending,
+somatosensation, you know?
+36:43 Rubbing a surface and
+being able to elicit
+36:46 the sounds in one's mind.
+36:49 Of course, et cetera.
+36:51 But so seldom do
+we actually hear
+36:53 about the specifics of these
+clinical trials in a way that,
+36:57 for instance, points to
+music as one of the, perhaps,
+36:59 key variables.
+37:00 Now, you mentioned
+that as people
+37:03 enter these psychedelic states,
+that there's a little bit
+37:05 of initial anxiety.
+37:08 About a year and a half
+ago, I had a discussion
+37:11 with Dr. Matthew Johnson who's
+running some psilocybin trials
+37:14 at Johns Hopkins, as you know.
+37:15 And he mentioned the
+critical importance,
+37:20 at least in his
+mind, to this idea
+37:24 of the patient, quote
+unquote, "letting
+37:26 go" or allowing the experience
+to take them someplace mentally
+37:32 as opposed to
+trying to constrain
+37:35 their sensory and
+cognitive experience.
+37:38 I'm curious what your
+reflections are on that idea.
+37:42 And why it might be so
+valuable clinically.
+37:47 And this ties back to
+this earlier discussion
+37:50 we were having about
+the unconscious
+37:53 or about psychedelics
+revealing something that's
+37:55 there all the time but that
+we don't have access to.
+37:59 And again, I'm struggling
+to find the right language
+38:02 for this, because
+we don't really
+38:04 have a neural mechanism
+like top-down inhibition
+38:07 or something like
+that to explain how
+38:09 this unconscious
+might be uncorked
+38:12 in the psychedelic experience.
+38:14 But to make it quite simple and
+direct, how important do you
+38:17 think it really
+is for the patient
+38:20 to feel like they are,
+quote unquote, "letting go"
+38:24 and what in the
+world is "letting go"
+38:26 in biological terms?
+38:27 ROBIN CARHART-HARRIS: Yeah.
+38:28 Yeah.
+38:29 Well, I think we'll
+get there in terms
+38:31 of having the neural
+correlates of the mind
+38:35 revealing itself to itself.
+38:38 The emergence of the
+unconscious into consciousness
+38:44 or unconscious material
+into conscious awareness.
+38:48 It's a wonderful challenge.
+38:50 It's a huge challenge, but
+it's a challenge to embrace.
+38:54 And letting go very
+much is, again,
+38:58 a staple component of
+how the different teams
+39:02 do this work in terms of
+encouraging a willingness
+39:06 to let go.
+39:08 And when we started out
+doing our depression work
+39:11 and did that first trial,
+it was the first trial
+39:14 of psychedelic in a formally
+diagnosed depression, you know?
+39:22 Where that was the
+target population.
+39:24 A depressed population.
+39:25 It was the first modern
+study to do that.
+39:27 And we visited
+Hopkins, friends there
+39:34 and were mentored on how to do
+the guiding Bill Richards, Mary
+39:41 Cusumano.
+39:42 They were just so brilliant and
+wise in their guidance to us
+39:52 as how to do the
+guiding in our trial.
+39:56 And so this phrase of trust, let
+go, be open, you'll hear a lot.
+40:02 I don't know who fairly it
+should be attributed to,
+40:06 but I would attribute
+it to Bill Richards.
+40:11 Yeah.
+40:11 Everything's borrowed.
+40:12 You probably got it
+from someone else.
+40:14 But it's such a key principle.
+40:16 And it's almost like
+a mantra that you're
+40:19 trying to instill in people.
+40:21 Trust, let go, be open.
+40:24 And those different
+components where the trust
+40:27 is about the therapeutic
+rapport that, again, this
+40:31 goes beyond just intuition now.
+40:34 We formerly measured
+therapeutic rapport.
+40:36 We do it even with just a single
+item, a visual analog scale
+40:42 item, a subjective rating scale
+item on the morning of dosing,
+40:47 and we find that it's
+a significant predictor
+40:51 of the quality of the
+experience that you
+40:53 have under the drug in
+the psychedelic therapy,
+40:57 and then the therapeutic
+outcomes x weeks or months
+41:01 later.
+41:02 So very powerful chain
+of predictive components
+41:07 there, but trust,
+essentially, important.
+41:11 And again, not just to intuition
+but the data pointing to that.
+41:15 Let go, there's a readiness
+to surrender, to let go,
+41:21 to not resist.
+41:22 And we do measure that
+too and see that it's
+41:25 predictive of response.
+41:28 And then the being open is
+about a willingness to go there,
+41:35 to confront, to be inquisitive.
+41:39 Something that's
+easier said than done.
+41:41 Can be terrifying.
+41:44 When you're dealing with a
+very vulnerable population,
+41:48 it's probably more--
+41:51 the rule then, the
+exception that they're
+41:53 carrying some significant
+adversity, life adversity
+41:57 or frank trauma that
+they've suffered.
+41:60 And so that message of be
+open, be willing to confront
+42:05 and to go there is
+really powerful.
+42:10 And that's how it plays out.
+42:12 And often, there is struggle.
+42:14 There's something
+going on that is I
+42:17 don't want to be feeling this.
+42:18 Make it stop.
+42:20 That can be
+nightmarish at times,
+42:22 but it's very, very strong.
+42:24 And with these big doses that
+we give, it's very strong.
+42:29 And actually, a
+student that I've
+42:33 worked with, I think now
+doing a PhD, at Harry Brouwer
+42:40 is working on a fantastic
+project characterizing
+42:44 the different phases of
+the psychedelic experience
+42:46 where the early
+phase is dominated
+42:49 by negative emotions and
+negatively-valenced feelings
+42:56 of anxiety and struggle.
+42:58 And then it's a different
+story in the latter half.
+43:00 ANDREW HUBERMAN: Could
+I ask about that?
+43:02 First of all, I think that's
+fascinating and important
+43:04 to analyze the different phases
+and, again, I'm delighted
+43:07 here because people
+typically hear
+43:09 about a psychedelic
+journey but we never
+43:11 really hear about the
+stereotypic components
+43:14 of the beginning, middle,
+and end of that journey.
+43:16 We know that there's a peak
+and that there's a parachuting
+43:19 down and et cetera.
+43:22 But when you say that typically
+there's an anxiety, maybe
+43:25 some negative valence
+in the early stage,
+43:27 do you mean about the sensations
+people are experiencing
+43:31 or about some prior event
+that's being called to mind
+43:34 that they're remembering?
+43:36 Likewise, for the positive
+phase of the psychedelic
+43:39 journey or trip are people--
+43:41 do they still call it a trip?
+43:42 ROBIN CARHART-HARRIS: Yeah.
+43:43 ANDREW HUBERMAN: All right.
+43:44 For the-- I guess,
+we'll use trip.
+43:47 For the psychedelic trip.
+43:48 Are people feeling positive
+about the experience like, uh.
+43:52 Like there's been some
+sort of breakthrough
+43:54 or they're in a
+calmer state, or is it
+43:57 that they tend to be
+focusing on prior events
+44:00 that were positive.
+44:01 So in other words,
+is there a threading
+44:04 through of some concept that
+comes to mind for people?
+44:09 Maybe about an earlier trauma
+or maybe about a sense of self
+44:12 or a sense of other forgiveness.
+44:15 It could be any of these things.
+44:16 But what do we know about the
+finer details of all that?
+44:19 ROBIN CARHART-HARRIS: Mhm.
+44:20 I would say, the
+initial struggle
+44:23 is more against the
+general drug effects
+44:26 than pinning it on
+something specific.
+44:29 It's more that normal
+waking consciousness.
+44:32 We have a sense,
+generally speaking,
+44:35 if we're well or well enough, a
+sense of assuredness about what
+44:40 is a table here and so on.
+44:44 And we have that assuredness
+to an extent about ourselves
+44:48 as well.
+44:49 It might be illusory,
+but we have it.
+44:51 And what the drug's doing is
+it's breaking down all of that.
+44:55 And it's scary as hell.
+44:57 And if it's a big dose,
+it's just like human nature
+45:01 to rage against that a
+bit and a bit like dying.
+45:07 I don't want this.
+45:08 It feels like I could be dying.
+45:10 ANDREW HUBERMAN: I
+might lose my mind.
+45:11 ROBIN CARHART-HARRIS: Yeah.
+45:12 That too.
+45:12 ANDREW HUBERMAN:
+I'd never come back.
+45:13 ROBIN CARHART-HARRIS:
+Those two are the classics.
+45:15 Is oh, but I might know that
+I've taken a psychedelic
+45:20 and I might even know a
+bit about psychedelics,
+45:23 but I still fear that
+I'm going to go mad
+45:26 or I know that
+generally speaking,
+45:30 these drugs don't have
+a high fertility risk.
+45:42 I still think I'm going to die.
+45:44 And it's very palpable
+and that comes up.
+45:48 So yeah.
+45:50 I mean, those are
+the core fears.
+45:52 That those two and very
+reliably, that comes up.
+45:55 And it's really like
+a basic drug action.
+45:58 It's dose-dependent but
+it's a basic drug action
+46:01 that is forcing something
+about the nature
+46:05 of the mind and the
+way it's made up
+46:07 that makes it feel that way,
+but it feels like I'm losing
+46:11 my mind or it feels like
+I could lose my mind
+46:14 or that I could go insane
+or that maybe I'm dying here
+46:19 and this is bad.
+46:20 Yeah.
+46:21 ANDREW HUBERMAN: You've
+talked many times before
+46:24 and have done really
+wonderful work looking
+46:26 at the changes in communication
+between different brain areas
+46:31 while people are under the
+influence of psychedelics.
+46:34 And I think the gestalt of those
+data, correct me if I'm wrong,
+46:36 is that compared to the
+non-psychedelic state, that
+46:39 under psychedelic influence.
+46:42 There is far more--
+46:43 let's just call it
+interconnectivity
+46:45 or communication between brain
+areas that typically aren't
+46:49 communicating, which
+probably is not
+46:50 surprising to people given
+the subjective effects
+46:54 of these drugs.
+46:56 What is the evidence that
+after the psychedelic journey
+46:59 is over, that some
+or perhaps all
+47:03 of that enhanced communication
+across brain areas
+47:05 is maintained?
+47:07 And if so, what role
+do you feel that could
+47:09 play in these incredible
+positive therapeutic outcomes?
+47:13 ROBIN CARHART-HARRIS: Yeah.
+47:14 So we've had some recent
+findings in that direction
+47:20 where, yes, it's true.
+47:21 And picture says
+a thousand words
+47:27 that some people might be
+familiar with are these two
+47:29 circles project that
+we did in collaboration
+47:34 with some researchers where
+ordinarily, the communication
+47:38 is going on within
+systems like other regions
+47:44 of the visual system
+will be speaking mostly
+47:47 within the visual system.
+47:49 There'll be a kind of
+cliquishness or a modularity
+47:53 to the quality of the
+communication in the brain.
+47:56 And then the cool finding with
+psilocybin was the first paper,
+48:03 is that the communication, yes.
+48:05 It transcends these modules and
+becomes much more inter-modular
+48:10 crossing different modalities
+and that effect correlated
+48:14 with the magnitude of
+the subjective effects
+48:17 and then we replicated it with
+LSD using different methods.
+48:20 And a new paper
+will come out soon
+48:23 with DMT showing
+a similar effect.
+48:26 It's a bit of a debate
+about what regions are most
+48:29 implicated.
+48:29 But the general effect of an
+increase in global functional
+48:33 connectivity is what we call
+it or global communication
+48:37 in the brain.
+48:37 ANDREW HUBERMAN: And this
+is while under the influence
+48:39 of these drugs.
+48:40 ROBIN CARHART-HARRIS:
+This is under the--
+48:40 ANDREW HUBERMAN: So putting
+people into a brain scanner
+48:43 while they are under the
+influence of the drug.
+48:46 Is that right?
+48:46 ROBIN CARHART-HARRIS: Yes.
+48:47 ANDREW HUBERMAN: That itself
+must be quite an experience,
+48:49 given that these
+scanners are small tubes.
+48:51 You're in a bite bar, you've
+got a bite bar in your mouth.
+48:54 That's quite a study.
+48:56 ROBIN CARHART-HARRIS:
+You don't always
+48:57 have a bite bar, at least
+with the psychedelics.
+48:59 But yeah.
+48:60 You've got to keep
+your head still.
+49:02 And you have the loud
+MR scanner noise going.
+49:07 But because it's regular, there
+aren't too many surprises.
+49:12 So it's actually
+surprisingly tolerable.
+49:15 ANDREW HUBERMAN: You're
+in a hospital setting.
+49:17 So you're not worried about
+what would happen if you had
+49:18 a cardiac event or something.
+49:20 ROBIN CARHART-HARRIS: Yeah.
+49:21 You got professionals around,
+and most people generally
+49:23 tolerate that setting quite
+well, surprisingly well.
+49:27 But yeah.
+49:28 We do all that.
+49:28 And yes, we do
+see the opening up
+49:32 of the communication across
+systems in the brain.
+49:36 And it does speak
+to intuition about
+49:39 the subjective experience.
+49:41 The different modalities might
+be blending with each other.
+49:46 ANDREW HUBERMAN: Sorry
+for interrupting,
+49:48 but I have to ask, is it
+thought that the activation
+49:50 of the serotonin
+2A receptors what's
+49:53 responsible for the increased
+communication between brain
+49:56 areas that under
+normal circumstances
+49:59 would not be communicated?
+49:60 ROBIN CARHART-HARRIS: Yes.
+50:01 So there's a few reasons why
+some modeling work that--
+50:04 computational modeling work that
+first identifies where the 2A
+50:07 receptor is and then looks at--
+50:10 models its basic effect
+on neural activity.
+50:14 Will recapitulate the--
+or recreate the effect
+50:21 that we see actually in
+the data with the scanning.
+50:25 So doing the
+computational modeling.
+50:27 You can see the same effect by
+knowing where the key receptors
+50:33 are and then making them
+do a certain thing that we
+50:36 know psychedelics do.
+50:38 ANDREW HUBERMAN: I can
+imagine two possibilities.
+50:40 And I think it's important to
+distinguish between these two.
+50:43 One possibility is that the
+activation of this serotonin 2A
+50:48 receptor leads to
+increased connectivity
+50:50 and thereby auditory and
+visual hallucinations emerge,
+50:55 changed patterns of
+thinking emerge, et cetera.
+50:57 That's the obvious
+interpretation.
+50:59 But the scientist
+in me has to ask,
+51:03 is it possible that all of
+that increased connectivity
+51:08 is occurring, and yet that is
+a distinct phenomenon layered
+51:12 on top of some other effect
+of the psychedelic drugs
+51:14 impacting access to the
+unconscious, hallucinations?
+51:19 In other words, is it the
+increased connectivity
+51:22 that's leading to the
+subjective experience,
+51:24 or are those two things
+happening in parallel?
+51:26 ROBIN CARHART-HARRIS: Well,
+they happen in parallel
+51:28 and they map to each other.
+51:30 But the question of
+causality, what causes what,
+51:34 is the tricky thing
+where I would suggest
+51:39 that the causality is circular.
+51:42 That they influence each other.
+51:44 And this gets a
+bit philosophical.
+51:47 But it matters, because
+otherwise, there's
+51:52 a trap that it's easy to fall
+into where you're thinking
+51:57 that it's all about
+the brain action
+51:59 causing the
+subjective experience.
+52:01 And that's typically what we
+do in cognitive neuroscience.
+52:04 It's like the first port of
+call materialist approach.
+52:11 But one can be a materialist,
+essentially, but still
+52:14 appreciate that circular
+causality that mind also
+52:18 interacts with brain.
+52:20 And it's so hard to
+pick the two apart.
+52:23 And there is a kind
+of essential dualism
+52:25 where subjective experience
+is a thing in and of itself.
+52:29 But that's not to
+divorce it from what's
+52:31 going on the biological level.
+52:33 ANDREW HUBERMAN:
+The reason I ask
+52:35 is because as I understand
+it, nowadays, there's
+52:38 a bit of a movement within
+the scientific community
+52:43 that studies psychedelics
+to develop drugs that can,
+52:47 essentially, cure
+or alleviate many
+52:50 of the symptoms of
+depression or trauma
+52:52 that are built off our
+understanding of how
+52:55 psychedelics like psilocybin and
+here I'll throw MDMA in there,
+52:59 although classically not a
+psychedelic, it gets lumped in.
+53:01 We can get back to that later.
+53:03 But that do not
+produce hallucinations
+53:08 or massive changes in
+subjective experience.
+53:11 Actually, I think this
+is what initially got us
+53:13 into conversation
+on Twitter as I
+53:15 had learned about this
+paper published out
+53:17 of a group at UC Davis.
+53:18 That essentially
+modifying psychedelics
+53:20 so that they have potential
+therapeutic application
+53:24 for the treatment of
+depression but zero
+53:27 hallucinogenic properties.
+53:30 And I thought, wow.
+53:31 This is going to be a
+very controversial thing
+53:33 in the world, right?
+53:34 Because the history
+of psychedelics,
+53:36 as you pointed out,
+has been one of people
+53:38 accessing different modes
+of thinking, feeling.
+53:41 Seeing things and letting go.
+53:43 Trust, et cetera.
+53:44 A therapeutic relationship.
+53:46 And here we have--
+53:48 I don't want to say pharma
+because it's not really pharma,
+53:50 but we have laboratories who
+are trying to tease apart
+53:54 the activation of receptors
+independent of all
+53:57 that subjective
+experience in order
+53:59 to, essentially, treat
+the same conditions.
+54:01 I'd love for you to
+comment on this, where
+54:03 you think it might be going.
+54:05 And whether or not
+you think that's
+54:07 the right or the wrong approach,
+if it has any validity at all.
+54:11 ROBIN CARHART-HARRIS: It is
+pharmas, just smaller pharma,
+54:14 sort of startup pharma.
+54:15 But--
+54:15 ANDREW HUBERMAN: OK.
+54:15 So because pharma
+would like to have
+54:17 drugs that can cure depression
+but don't make people
+54:19 hallucinate.
+54:19 Is that correct?
+54:20 ROBIN CARHART-HARRIS:
+Oh, they would.
+54:22 And patients might
+and the system
+54:24 would love it, because
+the system is used to it.
+54:27 It's medicine.
+54:27 ANDREW HUBERMAN: Right.
+54:28 And it doesn't give this mental
+imagery of the Summer of Love
+54:34 in San Francisco or of
+kaleidoscope eyes, right?
+54:39 It's more of--
+54:40 ROBIN CARHART-HARRIS: Yeah.
+54:41 ANDREW HUBERMAN: You
+can imagine, the more--
+54:43 I have to be careful
+with my wording here.
+54:45 Those who would not be
+inclined toward that
+54:49 might embrace a therapeutic
+that is strictly
+54:52 effective at treating depression
+with no hallucinations.
+54:54 ROBIN CARHART-HARRIS: Yeah.
+54:55 And it doesn't look like an
+individual lying on a sofa
+55:00 crying their eyes out about
+the life that they've lived.
+55:08 And that deep catharsis
+being life-transforming.
+55:12 Is very different
+from that model.
+55:16 I'm skeptical of it
+for a few reasons.
+55:21 And one is that I
+can't see the logic--
+55:28 I can't see the pieces fit
+in a way that's compelling.
+55:32 And I'm also skeptical,
+because I think it could easily
+55:36 be wishful thinking, because
+of that point that patients
+55:40 would like it and the
+system would like it.
+55:43 And you got to bear
+that in mind as well.
+55:49 So wouldn't it be
+convenient if it were true
+55:53 and you could get the
+therapeutic action
+55:55 without the psychedelic effects?
+55:57 ANDREW HUBERMAN:
+Well, in a way, that's
+55:59 a little bit of what microdosing
+seems to be designed to do.
+56:01 Like you said, take dosages
+that are below that perceptual
+56:05 or awareness of some
+effect threshold
+56:09 over a longer period of time in
+an attempt to ping the circuits
+56:12 or alter the circuits
+but not hallucinate.
+56:16 Not have a catharsis.
+56:17 ROBIN CARHART-HARRIS: So
+if microdosing can do that,
+56:21 and it's sub-perceptible,
+then microdosing
+56:23 isn't a psychedelic
+action, because whereas
+56:27 the psychedelic action.
+56:28 When psychedelic, when defined,
+means psyche revealing.
+56:32 You're not getting that effect.
+56:34 You might be getting
+the pharmacology,
+56:36 you might be getting some
+direct serotonin to a receptor
+56:39 agonism that could be driving
+a therapeutic response,
+56:43 but you can get that
+with SSRIs as well.
+56:46 And so my point is, what's new?
+56:49 OK.
+56:50 Maybe it's a bit new
+and people are now
+56:53 developing direct 2A
+agonists rather than indirect
+56:57 through a serotonin releaser
+like the selective serotonin
+57:00 reuptake inhibitors,
+the SSRIs like Lexapro.
+57:03 ANDREW HUBERMAN:
+Are there any SSRIs
+57:05 that selectively agonize,
+which folks by the way means,
+57:11 activate, in a good way.
+57:13 Agony sounds terrible.
+57:14 Those not informed might
+think that mean that disrupt.
+57:17 But that can activate the
+serotonin 2A receptor.
+57:20 Are there any drugs that will
+do that are not psychedelic?
+57:25 I'm not aware of any,
+but then again I'm
+57:26 not a psychopharmacologist.
+57:27 ROBIN CARHART-HARRIS:
+Well, there are.
+57:29 I mean, are there any
+that are licensed and used
+57:32 as medicines in psychiatry?
+57:34 I actually had this debate
+recently on social media,
+57:38 and I couldn't see a
+compelling example.
+57:43 I saw 2A agonists that
+were used for other things.
+57:46 You have a compound
+like Lesuride
+57:48 used in treating Parkinson's,
+but actually it's
+57:52 more of a dopamine agonist.
+57:53 ANDREW HUBERMAN: Right.
+57:53 So they're always hitting
+other things, right?
+57:55 ROBIN CARHART-HARRIS: Yeah.
+57:55 Yeah.
+57:56 ANDREW HUBERMAN:
+They're always tapping
+57:57 other neurotransmitters--
+57:58 ROBIN CARHART-HARRIS: All that
+being used for other things.
+58:00 So is there a
+selective serotonin
+58:02 2A receptor
+stimulator, an agonist,
+58:05 that isn't psychedelic, that
+is therapeutic in psychiatry
+58:09 and the answer firmly is, no.
+58:11 I haven't seen it yet.
+58:12 Will they develop one?
+58:14 Well, for patients
+sake, I hope so.
+58:16 Because it would be great.
+58:19 Let's wait and see.
+58:20 If they do, I doubt
+it'll be psychedelic
+58:23 and I doubt it would have much
+to do with psychedelic therapy.
+58:28 And it would be much more
+like the system we're used to
+58:32 of chronic pharmacotherapy.
+58:35 Take your drug every day.
+58:37 Let's hope they find it and
+it works for patients sake.
+58:41 But as things stand right
+now, I'm a little skeptical.
+58:46 Now, some of the
+findings that are
+58:47 being seen that are
+really exciting, fantastic
+58:51 work being done, showing
+things like increases
+58:56 in the communication
+components of neurons,
+58:60 dendritic growth, spine
+growth, synaptic spine growth.
+59:05 ANDREW HUBERMAN: Yeah,
+by the way, folks,
+59:06 just I'll interrupt for
+not necessarily spine--
+59:11 not the cerebral
+column but spines
+59:14 are these little
+tiny twigs with bulbs
+59:17 on the end of neurons that
+allow for communication
+59:20 points between neurons.
+59:21 So neuroplasticity
+is often associated
+59:23 with growth of
+dendrites and spines
+59:25 and so forth, which is
+what Robin's referring to.
+59:28 That reminds me, and I
+just want to make sure
+59:29 that we close the hatch
+on the earlier answer,
+59:32 because I interrupted you.
+59:33 Is the increased
+connectivity between--
+59:36 or communication
+between brain areas
+59:39 that's observed while people
+are under the influence
+59:41 of the psychedelic
+also observed later
+59:44 after the effects of
+the drug wear off?
+59:46 ROBIN CARHART-HARRIS: Yeah.
+59:46 ANDREW HUBERMAN:
+And then I'll just
+59:48 throw in another question there,
+because we're on to this topic
+59:50 now.
+59:51 To what extent do we think that
+neuroplasticity, structural
+59:55 changes in neurons,
+functional changes in neurons
+59:58 are responsible for that?
+59:60 And how long does that last?
+60:02 Let's say I come
+into your clinic,
+60:05 I'm a subject in your
+experiment, I take--
+60:07 come in the morning, I
+do my psychedelic journey
+60:09 five or six hours later.
+60:11 I'm parachuting back to
+reality, as we call it,
+60:14 and then I go home.
+60:16 Increase connectivity
+lasts for how long,
+60:19 and how long are the structural
+brain changes occurring?
+60:22 ROBIN CARHART-HARRIS:
+Well, you're
+60:24 asking fantastic questions,
+and partly because we
+60:27 don't have the answer yet.
+60:28 But we do have some data.
+60:32 And so we have looked
+at, first of all,
+60:35 in a sense, the functional
+plasticity of what we assume
+60:38 it to be or at
+least the functional
+60:39 changes, the increase in
+communication across systems
+60:44 that increase in
+global connectivity,
+60:46 functional connectivity.
+60:48 Do we see it after the trip?
+60:50 We know we see it during the
+trip pretty well replicated
+60:53 correlating with
+intense drug effects.
+60:55 Do we see it after the trip?
+60:57 Well the answer
+is, we've seen it
+60:59 in two different depression
+cohorts, psilocybin therapy
+61:03 for depression.
+61:04 In one study where we looked
+the next day, we saw it.
+61:08 A kind of residual effect
+similar to what you see acutely
+61:15 being seen the next day.
+61:17 And then in a
+subsequent study, we
+61:20 saw it also three weeks later.
+61:23 So we've seen it in two
+independent data sets.
+61:26 This decrease in modularity
+is how we measure it.
+61:30 It's the same
+thing, essentially.
+61:32 Broadly speaking,
+it's the same thing.
+61:34 An increase in
+global connectivity,
+61:37 functional connectivity.
+61:38 And actually,
+unpublished we've seen it
+61:40 in healthy volunteers on
+a correlational level.
+61:44 Not on an absolute
+change level, but if you
+61:47 look at its relationship
+to a mental health outcome,
+61:51 and this is an important thing
+to stress with the depression
+61:54 work, we saw a relationship
+between the magnitude
+61:57 of that change, the decrease
+in modularity or increase
+62:01 in global connectivity,
+and the improvement
+62:04 in symptom severity.
+62:05 ANDREW HUBERMAN: So interesting.
+62:06 ROBIN CARHART-HARRIS: Yeah.
+62:07 ANDREW HUBERMAN: And just
+to state it a different way,
+62:09 so what Robin is referring to
+is when you say modularity,
+62:12 as neuroscientists, we think of
+the different modular networks
+62:15 of the brain.
+62:16 The eye talks to a region
+of the thalamus involved
+62:19 in vision, which talks to the
+visual cortex, which eventually
+62:23 converges with auditory
+information, of course.
+62:26 But there's a separation
+or modularity of function.
+62:30 This increased connectivity
+is cross-modular
+62:33 in during the trip,
+but afterwards as well.
+62:35 And you're saying that that
+correlates very strongly
+62:38 with the strength of
+the therapeutic outcome
+62:40 for depression.
+62:41 I mean, the logical
+extension of that
+62:44 is that extreme modularity
+of brain function
+62:48 is depressive in some way.
+62:50 Now, we don't want
+to go too far,
+62:52 but what does that
+mean that increasing
+62:54 crosstalk between different
+modules of the brain
+62:59 is so strongly correlated with
+a positive therapeutic outcome?
+63:03 ROBIN CARHART-HARRIS:
+We don't other
+63:04 than there's a relationship.
+63:06 I mean, this is the thing.
+63:08 We need to be a little careful
+not to run with it too far.
+63:12 I mean, there's some
+things that it suggests.
+63:15 I think it suggests a more
+flexible mode of brain
+63:22 functioning, if you're not
+getting stuck in modules
+63:26 or the modules
+aren't excessively
+63:29 cut off from each other.
+63:31 But you see different things
+with different presentations
+63:34 if you were to
+look at cognition.
+63:36 Sharper cognition is
+actually associated
+63:40 with more modularity.
+63:41 So it's a rule that's
+a little slippery.
+63:44 And we need to be
+careful with it.
+63:46 ANDREW HUBERMAN: Again,
+forgive me for interrupting,
+63:49 but I think I have
+friends who are--
+63:52 I would say, are
+on the spectrum.
+63:53 Who are very linear
+in their thinking
+63:57 and extremely
+intelligent in the kind
+64:00 of classic sense of
+being able to ratchet
+64:03 through hard problems
+to arrive at a solution.
+64:06 And then I have
+friends who are-- let's
+64:08 just call them what they are.
+64:09 From the creative communities
+outside of science
+64:11 that are very expansive,
+they see connections
+64:16 between many different
+things, but sometimes, you
+64:18 have to-- not all
+of them, but you
+64:19 have to catch their ideas
+with a butterfly net.
+64:21 And oftentimes, what
+they're saying sometimes
+64:23 it just doesn't make any sense.
+64:25 Now, they also produce
+incredible creative works.
+64:28 But to have a
+conversation with them
+64:30 is anything but a
+linear experience.
+64:32 They are not random
+thought generators,
+64:35 but there's a non-linearity or
+randomness to their processing
+64:40 that's distinct from
+these other folks
+64:42 that I'm describing
+on the spectrum.
+64:43 And of course, it's a spectrum.
+64:45 There's a whole
+range in between.
+64:47 It sounds to me like there
+is some therapeutic value
+64:51 to being able to move along
+this continuum from the more
+64:55 linear to the nonlinear.
+64:56 Is that correct?
+64:57 ROBIN CARHART-HARRIS:
+Well, I think so.
+64:58 Yeah.
+64:59 It's resonating
+what you're saying.
+65:00 It's speaking to my intuition.
+65:02 That you could be very
+passy, passing things up,
+65:08 chopping things up like an
+analytical scientist like I'm
+65:11 doing a bit.
+65:12 ANDREW HUBERMAN: A splitter
+as we say in science.
+65:13 You're either a
+lumper or a splitter.
+65:15 Yeah.
+65:16 ROBIN CARHART-HARRIS:
+The way I'm
+65:17 being very particular about when
+to call something psychedelic.
+65:22 That kind of passy analytical
+way of thinking you
+65:26 might associate with
+a more modular system.
+65:30 Whereas the system that's
+more globally, interconnected,
+65:33 and open, yeah.
+65:35 Might be more flexible
+and creative and divergent
+65:38 in the associations
+and so on so.
+65:40 Yes.
+65:40 That's speaking to my intuition
+to how you're describing it.
+65:44 And I imagine, if you take
+severe psychopathology, severe
+65:48 mental illness
+like a depression,
+65:51 I've always thought that
+there's something intuitive
+65:53 about the term itself.
+65:55 Like a depression in a
+landscape, which is a halt.
+65:58 ANDREW HUBERMAN:
+Physical depression.
+65:59 ROBIN CARHART-HARRIS:
+A physical depression
+66:01 that is easy to fall into.
+66:03 And if you do, it's
+hard to get out of.
+66:05 ANDREW HUBERMAN: So almost--
+66:06 if I understand what
+you're saying correctly,
+66:08 almost like getting stuck at
+one location on this continuum.
+66:12 Because most people don't
+reside at one extreme
+66:16 or the other full time.
+66:17 They can kind of
+migrate back and forth
+66:19 between expansive states
+and more linear states.
+66:22 ROBIN CARHART-HARRIS:
+Like you do with low mood.
+66:24 If you're "healthy"
+in inverted commas,
+66:26 you can feel your low
+mood, your disappointment.
+66:28 But you can spring back.
+66:30 But someone with--
+66:31 ANDREW HUBERMAN: And you
+know you can spring back.
+66:32 ROBIN CARHART-HARRIS: Yeah.
+66:32 ANDREW HUBERMAN: Right.
+66:33 Whereas the suicidal
+depressive person or suicidally
+66:37 depressed person, somehow,
+at least in my understanding,
+66:43 there's something about that
+extreme depressive states
+66:46 and extreme anxiety states,
+something my laboratory is
+66:49 a bit more familiar
+with anxiety, which
+66:52 alters the perception of
+time such that people feel
+66:55 like that negative state
+is going to go on forever
+67:01 or that if it goes away, that
+it's going to return at random.
+67:05 ROBIN CARHART-HARRIS: Yeah.
+67:06 ANDREW HUBERMAN: Kind
+of a vulnerability
+67:08 to the time domain.
+67:09 ROBIN CARHART-HARRIS: Yeah.
+67:10 Yeah.
+67:11 And it's so tragic, that
+cognitive bias in depression
+67:15 that everything's
+hopeless and that there
+67:18 is no light at the
+end of the tunnel.
+67:20 Yeah.
+67:21 Yes.
+67:21 So if you were to get stuck in
+that rut and have that bias,
+67:25 then you're cut off
+from other things,
+67:30 other sensory
+modalities or modules,
+67:34 cut off from the world,
+cut off from other people.
+67:37 Stuck in your inner rut.
+67:40 So yes.
+67:41 I think we're sharing
+this intuition
+67:42 that a decrease in
+modularity or an opening
+67:45 up of the system, the brain
+could relate to an opening
+67:50 up of the mind that is enduring
+after the psychedelic dosing
+67:56 session.
+67:57 And yeah.
+67:57 And the third replication
+was to see in healthies
+68:00 an improvement in well-being.
+68:02 Because they're healthy, we
+don't look at depression.
+68:04 ANDREW HUBERMAN:
+So these are people
+68:05 that are healthy
+walking into the trial?
+68:07 ROBIN CARHART-HARRIS: Yeah.
+68:07 ANDREW HUBERMAN: Take
+psilocybin twice?
+68:09 ROBIN CARHART-HARRIS:
+Well, actually they do.
+68:12 But the first dose is
+1 milligram, which they
+68:15 don't feel it's a placebo dose.
+68:17 ANDREW HUBERMAN: Quote
+unquote, "micro dose."
+68:18 Yeah.
+68:18 ROBIN CARHART-HARRIS: Yeah.
+68:19 We stick EGG on their heads
+to measure their brainwaves
+68:23 during each dose.
+68:25 And 1 milligram,
+you see no change.
+68:28 ANDREW HUBERMAN: I think
+that, you microdosers.
+68:30 No, I'm just kidding.
+68:31 I mean, nothing against
+the micro doses.
+68:32 I've always just been
+a little bit skeptical
+68:34 based on my conversations
+with the scientists
+68:37 actually doing the
+work with psychedelics.
+68:42 It seems like the answer
+keeps coming back.
+68:48 1 or 2, maybe 3 macro doses
+in a controlled safe setting.
+68:53 ROBIN CARHART-HARRIS:
+Well, that's compelling.
+68:55 The evidence for
+that is compelling.
+68:57 And that's what's making all
+the difference right now.
+69:01 Microdosing is just
+appealing, but again,
+69:03 science isn't about
+what we want to believe,
+69:07 it's about what's
+actually coming through
+69:10 and what seems to
+hold up to testing.
+69:13 ANDREW HUBERMAN: I'd like
+to just take a brief break
+69:16 and thank one of our
+sponsors, which is LMNT.
+69:18 LMNT is an electrolyte drink
+that has everything you need
+69:21 and nothing you don't.
+69:22 That means, plenty of salt--
+69:24 sodium, magnesium,
+and potassium,
+69:26 the so-called
+electrolytes and no sugar.
+69:29 Now, salt, magnesium,
+and potassium
+69:31 are critical to the function
+of all the cells in your body,
+69:33 in particular, to the function
+of your nerve cells, also
+69:36 called neurons.
+69:37 And we now know that
+even slight reductions
+69:40 in electrolyte concentrations
+or dehydration of the body
+69:43 can lead to deficits in
+cognitive and physical
+69:46 performance.
+69:46 LMNT contains a science-backed
+electrolyte ratio
+69:49 of 1,000 milligrams, that's 1
+gram of sodium, 200 milligrams
+69:53 of potassium, and 60
+milligrams of magnesium.
+69:56 I typically drink LMNT
+first thing in the morning
+69:58 when I wake up in order
+to hydrate my body
+69:60 and make sure I have
+enough electrolytes.
+70:02 And while I do any kind
+of physical training
+70:04 and after physical training
+as well, especially,
+70:06 if I've been sweating
+a lot and certainly,
+70:08 I drink LMNT in my water
+when I'm in the sauna
+70:11 and after going in the
+sauna, because that
+70:13 causes quite a lot of sweating.
+70:14 If you'd like to try LMNT
+you can go to drinklmnt--
+70:17 that's L-M-N-T.com/huberman to
+claim a free LMNT sample pack
+70:21 with your purchase.
+70:22 Again, that's drinklmnt--
+L-M-N-T.com/huberman.
+70:26 Would you say that's right?
+70:27 That one or two or three
+sessions, and how far
+70:30 apart are those
+typically spaced in time?
+70:33 ROBIN CARHART-HARRIS: Yeah.
+70:34 Typically, one to three
+weeks across the sites
+70:38 is the way people are doing
+the psychedelic therapy
+70:41 dosing sessions.
+70:42 Two sessions, you know,
+Hopkins, Imperial, NYU.
+70:48 That's been a kind
+of default to--
+70:52 we actually use three
+in a current anorexia
+70:54 trial, psilocybin
+therapy for anorexia.
+70:57 Two patients left
+to see after 19
+71:03 who've gone through the trial.
+71:04 Very exciting results there.
+71:07 ANDREW HUBERMAN: You're
+seeing an alleviation
+71:08 of the obsessive thought
+about food and a willingness
+71:12 to consume healthier
+amounts of food.
+71:14 ROBIN CARHART-HARRIS: Yeah.
+71:16 Even improved weight
+at the long follow-up.
+71:19 ANDREW HUBERMAN: So critical.
+71:20 When we did an episode
+on eating disorders,
+71:22 I learned that anorexia
+nervosa, which by the way folks,
+71:26 the rates are not increasing.
+71:29 It's been pretty
+stable through time
+71:31 despite what's said about
+social media, and et cetera.
+71:34 But anorexia nervosa
+being the most
+71:38 deadly of all
+psychiatric illnesses,
+71:40 which is a big statement,
+because manic depression,
+71:45 so-called bipolar depression,
+has a 20 to 30 times
+71:48 the typical suicide rate.
+71:51 Basically, many people with
+anorexia, I think is how it's--
+71:56 is what one says, not anorexics.
+71:58 But people with
+anorexia often die.
+72:01 Many of them die.
+72:02 ROBIN CARHART-HARRIS: Yeah.
+72:03 So tragic.
+72:05 So often young people as well.
+72:07 And similarly, with suicide
+in terms of premature death.
+72:11 So the tragedy with
+psychiatry is so strong.
+72:17 It's so rewarding to
+be doing that trial
+72:19 and to be seeing good results.
+72:21 I have to check
+myself a little bit
+72:23 that I'm reporting on it in
+this really promisory way
+72:27 and the trial isn't yet
+publicly released and published.
+72:32 So it's still ongoing as well.
+72:34 ANDREW HUBERMAN: But
+that was three sessions.
+72:36 ROBIN CARHART-HARRIS:
+It is three sessions.
+72:38 And I can't say what the dosage
+is, because we still have--
+72:41 there is a blinding component.
+72:44 But there are three
+dosing sessions in there.
+72:47 Let's see now.
+72:47 I think they're two weeks
+apart and we do the follow-up.
+72:55 Yes.
+72:56 ANDREW HUBERMAN: I'd
+like to close out
+72:59 this description of the
+journey and the trip
+73:02 by extending past the
+day when people actually
+73:05 take the drug into this--
+what I've described
+73:09 as the integration phase.
+73:11 You have to re-integrate.
+73:13 All this increased connectivity
+during the session.
+73:15 Hallucinations, insights,
+anxiety, letting go.
+73:19 Maybe revelation,
+maybe epiphany.
+73:21 OK.
+73:22 Great.
+73:22 At what point is
+that consolidated?
+73:26 Meaning, are these
+patients or subjects
+73:30 in studies having
+daily conversation
+73:33 with their therapist?
+73:34 Are they journaling every day?
+73:36 And I want to keep in mind
+that most people are not going
+73:39 to be part of a clinical trial.
+73:41 And of course, here
+we're not suggesting
+73:43 what people do or not do.
+73:44 But let's just put it this way.
+73:47 Were people to use psychedelics,
+what is the way that people can
+73:53 maximize on the neuroplasticity
+and the brain changes
+73:57 in a positive way in the
+days and weeks afterwards?
+74:00 In other words, how long does
+this so-called integration
+74:03 last?
+74:04 And how far can we take this?
+74:08 I mean, I could imagine
+that how often one
+74:12 chooses to think
+about the insights
+74:14 could also have an impact.
+74:15 ROBIN CARHART-HARRIS: Yeah.
+74:16 ANDREW HUBERMAN: Right?
+74:16 Because clearly people
+went to raves, clearly
+74:18 people did psychedelics
+in the '60s.
+74:20 We don't know if clearly
+people do psychedelics now.
+74:24 But we don't have
+data on those people.
+74:26 You have access to the
+understanding of how they're
+74:28 spending their time and
+the therapeutic outcomes,
+74:31 which we haven't gotten to
+the numbers yet, but again,
+74:34 are incredibly impressive.
+74:36 In upwards of, as
+I understand it,
+74:37 60% or more people getting
+relief from depression.
+74:41 ROBIN CARHART-HARRIS: Yeah.
+74:42 70%, yeah.
+74:42 ANDREW HUBERMAN: 70%.
+74:43 Incredible, especially
+when compared
+74:45 to the typical antidepressant
+treatments and so on.
+74:50 So what is this
+business of integration?
+74:53 How is it done properly?
+74:55 ROBIN CARHART-HARRIS: Yeah.
+74:56 Yeah.
+74:57 Gosh.
+74:57 Well, how long does
+it last as well?
+75:00 A lifetime?
+75:02 You know?
+75:03 Life is a journey like
+a trip is a journey.
+75:07 And there's always work to do.
+75:10 As Jack Kornfield says, after
+the, ecstasy the laundry.
+75:13 And you know?
+75:14 ANDREW HUBERMAN: I love that.
+75:15 ROBIN CARHART-HARRIS: Yeah.
+75:16 Yeah.
+75:16 There'll be other good ones
+as well, but forget them.
+75:19 But yeah.
+75:21 So the work is
+ongoing, and yeah.
+75:27 But this gives you a foot up.
+75:29 It enables people to do the work
+more easily, and that's true.
+75:35 The classic psychedelics
+is also true.
+75:37 Very true of MDMA therapy for
+post-traumatic stress disorder.
+75:42 It's really giving you a
+leg up, making it easier
+75:45 to do very, very difficult
+work going back to a trauma.
+75:48 Trying to digest it,
+process it, integrate it.
+75:53 So it's such an
+essential component
+75:57 of the treatment model.
+75:60 But one has to be realistic
+as well by saying, oh,
+76:04 integration lasts a lifetime.
+76:06 Well, people
+delivering a service
+76:08 can't be there for a lifetime.
+76:11 So what's the answer there?
+76:14 And people are wrestling
+with that issue right now.
+76:20 And I think one of the solutions
+might be that it's, in a sense,
+76:24 on you to appoint.
+76:27 The therapeutic team
+can treat you to a point
+76:31 and then it becomes what
+you might call practice.
+76:35 In a similar way, that
+meditation is a practice.
+76:39 It's something that
+you have to keep up.
+76:41 And if it slips, then
+things could slip.
+76:44 And that's the way it is.
+76:47 Or you have another
+psychedelic treatment.
+76:53 So people have even used
+this term of practice
+76:55 in relation to
+psychedelics, where
+76:57 there's a psychedelic practice
+like there's a meditation
+77:01 practice.
+77:02 But I'm using meditation
+intentionally here because they
+77:08 actually think that
+meditative practice, elements
+77:15 of spiritual practice could
+be a very important complement
+77:20 to psychedelic therapy.
+77:23 And I think it's probably
+doing something similar
+77:26 in terms of promoting
+an ability to sit with--
+77:33 a former colleague of
+mine said it quite well.
+77:35 In relation to
+psychedelic therapy
+77:37 versus chronic
+pharmacotherapy or like SSRIs
+77:40 being on them all the time.
+77:42 Says psychedelic
+therapy allows you
+77:43 to sit with rather than sit on.
+77:46 And so that's quite good.
+77:48 Yeah.
+77:49 So the meditation, the
+mindfulness, the ability to,
+77:56 yes, be present-centered
+but also present-centered
+77:59 and accepting so
+if things come up,
+78:02 you can watch and
+process and then let go.
+78:06 ANDREW HUBERMAN: That
+Holy Grail of mindfulness.
+78:09 ROBIN CARHART-HARRIS: Yeah.
+78:12 ANDREW HUBERMAN: Awareness
+without reactivity, respond.
+78:16 I grew up in the
+Bay Area and you'd
+78:17 hear this language, right?
+78:19 And I'm not being
+disparaging this.
+78:20 I have friends that are on
+the board of Esalen and work
+78:23 down there.
+78:24 And I've gone there.
+78:26 And yet you hear
+these terms, right?
+78:29 Be responsive, not reactive,
+which to a neuroscientist
+78:32 is like grates on me,
+which probably just means
+78:36 I have issues.
+78:37 And surely, I do.
+78:38 But what does that mean?
+78:41 It's saying like, oh,
+to be the observer
+78:43 but not be drawn
+into the experience.
+78:45 And again, I don't want
+to be overly reductionist,
+78:48 but what I find so compelling
+about the emerging data,
+78:53 because it really is data,
+on psychedelics as treatments
+78:57 for depression and trauma,
+namely psilocybin and MDMA
+79:01 is that it really seems to
+allow people this space that
+79:05 is so commonly thrown around.
+79:07 Giving space between
+stimulus and reaction.
+79:09 Viktor Frankl talked about this.
+79:10 But I've been reading
+a wonderful book
+79:12 called The Prince of Medicine.
+79:14 Dates back to the
+origins of medicine.
+79:15 Very dense book.
+79:16 People have been
+talking about this stuff
+79:18 and thinking about this
+stuff for thousands of years.
+79:22 Psychedelics seem to give people
+access to that better version
+79:26 of self, which is remarkable.
+79:29 What's also remarkable, it's,
+perhaps, worth pointing out
+79:31 is that, five years
+ago, I never would
+79:33 have been comfortable
+having this conversation.
+79:34 I would have been
+afraid to lose my job.
+79:36 Stanford Magazine, this week,
+just published an entire issue
+79:40 about psychedelics with
+how ketamine works, MDMA,
+79:43 psilocybin with the appropriate
+cautionary notes in there.
+79:46 But clearly, times are changing.
+79:50 Speaking of which, I know you're
+doing a trial on first-time use
+79:56 of psychedelics.
+79:57 What inspired that?
+79:59 And what are you observing?
+80:01 And as you tell us
+that, please give us
+80:04 a few of the key contours.
+80:06 What's the dose, how
+old are these subjects?
+80:11 I'm assuming it's men, women.
+80:12 Are they suffering
+from depression or not?
+80:15 What's the landscape
+of that study?
+80:16 And I realize this is still
+early days of the study
+80:19 or maybe it's close
+to completion.
+80:20 It's not yet published,
+however, correct?
+80:22 ROBIN CARHART-HARRIS: It's not
+published, it's not submitted,
+80:25 it is completed.
+80:25 So this was another one of
+our COVID studies, in a sense,
+80:29 meaning COVID hit and we
+had to finish the study.
+80:32 And it was hard to finish
+the study because of COVID.
+80:35 That was true of our psilocybin
+therapy versus escitalopram.
+80:38 Lexapro trial, which is
+published in The New England
+80:43 Journal of Medicine.
+80:44 But the--
+80:45 ANDREW HUBERMAN: This was '20--
+that paper, by the way, folks,
+80:47 we'll provide a link to
+in the show note captions
+80:49 as well as some of
+Robin's other papers.
+80:52 I think the 2022 New England
+Journal paper is really
+80:56 fabulous given the different
+dosages and the comparison
+80:59 to, essentially,
+what is microdosing
+81:01 and the comparison
+to citalopram.
+81:02 ROBIN CARHART-HARRIS: Mhm.
+81:04 Yeah.
+81:04 That's interesting
+that you link the way
+81:06 we gave small doses of
+psilocybin to microdosing.
+81:09 We didn't think of it that way.
+81:11 We thought it was just
+a necessary placebo
+81:15 for the big dose,
+the 25 milligrams.
+81:19 Yeah.
+81:20 So that we could say to everyone
+we're giving you psilocybin
+81:23 and not be lying.
+81:24 Yeah.
+81:24 For those who got escitalopram,
+Lexapro for six weeks,
+81:29 they got a very, very
+low dose of psilocybin.
+81:31 But it allowed us to standardize
+all the psychotherapy and so
+81:33 on.
+81:34 But the other study
+that you're referring to
+81:37 was in healthy volunteers.
+81:40 Middle-aged.
+81:42 Average age, I think, was 40.
+81:44 So not your typical
+student study
+81:46 that is so often the case
+in psychology research.
+81:50 All the undergrads end up
+volunteering for your study.
+81:54 So this is more of an
+age range and also--
+81:59 I think it was an equal
+proportion of male and female.
+82:03 All the staff
+actually were female,
+82:05 which the staff were
+very proud of them.
+82:07 ANDREW HUBERMAN: Although,
+it produces its own potential
+82:09 confound, right?
+82:10 To become all one sex of staff.
+82:13 ROBIN CARHART-HARRIS: Possibly.
+82:15 ANDREW HUBERMAN: Yeah.
+82:15 ROBIN CARHART-HARRIS: They
+did a good job in the sense
+82:17 that we saw significant
+improvements in well-being
+82:22 at the end of the trial.
+82:23 So let me describe the design.
+82:25 It was a repeated measures
+design, meaning people come in,
+82:30 you collect your baseline
+data and do a brain scan,
+82:34 and you give people a placebo.
+82:37 We gave people a placebo.
+82:38 And actually let me
+rewind a little bit.
+82:40 Everyone's healthy volunteers,
+middle-aged never taken
+82:43 a psychedelic in their life.
+82:44 None of them.
+82:45 Entirely fresh, virgin
+people coming in.
+82:50 And the plan is to give them
+their first ever psychedelic
+82:54 experience.
+82:54 So that's what we
+did in this study.
+82:56 But to do it, we have this
+repeated measures design where
+82:59 they'll first get a placebo.
+83:01 And we have the
+placebo so that we
+83:03 can do all the procedures,
+all the therapy, all the music
+83:07 listening but not give a
+whopping dose of psilocybin.
+83:11 Again, we gave them a
+placebo dose of psilocybin.
+83:14 1 milligram.
+83:15 We stick EEG headsets
+on during the experience
+83:19 to record the brain activity
+from the scalp, the oscillating
+83:25 electrical activity.
+83:26 And we do the MRI scanning
+before and after to see deeper
+83:31 into the brain, and we can look
+at the functional connectivity
+83:35 that we were referring to
+earlier, and also properties
+83:38 of brain anatomy, which
+we did in this study.
+83:41 So the short story is that
+all of the changes that we
+83:45 saw both psychologically
+and neurobiologically
+83:50 were seen with
+the 25 milligrams.
+83:53 It all happened with
+that big whopping dose.
+83:55 And what did we see?
+83:57 Well, we did see
+significant improvements
+83:59 in psychological well-being.
+84:02 We saw what I call the entropic
+brain effect, which is actually
+84:06 formerly quite accurate.
+84:08 We see an increase in the
+informational complexity
+84:12 of ongoing brain activity
+recorded with the EEG
+84:17 on the dose of psilocybin.
+84:20 The activity becomes
+more complex.
+84:22 It's harder to
+predict across time.
+84:24 It's more informationally rich.
+84:26 And that effect
+correlates as it does
+84:28 very reliably with the magnitude
+of the subjective effect.
+84:32 So the bigger the trip, the
+bigger this entropic brain
+84:35 effect.
+84:36 Now, pretty well
+replicated finding.
+84:40 But then the MRI, seeing
+deep into the brain
+84:45 was probably our
+most exciting result
+84:48 where we didn't just see some
+functional brain changes,
+84:53 but we've seen some anatomical
+brain changes as well.
+84:56 And we used a technique called
+diffusion tensor imaging that
+84:60 looks at the cabling of the
+brain, the white matter tracts.
+85:04 And we saw a change
+in major tracts.
+85:07 So we limited our search
+space to really thick tracts.
+85:12 Really thick fibers.
+85:14 And the fibers that
+came through as changing
+85:17 were ones that traveled
+between the prefrontal cortex
+85:21 and the thalamus
+and the striatum.
+85:25 There were two tracks, two
+prefrontal tracks that changed.
+85:29 And they changed in the
+direction of a decrease
+85:32 in axial diffusivity,
+which could be interpreted
+85:38 as tract integrity where
+a decrease would be
+85:41 an increase in tract integrity.
+85:44 It is something that you
+see in the developing brain.
+85:47 The axial diffusivity
+decreases as the brain goes
+85:51 from being a baby
+to being an adult.
+85:54 Axial diffusivity goes down.
+85:57 And then in aging and
+pathologies of aging,
+85:60 axial diffusivity goes up.
+86:03 ANDREW HUBERMAN: This is
+in the opposite direction
+86:06 of the results you talked
+about earlier in terms
+86:08 of brain connectivity
+of increased
+86:10 communication across areas.
+86:12 If I understand
+correctly, and I'm
+86:14 perfectly happy to be wrong,
+by the way, that this decrease
+86:17 in axial diffusivity
+translates to a higher
+86:22 fidelity of communication
+between the prefrontal cortex
+86:25 and the thalamus and
+striatum as opposed to less.
+86:29 And your description
+of this as somewhat
+86:31 like the transition from
+babyhood and childhood
+86:36 to adulthood.
+86:37 Speaks to the same where
+we know that there's
+86:39 a massive culling of
+connections as opposed
+86:42 to growth of connections.
+86:43 So in other words,
+as we get older,
+86:45 we get better at
+doing certain things
+86:46 and less good at doing
+potentially most everything
+86:49 else.
+86:50 Is that right?
+86:52 ROBIN CARHART-HARRIS: Ish.
+86:53 Because the change was
+anatomical and not functional.
+86:58 So the other stuff was is
+really measuring communication
+87:03 in the brain by looking at
+how the activity fluctuates
+87:07 across time and whether those
+fluctuations in activity
+87:12 are synchronous between regions.
+87:14 And if they are, we say
+they're functionally connected.
+87:17 And we infer that they're
+talking to each other,
+87:19 because they go up
+and down in synchrony.
+87:21 But when it comes
+to the anatomy,
+87:23 we're talking about the
+just static material stuff.
+87:28 And so we're seeing the fibers
+and a property of the fibers
+87:35 change.
+87:37 At least that's what we think.
+87:39 And recently, we had
+an independent person
+87:42 come in and reanalyze the data,
+because one of those things,
+87:46 incredible finding
+requires credible evidence,
+87:52 really strong evidence.
+87:53 And I would say, the evidence
+at the moment is one study.
+87:57 So we need to be
+cautious on that.
+87:59 But we did re-analyze it
+and use this correction
+88:03 procedure-free water correction
+to be more sure that it
+88:08 was a change in the
+actual microstructure
+88:11 rather than something to do
+with the extracellular space.
+88:15 The water surrounding
+the fibers.
+88:17 And it came through.
+88:19 In fact, the change
+was strengthened
+88:22 by doing this correction step.
+88:23 ANDREW HUBERMAN: So
+this is neuroplasticity
+88:26 as the consequence of one
+first time session with 25
+88:30 milligrams of psilocybin.
+88:32 ROBIN CARHART-HARRIS: Yeah.
+88:33 Yeah.
+88:33 So we're excited and the two--
+88:36 ANDREW HUBERMAN:
+Understandably so.
+88:36 ROBIN CARHART-HARRIS: --the two
+different-- the second analyst
+88:39 coming in wasn't
+sure she believed it
+88:41 and then she thought this
+correction technique might
+88:45 kill the result and then it came
+through, and she's like, OK.
+88:48 Now, I'm excited too.
+88:49 So we'll see.
+88:51 We don't know what it means.
+88:52 What does it mean functionally?
+88:53 We don't know.
+88:54 How did the people change?
+88:56 Well, psychologically, as I
+said, well-being improved.
+89:00 We did look at their
+cognition, and we
+89:03 used a cognitive
+flexibility paradigm that
+89:06 looks at people's ability
+to notice a rule change
+89:11 and then flexibly adapt their
+behavior based on noticing
+89:15 this rule change and people
+improved after the 25
+89:19 milligrams and didn't
+significantly improve
+89:22 after the placebo dose.
+89:24 There weren't correlations with
+the DTI change, the cabling
+89:29 change and these
+psychological outcomes.
+89:31 But with these studies
+and smaller sample sizes,
+89:35 you don't always see those
+correlations come through.
+89:39 So it's something.
+89:40 We don't know what it means.
+89:41 But it's a change
+in brain anatomy
+89:45 that's in the opposite
+direction to what
+89:48 you see in an aging brain
+or with pathology of aging.
+89:52 And it's what you see
+in a healthy brain
+89:54 as it goes from normal
+neurodevelopment
+89:58 into adulthood.
+89:59 ANDREW HUBERMAN: Very, very
+exciting and intriguing.
+90:01 And I appreciate
+that you highlighted
+90:03 that it's just one study,
+although from everything you've
+90:06 said, it sounds like it's
+been done with immense rigor.
+90:08 So we will eagerly await the
+publication of that study
+90:12 so we can peruse all the data
+and the subsequent studies.
+90:16 I want to hear a
+bit about the study
+90:19 that you have been carrying
+out on the use of psilocybin
+90:23 for the treatment
+of fibromyalgia.
+90:25 I'm intrigued by
+fibromyalgia, because I
+90:28 have a good friend who also--
+90:30 I won't reveal who it is.
+90:32 No.
+90:32 It's not me.
+90:33 This isn't the "I
+have a friend thing."
+90:34 Who also is a scientist who
+sits at a fairly high position
+90:38 in the National Institutes
+of Health who quietly
+90:42 has expressed to me
+that they are incredibly
+90:45 frustrated with the fact that
+the standard medical community
+90:49 has largely ignored
+fibromyalgia.
+90:53 And that for many years, it was
+lumped with things like chronic
+90:57 fatigue syndrome and
+other so-called--
+90:60 again, so-called.
+91:00 I'm not saying this.
+91:01 But people often
+refer to these as, oh.
+91:03 It's psychosomatic.
+91:04 That's all in your head.
+91:04 Which, as a neuroscientist, is
+a ridiculous statement to hear,
+91:07 because it's all in your head.
+91:08 Your brain is in
+your head after all.
+91:10 Your physiology
+and your psychology
+91:13 are influencing each other.
+91:14 Of course.
+91:15 And the world is starting
+to appreciate that more.
+91:18 But first of all,
+maybe you could
+91:20 tell people what
+fibromyalgia is,
+91:22 what inspired you to do
+a study on fibromyalgia
+91:26 using psilocybin of all
+things because that's
+91:29 surprising to me.
+91:30 And if you are allowed
+to or if you have access
+91:34 to the data in
+mind, share with us
+91:38 a little bit about what you're
+discovering in that study.
+91:40 ROBIN CARHART-HARRIS: Sure.
+91:41 Yeah.
+91:41 Happy to.
+91:42 So again, it's psilocybin
+therapy and the population
+91:46 is fibromyalgia syndrome.
+91:47 So this is people
+presenting with
+91:49 a generalized chronic pain.
+91:52 So unlike some
+other pain disorders
+91:54 where the pain is focused.
+91:56 You can say, it's my lower
+back, which is very common.
+92:00 Chronic lower back pain.
+92:02 This is more generalized.
+92:04 And for that reason, it's
+hard to know what it is.
+92:10 And that's why it's been a
+controversial space in medicine
+92:14 and it's been-- yeah.
+92:15 It's had that charge thrown
+at it that maybe it's
+92:17 psychosomatic, and
+just to your point,
+92:20 is anything ever independent
+of the mind, anyway.
+92:26 But this is actually
+a fascinating space
+92:28 for how subjective experience,
+the lived experience,
+92:33 and the mind can
+influence the body.
+92:35 Because there's some really
+interesting literature
+92:38 around the etiology.
+92:43 How the pain has come about.
+92:46 In a sense like what
+caused the pain.
+92:49 What's the story there?
+92:51 And the head of the trial, I
+would say to my colleagues,
+92:54 let's just be careful.
+92:55 Because there is some
+fascinating literature
+92:58 around things like a
+background of trauma
+93:01 and how that can relate to
+issues related to inflammation
+93:11 and how that can
+express into things
+93:13 like fibromyalgia syndrome.
+93:16 I just said, be
+very careful there,
+93:18 because if you go in
+with an assumption
+93:20 that there's some buried
+trauma, for example,
+93:22 then there's that
+whole other side
+93:24 of psychoanalysis that
+massively tripped it up
+93:27 around false memory and so on.
+93:29 And so please don't
+hold prior assumptions
+93:32 that you're going to uncover
+buried trauma in every case.
+93:36 Now, the team of
+treated, I think,
+93:39 eight people and it
+is going very well.
+93:45 Again, I just want to
+be careful with how
+93:48 I describe it to manage
+expectations and not
+93:52 get too carried away.
+93:54 But I check in with
+the team every week,
+93:57 and they're still based
+in London doing the work.
+94:01 And it's remarkable what I hear
+about the profound experiences
+94:10 that people have under the drug.
+94:11 In this study, we
+only give one dose.
+94:14 It's a very mechanistic study.
+94:16 We actually have the EEG
+cap on in the sessions
+94:20 like in the healthy
+volunteer study,
+94:21 but this time now taking it
+into a clinical population.
+94:26 And--
+94:27 ANDREW HUBERMAN: So they
+are wearing an eye mask
+94:32 under the influence of 25
+milligrams of psilocybin.
+94:35 Most of them probably have
+not done psilocybin before.
+94:38 So it's a little bit like the
+first time study in some sense.
+94:42 They have fibromyalgia that's
+debilitating in some way.
+94:49 They don't want it, obviously.
+94:51 And during the session, are
+they thinking about their pain?
+94:55 Are they being told to
+think about their pain?
+94:57 ROBIN CARHART-HARRIS:
+They're not
+94:58 being told to think
+about the pain.
+94:60 In fact, as I understand it,
+while there is a therapeutic
+95:05 model around acceptance
+of the pain, it isn't--
+95:10 unlike some of
+the PTSD work, you
+95:12 aren't encouraging them to
+focus on the index trauma
+95:17 and then work through it
+and try and digest it.
+95:20 We don't do that with the pain.
+95:22 So the pain is there, but
+there isn't an invitation
+95:27 to focus on it.
+95:28 And that's probably
+one of the differences
+95:29 with classic psychedelic
+therapy versus MDMA therapy.
+95:33 Arguably, MDMA therapy is
+more like it's a bit closer
+95:38 to traditional talk therapy
+where there is more dialogue.
+95:42 People are able to talk on MDMA.
+95:45 ANDREW HUBERMAN: In
+the MDMA trials, do you
+95:48 know whether or not
+they used eye masks or--
+95:53 because this seems to be
+an important distinction
+95:56 between, as you described,
+the therapeutic trip
+95:59 versus the trip that one
+does going into the woods
+96:02 and taking psilocybin in
+the woods or at a party
+96:05 or while staring at
+a poster or a leaf.
+96:12 Again, I'm not trying to
+trivialize those experiences.
+96:14 I mean, obviously,
+they can be profound.
+96:17 So I'm told.
+96:19 But the MDMA trials
+seem to involve,
+96:24 as you said, more
+directed dialogue.
+96:28 And sometimes, even
+empathic connection
+96:31 between people by
+they're actually
+96:32 looking at one another,
+the eyes and eye contact
+96:36 being such a key part of
+the human social cognitive
+96:40 connective networks.
+96:42 So do you know if they
+put eye masks on people
+96:46 during the therapeutic session?
+96:47 ROBIN CARHART-HARRIS:
+I'm pretty sure that they
+96:49 have the eye masks there.
+96:51 ANDREW HUBERMAN: Right.
+96:52 Because a lot of
+the MDMA work, and I
+96:54 was part of an MDMA trial.
+96:57 Was, as I understand
+geared toward developing,
+97:00 because it's an empathogen
+empathy toward the self.
+97:03 ROBIN CARHART-HARRIS: Yeah.
+97:04 I'm pretty sure they
+have the eye masks there,
+97:07 but they probably-- and
+it's a great question,
+97:10 because you could
+formally test this.
+97:11 It probably don't
+use them as much.
+97:13 ANDREW HUBERMAN: Mhm.
+97:14 ROBIN CARHART-HARRIS: The
+thing is with the classic
+97:16 psychedelics, if you're
+looking at your guides
+97:18 or your facilitators and
+their faces are melting or--
+97:21 ANDREW HUBERMAN:
+On MDMA, you just
+97:23 might really start to feel
+more connected to you.
+97:25 ROBIN CARHART-HARRIS: Yeah.
+97:26 They might look especially
+beautiful and you know--
+97:28 ANDREW HUBERMAN: sure.
+97:29 Yeah.
+97:29 ROBIN CARHART-HARRIS: And yeah.
+97:31 There's that fascinating
+effect of loving the people
+97:36 that you're with.
+97:38 And so yeah.
+97:39 I imagine they talk more
+and use the eye shades less.
+97:42 And it is more interpersonal
+rather than like intrapersonal
+97:47 or going inside.
+97:48 They do use a
+fascinating terminology
+97:50 that some people have critiqued,
+but it is a very interesting
+97:54 phenomenon.
+97:55 And it's this notion
+of the inner healer.
+97:58 They use that language a lot.
+97:60 It's been critiqued because
+it sounds very suggestive.
+98:03 You know?
+98:04 And that's probably one
+of the vehicles here.
+98:06 Driving the therapeutic
+process is suggestion.
+98:09 I think we have to
+be honest about that.
+98:14 So when they go inside,
+that's another term
+98:17 that we use very much in the
+classic psychedelic therapy
+98:20 work.
+98:21 You go inside.
+98:22 You put the eyeshades
+on, and people
+98:24 are encouraged to go inside.
+98:27 But when they do that
+in the MDMA work,
+98:30 especially, they might
+be told explicitly
+98:33 and listen to the inner
+healer and that language.
+98:37 So you could see how
+a cynic or a skeptic
+98:40 could come in and see that as
+some kind of like suggestive
+98:44 priming or biasing.
+98:46 I think they have a point.
+98:49 Skeptics often do, but I don't
+think it's all of the story.
+98:55 And just briefly, because
+it's an interesting point,
+98:59 speaking to that point
+a bit in our psilocybin
+99:03 therapy versus
+escitalopram trial,
+99:05 we measured
+pre-trial expectancy.
+99:08 And we did it for
+both conditions.
+99:11 So what kind of
+improvement do you
+99:14 expect with the Lexapro,
+the escitalopram
+99:16 at the end of the trial?
+99:17 And what kind of improvement if
+you go into the psilocybin arm
+99:21 and get two big
+doses of psilocybin.
+99:24 What kind of improvement do you
+think you'll see in that arm?
+99:28 And of course, it
+was a coin flip
+99:31 as to what arm people went into
+and there was no crossover.
+99:36 What we found was that it was
+true that we had a sample bias,
+99:42 so most people had higher
+expectation stations.
+99:45 On average, there were higher
+expectations for psilocybin
+99:48 and its efficacy
+or effectiveness
+99:51 versus the SSRI, the Lexapro.
+99:54 However, when we looked
+at the correlation
+99:58 or the predictive relationship
+between pre-trial expectancy
+100:01 and response, we saw
+that pre-trial expectancy
+100:05 for the escitalopram
+predicted response
+100:08 to escitalopram across virtually
+every single measure, all
+100:13 these different measures
+of depression and anxiety
+100:16 and well-being, and I
+think none of the scales.
+100:20 I'm pretty sure it was none of
+about 12 or so mental health
+100:25 rating scales.
+100:27 Was there a relationship
+between pre-trial expectancy?
+100:30 Even though it was high,
+it didn't predict--
+100:33 pre-trial expectancy
+didn't predict response
+100:36 to the psilocybin therapy.
+100:38 So that was a bit of a smash
+on the head for the idea
+100:44 that the classic
+psychedelic therapy is
+100:48 some kind of placebo response.
+100:50 And I think it's so important
+to address that question.
+100:54 Because if it
+doesn't come through
+100:58 as it didn't come
+through, then it
+101:01 opens up even more intrigue
+about, well, what is it then?
+101:05 If it's not just a placebo
+response or a super placebo
+101:08 response like an amplification
+of the placebo response,
+101:13 then it must be something else.
+101:14 And how intriguing?
+101:15 It has a direct
+therapeutic action.
+101:18 It must be something.
+101:20 And we don't yet
+know what it is.
+101:22 I talked about the
+residual increase
+101:26 in global connectivity.
+101:27 That's one possibility.
+101:29 But the truth is, we're
+just scratching the surface.
+101:33 ANDREW HUBERMAN: And yet
+the therapeutic outcomes
+101:35 are, again, just so
+marvelously impressive.
+101:40 I'm curious as to why as--
+101:43 well, there are that many labs.
+101:44 But the laboratories that are
+focused on classic psychedelics
+101:48 for the treatment of
+depression and now as you
+101:50 mentioned, promising results
+for anorexia and fibromyalgia
+101:53 as well.
+101:53 Although preliminary
+very promising.
+101:56 Why the lack of
+attention toward LSD?
+102:02 Is it that the LSD
+trips are just too long?
+102:05 Is it that they are
+qualitatively different?
+102:10 Are there any data on
+non-microdoses of LSD?
+102:14 And here I want to
+be very careful,
+102:16 because I learned through my
+interactions on social media
+102:19 that this term microdose
+is very misleading.
+102:22 And in some cases, can be
+dangerously misleading,
+102:24 because, as you
+mentioned earlier,
+102:26 the effective
+psychedelic dose or the--
+102:31 effective meaning
+that can induce
+102:33 a real trip with hallucinations,
+et cetera, of LSD
+102:37 is actually in the
+microgram range.
+102:42 So some people hear microdose,
+and they think microgram of LSD
+102:45 is a-- micrograms is a
+microdose when, in fact,
+102:49 a macrodose of LSD can be
+measured in micrograms, right?
+102:53 So this is where in the
+absence of scientific training,
+102:57 people can really go astray.
+102:60 Or even just in lack
+of understanding
+103:01 of the metric system.
+103:03 And since now you're a
+recent arrival to the US,
+103:08 fortunate for us.
+103:09 Sorry.
+103:09 England's loss is
+the US's gain by--
+103:13 Robbins Lab moved from England
+to the United States recently.
+103:17 So score 1 for us.
+103:19 But why isn't there more
+use of LSD in these trials?
+103:24 ROBIN CARHART-HARRIS:
+I think it probably
+103:26 is the duration of the trip.
+103:28 It used to be stigma
+and it was easier
+103:32 to get your psilocybin
+study through,
+103:34 because others were, they
+were getting that through.
+103:38 So there was the likes of
+Franz Vollenweider in Zurich
+103:40 in Switzerland and
+then Roland Griffiths
+103:43 coming along and doing the
+psilocybin work at Hopkins.
+103:47 So you could appeal
+to that precedence
+103:50 and say, well, they're
+doing it over there.
+103:52 Can we not do it
+in little England?
+103:56 So that's how it worked for us.
+103:58 We did actually go on
+and do an LSD study
+104:01 once we'd laid the foundations
+for doing this kind of work.
+104:07 And it was a brain
+imaging study.
+104:08 It was a really
+extensive one actually
+104:10 where we used both MRI
+and another modality
+104:13 called MEG, sort of
+super EEG in a sense.
+104:18 But you know, why didn't
+that turn our heads
+104:23 to think, oh, should we not
+be doing our trials with LSD?
+104:28 It does have something
+to do with the pragmatics
+104:31 like a study day with
+psilocybin is long enough.
+104:35 ANDREW HUBERMAN: So
+four to six-hour trip?
+104:37 ROBIN CARHART-HARRIS: Yeah.
+104:38 And the FDA asked us to
+have the people in the lab
+104:45 until eight hours post-dose,
+which personally I think
+104:49 could be quite excessive,
+especially if it's a low dose.
+104:52 And if you have that in the
+placebo condition as well,
+104:55 it becomes impractical.
+104:57 ANDREW HUBERMAN: Yeah.
+104:58 Scientists are not
+paid nearly enough
+104:60 to warrant the-- there's
+no such thing as overtime
+105:03 for the graduate
+students and postdocs.
+105:04 ROBIN CARHART-HARRIS: Yeah.
+105:05 It's often those
+more junior members
+105:07 that are doing that
+really hard work.
+105:09 ANDREW HUBERMAN: It was
+described very well to me
+105:11 by a student when I was-- a
+graduate student said to me,
+105:15 they really can't afford
+to pay us by the hour.
+105:18 Because we used to work.
+105:20 He was a electrophysiologist,
+so he would run experiments.
+105:22 No joke, folks.
+105:23 Three to five-day experiments.
+105:26 Sleeping in bouts of
+two hours here or there
+105:29 in a dark room with a bunch
+of equipment and recordings.
+105:33 So these are long, long
+acute electrophysiological
+105:37 recordings.
+105:38 So yeah.
+105:39 No scientist does it for
+the money, I promise you.
+105:44 There is money in
+pharma, there is not
+105:46 money in personal income.
+105:49 It's not lucrative for
+the basic scientist.
+105:52 So yes.
+105:54 LSD is what?
+105:55 Anywhere from 8 to 15
+hours, something like that.
+105:58 ROBIN CARHART-HARRIS: Yeah.
+105:58 15 would be a little long.
+105:60 You'd be a bit worried
+if you were still
+106:01 tripping at that time, maybe
+with a really big dose.
+106:03 ANDREW HUBERMAN: Oops.
+106:04 No.
+106:04 Just kidding.
+106:06 ROBIN CARHART-HARRIS: Yeah.
+106:07 Eight hours plus-- and
+dose dependent, yeah.
+106:10 If it's a bigger dose,
+it's a longer experience.
+106:13 But if you're going
+to dose say, 10:00 AM
+106:17 in the morning, which is more
+or less how it often goes, then
+106:21 that's 6:00 PM still
+feeling the effects.
+106:24 And then how long do you
+wait now to close things out
+106:29 before they can go home.
+106:30 Even with psilocybin, you
+have people still at work
+106:34 into the evening.
+106:35 And the staff are
+always there later,
+106:37 of course, because they've
+got to pack up and yeah.
+106:40 So these are long days.
+106:42 And it's too much, you know?
+106:45 ANDREW HUBERMAN:
+That makes sense.
+106:46 Practical constraints.
+106:48 I learned from a recent
+guest on this podcast
+106:52 that we recorded with,
+Dr. Satchin Panda who
+106:54 is a colleague of mine when I
+was down at the Salk Institute.
+106:57 Pioneered a lot
+of the studies on
+106:58 so-called intermittent fasting.
+107:00 That the reason that the eating
+period in these studies--
+107:04 in animals and now
+on humans is 8 hours,
+107:07 the feeding window
+in these studies
+107:08 is because the graduate student
+was going to, otherwise,
+107:12 lose their relationship.
+107:14 Because their significant
+other says, listen,
+107:16 you can be in the lab
+for 12 hours, that
+107:18 meant some hours before the
+experiment, then 8 hours,
+107:21 and then some hours afterwards.
+107:22 But you can't stay
+in there longer.
+107:23 And many people use the
+eight-hour feeding window
+107:26 as a consequence.
+107:27 So the scientist has to
+exist and be carried out
+107:29 in real-world frame.
+107:31 ROBIN CARHART-HARRIS: It does.
+107:31 ANDREW HUBERMAN: Yeah.
+107:32 ROBIN CARHART-HARRIS: It does.
+107:33 ANDREW HUBERMAN: MDMA is a
+little bit shorter, right?
+107:37 It's about a four to--
+107:38 it's also about four
+to six hours, correct?
+107:39 ROBIN CARHART-HARRIS: Yeah.
+107:39 It's kind of similar
+to psilocybin.
+107:41 Yeah.
+107:41 It is.
+107:42 And actually, in
+the maps work, they
+107:43 redose after a certain point.
+107:45 ANDREW HUBERMAN: The booster.
+107:46 ROBIN CARHART-HARRIS: They have
+a booster or optional booster,
+107:49 yeah.
+107:49 So there is that.
+107:51 And now, people
+are thinking, well,
+107:54 even the psilocybin sessions
+are long and expensive.
+107:59 And if you have to have
+two staff members there
+108:01 all the time, that's expensive.
+108:03 That's where most
+of the expense is.
+108:05 Is in the staffing.
+108:07 So can we abridge the
+experience, make it shorter,
+108:10 and get away with it, and get
+similar therapeutic outcomes?
+108:15 So there's a lot of
+interest in that direction.
+108:18 ANDREW HUBERMAN:
+May I ask about--
+108:19 sorry to interrupt,
+but I want to make sure
+108:21 I don't forget to ask about
+combination psilocybin MDMA
+108:26 therapies.
+108:26 The reason I ask about this is--
+108:28 and here, truly
+not me, but I know
+108:31 people who do
+self-administered combination
+108:36 psilocybin and MDMA.
+108:38 I think I heard this right.
+108:39 I think it's called
+a hippy flip.
+108:42 There's another one
+that involves LSD too.
+108:44 Again, I'm not suggesting people
+do these drug combinations.
+108:47 But the way it was
+described to me
+108:49 was that the psilocybin,
+because it's so serotonergic,
+108:54 sometimes can be not a downer
+but can have a bit of kind
+108:58 of a murky feel to it.
+108:60 Some real deep
+introspection, sometimes
+109:02 in the darker realms of one's
+psyche depressive thoughts,
+109:06 et cetera.
+109:06 Not that it necessarily stays
+that way throughout the trip,
+109:09 but that the MDMA,
+because it has
+109:12 a very strongly serotonergic
+but also dopaminergic--
+109:16 I mean, it has an
+amphetamine component.
+109:18 Cocaine-like, in fact.
+109:20 If you've ever seen
+someone on MDMA,
+109:22 their pupils are about
+the size of a quarters.
+109:25 For a reason, they're
+extreme autonomic arousal
+109:30 compared to a sedative,
+which by the way,
+109:33 would constrict the pupils.
+109:35 So they describe the use
+of MDMA to balance out
+109:39 the affect component of it.
+109:43 What are your thoughts on
+combination psilocybin MDMA?
+109:47 Does this hold any
+therapeutic potential?
+109:49 This is, obviously, backyard
+chemistry in the sense
+109:53 that people are cowboying
+this stuff on their own,
+109:57 which again, I don't
+really recommend.
+109:59 I'd like to see the
+science go first,
+110:00 but I understand this is how
+it works in the real world.
+110:03 Yeah.
+110:03 What are your thoughts
+on combining compounds?
+110:06 ROBIN CARHART-HARRIS: Yeah.
+110:07 Well, I guess, they're cowboying
+it in recreational context,
+110:11 but also underground therapists
+do work with this combo.
+110:14 ANDREW HUBERMAN: That's
+what I'm referring to.
+110:15 So I'm not talking about people
+partying with this stuff.
+110:18 I'm talking about there are
+thousands now of therapists
+110:22 that offer psychedelic
+therapies illegally,
+110:25 really, because it's not
+legal at least, not in the US,
+110:27 to possess or sell.
+110:28 But that are doing this.
+110:30 ROBIN CARHART-HARRIS: Yeah.
+110:30 ANDREW HUBERMAN: So that's
+really why I'm asking.
+110:32 ROBIN CARHART-HARRIS: Yeah.
+110:33 And I think there's
+something to be said for--
+110:35 one has to be careful
+with this as a scientist.
+110:37 But if they're doing
+it, are they using
+110:41 some kind of trial and error?
+110:42 The same is true, of
+course, with longer history
+110:46 of psychedelic plant
+medicine use if by plants, we
+110:50 include the fungi as well.
+110:52 So in the extended sense plants.
+110:55 There will have been
+trial and error there.
+110:57 It might not be as systematic
+as the science we do today,
+111:00 but maybe there's been
+a learning process.
+111:03 And maybe what they
+do, they've come
+111:06 to because they found it works.
+111:08 So by that principle, I'm
+interested in that combination
+111:11 and whether it does offer
+some advantages, maybe,
+111:15 in certain patients.
+111:18 One of the buzz
+terms in medicine
+111:20 these days is
+precision medicine.
+111:23 A precision medicine and
+personalized medicine.
+111:26 So maybe there are
+certain cases where
+111:29 introducing say, psilocybin
+after the MDMA or the other way
+111:35 around could offer
+some advantages.
+111:39 And the differences
+are interesting.
+111:41 Psilocybin can get
+you to deep places.
+111:46 Maybe the kernel of your
+suffering and major life
+111:53 experiences and complexes
+that are causally
+111:58 linked to whatever the pathology
+that you're presenting with.
+112:03 But it can do it, sometimes,
+quite aggressively.
+112:06 And if it say, post-traumatic
+stress disorder,
+112:10 it can be overwhelming.
+112:12 And you can fight it.
+112:13 And really, it's that.
+112:16 The resistance is
+really challenged,
+112:18 and they fight back.
+112:21 And the therapeutic
+breakthrough and the progress
+112:24 isn't happening because
+you've agitated the defense
+112:27 mechanisms.
+112:29 Whereas what MDMA offers
+is something arguably
+112:33 more directionally reliable
+in terms of the valence.
+112:39 It's more directionally positive
+generally, an MDMA experience.
+112:43 ANDREW HUBERMAN: Hard to
+have a bad time on MDMA.
+112:45 ROBIN CARHART-HARRIS: Yeah.
+112:46 ANDREW HUBERMAN: To be
+quite blunt, I mean.
+112:47 But one of the concerns
+I had with MDMA,
+112:50 I've never done
+it recreationally.
+112:51 I have had not and have not
+ever done it recreationally.
+112:55 But when it was done in
+this therapeutic setting,
+112:58 I realized, because there was
+a music on at the beginning,
+113:01 I actually asked
+them to turn it off,
+113:03 because I realized that
+the music was becoming
+113:06 such an attractor
+to my attention
+113:08 that I suddenly was starting
+to think about music
+113:10 and my love of
+music, which was not
+113:12 the focus of the session
+that was there for.
+113:16 And I'm glad that they
+did turn the music off,
+113:18 because the moment
+they did, I was
+113:20 able to drop in within the eye
+mask to this sort of go inward
+113:22 and address some certain
+issues that at least to me
+113:25 felt key and productive.
+113:27 So that seems to be the
+kind of hazard with MDMA.
+113:30 Is that it's such an empathogen
+that one could start to-- you
+113:36 could go down any number
+of different rabbit holes.
+113:40 ROBIN CARHART-HARRIS: Yeah.
+113:41 But it's also-- it's a
+strength, because you well,
+113:45 the classics like psilocybin
+can take you there very reliably
+113:49 but maybe a bit aggressively.
+113:51 MDMA makes it
+easier to go there.
+113:55 And that's its strength.
+113:56 And that's why that marriage
+of MDMA therapy for PTSD,
+113:60 in particular, is a good combo.
+114:03 It works, because you
+are going to go there.
+114:06 In a sense, you have to really
+make the therapeutic progress.
+114:10 You're going to have
+to go back there.
+114:12 But we're going to set it up
+so that you can go back there
+114:16 and feel safer and
+more trusting and be
+114:21 able to go back there whereas
+you've never, otherwise,
+114:25 been able to go back there
+without dissociating or having
+114:28 horrible flashbacks and so on.
+114:31 So that's the strength
+that it offers.
+114:34 I guess the limitation
+would be that, maybe, it
+114:37 doesn't take you as deep as
+the classic psychedelics.
+114:41 And I tend to think
+I'm biased on this one,
+114:44 that there's a kind of
+honesty to the classics
+114:46 in that it is hell
+as well as heaven.
+114:50 And that's the psyche.
+114:52 It isn't all roses.
+114:55 ANDREW HUBERMAN: I
+really appreciate
+114:57 that you bring that up.
+114:58 Because I think that
+there's such a fear
+114:59 of so-called bad trips.
+115:02 There's such a fear in
+non-psychedelic states
+115:08 to avoid the painful and
+everything we know from trauma
+115:14 and the treatment of trauma.
+115:16 And we've had several
+guests on here.
+115:17 And my close colleague, close,
+close colleague at Stanford,
+115:20 Dr. David Spiegel, our
+Associate Chair of Psychiatries,
+115:22 Clinical Hypnotist.
+115:24 Amazing human being and
+scientist and clinician,
+115:27 has really just embedded
+this in my mind.
+115:31 That the only way
+to deal with trauma
+115:33 is to get right up next to
+that trauma to the point
+115:37 where some relief
+is experienced.
+115:38 There is no other real way.
+115:41 And so, I really
+appreciate that you're
+115:43 saying that the classic
+psychedelics may offer
+115:46 with a very strong
+nudge, perhaps,
+115:49 the opportunity to get into
+the uncomfortable in a way
+115:52 that MDMA or some non-classical
+psychedelics, perhaps, do not.
+115:58 We were talking about time
+frames or duration of trips
+116:02 and these different
+compounds and how they differ
+116:04 and how they're similar.
+116:06 I'd love for you to educate
+me on DMT and some of the work
+116:10 that you're doing with DMT.
+116:11 My understanding is that it's
+a very brief trip minutes.
+116:16 People I know who
+have done this.
+116:18 Again, therapeutically,
+actually, I'll
+116:21 just point to one very
+exciting, I think,
+116:24 group and initiative which
+is the Veterans Solutions
+116:27 Initiative, which is a group--
+116:29 this is carried out in
+Mexico, but in conjunction
+116:31 with laboratories at Stanford
+and elsewhere who are
+116:33 evaluating the neural changes.
+116:35 And this involves
+ibogaine, which
+116:37 is iboga, which is a very
+long duration psychedelic.
+116:41 22 hours or more, followed by I
+think one or two doses of DMT.
+116:47 This is for veterans to deal
+with any number of issues.
+116:51 Appears to be working
+with great success.
+116:53 And I've spoken
+to several people
+116:54 who've gone through this.
+116:55 And the way that they described
+DMT, almost across the board,
+116:59 was quote, here I'm just
+pulling quotes, right?
+117:02 Anecdata.
+117:05 The most profound experience
+of my entire life,
+117:08 even greater than the
+birth of my children,
+117:10 quote, "like being attached to
+the shockwave of an atom bomb."
+117:16 Quote.
+117:17 "There's no way I
+would do another dose,
+117:19 because the first one
+was so unbelievable."
+117:22 Interesting, by the way.
+117:23 I think most of
+us, including me,
+117:25 would think, why wouldn't
+you want to do it again then?
+117:26 But this idea that that
+was just beyond anything.
+117:29 So these are
+significant-- excuse
+117:31 me these are significant
+statements coming
+117:34 from individuals
+who have existed
+117:36 at the extremes of human
+experience to begin with.
+117:39 These are so-called
+tier 1 operators
+117:42 within special operations
+who exit and may or may not
+117:45 have trauma.
+117:46 But DMT sounds like a big deal.
+117:50 ROBIN CARHART-HARRIS: Yeah.
+117:51 ANDREW HUBERMAN: Short
+duration, really big deal.
+117:54 What do we know
+about its chemistry?
+117:55 What do we know about how
+it's impacting brain networks?
+117:58 And what in the
+world is going on
+118:01 that people are
+describing it as the ways
+118:04 I just mentioned
+a few moments ago?
+118:06 ROBIN CARHART-HARRIS: Yeah.
+118:07 It's a rocket ship.
+118:10 If the psilocybin is like a
+ship leaving port, then yeah.
+118:15 This is a rocket
+ship into craziness.
+118:20 ANDREW HUBERMAN:
+Is it serotonin 2A?
+118:22 ROBIN CARHART-HARRIS: It is.
+118:23 Yeah.
+118:24 So it is a classic psychedelic.
+118:25 It's a direct agonist, a direct
+stimulator of the serotonin 2A
+118:30 receptor.
+118:31 It's an order of magnitude
+less potent than psilocybin.
+118:38 But potency is a funny thing,
+because it's dose-dependent.
+118:41 So that doesn't mean that
+the experience with DMT
+118:43 is less than that of psilocybin.
+118:45 It's just that you
+give more of the drug.
+118:50 But that's matched
+by it's stickiness
+118:54 for the serotonin
+2A receptor, which
+118:55 is this kind of golden rule
+in psychedelic sciences
+118:59 that it was discovered
+in the mid 1980s.
+119:01 This tight relationship between
+the affinity or the stickiness
+119:05 or the binding potential of a
+psychedelic for 2A receptor,
+119:09 in particular.
+119:09 Serotonin 2A and its potency.
+119:12 And the stickier the
+drug, the more potent.
+119:15 So LSD really sticky.
+119:16 Very, very potent.
+119:17 You only need those
+tiny microgram doses.
+119:21 So DMT, by its affinity,
+is a little less potent,
+119:26 but by its effects when
+you give a standard dose,
+119:32 it's just wild.
+119:33 And DMT, because there's another
+compound called 5-methoxy DMT,
+119:39 which is a bit different
+pharmacologically
+119:42 and subjectively, it's similar
+in terms of its kinetics.
+119:46 It's another rocket ship.
+119:49 Both compounds in the wild,
+so to speak, are smoked often.
+119:56 DMT and 5-MeO.
+119:58 People are vaping
+both actually now.
+120:02 There are vape pens that are
+being developed for people
+120:07 to administer this,
+but more traditionally,
+120:10 it's been a smoking thing.
+120:12 ANDREW HUBERMAN: This is
+clinically not recreationally
+120:15 or both.
+120:16 ROBIN CARHART-HARRIS: Both no.
+120:17 I mean, underground
+practitioners
+120:19 are using the vape pens.
+120:21 They like them because
+people titrate the dosage.
+120:24 They get a feel for what it
+is to be going into this state
+120:28 so that they feel they
+can let go and go into it.
+120:33 And actually, I think
+some of the veterans work
+120:35 might be giving 5-MeO
+after the ibogaine.
+120:41 Phenomenologically, if there's
+a difference between DMT
+120:44 and 5-MeO, people
+might put it on 5-MeO
+120:48 being more of a reliable
+ego dissolution experience.
+120:52 Less visual and more
+all round immersion
+120:57 in the greater whole
+loss of self-identity
+121:02 and just immersion
+in everything.
+121:04 ANDREW HUBERMAN: Yeah.
+121:05 Maybe we could just talk about
+ego dissolution for a second,
+121:07 because it's such a
+sticky, interesting idea.
+121:11 I can take a step back as a
+neuroscientist and say, OK.
+121:15 Ego dissolution.
+121:16 This idea that-- from
+a very early age,
+121:19 we have a concept of self and
+that I wake up every morning
+121:23 and I know I'm me and
+not somebody else.
+121:25 And presumably, you do the same.
+121:26 And most people do the
+same, I would hope.
+121:30 And that there are
+objects in the world
+121:32 and people in the
+world beyond us.
+121:33 But every time I hear
+about ego dissolution,
+121:36 it sounds like it's kind
+of a temporary elimination
+121:41 of the idea that
+things start and stop
+121:46 between us and everything else.
+121:48 Almost like in a kind
+of a-- here I'm not
+121:51 trying to sound philosophical
+or metaphysical,
+121:53 but there's the molecular
+continuity of life, right?
+121:57 We're all just little bits--
+121:59 ROBIN CARHART-HARRIS:
+Which is true.
+122:00 ANDREW HUBERMAN:
+--which is true, right?
+122:02 Not a functional way to
+go through the day, right?
+122:05 Because you want to
+make a cup of coffee,
+122:07 you don't really want
+to get lost in that
+122:09 if your goal is to
+make a cup of coffee.
+122:12 But what is the power
+of ego dissolution?
+122:19 Is it the idea that we belong,
+is it a sense of meaning?
+122:24 Is it the sense that we're
+not as important as we think,
+122:27 which, of course, could be
+a wonderfully useful way
+122:30 to go through life?
+122:32 To think that we're not as--
+122:34 like we are vitally important,
+but we're not the only thing,
+122:37 right?
+122:37 Because I do believe connection
+is vital as most people do.
+122:42 What is ego dissolution?
+122:43 And why would this serotonin
+2A activation cause that?
+122:48 That's remarkable.
+122:49 ROBIN CARHART-HARRIS: Yeah.
+122:51 Great questions.
+122:52 I mean, what is it?
+122:56 You alluded to it with
+the start/stop, I think.
+122:59 Because you could
+define it by boundaries.
+123:02 In a sense what isn't
+me is as valid here
+123:08 as the a developing
+sense of what
+123:11 is me that a child
+develops at whatever age.
+123:16 And so a major characteristic
+of the ego dissolution
+123:22 experience rather than just a
+negative, a thing going away.
+123:26 My sense of self going
+away is the positive.
+123:29 Oh.
+123:30 Now, I feel interconnected
+with other people and the world
+123:34 at large.
+123:34 And I realize that there is
+that molecular continuity.
+123:38 And actually, that's
+a ground truth.
+123:40 And oh, maybe the ego thing is
+somewhat illusory or at least
+123:45 a construction of my mind.
+123:48 ANDREW HUBERMAN: And
+indeed it is, right?
+123:49 ROBIN CARHART-HARRIS:
+Well, it is.
+123:50 Yeah.
+123:51 I mean, there's no
+transcendentalism about that.
+123:54 It's just not like logic.
+123:57 ANDREW HUBERMAN: I think we
+are about it a little bit
+123:59 like family.
+123:60 I mean, we all know what
+immediate family is, but it's
+124:02 like--
+124:03 forgive me for
+interrupting myself.
+124:05 I do it all the time, anyway.
+124:07 When I teach neuroanatomy,
+some clever student
+124:10 always figures out, OK.
+124:12 Well, that's connected to
+that and that's connected.
+124:14 But ultimately,
+everything in the brain
+124:15 is connected to everything else.
+124:16 ROBIN CARHART-HARRIS: Yeah.
+124:17 ANDREW HUBERMAN: There's
+just no way around that.
+124:18 That's a true statement.
+124:19 ROBIN CARHART-HARRIS: Yeah.
+124:20 ANDREW HUBERMAN: And
+so you really just
+124:22 have to decide where you
+draw the boundaries between--
+124:24 ROBIN CARHART-HARRIS: Yeah.
+124:25 Where do you draw the line?
+124:26 ANDREW HUBERMAN:
+Where are the modules?
+124:27 What are the modules?
+124:28 You could say, the brain is
+just one big macro module.
+124:30 ROBIN CARHART-HARRIS: Yeah.
+124:31 ANDREW HUBERMAN: And then you
+also want to include the body.
+124:32 And now fortunately,
+people are starting
+124:34 to embrace this idea that
+it's not mind-body, it's both.
+124:38 Because the nervous
+system extends through
+124:40 both, of course.
+124:42 So the same could
+be said of family.
+124:44 We're related, right?
+124:46 Not just by virtue of the
+fact that we're human beings.
+124:48 If we did our
+genealogical charts,
+124:50 we would find a
+convergence at some point.
+124:52 ROBIN CARHART-HARRIS: Yeah.
+124:53 ANDREW HUBERMAN: And of course,
+this becomes a bit of a game.
+124:57 But then one realizes that
+where you draw the boundaries
+125:02 and if you draw them at
+brother, sister, parents,
+125:05 biological parents, et
+cetera, that's a game too.
+125:08 And so it is just a construct.
+125:10 ROBIN CARHART-HARRIS: Yeah.
+125:11 I mean, it is a fun game.
+125:12 Where do you draw the
+line and when to pass
+125:15 and when to collapse.
+125:17 It's also a classic
+consideration in science
+125:20 when to pass and when--
+125:21 ANDREW HUBERMAN: That
+lumper versus the splitter.
+125:22 ROBIN CARHART-HARRIS:
+There you go.
+125:23 It's brilliant.
+125:24 Yeah.
+125:25 But you asked this
+question, like, well,
+125:27 why does psychedelics do it?
+125:28 And there, we think
+psychedelics do it,
+125:32 because the target
+receptors, at least,
+125:36 classic psychedelics do it.
+125:38 And that's important to stress.
+125:39 So MDMA doesn't really
+do it in the same way,
+125:43 might soften the ego a bit.
+125:45 But yeah.
+125:46 That's debatable.
+125:47 ANDREW HUBERMAN: My
+experience with MDMA
+125:49 is that it's such a
+strong empathogen.
+125:51 ROBIN CARHART-HARRIS: Yeah.
+125:53 ANDREW HUBERMAN: And that it
+can cause empathy for others.
+125:57 Certainly, you could
+imagine situations
+126:00 where one in MDMA
+journey and afterwards
+126:03 says, oh, my oppressors are
+the people that harmed me.
+126:09 And here I'm not referring
+to my experience.
+126:10 But they did the best
+with what they have.
+126:12 Actually have empathy for them.
+126:14 Forgiveness.
+126:15 But also for oneself.
+126:16 That there's an
+empathy for self,
+126:19 I know I said this earlier, that
+is very hard for most people
+126:23 to access.
+126:24 Perhaps, not the narcissists
+out there listening.
+126:26 They'll be like, of
+course, empathy for self.
+126:28 But everyone else, I think,
+all the other healthy people
+126:34 or the healthy people
+other than narcissists
+126:37 and not picking on narcissists.
+126:38 I have to imagine
+they suffer too.
+126:39 In fact, I think that's the
+root of their narcissism.
+126:42 That empathy for
+self is not something
+126:44 that comes reflexively
+for most people.
+126:47 And here I'm not talking about
+self love or self respect.
+126:49 But this notion of being able
+to see the self as not just
+126:54 deserving of love and
+care but actually holding
+126:58 that in place while
+in confrontation
+127:01 with something challenging
+in a way that allows a more,
+127:04 not less access to adaptive
+responses to that challenge.
+127:08 I think that's the way
+I conceptualize it.
+127:10 ROBIN CARHART-HARRIS: Yeah.
+127:11 Yeah.
+127:12 I mean, drugs offer a great--
+127:15 they offer great-- they
+are great scientific tools
+127:19 for tackling this question.
+127:20 What is ego dissolution, and
+why do drugs modulate it?
+127:24 And what does that tell
+you about the brain?
+127:25 Because other drugs
+like cocaine releasing
+127:28 more of a different
+neurotransmitter,
+127:31 dopamine more than serotonin.
+127:34 The opposite is
+the case with MDMA.
+127:37 Is more of an ego
+inflator, right?
+127:39 ANDREW HUBERMAN: Oh, absolutely.
+127:40 People will become
+hyper-linear, hyper-linked
+127:44 to their own desires and wishes,
+and future outcomes become
+127:47 an obsession.
+127:48 It's the stuff of
+American Psycho
+127:51 and the cliches and stereotypes
+of the '80s cocaine culture.
+127:58 ROBIN CARHART-HARRIS: Yeah.
+127:59 Yeah.
+128:00 We did a study once
+actually looking
+128:02 at dose-dependent relationship
+with ego inflation
+128:04 on one axis and ego
+dissolution on the other
+128:07 and saw that it just massively
+passed or differentiated
+128:12 between cocaine
+and psychedelics.
+128:14 It's quite a neat study.
+128:15 ANDREW HUBERMAN:
+So cocaine makes
+128:16 people's egos super inflated?
+128:18 ROBIN CARHART-HARRIS: Yeah.
+128:19 And doesn't touch
+dissolution and the opposite
+128:21 is the case with psychedelics.
+128:23 ANDREW HUBERMAN: Is
+there any neuroimaging
+128:25 to explain how
+cocaine does that?
+128:28 ROBIN CARHART-HARRIS: That
+would be a great study.
+128:30 Yeah.
+128:30 Great idea.
+128:31 ANDREW HUBERMAN:
+We should do that.
+128:32 I have a sabbatical coming up.
+128:33 I've got 12 months of
+sabbatical coming up.
+128:35 ROBIN CARHART-HARRIS: Yeah.
+128:36 That's--
+128:37 ANDREW HUBERMAN: I'm going
+to show up in your lab.
+128:39 ROBIN CARHART-HARRIS: Yeah.
+128:39 That's a really good one.
+128:40 If it's all right to finish
+the thread on why psychedelics
+128:43 and ego dissolution,
+we do know some things
+128:46 or we have some hypotheses.
+128:47 And it's that the target
+receptors, the serotonin 2A
+128:50 receptors that classic
+psychedelics hit,
+128:53 are heavily expressed
+in what these days I
+128:55 like to call recent brain.
+128:57 Because evolutionarily,
+it's recent brain.
+128:60 It's cortex that humans have
+more than any other species.
+129:04 If you look at a mapping of
+cortical expansion from say,
+129:07 macaque or chimp to human,
+it's the very same map
+129:12 that you'll find
+the 2A receptors in.
+129:15 So that's the target.
+129:18 And it's just easy to
+think that-- oh, well, that
+129:21 could be the egoic brain and the
+classic psychedelics come in.
+129:29 They scramble up the activity.
+129:31 That's the entropic
+brain action.
+129:33 And in terms of the
+start/stop, the boundaries,
+129:39 that entropic action
+spreads out the system.
+129:43 It doesn't shut it off.
+129:44 It spreads it out.
+129:46 ANDREW HUBERMAN: Dissolution?
+129:48 ROBIN CARHART-HARRIS: Yeah.
+129:49 And you were talking about
+the headspace as well.
+129:53 So that fits.
+129:55 If it's more capacious, it fits.
+130:00 The big qualifier with
+psychedelic therapy
+130:04 that people rightly bring
+up is it doesn't last.
+130:09 That's the paradox of it.
+130:10 The paradox of ego dissolution.
+130:12 So the ego might go
+away during the trip,
+130:16 and you have these
+profound insights
+130:18 about the molecular continuity
+and how we're all one
+130:21 and interconnected.
+130:23 And then you come
+down, and however
+130:25 long later, the ego comes back,
+but maybe with a vengeance.
+130:30 And sadly, things
+can go awry when
+130:34 people haven't done the work.
+130:35 Perhaps haven't
+done the integration
+130:37 work and maybe ego
+defenses come back
+130:42 and it's not a pretty picture.
+130:45 ANDREW HUBERMAN: How often
+do you see that in the trials
+130:48 that you do?
+130:50 What percentage of
+people coming through
+130:54 do you think end up
+with worse than they
+130:58 were before the trial?
+130:59 ROBIN CARHART-HARRIS: It's
+very rare in the trials
+131:01 that we've done.
+131:04 Yeah.
+131:05 But you see defenses come back.
+131:07 So you do see people relapse.
+131:10 That's more-- if
+you're pushing out
+131:13 to like three months plus
+in something like treatment
+131:17 resistant depression,
+that's more the rule
+131:19 than the exception sadly.
+131:20 People relapse.
+131:22 If their histories are
+histories of chronic depression,
+131:26 then while you might give
+them a window of wellness,
+131:30 sadly, it doesn't last.
+131:32 That's not to say that
+it doesn't ever last.
+131:34 It does.
+131:35 And we have people who
+are in our first treatment
+131:38 resistant depression
+trial who are
+131:39 well to my knowledge
+today, back at work
+131:42 doing fantastically well.
+131:44 But sadly, the majority have
+relapsed, to my knowledge.
+131:48 ANDREW HUBERMAN: And need to
+do more psychedelic journeys.
+131:51 ROBIN CARHART-HARRIS: Well, they
+can't, because it's illegal.
+131:53 That's been the really
+difficult situation
+131:56 that we've been up against.
+131:57 Is that we do a trial where
+all of a sudden this schedule 1
+131:60 drug becomes a
+medicine in the trial,
+132:02 or at least an
+experimental medicine.
+132:04 We give the treatment, it
+works fantastically well,
+132:07 gives people a remission
+that they've never really
+132:10 had for however long,
+and then the trial ends
+132:16 and they're denied
+that treatment.
+132:17 And worse still, if they
+were to have that treatment,
+132:20 they would be
+committing a crime.
+132:22 It's a sick joke in a way.
+132:23 But that's the situation
+that we've been in.
+132:26 ANDREW HUBERMAN: And
+that's a perfect segue
+132:28 for what I want to
+talk about now, which
+132:31 is, what is the current
+state of legality
+132:36 in terms of-- or the
+progression towards legality.
+132:38 I'd also like to touch on
+the role of, let's just say,
+132:41 incoming big pharma.
+132:43 There are a lot of start
+up companies now trying
+132:45 to capitalize on
+these discoveries
+132:47 that you and others have made.
+132:50 The landscape out there
+is very unclear to me.
+132:54 Maybe I'll just call out
+some silos as I see them
+132:59 and maybe we can draw
+some bridges between them,
+133:03 if they exist.
+133:05 At the ground level,
+not the grassroots,
+133:08 but at the ground level,
+I look to laboratories
+133:11 like yours, Matthew
+Johnson's, Roland Griffith's
+133:15 some laboratories at Stanford.
+133:17 Nolan Williams.
+133:18 Laboratories studying the
+effects of psychedelics
+133:22 in human beings, so
+not animal models,
+133:24 in terms of their clinical
+application for the treatment
+133:28 of depression, anorexia.
+133:30 I now know fibromyalgia, trauma.
+133:32 Let's lump MDMA
+in there as well,
+133:34 assuming that it all
+works in equivalent way
+133:37 at the level of where the
+legislature is taking things.
+133:40 OK.
+133:40 So labs using government
+money, philanthropy, et cetera.
+133:47 Then there are the
+therapists out there
+133:52 that are accessing
+what we believe
+133:54 are clean sources of MDMA.
+133:56 Psilocybin, LSD to do this.
+133:58 They are doing it illegally.
+133:60 This is in the US or other
+Western European countries,
+134:04 because, obviously, it's
+going to differ by country.
+134:07 Who are administering
+these things
+134:09 on the basis of what they're
+reading in these studies
+134:12 that you all are publishing.
+134:14 But also expanding on
+and experimenting hippie
+134:16 flips and combination drugs
+and ketamine and et cetera.
+134:20 But let's leave ketamine out
+right now because it's legal.
+134:22 But there's that.
+134:24 Then there's the--
+134:26 I don't want to say
+recreational/open market,
+134:31 black market.
+134:32 And here I want to
+raise a flag to the fact
+134:35 that Dr. Peter Attia did
+a terrific podcast on this
+134:38 recently in his own
+podcast, The Drive.
+134:40 The fact that fentanyl--
+lacing with fentanyl
+134:43 is now showing up in MDMA
+and psychedelics that
+134:46 are purchased on the street.
+134:47 So serious caution
+to those getting it
+134:49 from uncertain sources.
+134:53 And then you've got pharma.
+134:56 And then as an umbrella
+for all of this,
+134:58 you've got the FDA and law
+enforcement agencies, which
+135:03 currently say, this
+stuff is illegal
+135:05 unless it's being used
+in a clinical trial.
+135:07 Selling it or possessing
+it can get you charged
+135:10 with a crime ranging from--
+135:11 I don't want to say
+because I don't know.
+135:13 But up to felonies.
+135:14 Right years in prison.
+135:16 So can't take it
+through airports,
+135:20 don't get caught with it,
+don't buy it, don't sell it
+135:23 kind of thing.
+135:24 So where are we going from
+that picture of the silos?
+135:29 I know things are in
+clinical trials now.
+135:31 Most people, including
+myself, are not
+135:33 familiar with how the different
+phases relate to the proximity
+135:36 to legality.
+135:38 Could you just give us the
+landscape and touch on how long
+135:42 you think it will
+be before the people
+135:44 that come through
+your trials could then
+135:46 go get a prescription
+for psilocybin
+135:48 or potentially buy
+it without the risk
+135:51 from a reliable
+source, one would hope,
+135:53 but without the risk of
+getting thrown in jail.
+135:57 I used to live in
+Oakland, California.
+135:59 My understanding-- and please
+correct me if I'm wrong, folks.
+136:02 Don't trust this information
+and get in trouble.
+136:04 My understanding
+is that psilocybin
+136:06 is decriminalized in
+Oakland, but that's
+136:09 not the same as being legal.
+136:10 So what is going on out there?
+136:12 ROBIN CARHART-HARRIS: Mhm.
+136:13 Wow.
+136:13 Well, so much.
+136:14 ANDREW HUBERMAN: Yeah.
+136:15 I just asked 55 questions.
+136:16 ROBIN CARHART-HARRIS: I know.
+136:17 ANDREW HUBERMAN: But feel free
+to answer just a subset of them
+136:20 if you like.
+136:21 ROBIN CARHART-HARRIS: Yeah.
+136:22 Well, Oakland's a funny one.
+136:24 I live close to Oakland.
+136:25 There are head shops
+in Oakland that
+136:30 might be selling cannabis and
+cannabis-related paraphernalia
+136:37 that are selling
+mushrooms as well.
+136:39 Psilocybin, mushrooms--
+136:40 ANDREW HUBERMAN: That's a fact.
+136:40 ROBIN CARHART-HARRIS: --openly.
+136:41 Yeah.
+136:41 ANDREW HUBERMAN: That's a fact.
+136:43 I can verify that.
+136:43 ROBIN CARHART-HARRIS: OK.
+136:44 ANDREW HUBERMAN: I
+haven't purchased them,
+136:45 but I've gone in and checked
+it out, what's going on here.
+136:48 ROBIN CARHART-HARRIS: Yeah.
+136:48 ANDREW HUBERMAN: Yeah.
+136:48 ROBIN CARHART-HARRIS: Yeah.
+136:49 So the police aren't
+going to prioritize
+136:55 that activity, the purchasing
+of those mushrooms as a crime
+137:02 now in Oakland because
+of the decriminalization.
+137:05 So those head shops shouldn't
+strictly be selling.
+137:08 Well, they shouldn't be selling.
+137:10 They won't have a
+license to be selling.
+137:13 Licenses don't exist
+yet for that here.
+137:18 But let's see whether
+they get shut down.
+137:22 They probably
+will, I don't know.
+137:24 But there's a church
+in Oakland sort of
+137:29 say that they're selling and
+it's part of religious rights.
+137:34 They're using that church
+model as a loophole, the way
+137:40 that Native Americans
+can use peyote
+137:43 and they have a more
+genuine case, I think.
+137:47 Because there is
+a history there.
+137:49 But they're trying to
+kind of piggyback on that.
+137:51 Anyway, that's close to
+where we are right now.
+137:55 But federally, which is really
+the major inflection point,
+138:00 is the FDA and the licensing
+of psychedelics as medicines
+138:06 to be legally prescribed across
+the country, across the US
+138:10 and beyond, that is close
+because the key phase--
+138:18 so there are different
+phases of clinical trials,
+138:20 and the key one to know
+about is phase III.
+138:23 Phase III trials are
+licensing trials.
+138:26 If they're successful,
+and typically you
+138:28 have to do at least
+two successful ones,
+138:30 show the results to
+the regulators who
+138:33 are the FDA, the medicine
+regulators, and say,
+138:36 is this good enough now for
+you to give me a license
+138:39 so that I can sell and provide
+this medicine that we've
+138:43 demonstrated is a medicine.
+138:45 So that work has been
+done with MDMA therapy
+138:49 for post-traumatic
+stress disorder.
+138:52 MAPS have led that work and
+done two phase III trials.
+138:56 I think they've already
+publicly announced
+138:58 that the second
+trial had results
+139:00 consistent with the first.
+139:02 We know the results
+of the first,
+139:03 because they're published and
+they were remarkably good.
+139:07 Something like 67%
+remission rates.
+139:09 ANDREW HUBERMAN: And long term.
+139:10 My understanding is
+some of those remission
+139:12 rates for trauma were years,
+which is different than what
+139:16 you're describing
+for psilocybin,
+139:18 where people might
+need ongoing dosing.
+139:19 ROBIN CARHART-HARRIS: Yeah.
+139:20 That's true.
+139:21 Yeah.
+139:22 Yeah.
+139:22 ANDREW HUBERMAN:
+But of course, just
+139:23 for trauma in those trials.
+139:25 My understanding is those
+MDMA trials were not
+139:27 focused on depression.
+139:28 ROBIN CARHART-HARRIS: Yes.
+139:29 Yes.
+139:29 Focused on the trauma.
+139:33 So that's something,
+because that data
+139:36 is being filed now, to my
+knowledge, like as we speak.
+139:40 And they're anticipating
+a decision maybe this year
+139:45 with rollout happening
+as early as next year.
+139:48 I mean, that's
+best case, I think.
+139:50 ANDREW HUBERMAN: Could I ask you
+when you, when you say rollout,
+139:52 and it's the appropriate
+term for MDMA, because
+139:55 of so-called rolling.
+139:58 About 20% of my
+audience, maybe 50
+139:60 will understand that not
+funny joke that I made.
+140:04 Who's going to roll it out?
+140:07 Where would one get the
+clean source of MDMA,
+140:11 meaning not laced with fentanyl,
+not laced with methamphetamine,
+140:16 not undergone any
+chemical conversion
+140:19 to some other drug which can
+happen with extended shelf
+140:21 life, et cetera.
+140:23 Are people going to go to
+their psychiatrist to get MDMA?
+140:27 And who's going to
+be providing it?
+140:29 Is it going to be
+some big major pharma?
+140:33 This seems like a
+serious set of issues.
+140:35 ROBIN CARHART-HARRIS: Mhm.
+140:36 It is.
+140:36 And I don't have
+all the answers.
+140:38 I do know that MAPS would be
+providing, because they've
+140:41 done the work and they have
+set themselves up in a sense
+140:45 to potentially
+become the provider,
+140:51 whether as a pharma company,
+which is the big question
+140:54 they're wrestling
+with at the moment.
+140:56 It's very expensive to
+become a pharma company.
+141:00 ANDREW HUBERMAN: And yet
+they probably deserve
+141:02 to make the choice,
+because they've
+141:04 put in so many years of hard
+work when all of this stuff
+141:08 was considered like
+raver culture party drug,
+141:11 they were the ones that spotted
+the therapeutic potential.
+141:16 I mean, we knew there was
+therapeutic potential based
+141:18 on work going back many
+decades, but points to them,
+141:21 and I think in my opinion,
+they should have the agency
+141:24 to make those decisions.
+141:25 ROBIN CARHART-HARRIS: Yeah.
+141:26 And it's such a remarkable
+thing that's been achieved.
+141:29 And I think they've done it
+all on philanthropic donations.
+141:34 I think so.
+141:35 Yeah.
+141:36 So there is this
+big question mark.
+141:41 And the FDA are also
+asking questions about,
+141:45 to your question,
+who can provide this,
+141:49 because in the phase III
+work and up until this point,
+141:53 there's been a MAPS training,
+a MAPS therapist training.
+141:56 And you have to do this
+formal training in order
+142:01 to be a practitioner
+within the trials.
+142:04 But now, there's a
+question from the FDA
+142:06 whether that MAPS training
+can be the training
+142:10 that a clinician has to
+have to now be a provider.
+142:15 And when I say rollout,
+it's like offering this
+142:20 as a service, essentially.
+142:21 And so where would the
+referral come from?
+142:24 That's a good question.
+142:25 That I'm not 100% on the answer.
+142:27 Whether it would have to come
+from a psychiatrist or whether
+142:31 someone's--
+142:33 sort of general physician
+could do that referral.
+142:37 But they will be going
+to a provider who
+142:40 is licensed and certified and
+will have done some training.
+142:45 And there will be
+a consensus on what
+142:48 constitutes good enough
+training to provide.
+142:51 There will also be
+some stipulations
+142:53 on the basic underlying
+professionalism
+142:56 of the clinician who provides.
+142:59 So I imagine, they'll have to
+be a mental health professional.
+143:03 I don't think they would have to
+necessarily be a psychiatrist,
+143:06 they could be, I think,
+a clinical psychologist.
+143:09 For all the dosings, I
+think without question,
+143:12 there would have to be a
+physician present or at least
+143:15 within ready access in
+case of an emergency.
+143:18 ANDREW HUBERMAN:
+Yeah, especially,
+143:20 with MDMA because of the
+propensity for cardiac issues.
+143:23 ROBIN CARHART-HARRIS: Yeah.
+143:24 ANDREW HUBERMAN: Because of
+the amphetamine properties.
+143:26 And where is psilocybin in
+terms of the phase trials?
+143:31 Is it in phase II, phase III?
+143:32 ROBIN CARHART-HARRIS:
+It's in phase III.
+143:34 There's psilocybin
+therapy work being
+143:36 done for treatment
+resistant depression
+143:40 by a company called Compass.
+143:42 Those trials which
+are always multi-site.
+143:46 So there's always a bunch
+of teams or labs in a sense.
+143:51 Geographically spread
+out that are each
+143:53 contributing to data that
+then gets matched together
+143:56 and is then submitted as part
+of the phase III trial results.
+144:01 So that's happening
+with Compass right now.
+144:03 It's psilocybin therapy for
+treatment-resistant depression.
+144:06 Those trials have
+just started and I
+144:09 think the earliest
+estimate that I
+144:11 heard in a journalistic
+article was
+144:15 because I don't think
+Compass would say
+144:17 or they wouldn't say
+publicly something like 2026.
+144:21 ANDREW HUBERMAN: '26.
+144:22 Wow.
+144:23 So MDMA is ahead of psilocybin.
+144:25 ROBIN CARHART-HARRIS: Oh, yeah.
+144:26 Yeah.
+144:26 It's quite a few years ahead.
+144:28 And it's more of,
+not a certainty
+144:32 but it's very, very
+strong position with MDMA.
+144:35 Whereas the work's
+only just begun
+144:38 with psilocybin in terms
+of the phase III trials.
+144:40 But then you have
+this other situation
+144:42 of however many psychedelic
+research centers
+144:45 there are now across the globe,
+we had the first one in London
+144:53 in 2019.
+144:54 The first one in
+2019, it's 2023 now,
+144:57 and I don't know
+how many there are.
+144:59 But so much has happened in
+such a small space of time.
+145:04 Yes.
+145:05 But all these
+different indications
+145:07 I've been able to tell
+you about-- anorexia
+145:09 and fibromyalgia syndrome.
+145:11 Trying to do a trial
+with a colleague of mine
+145:15 at UCSF in methamphetamine
+use disorder.
+145:19 He's got a trial going
+on in Parkinson's disease
+145:23 and chronic lower back
+pain and bipolar disorder.
+145:27 I mean, there's
+so much going on.
+145:28 OCD.
+145:30 Almost the full gamut of
+psychiatric disorders.
+145:34 Not schizophrenia, to my
+knowledge, are being looked at.
+145:38 So there's so much
+groundswell of activity.
+145:45 And I think these small
+investigator-led studies,
+145:48 typically, they're small
+because trials are expensive,
+145:51 are going to be reporting
+positive results.
+145:54 I know what we're seeing.
+145:55 And it will be four--
+145:58 let's see now, at
+least four trials all
+146:01 with really positive results
+in very difficult-to-treat
+146:05 disorders.
+146:05 And that's just us.
+146:06 And I know there's
+so much elsewhere.
+146:08 Addiction disorders as well.
+146:11 Mike Johnson's work,
+obviously, Michael Bogenschutz.
+146:15 So all this compelling
+groundswell,
+146:18 it's really something.
+146:19 And yet the system
+to really make
+146:22 a big breakthrough in terms of
+licensing is, of course, slow.
+146:26 And that can frustrate people,
+but it has to be done properly.
+146:34 ANDREW HUBERMAN: Yeah.
+146:35 Else we revert back to
+what happened in the '70s
+146:39 where there was a lot of
+interest in psychedelics.
+146:43 It's interesting to me.
+146:44 There was a close
+juxtaposition of meditation
+146:48 and behavioral approaches to
+self-directed state change
+146:53 and psychedelics.
+146:54 Meditation made it
+through the hatch.
+146:56 I mean, there were
+some years where
+146:58 it was considered counterculture
+woo magic carpet weirdo
+147:03 stuff by Western science.
+147:05 But now, I mean, there are--
+147:07 probably tens of
+thousands is not
+147:09 an overstatement of
+quality studies exploring
+147:12 how meditation can provide
+advantages for the mind
+147:15 and even for mental health.
+147:17 And psychedelics
+are now catching up,
+147:20 but they used to
+be close cousins
+147:22 in the cultural framework.
+147:25 But the problem was,
+I think, psychedelics
+147:29 were viewed as
+making people crazy.
+147:32 And university professors
+lost their jobs
+147:35 for having discussions
+like the one
+147:37 that you and I are
+having right now.
+147:39 And some people went to
+jail, but mostly people
+147:43 either left academic
+institutions
+147:45 or lost their jobs, whereas
+now these are some of--
+147:49 these studies of the
+sort that you are doing
+147:51 and that are taking place
+at Stanford and Hopkins and
+147:53 elsewhere are some of the
+greatest magnetic pull
+147:56 for philanthropy
+for universities.
+147:58 Donors are very
+interested in supporting
+148:02 these sorts of studies, because
+they and their family members
+148:06 and people they know suffer from
+psychiatric illness for which
+148:10 the current big pharma
+approaches simply have not
+148:14 worked.
+148:15 So it's interesting
+to me that what once
+148:18 was seen as poison
+is now being viewed
+148:23 as a potential therapeutic.
+148:26 It's not just
+interesting, hopefully,
+148:30 it speaks to the evolution
+of the human species.
+148:33 People seem to be coming more
+open-minded about becoming
+148:36 more open-minded.
+148:37 ROBIN CARHART-HARRIS: Right.
+148:38 Yeah.
+148:39 That's a good one.
+148:40 Yeah.
+148:42 And yet-- yeah.
+148:46 There's so much that's
+happening so fast.
+148:50 And there are elements of--
+it's complexifying the space.
+148:56 There is critique, there's
+been some bad practice
+148:59 in psychedelic therapy,
+boundary crossing issues
+149:02 that have caused some scandals.
+149:04 ANDREW HUBERMAN: That's too bad.
+149:05 ROBIN CARHART-HARRIS: Isn't it?
+149:06 ANDREW HUBERMAN: Yeah.
+149:07 Well, I think too the
+gene therapy, right?
+149:09 It just takes one bad incident.
+149:11 Gene therapy was on a fast
+track three decades ago
+149:14 and then sadly, a child died
+in a gene therapy trial.
+149:19 And it's like shut down
+gene therapy practically
+149:22 for half a decade
+and then it slowly
+149:25 started ratcheting up again.
+149:27 Gene therapy broadly
+defined, and now we're
+149:29 in the age of potential
+directed gene therapy using
+149:31 CRISPR and things
+of that sort, which
+149:33 makes some people cringe and
+other people very excited.
+149:36 If you have Huntington's
+in your family,
+149:38 CRISPR is like the most
+exciting technology ever,
+149:40 because you could potentially
+eliminate it from your family
+149:43 line going forward, of course.
+149:46 ROBIN CARHART-HARRIS:
+So I just really hope
+149:48 that we can be balanced
+as this all plays out.
+149:51 Because it could go similar
+way given the stigma, given
+149:55 the history that people would be
+very twitchy with some isolated
+149:60 incidents.
+150:01 And overgeneralize them,
+perhaps, in a sense,
+150:10 shining a light
+on them, I think,
+150:11 is important that
+has happened recently
+150:14 is important, because
+it really drills home
+150:17 how important it is that
+this work be done right
+150:20 and what the necessary
+safeguards and standards should
+150:26 be.
+150:28 Yeah.
+150:29 And it won't be an
+easy road forwards.
+150:34 But let's hope-- we've got
+to hope that it succeeds,
+150:38 because current
+treatments-- people talk
+150:42 about the mental health
+crisis and to your point
+150:45 earlier about
+anorexia rates, it's
+150:47 not always actually
+the case when
+150:49 you look at the epidemiology.
+150:52 When you look at
+the data that you
+150:54 see a big inflection
+in diagnoses or cases
+150:58 of psychiatric illness.
+150:60 I would say, it's more--
+151:01 the treatments haven't moved.
+151:03 They haven't really progressed.
+151:04 They haven't got any better
+since the 1950s more or less.
+151:08 And new drugs have
+been more of the same.
+151:12 So there haven't been
+any paradigm shifts.
+151:15 And that's why I get
+a little impassioned
+151:17 when I talk about psychedelic
+therapy and that point
+151:20 that this is
+something different.
+151:22 It's not a drug every day.
+151:25 That system, it's
+not cutting it.
+151:28 Do we really want to
+keep on with that system?
+151:32 Sure.
+151:34 Not everyone will want to trip.
+151:36 And that will
+terrify some people
+151:38 so much that they'll
+just want to be
+151:40 on their Lexapro or a
+non-psychedelic, psychedelic,
+151:44 or whatever.
+151:45 And of course, it should be
+allowed to have those options.
+151:48 Of course.
+151:49 And the more
+options, the better.
+151:52 But I think there is great
+value in really understanding
+151:57 what psychedelic therapy is.
+152:00 And I think when
+you do, you realize
+152:03 that it is a major paradigm
+challenge on many levels.
+152:07 And the fact that it's
+different might be its greatest
+152:12 appeal at the moment, I think.
+152:14 ANDREW HUBERMAN:
+Well, I am certainly
+152:16 grateful for your passion for
+the potential for psychedelics
+152:20 to be added to the array
+of potential treatments.
+152:22 And I really also appreciate
+how much you put it in there
+152:27 alongside the other treatments.
+152:28 Maybe even in combination
+with other treatments
+152:30 as opposed to saying,
+this is the thing that's
+152:32 going to cure everything.
+152:34 And yet the passion
+that you have
+152:37 for this potential paradigm
+shift, the one that really
+152:40 appears to be happening at
+the level of clinical data now
+152:44 is so important.
+152:47 So I want to extend
+a voice of gratitude
+152:50 for that and for the
+work that you're doing.
+152:53 I mean, I've been
+outside of this field,
+152:56 but as a neuroscientist, I've
+been paying careful attention
+152:59 to it really for the last
+five, seven years or so.
+153:03 And it's abundantly
+clear that it
+153:06 is a small group of individuals
+who are really thinking
+153:09 in terms of how the
+system works now
+153:11 and what needs to be
+done in order to change
+153:13 the system for the
+better like yourself
+153:16 that are really the driving
+force behind this new movement
+153:21 or paradigm shift.
+153:22 That without question,
+is going to lead
+153:25 to improvements in mental health
+and physical health outcomes.
+153:28 So I just want to say
+thank you for that.
+153:31 Also thank you so much for
+joining us today to share
+153:35 this immense knowledge set about
+the history of psychedelics.
+153:39 What they are, what they aren't.
+153:41 Their clinical applications
+as seen in your laboratory
+153:44 and other laboratories.
+153:46 I'm sure people
+already notice this,
+153:48 but you're incredibly generous
+in terms of attribution
+153:51 and also in your
+caution about explaining
+153:52 how some of the
+results in particular,
+153:54 on anorexia, fibromyalgia, are
+perhaps preliminary but very
+153:58 exciting.
+153:59 They're not published
+yet, anyway.
+154:01 We wouldn't call
+them preliminary.
+154:03 And also for touching
+on mechanism.
+154:05 That is not just about people
+feel better, but pointed
+154:08 to some potential
+underlying mechanisms
+154:10 in terms of connectivity
+changes and on and on.
+154:15 So thank you so much
+for your time today.
+154:17 Thank you for the work
+that you're doing.
+154:19 And thank you for the work
+that is sure to continue.
+154:22 We will provide links to
+studies in your laboratory,
+154:26 links to your laboratory
+so people can learn more
+154:28 and support in the ways that
+they deem appropriate for them.
+154:31 But just thank you,
+thank you, thank you.
+154:34 Such important work
+you're doing, Robin.
+154:36 ROBIN CARHART-HARRIS:
+Thank you, Andrew.
+154:37 It's been a pleasure.
+154:38 ANDREW HUBERMAN: Thank
+you for joining me today
+154:40 for my discussion with
+Dr. Robin Carhart-Harris.
+154:42 I hope you found it to be as
+informative about the science
+154:45 and clinical uses of
+psychedelics as I did.
+154:48 If you'd like to learn more
+about Dr. Carhart-Harris's
+154:50 research or support that
+research or inquire into being
+154:54 a research subject in one
+of his laboratory studies,
+154:57 please see the links in
+the show note captions.
+154:59 In addition, please
+see the links
+155:01 to his Twitter account and
+other social media accounts
+155:03 also in the show note captions.
+155:05 Also in the show
+note captions you'll
+155:07 find a link to Dr.
+Carhart-Harris's Twitter
+155:08 account where he regularly
+posts about new advances
+155:11 in the field of
+psychedelic science.
+155:13 If you're learning from
+and/or enjoying this podcast,
+155:16 please subscribe to
+our YouTube channel.
+155:18 That's a terrific zero
+cost way to support us.
+155:20 In addition, please
+subscribe to the podcast
+155:22 on both Spotify and Apple.
+155:24 And on both Spotify
+and Apple, you
+155:26 can also leave us up
+to a five-star review.
+155:28 Please also check
+out the sponsors
+155:29 mentioned at the beginning and
+throughout today's episode.
+155:31 That's the best way to
+support this podcast.
+155:34 If you have questions
+for me or comments
+155:36 about the podcast or
+suggestions about guests
+155:38 you'd like me to include on
+the Huberman Lab podcast,
+155:40 please put those in the
+comment section on YouTube.
+155:43 I do read all the comments.
+155:44 Not so much on today's episode,
+but on many previous episodes
+155:47 of the Huberman Lab podcast,
+we discuss supplements.
+155:50 While supplements aren't
+necessary for everybody,
+155:52 many people derive
+tremendous benefit from them
+155:54 for things like improving
+sleep, hormone support,
+155:57 as well as focus.
+155:58 The Huberman Lab podcast
+is proud to have partnered
+156:00 with Momentous Supplements.
+156:02 If you'd like to see the
+supplements discussed
+156:03 on the Huberman Lab podcast,
+you can go to livemomentous,
+156:07 spelled O-U-S. So it's
+livemomentous.com/huberman.
+156:10 If you're not already
+following me on social media,
+156:12 I am hubermanlab
+on all platforms.
+156:15 So that's Facebook, LinkedIn,
+Twitter, and Instagram.
+156:18 And on all those
+platforms, I post
+156:19 about science and
+science-related tools,
+156:21 some of which overlaps with
+the content of the Huberman Lab
+156:24 podcast, but much of which
+is distinct from the content
+156:26 on the Huberman Lab podcast.
+156:27 So again, it's hubermanlab on
+all social media platforms.
+156:30 If you haven't already
+subscribed to our Neural
+156:32 Network newsletter, the
+Neural Network newsletter
+156:34 is a monthly newsletter
+in which we distill down
+156:37 the essential points
+of particular podcasts
+156:39 and we list out toolkits
+such as toolkits for sleep,
+156:42 toolkits for
+neuroplasticity, toolkits
+156:44 for optimizing dopamine,
+and on and on, all of which
+156:47 is available at zero cost.
+156:49 You simply go to
+hubermanlab.com,
+156:51 go to the menu, scroll
+down to newsletter,
+156:53 and supply your email.
+156:54 And we do not share
+your email with anybody.
+156:56 Thank you once again for joining
+me for today's discussion
+156:58 with Dr. Robin Carhart-Harris.
+157:00 And last but
+certainly not least,
+157:02 thank you for your
+interest in science.

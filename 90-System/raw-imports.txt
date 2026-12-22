@@ -2,3 +2,5 @@
 # brain.py check: no property rules, links only warn, no orphan warnings inside these.
 # The 2026-10-13 copy of Mehul's 01-Diorin was archived on 2026-11-03 (99-Archive/imports/).
 35-Work-for-Others/diorin/evidence/sources/
+# Huberman knowledge base, whole folder copied 2026-12-22. It has its own format and its own checker (tools/check_note.py).
+60-Learning/huberman/

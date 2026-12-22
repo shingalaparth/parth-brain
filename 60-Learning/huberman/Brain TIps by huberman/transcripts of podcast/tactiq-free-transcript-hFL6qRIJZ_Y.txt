@@ -1,0 +1,3202 @@
+# tactiq.io free youtube transcript
+# ADHD & How Anyone Can Improve Their Focus | Huberman Lab Podcast #37
+# https://www.youtube.com/watch/hFL6qRIJZ_Y
+
+00:00:00.031 Welcome to the Huberman lab podcast,
+00:00:02.300 where we discuss scienceand science-based tools
+00:00:04.920 for everyday life.
+00:00:06.441 [upbeat music]
+00:00:09.460 I'm Andrew Huberman,
+00:00:10.510 and I'm a professor ofneurobiology and ophthalmology
+00:00:13.190 at Stanford school of medicine.
+00:00:15.350 Today, we are going to talkall about attention deficit,
+00:00:18.460 hyperactivity disorder, or ADHD.
+00:00:21.710 We are also going to talkabout normal levels of focus.
+00:00:25.340 What are normal levels offocus and how all of us,
+00:00:28.930 whether or not we have ADHDor not can improve our ability
+00:00:33.280 to focus our ability torule out distraction.
+00:00:36.610 It turns out those aretwo separate things,
+00:00:39.030 as well as remember information better.
+00:00:42.220 We are also going to talk about
+00:00:43.740 how we can learn to relax while focusing,
+00:00:46.770 which turns out to be a criticalcomponent of learning new
+00:00:50.050 information and for comingup with new creative ideas.
+00:00:54.890 So whether or not you haveADHD or know someone who does,
+00:00:59.130 or if you're somebody who feelsthat they do not have ADHD,
+00:01:02.660 but would simply like toimprove their ability to focus
+00:01:05.980 or to be more creative.
+00:01:07.750 This episode is definitelyfor you as well.
+00:01:11.150 We are going to talkabout drug based tools
+00:01:13.960 that are out there.
+00:01:14.870 We are going to talkabout behavioral tools.
+00:01:17.040 We will talk about the roleof diet and supplementation,
+00:01:20.250 and we will talk about new emerging
+00:01:22.440 brain machine interface devices,
+00:01:24.810 things like transcranialmagnetic stimulation.
+00:01:27.570 If you don't know whatthat is, don't worry,
+00:01:29.120 I will explain it to you.
+00:01:30.630 These are non-invasive methodsfor rewiring your brain
+00:01:34.710 in order to make focusingmore natural for you
+00:01:38.570 and to teach you how toincrease your depth of focus.
+00:01:41.910 Now, just a quick reminder
+00:01:43.380 that any time we discussa psychiatric disorder,
+00:01:47.110 it's important that we remember
+00:01:49.120 that all of us have thetemptation to self-diagnose
+00:01:52.060 or to diagnose others.
+00:01:54.010 So, as I list off some ofthe symptomology of ADHD,
+00:01:56.590 some of that symptomologymight resonate with you.
+00:01:58.670 You might think, oh, maybe I have ADHD
+00:02:00.870 or you might decide that someone you know,
+00:02:02.840 definitely has ADHD.
+00:02:05.230 However, it is very importantthat you don't self-diagnose
+00:02:08.240 or diagnose somebody else
+00:02:10.330 the clear and real diagnosis of ADHD
+00:02:14.470 really should be carried outby a psychiatrist, a physician,
+00:02:18.670 or a very well-trainedclinical psychologist.
+00:02:21.590 There are clear criteriafor what constitutes
+00:02:25.120 full-blown ADHD.
+00:02:27.120 However, many of us haveconstellations of symptoms
+00:02:31.080 that make us somewhatlike somebody with ADHD
+00:02:35.030 and if you're strugglingwith focus nowadays,
+00:02:36.870 as a lot of people are because of stress,
+00:02:40.020 because of smartphone use,
+00:02:42.130 which turns out can induce adult ADHD.
+00:02:44.910 We'll talk about that.
+00:02:46.519 We'll then pay attentionto the symptomology.
+00:02:48.950 You may actually requireprofessional treatment
+00:02:51.210 you might not,
+00:02:52.370 equally important is to remember
+00:02:53.590 that some of the terms that we cover,
+00:02:54.990 like impulse control andattention and concentration
+00:02:58.810 are somewhat subjective andthey can change over time.
+00:03:01.510 Sometimes we have a betterlevel of attention than others.
+00:03:05.000 Maybe it depends on how we slept
+00:03:06.320 or other events going on in our life
+00:03:08.040 where something thatwe're entirely unaware of.
+00:03:10.238 The important thing to remember
+00:03:11.970 is that we can all improveour attentional capacity.
+00:03:15.040 We can all rewire the circuitsthat make heightened levels
+00:03:18.570 of focus, more accessible to us.
+00:03:21.180 We can do that through multipletypes of interventions,
+00:03:24.060 and we are going to cover allthose interventions today.
+00:03:27.690 Before we march into the material,
+00:03:29.110 I'd like to remind thatthis podcast is separate
+00:03:31.150 from my teaching andresearch roles at Stanford.
+00:03:33.370 It is however, part ofmy desire and effort
+00:03:35.500 to bring zero cost to consumerinformation about science
+00:03:38.360 and science related toolsto the general public.
+00:03:41.280 And keeping with that theme,
+00:03:42.420 I'd like to thank thesponsors of today's podcast.
+00:03:45.300 Our first sponsor is Roka.
+00:03:47.234 Roka makes eyeglasses and sunglasses
+00:03:49.480 that are of the utmost quality.
+00:03:51.633 I've spent a lifetimeworking on the visual system
+00:03:54.280 and I can tell you thatthere are many features
+00:03:55.860 built into our visual system
+00:03:57.490 that allows us to see things clearly,
+00:03:59.420 whether or not we are in shade
+00:04:00.810 or bright sunlight, et cetera.
+00:04:02.830 A lot of sunglasses have the problem
+00:04:04.650 that you have to constantly take them off
+00:04:06.760 and put them back on again,
+00:04:07.760 because of changes in backgroundluminance, as we call it,
+00:04:10.750 Roka, sunglasses have solved this problem.
+00:04:12.710 It doesn't matter if you'restanding in tree shade
+00:04:15.140 or a bright light, or what have you,
+00:04:17.440 you can always see thingswith perfect clarity
+00:04:19.750 and that shows that they really understand
+00:04:21.630 the way that the visual system works
+00:04:23.580 and their eyeglassesare built accordingly.
+00:04:26.690 I wear readers at night,
+00:04:28.360 so I wear eye glasses to read at night,
+00:04:30.990 or when I drive at night and their readers
+00:04:33.420 and eyeglasses are terrific as well.
+00:04:35.600 One thing I like so muchabout their eyeglasses
+00:04:37.670 and their sunglassesis that despite being,
+00:04:40.197 "Performance glasses" meanyou can wear them on running
+00:04:42.410 or swimming or biking, theydon't fall off your face,
+00:04:44.360 even if you get sweaty,they're very lightweight.
+00:04:46.280 You don't even notice that they're on
+00:04:47.950 is that the aesthetic is really good.
+00:04:50.590 A lot of performance glasses,
+00:04:51.880 they look kind of ridiculous, frankly,
+00:04:53.640 they make people look like cyborgs,
+00:04:55.530 but their aesthetics are terrific,
+00:04:56.760 they have a lot of different styles,
+00:04:57.910 you can select from.
+00:04:59.120 The company was founded bytwo All-American swimmers
+00:05:01.150 from Stanford and everythingabout their sunglasses
+00:05:03.370 and eyeglasses were designedwith optical clarity
+00:05:05.870 and performance in mind.
+00:05:07.320 If you'd like to try Roca,you can go to roka.com,
+00:05:09.930 that's R-O-K-A.com andenter the code Huberman
+00:05:13.400 to save 20% off your first order.
+00:05:15.500 Today's episode is alsobrought to us by Belcampo.
+00:05:18.130 Belcampo is a regenerativefarm in Northern California
+00:05:21.350 that raises organic grass fed
+00:05:23.010 and finished certified humane meat.
+00:05:26.030 I tend to eat meat about once a day.
+00:05:28.030 So typically I'll fastuntil about noon or one
+00:05:30.730 and then my lunch consistsof a small piece of steak
+00:05:33.100 or chicken and some salad
+00:05:34.980 and then I tend to eat mycarbohydrates in the evening
+00:05:37.400 before I go to sleep.
+00:05:38.690 Sometimes and especiallylately I'm eating my protein
+00:05:41.230 earlier in the day
+00:05:42.500 because I'm playing aroundwith some of the findings
+00:05:44.960 related to proteinintake early in the day.
+00:05:46.850 But regardless, I'm eatingmeat about once a day.
+00:05:49.360 For me, it's extremely important
+00:05:51.000 that any meat that I consume
+00:05:53.080 come from humanely raised animals
+00:05:55.070 and that the meat be ofthe very highest quality.
+00:05:57.750 So with Belcampo meets theanimals graze on open pastures
+00:06:00.780 and seasonal grasses,which results in meats,
+00:06:02.990 that's much higher innutrients and healthy fats,
+00:06:05.080 including omega-3s,
+00:06:06.160 which I've talked a lotabout on this podcast,
+00:06:08.470 the importance ofomega-3s for heart health,
+00:06:11.060 for brain health, for mood, et cetera.
+00:06:14.370 Personally, I love their rib eye steaks,
+00:06:16.230 their New York steaks,their chicken is terrific
+00:06:19.260 and I also liked the organic meatballs.
+00:06:21.070 All the elk meat is organic and grass fed,
+00:06:23.270 and grass-finished, ifyou'd like to try Belcampo,
+00:06:26.040 first time customers can get 20% off
+00:06:28.040 by going to belcampo.com/Huberman
+00:06:30.840 and using the code Huberman at checkout.
+00:06:33.270 Today's episode is alsobrought to us by Helix sleep.
+00:06:35.960 Helix sleep makes mattresses and pillows
+00:06:38.530 that are absolutely second to none.
+00:06:40.530 I started sleeping on aHelix mattress about eight,
+00:06:42.670 nine months ago, and I'venever slept better in my life.
+00:06:46.540 If you go to the Helix site,
+00:06:47.730 they have a short two minute quiz,
+00:06:49.820 and that quiz asks you questions like,
+00:06:51.700 do you sleep on your back?
+00:06:52.760 Do you sleep on your side?
+00:06:53.610 Do you sleep on your stomach?
+00:06:54.480 Do you tend to run hot or coldin the middle of the night?
+00:06:56.470 Maybe you don't know
+00:06:57.320 and they actually have anoption to select, I don't know
+00:07:00.480 and Helix will match you to a mattress
+00:07:03.040 that specific to your sleep needs.
+00:07:04.850 It turns out to be really important.
+00:07:06.230 Some people have the tendency to run hot
+00:07:08.880 and sleep on their stomach.
+00:07:09.713 Other people lie on their back
+00:07:11.030 and they're waking up coldin the middle of the night.
+00:07:13.490 So you really need a mattress
+00:07:14.520 that's matched to your sleep needs.
+00:07:16.500 I did that and I matched tothe dusk mattress, D-U-S-K
+00:07:20.370 and it turns out to be perfectfor me and my sleep needs
+00:07:24.270 as well their pillows are really terrific.
+00:07:26.000 So if you're interested inupgrading your mattress,
+00:07:27.830 go to helixsleep.com/huberman,
+00:07:30.900 take their two minutes sleep quiz,
+00:07:32.120 and they'll match youto a customized mattress
+00:07:34.150 and you'll get up to $200off any of their mattresses
+00:07:37.260 and you'll get two freepillows with your order.
+00:07:39.710 They have a 10 year warranty.
+00:07:41.140 You have to try it outfor 100 nights risk-free
+00:07:43.420 it's more than three months
+00:07:44.500 and if you don't like it,
+00:07:45.350 they'll pick it up for youand they'll take it away
+00:07:47.700 and you get all your money back.
+00:07:49.310 So if you're interested, goto helixsleep.com/huberman
+00:07:52.670 for up to $200 off yourmattress and two free pillows.
+00:07:56.370 So let's talk about ADHD,
+00:07:58.260 Attention Deficit Hyperactivity Disorder.
+00:08:00.960 Let's also talk about focus and attention
+00:08:03.280 and everybody's abilityto focus and attend
+00:08:06.120 not just people with ADHD.
+00:08:08.570 We are also going to talk about tools
+00:08:10.150 that would allow anyone,
+00:08:11.820 whether or not they have ADHD or not
+00:08:13.950 to enhance their level ofconcentration and focus.
+00:08:18.030 Now, ADHD used to be calledADD Attention Deficit Disorder.
+00:08:24.119 We have record of ADD inthe medical literature
+00:08:27.910 dating back to as early as 1904.
+00:08:30.640 Now there's nothing special about 1904.
+00:08:32.669 That's just the firsttime that it showed up
+00:08:34.110 in the standard medical literature.
+00:08:36.760 We have to believe that ADD,
+00:08:39.240 which we now call ADHD existed before 1904
+00:08:43.350 and probably long before 1904, why?
+00:08:47.170 Well, because it has astrong genetic component.
+00:08:50.260 If you have a closerelative that has ADHD,
+00:08:53.840 there's a much higher probabilitythat you will have ADHD
+00:08:57.280 and that probability goesup depending on how closely
+00:09:00.010 related to that person you happen to be.
+00:09:02.090 So for instance,
+00:09:02.923 if you're an identical twinand your twin has ADHD,
+00:09:06.810 there's a very high concordance as we say,
+00:09:09.880 a very high probabilitythat you will have ADHD
+00:09:12.890 up to 75% chance.
+00:09:15.250 If you have a fraternal twin with ADHD,
+00:09:17.150 that number goes down abit in the 50 to 60% range
+00:09:20.620 and so on.
+00:09:21.550 If you have a parent with ADHD,
+00:09:23.600 that number ranges anywherefrom 10 to 25% likelihood,
+00:09:26.860 that you will have ADHDif you have two parents
+00:09:28.740 and so on and so on, okay?
+00:09:30.260 So there's a genetic component
+00:09:31.750 that genetic component it turns out,
+00:09:33.440 relates directly to howspecific neural circuits
+00:09:36.330 in the brain wire up,
+00:09:37.990 the chemicals they use and theway they use those chemicals,
+00:09:41.240 a topic that we are goingto discuss in depth today.
+00:09:45.270 Now, if you have a closerelative with ADHD,
+00:09:48.150 that does not mean thatyou are faded to have ADHD
+00:09:51.500 and if you happen to have ADHD,
+00:09:53.860 there are ways to overcome those symptoms
+00:09:56.670 of lack of attention,impulsivity and so on.
+00:10:00.140 Another important point about ADHD
+00:10:03.470 is that it has nothingto do with intelligence,
+00:10:06.470 whether or not we'retalking about intelligence
+00:10:08.140 measured by a standard IQ test
+00:10:10.164 a rather controversial issueas many of you probably know,
+00:10:13.040 there are lots of forms of intelligence
+00:10:15.390 that a standard IQ testjust wouldn't pick up
+00:10:18.430 emotional intelligence,musical intelligence,
+00:10:20.230 spatial intelligence, allsorts of intelligences.
+00:10:24.620 None of them are related to ADHD.
+00:10:27.890 Being very high functioningdoesn't make you
+00:10:29.980 more likely to have ADHD and being ADHD
+00:10:33.610 doesn't necessarily meanthat you have a low IQ.
+00:10:35.330 So there are people withADHD who have low IQs
+00:10:37.880 people with ADHD with high IQ,
+00:10:39.920 people with ADHD with highemotional IQ or with low IQ
+00:10:43.580 in the emotional scale,it's all over the place.
+00:10:46.630 The important point is thatyour ability to attend and focus
+00:10:50.040 does not relate to how smartyou are or your IQ of any type,
+00:10:55.410 not just a standard IQ.
+00:10:57.060 The renaming of the ADD to ADHD took place
+00:11:00.860 in the mid to late 1980s
+00:11:03.340 when the psychiatric community
+00:11:05.070 and the psychological community
+00:11:06.920 started taking betternotice of the fact that
+00:11:10.910 so-called hyperactive kidsalso had attentional issues.
+00:11:14.850 This might seem obvious,
+00:11:16.160 but there's been extensiveand ongoing revision
+00:11:19.850 of the criteria for designatinga psychiatric disorder
+00:11:23.610 and this is still anongoing process even today.
+00:11:27.140 So in the mid eighties,
+00:11:28.380 we started hearing about ADHD
+00:11:30.090 and then gradually that termADD has been dropped away.
+00:11:33.150 However, just the renaming of ADD to ADHD
+00:11:38.550 has led to much betterdiagnosis and detection of ADHD.
+00:11:44.790 So right now the currentestimates are that
+00:11:46.900 about one in 10 childrenand probably more have ADHD.
+00:11:53.040 The current estimates areanywhere from 10%, one in 10
+00:11:56.810 to as high as 12%.
+00:11:58.800 Now, fortunately about half of those
+00:12:00.910 will resolve with proper treatment,
+00:12:03.740 but the other half typically don't.
+00:12:05.960 The other thing that weare seeing a lot nowadays
+00:12:08.700 is increased levels of ADHD in adults
+00:12:13.340 and there's some questionas to whether or not
+00:12:15.450 those adults had ADHD that went undetected
+00:12:18.410 during their childhood or whether or not
+00:12:21.030 ADHD is now cropping up in adulthood
+00:12:24.070 due to the way that we areinteracting with the world
+00:12:26.940 in particular smart phone use,
+00:12:30.562 the combination of email,text, real-world interactions,
+00:12:35.890 multiple apps and streamsof media and social media
+00:12:39.640 all coming in at oncetrying to manage life.
+00:12:42.100 All of the things that are going on
+00:12:44.580 are creating a kind of cloudof poles on our attention
+00:12:49.130 and so there is thisquestion to whether or not
+00:12:51.420 we are creating ADHD inadults that never had ADHD
+00:12:56.100 prior to being an adult.
+00:12:59.100 So let's talk about attention
+00:13:00.680 and first let's just definewhat we mean by attention
+00:13:03.891 out there in the scientific literature
+00:13:05.667 and in discussions about ADHD,
+00:13:08.180 we will hear thingslike attention and focus
+00:13:10.810 and concentration and impulse control
+00:13:13.570 for sake of today's discussion,
+00:13:15.361 attention, focus, and concentration
+00:13:17.820 are essentially the same thing, okay?
+00:13:20.100 We could split hairs andthe scientific literature
+00:13:22.210 does split hairs about these.
+00:13:23.960 But if we want to understand the biology
+00:13:25.730 and we want to have
+00:13:26.750 a straightforward conversation about ADHD,
+00:13:29.520 if I say attention or focus,
+00:13:31.470 I'm basically referring to the same thing,
+00:13:33.670 unless I specify otherwise, okay?
+00:13:36.120 So people with ADHD havetrouble holding their attention.
+00:13:41.197 What is attention?
+00:13:43.710 Well, attention is perception.
+00:13:46.610 It's how we are perceivingthe sensory world.
+00:13:50.550 So just a little bit of neurobiology 101,
+00:13:52.650 we are sensing things all the time.
+00:13:54.690 There's information cominginto our nervous system
+00:13:56.410 all the time.
+00:13:57.243 For instance, right nowyou're hearing sound waves.
+00:13:59.720 You are seeing things,
+00:14:00.740 you are sensing things against your skin,
+00:14:02.760 but you're only payingattention to some of those
+00:14:05.765 and the ones that you'repaying attention to
+00:14:08.690 are your perceptions.
+00:14:09.830 So if you hear my voice,you are perceiving my voice.
+00:14:12.880 You are not paying attentionto your other senses
+00:14:15.850 at the moment, okay?
+00:14:17.070 You might even be outside in a breeze
+00:14:18.860 and until I said that,
+00:14:19.890 you might not be perceiving that breeze,
+00:14:21.970 but your body was sensing it all along.
+00:14:25.370 So attention and focus aremore or less the same thing,
+00:14:28.360 but impulse control is somethingseparate because impulse
+00:14:31.310 control requires pushing outor putting the blinders on
+00:14:35.900 to sensory events in our environment.
+00:14:38.380 It means lack of perception,
+00:14:40.160 impulse control is aboutlimiting our perception.
+00:14:44.220 People with ADHD have poor attention
+00:14:47.630 and they have high levels of impulsivity
+00:14:50.478 they're easily distractable.
+00:14:52.550 But the way that showsup is very surprising.
+00:14:55.740 You might think that people with ADHD
+00:14:58.310 just simply can't attend anything.
+00:15:00.330 They really can't focus,
+00:15:01.790 even if they really want to,but that's simply not the case.
+00:15:05.480 People with ADHD yes,they are distractable.
+00:15:09.650 Yes, they are impulsive.
+00:15:12.050 Yes, they are easily annoyed
+00:15:13.890 by things happening in the room.
+00:15:15.490 They sometimes have a highlevel of emotionality as well.
+00:15:18.290 Not always, but often
+00:15:20.010 however people with ADHDcan have a hyper focus
+00:15:24.320 and incredible ability to focus
+00:15:27.090 on things that they really enjoy
+00:15:29.480 or and are intrigued by.
+00:15:31.820 Now, this is a very important point
+00:15:33.600 because typically we thinkof somebody with ADHD
+00:15:37.360 as being really wild and hyperactive,
+00:15:40.100 or having no ability whatsoeverto sit still and attend
+00:15:43.986 and while that phenotype as we call it
+00:15:46.800 that contour of behaviorand cognition can exist,
+00:15:52.500 many people, if not all people with ADHD,
+00:15:55.370 if you give them somethingthey really love,
+00:15:57.710 like if the child loves video games
+00:15:59.530 or if a child loves to draw,
+00:16:01.340 or if an adult loves aparticular type of movie
+00:16:05.480 or a person very much, theywill obtain laser-focus
+00:16:10.000 without any effort.
+00:16:11.680 So that tells us that people with ADHD
+00:16:14.090 have the capacity to attend,
+00:16:16.280 but they can't engage that attention
+00:16:19.210 for things that they don'treally, really want to do
+00:16:22.580 and as we all know much of life,
+00:16:24.730 whether or not you're a child or an adult
+00:16:26.610 involves doing a lot of thingsthat we don't want to do,
+00:16:28.730 much of our schoolinginvolves doing things
+00:16:30.035 that we would prefer not to do
+00:16:32.440 and sort of forcing ourselvesto do it, to attend,
+00:16:35.550 even though we are not super interested
+00:16:37.420 in what we are attending to.
+00:16:39.310 There are a couple other things
+00:16:40.143 that people with ADHD display quite often.
+00:16:43.760 One is challenges with time perception.
+00:16:47.620 Now time perception isa fascinating aspect
+00:16:50.100 of how our brain works
+00:16:51.080 and later we're going totalk about time perception
+00:16:53.050 and how you can actually getbetter at time perception.
+00:16:56.250 It's very likely that rightnow you are doing things
+00:16:58.960 that get in the way ofoptimal time perception
+00:17:02.000 and I will tell you howto adjust your ability
+00:17:05.030 to measure time with your brain.
+00:17:09.000 People with ADHD often run late.
+00:17:12.089 They often procrastinate,
+00:17:14.010 but what's interesting and surprising
+00:17:15.700 is that if they are given a deadline,
+00:17:17.950 they actually can perceive time very well
+00:17:20.940 and they often can focus very well
+00:17:23.440 if the consequences ofnot completing a task
+00:17:26.220 or not attending are severe enough.
+00:17:28.520 It's a little bit like theway that people with ADHD
+00:17:31.584 can really focus if they like something.
+00:17:34.310 Well, if they're scaredenough about the consequences
+00:17:36.820 of not attending, oftentimes not always,
+00:17:39.490 but oftentimes they can attend.
+00:17:42.680 If they're not reallyconcerned about a deadline
+00:17:44.950 or a consequence,
+00:17:46.361 well, then they tend to lose track of time
+00:17:48.770 and they tend to underestimatehow long things will take.
+00:17:52.250 Now many people do that,not just people with ADHD,
+00:17:55.180 but people with ADHD have challenges,
+00:17:58.840 understanding how to line upthe activities of their day
+00:18:02.560 in order to meet particular deadlines
+00:18:04.680 even if it's just a simple thing,
+00:18:06.150 like finishing one setof tasks before lunch,
+00:18:10.290 oftentimes they will rememberthat lunch starts at noon,
+00:18:13.830 but somehow they aren't ableto fill the intervening time
+00:18:16.980 in a way that's productive
+00:18:19.170 and they can obsess about
+00:18:20.510 the upcoming deadline for instance,
+00:18:22.770 we will talk about how to remedy this.
+00:18:25.080 In addition,
+00:18:25.990 their spatial organizationskills are often subpar,
+00:18:30.360 not always, but often you willfind that somebody with ADHD
+00:18:34.850 uses what's called the pile system
+00:18:37.170 in order to organize things,
+00:18:39.260 they will take many belongings
+00:18:41.250 and this could be in thekitchen or in their bedroom
+00:18:43.440 or in their office or in any space
+00:18:46.600 and they will start piling things up
+00:18:48.190 according to a categorization system
+00:18:50.060 that makes sense to them and only them.
+00:18:52.410 It doesn't really haveany logical framework.
+00:18:55.660 Now, many people use the pile system
+00:18:57.340 and if you use the pile system,
+00:18:58.420 that doesn't mean that you have ADHD
+00:18:59.940 in fact, if you're unpacking a house
+00:19:01.580 or you've moved recently,
+00:19:03.230 or you've received a lotof presence recently,
+00:19:05.750 the pile system makes perfectsense to organize your space.
+00:19:09.480 But people with ADHDtend to organize things
+00:19:12.230 according to the pile system all the time
+00:19:14.700 and that pile systemdoesn't work for them.
+00:19:17.700 Okay, so that's the key distinction
+00:19:18.980 that they use a filing system,and it's not really files,
+00:19:21.440 they're piling things up in away that makes sense to them,
+00:19:24.250 but then it doesn't work forthem in terms of what tasks
+00:19:27.270 they actually need to perform.
+00:19:29.080 They can't find things
+00:19:30.560 or if anyone moves one thingthen it's very disruptive
+00:19:33.730 to their overall planbecause their overall plan
+00:19:35.730 doesn't really work in the first place.
+00:19:38.140 So that's a commonphenotype as we call it.
+00:19:41.890 A phenotype by the way,
+00:19:42.730 is just an expression of aparticular set of underlying
+00:19:47.670 genetic or psychological components, okay?
+00:19:51.420 So we say the phenotype.
+00:19:52.560 So a phenotype can brownhair and green eyes,
+00:19:55.460 like for me,
+00:19:56.320 a phenotype could also be
+00:19:57.460 that somebody uses thepiling system, okay?
+00:20:00.900 The other thing that peoplewith ADHD have real trouble with
+00:20:04.780 is so-called working memory.
+00:20:06.950 Now you might think that people with ADHD
+00:20:08.480 would have really poor memories,
+00:20:09.900 but in fact, that's not the case.
+00:20:11.420 People with ADHD oftencan have a terrific memory
+00:20:14.890 for past events,
+00:20:16.180 they can remember upcomingevents quite well.
+00:20:19.160 Their memory is clearly working.
+00:20:21.170 However, one aspect ofmemory in particular
+00:20:23.270 that we call workingmemory is often disrupted.
+00:20:26.770 Working memory is the ability to keep
+00:20:28.920 specific information online,
+00:20:30.950 to recycle it in yourbrain over and over again,
+00:20:33.220 so that you can use it inthe immediate or short term.
+00:20:36.620 A good example of thiswould be you meet somebody,
+00:20:39.070 they tell you their name,
+00:20:40.440 they give you their phone number verbally,
+00:20:42.240 and you have to walk back to your phone
+00:20:43.910 and enter it into your phone.
+00:20:46.070 People without ADHD might haveto put some effort into it,
+00:20:49.440 it might feel like a bit of a struggle,
+00:20:50.770 but typically they will be ableto recite that phone number
+00:20:53.100 in their mind over and over,and then put into their phone.
+00:20:55.790 People with ADHD,
+00:20:56.940 tend to lose the abilityor lack the ability
+00:21:00.550 to remember things that theyjust need to keep online for
+00:21:03.830 anywhere from 10 secondsto a minute or two, okay?
+00:21:07.170 So a string of numbers like 6,4, 3, 7, 8, 1 for most people
+00:21:11.010 would be pretty easy.
+00:21:12.560 6, 4, 3, 7, 8, 1, 6, 4, 3, 7, 8, 1,
+00:21:14.840 you could probably rememberthat a minute from now
+00:21:17.170 without writing it down.
+00:21:18.810 But if you add one more numberto that 6, 4, 3, 7, 8, 1, 3,
+00:21:23.250 it gets tougher, okay?
+00:21:25.070 So there's a reason whyphone numbers typically have
+00:21:28.370 seven digits in them, ofcourse, there's an area code,
+00:21:31.030 but remembering informationthat strings out longer
+00:21:35.530 than seven numbers or a sentence or two
+00:21:39.490 that's challenging for most people,
+00:21:41.100 people with ADHD have severe challenges,
+00:21:43.210 even with much smallerbatches of information
+00:21:46.100 over even much smaller batches of time.
+00:21:49.460 Deficits in working memory are also
+00:21:51.130 something that we see in people who have
+00:21:52.910 frontotemporal dementia,
+00:21:54.460 so damage to the frontal lobes
+00:21:56.110 or age-related cognitive decline
+00:21:59.410 and so it will come asno surprise that later
+00:22:01.630 when we discuss treatments, supplements,
+00:22:04.890 and other tools for ADHD,
+00:22:07.190 that many of those treatments,
+00:22:08.530 supplements and tools forADHD are similar to the ones
+00:22:11.970 that work for age-relatedcognitive decline.
+00:22:15.920 Okay, so we've more or less established
+00:22:19.350 the kind of menu of items thatpeople with ADHD tend to have
+00:22:23.160 some have all of them.
+00:22:24.210 Some have just a subset of them.
+00:22:26.220 Their severity can rangefrom very intense to mild,
+00:22:31.120 but in general,
+00:22:32.100 it's challenges with attention and focus,
+00:22:35.230 challenges with impulse control,they get annoyed easily.
+00:22:38.410 They have kind of an impulsivity,
+00:22:39.810 they can't stay on task.
+00:22:41.678 Time perception can be off,
+00:22:44.590 they use the piling system
+00:22:45.980 or a system that doesn'twork well for them
+00:22:48.770 in order to organize theirthings in physical space
+00:22:52.190 and they have a hard timewith anything that's mundane
+00:22:54.630 that they're not really interested in.
+00:22:56.900 But again, I just want tohighlight that people with ADHD
+00:22:59.650 are able to obtainheightened levels of focus,
+00:23:02.420 even hyper-focus for thingsthat are exciting to them
+00:23:05.520 and that they really want to engage in.
+00:23:07.690 So now you have thecontour of what ADHD is,
+00:23:10.380 and if you're somebodywho doesn't have ADHD,
+00:23:12.760 you should also be askingyourself which aspects of ADHD
+00:23:16.919 are similar to thingsI've experienced before.
+00:23:20.640 Because what we knowabout the healthy brain
+00:23:24.120 is that there's also arange of abilities to focus.
+00:23:27.136 Some people focus very well on any task.
+00:23:29.927 You give them a task, they canjust laser in on that task.
+00:23:33.760 Other people that have to kindof fight an internal battle,
+00:23:36.690 they have to convince themselves
+00:23:37.900 that it's important or interesting.
+00:23:39.210 They have to kind of incentivizethemselves internally.
+00:23:42.900 Other people doesn't matter,
+00:23:45.670 they could be bored totears with the information,
+00:23:47.940 but they can do it just because they are,
+00:23:50.017 "Very disciplined people."
+00:23:51.610 We tend to admire those people
+00:23:53.040 but as you'll see a little bit later,
+00:23:54.690 it's not clear that that's the best way
+00:23:56.040 to run your attentional system.
+00:23:57.750 There might be something to this business
+00:23:59.940 of having heightened levels of attention
+00:24:02.050 for the things that you are
+00:24:03.220 most interested or excited by.
+00:24:07.130 So let's drill into thisissue of why people with ADHD
+00:24:10.750 actually can focus very intenselyon things that they enjoy
+00:24:14.600 and are curious about.
+00:24:16.700 Now, enjoyment and curiosityare psychological terms,
+00:24:21.350 they're not even reallypsychological terms.
+00:24:22.950 They're just the way that wedescribe our human experience
+00:24:25.570 of liking things, wantingto know more about them.
+00:24:28.810 But from a neuro-biological perspective,
+00:24:31.540 they have a very clearidentity and signature
+00:24:34.800 and that's dopamine.
+00:24:36.818 Dopamine is released from neurons,
+00:24:38.960 it's what we call a neuromodulator
+00:24:41.180 and as a neuromodulatorit changes the activity
+00:24:44.540 of the circuits in the brain,
+00:24:45.850 such that certain circuitsare more active than others
+00:24:49.061 and in particular,
+00:24:50.910 dopamine creates aheightened state of focus.
+00:24:54.850 It tends to contract our visual world
+00:24:57.570 and it tends to make uspay attention to things
+00:25:00.020 that are outside and beyondthe confines of our skin.
+00:25:04.130 That's what we call exteroception.
+00:25:06.430 Dopamine also tends to putus in a state of motivation
+00:25:10.730 and wanting things outsidethe confines of our skin.
+00:25:14.230 So whether or not we're pursuing something
+00:25:16.000 physical in our world,
+00:25:17.560 or whether or not we'repursuing information
+00:25:19.879 in our outside world,
+00:25:21.750 dopamine is largelyresponsible for our ability
+00:25:24.840 and our drive to do that.
+00:25:27.199 But dopamine as aneuromodulator is also involved
+00:25:30.810 in changing the way thatwe perceive the world.
+00:25:34.150 So, as I mentioned earlier
+00:25:35.210 you have all these senses coming in
+00:25:37.200 and you can only perceive some of them
+00:25:39.160 because you're only payingattention to some of them.
+00:25:41.802 Dopamine when it's released in our brain
+00:25:45.630 tends to turn on areas of our brain
+00:25:47.910 that narrow our visual focus
+00:25:50.090 and our auditory focus,
+00:25:51.810 so it creates a coneof auditory attention,
+00:25:54.360 that's very narrow,
+00:25:55.680 creates a tunnel of visualattention that's very narrow.
+00:25:58.870 Whereas when we have less dopamine,
+00:26:00.710 we tend to view the entire world,
+00:26:02.830 we tend to see the wholescene that we are in,
+00:26:04.940 we tend to hear everything all at once.
+00:26:07.470 So as I describe this,
+00:26:09.062 hopefully you're alreadystarting to see and understand
+00:26:12.940 how having dopaminerelease can allow a person,
+00:26:17.340 whether or not they have ADHD or not
+00:26:20.050 to direct their attentionto particular things
+00:26:22.850 in their environment, all right?
+00:26:24.500 So now what we're doing iswe're moving away from attention
+00:26:27.760 as this kind of vague ambiguous term,
+00:26:30.410 and we're giving it aneurochemical identity dopamine,
+00:26:33.550 and we are giving it aneural circuit identity
+00:26:36.560 and just to put a littlebit of flavor and detail
+00:26:39.820 on which neurocircuits those are,
+00:26:41.650 I want to discuss two generaltypes of neurocircuits
+00:26:44.590 that dopamine tends to enhance.
+00:26:46.990 So let's talk neurocircuits
+00:26:48.560 and for those of you thatlove hearing neuroscience,
+00:26:51.280 nomenclature, you'regoing to eat this part up
+00:26:54.180 and for those of you thatdon't like a lot of names
+00:26:56.350 of brain areas I invite you to tune out
+00:26:59.240 or just try and grabthe top contour of this.
+00:27:01.940 I will describe it inpretty general terms,
+00:27:03.830 but I will give some detailbecause I know there are
+00:27:06.290 some of you out there whoreally want to dig deeper into
+00:27:08.699 what the exact structuresand connectivities are, okay?
+00:27:12.410 So there are two maintypes of circuits that
+00:27:15.200 we need to think aboutwith respect to ADHD,
+00:27:17.550 attention and dopamine.
+00:27:19.060 The first one is calledthe default mode network.
+00:27:22.130 The default mode network isthe network of brain areas
+00:27:25.750 in your brain and my brainand in everybody's brain
+00:27:28.550 that is active whenwe're not doing anything
+00:27:31.880 when we're just sittingthere idle at rest.
+00:27:34.290 Now it's very hard tonot think about anything,
+00:27:36.560 but when you're not engagedin any type of specific task,
+00:27:39.780 so you're not driving, you'renot playing a video game,
+00:27:42.180 you're not trying to study,you're not trying to listen,
+00:27:44.570 you're just sittingthere letting your brain
+00:27:46.210 kind of go wherever it wants to go.
+00:27:48.740 Your default mode networkunderlies that state of mind.
+00:27:54.250 The other set of circuits thatwe're going to think about
+00:27:56.940 and talk about with respectto ADHD are the task networks,
+00:28:01.630 the networks of the brainthat make you goal oriented,
+00:28:04.920 or that are at least tryingto make you goal oriented
+00:28:08.410 and those are a completelydifferent set of brain areas.
+00:28:11.330 However, the default mode network
+00:28:14.760 and these tasks networks arecommunicating with one another
+00:28:18.520 and they're doing thatin very interesting ways.
+00:28:21.240 So first I want to describe how these two
+00:28:23.820 sets of brain areas,
+00:28:25.010 the default mode network
+00:28:26.110 and the task networksnormally interact, okay?
+00:28:29.590 So little bit of naming here
+00:28:31.010 again feel free to ignore it
+00:28:32.300 if you don't want this level of detail,
+00:28:34.360 but the default mode network includes
+00:28:38.040 an area called thedorsolateral prefrontal cortex,
+00:28:41.350 frontal cortex, no surprises in the front
+00:28:43.828 and you have a dorsal, the top
+00:28:45.360 and side lateral partdorsolateral, prefrontal cortex.
+00:28:49.070 You got one on each sideof your brain, right?
+00:28:51.480 And then you have a brain area called
+00:28:52.700 the posterior cingulate cortex
+00:28:54.830 and then you have an area calledthe lateral parietal lobe.
+00:28:57.200 Again, you don't need toremember these names for,
+00:28:58.990 these are three brain areas that normally
+00:29:01.550 are synchronized in their activity.
+00:29:03.210 So when one of these areas isactive in a typical person,
+00:29:06.500 the other areas would be active as well.
+00:29:08.640 So it's a little bitlike a symphony or a band
+00:29:10.850 like a three-piece bandis like drums, guitar,
+00:29:13.200 and bass they're playing together, okay?
+00:29:16.160 That's how it is in a typical person
+00:29:17.890 and in a person with ADHD,
+00:29:19.820 or even a person who has subclinical ADHD
+00:29:22.550 or in any human beingwho hasn't slept well,
+00:29:26.030 what you find is the default mode network
+00:29:27.990 is not synchronized.
+00:29:29.000 These brain areas are justnot playing well together.
+00:29:32.870 Now the task networks includea different set of structures.
+00:29:37.690 It still involves the prefrontal cortex,
+00:29:39.700 but it's a different part ofthe prefrontal cortex, okay?
+00:29:42.980 Tends to be the medial prefrontal cortex
+00:29:45.700 and there are some other brain areas
+00:29:47.280 that the medial prefrontalcortex is communicating to
+00:29:49.820 all the time, mainly to suppress impulses.
+00:29:53.260 It's shutting down the desire to stand up
+00:29:56.340 or to scratch the side ofyour cheek or your nose,
+00:29:58.610 if you're trying not to do that,
+00:29:59.950 anytime you're restricting your behavior,
+00:30:01.900 These task directed networksare very active, okay?
+00:30:06.227 Now normally in a person without ADHD,
+00:30:10.260 the task networks andthe default mode networks
+00:30:14.050 are going in kind of Seesaw fashion,
+00:30:15.980 they are actually whatwe call anti-correlated.
+00:30:18.810 So it's not just thatthey are not correlated,
+00:30:20.760 they're actually opposing one another
+00:30:22.850 they are anti-correlated.
+00:30:25.260 In a person with ADHD,
+00:30:26.880 the default mode networksand the tasks networks
+00:30:29.510 are actually more coordinated.
+00:30:31.860 That might come a surprising,
+00:30:33.100 I think that we all have this tendency
+00:30:35.940 to kind of jump to conclusionand assume that somebody
+00:30:39.000 who doesn't have an easy timepaying attention or has ADHD,
+00:30:42.820 that their brain mustbe completely incoherent
+00:30:45.550 that it's not working well
+00:30:46.900 and because everything's out of whack,
+00:30:49.000 but there's something interestingabout people with ADHD
+00:30:51.620 whereby the task networksand the default mode networks
+00:30:56.360 are actually working togetherin a way that's correlated
+00:30:59.410 and that is what's abnormal.
+00:31:01.770 So this would be like theguitar bass and the drums
+00:31:05.120 playing together in a way where
+00:31:07.610 the bass isn't keeping thebackbeat and the drums,
+00:31:10.010 aren't keeping the backbeatthat they're playing together,
+00:31:13.340 they're all playing themelodies and harmonies
+00:31:14.990 in a way that just doesn't sound right.
+00:31:17.130 That's what's going on in thebrain of somebody with ADHD
+00:31:21.530 and we can now confidently say
+00:31:23.340 based on brain imaging studies,
+00:31:24.940 that when somebody gets better,
+00:31:26.870 when they're treated for ADHDor when they age out of ADHD,
+00:31:30.600 as sometimes it's the casethat the default mode networks
+00:31:34.750 and the task networks tend to become
+00:31:36.580 anti-correlated again, okay?
+00:31:38.690 So that's the underlying neurobiology,
+00:31:41.450 but you'll notice that Ididn't mention dopamine at all.
+00:31:44.759 What dopamine is doing in this context
+00:31:47.430 is dopamine is acting like a conductor.
+00:31:50.580 Dopamine is saying thiscircuit should be active
+00:31:52.870 then that circuit should be active.
+00:31:54.030 It should be default mode network
+00:31:55.520 and then when the defaultmode network is not active,
+00:31:57.920 then it should be the task network.
+00:31:59.350 So it's really acting as aconductor saying, you go,
+00:32:01.550 now you go, now you go, now you go.
+00:32:03.320 And in ADHD,
+00:32:04.720 there's something aboutthe dopamine system
+00:32:06.755 that is not allowing itto conduct these networks
+00:32:10.760 and make sure that they stay what,
+00:32:13.360 the engineers or physicistsor mathematicians would say
+00:32:15.580 out of phase to be anti-correlated, okay?
+00:32:18.740 Out of phase and anti correlate,essentially the same thing,
+00:32:21.020 at least for purposes of this discussion.
+00:32:23.500 So that raises two questions,
+00:32:25.740 could it be that dopamine isnot at sufficiently high levels
+00:32:30.500 or could it be that dopamineis just doing it all wrong?
+00:32:33.260 In other words,
+00:32:34.093 is there no conductor or isthe conductor playing with like
+00:32:36.560 little tiny toothpicks
+00:32:37.580 and so the instruments can't see
+00:32:39.620 what they're supposed to do.
+00:32:41.020 They can't get the instruction
+00:32:42.650 'cause it's just notloud enough, so to speak,
+00:32:45.090 or could it be that theinformation is getting out,
+00:32:47.100 but the information that'sgetting out is wrong,
+00:32:49.130 the conductor's there,
+00:32:50.010 but the conductor is invery good at conducting.
+00:32:54.200 Now we can gain insightinto how the system works
+00:32:57.690 and fails and how to treat it
+00:33:00.310 by looking at some of the current
+00:33:01.860 and previous treatments for ADHD,
+00:33:04.300 as well as some of the recreational drugs
+00:33:06.360 that people with ADHDtend to pursue and like
+00:33:09.870 now I'm certainly not aproponent of people with ADHD
+00:33:12.610 taking drugs recreationally,
+00:33:14.040 that's not what this is about,
+00:33:15.550 but if you look at theirdrug seeking behavior
+00:33:18.300 and you couple that drug seeking behavior
+00:33:21.530 to their desire to remedytheir attention deficit,
+00:33:25.550 you start gaining somereally interesting insight
+00:33:28.280 into how dopamine isregulating these circuits
+00:33:31.660 in normal circumstancesand in people with ADHD.
+00:33:35.940 So what exactly is going onwith the dopamine system,
+00:33:38.450 in people with ADHD
+00:33:40.260 and what's going onwith the dopamine system
+00:33:42.030 in people that haveterrific levels of attention
+00:33:44.980 for any task?
+00:33:46.530 Well, in the year 2015, animportant paper came out.
+00:33:51.000 The first author is Spencer,
+00:33:52.820 and it came out in a journalcalled Biological Psychiatry,
+00:33:55.900 and it formalized the so-called
+00:33:57.960 low dopamine hypothesis of ADHD.
+00:34:01.910 The idea that dopaminewas somehow involved
+00:34:04.110 or not at the appropriatelevels in people with ADHD
+00:34:07.390 had been around for a pretty long time,
+00:34:09.850 but a formal proposition ofthe low dopamine hypothesis
+00:34:14.830 led to some really importantexperiments and understanding
+00:34:17.710 of what goes wrong in ADHD.
+00:34:20.790 It turns out that ifdopamine levels are too low
+00:34:24.380 in particular circuits in the brain,
+00:34:27.150 that it leads to unnecessaryfiring of neurons in the brain
+00:34:31.260 that are unrelated to thetask that one is trying to do
+00:34:35.370 and that is unrelated to the information
+00:34:37.949 that one is trying to focus on.
+00:34:39.929 So if you think backbefore you've got this
+00:34:41.699 default mode network anda task-related network,
+00:34:44.260 and they need to be inthis kind of concert of
+00:34:46.960 anti-correlation and an ADHDthey're firing together.
+00:34:50.632 Well, the problem seems tobe that when dopamine is low,
+00:34:55.320 certain neurons are firingwhen they shouldn't be,
+00:34:57.690 this is like a band, right?
+00:34:59.150 We'll go back to our band,that's a guitar bass in it,
+00:35:01.550 and the person playing the drums
+00:35:03.350 and it's as if one of those orseveral of those instruments
+00:35:06.660 are playing notes when theyshouldn't be playing, right?
+00:35:09.500 The pauses and music are just as important
+00:35:12.030 as the actual playing of notes.
+00:35:15.680 When dopamine is too low neurons fire,
+00:35:19.050 more than they should in these networks
+00:35:20.920 that govern attention.
+00:35:23.090 This is the so-calledlow dopamine hypothesis
+00:35:26.300 and if you start looking anecdotally
+00:35:29.530 at what people with ADHDhave done for decades,
+00:35:33.670 not just recently sincethe low dopamine hypothesis
+00:35:36.670 has been proposed,
+00:35:38.320 but what they were doing inthe 1950s and then the 1940s
+00:35:41.739 and the 1960s.
+00:35:42.572 What you find is that theytend to use recreational drugs,
+00:35:48.090 or they tend to indulgein non drug stimulants.
+00:35:53.860 So things like drinking,six cups of coffee
+00:35:57.180 or quadruple espressos,
+00:35:59.250 or when it was more prominent
+00:36:01.140 smoking a half a pack of cigarettes
+00:36:03.020 and drinking four cups of coffee a day
+00:36:05.106 or if the person had access to it
+00:36:08.010 using cocaine as a recreational drug
+00:36:10.100 or amphetamine as a recreational drug.
+00:36:12.620 All of those substancesthat I just described
+00:36:15.387 in particular cocaine and amphetamine,
+00:36:17.760 but also coffee and cigarettes
+00:36:20.500 increase levels ofmultiple neurotransmitters,
+00:36:23.620 but all have the qualityof increasing levels
+00:36:26.250 of dopamine in thebrain and in particular,
+00:36:29.110 in the regions of the brainthat regulate attention
+00:36:31.850 and these task related anddefault mode networks okay?
+00:36:35.800 Now young children,
+00:36:36.910 fortunately don't have accessto those kinds of stimulants
+00:36:39.518 most of the time
+00:36:41.170 and those stimulantsall have high potential
+00:36:44.570 for abuse in adults.
+00:36:46.460 So we will talk aboutthe potential for abuse
+00:36:48.330 in a few minutes.
+00:36:49.390 But if you look at children,
+00:36:51.610 even very young children with ADHD,
+00:36:54.550 they show things likepreference for sugary foods,
+00:36:57.650 which also act as dopamineinducing stimulants.
+00:37:01.810 Now, of course, once theyget access to soda pop
+00:37:05.900 and coffee and tea,
+00:37:07.770 they start to indulge inthose more than other people.
+00:37:10.150 For a long time,
+00:37:10.983 it was thought that children with ADHD
+00:37:12.450 consumed too many sugaryfoods or drank too much soda
+00:37:15.680 or adults with ADHD
+00:37:18.340 would take recreationaldrugs like methamphetamine
+00:37:20.810 or cocaine or would drink coffee to excess
+00:37:24.080 or smoke cigarettes to excess
+00:37:25.880 because they had poor levels of attention
+00:37:28.390 and because they couldn'tmake good decisions,
+00:37:31.210 they were too impulsive and so forth
+00:37:33.380 and while that certainlycould be the case,
+00:37:35.660 knowing what we now know about dopamine,
+00:37:37.950 and the fact that havingenough dopamine is required
+00:37:41.940 in order to coordinatethese neural circuits
+00:37:43.630 that allow for focus andquality decision-making
+00:37:47.048 an equally valid ideais that these children
+00:37:51.170 and these adults are actuallytrying to self-medicate
+00:37:53.880 by pursuing these compounds, right?
+00:37:56.170 Things like cocaine lead tohuge increases in dopamine.
+00:37:59.110 Well, what happens waswhen somebody with ADHD
+00:38:01.830 takes that drug,
+00:38:03.290 it turns out they actually obtain
+00:38:05.190 heightened levels of focus,
+00:38:07.120 their ability to focus on things
+00:38:08.710 other than things they absolutely care
+00:38:11.000 intensely about goes up,
+00:38:13.690 likewise, children who consume anything
+00:38:16.530 that increases their levels of dopamine,
+00:38:18.727 if those children have ADHD,they tend to be calmer,
+00:38:23.760 they tend to be able to focus more.
+00:38:25.810 Now, this is very different than children
+00:38:28.480 who do not have ADHD.
+00:38:29.910 When they consume too much sugar,
+00:38:30.940 they tend to become super hyperactive.
+00:38:33.220 When they consume any kind of stimulant,
+00:38:34.930 they tend to go wild andrun around like crazy.
+00:38:37.463 Actually, I have an anecdote about this
+00:38:38.690 just to illustrate it.
+00:38:40.380 I have a friend,
+00:38:41.350 he has two children thatare now in their teens
+00:38:44.010 and twenties, but when they were little,
+00:38:45.720 one time, I brought them somechocolate just as a gift,
+00:38:48.260 when I showed up at theirhouse and within 30 minutes,
+00:38:51.680 the kids were running around like crazy
+00:38:53.730 I mean they were pretty high energy kids,
+00:38:56.130 but they were going bonkers
+00:38:57.770 and that's actually when themother, my friend at the time,
+00:39:01.010 unfortunately, still nowlooked at the chocolate,
+00:39:03.030 realized that it was chocolatewith espresso beans in it.
+00:39:06.140 It was like dark chocolatewith espresso beans
+00:39:07.530 so I was really at fault there,
+00:39:09.170 you don't want to give kids dark chocolate
+00:39:10.880 with espresso beans,
+00:39:11.713 but what you're reallyseeing that hyperactivity
+00:39:13.837 that is dopamine, okay?
+00:39:15.790 It's the sugar combined withthe caffeine in this case,
+00:39:18.720 combined with a few othercompounds that exist in chocolate,
+00:39:21.370 that really increaseour levels of alertness
+00:39:23.470 and our tendency to wantto move around a lot, okay?
+00:39:27.630 So dopamine and low levels of dopamine
+00:39:31.240 apparently are what'swrong in people with ADHD,
+00:39:34.980 that dopamine hypothesis
+00:39:36.700 is what led to the ideathat treating people,
+00:39:39.810 children and adults includedwith dopaminergic compounds
+00:39:44.490 would somehow increasetheir ability to focus
+00:39:48.420 and if you look at the majordrugs that were developed
+00:39:51.410 and now marketed bypharmaceutical companies
+00:39:54.010 for the treatment of ADHD,
+00:39:56.920 those drugs have names like Ritalin.
+00:39:59.850 Nowadays, it's typicallythings like Adderall, Modafinil
+00:40:04.700 and some of the other derivatives,
+00:40:06.170 they all serve to increaselevels of dopamine
+00:40:09.240 in particular dopamine in the networks
+00:40:11.340 that control task directed behavior,
+00:40:13.670 and that coordinate thedefault mode network
+00:40:16.730 and these task-related networks.
+00:40:18.840 So many of you haveprobably heard of Ritalin.
+00:40:20.900 Ritalin is a prescriptionstimulant that is
+00:40:24.810 prescribed for ADHD aswell as for narcolepsy.
+00:40:28.270 Narcolepsy is a condition
+00:40:30.010 in which people tend to fall asleep
+00:40:32.050 during the day time, quite a lot,
+00:40:33.570 excessive daytime sleepiness,
+00:40:35.040 not due to lack of sleep at night,
+00:40:37.250 but also tend to fall asleepwhen they get excited,
+00:40:39.860 if they're really emotionallyexcited or about to eat
+00:40:42.900 or any other kind of activity that
+00:40:44.830 would normally get somebodyreally aroused and alert
+00:40:47.460 people with narcolepsytend to fall asleep,
+00:40:49.390 or they tend to becomewhat's called cataplectic.
+00:40:51.930 They tend to just sort ofgo limp in the muscles.
+00:40:54.500 So it's this invasion ofsleep into the daytime.
+00:40:57.170 It's dysregulated by emotion.
+00:40:59.020 You can imagine why a stimulant,
+00:41:00.890 something that would wakeyou up, make you very alert,
+00:41:03.210 focused and motivated
+00:41:04.230 would be a good treatment for narcolepsy.
+00:41:07.430 Adderall also is used to treatADHD and to treat narcolepsy
+00:41:13.770 things like Modafinil
+00:41:15.260 also used to treat ADHD and narcolepsy.
+00:41:18.180 So you're sensing a theme here.
+00:41:19.810 So what are the differencesand similarities
+00:41:22.020 between these drugs
+00:41:23.255 and what can that tell us about ADHD?
+00:41:25.070 Well, Ritalin was one ofthe first-generation drugs
+00:41:29.410 that was prescribed for ADHDin order to deal head on
+00:41:34.190 with this dopamine hypothesis.
+00:41:36.180 This idea that in ADHD,dopamine levels are too low.
+00:41:40.340 Nowadays, Adderall is themore typically prescribed drug
+00:41:43.480 for ADHD that has to do
+00:41:45.780 with some of the so-calledpharmacokinetics,
+00:41:47.830 the rate at which thosedrugs enter the system
+00:41:50.790 and how long they last in the system.
+00:41:52.820 So for instance,
+00:41:53.653 Ritalin was a drug that was packaged
+00:41:56.130 into various time-release formulas.
+00:41:58.330 Whereas initially Adderall wasonly released in a form that
+00:42:02.390 had a very short life,
+00:42:03.630 So meaning that it wasn'tin the bloodstream very long
+00:42:07.340 and didn't affect the brain for very long
+00:42:08.980 and so the dosages could becontrolled in a more typical way
+00:42:13.040 without going into a lotof tangential detail.
+00:42:15.930 As you all know, atdifferent times of day,
+00:42:18.020 you tend to be more or less alert.
+00:42:19.890 So a long sustained release drug
+00:42:22.660 while that might sound likea really terrific thing.
+00:42:24.950 If that drug is having an effect
+00:42:26.580 of making you more alert
+00:42:27.850 and it's released acrossvery many hours of your day,
+00:42:31.190 there might be periods of your day
+00:42:32.800 when you feel too alert,
+00:42:34.400 periods of your day,
+00:42:35.233 when you feel just rightand periods of your day,
+00:42:37.010 when you wished that you were more alert.
+00:42:39.270 These are some of thepharmacokinetics, kinetics,
+00:42:42.070 meaning movement ofthe different compounds
+00:42:44.064 within the bloodstreamand brain that could,
+00:42:46.750 you could imagine in a very real way,
+00:42:48.630 would impact whether or notsomeone would feel really good
+00:42:50.790 on one of these drugs or whether or not
+00:42:52.500 they would feel too anxiousor too sleepy and so on.
+00:42:56.280 Let's take a step backfor a second and just ask,
+00:42:57.970 what are these drugs?
+00:42:59.390 We know they increase dopamine,
+00:43:01.000 but what are they really?
+00:43:03.220 Well, Ritalin also called methylphenidate
+00:43:07.680 is very similar to amphetamine speed,
+00:43:11.330 or what's typically call speed
+00:43:13.090 in the street drug nomenclature.
+00:43:16.390 Adderall, which goes byvarious other names, okay?
+00:43:20.960 So Adderall, Adderall XR, mydialysis, things like that.
+00:43:28.110 Adderall is basically a combination of
+00:43:29.980 amphetamine and dextroamphetamine.
+00:43:33.300 Now some of you probably realize this,
+00:43:35.270 that Adderall is amphetamine,
+00:43:37.040 but I'm guessing that there agood number of you out there,
+00:43:39.270 perhaps even parents andkids that don't realize that
+00:43:42.840 these drugs like cocaine andamphetamine methamphetamine,
+00:43:45.750 which are incredibly dangerousand incredibly habit forming
+00:43:51.340 and have high potential for abuse.
+00:43:53.630 Well, the pharmaceutical versions of those
+00:43:56.220 are exactly what are used to treat ADHD
+00:43:59.580 and they're not exactly likecocaine or methamphetamine,
+00:44:01.960 but they are structurallyand chemically very similar
+00:44:05.130 and their net effect in the brain and body
+00:44:07.910 is essentially the same,
+00:44:08.910 which is to increase dopamine primarily,
+00:44:11.700 but also to increaselevels of a neuromodulator
+00:44:14.160 called epinephrin or norepinephrine
+00:44:16.420 also called noradrenaline and adrenaline
+00:44:18.290 those names are thesame and to some extent
+00:44:21.000 to increase levels of serotoninin the brain and blood,
+00:44:23.712 but not so much serotonin,
+00:44:25.810 that's just kind of a smallsmidgen of effect, okay?
+00:44:28.420 So dopamine way up norepinephrineand adrenaline way up.
+00:44:32.860 So that's motivationdrive, focus and energy
+00:44:36.850 and to some extent, alittle bit of serotonin,
+00:44:40.050 which is really more aboutfeeling calm and relaxed
+00:44:44.391 and you can imagine why that would be
+00:44:46.680 a good balancing effect fordopamine and norepinephrine.
+00:44:52.000 So what I'm essentiallysaying is that the drugs
+00:44:54.010 that are used to treatADHD are stimulants,
+00:44:56.960 and they look very much alike.
+00:44:58.463 In fact, nearly identical to
+00:45:00.930 some of the so-called street drugs,
+00:45:02.410 stimulants that we allhere are so terrible.
+00:45:05.860 However, I do want to emphasize
+00:45:07.789 that at the appropriate dosages
+00:45:10.180 and working with a quality psychiatrist
+00:45:13.680 or neurologist or family physician
+00:45:16.200 does have to be a board certified MD
+00:45:17.860 that prescribes these things,
+00:45:19.470 many people with ADHDachieve excellent relief
+00:45:23.840 with these drugs, not all ofthem, but many of them do,
+00:45:26.310 especially if these treatmentsare started early in life.
+00:45:30.210 So now knowing what these drugs are,
+00:45:32.010 I want to raise the questionof why prescribe these drugs?
+00:45:36.470 I mean, everyone has to makea decision for themselves
+00:45:38.550 or for their child as to whether or not
+00:45:39.790 they're going to take these things or not.
+00:45:42.670 I also want to acknowledgethat many people out there,
+00:45:46.400 many, many people out thereare taking these drugs,
+00:45:49.840 even though they have notbeen clinically diagnosed
+00:45:52.270 with ADHD when I say these drugs,
+00:45:54.020 I'm specifically referringto Ritalin and Adderall
+00:45:56.270 and Modafinil, but moretypically it's Adderall, okay?
+00:46:00.120 People using cocaine and amphetamine
+00:46:02.000 for recreational purposes,
+00:46:03.290 that's a completely different beast
+00:46:05.370 and it is indeed a beast
+00:46:06.510 and it's something thatI strongly discourage.
+00:46:10.130 However, I'm aware that upto 25% of college students,
+00:46:15.540 and perhaps as many as35% of all individuals
+00:46:19.410 between the ages of 17and 30 are taking Adderall
+00:46:25.080 on a regular or semi-regular basis
+00:46:27.160 in order to work, in order to study
+00:46:30.850 and in order to function andfocus in their daily life.
+00:46:33.720 Even though they have notbeen diagnosed with ADHD,
+00:46:37.060 there's a whole black market for this.
+00:46:38.340 They're getting it frompeople with prescriptions.
+00:46:40.110 I'm not here to pass judgment.
+00:46:41.870 I just want to emphasizehow these drugs work.
+00:46:44.750 Some of the things thatthey do to enhance cognition
+00:46:48.047 and focus that actuallyserve the brain well
+00:46:50.010 in certain individuals and howthey can be very detrimental
+00:46:54.510 in other individuals.
+00:46:55.830 I sort of blew right past it.
+00:46:57.180 But the fact that in upwardsof 25% of young people
+00:47:01.750 are taking things like Adderall,
+00:47:03.810 despite not having aclinical diagnosis of ADHD.
+00:47:07.950 Well, that's a ridiculously high number.
+00:47:11.690 A few years ago,
+00:47:12.600 it was estimated thatAdderall use and Ritalin use
+00:47:15.980 without diagnosis of ADHDwas second in incident
+00:47:19.690 only to cannabis,
+00:47:21.590 but actually now theconsumption of Adderall
+00:47:25.410 without prescription is higher than
+00:47:29.100 the consumption ofcannabis in that age group.
+00:47:31.810 So what that means is thatthere's a lot of stimulant use
+00:47:35.140 in that age group
+00:47:36.270 and there are a lot of adults also
+00:47:39.090 using and abusing stimulantsin order to gain focus.
+00:47:42.180 Then we can have a wholediscussion about whether or not
+00:47:43.830 life is becoming more demanding,
+00:47:45.700 whether or not the needfor focus is excessive
+00:47:48.190 and that's why people are doing that.
+00:47:50.040 But frankly, it's aninteresting discussion,
+00:47:51.630 but it's not one that woulddeliver us to any answers.
+00:47:54.140 Rather, I'd like to focuson the ways that people now
+00:47:57.167 and people have alwaysbeen self-medicating
+00:47:59.610 to increase, focus, right?
+00:48:02.050 Caffeine, which I can indulge
+00:48:05.130 some, I don't think toaccess has long been used
+00:48:08.530 as a stimulant to increase dopamine,
+00:48:10.410 increase norepinephrine,
+00:48:11.390 increased focus and energyand in addition to that,
+00:48:15.230 it works through the so-called cyclic amp,
+00:48:16.800 phosphodiesterase pathway,remember anytime you see,
+00:48:20.200 you hear an ASE, that's an enzyme.
+00:48:22.300 Phosphodiesterase is involved in the
+00:48:24.610 conversion of things like cyclic amp into
+00:48:27.460 energy for cells and so forth.
+00:48:28.820 Basically coffee gives youenergy it makes you feel good
+00:48:31.210 and it increases focusbecause of the circuits
+00:48:34.120 that it engages in the brain.
+00:48:37.390 People have been taking caffeine
+00:48:38.640 and continue to take it caffeine for ages.
+00:48:42.570 People also used to smoke cigarettes,
+00:48:45.390 nicotine in order to gain focus.
+00:48:47.600 Nowadays, that's less commonbecause of the concerns,
+00:48:50.282 quite valid concerns aboutlung cancer from smoking,
+00:48:54.260 but there's a lot of vaping out there.
+00:48:57.170 There are a lot of peoplenow consuming nicotine,
+00:48:59.930 which is the activesubstance in cigarettes
+00:49:02.510 and in most nicotine vapesthat stimulates the brain
+00:49:06.930 to be more focused and more alert.
+00:49:09.290 So the idea of takingstimulants of consuming things
+00:49:12.470 or smoking things in orderto increase alertness
+00:49:15.670 is not a new idea.
+00:49:17.200 It's just that in ADHD,
+00:49:20.130 it's surprising that thesethings would work, right?
+00:49:22.630 I mean, if the problem is
+00:49:23.770 Attention Deficit Hyperactivity Disorder,
+00:49:26.600 what we're really talking about here,
+00:49:28.320 or children that are prescribed a drug
+00:49:31.890 that ought to be a stimulant,
+00:49:33.000 it ought to make them hyper hyperactive
+00:49:35.570 and rather than doing that,
+00:49:36.960 it actually somehowserves to calm them a bit,
+00:49:40.450 or at least allow them to focus.
+00:49:42.670 Here's the reason, children have a brain
+00:49:45.870 that's a very plasticmeaning it can remodel itself
+00:49:49.770 and change in response toexperience very, very quickly
+00:49:52.620 compared to adults.
+00:49:54.490 Taking stimulants as a child,
+00:49:56.960 if you are a child diagnosed with ADHD
+00:50:00.110 allows that forebrain taskrelated network to come online,
+00:50:04.560 to be active at the appropriate times
+00:50:07.460 and because those children are young,
+00:50:09.710 it allows those childrento learn what focus is
+00:50:12.720 and to sort of follow orenter that tunnel of focus.
+00:50:16.880 Now, by taking a drug, it'screating focus artificially,
+00:50:20.350 it's not creating focus becausethey're super interested
+00:50:23.260 in something it's chemicallyinducing, a state of focus,
+00:50:27.240 and let's face it a lotof childhood and school
+00:50:30.220 and becoming a functional adult
+00:50:31.550 is about learning how to focus
+00:50:32.700 even though you don'twant to do something.
+00:50:34.090 In fact, when I was in college,
+00:50:35.170 I had this little trickthat may or may not work
+00:50:37.220 for some of you,
+00:50:38.330 which is if I couldn'tfocus on the material
+00:50:40.920 I was trying to learn,
+00:50:42.350 I would delude myself into thinking
+00:50:44.500 that it was the mostinteresting thing in the world.
+00:50:46.460 I would just kind of lieto myself and tell myself,
+00:50:48.490 okay, this, I won't mention the subjects,
+00:50:52.830 I absolutely love this.
+00:50:54.000 I would just, I would tellmyself that I loved it
+00:50:56.270 and I noticed that just that selective
+00:50:58.980 or deliberate engagement ofthat desire to know circuit,
+00:51:03.100 whatever that is in my brain,no doubt involves dopamine,
+00:51:06.140 allowed me to focus andremember the information
+00:51:08.370 and somewhat surprisinglyor perhaps not surprisingly,
+00:51:11.640 I would often fall inlove with the information.
+00:51:13.470 I find that that was my favorite class.
+00:51:14.990 So it was what I wanted to learn the most.
+00:51:17.100 So that's one way youcan do it artificially,
+00:51:19.860 but kids with ADHD, theycan't do that, right?
+00:51:22.000 They're told to sit still
+00:51:23.110 and they end up getting up 11 times.
+00:51:25.310 They are told that theycan't speak out in class
+00:51:28.460 or that they have to remainin their seats for 10 minutes
+00:51:31.660 and they just, despite their best effort,
+00:51:33.800 they simply cannot do it,
+00:51:35.090 they're highly distractable.
+00:51:37.190 So what are we to makeof this whole picture
+00:51:39.380 that we need more dopamine,but these kids with ADHD,
+00:51:42.710 they're getting theirdopamine by way of a drug,
+00:51:45.230 which is for all theworld amphetamines, right?
+00:51:47.970 It's speed, that's really what it is.
+00:51:50.180 What are the long-term consequences,
+00:51:51.520 where the short-term consequencesand what should we make of
+00:51:55.810 people taking these drugswithout a clinical need?
+00:51:58.210 What are the consequences there?
+00:52:00.100 Well, in order to get tosome of those answers,
+00:52:02.360 I went to one of my colleagues,
+00:52:04.290 this is a colleaguethat I've actually known
+00:52:05.720 for a very long time, I wastheir teaching assistant
+00:52:08.300 when they were an undergraduate,
+00:52:10.150 they went on to get anMD, a medical degree,
+00:52:12.980 as well as a PhD and becomea pediatric neurologist
+00:52:18.200 that specializes in thetreatment of epilepsy
+00:52:21.040 and ADHD in kids of allages, from age three to 21,
+00:52:25.720 that's the age range,
+00:52:26.553 pretty broad age range and hasextensive knowledge in this
+00:52:30.210 and what makes them particularlyinteresting for sake of
+00:52:34.530 this discussion is that theyhave a child, a young boy,
+00:52:38.210 who's now showing signs of ADHD
+00:52:40.800 and they are on thethreshold of trying to decide
+00:52:43.970 whether or not theywill prescribe Adderall
+00:52:47.260 or something similar.
+00:52:49.240 So we had a discussion about this
+00:52:51.340 and prior to learning thattheir child may have ADHD.
+00:52:56.220 I asked the following questions.
+00:52:57.810 First of all, I asked,
+00:52:58.900 what do you think aboutgiving young kids amphetamine?
+00:53:02.250 And their answer was, on theface of it, it seems crazy,
+00:53:08.030 but provided that thelowest possible dose is used
+00:53:12.080 and that that dosage ismodulating as they grow older
+00:53:15.810 and develop those powers of attention,
+00:53:18.548 their observation was thatthey've seen more kids benefit
+00:53:22.730 than not benefit from that.
+00:53:25.540 Now I'm certainly not sayingwhat people should do.
+00:53:27.730 You obviously have to go to a doctor
+00:53:29.160 because as I always say, I'm not a doctor,
+00:53:31.380 I don't prescribe anything,
+00:53:32.340 I'm a professor so I profess things
+00:53:34.010 and here I'm professing thatyou talk to your doctor,
+00:53:35.950 if you're consideringgiving Ritalin or Adderall
+00:53:39.150 or any type of stimulantto your child, of course,
+00:53:41.470 what could be more importantthan the health of your child.
+00:53:44.040 But it was a veryinteresting answer because
+00:53:46.090 typically we hear yes,medicator don't medicate.
+00:53:48.610 Rarely do we hear that themedication should be adjusted
+00:53:51.268 across the lifespan and inany particular kind of way.
+00:53:54.650 Now the fact that this person,
+00:53:56.380 this now friend of mineand colleague of mine
+00:53:58.966 has so much expertise inthe way that the brain works
+00:54:02.487 and is considering puttingtheir child on such medication.
+00:54:06.690 I said, why wouldn't you wait
+00:54:09.910 until your kid reaches puberty?
+00:54:11.500 I mean, we know that in boys and in girls,
+00:54:14.690 there are increases in testosterone
+00:54:16.110 and estrogen during puberty,
+00:54:17.510 that dramatically change theway that the body appears.
+00:54:21.440 But also that dramatically change
+00:54:23.050 the way that the brain functionsin particular we know this,
+00:54:26.700 that puberty triggers theactivation of so-called
+00:54:30.580 frontotemporal task relatedexecutive functioning.
+00:54:34.020 That's just fancy sciencespeak for being able to focus,
+00:54:37.270 being able to direct your attention,
+00:54:38.610 being able to control yourimpulses, look at a small child,
+00:54:41.500 or look at a puppy and thenlook at an older child,
+00:54:44.300 or look at a dog, very different levels,
+00:54:46.490 patterns of spontaneous behavior.
+00:54:47.920 Young children move around a lot they're,
+00:54:49.840 I don't want to say shifty,
+00:54:50.673 cause that makes it sound likethey're up to something bad,
+00:54:52.570 which they might be,
+00:54:53.510 but they don't have tobe up to something bad,
+00:54:55.520 they fidget a lot.
+00:54:56.550 So to puppies,
+00:54:57.383 everything's a stimulus asanimals and humans get older,
+00:55:00.500 they learn how to controltheir behavior and sit, still,
+00:55:04.270 listen and focus evenif they don't want to.
+00:55:07.570 So giving a drug that allowsa child to access that
+00:55:12.380 stillness early on it'sthought will allow them
+00:55:16.300 to maintain that ability as time goes on.
+00:55:19.640 But I decided to pusha little bit further,
+00:55:21.570 I said, well, why would you do it now
+00:55:25.090 as opposed to duringpuberty or after puberty?
+00:55:28.460 And their answer was very specific
+00:55:30.580 and I think very important,what they said was look,
+00:55:33.530 neuroplasticity is greatest in childhood
+00:55:37.210 and tapers off after about age 25,
+00:55:40.350 but neuroplasticity fromage three until age 12 or 13
+00:55:45.540 is exceedingly high and they're right,
+00:55:49.040 when you sit back
+00:55:49.900 and you look at theliterature on neuroplasticity,
+00:55:52.090 you'd say childhood plasticityand young adult plasticity
+00:55:54.670 is much greater than adult plasticity,
+00:55:57.010 but that early childhoodplasticity is far and away
+00:56:00.330 the period in which youcan reshape the brain
+00:56:03.460 at an accelerated rate.
+00:56:05.420 So this lines up really wellwith the clinical literature.
+00:56:08.860 Not surprisingly,
+00:56:09.693 there are clinician thatearly treatment is key.
+00:56:13.510 If you have the opportunity towork with a quality physician
+00:56:16.560 and treat these things early,
+00:56:18.430 these drugs can allowthese frontal circuits,
+00:56:21.130 these task-related circuitsto achieve their appropriate
+00:56:24.900 levels of functioning and forkids to learn how to focus
+00:56:27.840 in a variety of different contexts.
+00:56:30.430 Now, is that the only thingthat they should be doing?
+00:56:33.360 Of course not.
+00:56:34.350 So the next question I asked was
+00:56:36.660 what should we make of allthis diet related stuff, right?
+00:56:40.060 I've heard before that theso-called elimination diet
+00:56:44.300 or ingesting no sugarsor no dairy or no gluten,
+00:56:48.860 that all of these thingshave been purported
+00:56:51.010 to improve symptoms of ADHD andpeople and parents with ADHD
+00:56:56.040 go to fanatic lanes to tryand find the exact foods
+00:57:00.230 that are causing problemsand the exact foods
+00:57:03.540 that the kids can eat in order to try
+00:57:05.660 and get their brain wired up right,
+00:57:07.310 and correctly, and to avoid lifelong ADHD
+00:57:12.313 and their answer was really interesting.
+00:57:14.110 But before I tell you their answer,
+00:57:16.080 I want to tell you thestudies and the data
+00:57:18.500 related to this questionof whether or not food
+00:57:21.760 and the constellationof foods that one avoids
+00:57:24.990 and will eat has anything todo with our levels of attention
+00:57:28.240 and in particular,
+00:57:29.073 whether or not that can beused as a leverage point
+00:57:31.700 to treat ADHD.
+00:57:33.470 So you can imagine thechallenges of exploring the role
+00:57:36.320 of diet and nutrition in any study,
+00:57:39.150 but especially in a study on ADHD, why?
+00:57:41.670 Well, because as I mentionedbefore, children with ADHD,
+00:57:44.827 and it turns out adults with ADHD
+00:57:46.800 tend to pursue sugaryfoods or any types of food
+00:57:49.690 that increase their levels of dopamine.
+00:57:51.560 They are naturally drawn to those foods,
+00:57:53.090 whether or not they realize it or not,
+00:57:55.300 presumably as a way to try and treat
+00:57:57.160 their lack of focus and impulsivity.
+00:58:00.000 So in this study that I'mabout to share with you,
+00:58:03.350 there was no drug treatment,it was just a study,
+00:58:05.910 manipulating diet andinvolved 100 children,
+00:58:09.290 50 in the so-calledelimination diet group,
+00:58:12.430 the special diet wherecertain foods were eliminated
+00:58:14.650 and 50 in the so-called control group.
+00:58:16.690 However, being a well-designedrandomized controlled trial,
+00:58:21.420 this study also included a crossover,
+00:58:23.780 meaning where the kids wouldserve as their own control
+00:58:27.520 or control group at acertain portion of the study.
+00:58:30.050 So there'll be in one group
+00:58:30.883 where they eliminated certain foods
+00:58:32.170 and then after a periodof time in the study,
+00:58:33.890 they would swap to the other group.
+00:58:35.260 This is a powerful way to design a study
+00:58:37.200 for reasons that you can imagine,
+00:58:38.470 because you start toeliminate changes and effects
+00:58:41.760 due to individual differences.
+00:58:43.204 In any case, 100 childrentotal 50 in each group
+00:58:46.830 at any one period in time
+00:58:48.280 and the effects that theyobserved were extremely dramatic.
+00:58:51.766 In the world of statistics andanalysis of scientific data,
+00:58:55.030 we talk about P-values,probability values.
+00:58:57.210 What's the likelihood that something
+00:58:58.740 could happen according to chance
+00:59:00.100 and typically the cutoff would be
+00:59:01.750 something like P less than 0.05,
+00:59:04.360 that's less than 0.05 chance essentially,
+00:59:08.730 of the effect being due to chance.
+00:59:11.810 However, in this study,
+00:59:13.090 every single one of theeffects is P less than 0.0001,
+00:59:17.520 very, very infant decimally small
+00:59:19.920 probability that the effectobserved could be due to chance.
+00:59:23.350 So what were these effects?
+00:59:24.280 These effects wereenhanced ability to focus,
+00:59:26.990 less impulsivity,
+00:59:28.296 even less tendency to movewhen trying to sit still.
+00:59:32.790 So everything from mental focus
+00:59:34.270 to the ability to controltheir bodies improved
+00:59:36.440 when they were in theelimination diet group,
+00:59:38.720 what was eliminated?
+00:59:39.690 Well, the elimination dietin this particular study
+00:59:44.140 was a so-called oligoantigenic diet.
+00:59:47.560 It was a diet in which eachkid took a test to determine
+00:59:51.140 which foods they had antibodies for,
+00:59:53.940 meaning that they were mildly allergic to.
+00:59:56.840 Now in this study, it was very important
+00:59:58.320 that the kids not beextremely allergic to any food
+01:00:00.650 because as I mentioned before,
+01:00:01.950 they actually served as acontrol at one point in the study
+01:00:05.370 where they were eating all sorts of foods,
+01:00:06.970 including foods thathad mild allergies to.
+01:00:08.890 So basically what the studysaid was that eliminating foods
+01:00:14.480 to which children have allergies
+01:00:16.350 can dramatically improvetheir symptoms of ADHD.
+01:00:19.770 And this study,
+01:00:21.050 not surprisingly because it was published
+01:00:22.920 in such a high qualityjournal Lancet, et cetera,
+01:00:25.460 large number of subjectsset the world on fire.
+01:00:28.850 People were extremelyexcited about these results
+01:00:32.100 because here in the absenceof any drug treatment,
+01:00:34.466 there was a significant improvement
+01:00:36.320 in ADHD symptoms observedand then came the criticisms.
+01:00:40.900 So many papers were publishedafter this specifically
+01:00:45.440 dealing with re-analysis of these data
+01:00:48.050 and I want to be fair in saying that
+01:00:51.210 the data in the paper look good,
+01:00:53.410 but there are criticisms
+01:00:55.110 of the overall structuraldesign of the study.
+01:00:57.710 I don't want to go intoall the details exactly
+01:00:59.500 'cause it gets really nuancedabout some of the statistics
+01:01:02.460 and the way that oneexamines these types of data,
+01:01:05.750 but there was skepticism
+01:01:07.600 and in science, skepticism is healthy,
+01:01:09.440 especially when making decisions about
+01:01:11.160 whether or not to treat or feed children
+01:01:13.450 one food or another, or givethem one drug or another.
+01:01:17.290 Now I want to return tothe story of my friend,
+01:01:19.590 who is a pediatricneurologist and treats ADHD
+01:01:23.240 and has a child who is on the precipice of
+01:01:26.440 perhaps starting to take drugsfor the treatment of ADHD.
+01:01:29.450 I asked the simple question,do you see an effect of diet?
+01:01:33.780 Meaning when parents controlthe diet of their children,
+01:01:37.700 does it make a positive ornegative or no difference in
+01:01:41.310 terms of the way thatthe kids respond to ADHD,
+01:01:44.135 drugs like Ritalin andAdderall or whether or not
+01:01:47.330 it can help them avoid treatingwith those drugs entirely?
+01:01:49.990 And her response was verystraightforward, she said,
+01:01:53.060 elimination of simple sugars
+01:01:54.940 has a dramatic and positive effect.
+01:01:56.990 She's observed that overand over and over again
+01:01:59.370 in many dozens, if nothundreds of patients, okay?
+01:02:03.360 Now that's not a peer reviewed study,
+01:02:04.850 that's a statement that I'mconveying to you anecdotally,
+01:02:07.150 but it's a highly, highly informed one.
+01:02:10.160 I said, what aboutthese elimination diets?
+01:02:12.780 She said, and I found othersources to support this,
+01:02:15.550 that these oligoantigenicdiets are controversial.
+01:02:18.540 There are many people who really believe
+01:02:21.130 in identifying all the thingsthat you're allergic to
+01:02:23.760 and making sure that you
+01:02:25.390 and especially yourkids avoid those foods.
+01:02:27.570 However, there's another campthat's starting to emerge
+01:02:30.630 in the peer reviewedscientific literature,
+01:02:33.670 showing that when kids arenot exposed to certain foods
+01:02:37.590 in particular nuts andthings of that sort,
+01:02:39.849 they develop allergies to those foods
+01:02:42.700 and then when exposed to them later,
+01:02:44.290 they cause real problems.
+01:02:45.400 So there's a whole galaxy ofdiscussion and controversy
+01:02:48.960 and outright fighting about allergies
+01:02:51.130 and kids and whether ornot the oligoantigenic diet
+01:02:53.230 is the appropriate one.
+01:02:54.130 However, out of the fourneurologists and psychiatrists
+01:02:58.430 that I spoke to about ADHDin preparation for this,
+01:03:01.660 every single one said children with ADHD,
+01:03:04.670 as much as possible,
+01:03:05.750 should be encouraged to avoid high sugar
+01:03:08.970 and simple sugar foods of most kinds
+01:03:11.380 and if they can find particular foods
+01:03:14.720 that exacerbate their symptoms,
+01:03:16.410 obviously eliminatingthose foods is beneficial
+01:03:20.410 and the foods thatexacerbate their symptoms
+01:03:23.610 change over time.
+01:03:25.527 So I don't like givinga complicated answer,
+01:03:28.750 but I also don't likegiving an incomplete answer.
+01:03:31.340 What this tells me is that children,
+01:03:34.740 especially young children who have ADHD
+01:03:37.930 should probably not eat much sugar
+01:03:41.500 in particular simple sugars.
+01:03:43.250 In addition to that,
+01:03:44.710 exploring whether or notthey have existing allergies
+01:03:47.760 to foods, they alreadyconsume might be a good idea.
+01:03:52.210 At least that's what this paper,
+01:03:53.870 the Pelsser et. al Lancetpaper seems to speak to
+01:03:56.580 and I should mention that thatpaper was published in 2011.
+01:03:59.920 Since then there have been manydozens of studies exploring
+01:04:03.620 the same thing, as well asmeta analysis of all those data
+01:04:06.510 and it does appear that diet can have
+01:04:09.360 a highly significant role in eliminating
+01:04:13.250 or at least reducing the symptoms of ADHD
+01:04:15.360 so much so that some of the children
+01:04:17.750 are able to not take medication at all,
+01:04:19.760 or eventually weanthemselves off medication
+01:04:23.000 as young adults and as adults.
+01:04:25.720 One interesting questionis whether or not adults
+01:04:28.520 should modify their diet in order to
+01:04:31.480 increase their levels of focus,
+01:04:32.720 if they're already havingnormal levels of focus,
+01:04:35.550 but we'd like more or would like to reduce
+01:04:37.980 existing adult ADHD,that's an interesting,
+01:04:42.550 and even more controversial topic,
+01:04:44.770 it brings us right into therealm of what are called
+01:04:47.260 omega-3 fatty acids.
+01:04:48.640 I've talked many timeson this podcast about
+01:04:50.730 the known benefits of omega-3fatty acids in particular,
+01:04:54.530 getting a one gram 1000 milligrams or more
+01:04:58.710 even as much as 2000milligrams each day of
+01:05:01.550 the so-called EPA componentof omega-3 fatty acids
+01:05:06.070 known to have antidepressant effects,
+01:05:08.630 mood elevating effects,
+01:05:09.660 known to have important effects
+01:05:13.120 protecting the cardiovascular system.
+01:05:15.600 I think it's now clear thatthe immune system also benefits
+01:05:18.860 that omega-3 fatty acids thatinclude a gram or more of EPA
+01:05:24.140 that are very beneficial typically
+01:05:25.910 that's done through fish oil,
+01:05:27.110 liquid fish oil is going tobe the most cost efficient,
+01:05:29.120 but they're capsule forms
+01:05:30.470 for those of you that don't like fish oil,
+01:05:33.100 you can ingest this through other means
+01:05:34.330 you can get it from certainalgaes or krill, et cetera.
+01:05:36.960 You have to make it compatiblewith your particular diet,
+01:05:40.700 whether or not you're vegan
+01:05:41.533 or vegetarian or omnivore, et cetera.
+01:05:44.500 Omega-3s have shown,
+01:05:45.600 been shown to have all thesepositive health benefits.
+01:05:48.490 Do they have positive effectson focus and attention?
+01:05:52.270 And the answer is you can find studies
+01:05:55.050 that support that statement andthe effects are significant,
+01:05:59.350 but the effects are modest.
+01:06:02.390 You can also find studiesthat show no effect,
+01:06:06.350 however much like withomega-3s and antidepressants,
+01:06:11.107 whereby ingestion of omega-3fatty acids of a gram or
+01:06:17.250 more of EPA per day allowspeople with major depression
+01:06:20.170 to get away with taking lower doses
+01:06:21.960 of antidepressant medication.
+01:06:23.790 It does seem that ingestion ofomega-3 fatty acids in adults
+01:06:30.220 that include EPA is of1000 milligrams or more
+01:06:33.920 can allow adults with ADHD
+01:06:36.050 or mild attention deficit issues
+01:06:38.600 to function well onlower doses of medication
+01:06:43.880 and in rare cases toeliminate medication entirely.
+01:06:47.390 So what this says is once again,
+01:06:49.400 that the omega-3 fattyacids are beneficial,
+01:06:51.630 will they cure or eliminate ADHD?
+01:06:54.810 I think it's safe to say, no,
+01:06:57.070 they are playing a supportive
+01:06:58.420 or what we call a modulatory role.
+01:07:00.730 Just like good sleep,
+01:07:02.250 plays a supportive and modulatory role
+01:07:04.360 for essentially everything,your immune system,
+01:07:06.310 your ability to think yourability to regulate your emotion,
+01:07:08.500 it's modulating that process.
+01:07:10.830 This component of modulation
+01:07:13.010 is extremely important to highlight
+01:07:14.880 and I think I want to spenda moment on it because
+01:07:17.079 this is especially importantin the context of ADHD
+01:07:20.560 and all the information that's out there.
+01:07:22.920 There are biologicalprocesses that are mediated
+01:07:26.190 by particular compounds like dopamine.
+01:07:28.940 So for instance, theability to feel motivated,
+01:07:31.510 to attend to focus is mediatedby the circuits in the brain
+01:07:35.890 that release dopamine.
+01:07:38.440 However, attention is alsomodulating by how rested you are.
+01:07:42.730 If you want to eliminate yourability to think well at all,
+01:07:45.800 just stay up for two nightsand don't sleep at all right?
+01:07:48.690 If you do that,
+01:07:49.740 you will have modulatingthe circuits in your brain
+01:07:52.350 that respond to various things
+01:07:55.320 and you will be highly distractible.
+01:07:57.020 You'll be highly emotional.
+01:07:58.170 You will feel like garbage,
+01:07:59.630 but that doesn't mean that sleep mediates,
+01:08:02.260 focus and attention.
+01:08:03.440 It modulates it indirectly.
+01:08:06.090 Likewise, I think theseomega-3 fatty acids
+01:08:09.450 in particular the EPA is whichare so beneficial for mood
+01:08:12.370 and apparently also for attention,
+01:08:14.730 they directly mediate attention and mood,
+01:08:18.490 what they do is theymodulate those circuits,
+01:08:20.640 they make dopamine more available.
+01:08:23.160 They make whatever dopamine is available,
+01:08:25.240 more likely to bind tothe various receptors
+01:08:28.520 that are present on neurons and so forth
+01:08:30.680 and I think this is veryimportant because likewise diet
+01:08:33.630 in any discussion about nutrition
+01:08:35.300 has to include thisframework of is the diet,
+01:08:38.490 the elimination diet,
+01:08:39.600 or whether or not it's someother diet or esoteric diet,
+01:08:42.580 ketogenic diet, is it modulatingor mediating a process?
+01:08:46.160 And most likely in the context of ADHD,
+01:08:48.810 it's modulating that process.
+01:08:51.000 So if the ADHD is mild orif it's caught early enough,
+01:08:54.370 or if it's in conjunctionwith pharmacology
+01:08:57.720 with a prescription treatment,
+01:08:59.310 well, then it might helpguide the child or adult
+01:09:01.910 to a better place of being able to focus.
+01:09:03.990 But it's not going to be theswitch that flips everything.
+01:09:07.170 Now that does not mean thatconsuming the wrong foods,
+01:09:10.810 sugary foods or foods thatyou happen to be allergic to
+01:09:13.160 is a good idea it willstill be detrimental.
+01:09:16.100 So I hope that conceptual framework helps
+01:09:18.010 because if you go online,
+01:09:19.100 if you're somebody with ADHD
+01:09:20.420 or not your going to bebombarded with the ADHD diet,
+01:09:24.500 the oligoantigenic diet,the elimination this,
+01:09:27.810 this supplement that EPA
+01:09:29.260 and I think it's very importantto understand whether or not
+01:09:31.564 you're talking aboutsomething mediating a process
+01:09:34.590 or modulating a process.
+01:09:36.310 Now drugs like Ritalin,drugs like Adderall,
+01:09:38.880 they are tapping into the circuitries
+01:09:40.260 and the neurochemistries thatmediate attention and focus.
+01:09:45.359 They are not the onlyalternatives or the only choices
+01:09:48.430 rather for treatment of these circuits
+01:09:50.380 and enhancement of the circuits for focus.
+01:09:52.240 I'm going to talk about other alternatives
+01:09:54.010 and some behavioral alternatives
+01:09:56.020 that are not very well known,
+01:09:57.460 but are very, veryeffective in a few minutes.
+01:10:00.960 But I really want to makethis clear distinction
+01:10:03.500 between modulation and mediation,
+01:10:05.640 because it's vital for anyonethat's trying to modulate
+01:10:09.170 or mediate anythingwithin their own brain.
+01:10:11.630 If any of you are interestedin this oligoantigenic diet,
+01:10:14.400 as it relates to ADHD,
+01:10:16.267 and you want to explorea more recent study
+01:10:19.720 besides that classic 2011 Lancet study,
+01:10:22.780 that's rather controversial.
+01:10:23.870 There's a paper that waspublished in frontiers
+01:10:25.970 in psychiatry just last year, 2020.
+01:10:29.090 The title of the paper is,
+01:10:30.470 "Oligoantigenic dietimproves children's ADHD
+01:10:33.450 rating scale scores reliablyin added video rating."
+01:10:37.760 The added video rating isjust that they're using
+01:10:39.590 an additional measureof focus and attention.
+01:10:43.300 Again, that's Frontiersin psychiatry, 2020,
+01:10:46.220 I'll put a link to it in the caption,
+01:10:48.290 and that's a more recentstudy for you to peruse.
+01:10:51.110 So we've talked about theneural circuits of focus
+01:10:53.140 and the chemistry of focus,
+01:10:55.240 but we haven't talked yetabout what would make us better
+01:10:59.440 at focusing and whatfocusing better really is.
+01:11:02.010 So let's take a step back and think about
+01:11:05.140 how we focus and howto get better at focus
+01:11:07.860 and I'm going to share withyou a tool for which there are
+01:11:11.050 terrific research data
+01:11:13.330 that will allow you in a single session
+01:11:15.720 to enhance your ability tofocus in theory forever.
+01:11:22.050 What am I about to read youis from an excellent book
+01:11:24.570 that I recommend,
+01:11:25.730 if any of you areinterested in neuroscience
+01:11:27.410 and things like meditationand default mode networks
+01:11:30.530 and things of that sort,
+01:11:32.482 the book is called, "Altered Traits."
+01:11:35.550 Science reveals howmeditation changes your mind,
+01:11:37.950 brain and body and no,I'm not going to try
+01:11:40.410 and convince you to meditate.
+01:11:41.800 I'm going to share with youa small passage in the book
+01:11:44.570 that relates some researchdata related to focus
+01:11:47.410 that are very important.
+01:11:48.710 If you want to meditate,that's your choice.
+01:11:50.640 That's a separate matter.
+01:11:51.480 This is a book by DanielGoleman and Richard Davidson
+01:11:54.340 and I should just mention that
+01:11:55.990 Goleman is a well-known author
+01:11:57.700 has written books on emotionalintelligence and so forth.
+01:12:00.860 Richard Davidson is also a PhD.
+01:12:04.120 He's a professor ofpsychology and psychiatry,
+01:12:06.550 and he's at a Universityof Wisconsin Madison,
+01:12:09.550 he's done terrific work on brain states
+01:12:12.310 and modulation of brainstates and so forth.
+01:12:15.920 What we're about to talk about is
+01:12:17.530 when attention works andwhen attention falters
+01:12:21.950 and what we are specificallygoing to talk about
+01:12:24.090 are what are called attentional blinks,
+01:12:26.810 not actual eye blinks.
+01:12:28.070 We're going to talk aboutthat in a few minutes,
+01:12:29.820 but we're going to talkabout attentional blinks.
+01:12:33.069 I'm paraphrasing here because
+01:12:36.750 Goleman and Davidson wroteabout this so beautifully.
+01:12:39.230 I'd rather paraphrase fromthem than try and just
+01:12:41.370 make up a new way to say it
+01:12:42.840 that is less interesting or less good,
+01:12:45.000 but I want to credit them.
+01:12:46.617 Attentional blinks arereally easy to understand,
+01:12:48.870 if you think about a where's Waldo task,
+01:12:50.820 you know this task where's Waldo where,
+01:12:53.020 there are a bunch of people and objects
+01:12:54.960 and things in a picture
+01:12:56.190 and somewhere in there is Waldo
+01:12:57.670 with the striped hat and theglasses and go skinny dude,
+01:13:00.730 and you have to find Waldo
+01:13:02.390 and so it's a visual search
+01:13:03.860 and it's visual search for an object
+01:13:06.240 that has distinct features,
+01:13:07.340 but is embedded in thisocean of other things that
+01:13:10.970 could easily be confused as Waldo.
+01:13:12.750 So you tend to look, look,
+01:13:13.583 look, look, look, look, look, look, look,
+01:13:14.890 and then you find Waldo.
+01:13:16.600 Kids can do this they enjoy doing this.
+01:13:18.260 Adults may or may not enjoy it,
+01:13:19.730 but they can do it too.
+01:13:21.160 They find Waldo, when you find Waldo
+01:13:24.220 or when you search for a target
+01:13:26.170 in some other visualsearch task at that moment,
+01:13:29.350 your nervous systemcelebrates a little bit
+01:13:31.970 and it celebrates throughthe release of neurochemicals
+01:13:34.760 that make you feel good,you found it and you pause.
+01:13:38.300 Now, the pause is interestingbecause when you pause,
+01:13:41.810 what we know from many experiments is that
+01:13:45.160 in that moment of pauseand mild celebration,
+01:13:48.810 however, mild you are notable to see another Waldo
+01:13:54.320 sitting right next to it.
+01:13:56.170 So what this means is inattending to something
+01:13:59.410 in searching and inidentifying a visual target
+01:14:03.990 your attention blinkedit shut off for a second
+01:14:07.220 and there's a more formaland more laboratory type
+01:14:10.970 way that we look at this.
+01:14:13.260 The more typical way todo this is to give someone
+01:14:16.640 a string of letters or a string of numbers
+01:14:19.530 and beforehand you tell thembe on the lookout for the
+01:14:23.700 letters R and Z, okay?
+01:14:27.350 You're just going to watchthis string of numbers go by
+01:14:30.110 and there will be a letter R in there,
+01:14:31.880 and there will be a letter Z in there
+01:14:33.800 and try and spot them both
+01:14:36.760 and what you find is when you present
+01:14:38.740 that string of numbers,and then they see the R,
+01:14:42.270 they see the R theyregister it consciously
+01:14:45.917 and they tend to miss the Z,
+01:14:48.930 just like in the Waldo type example.
+01:14:51.440 Now, of course the numbersare going by pretty quickly,
+01:14:53.610 but they can spot the R.
+01:14:56.220 They could also spot the Z,
+01:14:57.620 if you told thembeforehand, just spot the Z
+01:15:00.730 and the numbers are movingthrough at the same rate
+01:15:02.780 in both conditions.
+01:15:03.613 So what that means is that in every case,
+01:15:05.950 you are capable of seeing the R or the Z
+01:15:10.260 it's when you try and seeboth that seeing the first one
+01:15:13.990 prevents you from seeing the second one,
+01:15:16.450 it's what we call an attentional blink.
+01:15:19.210 We do this all the time
+01:15:21.010 and people with ADHDtend to have many more
+01:15:25.460 attentional blinks than people that don't
+01:15:27.560 and this is true forchildren and for adults.
+01:15:30.770 This is an important point.
+01:15:32.090 So important that I wantto emphasize it twice
+01:15:34.090 in case you attentionally blinked.
+01:15:36.570 If you see somethingthat you're looking for,
+01:15:39.090 or you're very interested in something,
+01:15:40.890 you are definitelymissing other information
+01:15:45.130 in part because you'reover focusing on something
+01:15:47.960 and this leads to a veryinteresting hypothesis
+01:15:50.320 about what might go wrong in ADHD,
+01:15:53.440 where we've always thoughtthat they cannot focus
+01:15:56.550 and yet we know they can focus on things
+01:15:58.360 they care very much about,
+01:16:00.450 well, maybe just maybe
+01:16:03.060 they are experiencingmore attentional blinks
+01:16:06.180 than people who do not have ADHD
+01:16:09.040 and indeed, there are datanow to support the possibility
+01:16:12.470 that that's actually what's happening
+01:16:14.240 and that should be excitingto anyone that has ADHD.
+01:16:16.930 It should also be excitingto anyone that cares about
+01:16:18.990 increasing their focus andtheir ability to attend.
+01:16:22.130 What this is saying isthat these circuits,
+01:16:23.780 that underlie focus inour ability to attend
+01:16:26.410 and our ability to eliminate distraction,
+01:16:30.050 they aren't just failing to focus.
+01:16:32.110 That's just a semantic wayof describing the outcome.
+01:16:35.470 They are over focusing on certain things
+01:16:37.640 and thereby missing other things.
+01:16:39.610 And so our distractabilityor the distractability
+01:16:42.650 of somebody with ADHD could exist because
+01:16:46.280 they are over focusing on certain elements
+01:16:49.430 and there are there for missing
+01:16:51.220 other elements that theyshould be attending to.
+01:16:53.940 So what they really need is this property
+01:16:57.540 that we call open monitoring.
+01:16:59.070 Now open monitoring is something
+01:17:00.720 that's described in thebook that I just referred to
+01:17:02.840 and that typically isassociated with people
+01:17:05.420 who have done a lot of meditation,
+01:17:07.580 so called Vipassana meditation,
+01:17:09.250 or have spent a lot oftime learning how to
+01:17:12.350 do what's called open gaze visual analysis
+01:17:15.310 and open gaze thinking.
+01:17:16.330 But there's a simpler version of this
+01:17:17.780 that allows us to bypass all that.
+01:17:19.760 First of all,
+01:17:22.930 your visual system hastwo modes of processing.
+01:17:26.770 It can be highly focused,a soda straw view.
+01:17:28.920 So looking for the R inthis string of numbers
+01:17:31.390 in the example that I just gave,
+01:17:33.050 or if you're very excited about something
+01:17:35.006 you're in that sodastraw view of the world,
+01:17:36.460 and you're missing other things, okay,
+01:17:38.010 that's high levels of attention.
+01:17:40.350 However, there's also aproperty of your visual system
+01:17:43.390 that allows you to dilate your gaze,
+01:17:45.070 to be in so-called panoramic vision.
+01:17:47.340 Panoramic vision is somethingyou can do right now,
+01:17:49.410 no matter where you are,and I can do it right now,
+01:17:51.940 you won't know that I'm doing it,
+01:17:53.250 but even though I'm stilllooking directly at you,
+01:17:56.420 I'm consciously dilating mygaze so that I can see the
+01:17:59.060 ceiling, the floor andthe walls all around me.
+01:18:01.180 That panoramic visionis actually mediated by
+01:18:03.710 a separate stream orset of neural circuits
+01:18:06.900 going from the eye into the brain
+01:18:08.490 and it's a stream or set of circuits
+01:18:10.970 that isn't just wide angle view.
+01:18:13.220 It also is better atprocessing things in time.
+01:18:16.280 Its frame rate is higher.
+01:18:18.200 So you've seen slow motion video,
+01:18:20.120 and you've seen standard video,
+01:18:21.780 slow motion video givesyou that slow motion look,
+01:18:26.650 because it's a higher frame rate.
+01:18:28.070 You're thin slicing time, okay?
+01:18:32.300 You can use panoramicvision to access the state
+01:18:35.440 that we call open monitoring.
+01:18:36.720 When people do that,
+01:18:38.380 they are able to attend to and recognize
+01:18:42.500 multiple targets withinthis string of numbers.
+01:18:46.130 They can see the R and they can see the Z
+01:18:48.230 and they can see additional things.
+01:18:50.180 So this is somethingthat can be trained up
+01:18:52.690 and people can practice whether or not
+01:18:54.040 they have ADHD or not.
+01:18:56.170 What involves is learning
+01:18:57.590 how to dilate your gaze consciously,
+01:18:59.030 that's actually quiteeasy for most people,
+01:19:01.470 whether or not you wear corrective lenses
+01:19:03.440 or contacts or not
+01:19:04.440 you can consciously go into open gaze
+01:19:06.290 and then you can contractyour field of view as well.
+01:19:09.288 There have also been studies done
+01:19:11.380 where people were taught tothink in a particular way
+01:19:15.980 for a very short period of time,
+01:19:17.820 and that forever changedtheir ability to limit
+01:19:21.520 or reduce the number ofthese attentional blinks.
+01:19:24.330 There are now publishedaccounts in the literature
+01:19:26.050 of a simple practice donefor about 15 minutes,
+01:19:29.850 where subjects were asked tojust sit quietly eyes closed
+01:19:33.020 and do what is sort of akin to meditation,
+01:19:35.100 but to not direct their mind
+01:19:36.380 into any particular state or place,
+01:19:38.380 but simply to think about their breathing
+01:19:40.600 and to focus on theirso-called interoception,
+01:19:42.700 focus on how their body feels,
+01:19:44.280 their mind drifted to bring it back, okay?
+01:19:46.200 So it's basically meditationfor about 15 minutes.
+01:19:50.240 That might not seem like asignificant or unusual practice
+01:19:53.660 or that it would have any impact at all.
+01:19:55.950 But remarkably, just doingthat once for 17 minutes,
+01:20:01.860 significantly reduced thenumber of attentional blinks
+01:20:05.190 that people would carry out.
+01:20:06.610 In other words, their focus got better
+01:20:08.560 in a near permanent way withoutany additional training.
+01:20:12.072 There's something about thatpractice of reducing the amount
+01:20:15.440 of visual information coming in
+01:20:17.200 and learning to pay attentionto one's internal state,
+01:20:19.610 what we call interoceptionthat allow them an awareness,
+01:20:23.130 such that when they neededto look for visual targets,
+01:20:26.090 when they need to focus onmultiple things in sequence,
+01:20:29.050 they didn't experience
+01:20:30.560 the same number of attentional blinks
+01:20:32.560 and I should mention notincidentally as people age
+01:20:36.150 and their working memory gets worse
+01:20:38.250 and their ability to focus gets worse,
+01:20:40.900 the number of attentional blinks
+01:20:42.470 that they carry out goes up,
+01:20:44.220 and there are now studiesexploring whether or not
+01:20:46.510 the simple meditation likepractice of 15 to 20 minutes
+01:20:50.420 or so of sitting and just quietly resting
+01:20:53.340 and paying attention to one's breathing
+01:20:54.730 and internal state canalso offset some of that
+01:20:57.320 age-related what iscalled cognitive decline.
+01:21:01.410 So what these data tell me is that
+01:21:03.850 regardless of whetheror not you're a child
+01:21:05.925 or you're an adult,
+01:21:07.150 whether or not you have ADHD or not,
+01:21:09.930 whether or not you're experiencing
+01:21:11.180 age-related cognitive decline,
+01:21:12.730 or you would simply like to avoid
+01:21:14.260 age-related cognitive decline,
+01:21:16.920 a simple practice of taking 17 minutes
+01:21:20.670 sitting and paying attentionto your internal state,
+01:21:23.780 just interocepting,registering your breathing,
+01:21:27.020 registering the contact of your skin
+01:21:29.180 with whatever surface you're on,
+01:21:31.260 can forever rewire your brainto be able to attend better
+01:21:35.600 and possibly even offset
+01:21:37.420 some of that age relatedattentional drift.
+01:21:41.460 Now, I don't expect anyone tostart meditating regularly.
+01:21:44.930 I don't expect anyone to doanything they don't want to do,
+01:21:47.530 but I think most of us could handle
+01:21:49.700 one meditation's sessionof 17 minutes or so
+01:21:53.540 and so if ever there was atool that stood to rewire
+01:21:56.290 our attentional circuitryin a powerful way.
+01:21:59.060 This seems to be it
+01:22:00.750 and in addition, the abilityto engage in panoramic vision,
+01:22:05.570 to dilate our gaze,
+01:22:06.640 the so-called open monitoringthat allows the brain
+01:22:10.030 to function in a way
+01:22:10.863 that it can detect moreinformation faster,
+01:22:13.240 that's a powerful tool as well
+01:22:14.700 and the beauty of that tool isthat it works the first time
+01:22:17.200 and it works every time.
+01:22:19.050 Now, how exactly it worksis a little bit unclear.
+01:22:23.387 Is it for instance,
+01:22:25.930 orchestrating this synchrony or asynchrony
+01:22:29.120 between the default mode network
+01:22:30.610 and the task relatednetworks we don't know.
+01:22:32.750 Those studies have notyet been carried out.
+01:22:35.370 Nonetheless, the effects are significant,
+01:22:37.650 they are long lastingand they appear to exist
+01:22:40.930 after just one session of this quiet
+01:22:43.820 17 minute interoception,
+01:22:45.760 which to me makes it seem like
+01:22:46.990 a very worthwhile thingto do for everybody.
+01:22:49.830 So we just talked aboutattentional blinks,
+01:22:51.970 which are essentially blinks of thinking
+01:22:54.360 it's your mind shutting off for a moment
+01:22:56.520 and missing information.
+01:22:58.690 Now let's talk about actual blinks,
+01:23:00.800 the sort that you do with your eyelids.
+01:23:03.090 Now, this might comeacross as somewhat obvious,
+01:23:05.550 but you can do fast, whatare called spontaneous blinks
+01:23:10.050 and they're always coordinatedbetween the two eyes
+01:23:12.840 or you can do long blinks
+01:23:14.100 like when you go to sleep at night,
+01:23:15.590 you do one very long blink,and I'm not being facetious.
+01:23:19.520 When you go to sleep at night,
+01:23:20.510 you are shutting your eyelids
+01:23:23.437 and you are limiting theamount of information coming in
+01:23:27.530 and your perception oftime starts to drift
+01:23:30.490 as you go into sleep.
+01:23:31.690 Your perception of timechanges from very fast,
+01:23:35.860 at one moment to very slowmeaning the frame rate
+01:23:40.180 at which you are analyzinginformation dreaming, et cetera,
+01:23:44.810 is variable when you were in sleep,
+01:23:46.750 sometimes it's very fast.
+01:23:48.200 Meaning you experiencedthings in slow motion.
+01:23:49.860 Sometimes it's very fast.
+01:23:51.140 In waking to your experience of time
+01:23:55.990 can sometimes be very fastsometimes be very slow.
+01:23:58.600 Typically the more alert youare, the higher the frame rate,
+01:24:01.803 your thin slicing your experience.
+01:24:05.150 You've probably had this happen.
+01:24:06.410 If you're ever very stressed
+01:24:07.480 and you're waiting forsomething or somebody,
+01:24:09.900 it seems like it takes forever because
+01:24:12.850 your frame rate is higher
+01:24:14.070 you're analyzing time more finely.
+01:24:16.460 Conversely, if you are veryrelaxed or even sleepy,
+01:24:21.090 you wake up and you have to think of
+01:24:22.210 all the things you have to do.
+01:24:23.043 It will seem like the worldis going by very, very fast
+01:24:25.720 and that you are moving very slow.
+01:24:28.040 Time is going at the same rate,
+01:24:30.360 but your perception oftime is what's changed.
+01:24:33.620 Believe it or not.
+01:24:35.050 Your perception of time isalso changed on a rapid basis.
+01:24:39.270 Moment to moment basisby how often you blink.
+01:24:44.280 This is a well-established literature
+01:24:46.820 in the world of neurosciencethat unlike the literature
+01:24:51.050 and claims about blinking and sociopathy,
+01:24:53.750 which have no basis,
+01:24:55.690 the science of blinking asit relates to time perception
+01:24:59.050 has some very good data to support it.
+01:25:01.270 I want to just emphasizeone study in particular,
+01:25:03.980 which is quite appropriately titled,
+01:25:06.447 "Time dilates after spontaneous blinking."
+01:25:09.100 This is a paper that waspublished in current biology.
+01:25:11.520 The first author isTerhune, T-E-R-H-U-N-E.
+01:25:15.108 It's a wonderful paper.
+01:25:17.540 They examine the relationshipbetween fluctuations in timing
+01:25:22.840 and blinking and tomake a long story short
+01:25:26.210 what they found is thatright after blinks,
+01:25:29.960 we reset our perception of time, okay?
+01:25:33.570 So blinks in that senseare a little bit like
+01:25:36.130 the curtain coming down on a scene
+01:25:38.150 between scenes in a play
+01:25:40.120 or takes in a movie, andthey clap the clap thing,
+01:25:43.210 they started take in our,what do they say, action
+01:25:46.820 and then at the end they do thething and they click it down
+01:25:49.660 and they say, it's a take that's one take
+01:25:52.550 when you blink it's a take, okay?
+01:25:56.650 Now what's interesting
+01:25:58.260 and will immediately makesense to you as to why
+01:26:01.150 this is important isthat the rate of blinking
+01:26:05.680 is controlled by dopamine.
+01:26:08.350 So what this means is that dopamine
+01:26:10.250 is controlling attention.
+01:26:11.530 Blinks relate to attention and focus,
+01:26:14.280 and therefore the dopamineand blinking system is one way
+01:26:17.810 that you constantly modulate and update
+01:26:21.870 your perception of time
+01:26:23.830 and fortunately, it's alsoone that you can control.
+01:26:27.070 So the basic takeaway ofthis study was that blinking
+01:26:29.980 controls time perception,
+01:26:31.210 but also that levels of dopamine
+01:26:33.840 can alter your sense oftime and stay with me here,
+01:26:38.320 and that blinking and dopamineare inextricably linked.
+01:26:42.930 They are working togetherto control your attention.
+01:26:46.060 When dopamine levels go up,
+01:26:48.480 people tend to overestimatehow long something lasted, why?
+01:26:53.620 Because they areprocessing time more finely
+01:26:56.280 it's slow motion mode.
+01:26:59.240 When dopamine levels are lower,
+01:27:01.070 they tend to underestimate time intervals.
+01:27:04.450 Let's remember back to thevery beginning of the episode,
+01:27:07.230 what's going on in people with ADHD,
+01:27:10.420 they are not good at managing their time,
+01:27:12.620 they tend to run late,or they are disorganized.
+01:27:15.130 They are not just disorganized in space,
+01:27:17.780 meaning in that physicalspace, around them,
+01:27:20.348 they're disorganized in time.
+01:27:23.590 Their dopamine is low,we know that as well
+01:27:26.770 and so they areunderestimating time intervals
+01:27:29.630 and so it makes perfect sensethat they would be late.
+01:27:32.140 It makes perfect sense thatthey would lose track of time
+01:27:34.500 or the ability to focus.
+01:27:36.660 This is really excitingbecause what it means is that
+01:27:39.710 children with ADHD, adults, with ADHD
+01:27:42.340 or people with normal levels of focus
+01:27:44.160 that want to improvetheir ability to focus
+01:27:46.930 can do so through a training that involves
+01:27:50.230 learning how often to blink and when,
+01:27:53.150 and how to keep their visualfocus on a given target
+01:27:56.860 and it turns out this studyhas actually been done.
+01:27:59.930 There's a study again,I'll link to the study,
+01:28:02.260 entitled "Improvement of attention
+01:28:04.140 in elementary school students
+01:28:06.040 through fixation focusedtraining activity."
+01:28:08.740 I won't go through all the details,
+01:28:10.220 but what they found was a short period of
+01:28:14.300 focusing on a visual target,
+01:28:16.800 allowed the schoolchildren to greatly enhance
+01:28:20.040 their ability to focus onother types of information
+01:28:23.650 and a significant componentof the effect was due
+01:28:26.110 to the way that they werecontrolling the shutters
+01:28:28.390 on their eyes, their eyelids,and controlling their blinks.
+01:28:31.730 So what they did in thisstudy is they had these kids
+01:28:34.240 focus their visual attention
+01:28:35.760 on some object that was relatively close,
+01:28:38.040 like their hand for a minute or so,
+01:28:40.670 which actually takes someeffort if you try and do that,
+01:28:42.890 they were allowed to blink.
+01:28:44.758 However, it's known from other work
+01:28:47.700 that if people can consciouslyoverride the desire to blink,
+01:28:51.179 at least to the point wherethey feel like they have to,
+01:28:54.010 or else their eyes were dry out,
+01:28:55.490 that actually can increaseattention even further
+01:28:58.570 and they had conditions wherethey would look at a point
+01:29:00.980 further across the room andeven further across the room.
+01:29:04.314 It only took a few minuteseach day to do this
+01:29:07.390 30 seconds in onecondition, or maybe a minute
+01:29:09.730 and then at another station
+01:29:11.210 of looking a little bit further out
+01:29:12.247 and a little bit further out, however,
+01:29:14.170 there was an importantfeature of this study
+01:29:16.430 that is definitely worth mentioning,
+01:29:18.600 which is before they did this
+01:29:20.550 visual focus, task or training,
+01:29:23.870 they did a series of physicalmovements with the kids
+01:29:27.410 so that the kids could sortof eliminate or move out
+01:29:30.530 some of their desire to move
+01:29:32.620 and would thereby enhancetheir ability to sit still.
+01:29:36.390 Now it's long been knownthat kids need a recess,
+01:29:38.780 they need time to run aroundand play and roll around,
+01:29:41.420 do whatever it is that they do
+01:29:42.480 in order to be able to sit still at all.
+01:29:44.850 Adults probably need this too, frankly,
+01:29:46.470 but kids need it more becausethe circuits in the brain
+01:29:49.750 that control reflexivemovements and as we say,
+01:29:53.870 kind of rhythmic undulatingbehavior and things like that,
+01:29:57.100 that's an active suppression
+01:29:58.740 and kids have less ofthat circuitry built up
+01:30:00.810 until they hit about age 15 or 16.
+01:30:03.970 So they had the kids move around a bit
+01:30:06.180 and then do this focus training.
+01:30:08.540 That brings me to another treatment
+01:30:10.610 that's actively used nowadaysin schools for kids with ADHD,
+01:30:14.420 but also is startingto be used by many kids
+01:30:18.450 and by parents in order tokeep their kids focusing
+01:30:22.500 and not going crazy in the caror not acting out in general
+01:30:27.500 and that's the prevalence ofthese so-called fidgeter toys
+01:30:31.140 or things that kids can do actively
+01:30:32.880 and repetitively in order to move out
+01:30:34.610 some of their underlyingreverberatory activity
+01:30:37.970 in their nervous system.
+01:30:39.320 So what you will find isthat some kids with ADHD
+01:30:43.010 are now given a rubber band on their desk,
+01:30:45.680 literally a rubber bandthat's attached to their desk
+01:30:47.480 and they're able to pull on it,
+01:30:49.200 even snap it against the desk,
+01:30:50.630 if I had done that when I was a kid,
+01:30:51.690 I think my teachers werethrow me out of class,
+01:30:53.420 but I think it's greatthat they're allowing them
+01:30:54.910 to do this now as a way of moving
+01:30:57.530 some of their physical energy out
+01:31:00.680 or engage their physical energy, rather,
+01:31:03.160 as opposed to trying to sit
+01:31:04.800 statue still all the time and attend
+01:31:06.930 and it turns out that doesenhance these children's ability
+01:31:10.130 to focus mentally when theyhave some physical activity
+01:31:12.820 to attend to and it turns outit also can work for adults.
+01:31:16.980 I'll share with you I related anecdote
+01:31:19.160 because it illustratesthe underlying mechanism.
+01:31:21.342 I've had the great privilegeof being able to do a number of
+01:31:25.370 surgeries, brain surgeriesduring my career.
+01:31:28.520 So one thing you find whenyou do brain surgeries,
+01:31:30.213 is that the brain's pretty small
+01:31:32.122 regardless of the speciesthat you're working on
+01:31:33.988 and you're in thereand you're trying to do
+01:31:35.360 something very specificand the more you try
+01:31:38.140 and hold your hands really steady,
+01:31:40.460 the more they want to shake, all right?
+01:31:42.500 So it's not natural for any of our limbs
+01:31:44.650 to sit perfectly still,
+01:31:46.800 depending on how much coffee you had,
+01:31:48.180 how well rested you are
+01:31:49.720 and your sort of baselinelevel of autonomic arousal.
+01:31:52.100 Some of you may find thatyou can hold out your hand,
+01:31:54.290 absolutely rock solid, otherswill shake a little bit more.
+01:31:58.400 It doesn't mean you're if you're shaking,
+01:31:59.870 doesn't mean you're calm if you're still.
+01:32:03.460 What it relates to
+01:32:04.730 is the amount of what wecall premotor activity,
+01:32:06.640 the number of commands to move
+01:32:08.370 that are being sent through the system
+01:32:09.720 and that's what I meanby reverberatory activity
+01:32:12.010 and it does seem that kidswith ADHD and adults with ADHD
+01:32:16.010 have a lot of reverberatory activity
+01:32:18.470 in their nervous system
+01:32:19.327 and so that's that constant desire to move
+01:32:21.150 it's hard for them to sit still
+01:32:22.840 and therefore it's hardfor them to attend,
+01:32:24.920 to harness their attention.
+01:32:27.599 When you do a surgery
+01:32:29.110 and you find that your hands are shaking,
+01:32:32.045 what you learn from your mentors,
+01:32:33.880 which I did and what works extremely well,
+01:32:36.130 whether or not you'redoing a surgery or not,
+01:32:37.800 is that you simply tap your foot
+01:32:39.550 or you bounce your knee a little bit,
+01:32:40.960 which you might think wouldmake your hand shake even more,
+01:32:44.240 but provided that it's subtle.
+01:32:45.960 What it does is it actuallyshuttle some of the activity
+01:32:49.220 from those premotor circuitsto elsewhere in the body
+01:32:51.980 and then you're able to sitmuch more still with your hand,
+01:32:55.130 you're able to perform thesurgery with much more precision.
+01:32:57.720 You are able to write withmuch better handwriting
+01:33:00.460 and for those of you whoengage in public speaking,
+01:33:03.600 if you ever too nervous,
+01:33:04.840 that's why pacing whileyou public speak helps
+01:33:07.020 if you're nervous,
+01:33:07.853 that's why bouncing yourknee behind the podium
+01:33:10.150 works as well.
+01:33:10.983 That's why nodding your headand gesticulating can help.
+01:33:13.340 It's not a matter of,
+01:33:15.557 "Moving energy out of the body."
+01:33:17.100 That doesn't actually happen,
+01:33:18.400 what it is you're engagingthose premotor circuits
+01:33:20.970 that are sending through commands.
+01:33:22.360 It's like trying to stuff,
+01:33:23.400 a bunch of stuff through a funnel,
+01:33:25.050 and it creates this tension,
+01:33:26.670 so you're giving it an outletfor the neural circuitry
+01:33:31.010 to be able to move something
+01:33:32.370 so that you can keep othercomponents of your body
+01:33:34.640 and your mental attention engaged
+01:33:37.510 and locked onto somethingwhat we call focus.
+01:33:41.000 One thing related to thiswhole business of blinking
+01:33:43.260 and focus and training yourself to focus
+01:33:45.520 and not blinking, et cetera,is that most all of the drugs,
+01:33:51.080 Ritalin, Adderall, and recreational drugs
+01:33:53.710 that increase dopamine,
+01:33:55.150 even coffee and tea andother forms of caffeine,
+01:33:59.510 they tend to make us blink less
+01:34:01.760 and when we get tired,we tend to blink more.
+01:34:04.560 Now this is sort of a duh, right?
+01:34:07.270 But being wide-eyedwith excitement or fear
+01:34:10.590 or with your eyes, barelybeing able to keep them open,
+01:34:15.370 now it should make perfectsense that these shutters
+01:34:17.590 on the front of your eyes,
+01:34:18.500 they aren't just there for winking
+01:34:20.340 and they aren't just therefor cosmetic purposes.
+01:34:22.980 They are there to regulatethe amount of information
+01:34:26.320 going into your nervous system
+01:34:27.710 and they're there to regulate how long
+01:34:31.140 you are bringing informationinto your nervous system
+01:34:34.000 and in what bins, how widely or finely
+01:34:37.750 you are binning time isset by how often you blink
+01:34:40.960 and how widely or specifically
+01:34:44.440 you are grabbing attentionfrom the visual world is set
+01:34:46.780 by whether or not you'reviewing things very specifically
+01:34:48.920 like a cross area through asoda straw view like this,
+01:34:51.810 or whether or not youwere in this panoramic
+01:34:54.050 sort of whole environment mode,
+01:34:57.200 this kind of fisheye lensor wide angle lens mode
+01:35:00.540 and in fairness to thepharmacology and the circuitry,
+01:35:04.120 while dopamine and heightenedlevels of alertness
+01:35:07.780 and excitement tend to makeus blink less and attend more.
+01:35:12.840 There's actually a study that's looked at
+01:35:14.580 the other neurochemical systems
+01:35:16.890 and drugs and how those relate to blinking
+01:35:19.410 and so this will all be obviousby the title of the paper
+01:35:22.190 I'm about to share with you.
+01:35:23.100 This is a paper entitled,
+01:35:25.217 "Decreased spontaneous eyeblink rates
+01:35:27.960 in chronic cannabis users,
+01:35:29.970 evidence for stride or cannabinoid,dopamine interactions."
+01:35:34.150 Okay, I'm not going to gointo all the details here,
+01:35:36.130 but one thing that issomewhat surprising is that
+01:35:40.050 many people with ADHDuse or abuse cannabis,
+01:35:45.540 you might think, well,why would they do that?
+01:35:47.110 Because I thought thata increase in dopamine
+01:35:50.550 is actually what's going to lead
+01:35:51.560 to heightened levels of attention
+01:35:52.730 and that's what thesepeople in children crave.
+01:35:55.210 Well, it turns out that cannabis also
+01:35:57.790 increases dopaminetransmission in the brain,
+01:36:00.770 but because of the other chemicals,
+01:36:02.870 it increases namely serotonin
+01:36:04.510 and some components of thecannabinoid and opioid system,
+01:36:07.530 it creates that kind ofalert, but mellow feel
+01:36:13.130 and again, here I'm nota proponent of this,
+01:36:15.530 I personally am not aTHC or cannabis user.
+01:36:18.020 It's just not my thing
+01:36:20.120 and obviously it's illegal some places
+01:36:21.810 and so you have todetermine that for yourself
+01:36:24.040 it does have medical purposesin some places it is legal,
+01:36:28.380 but THC increases dopamineand increases neurochemicals
+01:36:32.240 that can also create a state of calm.
+01:36:34.140 So it's that sort of middle ground
+01:36:35.970 and this paper has abeautiful demonstration
+01:36:38.500 whereby not just whilepeople are using cannabis,
+01:36:42.530 but depending on howlong they've been using
+01:36:44.930 cannabis across their lifespan,
+01:36:46.880 the rates of eye blinking change.
+01:36:49.160 So if you look at the number of years
+01:36:51.900 that people have been usingcannabis on a regular basis,
+01:36:54.860 either daily or up to excuseme, weekly, or up to daily,
+01:36:58.660 what you find is that for people
+01:37:00.680 that have not been using cannabis at all,
+01:37:02.760 or have only been usingit for about two years,
+01:37:05.530 their rates of eye blinks are much higher
+01:37:08.260 than people who've been usingit chronically for 10 years.
+01:37:10.640 In other words, people
+01:37:11.800 who may be using cannabis for 10 years,
+01:37:13.420 don't blink very often at all.
+01:37:15.440 Now cannabis has well knowneffects in depleting memory,
+01:37:19.530 but it does seem to engage the focus
+01:37:22.670 and blinking system in away that increases focus.
+01:37:25.630 So basically what I'm saying is
+01:37:27.310 marijuana seems toincrease people's focus,
+01:37:29.250 but then they can't rememberwhat they were focusing on.
+01:37:32.100 Something I'd like to discussjust briefly is the so-called
+01:37:35.450 interoceptive awareness that'spresent in people with ADHD,
+01:37:39.520 both children and adults.
+01:37:40.970 Interoceptive awareness is one sense
+01:37:43.690 of one's own internal state heartbeat,
+01:37:46.460 breathing contact of skin witha given surface, et cetera.
+01:37:50.590 For a long time, therewas this hypothesis,
+01:37:52.820 this idea that people with ADHD,
+01:37:54.970 were just not in touch with how they felt
+01:37:57.610 that somehow they weren't registering
+01:37:59.410 all the stuff that wasgoing on inside them
+01:38:01.440 changes in heart rate and so forth
+01:38:02.990 and so they were behaving in a way
+01:38:04.900 that was dysregulatedor appear dysregulated,
+01:38:08.790 and that if they couldjust learn to attend
+01:38:11.400 to their internal state better,
+01:38:13.240 that somehow they wouldfunction better in the world.
+01:38:16.320 Now, before we described a process,
+01:38:19.340 literally a 17 minuteinteroceptive exercise
+01:38:23.110 that does seem to lead to improvements
+01:38:25.860 in one's ability to focusfor a longer period of time.
+01:38:29.940 However, it's very unlikelythat that was due to
+01:38:34.200 increasing interoceptive awareness per se.
+01:38:37.370 It probably wasn't becausepeople gain a much heightened
+01:38:41.420 or improved ability to understand
+01:38:44.250 what's going on internally.
+01:38:46.160 In fact, you can imaginehow that might actually
+01:38:47.950 prevent one's ability topay attention to things
+01:38:49.960 in the outside world.
+01:38:51.490 So while there is benefitto just sitting there
+01:38:53.670 and being in stillness, as they say,
+01:38:55.380 or focusing on one'sbreathing and internal state
+01:38:57.910 for sake of then accessing information
+01:39:00.380 in the external world,
+01:39:01.930 a really nice study calledinteroceptive awareness
+01:39:06.520 and attention deficithyperactivity disorder
+01:39:08.620 explored whether or notinteroceptive awareness
+01:39:11.140 was different in people withADHD or did not have ADHD
+01:39:15.832 and the findings were essentiallythat there's no difference
+01:39:20.200 that people with ADHD,children, and adults,
+01:39:22.460 they are aware of what'sgoing on inside them
+01:39:25.350 just as much as anyone else's
+01:39:27.550 and the typical measureof interoceptive awareness
+01:39:29.870 is one's ability to counttheir own heartbeats.
+01:39:33.140 This is actually challengingfor some individuals
+01:39:36.060 and very easy for other individuals,
+01:39:37.890 regardless of their attentional capacity.
+01:39:39.660 Some people just canreally feel their heartbeat
+01:39:41.870 without taking theirpulse other people cannot
+01:39:45.020 and these studies are prettystraightforward to do.
+01:39:47.410 You ask people to sit thereand to count their heartbeats,
+01:39:50.820 and then you aremonitoring their heartbeats
+01:39:52.700 and you get to gaugehow accurate they are.
+01:39:55.140 So it's important to understandthat people with ADHD
+01:39:58.980 are in touch with how they feel.
+01:40:01.560 It's really a question of whether or not
+01:40:03.700 they can take the demandsthat are placed upon them
+01:40:06.760 and enter a cognitivestate of mental state
+01:40:09.430 that allows them to access the information
+01:40:11.220 they need to access
+01:40:12.053 in other words, whetheror not they can focus,
+01:40:13.300 but it is absolutely wrong to think that
+01:40:15.860 the child that's gettingup 11 times during a short
+01:40:19.498 six minute interaction at the table,
+01:40:21.660 or whether or not a child who
+01:40:24.460 somehow has to venture off every moment
+01:40:26.270 or a coworker of yours
+01:40:27.640 who's an adult who's constantly fidgeting
+01:40:29.430 or moving things around thatsomehow they are unaware
+01:40:31.500 that they are oblivious,
+01:40:32.410 they're not oblivious to how they feel.
+01:40:34.260 Chances are they're verychallenged in the situations
+01:40:36.520 that they're in
+01:40:37.353 and they're doingeverything they can to try
+01:40:38.860 and regulate their attention.
+01:40:40.410 So I think it's animportant study to highlight
+01:40:42.428 because it reallyunderscores the fact that
+01:40:44.760 something else is going on
+01:40:46.170 and that something elsehas everything to do
+01:40:48.320 with this ability to coordinate
+01:40:49.600 these tasks directed networks,
+01:40:51.220 and to coordinate that in the proper way
+01:40:53.930 with that default mode network
+01:40:55.700 and that is a process as you now know,
+01:40:58.120 that's regulated exquisitelyby certain neurochemicals
+01:41:02.510 and in particular theneurochemicals, dopamine,
+01:41:04.740 norepinephrine and serotonin,
+01:41:07.130 and a fourth one I'd liketo throw into the mix,
+01:41:09.040 which is acetylcholine,
+01:41:10.380 which is very vital for cognitive focus.
+01:41:13.000 So now I want to switchback to talking about
+01:41:15.410 some of the drugs that are typically used
+01:41:17.570 to access those systems,prescription drugs
+01:41:19.800 and I want to talk aboutsome of the new and emerging
+01:41:22.070 non-prescription approaches
+01:41:23.930 to increasing the levels of dopamine,
+01:41:25.990 acetylcholine and serotonin in the brain
+01:41:28.130 using various supplement type compounds,
+01:41:30.240 because several of them are showing
+01:41:32.750 really remarkable efficacy
+01:41:34.770 in excellent peer reviewed studies.
+01:41:36.740 So before moving to some ofthe newer atypical compounds
+01:41:39.770 and things sold over the counter,
+01:41:41.569 I'd like to just brieflyreturn to the classic drugs
+01:41:46.300 that are used to treat ADHD.
+01:41:49.600 These are the ones I mentioned earlier,
+01:41:51.590 methylphenidate also called Ritalin,
+01:41:54.640 Modafinil or armodafinil isanother one and Adderall,
+01:42:00.460 again, all of these work by
+01:42:02.190 increasing levels ofdopamine and norepinephrine.
+01:42:05.530 Typically they're takenorally in pill form,
+01:42:08.534 or sometimes in capsule form
+01:42:11.650 the dosages that are appropriate vary,
+01:42:14.300 according to severity of the condition
+01:42:17.340 for a given person andthe age of the person.
+01:42:20.890 This is a complicatedlandscape for each individual.
+01:42:24.240 They have to figure out the pharmacology
+01:42:25.760 that's best for them.
+01:42:26.990 Some individuals are even layering long
+01:42:30.340 or time to release Ritalinwith Adderall in smaller doses,
+01:42:35.160 it can get quite complex or itcan be quite straightforward
+01:42:37.810 if you are reallyinterested in these drugs
+01:42:40.220 and how they work
+01:42:41.260 and you'd like to get a glanceat a table of all the results
+01:42:46.500 from all the studies ofwhich there are now hundreds,
+01:42:49.860 there's an excellent reviewabout these drugs and their use
+01:42:54.060 and their comparison tosimilarly structured drugs
+01:42:57.270 in particular MDMA andcocaine and amphetamine,
+01:43:01.530 meaning Street Amphetamine
+01:43:03.030 to really illustrate the similarities
+01:43:05.170 of action and some ofthe problems associated
+01:43:08.560 with long-term use.
+01:43:10.270 I don't expect you toread this article in full
+01:43:11.870 I'm here so that you don'thave to go read these articles,
+01:43:14.360 but in case you want a ton of information,
+01:43:17.100 the paper is Esposito et alFrontiers and bio-sciences,
+01:43:20.740 it's an excellent, excellent
+01:43:22.810 review of the entire literature.
+01:43:24.680 It is quite long.
+01:43:26.740 I can put a link to thatstudy in our caption,
+01:43:29.860 and it essentiallydescribes all the studies
+01:43:33.110 that have been done, peerreviewed and published,
+01:43:35.970 and it refers to thesedrugs in an interesting way.
+01:43:39.140 It doesn't just refer thesedrugs as for treatment of ADHD.
+01:43:42.040 It actually refers to themusing language that ordinarily
+01:43:45.070 I'm not very fond of,but I'll agree to here,
+01:43:48.160 which is so-called smartdrugs or nootropics.
+01:43:52.740 It also covers caffeine, whichagain as I mentioned earlier,
+01:43:56.880 increases dopamine norepinephrine
+01:43:59.370 and to some extent serotonin,
+01:44:01.890 but what I like about thisreview so much is that
+01:44:05.100 in putting, these drugs of abuse,
+01:44:07.040 methamphetamine, and cocaine,right alongside these drugs,
+01:44:09.610 like Ritalin and Adderalland also caffeine,
+01:44:12.370 we start to realize thatthe distinction between
+01:44:15.130 drugs of abuse
+01:44:15.963 and the distinctionbetween drugs of treatment
+01:44:18.020 is actually a very fine andsometimes even a blurry line
+01:44:21.750 and in thinking about whetheror not one wants to use
+01:44:25.440 these prescription, I wantto emphasize prescription,
+01:44:27.700 not drugs of abuse,
+01:44:28.533 but prescription drugs
+01:44:29.510 for treatment of one'sown attentional capacity.
+01:44:33.230 I think it is important to understand
+01:44:35.290 the extent to which they all carry
+01:44:37.140 more or less the same side effects.
+01:44:38.620 The one exception beingcaffeine caffeine side effects
+01:44:41.750 can be anxiety if you ingesttoo much of it, insomnia,
+01:44:44.700 if you drink it too late in the day,
+01:44:46.340 but typically it will notcause the major side effects
+01:44:49.440 of the other drugs,
+01:44:50.920 such as high propensityfor addiction and abuse.
+01:44:55.595 Amphetamines of anykind as well as cocaine
+01:44:58.550 can cause sexual side effects
+01:45:00.680 because they're vasoconstrictors.
+01:45:02.604 So, men have trouble achieving erection,
+01:45:06.530 there can often be the intensedesire or libido for sex,
+01:45:11.970 but an inability to actually perform.
+01:45:14.370 So that's an issue withany kind of stimulant.
+01:45:16.990 So these drugs are notwithout their consequences.
+01:45:19.290 In addition, and here I'd lumpcaffeine back into the mix.
+01:45:24.030 In addition, they almost allcarry cardiac effects, right?
+01:45:27.770 They increase heart rate,
+01:45:28.880 but they also have effects onconstriction of blood vessels
+01:45:32.830 and arteries and veinsand so forth in ways
+01:45:34.950 that can create cardiovascular problems.
+01:45:37.570 Now, caffeine is a bitof a complicated one.
+01:45:40.540 I talked about this on a podcast long ago,
+01:45:42.650 but I'll just remind you that it turns out
+01:45:44.940 that if you are caffeineadapted, in other words,
+01:45:47.180 if you are used to drinking caffeine
+01:45:49.300 then the ingestion of caffeine,
+01:45:51.280 most often will cause vasodilationwho actually allow more
+01:45:54.330 blood flow through.
+01:45:55.570 However, if you are not caffeine adapted,
+01:45:57.730 it will cause vasoconstriction
+01:45:59.619 due to an increased stress response.
+01:46:02.160 So if you're familiar with caffeine,
+01:46:04.220 caffeine can actuallyhave a little bit more
+01:46:06.250 of a relaxation response
+01:46:08.090 although if you drink enough of it,
+01:46:08.923 it will make you amped up.
+01:46:11.000 These other drugs, almostalways lead to vasoconstriction,
+01:46:15.050 increased heart rate dilationof the pupils, less blinking,
+01:46:18.220 heightened levels of attention,
+01:46:19.890 which looks very much like stress
+01:46:22.050 and at its extremes looks very much
+01:46:23.990 like the effects of street drugs,
+01:46:25.230 like cocaine and amphetamine.
+01:46:27.290 Because of the large amounts of
+01:46:28.390 dopamine that released in the brain.
+01:46:30.620 People tend to cravethat state over and over
+01:46:33.350 and yet with each subsequent use
+01:46:36.260 are able to get less and less
+01:46:38.010 of that euphoric feeling
+01:46:39.410 or that really, really focused feeling.
+01:46:41.330 So one thing that's beingexplored quite extensively now
+01:46:43.560 in the treatment ofADHD are drug schedules.
+01:46:47.760 Whether or not people shouldtake Adderall every day
+01:46:51.720 or every other day,
+01:46:52.800 whether or not they should take it
+01:46:53.830 only every once in a while,
+01:46:55.160 whether or not young childrencan take it just a few times
+01:46:57.760 and engage in behavioraltraining of the sort
+01:47:00.440 that I talked about before,where they're doing,
+01:47:02.990 maybe it's a 17 minutemeditation type exercise,
+01:47:05.990 but more likely it would be the movement
+01:47:08.130 followed by the visual focusing,
+01:47:10.430 cause that's only done for20 or 30 or 60 seconds.
+01:47:13.040 Why would you do that?
+01:47:13.873 Well in a chemically enhanced state,
+01:47:16.490 your brain is more plastic.
+01:47:17.850 The circuits are able tomodify and learn better.
+01:47:22.574 That's the optimal time to engage in focus
+01:47:25.840 in a very deliberate way.
+01:47:27.370 So just taking a drug and expecting
+01:47:29.330 focus to just work at any point
+01:47:31.190 and being able to turnfocus on and off at will,
+01:47:35.090 that's an unrealistic expectation, right?
+01:47:38.010 More likely the best use ofthings like Adderall, Modafinil,
+01:47:44.020 armodafinil and Ritalin is going to be
+01:47:47.330 to combine those treatmentswith behavioral exercises
+01:47:51.500 that actively engage the very circuits
+01:47:53.360 that you're trying to train up and enhance
+01:47:55.370 and then perhaps I wantto highlight perhaps
+01:47:58.010 tapering off those drugs
+01:47:59.400 so that then one can use those circuits
+01:48:01.570 without any need forchemical intervention.
+01:48:04.470 So despite any controversythat might be out there,
+01:48:07.150 I think it's fair to say that
+01:48:09.070 the consumption of omega-3 fatty acids
+01:48:12.260 can positively modulate
+01:48:14.220 the systems for attention and focus.
+01:48:16.650 So then the question becomes how much EPA,
+01:48:20.530 how much DHA does that differ for,
+01:48:23.290 what's helpful for depression, et cetera
+01:48:25.810 and actually it does differ
+01:48:27.900 in reviewing the studies for this
+01:48:29.320 it appears that a thresholdlevel of 300 milligrams of DHA
+01:48:34.290 turns out to be animportant inflection point.
+01:48:37.200 So typically fish oils orother sources of omega-3s
+01:48:41.098 will have DHA and EPA
+01:48:43.950 and typically it's the EPA
+01:48:45.860 that's harder to get at sufficient levels,
+01:48:48.170 meaning you have to takequite a lot of fish oil
+01:48:50.150 in order to get above that 1000 milligram
+01:48:52.380 or 2000 milligramthreshold to improve mood
+01:48:55.730 and other functions.
+01:48:56.680 But for sake of attention,
+01:48:59.280 there are 10 studies thathave explored this in detail
+01:49:02.400 and while the EPA component is important,
+01:49:05.440 the most convincing studiespoint to the fact that getting
+01:49:08.930 above 300 milligrams per dayof DHA is really where you
+01:49:12.493 start to see the attentional effects.
+01:49:14.290 Now, fortunately, if you'regetting sufficient EPA
+01:49:16.500 for sake of mood and otherbiological functions,
+01:49:20.430 almost without question,
+01:49:22.610 you're getting 300milligrams or more of DHA.
+01:49:25.240 So that usually checks that box just fine.
+01:49:27.840 What's interesting is thatthere's another compound
+01:49:30.080 phosphatidylserine that hasbeen explored for its capacity
+01:49:35.120 to improve the symptoms of ADHD.
+01:49:37.680 Again, I don't thinkthis is any direct way,
+01:49:39.740 but rather in a modulatory way,
+01:49:41.880 but it appears that phosphatidylserine
+01:49:44.760 taken for two months for200 milligrams per day,
+01:49:49.690 was able to reduce thesymptoms of ADHD in children.
+01:49:52.980 It has not been lookedat in adults yet as,
+01:49:55.430 at least as far as I know,
+01:49:57.270 but that this effect was greatly enhanced
+01:50:00.610 by the consumption of omega-3 fatty acids.
+01:50:03.570 So now we're starting tosee synergistic effects
+01:50:05.710 of omega-3 fatty acidsand phosphatidylserine
+01:50:08.930 again that was 200 milligrams per day.
+01:50:11.210 This is something that sold
+01:50:12.280 over the counter in capsuleform, at least in the U.S.
+01:50:15.250 there were two studies,
+01:50:16.490 both were double-blind studies.
+01:50:18.310 I carried out for anywherefrom one to six months on both
+01:50:21.870 boys and girls and itreally was boys and girls,
+01:50:23.780 not men and women.
+01:50:24.790 This was kids age oneto six or seven to 12,
+01:50:28.860 and it was a fairlylarge number of subjects.
+01:50:32.160 So 147 subjects in onecase in 36 in the other,
+01:50:35.570 the takeaway is that gettingsufficient levels of EPA
+01:50:39.280 and particularly there's 300milligram threshold of DHA,
+01:50:42.810 plus, if you are interestedin it and it's right for you,
+01:50:46.760 200 milligrams of phosphatidylserine
+01:50:48.970 can be an important augment
+01:50:50.440 for improving the symptoms of ADHD.
+01:50:53.510 You'll also find literature out there
+01:50:55.400 and many claims aboutso-called Ginkgo Biloba,
+01:50:59.290 which has been shown to have minor effects
+01:51:01.810 in improving the symptoms of ADHD,
+01:51:04.080 not nearly as effectiveas Ritalin and Adderall.
+01:51:08.881 Ginkgo Biloba is notappropriate for many people.
+01:51:12.490 I am one such person, I don't have ADHD,
+01:51:15.490 but when I'd taken Gingko,even at very low doses,
+01:51:19.330 I get absolutely splitting headaches.
+01:51:21.690 Some people do notexperience those headaches,
+01:51:23.440 but it's known to have verypotent vasoconstrictive
+01:51:25.793 and vasodilating propertiesthat vary depending on
+01:51:29.880 when you took the compound.
+01:51:32.000 So for those of you thatare exploring Ginkgo Biloba,
+01:51:35.770 and you will see a lot ofclaims about Ginkgo Biloba
+01:51:38.060 for attention in ADHDdefinitely take the vasodilation
+01:51:41.784 vasoconstriction headacheissue into consideration.
+01:51:46.030 So I'd like to talkabout the drug Modafinil
+01:51:48.460 and the closely related drug armodafinil
+01:51:50.950 that's AR Modafinil.
+01:51:53.150 Because Modafinil and armodafinil
+01:51:55.530 are gaining popularity out there,
+01:51:57.370 both for treatment of ADHD and narcolepsy,
+01:52:00.300 but also for communities of people
+01:52:03.810 that are trying to stayawake long periods of time.
+01:52:05.950 So it's actively used in themilitary by first responders,
+01:52:10.030 it's gaining popularityon college campuses
+01:52:13.140 and people are using it moreand more as an alternative
+01:52:15.480 to Adderall and Ritalin andexcessive amounts of coffee.
+01:52:20.650 It does increase focusand to a dramatic extent,
+01:52:24.520 Modafinil typically was very expensive,
+01:52:28.240 I don't know if it's still this expensive,
+01:52:30.120 but when one has a prescription for it,
+01:52:32.590 it could still cost asmuch as eight or $900
+01:52:35.620 even $1000 a month.
+01:52:37.894 Armodafinil is a farless expensive version,
+01:52:41.980 that's chemically slightlydifferent than Modafinil.
+01:52:44.940 Regardless of price
+01:52:45.880 people are takingModafinil and armodafinil.
+01:52:48.635 Want to emphasize thatunlike Ritalin and Adderall,
+01:52:52.550 Modafinil and armodafinilare weak dopamine
+01:52:56.330 re-uptake inhibitors,
+01:52:57.780 and that's how they leadto increases in dopamine.
+01:53:00.150 So, whereas Ritalin andAdderall, amphetamine,
+01:53:02.610 and cocaine lead to bigincreases in dopamine
+01:53:05.340 also through re-uptakemechanisms and so forth
+01:53:07.910 Modafinil is a weakerdopamine re-uptake stimulator
+01:53:12.830 and so what that means is that it leaves
+01:53:15.150 more dopamine around tobe active at the synopsis,
+01:53:17.750 the gaps between neurons,
+01:53:19.910 however, it also activates other systems.
+01:53:22.090 It acts on the orexin system,
+01:53:24.280 which is actually a peptidethat we talked about
+01:53:26.430 in the episode on hunger,
+01:53:28.450 because it regulates hunger and appetite,
+01:53:31.130 and it regulates sleepinessand feelings of sleepiness.
+01:53:34.340 In fact, the, excuse me, orexin
+01:53:36.140 also called hypocretin system,
+01:53:37.740 the orexin hypocretin system
+01:53:39.360 is what's disrupted in narcolepsy.
+01:53:42.060 That was the importantdiscovery of my colleagues,
+01:53:44.430 Emmanuel Mignot and Seiji Nishino
+01:53:46.630 at Stanford some years ago,
+01:53:48.370 they identified thebiological basis of narcolepsy
+01:53:50.990 and it's a disruption in theso orexin hypocretin system
+01:53:54.840 and Modafinil is one of the
+01:53:56.350 primary treatments for narcolepsy.
+01:53:58.140 It also has these othereffects on the dopamine system
+01:54:01.640 and on the norepinephrine system,
+01:54:03.930 even though it doesn't leadto quite as intense levels
+01:54:08.500 of dopamine and arousal and focus,
+01:54:11.380 it does have the property ofraising levels of attention
+01:54:14.027 and focus, and that'swhy people are using it.
+01:54:16.190 So it's a somewhatmilder form of Adderall.
+01:54:19.697 Armodafinil for some peopleworks as well as Modafinil
+01:54:22.796 and as I mentioned before,
+01:54:23.880 it's much lower cost forother people it doesn't.
+01:54:26.260 I have an experience,
+01:54:27.920 meaning I do have an experience
+01:54:30.320 that I'll share with you with armodafinil.
+01:54:32.230 A few years ago,
+01:54:33.270 I was suffering fromjet lag, really terribly
+01:54:36.460 and I was traveling overseas.
+01:54:38.320 I went to a meeting to give a talk,
+01:54:40.830 I took half of the prescribeddose of armodafinil.
+01:54:45.519 It was prescribed to me.
+01:54:47.720 I took that half doseand I gave my lecture
+01:54:51.250 and then I stayed aroundto answer questions
+01:54:53.170 and then four hours later,
+01:54:56.090 a friend of mine came up to me and said,
+01:54:58.010 you've been talking forfour and a half hours,
+01:55:01.100 and they're only a few people still here.
+01:55:03.640 Luckily there were still afew people be a lot weirder,
+01:55:05.670 if the room was completely empty,
+01:55:07.700 'cause it wasn't being recorded.
+01:55:09.460 So I have firsthand knowledge
+01:55:10.990 of the sorts of cognitiveeffects that it can create.
+01:55:14.020 I personally would notwant to be in that state
+01:55:16.490 for sake of studying or learning
+01:55:18.160 or for doing this podcast, for instance
+01:55:21.310 and I can honestly say that today,
+01:55:23.240 all I've adjusted is some coffee
+01:55:25.580 and some Yerba latte tea and some water.
+01:55:27.532 I'm not on any of the compoundsthat I've described during
+01:55:30.940 the course of today's episode.
+01:55:32.820 You might ask why I tookhalf the recommended dose
+01:55:36.100 of armodafinil and the reasonis that I'm somebody who's
+01:55:40.560 fairly hypersensitive tomedication of any kind,
+01:55:44.046 what you find if youlook in the literature,
+01:55:46.840 is that about 5% of people
+01:55:48.620 are hyper hyper sensitive to medication.
+01:55:50.860 They require far lowerdoses of any medication
+01:55:53.930 than other people in order toexperience the same effects.
+01:55:56.590 I'm somebody that I think has,
+01:55:57.680 or modest a hyper if thatsort of oxymoronic statement,
+01:56:02.150 but a modest hypersensitivityto medication.
+01:56:05.390 So I've almost always been able to get by,
+01:56:07.210 on taking less of whateverwas prescribed for me
+01:56:10.900 and feel just fine
+01:56:11.920 or in this case to feellike it was still too much,
+01:56:13.970 it turned out that the rightdose of armodafinil for me
+01:56:17.180 was zero milligrams.
+01:56:19.130 Now you may notice that
+01:56:20.000 I haven't talked much about acetylcholine.
+01:56:22.800 Acetylcholine is a neurotransmitter
+01:56:24.960 that at the neuron to muscle connections,
+01:56:27.010 the so called neuromuscular junctions
+01:56:28.880 is involved in generatingmuscular contractions
+01:56:30.880 of all kinds for all movements.
+01:56:34.120 Acetylcholine is also releasedfrom two sites in the brain.
+01:56:37.190 So a little bit ofnomenclature here again,
+01:56:38.980 feel free to ignore the nomenclature,
+01:56:41.080 but there is a collection ofneurons in your brain stem
+01:56:43.720 that send projections forward,
+01:56:45.100 kind of like a sprinkler system
+01:56:46.600 that's very diffuse torelease acetylcholine
+01:56:50.060 and those neurons residein an area or a structure
+01:56:53.680 that's called thepedunculopontine nucleus, the PPN
+01:56:57.260 and then there's a separatecollection of neurons
+01:56:59.380 in the basal forebrain called
+01:57:02.068 unimaginatively nucleusbasalis the nucleus at the base
+01:57:05.750 and they also hose thebrain with acetylcholine,
+01:57:09.300 but in a much more specific way.
+01:57:11.850 So one is sort of like a sprinkler system
+01:57:13.497 and the other one is more like a fire hose
+01:57:15.430 to a particular location
+01:57:16.510 and those two sources of acetylcholine,
+01:57:19.960 collaborate to activateparticular locations in the brain,
+01:57:23.810 and really bring about atremendous degree of focus
+01:57:26.540 to whatever is happening atthose particular synapses.
+01:57:29.740 So it could be a focuson visual information
+01:57:32.020 or auditory information,
+01:57:33.230 if you're listening closelyto what I'm saying right now,
+01:57:35.677 and you just heard closely
+01:57:37.320 step out from the rest of my sentence,
+01:57:39.420 no doubt there was acetylcholine
+01:57:41.310 released at the sites in your brain
+01:57:43.220 where the neurons thatrepresent your recognition
+01:57:46.590 of the word closely occurred, okay?
+01:57:49.290 So now you have an exampleand you have an understanding
+01:57:51.370 and hopefully a picture in your mind
+01:57:52.530 of how all this is working,
+01:57:54.261 not surprisingly then drugsthat increase cholinergic
+01:57:58.270 or acetycholine transmission
+01:57:59.845 will increase focus and cognition.
+01:58:03.003 One such compound is so-called alpha GPC,
+01:58:06.420 which is a form of cholineand increases acetycholine
+01:58:09.970 transmission dosages as highas 1200 milligrams per day,
+01:58:14.660 which has a very high dosage spread out,
+01:58:16.530 typically it's 300 or400 milligrams spread out
+01:58:19.610 throughout the day havebeen shown to offset
+01:58:23.170 some of the effects ofage-related cognitive decline,
+01:58:26.260 improved cognitive functioning
+01:58:27.490 people that don't haveage-related cognitive decline
+01:58:29.600 that's a very high dose.
+01:58:30.980 Typically when people areusing alpha-GPC to study
+01:58:34.750 or to enhance learning of any kind,
+01:58:36.930 they will take somewherebetween 300 and 600 milligrams
+01:58:40.000 that's more typical.
+01:58:41.690 Again, you have to check with your doctor,
+01:58:43.670 you have to decide if the safety margins
+01:58:45.420 are appropriate for you
+01:58:47.120 obviously you'll want to check that out,
+01:58:49.570 but alpha-GPC is effective in creating
+01:58:52.450 more focused by way ofthis cholinergic system,
+01:58:54.920 It stimulates acetylcholine release
+01:58:56.790 from both of those locations,
+01:58:58.940 the PPN in the back of thebrain and nucleus basalis
+01:59:01.910 in the front of the brain.
+01:59:04.300 There are two other overthe counter compounds
+01:59:07.019 that are in active use outthere for treatment of ADHD
+01:59:11.560 and in use for simplytrying to improve focus
+01:59:15.541 and the first one is L-Tyrosine
+01:59:17.660 it's an amino acid thatacts as a precursor
+01:59:20.290 to the neuromodulator dopamine
+01:59:22.370 and now knowing everything you know about
+01:59:23.317 dopamine, attention andthe circuits involved,
+01:59:25.820 it should come as no surprise as to why
+01:59:27.900 people are exploring the useof L-tyrosine for that purpose.
+01:59:31.310 L-tyrosine does lead toincreases in dopamine.
+01:59:35.710 They are fairly long livedand L-tyrosine can improve
+01:59:40.060 one's ability to focus, however,
+01:59:42.870 the dosaging can bevery tricky to dial in.
+01:59:46.110 Sometimes it makespeople feel too euphoric
+01:59:48.750 or too jittery or tooalert that they are then
+01:59:51.510 unable to focus well.
+01:59:52.957 So the dosage ranges are huge,
+01:59:56.320 you see evidence for 100 milligrams
+01:59:58.630 all the way up to 1200 milligrams.
+02:00:00.900 It's something that really
+02:00:01.733 should be approached with caution,
+02:00:02.750 especially for people that have any kind
+02:00:04.780 of underlying psychiatricor mood disorder,
+02:00:07.560 because dysregulation ofthe dopamine system is
+02:00:11.430 central to many of the mooddisorders such as depression,
+02:00:15.420 but also especiallymania bipolar disorder,
+02:00:19.080 schizophrenia, things of that sort.
+02:00:21.030 So it's something thatreally should be approached
+02:00:22.680 with caution, nonetheless,in exploring what's out there
+02:00:25.970 and even some studies online
+02:00:28.918 that were done in either animalstudies or human studies,
+02:00:32.550 it's clear that L-tyrosineis being explored for that
+02:00:35.910 purpose as is PEA and Phenethylamine,
+02:00:39.410 which is a essentially PEA,but some related compounds.
+02:00:43.910 So there's a whole class of dopaminergic
+02:00:46.720 or dopamine stimulating supplements
+02:00:48.800 that people are using to try
+02:00:49.740 and get their dopaminelevels up and again,
+02:00:52.060 it's kind of a fine linebetween too little enough
+02:00:56.510 and too much.
+02:00:57.420 If you want to get the literature on
+02:00:59.610 those two compoundsthere, I will refer you to
+02:01:02.550 this great website atexamine.com just as it sounds
+02:01:07.110 and you can put in L-tyrosine or PEA,
+02:01:09.800 and you can get the details on that.
+02:01:11.050 But I highly recommend alsogoing to their section on ADHD
+02:01:14.680 to see how those particularcomment OENs relate specifically
+02:01:17.800 to ADHD and cognitive focus.
+02:01:20.950 And last but not least
+02:01:22.580 in terms of these different compounds,
+02:01:24.290 I do want to mention the Racetams.
+02:01:27.870 These are somewhat esoteric
+02:01:30.400 and probably most of youhaven't heard about them,
+02:01:32.640 but some of you probablyknow a lot about them
+02:01:35.370 and they are becoming more popular.
+02:01:36.780 They go by names like Newpepped and things of that sort.
+02:01:40.650 The Racetams. are illegalin certain countries.
+02:01:43.800 They are gray market in other countries,
+02:01:45.700 and they are sold over thecounter in this country,
+02:01:48.930 in the U.S. so they havedifferent margins for safety
+02:01:54.320 you definitely need toconsult your doctor,
+02:01:56.550 especially if you have ADHD,
+02:01:58.660 but new pepped has been shown when taken,
+02:02:02.230 at 10 milligrams, twicedaily can be more effective
+02:02:06.010 than some of the other Racetams.
+02:02:07.830 What is Noopept? Noopept tapsinto the cholinergic system,
+02:02:11.010 the acetylcholine system inways, very similar to alpha-GPC,
+02:02:14.760 but seems to have a slightlyhigher affinity for some of the
+02:02:18.350 receptors involved and canlead to those heightened states
+02:02:22.000 of cognitive capacity
+02:02:23.100 and there are thesestudies one in particular,
+02:02:26.069 comparative studies of new pepped,
+02:02:28.040 Racetams in the treatment of patients
+02:02:29.410 with mild cognitive disorders
+02:02:31.315 and brain diseases ofvascular and traumatic origin.
+02:02:34.340 That's a mouthful.
+02:02:35.190 What this study basically points to
+02:02:37.550 is the fact that people whoare experiencing some degree
+02:02:40.820 of inability to focusdue to prior concussion
+02:02:44.150 or some vascular event, astroke or a schemey of any kind,
+02:02:47.840 because neurons need blood,
+02:02:49.100 when the blood supplyis cut off to neurons,
+02:02:50.950 or when there's a bleed in the brain.
+02:02:52.800 Subsequent to that, often
+02:02:54.810 there are challenges in maintaining focus.
+02:02:56.760 This is very common forpeople who have done sports,
+02:02:59.120 where there's a lot ofrunning into each other
+02:03:00.650 with your head like rugbyfootball, hockey, and so forth,
+02:03:04.360 but also people who haveexperienced head blows
+02:03:06.150 or often overlooked is the fact that
+02:03:08.460 most traumatic head injuryis not actually from sports,
+02:03:11.410 even football it's fromthings like construction work
+02:03:14.130 from high-impact work of that kind.
+02:03:16.640 So there does seem to be some efficacy
+02:03:18.560 of new Pepped and Racetams.and things like it.
+02:03:22.620 It's an emerging area andas I mentioned in the U.S.
+02:03:25.530 these things are sold over the counter.
+02:03:27.370 Again, you have to figureout if it's right for you,
+02:03:29.660 but they are beginningto show some promise,
+02:03:32.900 and I'm intrigued bythem because of the way
+02:03:35.670 that they tap into the cholinergic system,
+02:03:37.700 which is both directly involved in focus,
+02:03:40.397 and the ability to focus,
+02:03:42.430 but is also important for things related
+02:03:45.790 to age-related cognitive decline.
+02:03:47.670 So a decline in cholinergictransmission or acetylcholine
+02:03:51.320 as we call it in thebrain is one of the things
+02:03:54.320 associated with cognitive decline
+02:03:55.297 and it does seem that increasingcholinergic transmission
+02:03:58.400 can offset some of that cognitive decline
+02:04:00.420 and perhaps even more so in conditions
+02:04:03.280 such as vascular damage orconcussion to the brain.
+02:04:06.310 If you're interested inatypical treatments for ADHD
+02:04:10.860 compounds or improvefocus and related themes,
+02:04:13.320 and you like reading about this stuff,
+02:04:14.960 there's an excellent review article
+02:04:16.520 that I can refer you to it's
+02:04:18.220 by Ahn et al, AHN it was published in 2016
+02:04:22.600 so it's a little bit behind the times,
+02:04:25.647 although it's surprisinglycomprehensive given that,
+02:04:27.710 which lines up all the variousdrugs that I've discussed,
+02:04:32.550 Racetams., and Adderall and Ritalin,
+02:04:34.590 and various forms of dopaminergic agents
+02:04:38.120 and cholinergic agentsspells out whether or not
+02:04:40.640 they are sold over thecounter by prescription,
+02:04:43.360 and really lines themup in all their effects,
+02:04:45.230 their drawbacks, et cetera.
+02:04:48.160 I'll refer you to that study.
+02:04:49.400 It's available in its fulllength form online for free
+02:04:52.414 it's Hen et al the journalis neuro plasticity,
+02:04:56.640 neural plasticity, 2016
+02:04:58.950 should be very easy to findif you put those keywords in,
+02:05:01.430 and while it is a review,
+02:05:02.680 it is a very comprehensive review
+02:05:04.410 and if you're really into this stuff,
+02:05:06.120 and you also want tolearn a thing or two about
+02:05:08.650 how these things interactwith neurofeedback, et cetera,
+02:05:11.480 there's some information in there as well.
+02:05:13.470 I know I've already covereda lot of information,
+02:05:15.570 but there is one morecategory of technology
+02:05:18.520 for the treatment of ADHDand for enhancement of focus
+02:05:22.560 in anyone that I would like to emphasize
+02:05:26.030 and that's transcranialmagnetic stimulation.
+02:05:28.920 Transcranial magneticstimulation also called TMS
+02:05:31.980 is achieving increasingpopularity nowadays
+02:05:34.620 for the treatment of allsorts of neurologic conditions
+02:05:38.410 and psychiatric conditions.
+02:05:40.200 It is a non-invasive tool,
+02:05:41.850 it involves taking a coilit's a device with a coil
+02:05:45.520 that's placed over particularlocations in the brain,
+02:05:48.970 and then sends magneticstimulation into the brain
+02:05:53.220 and it can actually pass through the skull
+02:05:54.570 without having to drill through the skull
+02:05:56.550 and nowadays can be used to both
+02:05:59.190 lower the amount of activity
+02:06:00.870 or increase the amount of activity
+02:06:02.550 in specific brain areas.
+02:06:04.740 It's spatial, precision is not remarkable.
+02:06:09.840 That doesn't mean it's not of use,
+02:06:11.200 but it is not a superfine green tool, okay?
+02:06:16.240 It's not a canon, butit's also not a needle.
+02:06:19.460 It is somewhere in between.
+02:06:21.200 It can direct the activityof particular brain regions
+02:06:23.850 at particular depths and as I mentioned,
+02:06:26.450 it can increase or decrease that activity.
+02:06:28.450 So for instance,
+02:06:29.490 I've had a TMS coil placed on my head,
+02:06:31.160 not for therapeutic purposes, even it was,
+02:06:33.930 I wouldn't tell you, but rather just for,
+02:06:36.640 well, I'm a neuroscientist
+02:06:37.990 and I worked in a lab withone for entertainment,
+02:06:40.240 exploratory purposes, pleasedon't do this at home.
+02:06:44.120 It was placed over my motor cortex,
+02:06:46.750 which generates voluntary action
+02:06:49.260 and it was a coil that at that time
+02:06:52.230 could only inhibit neurons
+02:06:54.110 and so what I was doingas I was moving objects
+02:06:56.670 around on a table, just like I am now,
+02:06:58.470 it was actually a pencil, not a pen
+02:07:00.330 and I was tapping the pencil
+02:07:01.980 and then the TMS coil was turnedon and for the life of me,
+02:07:05.400 I could not move that pencil, okay?
+02:07:08.570 Because it was inhibitingmy upper motor neurons
+02:07:11.510 in the portion of my cortex
+02:07:12.970 that controls voluntary activity.
+02:07:15.590 As soon as the coil was turned off,
+02:07:16.960 I could return totapping the pencil again,
+02:07:19.940 nowadays it's possibleto stimulate motor cortex
+02:07:23.180 or any area of the brainwith some degree of precision
+02:07:26.180 that could create the impulse to move
+02:07:29.550 without actually makingthe decision to move.
+02:07:31.690 So you can literally engagecertain neural circuits
+02:07:34.810 and therefore behaviorsand certain thought
+02:07:36.860 and emotional patterns
+02:07:38.000 by way of transcranialmagnetic stimulation.
+02:07:40.436 This has far reachingand vast implications,
+02:07:43.850 as you can probably imagine
+02:07:47.010 in discussing ADHD with acolleague that uses TMS,
+02:07:50.750 what they are doing is theyare taking the TMS coil
+02:07:55.400 to children and adults that have ADHD,
+02:07:59.270 and they're using it tostimulate the portions
+02:08:01.950 of the prefrontal cortexthat we talked about earlier
+02:08:04.750 that engage task directed focused states.
+02:08:08.620 So rather than using a drug
+02:08:09.960 that generally increases dopamine,
+02:08:11.247 and some of the other chemicals involved
+02:08:13.120 there you using directed TMSstimulation of the circuits
+02:08:17.310 and fortunately, I wasquite relieved to hear this,
+02:08:20.490 they are combining that witha focused learning task.
+02:08:24.060 So they're literallyteaching the brain to learn
+02:08:25.940 in a noninvasive way, no drug at all
+02:08:28.810 and right now there areexperiments clinical trials
+02:08:31.590 going on, comparing TMS of this sort
+02:08:34.110 to the drug treatments of thesort that we described earlier
+02:08:37.570 that engaged these circuits
+02:08:38.690 through pharmacologic mechanisms.
+02:08:40.160 So very exciting times for TMS,
+02:08:42.719 very exciting times forpharmacology related to ADHD
+02:08:48.060 and for enhancing focus in general
+02:08:49.750 and when I say very exciting times,
+02:08:51.580 I mean, no drug is perfect,
+02:08:53.460 but the constellation ofdrugs that's out there
+02:08:57.250 is getting much larger,
+02:08:58.920 but because they tapinto different aspects
+02:09:01.320 of their circuitry,
+02:09:02.153 I do think that we are well on our way
+02:09:04.060 to identifying the idealcombinations of drug treatments,
+02:09:06.870 technological treatments,
+02:09:08.010 and behavioral paradigmsfor increasing focus in both
+02:09:11.360 children and adults with ADHD.
+02:09:14.130 And as a final final point,
+02:09:16.650 I also want to mentionsomething about technologies
+02:09:18.980 that are making it harderfor all of us to focus,
+02:09:22.140 regardless of whether or not
+02:09:23.240 we have pre-existing ADHD or not.
+02:09:25.360 You can probably guesswhere this is going.
+02:09:28.800 Everybody nowadays seemsto have a smartphone.
+02:09:31.180 I'm sure there are a fewindividuals out there
+02:09:33.250 that don't have a smartphone.
+02:09:35.540 Nonetheless, most people have them.
+02:09:37.160 Most kids want one, assoon as they can get them
+02:09:40.090 and they are small, theygrab our attention entirely.
+02:09:45.910 But within that small box of attention,
+02:09:48.560 there are millions of attentional windows
+02:09:51.860 scrolling by, right?
+02:09:53.160 So just because it's onedevice that we look at
+02:09:55.170 does not mean that we are focused,
+02:09:56.800 we are focused on our phone,
+02:09:58.630 but because of the way,
+02:10:00.000 in which context switchesup so fast within the phone,
+02:10:03.400 it's thought that thebrain is struggling now
+02:10:06.430 to leave that rapidturnover of context, right?
+02:10:09.540 Many, many shows, many,many Instagram pages,
+02:10:12.190 many, many Twitter feedsmany, many websites.
+02:10:14.230 Basically the whole world,
+02:10:16.500 at least in virtual format is available
+02:10:18.500 within that small box.
+02:10:20.160 Unlike any other technology
+02:10:21.590 humans have ever dealt with before,
+02:10:23.120 even though there are trillions
+02:10:25.370 infinite number of bits of information
+02:10:27.150 in the actual physical world,
+02:10:29.280 your attentional window,
+02:10:30.530 that aperture of constriction
+02:10:32.740 and dilating that visual window
+02:10:34.910 is the way in which you cope with all that
+02:10:36.620 overwhelming information typically.
+02:10:39.140 Well within the phone,
+02:10:40.640 your visual apertureis set to a given width
+02:10:44.010 it's about this big,
+02:10:45.040 typically the phone seemto be getting bigger,
+02:10:46.740 but nonetheless, it's about that big
+02:10:48.970 and within there,
+02:10:51.130 your attentional window isgrabbing it near infinite
+02:10:54.600 number of bits ofinformation, colors, movies.
+02:10:57.300 If a picture is worth 1000 words,
+02:10:59.120 a movie is worth a billion pictures,
+02:11:01.450 the brain loves visual motion
+02:11:03.540 and so the question is,
+02:11:07.040 does that sort of interactionon a regular basis
+02:11:09.380 lead to deficits in the types of attention
+02:11:12.010 that we need in order to perform well
+02:11:13.610 in work, in school,relationships, et cetera
+02:11:15.690 and the short answer isyes, it does appear so
+02:11:19.200 we are inducing a sort of ADHD
+02:11:22.170 and while the studies on thisare ongoing because prominent
+02:11:25.120 use of smartphones reallytook off right around 2010
+02:11:27.930 and we're only in 2021longstanding studies take time,
+02:11:33.560 which is essentially to say thesame thing as long standing.
+02:11:36.910 There are some studiesand one in particular
+02:11:39.100 that I'd like to highlight
+02:11:39.933 one was actually carriedout pretty early in 2014.
+02:11:42.900 This is a study thatexplored smartphone use
+02:11:46.080 at the time they calledit mobile phone use,
+02:11:47.970 but smartphone use and inattention,
+02:11:50.670 difficulties in attendingin 7,102 adolescents
+02:11:56.940 that's a huge study,
+02:11:58.020 a population based cross-sectional study
+02:12:01.300 and you will be probablysurprised and somewhat dismayed
+02:12:06.560 to hear that in orderto avoid this decrease
+02:12:10.070 in attentional capacity,
+02:12:12.420 adolescents needed to use their smartphone
+02:12:16.440 for less than 60 minutes per day,
+02:12:19.290 in order to stay focused andcentered on their other tasks.
+02:12:23.010 Otherwise they started to really run
+02:12:24.530 into significant issues.
+02:12:26.410 So 60 minutes is not much,
+02:12:28.610 I've a feeling that most young people
+02:12:30.997 are using their phone morethan 60 minutes per day,
+02:12:33.690 I know I am.
+02:12:35.170 I think for adults,
+02:12:36.020 the number's probably highermeaning if you're an adult,
+02:12:40.660 I'm going to just extrapolatefrom what I read in this study.
+02:12:43.770 It seems that probably twohours a day on the phone
+02:12:47.110 would be the upper limit beyond which
+02:12:49.760 you would probably experience
+02:12:51.440 pretty severe attentional deficits.
+02:12:54.960 I'm a big fan of Cal Newportwho wrote the book "Deep work."
+02:12:57.910 He's also written an excellent book,
+02:12:59.267 "A world without Email."
+02:13:00.390 I've never met him, but I'ma huge admirer of his work
+02:13:02.460 and I will paraphrasesomething that he said
+02:13:05.160 far more eloquently than I ever could,
+02:13:07.420 which is that the brain doesnot do well with constant
+02:13:12.200 context switching, meaning it can do it,
+02:13:15.610 but it diminishes ourcapacity to do meaningful work
+02:13:18.620 of any other kind.
+02:13:20.270 And so Cal, as I understand is very
+02:13:24.150 he's our computer science professor
+02:13:25.550 at Georgetown, by the way,
+02:13:26.800 is very structured and very disciplined
+02:13:29.890 in his avoidance of cell phone use.
+02:13:33.270 I think we're all striving to do that.
+02:13:34.850 I'm not here to tell you what to do,
+02:13:36.100 but I think whether ornot you have ADHD or not,
+02:13:39.520 if you're an adolescentlimiting your smartphone use
+02:13:42.930 to 60 minutes per day or less
+02:13:45.360 and if you are an adult totwo hours per day or less
+02:13:49.920 is going to be among thevery best ways to maintain,
+02:13:54.140 just to maintain your ability to focus
+02:13:56.640 at whatever level you cannow and as I always say,
+02:14:01.360 most of the things that we get recognized
+02:14:03.040 for in life success inlife, in every endeavor,
+02:14:05.900 whether or not it's schoolrelationships, sport,
+02:14:08.905 creative works of any kindare always proportional
+02:14:12.810 to the amount of focus thatwe can bring that activity.
+02:14:16.070 It is important to rest ofcourse, to get proper sleep.
+02:14:18.300 But I stand behind that statement
+02:14:20.400 and I leave you with thatstudy about attention
+02:14:23.390 and cell phones and how cellphones are indeed eroding
+02:14:26.670 our attentional capacities.
+02:14:28.610 So I realized I covered alot of information about ADHD
+02:14:31.680 and the biology of focus andhow to get better at focusing.
+02:14:35.690 We talked about the behavioral
+02:14:37.590 and psychological phenotypes of ADHD.
+02:14:40.250 We talked about theunderlying neural circuitry.
+02:14:43.640 We also talked about the neurochemistry
+02:14:45.900 and we talked about thevarious prescription
+02:14:47.890 drug treatments that areaimed at that neurochemistry
+02:14:51.140 and aimed at increasing focus in children
+02:14:53.600 and adults with ADHD.
+02:14:55.520 We also talked about overthe counter compounds,
+02:14:58.290 the role of particular typesof diets and elimination diets
+02:15:01.690 and we talked about interactionsbetween these various
+02:15:04.430 features in dictating outcomes for ADHD
+02:15:08.110 and enhancing focus in general,
+02:15:10.100 we also talked a little bitabout emerging neurotechnologies
+02:15:13.420 and how certain technologieslike the smartphone
+02:15:15.900 are no doubt hinderingour ability to focus
+02:15:18.590 and put us at greater risk ofdeveloping ADHD at all ages.
+02:15:23.540 I do acknowledge the ironyand somewhat the contradiction
+02:15:27.020 of doing a two hour plus episode on ADHD
+02:15:30.640 If indeed, people who are watching this
+02:15:32.880 have challenges with attention,
+02:15:34.470 I want to emphasize that this podcast,
+02:15:36.460 like all of our podcast episodes
+02:15:38.510 are timestamped for a specific reason.
+02:15:41.210 They are designed to be digested
+02:15:42.420 in whatever batch one chooses, right?
+02:15:45.580 You don't have to watch orlisten to the entire thing
+02:15:47.520 all at once however,
+02:15:48.830 if you've gotten to thispoint in the podcast,
+02:15:51.350 I want to thank you.
+02:15:52.300 I do hope that you've learneda lot about this condition.
+02:15:55.410 I hope you've also learned a lot
+02:15:57.030 about your own capacity to focus
+02:15:58.990 and things that you cando to enhance your focus.
+02:16:00.850 We even talked abouta tool that takes just
+02:16:02.520 one 17 minute session toenhance your ability to focus
+02:16:06.031 thereafter, presumably forever.
+02:16:08.934 If you're enjoying this podcastand you're learning from it,
+02:16:11.650 please subscribe to our YouTube channel
+02:16:13.240 that really helps us.
+02:16:14.220 In addition, in thecomment section on YouTube,
+02:16:16.980 you can leave a suggestionsfor future podcast guests
+02:16:20.010 and suggestions for future podcast topics
+02:16:22.610 that we may have not covered,
+02:16:23.840 or that you'd like to seecovered in the future.
+02:16:26.210 In addition, pleasesubscribe to the podcast
+02:16:28.000 on Apple and Spotify
+02:16:29.560 and on Apple, you have theopportunity to leave us a comment
+02:16:32.180 and up to a five-star review.
+02:16:34.200 In addition, please checkout the sponsors mentioned
+02:16:36.709 at the beginning of the podcast,
+02:16:37.959 that's a terrific way to support us
+02:16:40.070 and for those of you thatwould like to support research
+02:16:42.490 on stress, neurobiologyand human performance,
+02:16:45.030 you can go to hubermanlab.stanford.edu,
+02:16:47.860 and there you can make atax deductible donation
+02:16:50.469 for research on neurobiologyin my laboratory.
+02:16:53.579 In addition, we have a Patreon
+02:16:55.299 it's patreon.com/andrewhuberman.
+02:16:58.510 There you can support the podcast
+02:17:00.469 at any level that you like.
+02:17:01.879 During today's episodewe talked a lot about
+02:17:03.790 supplement based compounds.
+02:17:05.950 If you're interested in supplements
+02:17:07.219 and you want to see thesupplements that I personally take,
+02:17:09.459 you can go to Thorn that'sT-H-O-R-N-E slash the letter U
+02:17:14.430 slash Huberman and you cansee everything that I take
+02:17:17.879 and you can get 20% offany of those supplements
+02:17:20.590 or if you navigate into theThorn site through that portal,
+02:17:23.850 you can get 20% off any of thesupplements that Thorn makes,
+02:17:27.360 supplements aren't for everybody,
+02:17:28.750 you by no means have to take supplements.
+02:17:30.700 But if you are going to take supplements,
+02:17:32.059 it's important that you take supplements
+02:17:33.290 from a source that's reputable
+02:17:35.200 and which the ingredientsare very high quality
+02:17:38.180 and in which the amount of the ingredients
+02:17:40.459 that listed on the bottle
+02:17:41.760 actually matches what's in the bottle.
+02:17:43.379 That's why we partnered with Thorn
+02:17:44.969 because they have thehighest levels of stringency
+02:17:46.900 in terms of quality andspecificity of the ingredients.
+02:17:50.000 And finally,
+02:17:50.833 I want to thank you for yourtime and your attention,
+02:17:53.280 and as always thank you foryour interest in science.
+02:17:56.103 [upbeat music]

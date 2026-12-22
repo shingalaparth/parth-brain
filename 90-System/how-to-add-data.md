@@ -66,6 +66,7 @@ Up: [[90-System/System|System]]
 | Money someone owes me | — add a row | `20-Goals/money-scoreboard.md` → Owed to me | — |
 | Bank statements, money-app exports, money reports | — **never inside the brain, never shared** ([[40-Action/decisions/2026-11-24-money-data-stays-private\|rule]]) | `D:\App data\Money\`; [[10-Me/money\|Money]] keeps the summary | — |
 | A lesson (from a mistake, book, course, video) | `lesson --area <b or me>` | `60-Learning/lessons/` | `2026-11-03-short-title.md` |
+| A playlist, course or set of talks to keep word for word and ask from later (like Huberman), or more episodes for one | `python 90-System/tools/kb_new.py "Name"`, then [[add-a-knowledge-base-playlist-or-course\|the steps]] | `60-Learning/<name>/` | notes: `01 Guest — Title.md` |
 | I used a learning in a venture, work or client | — `learning.py use` ([[90-System/operating-rules\|rules]]) | `<b's folder>/<Business> learning used.md` + links in the learning note and the work note | — |
 | What my mentor told me | `mentor-session --area <b> [--mentor mehul]` | `60-Learning/mentors/<mentor>/` | `2026-11-03-short-title.md` |
 | A method I will reuse in many businesses | `method` | `50-How-To/` | `short-title.md` |

@@ -1,0 +1,3967 @@
+00:00 welcome to the hubman lab guest Series
+00:02 where I and an expert guest discuss
+00:05 science and science-based tools for
+00:06 everyday
+00:08 life I'm Andrew huberman and I'm a
+00:10 professor of neurobiology and
+00:12 Opthalmology at Stanford school of
+00:14 medicine today marks the second episode
+00:16 in our sixth episode series all about
+00:18 sleep with our expert guest Dr Matthew
+00:21 Walker during today's episode we discuss
+00:23 the dos and the do Nots of sleep
+00:25 focusing for instance on how to use
+00:27 light and absence of light as well as
+00:29 temperature both of your sleep
+00:31 environment specifically the room you're
+00:32 in your body temperature and much more
+00:35 in order to regulate the timing and
+00:37 quality of your sleep and we discuss how
+00:39 things like alcohol caffeine and
+00:41 cannabis impact sleep and the various
+00:43 stages of sleep and we discuss the
+00:45 various tools that exist now and that
+00:47 are rapidly becoming available to
+00:49 improve your sleep this episode is
+00:51 essential for anyone trying to optimize
+00:53 their sleep and when I say optimize your
+00:55 sleep I mean trying to optimize the
+00:57 formula that was addressed in the first
+00:59 episode of the series which is the qqr
+01:01 formula the quality quantity regularity
+01:04 and timing of your sleep four variables
+01:06 that combine to determine whether or not
+01:08 your sleep is optimized for you and
+01:10 thereby providing the most restoration
+01:13 and Improvement to your mental health
+01:14 physical health and performance before
+01:16 we begin I'd like to emphasize that this
+01:18 podcast is separate from my teaching and
+01:20 research roles at Stanford it is however
+01:22 part of my desire and effort to bring
+01:24 zero cost of consumer information about
+01:26 science and science related tools to the
+01:28 general public in keeping with that
+01:30 theme I'd like to thank the sponsors of
+01:32 today's podcast our first sponsor is
+01:34 Helix sleep Helix sleep makes mattresses
+01:36 and pillows that are customized to your
+01:38 unique sleep needs it's abundantly clear
+01:41 that sleep is the foundation of mental
+01:42 health physical health and performance
+01:44 when we're getting enough quality sleep
+01:46 everything in life goes so much better
+01:48 and when we are not getting enough
+01:49 quality sleep everything in life is that
+01:51 much more challenging now one of the key
+01:53 things to getting a great night sleep is
+01:55 to have the appropriate mattress
+01:56 everyone however has slightly different
+01:58 needs in terms of what would be the
+01:59 optimal mattress for them Helix
+02:02 understands that people have unique
+02:03 sleep needs and they've designed a brief
+02:05 two-minute quiz that asks you questions
+02:07 like do you sleep on your back your side
+02:09 or your stomach do you tend to run hot
+02:10 or cold during the night or maybe you
+02:11 don't know the answers to those
+02:12 questions if you go to the Helix site
+02:14 and take that brief quiz they'll match
+02:15 you to a mattress that's optimal for you
+02:18 for me it turned out to be the dusk DS
+02:20 mattress it's not too hard not too soft
+02:22 and I sleep so much better on my Helix
+02:24 mattress than on any other type of
+02:25 mattress I've used before so if you're
+02:27 interested in upgrading your mattress go
+02:29 to Helix sleep.com
+02:31 take their brief 2-minute sleep quiz and
+02:34 they'll match you to a customized
+02:35 mattress for you and you'll get up to
+02:37 $350 off any mattress order and two free
+02:39 pillows again that's helixsleep.com
+02:42 huberman to save up to $350 off and two
+02:46 free pillows today's episode is also
+02:48 brought To Us by whoop whoop is a
+02:50 fitness wearable device that tracks your
+02:52 daily activity and sleep but also goes
+02:54 beyond that by providing real-time
+02:55 feedback on how to adjust your training
+02:57 and sleep schedule to perform better I
+02:60 I've been working with whoop on their
+03:01 scientific advisory Council to try and
+03:03 help Advance wop's mission of unlocking
+03:05 Human Performance as a whoop user I've
+03:07 experienced the health benefits of their
+03:09 technology firsthand for sleep tracking
+03:11 for monitoring other features of my
+03:12 physiology and for giving me a lot of
+03:14 feedback about metrics within my brain
+03:17 and body that tell me how hard I should
+03:18 train or not train and basically point
+03:20 to the things that I'm doing correctly
+03:22 and incorrectly in my daily life that I
+03:24 can adjust using protocols some of which
+03:26 are actually within the whoop app given
+03:28 that many of us have goals such as
+03:30 improving our sleep building better
+03:32 habits or just focusing more on our
+03:33 overall health whoop is one of the tools
+03:35 that can really help you get
+03:36 personalized data recommendations and
+03:39 coaching toward your overall health if
+03:41 you're interested in trying whoop you
+03:42 can go to join. whoop.com huberman today
+03:46 to get your first month free again
+03:48 that's join. woop.com
+03:50 huberman today's episode is also brought
+03:52 To Us by waking up waking up is a
+03:54 meditation app that has hundreds of
+03:56 different meditations as well as scripts
+03:58 for Yoga Nidra and non-sleep deep rest
+04:01 or nsdr protocols by now there's an
+04:04 abundance of data showing that even
+04:06 short daily meditations can greatly
+04:08 improve our mood reduce anxiety improve
+04:11 our ability to focus and can improve our
+04:13 memory and while there are many
+04:15 different forms of meditation most
+04:17 people find it difficult to find and
+04:19 stick to a meditation practice in a way
+04:21 that is most beneficial for them the
+04:23 waking up app makes it extremely easy to
+04:25 learn how to meditate and to carry out
+04:27 your daily meditation practice in a way
+04:30 that it's going to be most effective and
+04:31 efficient for you it includes a variety
+04:34 of different types of meditations of
+04:35 different duration as well as things
+04:37 like yoga NRA which place the brain and
+04:39 body into a sort of pseudo sleep that
+04:42 allows you to emerge feeling incredibly
+04:44 mentally refreshed in fact the science
+04:45 around Yoga Nidra is really impressive
+04:47 showing that after a Yoga Nidra session
+04:49 levels of dopamine in certain areas of
+04:51 the brain are enhanced by up to 60%
+04:53 which places the brain and body into a
+04:55 state of enhanced Readiness for mental
+04:58 work and for physical work another thing
+04:60 I really like about the waking up app is
+05:02 that it provides a 30-day introduction
+05:03 course so for those of you that have not
+05:05 meditated before or getting back to a
+05:08 meditation practice that's fantastic or
+05:11 if you're somebody who's already a
+05:12 skilled and regular meditator waking up
+05:14 has more advanced meditations and yoga
+05:16 needer sessions for you as well if you'd
+05:18 like to try the waking up app you can go
+05:20 to waking up.com huberman and access a
+05:23 free 30-day trial again that's waking
+05:26 up.com huberman and now for my
+05:28 conversation with Dr Matthew Walker
+05:31 Professor Matt Walker welcome back we're
+05:34 all so happy to have you here and in
+05:36 episode one you beautifully described
+05:39 the biology of sleep why sleep is
+05:41 important what happens when we don't get
+05:43 enough sleep and you incentivized
+05:46 getting adequate amounts of great sleep
+05:49 and you defined what great sleep is and
+05:51 you provided some excellent practical
+05:53 protocols and tools for getting great
+05:55 sleep
+05:57 however today you're going to tell us I
+06:01 believe about the protocols for really
+06:04 optimizing one's sleep both conventional
+06:08 tools and protocols and some let's say
+06:11 unconventional not heretical but
+06:14 unconventional tools for optimizing
+06:16 one's sleep so let's start with the
+06:19 basics what are the basics of what I
+06:22 think I've heard you refer to previously
+06:24 as sleep hygiene yeah I think we many of
+06:28 us can resonate with the idea of dental
+06:31 hygiene but turns out there's something
+06:33 called Sleep hygiene and there are
+06:36 probably I would say five edicts of
+06:41 sleep
+06:42 hygiene I offer them as as
+06:47 tools and not necessarily rules because
+06:51 I don't think people respond to rules
+06:53 people respond to reasons and not rules
+06:56 so if it's okay I'll probably just
+06:58 unpack each one of them rather than just
+06:60 sort of bark them at you and hope people
+07:03 assume that it's the right uh answer
+07:05 I'll explain the answer so people
+07:07 understand why it's
+07:09 important so as I said there are
+07:11 probably five things that you can start
+07:13 doing tonight to try to improve your
+07:15 sleep the first we've spoken a little
+07:18 bit about in that first episode it's
+07:21 part of the four macros of good sleep
+07:23 first piece of advice
+07:25 regularity go to bed at the same time
+07:28 and wake up at the same time
+07:30 no matter whether it's the weekday or
+07:32 the
+07:33 weekend regularity is king and the
+07:37 reason is because when you feed your
+07:39 brain the signals of timed regularity
+07:43 for your sleep it will anchor your sleep
+07:46 and improve the quantity and the quality
+07:49 of that sleep because part of that
+07:52 signal of regularity going into your
+07:54 brain in terms of that repeated Behavior
+07:57 night after night sleep in other words
+07:60 helps train that Central 24-hour Cadian
+08:04 clock that we also spoke about in the
+08:06 first episode so that's the first piece
+08:09 of advice try to keep it as regular as
+08:11 you possibly
+08:13 can the second piece of advice is
+08:17 darkness in my view we are a dark
+08:20 deprived Society in this modern era and
+08:24 we need Darkness at night as well you've
+08:27 spoken about to release a hormone called
+08:30 melatonin and melatonin will help time
+08:34 the regular onset of your sleep so that
+08:39 sounds great but what boots on the
+08:41 ground Matt what does that mean I would
+08:43 suggest the following in the last hour
+08:46 before bed try to dim down 50% if not
+08:50 more of your lights in your home and you
+08:54 will be quite surprised at how sleepy
+08:57 and soporific that will make you feel
+09:00 I will do this in a regimented way I
+09:03 have uh little reminder that pops up and
+09:08 tells me now is the time to dim the
+09:10 lights based on your bedtime and I'll go
+09:12 around and I'll shut lights down in my
+09:15 bedroom I will actually have a small
+09:17 light bulb and it is way down to
+09:20 probably as little as maybe five luxs
+09:24 and look is just a a metric of the light
+09:27 um it's way down there and it's also
+09:30 very deep orange sort of red and we can
+09:33 come on to why that's the case so that's
+09:35 the first thing even before you're
+09:37 thinking about sleep start to decrease
+09:40 the
+09:40 light for example if you
+09:44 were there at let's say for a standard
+09:47 sleep schedule at 1000 p.m. and normally
+09:49 you are getting into bed at 10:30 p.m.
+09:52 but you feel pretty wide awake if there
+09:54 was an electrical blackout and you lost
+09:58 your phone magnetic to phone goes down
+10:01 lights go down Total Blackout my
+10:03 suspicion is that fairly soon you'd say
+10:06 gosh how you feel quite sleepy whereas
+10:10 if the lights were blazing you've got
+10:12 your phone television's on lots of
+10:14 stimulation you're probably going to
+10:16 think 10:30 no I could I could probably
+10:19 push through for at least another hour
+10:21 so try to dissipate that light and then
+10:24 if you need to wear an eye mask blackout
+10:27 curtains always good as well but we need
+10:30 that Darkness at night because when you
+10:33 give the brain the signal of Darkness it
+10:35 releases effectively a brake pedal that
+10:38 brake pedal has normally been applied by
+10:41 way of light on the release of that
+10:43 spigot of meel melatonin and when you
+10:47 take the brake pedal off it
+10:49 starts starts pumping out into the
+10:51 brain you can also then of course
+10:54 probably reverse engineer this trick in
+10:57 the morning and this is another
+10:60 component of why you've been I think so
+11:03 such a wonderful advocate for light in
+11:05 the morning it does many things but one
+11:08 of the things that it does is reapply
+11:11 that break on melatonin and therefore
+11:13 you lose the signal to your brain of
+11:16 Darkness that's what melatonin in some
+11:19 ways is doing we often call it the
+11:21 hormone of Darkness or the vampire
+11:24 hormone not necessarily because it makes
+11:26 you look longingly at people's necklines
+11:28 and want to to to bite it which is great
+11:31 if you're into that but it's really
+11:32 simply about it's releasing melatonin
+11:36 which tells the brain my goodness it's
+11:38 nighttime but if you've got bright light
+11:40 on you come from your office you're
+11:43 driving home so you've got artificial
+11:45 light during the day which is probably
+11:47 not strong enough to stimulate you and
+11:49 bring you awake you come home and you've
+11:52 got again bright light but it's still
+11:55 strong enough now to prevent the release
+11:58 of melatonin you start to shift in your
+12:00 timing and you may have problems with
+12:02 your sleep so that's the second piece of
+12:05 advice I would love to ask you about
+12:07 that Morning Light two and the alertness
+12:09 benefits I'm as a sleep researcher more
+12:12 focused on the evening component of
+12:14 light and decreasing it but you've done
+12:16 a great job I don't know if there's
+12:17 anything yeah there are a couple of
+12:19 quick points that um are based on some
+12:22 what I consider really nice studies uh
+12:24 there's beautiful work in human showing
+12:26 that bright light exposure in the
+12:28 morning especially from sunlight but um
+12:31 if one doesn't have access to sunlight
+12:32 for whatever reason there are
+12:34 commercially available so-called sad
+12:35 lamps Seasonal effective disorder lamps
+12:38 they range anywhere from 5,000 to 10,000
+12:40 Lux very bright but um but certainly uh
+12:44 morning sunlight viewing and lamps of
+12:47 the sort I just described have been
+12:48 shown to increase the amplitude of the
+12:51 morning cortisol Spike by as much as
+12:53 50% 5 so people hear cortisol and they
+12:58 freak out they think that's not good I
+12:59 want cortisol low but you actually want
+13:00 your cortisol highest in the morning and
+13:03 lower in the afternoon and evening um
+13:06 and there's a lot of reasons for that
+13:08 elevated mood focus and alertness in the
+13:10 morning and throughout the day and uh
+13:12 ease of getting to sleep at night lower
+13:14 anxiety lower depressive symptoms and so
+13:16 on so that bright light also serves to
+13:19 um control the amplitude of cortisol uh
+13:21 it in the direction you want in the
+13:23 early part of the day the other thing
+13:25 that's just more of a uh underlying
+13:27 dynamics of the Circadian visual system
+13:30 which is a system that I worked on for
+13:31 years um these wonderful um cells in the
+13:35 eyes that are not for image forming but
+13:36 rather for detecting sunlight and bright
+13:38 light for sake of setting circadian
+13:40 rhythm is that the sensitivity of that
+13:42 system early in the day is actually
+13:44 quite low so you need a lot of bright
+13:46 light early in the day to effectively
+13:49 wake up your system and shut down the
+13:51 sleepiness signals such as melatonin but
+13:54 later in the day it's a rather
+13:56 diabolical system it takes very little
+13:59 light even from artificial sources to
+14:02 disrupt your circadian rhythm and quash
+14:04 melatonin as little as 15 seconds of
+14:07 bright light in the evening I think CH
+14:10 Chuck Zer laboratory at Harvard Medical
+14:12 School showed can quash melatonin in the
+14:15 evening now I don't want people to freak
+14:16 out and think that if they go into a
+14:18 hotel bathroom which oftentimes those
+14:19 are very bright in the middle of the
+14:21 night flip on the light that they're
+14:22 going to um completely uh screw up their
+14:25 circadian rhythms but if I'm honest
+14:28 they'd be much better off using um their
+14:31 phone as a flashlight to navigate people
+14:33 always say well wait but the flashlight
+14:35 on the phone is very bright but let's
+14:36 just get logical here a light shown into
+14:38 your eyes if such as a a flashlight is
+14:41 very different than looking at a
+14:42 flashlight Beam on the ground yeah Far
+14:44 and Away difference so the point is that
+14:46 if you don't get enough bright sunlight
+14:48 or light in your eyes early in the day
+14:50 and then you're indoors under artificial
+14:52 lighting you might think well this is
+14:53 really bright lighting this is the kind
+14:55 of lighting that could disrupt my
+14:56 circadian rhythm at night and therefore
+14:58 it's sufficient to wake up my system no
+15:01 early in the day and throughout the day
+15:02 you need a lot of bright light as much
+15:04 as safely possible to avoid Sunburn and
+15:06 things of that sort which you don't want
+15:08 but then as the evening comes around
+15:10 after Sundown you need very little
+15:12 artificial light in order to disrupt
+15:15 your circadian rhythm and then just very
+15:17 quickly light from candles fireplaces is
+15:21 okay this is kind of interesting it
+15:22 seems bright it's but the but the
+15:24 measurements uh indicate that that's not
+15:26 going to shift your circadian rhythm
+15:28 much candles are great but of course
+15:29 don't burn your house down so the the
+15:31 orange and red tones in the evening way
+15:34 dim down that's the way to go early in
+15:36 the day bright bright bright light as
+15:39 bright as you safely can tolerate and
+15:41 what I like about firstly your mention
+15:43 of cortisol do you described how
+15:46 cortisol is rising in the morning and
+15:48 that's a great thing and it is a good
+15:49 thing and in the evening it's starting
+15:51 to drop and if you look right around
+15:53 your prototypical bedtime and we're
+15:56 going to speak later in this episode as
+15:59 to what your real natural bedtime is
+16:01 versus the one that you may be taking
+16:04 right now it's very interesting cortisol
+16:07 will almost hit its lowest point
+16:10 something that we call its Nader it's
+16:12 the lowest point in that trough of its
+16:14 decline right around the time when you
+16:17 should be sleeping however there's a
+16:20 great study that looked at people with
+16:22 insomnia and in uh subsequent episodes
+16:26 we'll we'll discuss this too but one of
+16:29 the ways that we think about or
+16:30 conceptualize insomnia is in two
+16:32 different flavors sleep onset insomnia I
+16:35 can't fall asleep and sleep maintenance
+16:37 insomnia I wake up I can't get back to
+16:40 sleep and what they looked at was
+16:43 essentially cortisol levels they had um
+16:47 a catheter in the arm and they were
+16:48 sampling it from the bloodstream and
+16:50 they were able to do that every 30
+16:52 minutes so it's a little bit like
+16:54 timelapse photography and you're getting
+16:56 a data point every 30 minutes across the
+16:58 24 hour period looking at cortisol
+17:02 across now a full 24-hour period and
+17:05 sure enough when you look at healthy
+17:06 controls who can sleep well and insomnia
+17:08 patients they look almost identical
+17:12 across the day but then when it comes to
+17:15 falling asleep right around that bedtime
+17:17 period the healthy controls are going
+17:21 all the way down the insomnia patients
+17:23 go down and down and down and then they
+17:25 have a rise back up right around that
+17:27 sleep onset period and then they start
+17:30 to drop back down again just as the
+17:32 control group but then they also often
+17:35 will have a spike in the middle of the
+17:37 night which then comes down and then
+17:39 both of them are staying low throughout
+17:42 the early morning period and then it
+17:44 starts to rise back up so it's not as
+17:46 though net net overall there is a higher
+17:49 level of cortisol in people with
+17:50 insomnia it seems to be right at those
+17:52 trigger zones that map very nicely to
+17:55 sleep onet problems sleep maintenance
+17:58 problems very interesting as somebody
+18:01 who wakes up in the middle of the night
+18:02 and sometimes has trouble getting back
+18:03 to sleep that that resonates I I have no
+18:06 trouble falling asleep whatsoever yeah
+18:09 knock on wood superstitious about this
+18:11 at this point but I use tools like
+18:13 non-sleep deep breast Yoga Nidra long
+18:15 exhale breathing but you know and I
+18:18 think these wakeup uh episodes seem to
+18:22 happen more when I'm processing a lot of
+18:24 stuff from my daily life that's right
+18:26 you know it's um the unconscious brain
+18:29 um
+18:29 often times it's working through things
+18:31 and and will wake us up yeah I often
+18:34 think
+18:35 that sleep maintenance insomnia that
+18:37 you've just described is the Revenge of
+18:41 daytime emotions
+18:43 unresolved that's a great way to put it
+18:45 yeah so that would be so we've spoken
+18:47 about regularity we've spoken about
+18:49 darkness and we've spoken about the
+18:51 inverse of that in the morning which is
+18:53 light a little bit of cortisol so the
+18:55 third out of the five is going to be
+18:58 temperature and the advice here is keep
+18:60 it cool as we mentioned a little bit in
+19:02 the first episode and we will go into
+19:04 great detail when we speak not just
+19:06 about these conventional and
+19:08 unconventional tips but we're also going
+19:10 to go into the future of Science and
+19:12 where sleep science is taking us to in
+19:15 fact optimize and even enhance our sleep
+19:18 we will speak a lot about temperature
+19:21 suffice to say that you need to drop
+19:24 your core body temperature and your
+19:26 brain temperature by a little less than
+19:28 1° cus 2 to 3 Dees fhe to get to sleep
+19:32 and stay
+19:33 asleep the general Target that we have
+19:37 in sleep science if you look across the
+19:39 literature is somewhere around about the
+19:41 67 Dee Fahrenheit or I'm trying to do
+19:45 the calculation maybe 18.5 is degrees C
+19:49 now I know that that sounds cold and
+19:52 cold it it is but you can also wear
+19:55 thick socks to bed you can have a hot
+19:56 water bottle at the end of the bed
+19:58 that's great too but the ambient must be
+20:01 cold the fourth piece of advice is Walk
+20:05 It Out and here what I mean is do not
+20:09 stay in bed for long periods of time
+20:13 awake and I think we mentioned this
+20:16 perhaps in the first episode too when
+20:18 you are awake in your bed for long
+20:21 stretches of time because your brain is
+20:23 an incredibly associative device it will
+20:28 quickly learn that that this thing
+20:30 called my bed is the place where I'm
+20:32 awake and not
+20:34 asleep and what you need to do is break
+20:38 that Association if you've learned that
+20:40 time and time again because you've
+20:42 stayed in bed and the rule of thumb and
+20:43 it's just a a rule of thumb about 20 25
+20:47 minutes if you can't fall back asleep or
+20:50 you can't fall asleep it's okay just say
+20:54 tonight is not my night it's not a
+20:56 problem it's tomorrow is not completely
+20:59 shot it's fine I'm just going to get up
+21:01 get out of bed if you can if you're
+21:03 lucky enough try to go to a different
+21:04 room and in dim light read a book listen
+21:08 to a podcast whatever it is that relaxes
+21:11 you just do that don't check email don't
+21:13 eat because if you start eating that
+21:16 again trains your brain to start waking
+21:18 up and feeding at that time and only
+21:21 return to bed when you are sleepy and
+21:23 there is no time limit for that I don't
+21:26 want you to come back after half an hour
+21:28 when you are still awake and not feeling
+21:31 sleepy enough why because you're going
+21:33 to get back into bed and be in the same
+21:35 problem again and gradually if you do
+21:38 this and it's hard to do
+21:40 it you will relearn the association that
+21:43 you had I'm sure as a child which is
+21:46 that your bed is this place of
+21:48 sleepiness because often people will be
+21:50 saying I I feel so tired in the evening
+21:54 and then they get into bed and they say
+21:56 but now I can't fall asleep at all and I
+21:58 don't understand it in part it's because
+22:00 of that learned Association so that
+22:02 would be the fourth tip the fifth tip um
+22:07 makes me um even more unpopular as a
+22:10 personality and character which is try
+22:13 to be mindful of your alcohol and
+22:15 caffeine now in a subsequent episode
+22:18 we'll go into great detail as to how
+22:21 caffeine Works its mechanisms why it is
+22:24 sleep disruptive and why in fact I've
+22:27 even perhaps changed my mind
+22:29 on caffeine and and its benefits but it
+22:32 also does have significant detriment to
+22:35 your sleep so the rule of thumb here
+22:38 would be try to cut yourself off from
+22:42 caffeine probably at least 10 or so
+22:45 hours before you expect to go to bed and
+22:47 you can just calculate back calculate
+22:50 that and try to limit it so the dose and
+22:53 the timing make the poison cut yourself
+22:56 off after maybe two or three cups of
+22:58 coffee coffee and then that timing
+23:01 component count yourself back C yourself
+23:03 off decaffeinated coffee not too bad if
+23:06 you find the right thing too if you need
+23:08 that
+23:09 fix alcohol is probably one of the most
+23:13 misunderstood sleep aids in a quotes
+23:18 that there is it is no sleep aid at all
+23:21 now if I didn't understand what I know
+23:24 about alcohol and and sleep I would
+23:27 think that too which is look when I have
+23:29 a night cap just before bed or two even
+23:33 though I don't wear them um I I may
+23:36 actually just fall asleep very easily
+23:39 and feels like I stay asleep very
+23:41 soundly across the night so it's a great
+23:44 sleep aid and it really helps me there
+23:47 are at least I would say three issues
+23:49 with alcohol the first is that alcohol
+23:52 is in a class of drugs that we call the
+23:55 sedatives and sedation is not sleep
+23:60 but when you take on board alcohol in
+24:02 the evening you mistake the former for
+24:04 the latter and you think it helps you
+24:06 fall asleep the second thing is that
+24:09 because it's
+24:11 sedation or actually it's probably
+24:13 related to sedation if I were to show
+24:16 you the electrical signature of your
+24:18 deep sleep when you're just sleeping
+24:21 naturally versus when you have alcohol
+24:23 in your system it's not really the same
+24:26 it's not a naturalistic form of deep s
+24:29 it mimics it it looks not too dissimilar
+24:31 but if I really do my analyses and I
+24:33 almost like that Pink Floyd album where
+24:35 I take the white light of electrical
+24:37 brain activity coming from your head as
+24:39 you're sleeping and split it apart into
+24:41 all of the different components there
+24:43 are some components that are no longer
+24:45 present or some that are abnormally
+24:47 present the second issue with alcohol is
+24:50 that it fragments your sleep so it will
+24:53 litter your sleep with all these
+24:54 punctuated Awakenings throughout the
+24:57 night the danger that is that many of
+24:59 those Awakenings with alcohol you don't
+25:02 remember because they're too
+25:04 brief but then you wake up the next day
+25:07 and you think well I didn't have a
+25:08 problem falling asleep I didn't have a
+25:10 problem staying asleep but I just I feel
+25:14 rough I just don't feel restored by my
+25:16 sleep and you don't add two and two
+25:19 together the final concern with alcohol
+25:22 is that it's quite a potent Blocker of
+25:25 your rapid eye movement sleep or REM
+25:27 sleep and in subsequent episodes we'll
+25:30 go into great detail as to the
+25:33 incredible learning and memory
+25:36 creativity benefits that come by way of
+25:38 REM sleep also it's essential for our
+25:41 emotional regulation and recalibrating
+25:43 our
+25:45 moods so for all of those reasons I
+25:48 would say two things first if you are
+25:51 struggling with sleep not feeling
+25:53 restored by your sleep keep in mind your
+25:56 alcohol intake and also just in general
+25:60 be mindful of that if you are thinking
+26:02 about your sleep and want to preserve it
+26:05 so much of what you just said resonates
+26:07 uh I confess that in my lifetime I've
+26:09 had periods of um pretty spectacular
+26:12 sleep I characterize myself as somebody
+26:15 that could fall asleep anywhere anytime
+26:18 but I've also experienced the extreme
+26:21 challenges of sleep and um and that
+26:24 relates to different things life
+26:26 circumstances Etc in fact recently I've
+26:28 had some challenges with sleep despite
+26:30 using the protocols that I and uh others
+26:33 suggest I hadn't heard some of the
+26:35 things that you're um referring to here
+26:38 and um middle of the night waking has
+26:40 become more of an issue I communicated
+26:43 this to uh former girlfriend of mine who
+26:47 um was uh I was in relationship with
+26:49 when I was a a junior Professor meaning
+26:51 before I got tenure and she said you
+26:55 don't remember you had a Andrew but I do
+26:58 you had a pattern back then of um after
+27:01 I would fall asleep you would continue
+27:02 working on your laptop probably on
+27:05 grants um and then I would fall asleep
+27:08 working and then according to her I
+27:10 would wake up in the middle of the night
+27:12 and work a little bit until I'd get
+27:14 tired again and then fall asleep and
+27:15 then this would repeat so um really
+27:18 stamping down the uh the associative
+27:21 learning element that you talked about
+27:23 before so that was probably the first
+27:25 period of time in my life in which I I
+27:27 created this um
+27:29 rather uh delerious Association of work
+27:33 in the middle of the night in bed right
+27:35 um and then more recently I've had the
+27:38 the uh experience of waking up probably
+27:40 due to these like daytime things that I
+27:43 I'm waking up in the middle of the night
+27:44 thinking about and now because of our
+27:47 discussion during the course of of
+27:48 recording this series I get out of bed
+27:51 after even 101 15 minutes um so that I
+27:54 can start to eliminate that Association
+27:56 and another piece is that I've always
+27:59 felt that when I get out of bed in the
+28:00 middle of the night because I can't
+28:02 sleep and I go to the sofa I often can
+28:04 sleep very well reason being proving
+28:07 right it's a control experiment proving
+28:08 that the location of sleep is uh the and
+28:13 the association of wakefulness at sleep
+28:15 in bed as opposed to on the sofa is is a
+28:17 clear component and this is in an
+28:18 environment that's of equal temperature
+28:20 I mean it's not a perfect experiment
+28:21 right um it's anakata as we say but I I
+28:25 think that the associative piece is oh
+28:27 so strong um for many people and so this
+28:30 is something to to really take seriously
+28:32 I love that notion of and people will
+28:34 often say I just get up I go to the
+28:36 couch or the sofa and that's where I'll
+28:39 wake up in the morning also they'll say
+28:42 when I travel and I go to a hotel room I
+28:45 just can sleep fine now for some people
+28:47 it's the inverse but for those people
+28:49 it's the contextual difference meaning
+28:52 the change of the environment is so
+28:55 unfamiliar that it has not been bound to
+28:58 Association of wakefulness it's related
+29:01 to sleep or at least the opportunity to
+29:03 sleep sometimes even I've heard from
+29:06 some people and there's no studies or
+29:07 data on this even turning yourself
+29:10 around now this is hard if you have a
+29:12 partner in bed but you just switch top
+29:15 to bottom of the bed and you take your
+29:17 pillow and you pull the duvet all the
+29:20 way down and you put the pillow at the
+29:22 opposite end where your feet used to be
+29:24 and you get into bed and even just
+29:25 looking around and sort of having a
+29:27 difference that alone is so subtle but
+29:31 it can make a real difference so again
+29:34 just keep these things in mind I know it
+29:36 sounds strange or this whole sort of get
+29:39 up get out of bed break the
+29:41 associate and we'll come on to something
+29:44 well actually I'll come on to it now
+29:46 because I think it's one of the
+29:46 unconventional tips and you mentioned it
+29:49 a lot of people say to me that all
+29:50 sounds great I the science makes sense I
+29:54 just don't it's dark it's kind of cold I
+29:57 really don't want to get out of bed so
+30:00 give me some
+30:02 Alternatives I think the the single best
+30:05 piece of unconventional sleep advice I
+30:08 can give you is do anything that gets
+30:12 your mind off
+30:14 itself the principal reason that if you
+30:17 look at insomnia as a physiological
+30:20 condition or current working model
+30:21 mechanistically of how insomnia um plays
+30:24 out is that you are in this state of
+30:28 almost low-level anxiety and you are
+30:33 somewhat stressed and when you go to
+30:36 sleep or you try to go to sleep or you
+30:37 wake back up and you try to get back to
+30:39 sleep you just have this Rolodex of
+30:42 anxiety in the modern world we are
+30:45 constantly on reception and very rarely
+30:48 do we do
+30:49 reflection and unfortunately for many of
+30:52 us and I've been guilty of this the only
+30:55 time we do reflection is when our head
+30:57 is placed on the pillow and we turn the
+30:60 light out and that is the last time you
+31:02 want to be doing reflection that's the
+31:05 worst moment and at that point I think
+31:08 everyone can empathize with the idea of
+31:12 you turn the light out you're under
+31:14 stress your mind goes to those few
+31:16 things in the darkness of night thoughts
+31:21 become almost 10 times worse than they
+31:23 do in the brigh of
+31:26 day and at that moment you start to
+31:29 ruminate when you ruminate you begin to
+31:32 catastrophize and when you catastrophize
+31:35 you're dead in the water for the next
+31:36 two hours so what do you do the problem
+31:40 is as I said your mind is on itself and
+31:43 it's going through these repeated Loops
+31:46 anything you can do for example you can
+31:50 do some kind of a meditation and I when
+31:52 I was researching data for my book some
+31:55 years ago I did look into meditation and
+31:58 I wasn't a meditator I was a hard-nosed
+31:60 scientist and didn't really kind of
+32:03 embrace with that notion or even that um
+32:08 that group of people but time and again
+32:10 I read paper after paper and the data
+32:13 was very strong and it was coming from
+32:14 research groups that I respected very
+32:16 much indeed so I thought well okay I
+32:19 should probably give this a try and that
+32:23 was 6 years ago and since then I now
+32:27 meditate for 10 minutes every single
+32:29 night before bed I do a guided
+32:31 meditation because I'm not particularly
+32:33 skilled so I use an app that moves me
+32:35 through that but you can do whatever you
+32:39 how whatever meditation you like that's
+32:41 one example the second example is you
+32:44 can do breathing methods because again
+32:47 you're focused on your breath and what
+32:49 are you not focused on your
+32:53 thoughts and so anything that will allow
+32:57 you to
+32:58 um
+32:60 explore some other Focus maybe it's a
+33:02 body scan where you start at the top of
+33:04 your head or you start at your feet and
+33:05 you work your way up and you just say
+33:07 you know moving through now my neck what
+33:10 Sensations am I feeling now into my
+33:13 shoulders moving down into my chest now
+33:17 I can feel the ends of my fingers am I
+33:20 sensing
+33:21 anything and when you start doing that
+33:24 or any of these types of things the next
+33:26 thing that you remember is your alarm
+33:29 going off in the morning because you got
+33:31 your mind off itself so I would say that
+33:34 that's probably one of the
+33:35 unconventional tips but let me come back
+33:37 to the conventional anything else I've
+33:40 probably missed out or being unclear
+33:42 about the um actually I should probably
+33:44 say one thing in terms of these not
+33:46 they're not tips I don't like the word I
+33:48 know you don't either or hacks or um
+33:51 these are protocols and they're
+33:53 well-informed scientific protocols in
+33:56 all of this discussion today
+33:59 you can get all of these things in place
+34:02 and still have problems with
+34:04 sleep the reason is because you may be
+34:06 suffering from a Sleep Disorder so the
+34:09 analogy would be let's say that I'm your
+34:11 athletic coach and you're a sports
+34:13 Superstar I can perfect everything I can
+34:16 perfect your your diet your supplements
+34:19 we can perfect your Technique we can
+34:22 perfect but if you've got a broken ankle
+34:26 none of those things are going to alter
+34:29 your performance right now you've got to
+34:30 get to a doctor and get that scen to and
+34:33 then we can come back to fine-tuning
+34:35 your performance it's the same with
+34:37 sleep if you've got a sleep disorder
+34:39 such as snoring sleep apnea or insomnia
+34:42 we need to get you to a doctor first and
+34:44 then only after that come back once
+34:46 you're resolved then we can start to
+34:48 optimize that's the only other thing I
+34:50 probably should mention yeah this is all
+34:53 very useful discussion because I think
+34:54 that um of course there will be those
+34:57 folks out there that just like what are
+34:59 they talking about I sleep so well at
+35:01 night you know consider yourself blessed
+35:03 many many people struggle with uh
+35:06 challenges with sleep and I think it's
+35:08 fair to say that sooner or later most
+35:10 everybody experiences some challenges
+35:12 with sleep for whatever reason you look
+35:14 at the statistics that's highly likely
+35:16 in your lifetime you are more than
+35:17 likely to go through either a period of
+35:20 challenging sleep or in fact about of
+35:23 insomnia I'd like to take a brief break
+35:25 and acknowledge our sponsor ag1 AG one
+35:28 is a vitamin mineral probiotic drink
+35:30 that also contains adaptogens and is
+35:32 designed to meet all of your
+35:33 foundational nutritional needs by now
+35:35 I'm sure you've all heard me say that
+35:37 I've been taking ag1 since 2012 and
+35:40 indeed that is true now of course I do
+35:42 consume regular Whole Foods every day I
+35:45 strive to get those Foods mostly from
+35:47 unprocessed or minimally processed
+35:48 sources however I do find it hard to get
+35:51 enough servings of fruits and vegetables
+35:53 each day so with ag1 I ensure that I get
+35:55 enough of the vitamins minerals
+35:57 prebiotics fiber and other things
+35:59 typically found in fruits or vegetables
+36:00 and of course I still make sure to eat
+36:02 fruits and vegetables and in that way
+36:04 provide a sort of insurance that I'm
+36:06 getting enough of what I need in
+36:07 addition the adaptogens and other
+36:09 micronutrients in ag1 really help buffer
+36:11 against stress and ensure that the cells
+36:13 and organs and tissues of my body are
+36:15 getting the things they need people
+36:17 often ask me that if they were going to
+36:18 take Just One supplement what that
+36:20 supplement should be and I always answer
+36:22 ag1 if you'd like to try ag1 you can go
+36:25 to drink a1.com huberman to claim a
+36:28 special offer you'll get five free
+36:29 travel packs plus a year supply of
+36:31 vitamin D3 K2 again that's drink a1.com
+36:36 huberman you talked about alcohol I'm
+36:39 not a consumer of alcohol anymore um nor
+36:42 am I and it's not I it's not because I
+36:44 have anything against it yeah many
+36:45 people do enjoy it and um and know uh
+36:49 we're not calling judgment on on them I
+36:51 mean certainly much of the world enjoys
+36:53 uh alcohol could we talk a little bit
+36:55 more about um aside from demolishing
+36:58 REM sleep um you know do we know that
+37:03 alcohol causes these disruptions in
+37:05 sleep directly meaning by changing the
+37:08 um pattern of release of
+37:09 neurotransmitters like Gaba things of
+37:12 that sort or is this an indirect effect
+37:14 you know is this like through the gut
+37:15 microbiome that then impacts sleep um
+37:19 and the reason I ask is maybe we could
+37:20 get to some more
+37:22 specific uh dos and do not protocols so
+37:26 for instance if somebody wants to have a
+37:28 cocktail how close to sleep can they get
+37:30 and uh not diminish their rapid eye
+37:34 movement sleep too much you know because
+37:36 people are still going to want to drink
+37:38 um and with that said if people do have
+37:42 a couple of drinks and then they they go
+37:44 to sleep is there is there anything they
+37:45 can do prior to sleep to uh try and
+37:48 rescue um their some of their quality
+37:51 sleep great question so in terms of the
+37:54 mechanism it seems actually not to be
+37:56 the alcohol but some of the metabolic
+37:59 byproducts of alcohol we think that
+38:03 perhaps the main culprit may be some of
+38:05 the aldah highs that are the metabolic
+38:08 um separate consequences of alcohol
+38:12 metabolism you make a good point though
+38:15 in terms of the the the dose response
+38:19 timing curve
+38:21 how late or how early do I have to cut
+38:24 myself off from alcohol people have done
+38:26 those studies and they have found that
+38:28 even an afternoon single glass of wine
+38:31 if you measure sleep in the way that we
+38:33 measure it at my center with High
+38:35 Fidelity you can see compromises and
+38:38 impairments I wish I could tell you
+38:41 otherwise I would say that based on that
+38:44 data the principal protocol advice I
+38:48 would have for you is go to the pub in
+38:50 the morning that way by the time you're
+38:52 about to sleep the alcohol is out your
+38:54 system and you could no no I would never
+38:56 as a as a public scientist I would never
+38:59 Advocate necessarily for wanting I'm
+39:00 just kidding you but um that's that's
+39:04 sort of one of the unfortunate
+39:07 consequences there does seem to be an
+39:09 impact to say that there isn't is just
+39:12 me not being truthful about the data but
+39:15 again if
+39:17 you are think about the tradeoff here if
+39:20 you're going out or you're having
+39:22 friends over and you're going to make an
+39:24 incredible evening of memories and
+39:26 you're going to open a favorite bottle
+39:28 of wine and have a couple of glasses of
+39:30 wine is your sleep going to be
+39:31 compromised yes it is but maybe that's
+39:34 worth the tradeoff for that specific
+39:36 night I would just not wish you to and
+39:39 you've spoken a lot and so is our dear
+39:42 friend Peter and
+39:44 others there just doesn't seem to be any
+39:46 safe amount of alcohol um but I would
+39:51 say think about that trade-off simply
+39:53 however don't make it habit that you're
+39:56 doing it you know multiple nights a week
+39:59 or more that would probably be the
+40:01 advice
+40:02 great what about food and sleep um how
+40:07 close to sleep um is it okay to have a
+40:11 meal if you want to optimize your sleep
+40:14 um I I like to eat my final meal
+40:16 somewhere around
+40:19 6:30 p.m. but and I go to sleep
+40:22 somewhere around 8:30 900 p.m. in an
+40:24 Ideal World sometimes I go to sleep a
+40:26 bit later uh sometimes I eat a little
+40:28 bit later it's just you know there's
+40:30 some variability with these but um put
+40:33 differently what is the relationship
+40:34 between food intake and Sleep Quality in
+40:37 terms of timing of food intake and then
+40:40 perhaps we can talk a little bit about
+40:42 um food
+40:43 macronutrients it's very interesting
+40:45 there was somewhat of a Dogma out there
+40:49 that we have to stop eating you know
+40:51 three or 4 hours before bed for optimal
+40:54 sleep if you look at the data the data
+40:56 is quite a spread no pun intended there
+40:59 is there are some people for whom that
+41:01 works very well and if they eat even two
+41:05 hours before bed they just get disrupted
+41:08 in terms of their sleep some of that is
+41:11 about people just feeling too full and
+41:14 not feeling comfortable other aspects
+41:17 are that when you become recumbent when
+41:20 you lie down you have a higher risk of
+41:23 gastric reflux coming back up and
+41:26 therefore you get heartburn and that's
+41:27 pretty miserable and people will
+41:28 describe that too by way of closer
+41:31 proximity of food intake relative to
+41:34 when you're falling asleep nevertheless
+41:37 if you look at the
+41:39 data and I I did a recent very deep dive
+41:42 on this personally myself about 12
+41:44 months ago it's not quite as Extreme as
+41:48 the Dogma makes out if you eat 2 hours
+41:52 before bed on average it doesn't seem to
+41:55 necessarily harm your sleep now that's
+41:57 very different than saying what is best
+41:59 to improve or enhance your sleep but the
+42:02 way these studies were designed it was
+42:03 looking at detriments they then went to
+42:06 90 minutes before sleep onset and even
+42:10 there there didn't seem to be Market
+42:14 impermanence 60 Minutes you started to
+42:16 see maybe some signs but on average the
+42:19 effect size was somewhat weak but then
+42:22 when you get close to sort of 45 minutes
+42:24 or
+42:25 so then things did start to deteriorate
+42:29 I think it depends hugely on your
+42:32 chronotype and also just on your
+42:34 appetite Cadian Rhythm preferences too I
+42:38 am someone who I do not feel very hungry
+42:41 when I first wake up in the morning I
+42:43 don't feel very hungry throughout most
+42:45 of the day and I will onboard most of my
+42:49 calories
+42:50 probably
+42:52 in the hours probably in about a 4H hour
+42:56 period maybe less even 3-hour period and
+43:00 then I will cut myself off about 90
+43:04 minutes before sleep so I classically I
+43:07 would have been considered as you know
+43:10 violating this sleep dogma of of cutting
+43:13 yourself off at least three hours I
+43:15 think it's very personal though just
+43:17 experiment with it you will know the
+43:21 situation um as for macros and specific
+43:24 food
+43:25 components the data is a little bit
+43:28 mixed certainly what we know is that if
+43:30 you're eating a diet that is high in
+43:34 sugar and low in protein your sleep is
+43:41 worse why would that be the case well
+43:44 one of the reasons that we think is that
+43:45 if you onboard sugar it can be somewhat
+43:49 metabolically active and when it becomes
+43:52 metabolically active it can increase
+43:54 your body temperature your core body
+43:56 temperature even just for very subtly
+43:58 but that's enough to disrupt your sleep
+44:00 as we spoke about with
+44:03 temperature but I think in terms
+44:05 of really the you know what would be the
+44:09 ideal macron nutrient and even
+44:13 micronutrient um dietry recommendation
+44:16 that I would have for you I don't think
+44:18 we have enough data yet above and beyond
+44:21 that that statement um yeah yeah I I've
+44:25 experienced um when I eat a very low
+44:28 carbohydrate diet which I've
+44:31 experimented with in the past maybe even
+44:33 even full ketogenic diet for for brief
+44:35 periods of time although I'm an omnivore
+44:37 so I eat meat and eggs and I also eat
+44:39 starches pastas rice Etc um but we know
+44:43 based on beautiful work from for example
+44:46 Chris Palmer from from Harvard Medical
+44:48 School uh who is a guest on this podcast
+44:50 I listen to that it was great podcast
+44:53 yeah Chris is is spectacular and and U
+44:55 has advocated the exploration of
+44:59 ketogenic diets for the treatment of
+45:00 various psychiatric conditions not all
+45:02 but psychiatric conditions and and it
+45:04 seems and he agreed with me on this that
+45:07 when people go on very low starch very
+45:09 low carbohydrate diets that sometimes
+45:12 they can experience a bit of hypomania
+45:14 some people can and challenge this with
+45:17 sleep and um sometimes there are
+45:20 psychiatric reasons why um people stay
+45:24 on those diets anyway and then they have
+45:26 to do other things to encourage their
+45:27 sleep by their pharmacology or
+45:29 supplementation or some combination but
+45:32 I I can say anecdotally for myself if I
+45:34 if I don't eat starches for a extended
+45:38 amount of time a couple of days I find
+45:40 it very hard to get quality sleep as
+45:43 indicated by Sleep trackers um and uh
+45:47 and just uh sleep late latency to fall
+45:50 asleep is longer than it is ETC um so i'
+45:54 I've opted to eat most of my
+45:56 carbohydrates Ates later in the evening
+45:59 um which and violates you know every
+46:01 rule of you know eat your carbs early in
+46:03 the day and and and I think there are
+46:04 some data to support that eating
+46:05 carbohydrates early in the day may
+46:07 actually um have certain benefits for
+46:09 weight maintenance or weight loss so I
+46:11 realized that but those aren't my my
+46:13 goals at the moment weight maintenance
+46:15 yes weight loss no so I think um I
+46:17 certainly feel after eating a dinner
+46:20 that has a bit more starch pasta rice
+46:23 these things of that sort and a little
+46:24 bit lower protein as opposed to the
+46:26 inverse like eating a couple couple of
+46:28 riy steaks and a salad but no starch
+46:31 that um my sleep is substantially better
+46:34 um and I always uh attributed that to
+46:38 the relationship between some of the
+46:39 starches and the
+46:41 tryptophan serotonin pathway yeah there
+46:43 is some data on that with the
+46:45 carbohydrate intake in the evening and
+46:47 of course that that tryptophan and that
+46:50 carbohydrate intake um will contain the
+46:54 precursor ingredients to something else
+46:56 that we've spoken about which is
+46:58 melatonin and so that may actually help
+47:00 healthily boost that melatonin signal
+47:03 and there's a little bit of data on that
+47:04 to supported
+47:06 to we also did a study where we um we
+47:09 were looking at night to night to night
+47:11 sleep and carbohydrate intake the next
+47:14 day and it did seem to support what
+47:16 you're describing in terms of some of
+47:18 the carbohydrate benefits we also found
+47:20 a strange result that was almost the
+47:23 opposite prediction that we made
+47:26 carbohydrate intake in the morning to
+47:28 equally help people wake up and we were
+47:32 a little bit uncertain as to why but
+47:34 we're going to go into more detail the
+47:36 reason that you mentioned
+47:38 the the suggestion of not take on carbs
+47:42 in the evening is in part based on the
+47:45 evidence that your body's ability to
+47:48 dispose of sugar and obviously when
+47:51 you're eating carbohydrate you can have
+47:52 a higher um Spike of sugar now that in
+47:55 part depends on what you're eating with
+47:58 that carbohydrate and also of course the
+48:00 nature of that carbohydrate whether it's
+48:02 simple or whether it's complex whether
+48:04 it's simple sugars versus you know
+48:06 complex more um starchy uh carbohydrate
+48:11 but the idea is that your body even if
+48:13 you were to eat the same amount of
+48:15 carbohydrate in the morning in the
+48:17 afternoon or in the evening same
+48:20 carbohydrate dose and type but your
+48:23 body's ability to dispose of that
+48:25 without having excessive spikes of
+48:27 glucose is worse in the evening better
+48:30 in the morning I.E if you're concerned
+48:33 about your blood sugar um and your
+48:35 metabolic Health maybe that's what you
+48:37 should do I think that that data is
+48:39 unclear on the basis of if you are um
+48:44 glycemic normal meaning that you
+48:46 currently do not have signs of type two
+48:49 two diabetes or you're not pre-diabetic
+48:51 then that may not necessarily be the
+48:53 case and so I think that's why it could
+48:55 be you know beneficial for you and I
+48:57 know that you've um you think deeply
+48:59 about that and and um I've even been
+49:01 tracking blood sugar as well I don't
+49:03 have any signs of that but I'm just
+49:04 fascinated by some of that data and how
+49:06 it interacts with my sleep because I'm a
+49:08 a sleep nerd so I think right now we
+49:11 just don't have plentiful data to
+49:14 recommend a particular sleep quote
+49:16 unquote diet for improved optimization I
+49:19 would say though that we can be a little
+49:22 bit more relaxed about the timing of our
+49:24 food earlier you mentioned C caffeine
+49:28 and caffeine is a topic that we get into
+49:30 into substantial depth in episode three
+49:34 but there and now I uh I will emphasize
+49:38 that caffeine is the most commonly used
+49:41 drug worldwide I think the statistic
+49:43 says that 90 plus perent of adults
+49:47 consume caffeinated
+49:48 beverages every day which is remarkable
+49:51 and a few years back I recall there was
+49:53 an article in The Economist that charted
+49:55 the country's for which the caffeine
+49:58 consumption was highest and way out on
+50:01 the peak Peak peak of was almost uh
+50:05 triple or quadruple what other what the
+50:09 second place country um consumed each
+50:13 day was can you guess the country that
+50:15 consumes the most caffeine could be tea
+50:18 coffee any form I'm going to suggest
+50:19 it's a Scandinavian country no but uh
+50:23 but they're they're up they're up there
+50:24 it was Switzerland now I don't know if
+50:26 that's still the case but apparently the
+50:29 the reason I went I was thinking it was
+50:30 because I've seen the graph I was
+50:32 thinking it was Sweden but Scandinavian
+50:34 and if I have that wrong um certainly
+50:36 someone will put it in the the comments
+50:38 on YouTube I recall the Swiss drink so
+50:41 much caffeine they have uh a lot to
+50:44 think about so I love caffeine I drink
+50:47 black coffee black espresso and Y Bronte
+50:50 um I love Yerba Monte been drinking it
+50:53 since I was a little one um because of
+50:55 the argentines in my family um and I
+50:58 drink it in the early part of the day
+50:60 typically um a couple hours after waking
+51:02 or so I'll have my first um sip of
+51:04 caffeine and then I try to stop drinking
+51:07 caffeine somewhere around noon or 1 p.m.
+51:11 occasionally I'll have a shot or two of
+51:12 a espresso in the early afternoon if
+51:14 there's important work to be done and I
+51:16 need to do that but I I've noticed that
+51:19 even that can alter my sleep in ways
+51:21 that that I don't like but the afternoon
+51:23 coffee for some reason tastes so much
+51:25 better than the morning coffee for me I
+51:27 don't know what it is so it's coffee
+51:28 year bate packed early into the day and
+51:31 a lot of it for me yeah I have a high
+51:34 tolerance for it um but then I let it
+51:37 taper is
+51:39 that an optimal Contour of caffeine
+51:42 intake um would Zero caffeine be better
+51:45 if someone's just really committed to
+51:46 sleep and they don't like caffeine would
+51:48 zero be better than any and what about
+51:51 that afternoon coffee or tea containing
+51:55 caffeine I mean how disruptive is it for
+51:57 sleep so the profile that you describe
+52:01 which is high peak early on and first
+52:03 thing when you wake up and then tapering
+52:05 off nicely down into the sort of early
+52:08 afternoon ideal that sounds great to me
+52:12 as for that afternoon coffee it really
+52:15 depends again on when you are expecting
+52:17 to go to sleep now for someone like you
+52:20 I would say I would love to look at
+52:23 abstaining from that or just switching
+52:25 it out to if you're using you know these
+52:27 pods or however you're Brewing it let's
+52:29 just switch it out and do an experiment
+52:32 for two weeks and we will look to see
+52:35 how much is that afternoon coffee really
+52:38 impacting your sleep and will track your
+52:40 sleep with some degree of High Fidelity
+52:42 with a
+52:43 wearable and let's test that hypothesis
+52:47 because you go to sleep quite early you
+52:48 are an early bird maybe bordering on an
+52:52 extreme um early bird and we'll speak
+52:55 about um or we have spoken about those
+52:58 different flavors of
+53:01 chronotype I would prefer you not to be
+53:05 having that caffeine in the afternoon
+53:08 based on how early you go to sleep and I
+53:11 mention that preference because of what
+53:14 you described regarding your sleep
+53:17 maintenance insomnia one of the issues
+53:20 with caffeine is that not only can it
+53:22 make it more difficult for you to fall
+53:24 asleep which you don't have in part
+53:26 because if you're waking up quite
+53:28 frequently throughout the night and
+53:30 struggling to get back to sleep you're
+53:31 going to be carrying a sleep debt into
+53:34 every night and that debt continues to
+53:37 grow and it's almost like compounding
+53:38 interest on a loan so you will not have
+53:40 a problem falling asleep in fact
+53:43 sometimes the speed with which people
+53:45 fall asleep and some of these uh sleep
+53:47 trackers will almost penalize you for
+53:50 falling asleep too quickly is because in
+53:53 sleep science and clinical sleep
+53:55 medicine if your it should take you
+53:57 somewhere you know healthy sleep onset
+54:00 you know 5 to 15 20 minutes but if you
+54:06 put your head on the pillow and you turn
+54:08 off the light and within a minute or so
+54:11 you're dead to the world and you're gone
+54:13 I'm exactly I'm worried that you're a
+54:16 carrying a sleep dead now not
+54:17 necessarily but I'm I would like to
+54:19 explore it um with you and then I would
+54:22 say even if you can fall asleep
+54:25 fine this factor of waking up in the
+54:28 middle of the night is also related to
+54:31 caffeine why because caffeine not only
+54:33 can make it harder to fall asleep not
+54:35 your problem but it keeps you out of
+54:38 that deep deep sleep and it puts you
+54:41 into a more shallow state of nonrapid ey
+54:44 movement sleep and when you are in this
+54:47 shallow State it's a easier for you to
+54:50 be woken up but be and I think more of
+54:54 the problem it's hard harder for you to
+54:57 fall back asleep because your brain
+54:60 doesn't necessarily want to go back down
+55:02 into that deep sleep and nor has it come
+55:04 up out of that deep sleep so you're not
+55:07 in that wonderful glorious thick
+55:09 triy sort of sleepy State when you wake
+55:12 up you go to the restroom you come back
+55:14 and you just know this is going to be
+55:16 great I'm as as long as I can fumble my
+55:19 way back to my mattress I'm going to be
+55:21 asleep within another two minutes going
+55:22 back to it whereas for you you probably
+55:24 wake up and you feel pretty Wide Awake I
+55:27 would like to see what happens when we
+55:28 negate that afternoon coffee on the
+55:31 frequency and the duration of those
+55:33 middle of the night Awakenings for you
+55:36 yeah I'm definitely making the effort to
+55:38 avoid caffeine intake in the afternoon
+55:40 and I think um already starting to see
+55:42 some of the positive benefits of doing
+55:44 that great as evidenced by the days that
+55:46 I consume caffeine in the afternoon and
+55:49 experience the the deficits it's a real
+55:51 thing and I I believe you've um about
+55:54 the numbers uh on a different podcast
+55:57 previously could talk a little bit about
+55:58 the metabolism of caffeine and um and
+56:01 maybe even some of the variations that
+56:03 exist between people in terms of the
+56:05 metabolic U regulation of caffeine so
+56:08 how long let's say uh drink a standard
+56:10 cup of coffee or a cuple of espresso and
+56:12 it has a gosh I don't know 150
+56:14 milligrams of caffeine is that 200 could
+56:17 150 200 let's say 200 because certainly
+56:21 uh you know a barista these days is
+56:23 going to draw a a beverage over index
+56:26 yeah so let's say 200 milligrams and and
+56:28 somebody consumes that after lunch at uh
+56:31 100 p.m. and their bedtime is let's
+56:34 let's make them more conventional than I
+56:37 uh somewhere between 10: and 11: p.m.
+56:40 yeah okay so they're they're about 10 9
+56:43 to 10 hours out from their bedtime
+56:45 they're having a nice strong quote
+56:46 unquote nice strong cup of coffee after
+56:48 lunch um what what does that look like
+56:52 in terms of their biochemistry and and
+56:54 impact on sleep so caffeine has
+56:57 something that we call a halflife of
+56:59 about 5 to 6 hours meaning that after 5
+57:02 to 6 hours about 50% of that caffeine is
+57:06 still circulating in your bloodstream
+57:08 and thus your brain that means that
+57:10 caffeine has a quarter life of somewhere
+57:13 between 10 to 12 hours now this is on
+57:17 average and we'll come back to
+57:19 variations but think of it this way if
+57:22 you're taking a cup of coffee like you
+57:24 described there at midday and then
+57:26 you're going to bed at let's say 11: or
+57:30 midnight that would be the equivalent
+57:33 based on what I've just told you the
+57:34 quarter life of getting yourself into
+57:37 bed and just before you took yourself
+57:39 into bed you Swig a quarter of a cup of
+57:41 coffee and you H for a good night of
+57:43 sleep and the chances are that it it may
+57:45 not happen now again that's a little bit
+57:48 sort of hyperbolic as a as a statement
+57:51 but just try to conceptualize it in that
+57:54 way you would never think about taking
+57:56 off on you know a last quarter cup of
+57:59 coffee just before you put your eye mask
+58:02 on no but I have some friends and um
+58:05 somebody actually who works with the
+58:07 podcast team and we'll go out to dinner
+58:08 as a team when we're on the road and
+58:10 he'll order like a big coffee right
+58:13 after a 900 p.m. dinner and I was just
+58:16 like can you sleep on like oh yeah no
+58:17 problem and that no problem is in part
+58:21 this I don't have an issue with falling
+58:22 asleep but if we were to based on the
+58:25 data map there electrical brain activity
+58:28 you would be able to see this reduction
+58:31 in the deep non-rm sleep and it can
+58:35 reduce it if you look at the data
+58:37 somewhere between 15 to 20% now for me
+58:41 to reduce your deep sleep by 15 to 20% I
+58:46 would probably have to age you by about
+58:48 20 to 22 years or you could just do it
+58:52 every night with a late night coffee
+58:54 should you should you wish so again I've
+58:58 and maybe we'll speak about this in in
+59:00 later episodes I have changed my mind on
+59:03 caffeine I think morning caffeine use or
+59:05 coffee I should say being more specific
+59:08 is fine because I think there are health
+59:10 benefits and we can go into in
+59:12 subsequent episodes why coffee and the
+59:15 coffee be in itself can provide those
+59:17 benefits so I've become a little bit
+59:19 more bullish on morning
+59:22 caffeine but evening caffeine I just
+59:26 think it's the data is just not
+59:27 supportive even if you are and there are
+59:30 variations and you were very um astute
+59:32 in your question some people I said on
+59:35 average caffeine has a half life of
+59:38 about 5 to six hours for some people
+59:40 it's quicker and for other people it's
+59:43 slower why is that it's based on a gene
+59:46 and we know the gene it's a gene that is
+59:49 part of a set of liver enzymes and the
+59:51 gene is called the
+59:53 cyp1 A2 Gene
+59:57 and there are variations in that Gene
+59:59 what we call polymorphisms and you can
+60:01 do these genetic tests that you can buy
+60:03 these kits and they all probably tell
+60:04 you which you are are you sensitive or
+60:07 you're not sensitive you probably
+60:08 already know and so some people will not
+60:12 be as sensitive and therefore they can
+60:15 have a more compressed time frame of a
+60:17 halflife because it's moving out of
+60:19 their system in a quicker manner so
+60:22 again I'm not trying to be skir
+60:23 mongering I think you can have coffeee
+60:25 in the morning and you'll be just fine
+60:28 that late night coffee I would I would
+60:31 like to see you obviate that if you are
+60:33 someone who's doing it and the afternoon
+60:35 coffee sounds like a you know maybe only
+60:37 every once in a while and try and make
+60:39 it mostly decaf or decaf for that matter
+60:42 if it's really just for the taste yeah
+60:43 if it's just for the taste go decaf if
+60:45 it's not I understand that in some ways
+60:48 what I'm talking about is the ideal
+60:50 world and drum roll it turns out that
+60:52 most of us don't live in that we live in
+60:54 this thing called the real world
+60:56 and so if you are facing a circumstance
+60:58 where if you're under pressure at work
+61:00 or if you're high performing athlete and
+61:02 this is it this is the event this is you
+61:05 it's all in a think understand that you
+61:08 you are going to sacrifice some sleep at
+61:09 night but maybe that sacrifice is well
+61:11 worth it so again I'm very open-minded
+61:13 I'm not trying to be um simply you know
+61:17 too rigid with this I want to take a
+61:20 brief break and acknowledge our sponsor
+61:21 insid tracker insid tracker is a
+61:24 personalized nutrition platform that
+61:25 analyzes data from your blood and DNA to
+61:28 help you better understand your body and
+61:29 help you reach your health goals now
+61:31 I've long been a believer in getting
+61:33 regular blood work done for the simple
+61:34 reason that many of the factors that
+61:36 impact your immediate and long-term
+61:37 Health can only be analyzed from a
+61:39 quality blood test the problem with a
+61:41 lot of blood tests out there however is
+61:43 that you get information back about
+61:44 metabolic factors hormones Etc but you
+61:47 don't know what to do with that
+61:48 information with inside tracker they
+61:50 make it very easy to understand your
+61:51 results and they also point you to
+61:53 specific directives that you can follow
+61:54 in the realm of nutrition exercise
+61:57 supplementation even prescription drugs
+61:59 that can help bring the levels back into
+62:00 the ranges that are optimal for you
+62:02 insid tracker also offers insid Tracker
+62:04 Pro which enables coaches and health
+62:06 professionals to provide premium and
+62:08 personalized Services by leveraging
+62:10 inside trackers analysis and
+62:11 recommendations with their clients if
+62:13 you'd like to try insid tracker you can
+62:15 go to insid tracker.com huberman to get
+62:18 20% off any of insid trackers plans
+62:20 again that's insidetracker tocom
+62:23 huberman so you've talked about alcohol
+62:26 and its effects on sleep you've talked
+62:28 about caffeine its effects on sleep and
+62:30 we talked about food and its effects on
+62:32 sleep what about THC and
+62:36 CBD sometimes referred to more uh
+62:38 generally as cannabis and you know it's
+62:40 interesting you know gosh when I was
+62:42 growing up um you
+62:45 know cannabis was illegal um nowadays
+62:48 it's um either legal or tolerated or
+62:53 decriminalized in many places not all
+62:55 but I I would would say there's been a
+62:57 um a a tide shift in terms of um
+63:01 cannabis meaning that many
+63:04 people consume cannabis who are um
+63:07 consuming it legally and consume it for
+63:10 a lot of reasons that other people
+63:13 consume alcohol in you know a sedative
+63:15 effect a slight hypnotic effect I mean
+63:17 you know the actual definition of what
+63:19 these drugs do it goes by certain terms
+63:21 in the psychiatric literature of course
+63:23 but but in order to quote unquote mellow
+63:25 out to feel more relx to reduce their
+63:27 anxiety um it's it's far and away
+63:29 different than when I was growing up
+63:31 where I me you would get into a lot of
+63:33 trouble uh if you were caught um smoking
+63:36 a joint or um taking a bong rip in the
+63:39 middle of the day but not and I realize
+63:41 most people aren't doing that at work I
+63:43 guess it depends on where you work um
+63:45 but it you know Edibles tinctures I mean
+63:49 the the consumption of THC and CBD is is
+63:52 quite um quite robust in a lot of places
+63:55 so um with all the issues of legality
+63:58 and the fact that people who young
+63:60 people um should not be consuming them
+64:02 me people 18 and younger not just for
+64:05 legal reasons but the brain is still
+64:06 developing um what is the story with THC
+64:11 CBD cannabis edibl smoked uh tinctures
+64:15 on sleep
+64:17 specifically it's very interesting if
+64:19 you look firstly at the motivational
+64:21 reasons why people use
+64:24 cannabis based on
+64:27 the published study somewhere in the top
+64:30 two
+64:31 reasons sleep to fall and stay asleep
+64:35 fall asleep and stay asleep obviously
+64:36 usually the principle first reason is
+64:38 just to get high and have the experience
+64:40 and the pleasure of being high if that's
+64:43 what sort of floats your um floats your
+64:45 train floats your train but certainly
+64:47 it's you know sleep um as and what we
+64:50 call a hypnotic to put you asleep from
+64:52 um the Greek derivative of the God for
+64:54 for sleep that is high among the reasons
+64:58 that people will
+64:60 use we currently don't recommend it and
+65:03 here is why certainly THC helps you fall
+65:07 asleep
+65:08 faster very clear in the data the
+65:11 problem is that first you start to
+65:14 develop a tolerance and to get that same
+65:16 sleep onset benefit you need to get use
+65:20 I should say a higher dose so you start
+65:23 to develop dependency and your dose
+65:25 regimen starts to
+65:26 increase the second issue with THC is
+65:30 that it's very good at blocking your
+65:32 dream sleep your REM sleep in fact many
+65:35 people when they come and they tell me
+65:37 look I was a heavy cannabis user even a
+65:39 light cannabis user for some time and
+65:41 then I stopped using and one of the
+65:44 strangest things happened to me I just
+65:46 started to have the most wild Vivid
+65:50 crazy dreams and I didn't know what was
+65:53 going on and it's a very simple
+65:55 explanation as you've been using your
+65:58 brain has been compromised in the amount
+66:01 of REM sleep it's been getting and
+66:04 you've been building up chronically a
+66:06 REM sleep debt and your brain is smart
+66:10 in the sense that it does try to clock
+66:14 to some degree a counter of how much REM
+66:17 sleep you've lost and many people will
+66:19 say yeah I don't really remember my
+66:21 dreams when I'm using but when they stop
+66:24 the brain finally because it's been
+66:25 cleansed of the thing that's the
+66:27 roadblock to REM sleep not only did they
+66:30 go back to having the normal amount of
+66:33 REM sleep that people would have they
+66:35 have that plus they have what we call a
+66:37 REM sleep rebound which is even more and
+66:40 more intense REM sleep which leads to
+66:43 more intense dreaming so it's a very I
+66:47 suspect there's a lot of people who've
+66:48 had that experience listening if they
+66:50 have been users and they've stopped so
+66:52 that's the second reason we don't
+66:54 Advocate it the third third reason is
+66:57 that when you stop using you also go or
+67:01 go through a very vicious insomnia
+67:04 withdrawal syndrome often many people
+67:06 will do now that depends on you know how
+67:09 much you've been using for how long
+67:10 you've been
+67:11 using if you look at the data and by the
+67:14 way part of the um clinical diagnostic
+67:18 the psychiatric diagnostic um
+67:20 description of cannabis withdrawal is
+67:24 insomnia that's how reliable this
+67:27 insomnia problem is when you come off
+67:30 cannabis and if you look at the data the
+67:33 one of the main reasons that people
+67:36 relapse and start using cannabis again
+67:39 even though they don't want to is
+67:41 because they can't deal with the
+67:43 insomnia that withdrawal has given them
+67:46 so you don't want to get into that
+67:47 vicious
+67:49 cycle should you wish again it's your
+67:52 choice um so THC I think is not to be
+67:57 advised right now CBD is interesting I
+68:02 don't think there's enough data yet for
+68:03 us to have a very strong opinion but I
+68:05 can at least offer mine the data so far
+68:09 is a little bit mixed in what we call
+68:11 the effect size in other words how
+68:13 reliable and how powerful is the benefit
+68:15 of CBD on sleep but it does seem to have
+68:18 some
+68:20 benefit what's interesting is that it
+68:22 doesn't seem to have the detriments that
+68:24 I just described for or
+68:27 THC you've got to be looking at the data
+68:30 a little bit careful with
+68:32 CBD it has what's called a u-shape
+68:35 function to it which is that if you're
+68:38 taking too little and again I really I'm
+68:42 so mindful of not trying to be okay here
+68:44 are the numbers but if you look at them
+68:47 I would say you know kind of cross your
+68:50 eyes squint your eyes maybe less than 25
+68:54 migr you run into the danger of CBD
+68:58 being wake
+68:60 promoting rather than sleep promoting
+69:02 but once you get past if you look is 50
+69:06 milligrams and above then you start to
+69:09 go in the opposite direction where it
+69:10 seems to be sleep
+69:12 promoting and I mention that just
+69:14 because at least here in the United
+69:17 States and in many places in the
+69:19 world that industry is not regulated so
+69:22 it may say 50 milligrams on the bottle
+69:25 you don't really know now some of those
+69:28 companies will have what's called
+69:30 third-party Laboratory Testing where
+69:32 they'll send it out and you can scan a
+69:33 qri code and you can look at an
+69:35 independent laboratory that tested it
+69:37 and show you the p p uh purity of it so
+69:39 that may be one way to
+69:41 go so CBD I think has some favorable
+69:45 evidence right now if that's the case
+69:48 let's just assume that you and I speak
+69:50 in another five years time and there's
+69:51 really good data now for this what could
+69:54 be the mechanisms I think there's at
+69:58 least there's probably at least two
+69:60 maybe three mechanisms the first is an
+70:03 indirect mechanism CBD has been
+70:06 demonstrated very nicely in some
+70:07 fantastic studies to be an
+70:10 anotic which is a fancy term for saying
+70:13 it reduces down your anxiety and earlier
+70:16 you and I discussed that anxiety and
+70:18 stress is one of the things that will
+70:21 keep you awake so indirectly it removes
+70:25 this kind of gate that is preventing you
+70:28 from moving down the Royal Road of sleep
+70:31 and it opens back up the gate because
+70:33 it's remove that gate mechanism which is
+70:36 high anxiety and by way of being an
+70:39 anxiolytic IT soften that anxiety and
+70:41 it's easier for you to fall asleep I
+70:43 think that's probably the principal
+70:45 mechanistic bet I would have right now
+70:48 another indirect
+70:49 mechanism if you look at some of the
+70:51 studies in rats and we do um human work
+70:54 at my sleep center so we don't do animal
+70:56 studies but if you look at the data in
+70:58 the
+70:59 rats CBD can be
+71:03 hypothermic which means that it drops
+71:05 your core body temperature and just as
+71:07 we spoke about in earlier in this
+71:09 episode you need to drop your body
+71:10 temperature to get to sleep so I think
+71:12 that's the second reason I think the
+71:14 third reason is that it could have a
+71:16 direct sleep promoting
+71:19 mechanism I think it's unclear right now
+71:21 exactly how it's interacting with the
+71:23 Sleep Machinery of the brain we've got
+71:25 some hypotheses the danger is again it's
+71:28 just not a well-regulated substance so I
+71:30 am actually just um full disclosure I'm
+71:33 working with a company in the United
+71:35 Kingdom uh in collaboration with um
+71:39 King's College and The Institute of
+71:41 Psychiatry there to see if we can create
+71:44 an analog a clean analog of CBD but I
+71:48 think the potential upside of it not
+71:50 just for sleep but for a number of
+71:52 different psychiatric conditions like
+71:55 anxiety
+71:56 um could be beneficial so I would say
+71:59 that that's right now the the sort of
+72:01 the skinny on THC and and CBD okay so
+72:04 just to make sure that I have the basic
+72:07 list of sleep hygiene factors correct I
+72:12 have regularity is King yep light and
+72:17 dark meaning that one should optimize or
+72:20 at least seek to optimize their exposure
+72:22 to light in the morning and throughout
+72:25 the day and in the evening to make
+72:26 things dim and dark yes temperature and
+72:31 there you have a a little um it's not a
+72:33 montra but what is it it's a warm up to
+72:36 cool down to fall asleep and then it's
+72:40 stay cool like Fonzi stay cool to stay
+72:45 asleep and then warm up to wake up yep
+72:48 and we will come on to that I think in a
+72:49 little while again then there's walk it
+72:51 out which is if I understand correctly
+72:53 if you're trying to fall asleep or fall
+72:55 back asleep and it's taking you longer
+72:57 than about 20 25 minutes you should just
+72:59 get out of bed and go elsewhere in the
+73:01 house do something else maybe even lie
+73:03 down on a different surface in the house
+73:05 to try and see if you can sleep there
+73:07 but don't stay in bed don't create a
+73:08 parir Association of wakefulness and
+73:10 your bed because that can lead to
+73:12 problems in subsequent nights yeah and I
+73:14 would only say that try to resist if you
+73:17 can if you really want your bedroom to
+73:19 be the place where you now become
+73:20 consistently asleep try not to start
+73:23 sleeping in some other location
+73:25 consistently because then all of a
+73:27 sudden you bond that with good sleep and
+73:29 you unbuckle this notion that we're
+73:32 trying to relearn which is know your
+73:35 bedroom is the place of sleep so it's
+73:38 fine to go elsewhere try to stay awake
+73:40 and force yourself to stay awake until
+73:42 you are absolutely sleepy then go back
+73:44 to bed okay and then we discussed
+73:47 alcohol food caffeine and THC CBD AKA
+73:53 cannabis and with respect to alcohol
+73:55 it's clear that none is best if you're
+73:58 going to have
+73:60 some uh you don't want to drink too
+74:02 early in the day but you don't want to
+74:03 drink too much or too close to bedtime
+74:05 because it can disrupt rapid eye
+74:06 movement sleep food uh seems that
+74:09 creating some sort of buffer between the
+74:11 uh your last bite of food and uh your to
+74:13 bedtime by anyway somewhere between you
+74:16 know maybe 2 three hours but for some
+74:18 people it'll be more like 90 minutes and
+74:20 of course that's going to depend on the
+74:21 size of the meal Etc but eating a big
+74:24 meal and then going straight to bed
+74:25 probably not a good
+74:27 idea caffeine has this long halflife so
+74:31 if you're going to indulge which I
+74:33 do do so early in the
+74:35 day beware the afternoon caffeine yeah
+74:39 do the hubman tapa is what I'm going to
+74:41 call it right now which is not
+74:43 interpretive dense it's simply the
+74:44 caffeine tape and then um THC CBD uh
+74:48 does nothing good for your sleep
+74:50 architecture although some people have
+74:52 the uh impression that it is good for
+74:54 their sleep because it makes it easier
+74:55 for them to fall asleep but what they
+74:57 are unaware of is that it is disrupting
+74:59 the quality and architecture of the
+75:02 different stages of sleep in ways that
+75:04 are not serving people well that seems
+75:07 to be the case for THC and I think CBD
+75:09 you
+75:10 know has promise and research must try
+75:14 harder including my own and you um very
+75:18 uh kindly emphasize that you're not
+75:20 telling people what to do they just
+75:22 should know what they're doing so that
+75:23 they can make uh changes uh if they so
+75:26 choose that's right I would always say
+75:28 that um I'm not trying to be a medical
+75:30 doctor any advice that I give is simply
+75:33 scientifically descriptive advice it's
+75:35 not medically prescriptive nor lifestyle
+75:38 prescriptive advice I'm smiling because
+75:40 what I always say is um I'm a scientist
+75:42 not a physician so I don't prescribe
+75:45 anything but I profess lots of things so
+75:48 or as my good friend who's a musician
+75:50 Tim Armstrong says I'm not a cop that's
+75:52 right so so do what you want um
+75:56 okay what a wonderful list to leap off
+75:60 into the unconventional and more
+76:03 advanced tools for Sleep enhancement so
+76:06 um let's go there so I think many people
+76:10 may have heard of some of the
+76:11 conventional but what about the
+76:13 unconventional I would probably offer
+76:16 five or six the first one I would say is
+76:19 that if you are struggling with sleep
+76:21 and you have had a bad night of sleep
+76:24 the first first recommendation is do
+76:28 nothing and what I mean by that is if
+76:30 you've had a bad night of sleep you're
+76:32 awake for 3 hours do not sleep in any
+76:36 later into the morning do not go to bed
+76:40 any
+76:41 earlier do not increase your caffeine
+76:44 intake to try to offset it and do not
+76:48 nap during the day why am I telling you
+76:50 those
+76:51 things if you wake up later that
+76:54 following morning
+76:56 your adenosine clock that we spoking
+76:58 about this building up of sleepiness
+77:01 that happens when we wake up is going to
+77:03 start later in the day so when it comes
+77:06 time for you to fall asleep at what
+77:09 would then be the next night at your
+77:11 normal time you're not going to feel as
+77:14 sleepy why because you woke up that much
+77:16 later and you're setting yourself up for
+77:18 failure again equally don't go to bed
+77:22 any earlier if you have become a
+77:25 customed and your brain has and your
+77:27 Cadian clock has become accustomed to
+77:28 going to bed at a certain time and
+77:30 hopefully you're doing it regularly then
+77:32 getting into bed two or 3 hours early
+77:34 has the danger it's not a certainty but
+77:36 a danger of you then getting into bed
+77:39 and thinking well I'm I know I had a bad
+77:41 night of sleep last night but I still
+77:43 can't fall asleep straight away so now
+77:45 you're spending another 90 minutes in
+77:47 bed at the beginning because you've gone
+77:49 to bed 90 minutes earlier thinking it's
+77:51 a good idea to compensate don't do that
+77:53 either hold out even if you do feel
+77:56 tired my recommendation would be after
+77:58 that bad night of sleep hold out for as
+78:01 long as you can as close to your natural
+78:04 bedtime as possible then go to sleep and
+78:07 you'll give yourself highest chance of
+78:08 success don't over caffeinate that's the
+78:11 obvious one follow the beautiful hubman
+78:13 taper and then obviously try not to
+78:16 compensate with a nap why because that
+78:19 nap as happens when we sleep is going to
+78:23 remove some of that sleepiness that pene
+78:26 and once again you get into bed and
+78:28 you're not as sleepy as you would
+78:29 naturally be so you again go through a
+78:32 bad night cuz you're struggling to sleep
+78:34 or you wake up and you can't get back
+78:36 because you've got less weight of
+78:38 sleepiness on your shoulders due to the
+78:41 nap that happened earlier so I know it's
+78:43 hard but I would say when the alarm goes
+78:46 off after a bad night you just think I
+78:48 do not want to get up it's been such a
+78:50 rough night I know it's a shortterm gain
+78:54 but trust me it's a long-term loss
+78:57 because you're going to then just get
+78:58 into this vicious cycle so that's the
+79:00 first unconventional tip the can I just
+79:03 pause you for a second I I'm a little
+79:04 wide-eyed over here because
+79:07 um I did not know any of that typically
+79:10 if I get a poor night sleep I'll do
+79:12 whatever I can to recover that sleep um
+79:14 take a nap I'll do you know I'll adjust
+79:16 my to bedtime the next evening um so I
+79:20 hope everyone is paying uh careful
+79:23 attention to what Matt just said I mean
+79:25 the that's a important list because I
+79:28 think one of the very common things is
+79:30 for people to just not get a great
+79:31 night's sleep and I think most people
+79:32 think okay I'll drink a little more
+79:34 caffeine I will um go to bed a little
+79:36 earlier tonight you know maybe catch a
+79:39 nap in the afternoon this kind of thing
+79:41 um and I would have thought that too and
+79:43 maybe even suggested that and if you
+79:45 listen to the first episode and where we
+79:47 you know I list in a doomsday manner the
+79:49 things that can happen by way of a short
+79:51 night you you would think that that's
+79:53 what I would then recommend but it was
+79:55 imprinted On Me by um a wonderful sleep
+79:57 clinician U Michael palis um who sort of
+79:60 described some of these features and
+80:01 exactly the reasons sort of underlying
+80:03 them and I think I've just tried to bake
+80:05 that out into a formula that makes sense
+80:08 again it's not about the rule it's about
+80:10 explaining it because when you explain
+80:12 it at first it sounds contradictory and
+80:15 paradoxical when you understand it it
+80:17 hopefully sounds logical and actionable
+80:20 um so that would be the first suggestion
+80:23 could I just sorry interrupt again my
+80:25 audience hates when I interrupt but I'm
+80:27 doing it on their behalf because because
+80:29 because I I like to think that there's
+80:31 um some value in some of at least what
+80:34 you say in response um I saw a really uh
+80:37 terrific post from Dr Ronda Patrick um
+80:41 who we both know and admire um for her
+80:44 public education work public health
+80:46 education work and she described a study
+80:49 whereby if people are I think it was
+80:51 slightly sleep deprived Maybe by a few
+80:53 hours that some of the uh disruption to
+80:56 morning blood glucose regulation that is
+80:58 known to accompany partial sleep
+81:00 deprivation and certainly complete sleep
+81:02 deprivation but um in this case partial
+81:05 sleep deprivation could be offset by
+81:07 still exercising in the morning that's
+81:09 right um which frankly I have to say if
+81:12 I haven't slept that well then you know
+81:14 normally I'm like H maybe today's the
+81:16 day I don't exercise but now having
+81:18 heard that information I make it a point
+81:20 to still exercise um sometimes with a
+81:23 little bit less intensity yeah um
+81:26 because I don't want to be completely
+81:27 exhausted in the afternoon um and and go
+81:30 to sleep at you know 4 p.m. or something
+81:32 really disrupt my schedule but I thought
+81:34 that was really interesting because it's
+81:36 it's a it's a sort of um partial
+81:38 inoculation of of the blood glucose
+81:40 disruption caused by uh sleep
+81:42 deprivation I I'm so glad you brought it
+81:44 up it's a fantastic study and I um Rond
+81:47 and I um I think even tried to discuss
+81:51 it some years ago on a show but I like
+81:54 it because it does offer some degree of
+81:56 actionable Hope and a
+81:60 strategy blood sugar absolutely critical
+82:03 it is very sensitive to sleep when you
+82:06 don't get enough it goes in bad
+82:09 directions you used a very specific word
+82:12 cleverly so that word was
+82:15 partially at first you hear or read that
+82:18 study and Ronda was never suggesting
+82:20 this too I'm not saying that you think
+82:23 well if it offsets blood sugar and the
+82:26 city was saying exercise can nullify a
+82:30 lack of
+82:31 sleep you conflate that single outcome
+82:35 benefit with the idea that well but
+82:38 maybe it doesn't actually re or does it
+82:42 compensate for the deficits in immune
+82:44 function or
+82:46 cardiovascular disease concerns or my
+82:49 hormonal health or my learning in memory
+82:51 or my emotional and brain health maybe
+82:54 it does but maybe it doesn't so I think
+82:56 I would always just caution people to
+82:58 saying when you hear a study like that
+83:00 it's very natural to think oh that must
+83:03 mean that it translates to everything
+83:05 else in my body and everything else in
+83:07 my brain it may but it also may not
+83:11 be terrific so if you don't sleep that
+83:14 well do your best to still get some
+83:16 exercise but just be mindful of the um
+83:19 the fact that you know in the winter
+83:20 months especially that might if you go
+83:22 too hard in the gym or on a run you
+83:24 might be a little bit immune compromised
+83:27 just be mindful of the fact that you're
+83:29 you're a more vulnerable being when
+83:31 you're sleep deprived and that but that
+83:33 exercise can help adjust things in the
+83:35 right direction and if it's early in the
+83:36 day um presumably that's not going to
+83:39 disrupt your the proper bedtime and if
+83:42 it's later in the day I suppose as long
+83:44 as you don't need caffeine in order to
+83:46 uh to do that exercise and or um if
+83:50 you're familiar with exercising later in
+83:53 the day fine I you know I find if I
+83:56 exercise like I'm not one of these
+83:57 people think can go for a run at you
+83:59 know 7:00 at night and then just shower
+84:01 you're a morning type because I'm a
+84:02 morning type other people can okay we'll
+84:04 get into exercise a bit more in a later
+84:06 episode um we'll be sure to do that but
+84:08 nonetheless I just rais that now um so
+84:12 what are some of the other
+84:13 unconventional protocols for sleep so I
+84:16 think other suggestions I would have
+84:18 after do nothing would be try to think
+84:22 about limiting your time embed if you
+84:25 are struggling with sleep this is
+84:27 something that is used in the probably
+84:30 the most well validated psychological
+84:34 intervention for insomnia and it's
+84:36 called cognitive behavioral therapy for
+84:39 insomnia or cbti for short what happens
+84:42 is that you work with a clinician they
+84:45 interview you they assess all of the
+84:47 reasons that you may not be sleeping and
+84:49 then they create from the toolbox of
+84:51 many different options a bespoke
+84:53 tailored sort of saval R soup
+84:55 prescription for you for your treatment
+84:58 if you look at the studies of that
+85:00 collection of different tools in the
+85:02 cbti Box for intervention of insomnia
+85:06 and you ask of all of those which seems
+85:09 to carry the greatest impact on insomnia
+85:12 which has the greatest sort of
+85:14 Gravitas it seems to be this thing that
+85:16 we call bedtime rescheduling it used to
+85:20 be known as sleep restriction therapy
+85:22 but obviously if you come to to mean you
+85:25 say look I'm not sleeping very well I've
+85:27 got insomnia I say I understand and I've
+85:31 got a treatment for you it's called
+85:32 Sleep restriction therapy and you say no
+85:34 no no you didn't understand it I I'm not
+85:36 getting enough
+85:37 sleep but it's not quite that here's how
+85:40 it works if you are spending so much
+85:43 time in bed too much time in bed you are
+85:47 not forcing your brain to be
+85:49 efficient and by way of constraining
+85:52 your sleep window even to let's say five
+85:56 hours a night to begin with i Brute
+85:59 Force ruthless efficiency from your
+86:02 sleeping brain after several days so
+86:05 another analogy would be let's say
+86:06 you're trying to make a nice thin crust
+86:08 of of pizza base and you put the dough
+86:11 on the table and you start rolling it
+86:13 out if you roll it too thin it starts to
+86:16 get gaps and holes in it why because
+86:19 you've spread it out too far and you've
+86:22 started to create these absences
+86:25 that's the same thing that happens and
+86:27 it's very natural as an insomnia patient
+86:29 you would say I'm just not getting
+86:30 enough sleep so I'm going to start
+86:31 spending more time in bed it's the very
+86:34 worst idea another way would be to say
+86:37 look I go to the gym and I you know
+86:39 spend about an hour and a half working
+86:40 out but if I were to videotape you a lot
+86:43 of people are doing the I think you've
+86:45 I've coed as your phrase but um the 11th
+86:47 rep where people you know do the 10 reps
+86:50 and then all of a sudden there's the
+86:51 selfie or there's the social media oh
+86:54 yeah the texting they finish the lastup
+86:56 put down and then straight away on the
+86:57 TT and if you look they're only working
+87:00 out for about let's say 45 minutes and
+87:04 the other is wasted so what if the next
+87:06 day you came to the gym and I said look
+87:09 I'm sorry and there's some big bouncer
+87:10 guys at the door um you are only allowed
+87:13 to work out for 40 minutes and then
+87:15 we're going to eject you and the first
+87:17 day you go back and you do the same
+87:19 thing and then you've only got through
+87:22 30% of your workout so you get booted
+87:25 the next day you come back in you do a
+87:26 little bit more and you get booted again
+87:28 after about five or six days you you've
+87:30 built up such a strong desire and hunger
+87:33 to get your workout in you walk in you
+87:35 put your phone on silent you put it over
+87:37 in the corner and you just get to it and
+87:40 that's the same thing that we're trying
+87:42 to do with sleep restriction therapy so
+87:45 you have to be a little bit careful do
+87:46 it under supervision especially if
+87:48 you're driving or you're operating heavy
+87:50 machinery we just want to keep an eye
+87:51 it's not necessarily a big concern but
+87:54 we would say Okay Andrew you're
+87:56 currently spending almost total about
+87:59 you know 8ish or 7 and a half hours in
+88:02 bed tonight I'm going to restrict you
+88:04 down to 5 hours a night and we're going
+88:06 to do this for the next week and the way
+88:09 that we normally do it is I don't change
+88:11 your wakeup time I change your to bed
+88:13 time why it's easier to stay awake
+88:16 longer than it is to wake up earlier so
+88:19 I put it on the front end to the
+88:22 compromise and at first things don't
+88:25 change but after maybe about four or
+88:27 five days of going through this I build
+88:30 up enough of a shortterm debt in your
+88:34 system that your system all of a sudden
+88:37 thinks gosh I just cannot be as lazy
+88:40 anymore I can't do this thing of waking
+88:42 up in the middle of the night and
+88:43 spending an hour and a half awake I
+88:46 don't have the choice anymore there's so
+88:48 much physiological buildup and pressure
+88:50 to do this and gradually what happens is
+88:54 that you sleep longer you don't wake up
+88:56 as much and after maybe about 2 weeks of
+88:59 doing this all of a sudden you go to bed
+89:02 at this later time so for you let's say
+89:04 you normally go to bed at 88: I'm going
+89:06 to have you go to bed at maybe 10:30 11:
+89:09 but we're still going to have you wake
+89:10 up at that sort of 4:30 a.m. Mark that
+89:14 you would normally wake up and all of a
+89:17 sudden you go to bed at 10:30 11 you're
+89:21 out like a light and then again the next
+89:24 thing you remember is your alarm going
+89:26 off saying I'm sorry you've got to wake
+89:27 up and what happens by way of that reset
+89:31 is gradually we will then once you're
+89:33 stable we will start to back it off
+89:35 we'll start to have you go to bed at 10:
+89:38 and if it stays stable then 9:45 then
+89:41 9:30 and tit trate you back to where you
+89:44 were and if there's any sign that you're
+89:46 starting to not sleep well we zip it
+89:49 back up again the goal here is in some
+89:51 ways almost like hitting the reset
+89:54 button on your Wi-Fi router I'm trying
+89:56 to retrain your brain to better sleep
+89:60 because when you are not sleeping well
+90:03 you've lost your confidence in your
+90:06 ability to sleep and when I do this
+90:09 technique with you gradually your system
+90:12 and you cognitively relearn that you are
+90:15 a good sleeper and you can trust in
+90:17 sleep and now your sleep does not
+90:19 control you you control your sleep the
+90:23 hard part however is that it's not easy
+90:25 to go through and we have to be we have
+90:29 to usually ask two questions with
+90:31 individuals firstly what is your
+90:32 motivation for better sleep um we need
+90:35 to know that you really are motivated
+90:37 and then second you just stay with a hi
+90:40 touch White Glove frequency checking in
+90:42 on individuals and motivating them to
+90:44 keep going because it's very easy to
+90:46 fall off the wagon so that's the the
+90:48 next suggestion sleep restriction
+90:51 therapy or bedtime rescheduling as we
+90:53 would call it you said it's difficult
+90:55 for people to go through you know it
+90:57 takes a little bit of rigor a little bit
+90:58 of attention means in some cases getting
+91:01 less sleep than one would like but as
+91:03 compared to something that you know
+91:06 sadly I've experienced a lot in my life
+91:08 of having challenges with sleep and
+91:10 trying to get things back in order and
+91:12 looking at the the bed and just going oh
+91:14 my God Battle Ground you know Battle
+91:16 Ground you know it's um I think it it
+91:19 makes a lot of sense and I love the
+91:20 analogy to the gym somehow if there's a
+91:23 restriction into 1 hour in and out the
+91:25 door or maybe 70 minutes in and out the
+91:27 door CU you need to put your stuff in
+91:28 the locker or something like that it
+91:30 always at least for me gets done best
+91:33 when you just have those constraints I
+91:35 think there's something about the human
+91:36 brain that we don't do well in um un
+91:40 unrestrained systems that I I really
+91:42 think guard rails are are fantastic I
+91:44 love deadlines for instance yeah
+91:45 discipline is essentially the hard hard
+91:48 deadlines like or as they say in
+91:50 Academia because we you know write
+91:51 grants all the time drop deadlines which
+91:54 who up that ter but like if you don't
+91:55 make it that's it it's like there isn't
+91:57 a hey I'll send this in tomorrow 5:00
+91:59 p.m. Pacific time that website
+92:02 closes and you better Bo do you get
+92:04 things done all of a sudden it's
+92:06 surprising how much distraction you can
+92:09 you know pull out the noise and focus on
+92:11 the signal it's great signal to noise
+92:14 ratio yeah and I I love the idea that
+92:15 you that one can control their sleep as
+92:17 opposed to sleep controlling them I
+92:19 think that that's um and and this notion
+92:21 of sleep
+92:22 confidence um one's conf idence in their
+92:24 ability to sleep these are important
+92:26 terms and they're more than just terms
+92:28 because I think that um a a field and
+92:31 and an area of Health practice and gosh
+92:34 what's more important than sleep it's
+92:35 the foundation of mental health physical
+92:37 health and performance period um really
+92:40 thrives on a common um common
+92:43 nomenclature and and I really appreciate
+92:46 that you're you know peppering these
+92:47 episodes with it with um new
+92:50 nomenclature um that captures a lot of
+92:53 the essence of the protocols and the
+92:54 mechanisms so there that's my editorial
+92:57 please please continue I would say that
+92:59 in terms of other things maybe just to
+93:01 go through them um a little more quickly
+93:04 we've spoken some about a wind down
+93:06 routine most people underappreciate the
+93:09 importance of a wi down routine we often
+93:12 think that sleep is like a light bulb
+93:14 that we dive into bed we switch off the
+93:16 light bulb and sleep should appear just
+93:18 as quickly it's untrue sleep in terms of
+93:22 a process is much more physiologically
+93:25 like trying to land a plane it just
+93:27 takes time to come down onto the
+93:29 terraferma of good sleep at night
+93:32 whatever it is you enjoy as a relaxation
+93:35 method engage in it could be listening
+93:37 to a podcast could be reading a book
+93:39 maybe it's a meditation it's light
+93:41 stretching maybe whatever it is that you
+93:45 do just build it into your regiment you
+93:48 know you would never you know be driving
+93:51 down the road and then pull into your
+93:53 garage
+93:54 at the same 40 mph speed you gradually
+93:59 decelerate and you come to a
+94:01 stop it's the same thing with sleep so
+94:03 you need to find some way to decelerate
+94:06 and we've spoken about methods already
+94:08 as to how to do
+94:09 that the next tip is a little quirky and
+94:12 funny do not count sheep there's a great
+94:16 study from my colleague Dr Alison Harvey
+94:18 at UC berley and she put this to the
+94:21 test didn't make people fall asleep
+94:23 faster it made them take longer to fall
+94:26 asleep however she did find an
+94:29 alternative if you are not into
+94:32 meditation or podcasts or sleep stories
+94:35 or whatever it is that you you wish for
+94:38 try taking yourself on a mental walk and
+94:42 it has to be a walk that you know very
+94:45 well so let's say that you walk your dog
+94:46 every day and you know there's a couple
+94:48 of walks that you take with your dog do
+94:50 it in hyperd detail So Close Your Eyes
+94:54 you go to the front door you clip in the
+94:56 dog to the leash you walk out you go
+94:59 down the steps out to the driveway then
+95:02 you take a right but you always cross
+95:04 over and you look to the left and the
+95:05 right CU that's the place where traffic
+95:07 always comes you cross over and now
+95:09 you're walking up and there's that
+95:10 strange sort of set of garbage that's
+95:13 been outside of that house for a long
+95:15 time and you don't know why it hasn't
+95:16 been cleared and then you move that type
+95:19 of High Fidelity
+95:22 detail allows you to do what we said
+95:26 earlier which is get your mind off
+95:28 itself and when you do that again
+95:32 typically you fall asleep faster and
+95:34 that's what she found it was a great
+95:36 great study I really enjoyed that I'm
+95:39 curious as to why it works so well and
+95:43 I'm not challenging that it works I I
+95:46 can imagine having just closed my eyes
+95:47 and kind of imagine what that would be
+95:49 like it's very pleasant um there might
+95:52 be here I'm just specul ating something
+95:54 about engaging one's procedural memory
+95:57 because that's procedural memory you're
+95:58 trying to remember how you do something
+95:60 as opposed to declarative memory which
+96:01 is about facts you know I remember this
+96:04 and this is going to happen tomorrow I
+96:05 wonder whether or not there's something
+96:08 about using a procedural memory um as
+96:12 opposed to a declarative memory
+96:16 visualization somebody should do that
+96:18 study they should and I think it's
+96:20 certainly possible that when you're
+96:21 incorporating some aspect you know some
+96:23 aspects of the scene and the information
+96:27 is more sort of veridical and maybe EP
+96:29 sort of episodic declarative memory but
+96:31 when you're taking yourself for a mental
+96:33 walk what is the fundamental premise of
+96:35 that it's a walk it's motion it's
+96:37 procedural memory and so maybe it's
+96:40 something to do about with being more
+96:42 attentive to becoming embodied because
+96:45 when you're out walking and you're
+96:47 moving it is a more embodied experience
+96:50 than just sitting there at your desk
+96:53 which is your mostly your head and very
+96:55 little your body so I think it's an
+96:57 intriguing idea and um I think another
+97:01 tip that I now think of which also comes
+97:03 from the work of Dr Allison
+97:06 Harvey when individuals come up to me um
+97:10 after sort of public events or they see
+97:13 me at the airport they'll say look every
+97:16 night for some strange reason at 2:45
+97:19 a.m. I wake up and it happens three or
+97:22 four nights a week
+97:24 my first question to them is how do you
+97:27 know it's
+97:30 2:45 and they say well I look at the
+97:32 clock or I look at my
+97:34 phone best piece of advice next remove
+97:37 all clock faces from the bedroom no
+97:41 matter how bad your sleep is going to be
+97:43 that night knowing what time it is is
+97:47 only going to make matters worse it is
+97:49 not going to make matters any
+97:51 better and that can create
+97:54 an anxiety trigger that you think it's
+97:57 245 and then you're tossing and turning
+97:60 you look back at the clock and now it's
+98:02 3:14 a.m. and you think I've got to be
+98:04 awake at 600 I've got that big meeting
+98:06 and now it's
+98:08 5:2 don't do that to yourself and I even
+98:12 though I don't typically struggle with
+98:13 sleep I have no clock faces in my
+98:16 bedroom the phone that I use to help do
+98:19 the guided meditation is an old phone
+98:22 and it has
+98:24 only Wi-Fi connectivity and nothing else
+98:27 on it and I will only hit play and then
+98:31 I will never turn it around um I will
+98:34 not look at the clock face just doesn't
+98:36 help me another incentive for keeping
+98:39 the phone out of the room um if if one
+98:42 can I I understand there are reasons
+98:44 when um one would want the phone in the
+98:47 room if you know it's potentially
+98:51 signaling an emergency you know well I
+98:53 think I think it's a very important
+98:55 point and we've done some work in this
+98:56 area too what that phone does is create
+99:01 a a low level of anxiety it's what we
+99:04 call anticipatory
+99:07 anxiety one of the mechanisms separate
+99:10 from that well it's related to that if
+99:12 you look at teen phone use one of the
+99:14 reasons that they don't sleep very well
+99:16 at night is that they're constantly
+99:18 checking their phones because of fomo a
+99:20 fear of missing out what has gone on as
+99:23 I've been asleep and it's stunning the
+99:25 data but for most adults the other
+99:26 reason I don't like advocating for phone
+99:30 use when your alarm goes off in the
+99:33 morning what is the first thing that you
+99:36 do as you're in bed you swipe right or
+99:39 you unlock your phone and you instantly
+99:41 start checking social media emails text
+99:44 messages and this tsunami of Stress and
+99:49 Anxiety just floods over you it hits you
+99:52 like this wall of anxiet
+99:55 and I bring this up because it again
+99:57 trains your brain for expectation of
+100:01 that anticipatory anxiety has a
+100:05 consequence on your sleep and everyone
+100:07 knows this let's say that you've booked
+100:10 an early morning flight and you've got
+100:12 to wake up at 5:00 a.m. when normally
+100:15 you wake up at 7
+100:17 a.m. two things will usually happen
+100:20 first you know that you're just not
+100:21 going to sleep as deeply that night
+100:23 because you're on edge and this is for
+100:25 an interview or it's for critical like
+100:27 this is a non-negotiable trip that has
+100:29 to happen you've got to wake up the
+100:32 second thing is that when you
+100:35 are expecting that that wave of sort of
+100:40 a need to wake up and maybe it's just
+100:42 I'm expecting the phone again you will
+100:46 wake up just a few minutes before your
+100:49 alarm it's stunning how many people will
+100:51 say I had this big flight the next day
+100:53 and you almost know I'm going to wake up
+100:56 2 minutes before my alarm goes off why
+100:59 because your brain has stayed in this
+101:01 shallow state of anticipatory anxiety
+101:04 and you don't get as much deep sleep and
+101:06 we've now demonstrated that we others
+101:08 when you have that low level anxiety the
+101:10 depth of your deep sleep is not as deep
+101:12 you don't get the good so again not to
+101:16 be trying to dictate what people do just
+101:18 be aware that when you do create that
+101:21 behavior and that regiment it becomes
+101:24 almost like a knee Jack sort of trained
+101:27 habitual response terrific let's talk
+101:30 about some of the advanced tools for
+101:32 Sleep enhancement you know what sorts of
+101:34 methods could one incorporate um you
+101:37 know what are some of the data and um
+101:39 and is there any way that we can sort of
+101:41 lump these into uh sort of a some
+101:44 framework or categories because I know
+101:45 there are a lot of different tools there
+101:48 are and I suppose this would be you know
+101:50 I know our friend pet has spoken about
+101:52 medicine 3.0 I think this would probably
+101:54 be sleep optimization 3.0 what is coming
+101:58 down the pike what is in the research
+102:01 and I think you know could make it to
+102:04 Market or has made it to Market but yet
+102:08 we're still right on the cusp we've seen
+102:12 Wei again in the Royal Wii have been
+102:15 able to augment human sleep in at least
+102:19 four different ways there are methods
+102:23 for electrical brain stimulation there
+102:25 are methods for acoustic stimulation of
+102:30 sleep so electrical stimulation of sleep
+102:32 acoustic stimulation of
+102:33 sleep thermal manipulation of sleep and
+102:37 then finally kinesthetic manipulation of
+102:40 sleep meaning movement based
+102:42 stimulation and I maybe I can just of go
+102:45 into each one of those the electrical
+102:47 stimulation is probably the most well
+102:50 rendered of all of those four
+102:54 in part because we started there and we
+102:57 and here it's not the Royal Wii we have
+102:59 done a lot of work on on this and um I
+103:02 can tell you a little bit about a
+103:03 company emerging from that but when
+103:06 you're trying to manipulate the human
+103:08 brain the principal currency in which
+103:11 the brain communicates is electricity
+103:13 now there are lots of things that help
+103:15 it do that such as chemicals but the
+103:17 principal language and um verbiage of
+103:21 the brain is electricity so if you're
+103:22 going to manipulate the brain why don't
+103:24 you speak in its currency of
+103:27 electricity so we and others have
+103:30 developed a method based on something
+103:32 called direct current brain
+103:35 stimulation and specifically something
+103:38 called transcranial direct current
+103:40 stimulation and I'll unpack that trans
+103:42 meaning movement so if you've heard of
+103:44 Transport it's about moving things from
+103:46 one port to another um transatlantic
+103:49 moving you know across the Atlantic so
+103:53 here the start of it is moving you're
+103:55 moving something from one place to the
+103:56 next trans cranial means through your
+103:59 skull so we're moving something through
+104:01 your skull transcranial direct current
+104:04 is the type of voltage or the type of
+104:07 electrical impulse that we're putting in
+104:09 it could be alternating current or it
+104:12 could be direct current and early
+104:14 methods and those we use have been
+104:16 direct current so transcranial direct
+104:18 current and then stimulation we're
+104:20 trying to stimulate the brain
+104:22 specifically the cortex
+104:24 and the way that we do this is that we
+104:26 apply electrode pads to your head and we
+104:29 insert a small amount of voltage into
+104:31 your brain now it's so small that you
+104:34 typically don't feel it but it has a
+104:36 measurable impact on that electrical
+104:38 brain
+104:39 activity so very early on scientists and
+104:42 we weren't the first to do do this by
+104:44 any means there was a great paper now
+104:46 famous paper in my field by um wonderful
+104:49 scientist yam born in Germany and they
+104:51 took a group of subjects and they
+104:54 applied these electrod pads and
+104:56 specifically to the front of the brain
+104:58 and I'll explain why we target the front
+105:00 of the brain with sleep electrical
+105:01 enhancement or the electrocutica as it
+105:04 were they applied these electr pads to
+105:07 two groups of participants and then they
+105:10 let them go into sleep and as you'll
+105:13 remember we described that in the first
+105:14 2 or 3 hours of sleep is when you get
+105:16 most of your deep sleep and they were
+105:18 targeting those deep slow brain waves
+105:21 that we spoke about those big slow
+105:23 powerful waves that define deep sleep
+105:26 and what they did in one of those groups
+105:29 the other group was the placebo group
+105:31 they still had the electrodes applied
+105:32 they still went to sleep in the
+105:34 stimulation group they waited until
+105:37 those individuals went into deep sleep
+105:39 and I told you in the first episode that
+105:41 those deep sleep brain waves were going
+105:43 up and down very very slowly maybe just
+105:47 once or twice a second so they started
+105:50 to stimulate the brain inputting the
+105:53 stimulation pulses at a very slow Rhythm
+105:56 trying to match the rhythm of the brain
+105:58 in fact they were less than one Hertz
+106:00 less than one cycle per second in terms
+106:03 of a pulse it's almost as though we're
+106:06 trying to act like a a choir to a
+106:09 flagging lead
+106:11 vocalist and as these brain waves are
+106:14 going up and down you're trying to sing
+106:16 in time with those deep sleep brain
+106:18 waves and in doing so you're trying to
+106:20 boost and amplify the size of those deep
+106:22 sleep brain waves now to begin with they
+106:24 just waited until they went into deep
+106:25 sleep and they started to stimulate at
+106:27 that frequency and I'll come back to why
+106:29 that's important in a second but sure
+106:31 enough what they demonstrated they were
+106:33 able to boost the electrical quality of
+106:36 that deep sleep by about
+106:38 60% and they were also able to almost
+106:41 double the amount of memory benefit that
+106:43 sleep provided wow which is very
+106:46 impressive that is impressive now I
+106:48 should note that there was more recently
+106:50 a replication attempt of that paper and
+106:52 they did very good job they really did
+106:54 it to the letter and they weren't able
+106:57 to replicate the effects as powerfully
+107:00 however subsequent Studies have now
+107:03 taken a more nuanced approach and it's
+107:05 the one that we've taken too and it's
+107:07 called closed loop
+107:10 stimulation Clos Loop here simply means
+107:13 that I'm not going to just wait until
+107:15 you go into deep sleep and then just
+107:17 take a chance and start stimulating your
+107:19 brain not knowing of the synchrony of my
+107:23 pulses into your brain relative to the
+107:26 brain waves that you're experiencing
+107:28 closed loop does do that so what I'm
+107:31 doing is I'm measuring the electrical
+107:32 brain waves that occurring and because
+107:35 they're nice and slow they're very
+107:37 predictable and I can program my
+107:40 algorithm and my brain stimulation
+107:41 machine to say I'm going to wait and
+107:44 wait and as soon as you are on this peak
+107:47 of your slow wave it turns out to be the
+107:49 negative trough but I'll forgo that we
+107:53 then try to strike at that point of
+107:55 midnight when you're going through the
+107:58 biggest sort of powerful sort of dip in
+108:01 the the brain wave and we're trying to
+108:02 sort of enhance it and same with the
+108:04 peak so this is where we take a we get a
+108:08 stimulus from the brain your electrical
+108:10 brain activity and then we create a
+108:13 timed response so it's a stimulus
+108:15 response it's a call and response Loop
+108:18 and by way of doing that it's a much
+108:20 smarter specific method than a more
+108:23 generalized I'm just going to stimulate
+108:25 and hope I catch those waves at the
+108:27 Peaks the reason is important because
+108:30 different people have different speeds
+108:33 of their slow brain waves they're all
+108:35 slow but your speed of brain wave may be
+108:37 a little bit different to mine and if
+108:40 I'm off with my stimulation by let's say
+108:43 just half a second or a quarter of a
+108:45 second time and time again I may be
+108:47 leaving some benefit on the table but
+108:50 closed loop stimulation creates this
+108:53 personalized electrical prescription of
+108:55 stimulation and when you do that you get
+108:58 very reliable benefits you can boost
+109:01 those deep slope brain waves you get the
+109:03 memory benefits but also what we found
+109:06 is you not only boost those deep sleep
+109:07 brain waves you boost another electrical
+109:10 signature that I spoke about in the
+109:11 first episode called sleep spindles and
+109:14 it seems to be the combination of those
+109:16 two things by way of electrical
+109:18 stimulation that provides the benefits
+109:21 now I should know I haven't mentioned
+109:23 this before you can buy these devices on
+109:26 the internet DIY style do not do that if
+109:30 you go on to the internet too you can
+109:32 also find some horror stories people
+109:33 have misappropriated the voltage they've
+109:36 got skin burs they've lost their
+109:37 eyesight for several weeks do not do
+109:39 this at home I promise you use you know
+109:43 wait until these products come out and
+109:44 that's one of the reasons why we've
+109:46 scaled it into a company and we're we're
+109:48 trying to do this we've got a long way
+109:50 to go yet huge number of trials that we
+109:52 have to do before you know I feel ready
+109:56 to to Really lay it on the on the table
+109:59 and
+109:60 say you should absolutely buy this it's
+110:03 it's well worth it but we're getting
+110:05 very very close I would say great what
+110:08 about thermal manipulations temperature
+110:11 I mean there's such a tight relationship
+110:13 between temperature and sleep and and
+110:17 wakefulness for that matter uh what sort
+110:19 of Technologies tools protocols exist to
+110:22 uh that use thermal manipulation as a
+110:26 way to augment sleep I love this topic
+110:29 because there are high-fi low-fi and noi
+110:33 technologies that you can
+110:35 use the story of sleep and temperature
+110:38 as you mentioned before and
+110:40 reiterated in terms of the three-part
+110:43 stanza that tur set that I would
+110:45 describe is again you need to warm up to
+110:49 cool down to fall asleep you need to
+110:51 stay cool to stay asleep you need to to
+110:53 warm up to wake up what that refers to
+110:56 technically in sleep science are what we
+110:57 call the thermal trigger zones so
+110:60 warming up to cool down to fall asleep
+111:02 is what we call the Sleep onset thermal
+111:04 trigger Zone cooling down or staying
+111:08 cool to stay asleep is about the deep
+111:10 sleep trigger Zone and then warming up
+111:13 to wake up is the activating alertness
+111:16 trigger
+111:18 Zone studies if you looked at them to
+111:21 begin with before they manipulated that
+111:23 found something fascinating if I take
+111:25 you Andrew huberman and I bring you into
+111:27 my lab and I remove your phone all your
+111:31 laptop and you say goodbye to your
+111:33 friends and family and you I bring you
+111:35 into the center and there are no cues as
+111:37 to what time of day no windows no
+111:40 nothing and I'm just going to say look
+111:43 I'll keep asking you
+111:45 but at the moment that you feel most
+111:49 sleepy just let me know
+111:53 it turns out that before that we' done
+111:55 the um delightful um intervention of
+111:58 inserting a rectal probe into you
+112:01 because that's the best way that we can
+112:02 measure your core body temperature so
+112:04 we're measuring your core body
+112:05 temperature and sure enough despite you
+112:07 knowing nothing about what time it is
+112:10 the moment that you will tell me I am
+112:13 ready to go to bed and I am sleepy is
+112:15 the moment when you are on the greatest
+112:18 decelerating trajectory of your core
+112:21 body temperature it is high highly
+112:23 predictive of how sleepy you will feel
+112:26 the way that your body does this is by
+112:29 pushing blood out to the surface regions
+112:31 of your skin notably your hands and your
+112:34 feet because these are these highly
+112:36 vascular regions and you had a great
+112:38 podcast from one of my heroes and good
+112:40 friend Craig hel who's done some amazing
+112:43 work on this at Stanford so naturally as
+112:47 we lie down blood races to our hands and
+112:50 our feet and also our head and we start
+112:53 to release that heat trapped in the core
+112:57 of our body and by releasing that heat
+112:60 at the surface our core body temperature
+113:02 drops hence the outer surfaces of you
+113:05 hands feet and face have to warm up for
+113:09 your core to cool down for you to fall
+113:12 asleep and in fact there was a great
+113:15 nature paper some years ago they just
+113:17 measured the temperature of someone's
+113:18 feet and they looked at how quickly they
+113:21 fell asleep and when they fell asleep
+113:24 sure enough the warmer your feet the
+113:26 faster you fell asleep why because the
+113:29 Warmness reflects the blood dilation and
+113:32 the pumping out of the blood to the
+113:34 periphery and then they did it in rats
+113:36 where they started to warm the pores of
+113:38 the rats and the Rats fell asleep more
+113:41 quickly and I love this notion of again
+113:43 I we don't do an but kind of love the
+113:45 notion of wrapping a beautiful little
+113:48 rat up in Cotton wall and I'm I'm
+113:49 warming its feet with this pad and it's
+113:52 just Bliss out out and then poof he's
+113:54 gone his after she I respect their
+113:56 privacy um so that was the early
+113:60 evidence that then led to a series of
+114:02 manipulation studies the most notable is
+114:05 brilliant it comes from a colleague uh
+114:07 in the Netherlands usan summeran and his
+114:10 group they created essentially what was
+114:13 a a wet think about a wet suit but that
+114:17 wet suit is covered with all of these
+114:20 thin tubes almost like veins that go all
+114:23 over the suit to all territories of your
+114:26 body and then what they would be able to
+114:29 do is peruse water warm water or hot
+114:33 water exquisitly to different parts of
+114:36 the brain or the body cool amazing yeah
+114:39 no pun intended thank so what they did
+114:42 was then they started to manipulate
+114:44 these peripheral regions sort of and
+114:48 sure enough when they did this they were
+114:51 able to have indiv uals fall asleep 25%
+114:56 faster and these were healthy
+114:57 individuals who are normally sleeping
+114:59 within a very natural quick period of
+115:02 time but they were able to Lop off 25%
+115:06 of that time simply by warming these
+115:09 certain parts of the brain to lift the
+115:11 blood away from the core of the body and
+115:14 by doing that they
+115:16 accelerated the temperature core
+115:19 deceleration and therefore increased or
+115:21 accelerated the the speed with which
+115:23 sleep arrived to those individuals sleep
+115:26 appeared with much greater alacrity than
+115:29 it would have done otherwise even though
+115:31 it was quick
+115:32 anyway so then not being satisfied with
+115:36 that they moved on to the deep sleep
+115:39 trigger Zone and this isn't you need to
+115:41 stay cool to stay asleep and here now
+115:44 they started to just continue to cool
+115:47 the core the central aspects of the
+115:50 body what they were able to do is
+115:53 increased the amount of deep sleep by
+115:56 somewhere between 25 to look at some of
+115:60 the data almost 40 minutes they were
+116:02 able to boost the amount of deep sleep
+116:04 with the thermal manipulation and when
+116:07 they were measuring the electrical brain
+116:08 waves and they decompose those brain
+116:11 waves even the power and the electrical
+116:13 quality of those slow waves was
+116:15 increased very impressive too next not
+116:19 being satisfied with that they turned to
+116:20 older adults for the reasons that we've
+116:22 just described what they found was that
+116:25 in those older adults when they were not
+116:27 manipulated with this thermal
+116:28 temperature in the second half of the
+116:30 night there was a 50% probability that
+116:33 they were going to be awake for some
+116:34 part of the second half of the night
+116:36 when they did the thermal manipulation
+116:38 they dropped that number down to
+116:41 5% so they reduced a 50% probability of
+116:44 waking up down to 5% in older adults and
+116:48 again they improved the quality of their
+116:50 deep sleep Think About by by the way why
+116:53 that was so effective for older adults I
+116:56 guarantee you you've probably seen
+116:58 you've been in a warm climate or you've
+116:59 been down on the beach you know here
+117:01 sort of um in Los Angeles and people are
+117:04 out in shorts and t-shirts or crop tops
+117:08 then occasionally there will be someone
+117:09 and I love seeing these sites where you
+117:11 know a child is sort of Wheeling along
+117:14 their elderly parents it's a beautiful
+117:16 sort of scene of caring but the older
+117:19 adult they're not dressed in the same
+117:21 way that every one else is dressed on
+117:23 the beach they are wrapped up some of
+117:25 them have a Woolen hat on why older
+117:29 adults cannot Thermo regulate anywhere
+117:32 near as well as young adults is that
+117:34 right and it's the reason that older
+117:36 adults will always be saying I'm I'm
+117:38 just so cold and my hands and my feet
+117:40 especially are always cold now that's a
+117:43 problem for sleep because if you cannot
+117:46 Vaso dilate at the level of your hands
+117:48 and your feet you can't get the blood
+117:50 out from the core you can't drop your
+117:52 core body temperature as much and we
+117:54 started to understand from those types
+117:57 of data that part of the Aging sleep
+117:60 related problem equation is not just
+118:02 that the brain deteriorates in sleep
+118:05 related regions which we've been doing
+118:07 most of our work on it's also part of a
+118:10 body equation and a thermo regulatory
+118:13 equation there was also a great study
+118:15 unrelated from Australia they looked at
+118:17 insomnia patients and they put their
+118:20 hands or their feet in warm water and by
+118:23 doing that it's a manipulation you can
+118:24 see how quickly their hands and their
+118:26 feet what we call Vaso dilate filled
+118:28 with
+118:28 blood healthy people Faso dieted very
+118:31 quickly in response to that warm water
+118:34 meaning that their hands and their feet
+118:35 sort of you know had this red or at
+118:38 least for my feet they would be this red
+118:40 tone to them however in the insomnia
+118:43 patients they did not Vaso dilate
+118:45 anywhere near as well so once again it
+118:47 suggests that when you have problems
+118:49 with Sleep part of the equation may be
+118:51 that you have imper Thermo regulatory
+118:54 ability and we do see this in insomnia
+118:57 patients so that's that was I think a
+119:01 brilliant causal manipulation the
+119:03 problem is that most of us don't have
+119:05 access to a sort of come to bed eyes
+119:09 thermal suit so what can we do as a
+119:14 con please don't cut that I get myself
+119:17 into terrible trouble rightly so I
+119:18 should be I should be punished you'll be
+119:20 right what they did then was to say well
+119:23 okay let's look at this is there
+119:25 something that we could do that's
+119:27 cheaper and more accessible to the
+119:28 general public and if you look there's a
+119:31 literature that preceded that
+119:34 manipulation and it's so reliable that
+119:36 we now have a term for it in sleep
+119:38 science it's called the warm bath effect
+119:41 and many people will say look I love to
+119:44 have a a warm bath or a hot shower
+119:47 before bed and I think when I get out
+119:49 I'm nice and toasty and it's because I'm
+119:52 nice and warm that I fall asleep and I
+119:54 stay asleep it's the exact opposite when
+119:56 you get out of the warm bath or the
+119:58 shower you have once again vasod dilated
+120:02 at the surface of your skin you get out
+120:04 of the bath you get this huge thermal
+120:06 dump of heat away from the core what
+120:09 happens you fall asleep and you stay
+120:10 asleep more soundly now there are other
+120:12 reasons that that has a benefit it's
+120:15 relaxing you decompress you're staying
+120:17 away from technology Etc but that is one
+120:20 of the the thermal benefits and in fact
+120:22 there were Studies by a legend in my
+120:24 field who passed away just a few years
+120:26 ago um Jim horn at lury University in
+120:28 the UK and they did some of these
+120:31 pioneering studies they were able to
+120:33 improve the amount of deep sleep by
+120:35 almost 40 minutes in some individuals
+120:38 what was the protocol there as I recall
+120:42 I think they were in the bath for
+120:44 somewhere around or the bath duration
+120:46 time was somewhere around 30 minutes but
+120:48 they were doing sort of segments where
+120:50 it was maybe it was 40 minutes 10
+120:52 minutes in and then you could sort of
+120:53 get out I think the temperature because
+120:56 it was UK was around about 40°
+121:00 celsus somewhere in that region I may be
+121:03 getting those numbers wrong because I
+121:04 know we like to protocolized some of
+121:06 this but they were able to show some
+121:09 really Pleasant benefits to to Deep
+121:12 Sleep it also helped people fall asleep
+121:14 helped them fall asleep by about 25
+121:17 minutes faster in those people who are
+121:19 really having a hard time with sleep I'm
+121:21 going to take a hot bath tonight I
+121:23 sometimes do the sauna in the evening
+121:25 before sleep I'm a big fan of cold in
+121:27 the morning cold shower cold Plunge in
+121:28 the morning reverse engineering the the
+121:30 equation you're trapping the heat into
+121:32 the core of your body you're waking
+121:33 yourself up right and then the and in
+121:35 the evening I've used sauna the one
+121:37 issue with sauna is I really crank the
+121:39 heat of the sauna and then sometimes if
+121:41 you do that right before bed you take a
+121:43 you know warmish shower right afterwards
+121:45 you get into bed oftentimes I'll wake up
+121:46 thirsty and then um because it
+121:48 dehydrates you and then if I drink a lot
+121:51 of water to hydrate after in the sauna
+121:52 then I'm waking up too much in the
+121:53 middle of the night so I think sauna is
+121:56 great but um right before bed I try I
+121:58 would love to I don't have a a sauna at
+122:01 home or nor an access to I mean there
+122:04 are saunas in and around where I live
+122:07 but what I want to do is have it
+122:09 proximal to my bedtime and my bedtime
+122:12 because I'm a neutral type you know sort
+122:14 of around 11-ish nowhere is open and
+122:17 willing to allow me to sit in the S how
+122:19 long do you you sit in there usually I
+122:21 I'm a little Bonker about this I well if
+122:23 it's in the evening and I just want to
+122:25 relax I would say maybe 20 30 minutes
+122:27 and I I tend to go really warm warmer
+122:28 than I want to stay here P to do pet our
+122:31 friend I've done Sonic cold plunge with
+122:33 pet he usually does it in the evening
+122:35 goes Sonic cold Sonic cold Sonic cold
+122:37 okay uh warm shower um and I don't know
+122:41 how many nights a week he's doing that
+122:43 but terms of the temperature of the
+122:44 sauna you know generally somewhere
+122:47 between 175 and
+122:49 210° depending on how heat adapted you
+122:52 are but I think a hot bath is great or a
+122:54 nice hot shower yeah I've certainly done
+122:57 that and when I'm traveling with jet lag
+122:59 I will absolutely that's part of my sort
+123:03 of jet lag protocol I'll make sure I do
+123:06 I'll because I don't really struggle too
+123:07 much with sleep at least at present but
+123:10 when I go through jet lag and I go back
+123:12 home to to London of course it's tough
+123:15 the worst The Living Daylights out of
+123:17 that and do as much as I can so I think
+123:19 that's probably the end of the the
+123:22 thermal story although we are now trying
+123:25 to see if we can take lowf fire
+123:28 approaches where we're going to do some
+123:30 footw we're trying to develop some footw
+123:32 technology that can be built
+123:34 into
+123:36 um maybe a mattress and some mattress
+123:39 companies uh there are some great ones
+123:41 uh I know obviously Mato at 8 sleep and
+123:44 they are they are doing amazing things I
+123:46 think his company again I have no
+123:49 affiliation but I we connect very well
+123:51 and he's brilliant so they're doing
+123:53 something like that I do uh use and love
+123:55 my eight sleep here's what I'd love
+123:57 somebody to engineer and we got a lot of
+123:59 people who listen to the podcast you
+124:00 think about product
+124:02 development it would be wonderful to
+124:04 have a portable pair of socks so that
+124:07 you can use them when you travel or when
+124:09 you go you know sleep anywhere at home
+124:10 or elsewhere that would warm your feet
+124:12 up at the beginning of the night so this
+124:14 is a place for us to recap warm up to
+124:17 cool down to fall asleep right stay cool
+124:20 stay cool to stay asleep and then warm
+124:23 up in the morning to wake up and so that
+124:27 is pretty straightforward to build into
+124:29 a pair of socks somebody can do this
+124:31 somebody do this okay uh so that's so
+124:34 we've done electrical we've done thermal
+124:36 what
+124:38 about auditory auditory so acoustic
+124:44 stimulation in a very similar way
+124:47 to electrical stimulation where you're
+124:50 trying to Target that deep sleep and see
+124:54 if you a better analogy is probably a
+124:56 metronome and you're trying to see if
+124:59 you can kind of force the metronome
+125:01 further over back and forth with these
+125:03 types of Technologies so auditory
+125:06 stimulation came on the map again I
+125:08 think probably yam born's group in
+125:09 Germany was some of the first to do this
+125:12 they initially started with this same
+125:14 generalized approach where they would
+125:16 take acoustic tones and they would first
+125:19 assess what is your level of awake
+125:22 weening threshold so you would be asleep
+125:24 and they would just have these tones
+125:25 very light tones like a sort of ping
+125:28 ping and they would gradually increase
+125:30 the volume up and they would look to see
+125:32 what is the point where that volume of
+125:35 the tone wakes you up and then they
+125:37 understood your specific threshold
+125:39 what's called an Awakening threshold and
+125:41 they would set the volume to a sub
+125:44 Awakening threshold great so you've got
+125:46 that locked in place and now you start
+125:49 and they did this within the first 990
+125:51 minutes of people falling asleep they
+125:54 started to play these sub Awakening
+125:57 level volume levels of tones but they
+125:60 were playing them at this very slow
+126:03 frequency as if again they're trying to
+126:06 syn and match the slow dancing Rhythm of
+126:11 the slow brain waves and sure enough in
+126:13 that first study and it was
+126:15 indiscriminate meaning they just set the
+126:18 tones PL like a metronome set the tone
+126:20 set the and sorry set the volume and
+126:23 then set the Cadence of the volume the
+126:26 speed the frequency of those tones to
+126:29 just a little bit less than one Hertz a
+126:31 little bit less than one cycle per
+126:32 second and then off you drifted to sleep
+126:34 and they played it for the first 90
+126:36 minutes CU that's the rich phase of deep
+126:37 sleep and they were able to increase the
+126:41 amount of Deep Sleep significantly the
+126:44 problem in that first study was that
+126:46 they also did a memory test because in
+126:48 all of these studies including my own
+126:51 even if I boost your sleep tonight
+126:53 Andrew hubman my next if that's the
+126:56 result that you show me I have four
+126:57 words for you as a scientist yes and so
+127:01 what is it functional because if I boost
+127:06 your sleep but it doesn't change
+127:07 anything to you the organism the next
+127:09 day I'm going to suggest that that
+127:11 enhancement is Epi phenomenal not
+127:15 functional so it has to improve some um
+127:18 some reasonable metric in wakefulness
+127:21 that like improves improved memory um
+127:23 improved uh task switching ability so
+127:26 it's outcome measures strength correct
+127:28 something yeah so even if I for example
+127:31 you know lower your blood pressure with
+127:33 a new drug if I'm not changing your
+127:35 cardiovascular disease risk then the
+127:37 question is why am I just continuing on
+127:40 with the drug if it's not really
+127:41 changing much same thing here and what
+127:44 they found was that when they did the
+127:45 memory test the next morning by
+127:47 enhancing that deep sleep there actually
+127:49 wasn't a memory benefit so perhaps what
+127:52 was happening is that this was just
+127:54 non-specific so again they then returned
+127:57 and now others have returned to the
+127:59 closed loop mechanism where now I've got
+128:02 electrodes on your head and I'm
+128:03 measuring your slow wave brain waves and
+128:06 literally I am next door in the room and
+128:08 I'm watching those slow brainwaves go up
+128:10 and down and then I've got a computer
+128:12 algorithm that is watching those
+128:13 watching in quotes watching that too and
+128:16 it's predicting when the next wave is
+128:18 going to come and when it does auditory
+128:21 tone clicks Awakening you don't wake up
+128:24 and sure enough when you sort of tone
+128:27 into the brain at that time you boost
+128:30 the the size of that brain wave and once
+128:33 again they boosted the size of those
+128:35 deep sleep brain waves they also improve
+128:37 those more quick burst of activity the
+128:40 sleep spindles and now sure enough they
+128:42 were able to improve memory however if
+128:45 you look at that paper and here's why I
+128:47 think the first method may not have
+128:48 worked very well and why I don't suggest
+128:51 people start trying to set this up
+128:54 themselves when they kept stimulating
+128:57 the
+128:58 brain slow wave after slow wave after
+129:02 about three or four strikes of the
+129:06 metronome to boost those slow waves the
+129:09 benefits stopped and if they kept going
+129:12 you started to inhibit the amount of
+129:15 naturally occurring deep sleep brain
+129:17 waves why would it do this deep sleep
+129:20 brain waves I told you in the first
+129:21 episode are a Act of incredible neural
+129:25 coordination it's Mass coordination now
+129:28 one of the extreme versions of mass
+129:30 coordinated propagated activity that is
+129:33 maladaptive that is pathological is
+129:35 called an epileptic seizure and your
+129:38 brain has in place for the most part
+129:41 stop gaps to prevent that type of spread
+129:45 of vast amounts of coordinated
+129:48 spontaneous electrical oscillations
+129:51 because the brain is such a conductive
+129:52 device that once you get it going you've
+129:54 got to be careful because it may start
+129:56 to conduct out of control so we think
+129:59 that these checks and balances that were
+130:01 in place even though you can
+130:02 artificially stimulate it for a while
+130:05 after a while the brain
+130:07 says you've got to back off for a while
+130:09 because this is getting a little bit out
+130:10 of control you do a breath pause and
+130:13 then you restart again and you get the
+130:15 benefit and then you breath pause so
+130:16 You' got to do it a little bit
+130:18 intimately now you've got to read the
+130:20 what we call the supplemental materials
+130:22 of that paper you've got to go it's like
+130:23 the fine print on a legal document if
+130:25 you dig into it you can see that that
+130:27 was the case but um it it wasn't
+130:29 necessarily evident so those were really
+130:33 the data
+130:34 on acoustic stimulation and now with
+130:37 this closed loop acoustic stimulation
+130:39 that we've got going on it seems to
+130:41 provide these nice
+130:43 benefits some people then will probably
+130:45 be asking what about these noise
+130:48 machines what about white noise Etc
+130:52 I've taken a look at this and so far I
+130:55 think for White Noise machines the data
+130:57 is
+130:58 equivocal there was a recent study
+131:01 review article I think it looked at
+131:02 about 37 different studies I could have
+131:05 this wrong and what they found was that
+131:08 there was no reliable robust directional
+131:11 effect of white noise machines on sleep
+131:15 some studies demonstrated that it helped
+131:17 sleep some studies didn't change sleep
+131:20 some studies suggested it may make sleep
+131:22 a little bit worse just nothing reliable
+131:24 but maybe it's masking external sound
+131:27 correct so I think if and the one of the
+131:29 positive studies in that scenario was a
+131:30 study that was done in New York City and
+131:34 it was in a region where there was a lot
+131:38 of um external sound pollution and noise
+131:42 as you could well imagine it's New York
+131:45 City and sure enough that's where they
+131:47 got some really nice benefits of the
+131:50 white noise machine so I think it is
+131:51 you're right context dependent there was
+131:54 a an interesting recent study that came
+131:56 out from uh eaman Learners group at uh
+132:01 the University of Texas San Antonio and
+132:04 they didn't use White Noise they used
+132:07 pink noise now what's the difference
+132:09 pink noise has a little less what we
+132:13 call power or intensity in the higher
+132:16 frequency ranges of the sound spectrum
+132:20 and it's more enriched in the slower
+132:23 domain of that power Spectrum which you
+132:26 could argue is a bit more fitting with
+132:28 sleep and I think this study may have
+132:30 been a nap study or I may be wrong but
+132:33 anyway what they found was that they
+132:35 increased Total Sleep Time by I think it
+132:38 was close to 30 minutes with the pink
+132:41 noise they did not change the amount of
+132:43 deep sleep but they did inhance the
+132:46 amount of stage two non-rm sleep which
+132:48 we have spoken about before and we will
+132:50 in subsequent episod episodes that is
+132:52 beneficial for things like learning in
+132:54 memory including motor skills and they
+132:56 increased the amount of REM sleep to a
+132:59 much more modest degree but those
+133:01 changes were significant so I'm not
+133:05 trying to rule out noise machines right
+133:08 now and I have no affiliation with any
+133:10 company or anything in that space um I
+133:14 don't want to throw the baby out with
+133:15 the bath water I just simply think that
+133:17 right now we don't have enough evidence
+133:19 but as you and I know as scientists
+133:21 absence of evidence is not evidence of
+133:24 absence just because it doesn't exist
+133:26 doesn't mean that I don't think that
+133:27 it's still a potential root these types
+133:30 of machines what about
+133:33 kinesthetic stipular uh tools protocols
+133:38 um you know body position is something
+133:40 that has an interesting relationship to
+133:43 propensity to fall asleep based on brain
+133:44 cooling that we talked about in another
+133:47 episode but what about manipulation of
+133:50 the body's mov movement um uh yeah what
+133:53 is there anything in that domain it
+133:56 sounds wacky at first yeah it does but
+133:59 but I said it so you I still want to
+134:02 know come on social media just be be
+134:06 nice be friendly um I would say that if
+134:10 you look back in again the annals of
+134:12 human
+134:13 history from the very early Inception
+134:16 you will see mentions of a child being
+134:19 rocked in a Manger or rocked in a crib
+134:23 often parents will have will take their
+134:25 young infant and you will quote unquote
+134:28 Rock them to sleep and we as adults will
+134:33 sometimes get in a hammock and if you're
+134:35 rocked what happens you will fall as
+134:38 it's that prototypical image of someone
+134:40 with their hat over their face and in a
+134:43 hammock and they've sort of fallen
+134:45 asleep so it was very clear that
+134:48 something was going on in this space and
+134:50 then a group from the University of
+134:53 Geneva um led by another fantastic sleep
+134:56 scientist Sophie Schwarz did an epic
+134:59 study that again it's one of those
+135:02 studies that I
+135:03 probably once more wished I'd
+135:07 done here's what they did they took a
+135:09 bed frame and then they suspended it on
+135:13 chains from the ceiling now stick with
+135:15 me I'm not going in that you know
+135:17 there's no hot candle wax being applied
+135:18 here don't worry I'll I'll keep it PG
+135:20 again and then the next thing that they
+135:23 did was connect a rotating arm to that
+135:25 bed at the side of the bed and that arm
+135:29 would start to simply just push the bed
+135:32 laterally from left to right left to
+135:35 right and they started just swinging the
+135:37 bed in a very controlled manner but here
+135:40 and I should ask Sophie exactly why they
+135:42 made this choice they were rotating the
+135:44 bed not at this sort of around one Hertz
+135:48 which is what we've done with electrical
+135:49 stimulation or acoustic stimulation
+135:52 they were doing it
+135:53 at25 Herz which is much slower still
+135:57 almost imper is rocking you know once
+136:02 every four seconds it's a very
+136:07 slow
+136:09 lull and sure enough what they found in
+136:12 the first series of studies they did a
+136:14 nap study a 90-minute nap study when you
+136:17 did this rocking Motion versus when the
+136:19 bed was still they increased the speed
+136:22 with which people fell asleep they
+136:24 boosted the amount of deep sleep and
+136:26 they boosted the amount of those sleep
+136:28 spindle oscillations that we described
+136:31 not satisfied they then said well what
+136:33 happens across a night of sleep they did
+136:35 it then across a night of sleep they
+136:37 replicated the same findings and now
+136:39 they got a memory benefit now the memory
+136:41 benefit you could argue is modest it was
+136:44 10% of a memory improvement benefit when
+136:48 you woke up from sleep relative to the
+136:50 already able benefit that sleep
+136:52 naturally gives when you're not rocking
+136:54 the bed but you think well 10% if I were
+136:59 let's say a student and I got you know a
+137:02 b and someone the professor said Look by
+137:05 the way there is something that you can
+137:07 do and we can increase your grade by 10%
+137:09 and you can get to an A or an A plus
+137:11 depending on the grading system would
+137:13 you take it would you take 10% benefit
+137:16 absolutely you would s grade point
+137:19 average in increase so it's it it isn't
+137:22 trivial necessarily well I also I'm I'm
+137:26 positively surprised how important this
+137:29 um but so what uh condition is for you
+137:32 sleep researchers you know that that an
+137:34 enhancement in say deep sleep or rapid
+137:36 eye Moon movement sleep needs to
+137:38 translate to some Daytime benefit um in
+137:41 order to really get you guys excited but
+137:44 but here's why I I think that's great
+137:46 it's always great to have a high
+137:47 threshold for excitement um but one of
+137:50 the things that that one could argue is
+137:53 that you know there are only so many
+137:55 tests that you can have in a Laboratory
+137:58 um of daytime functioning I think I am
+138:01 on board the the fact that sleep is the
+138:04 Bedrock of mental health physical health
+138:06 and performance so an improvement in in
+138:10 you know sign a statistically
+138:11 significant Improvement in deep sleep or
+138:14 REM sleep to me just seems like that's
+138:16 got to be good for something we might
+138:19 not know what that something is to test
+138:20 in the laborat
+138:21 but it could be that the threshold for
+138:23 improvement of say gut microbiome
+138:25 production of neurotransmitters is you
+138:27 know .1% Improvement in deep so we don't
+138:30 know I made that up so don't quote that
+138:31 statistic anyone but I so admire the the
+138:34 the um kind of extreme thresholds of
+138:37 what you what gets you guys excited well
+138:39 no your point is a very good one because
+138:41 you could argue based on what I just
+138:43 went back and said regarding the
+138:46 exercise study with Ronda Patrick I've
+138:48 just reversed my own threshold logic I
+138:51 said to you well okay exercise was able
+138:54 to overcome some of the deficits that
+138:57 occur by way of sleep deprivation for
+138:59 your blood sugar but don't assume that
+139:01 that necessarily means it overcomes the
+139:04 detriments the other detriments that
+139:06 you'll have for your hormonal Health
+139:08 your you know Thermo regulatory capacity
+139:11 your cardiovascular disease your brain
+139:13 function so I've just said look simply
+139:16 you know one thing doesn't mean that
+139:19 you've assessed all things and now now
+139:21 I'm saying okay if you don't show that
+139:24 it improved that one thing then it's not
+139:26 functional but Matt by your own logic
+139:29 you've said that but you didn't assess
+139:31 many of the other things so even if it
+139:33 didn't improve memory as you said it's
+139:36 the Bedrock of all things
+139:39 Health you need to assess all of them
+139:41 before you make your conclusion of the
+139:44 yes and so what failed test so you're
+139:47 absolutely right to point that out um so
+139:51 what was interesting after that data
+139:54 came out in humans which is usually the
+139:56 opposite way around they started to look
+139:57 in in animal models and you mentioned
+139:60 the vestibular system this ability for
+140:02 us to understand motion and movement and
+140:05 there's lots of mechanisms for that they
+140:08 looked at mice and they started doing
+140:11 this rocking again and sure enough the
+140:14 mice fell asleep faster but then they
+140:18 found a strain of mice that did not have
+140:22 the lateral vestibular sensation
+140:25 mechanism and they rocked them just the
+140:28 same way zero change in their sleep
+140:32 because you could imagine well it's
+140:33 important to understand the mechanism
+140:35 here is it that when you're rocking
+140:37 there is it's not just about vestibular
+140:39 stimulation maybe that
+140:41 rocking sort of modestly changes
+140:44 friction which changes temperature you
+140:47 could come up with all sorts of wacky
+140:49 reasons this was a very clear C caal
+140:51 manipulation of the lateral vestibular
+140:53 system and if that is not in place you
+140:56 fail to get the benefit so it clearly
+140:58 has something to do with the vestibular
+141:01 system can I Venture a guess as to why
+141:03 that is yeah I interrupted but in case
+141:05 that happen to be right by some chance I
+141:08 previously talked about the um the need
+141:11 to lose uh a sense of one's posture in
+141:16 relationship to gravity in order to fall
+141:18 asleep right you have to go into this uh
+141:20 lack of proceptive awareness in order to
+141:23 fall asleep propri reception being the
+141:24 knowledge of where one's limbs are
+141:26 relative to the body and body relative
+141:27 to other surfaces and gravity yeah and
+141:30 um this is something that can be
+141:31 accomplished in these uh you know
+141:33 flotation tanks and things like that um
+141:36 and other ways go to outer space but um
+141:40 the cheaper version the cheaper version
+141:42 um
+141:44 so could it be that the rocking at that
+141:46 very slow frequency um is tapping into
+141:50 the vestibular system in a way that that
+141:52 propri receptive feedback about body
+141:54 position is somehow um uh starts to
+141:58 vanish and because I'm intrigued by this
+142:00 idea that you have to lose perception of
+142:03 your body's positioning and and propr
+142:05 receptive awareness in order to fall
+142:07 asleep uh and maybe your a description
+142:11 earlier of a protocol of going on a
+142:12 mental walk um in order to fall asleep I
+142:16 I just feel like these things are
+142:17 starting to converge on on on some
+142:19 themes here central Comm pathway that
+142:21 could be the absence of I think it's
+142:24 entirely possible in some ways right now
+142:27 we think that these two things are
+142:28 associated that as you're falling asleep
+142:31 gradually you will lose propri receptive
+142:33 sensation okay
+142:36 but simply the fact that two things are
+142:39 associated doesn't necessarily mean
+142:41 they're causal but your suggestion here
+142:43 is a very elegant way of testing that
+142:46 hypothesis which is that perhaps if you
+142:48 could show that the symmetric of
+142:51 proprioception becomes compromised when
+142:54 you start doing
+142:56 lateral sort of kinesthetic or movement
+142:59 stimulation that's a very powerful
+143:02 demonstration that it's not just so here
+143:05 with the study in the mice they lacked
+143:08 the lateral vestibular sensation and you
+143:10 lost the Sleep benefit but maybe there's
+143:12 one step down which is that when you
+143:14 lose that vestibular stimulation you
+143:17 lose the benefit on the thing that
+143:19 really is augment ing the Sleep which is
+143:22 the change in Pro reception so this is
+143:25 the first step in a chain of command and
+143:27 you've missed the final common
+143:29 transactor of that ingredient called
+143:31 better
+143:32 sleep and those I would say are probably
+143:35 the the four current bastions of sleep
+143:39 augmentation hopefully that describes to
+143:42 listeners the range of where sort of
+143:44 sleep 3.0 sleep enhancement 3.0 is going
+143:48 and also describes the way in which
+143:50 which we can come down the strata from
+143:52 high friction low friction to no
+143:54 friction um and also in terms of cost
+143:57 where you can have high cost minimal
+143:59 cost low cost I mean hot bath or shower
+144:01 is Pennies on the dollars so especially
+144:04 if you take a cold shower in the morning
+144:05 and save on your heating bill so you can
+144:07 take a little bit longer hot shower in
+144:09 the evening and then you net to zero
+144:11 difference um it's just my way of saying
+144:14 take a cold shower in the morning feels
+144:16 great when you get
+144:17 out what about some ways to enh rapid
+144:21 eye movement sleep beyond what you've
+144:24 covered up until now so I think there
+144:28 are probably two emerging data sets that
+144:31 I've been intrigued by one of which
+144:33 we've been doing some work on and it
+144:34 comes back to Thermal what I fail to
+144:37 mention is not just that you need to
+144:38 warm up to wake up which you do but you
+144:41 also need to warm up to REM sleep but
+144:44 not too much if you take an organism or
+144:48 a human being and you strip them of bed
+144:50 sheets and strip them of clothes so
+144:52 they're basically almost on
+144:55 natural if you warm the body up to what
+144:58 we call the Thermon neutral point so it
+145:02 tends to be and this sounds extreme and
+145:05 it you don't have to do this because
+145:06 you're under sheets and that makes a
+145:08 world of difference but if you warm the
+145:11 room to about 30° C which gets close to
+145:17 at the surface ambient level for your
+145:20 skin something that can bring your core
+145:22 body temperature up back up to operating
+145:25 because I told you when you go when
+145:27 you're in that deep sleep trigger Zone
+145:28 the middle Zone your core body
+145:30 temperature drops and it drops
+145:32 significantly and to wake up you have to
+145:34 warm up but on the journey to warming up
+145:37 you also have to get to Thermon
+145:40 neutrality for you to have REM sleep if
+145:44 I keep you too cold I can reduce the
+145:47 amount of REM sleep if I get you too hot
+145:50 but I can imper the amount of REM sleep
+145:54 so it's a Goldilocks phenomenon not too
+145:56 little not too much just the right
+145:58 amount if I keep you there in terms of
+146:00 your thermal um net neutrality I can
+146:03 boost your RAM sleep now that's
+146:11 fishlyn they run at different hot
+146:13 temperatures they've got different
+146:15 partner situations so you need a Clos
+146:17 loop system again but it's something
+146:20 that very interested in because almost
+146:23 all of the methods that I've described
+146:25 and you are smart to pick this up all
+146:27 target deep non-rm sleep but we spoke
+146:30 about in the first episode every stage
+146:31 of sleep is important and in subsequent
+146:33 episodes I'll tell you exactly why REM
+146:36 sleep is so critical so how can we boost
+146:38 that that's one way that we're starting
+146:40 to explore it but nothing I think solid
+146:43 yet the other is some of the drugs the
+146:47 newer sleep medications that have come
+146:49 onto the market and um again I think I
+146:51 mentioned I I did take the task and I
+146:54 feel perhaps rightfully so about the
+146:57 classic sleep medications that if you
+146:59 look at the scientific data if you can
+147:01 avoid them it's probably best to do so
+147:04 things like ambient Etc we call them the
+147:06 Z drugs because they all start their
+147:08 sort of generic names are sort of start
+147:11 with a zed you know
+147:13 um ambian for example um has uh has a
+147:18 zed at the start of it for its generic
+147:20 name but but I don't want to get into
+147:21 naming any
+147:23 necessarily yeah but um for
+147:26 ambient what's interesting about those
+147:29 medications again they're in a class of
+147:31 drugs that we call the sedative
+147:33 hypnotics so again sedation not sleep
+147:36 and also there's been some great work
+147:37 again by der and dyin colleagues if I
+147:39 were to show you the that that
+147:41 electrical signature of your deep sleep
+147:43 it does look as though those drugs kind
+147:45 of increased the amount of electrical
+147:47 activity in that slower deep sleep range
+147:50 except once you go all the way to the
+147:52 far left to the slowest of those slow
+147:54 brain movies which turns out to be the
+147:57 the types of waves that are most
+147:59 beneficial for most health related brain
+148:02 and body functions you get this huge
+148:05 dent in your electrical brain wave
+148:08 activity it's almost as though those
+148:10 drugs take a bite out of that realm of
+148:13 of electrical activity and of course
+148:15 there are issues with daytime sleepiness
+148:19 and some safety related issues that has
+148:20 been Health associations not necessarily
+148:23 causal and so I was you know I I offered
+148:26 one scientific Viewpoint of those
+148:29 medications in the book and um and so be
+148:32 it it's not as though i' I'm anti-m
+148:34 medication as I said and some of the new
+148:36 medications are very interesting brings
+148:38 me back to REM sleep there's a new class
+148:39 of sleep medications called the Doras
+148:43 and it stands for it's d o r a small s
+148:48 and it stands for Jew
+148:51 orexin receptor
+148:54 antagonists oh my goodness mouthful that
+148:57 just sounds like word salad to anyone
+148:59 who's not a
+149:00 neuroscientist orexin which is part of
+149:03 that um set of words is a chemical in
+149:07 the brain and ereen became prominent
+149:10 with the study of noopsy and what we we
+149:12 as the Royal Wii people like Emanuel
+149:15 Mano and others um at Stanford what they
+149:18 discovered was that noptic patients have
+149:20 a found deficit in this this chemical
+149:24 orexin and receptors also called
+149:26 hypocretin and it has a function both it
+149:29 turns out for wakefulness and a function
+149:31 for feeding and eating related behaviors
+149:34 hypocretin was probably more related to
+149:36 it when it was because it was discovered
+149:37 right around the same time um two
+149:40 different groups yes exactly beautiful
+149:42 two different groups named it
+149:44 differently but noopsy as some people
+149:48 may know is it's a condition to sleep
+149:50 disorder and one of the symptoms is
+149:52 called excessive daytime sleepiness
+149:54 where you have inappropriate invasions
+149:57 of sleep during the day when you want to
+149:59 be awake why well it turns out that this
+150:02 chemical ereen acts like a finger on the
+150:06 light switch of all of the apparatus in
+150:08 your brain that switches on to force you
+150:11 awake it reaches down into the it's
+150:14 released from a central part of your
+150:15 brain called the hypothalamus and it
+150:17 releases down into the brain stem to
+150:19 activate what we call the ascending
+150:21 arousal system or the reticular
+150:23 ascending arousal system of the brain
+150:25 and when that lights up it's like the
+150:27 light switch which says on for waking
+150:30 brain activity and so what was happening
+150:32 was that this ereen up higher up was not
+150:37 forcing the finger of wakefulness on
+150:41 during the day so almost instead of a
+150:43 switch which is what you
+150:44 want it was more like a dimmer switch
+150:47 and you know when you get to that dimmer
+150:49 switch point right in the middle where
+150:50 it's flickering it's on it's off it's on
+150:52 it's off that's almost the state in
+150:54 which the narcoleptic brain was because
+150:56 they had a deficiency of orexin so that
+150:58 was the ereen story in nopy so why is it
+151:02 relevant for insomnia well people
+151:04 realized the problem with Epsy is that
+151:07 they're asleep during the day when they
+151:09 want to be awake but the opposite
+151:12 problem is true of insomnia patients
+151:14 they want to be asleep at night but
+151:17 they're awake so why don't we
+151:19 selectively de develop a drug that goes
+151:22 after this finger that flips the light
+151:24 switch on for wakefulness but now let's
+151:27 block it at night so we flick the switch
+151:30 back in the off position we turn out the
+151:33 lights of the brain and we remove the
+151:36 problem of insomnia which is excessive
+151:39 wakefulness at night which is one of its
+151:42 problems but and therefore when you
+151:44 remove that indirectly what comes in its
+151:48 place is this thing called more
+151:49 naturalist sleep and that's why it's
+151:51 being more favored now as the principal
+151:54 drug um it's still not necessarily well
+151:56 known by physicians or it's not very
+151:58 well prescribed it's not very well
+151:59 covered here in the United States
+152:01 unfortunately with insurance so it's a
+152:02 very expensive option right now Health
+152:05 Providers will choose not to do that
+152:08 unfortunately so what's interesting
+152:10 about that drug though is that it's
+152:12 mixed in terms of the studies but quite
+152:15 reliably it does seem to improve sleep
+152:17 very much so but it seems to unlike
+152:19 those classic sleeping pills which
+152:21 artificially look like they're
+152:23 increasing deep sleep even though
+152:25 they're they're not doing sedation these
+152:27 drugs can improve most all aspects of
+152:29 sleep but including REM sleep which
+152:32 those classic sleeping pills did not why
+152:35 is it doing that we still don't know but
+152:37 one of the things that the these Dora
+152:39 drugs do that block the erex in that
+152:42 take off the the the on position of the
+152:45 light switch and flip them off when you
+152:47 switch it off it can actually then then
+152:50 allow the activation or the stimulation
+152:53 of something called melanin concentrated
+152:56 hor hormone or MCH in the brain and that
+153:01 when it is um triggered on can stimulate
+153:04 another chemical called acety choline in
+153:07 the brain which is a
+153:09 neurotransmitter if there is one
+153:11 neurotransmitter in the brain that seems
+153:13 to be responsible almost exclusively for
+153:16 this thing called REM sleep or
+153:17 dominantly I should say for REM sleep it
+153:19 is atile Coline this was discovered way
+153:22 back in the 1970s by my former um uh one
+153:25 of my former mentors Alan Hobson at
+153:27 Harvard and what this drug may be doing
+153:31 is indirectly boosting the amounts of
+153:33 acetal choline in the brain particularly
+153:35 in a region of the brain called the
+153:36 basil forbrain which is a REM sleep
+153:38 regulating region and that's the reason
+153:40 that you get boosts in REM sleep and
+153:42 people also report dreaming a little bit
+153:44 more too on those medications so thermal
+153:48 manipulation getting you to net neutral
+153:50 thermal zones helps increase REM sleep
+153:53 but also there are some medications that
+153:55 were not necessarily designed for REM
+153:57 sleep enhancements selectively but there
+153:59 is evidence that they do that so if you
+154:01 ask me where are we at with REM it's
+154:05 it's certainly more bereft of methods
+154:08 than deep non-rem sleep but we are
+154:10 starting to find some now given what you
+154:13 just told us about the role of ACL
+154:15 choline in Rapid eyee movement sleep
+154:17 what about taking um precur cursors to
+154:20 acetylcholine I mean certainly a good
+154:22 number of them exist yeah um you know
+154:25 even like over-the-counter supplements
+154:26 like Alpha
+154:27 GPC um and then of course there are uh
+154:31 choline donors and things like that that
+154:33 can increase uh col energic transmission
+154:36 um is that get into issues of um you
+154:40 know if one does that globally is it
+154:42 possible that you increase arousal and
+154:44 have trouble falling asleep because some
+154:45 of those coleric agents be activating so
+154:50 one of the problems the second
+154:52 is you may stop because you're going to
+154:55 have to take them before bed you may
+154:58 Brute Force REM sleep to arrive earlier
+155:01 and you may therefore come at the cost
+155:03 of of deep non-rem sleep and so you'd
+155:06 have to get uh some kind of timed
+155:08 release capsule which you can do you can
+155:11 coat these capsule you can get a timed
+155:12 release and you would want to take it
+155:15 before bed and then maybe after about
+155:17 four or five hours you would want to
+155:19 kick it into gear because now you're in
+155:22 so it's a littleit gets bit tricky yeah
+155:24 this is one of the reasons why I
+155:26 personally this is just my experience
+155:27 I'm not a fan of of supplements that tap
+155:29 into the serotonergic system for sake of
+155:31 sleep because um certainly serotonin
+155:34 plays an important role in sleep but
+155:36 anytime I've taken something you know
+155:38 5htp or something like that to try and
+155:40 improve sleep I find that um I fall
+155:42 asleep and then I wake up very deep deep
+155:45 sleep and then I wake up um very alert
+155:47 and I have trouble with the later phases
+155:49 of sleep and I think that is because yes
+155:52 serotonin is involved in sleep but it's
+155:54 involved in sleep at a very specific
+155:56 point in this as you refer to it this
+155:57 like Symphony or ballet of different
+155:59 sleep stages and how they evolve and um
+156:02 interdigitate with one another across
+156:03 the night so um while I do think there
+156:06 are things that one can use
+156:08 pharmacologically or supplement based to
+156:09 improve sleep generally I I like to
+156:12 think of those as the kind of thing that
+156:13 kind of pushes a away front of the whole
+156:14 sleep process yeah as opposed to trying
+156:16 to tap into one specific
+156:18 neurotransmitter within the sleep
+156:20 ballet exactly yeah I I like that way of
+156:23 thinking and you you do have to be
+156:25 careful because in biology it's often
+156:29 rare that there are any free lunches in
+156:31 truth you know Nature has optimized our
+156:34 system so exquisitly that when you start
+156:37 to try and gain the system for one thing
+156:40 be very mindful that it may come at the
+156:43 cost of something else and that's why
+156:45 whenever we're doing these types of sort
+156:48 of developments of Technologies for
+156:50 sleep we are very cautious not just to
+156:52 say did we improve the thing that we're
+156:54 targeting but first call of business in
+156:56 medicine is not will this drug help you
+156:59 but firstly is there any downside in
+157:02 terms of will this drug hurt you and
+157:04 then you have to understand the cost
+157:06 ratio benefit between those two things
+157:09 yeah just one more anecdote uh that is
+157:11 in agreement with what you said nowadays
+157:13 there's an increased excitement around
+157:15 peptides the use of peptides there is um
+157:18 and I I currently don't use any but I
+157:20 did a short run with you know occasional
+157:23 use of cellin which is a secretagogue
+157:26 which is a growth hormone right SEC it
+157:28 promotes the secretion of growth hormone
+157:31 not growth hormone itself I took it not
+157:32 many times and I was tracking my sleep
+157:34 and what I noticed is it um put me into
+157:37 a little bit of a hypnotic State dreams
+157:38 were very intense but um deep deep sleep
+157:42 but according to my sleep tracker I only
+157:45 ran this for maybe three nights um
+157:47 according to my sleep tracker it
+157:49 completely eliminate all my rapid eye
+157:51 movement sleep at least as measured by
+157:53 the sleep tracker but the amount of of
+157:56 Deep Sleep of slow wave sleep just like
+157:58 massively expanded so that that can't be
+158:01 good that that can't be good I mean know
+158:03 you don't want to mess with that
+158:06 cocktail ratio that we described in the
+158:07 first
+158:08 episode presume that it's it's emerged
+158:11 as the correct you know Da Vinci Code of
+158:14 sleep stage recipes and there may be a
+158:19 time and a place where you want to over
+158:22 index on one of those things for
+158:25 whatever reason but to do it
+158:27 consistently and permanently I would
+158:30 again say if if you think within the
+158:33 space of a
+158:35 lifetime
+158:36 that you know something that you know
+158:41 2.6 million years of evolution has not
+158:45 understood chances are you're probably
+158:47 wrong I agree um um and certainly later
+158:52 in this series we will touch into some
+158:54 of the over-the-counter supplements and
+158:55 other things that one can do in order to
+158:57 augment sleep that do seem to have some
+158:59 benefit because there are uh such things
+159:02 um but in the
+159:03 meantime thank you for providing this
+159:06 incredible Arc of description of basic
+159:10 sleep hygiene and regularity light dark
+159:13 temperature getting out of bed when you
+159:15 can't sleep alcohol food caffeine
+159:17 cannabis unconventional
+159:20 protocols and let's call them Advanced
+159:23 protocols electrical protocol brain
+159:26 stimulation in other words um thermal
+159:28 manipulation auditory stimulation
+159:31 kinesthetic and then these rapid eye
+159:34 movement enhancing um drugs and on and
+159:38 on um Matt uh I can't thank you enough
+159:42 this has been a just
+159:44 uh replete with actionable tools and
+159:47 considerations and I love that you took
+159:49 us to the the The Cutting Edge of of
+159:51 what's Happening Now I think uh it's
+159:53 wonderful to talk about the history of a
+159:55 field and what was discovered it's
+159:57 wonderful to talk about the present but
+159:58 it's wonderful that you've um put our
+160:01 eyes uh a bit into the future of what
+160:03 the technology for Sleep uh enhancement
+160:06 and monitoring holds so once again thank
+160:10 you um you're so welcome if folks
+160:13 haven't already seen um or listen to
+160:15 episode one highly recommend they do and
+160:18 of course we will be back soon with
+160:20 episode three which is going to get into
+160:24 all the science and acual
+160:26 protocols related to napping and
+160:29 caffeine and some other exciting things
+160:33 that I know impact people's daily lives
+160:35 and that they can get moving on should
+160:37 they choose right away and by moving on
+160:39 I mean to
+160:41 sleep thank you again Delight cannot
+160:44 wait for the next recording thank you
+160:46 for joining me for today's episode with
+160:47 Dr Matthew Walker to learn more about Dr
+160:50 Walker's research and to learn more
+160:52 about his book and his social media
+160:53 handles please see the links in our show
+160:55 note captions if you're learning from
+160:57 Andor enjoying this podcast please
+160:59 subscribe to our YouTube channel that's
+161:01 a terrific zeroc cost way to support us
+161:03 in addition please subscribe to the
+161:05 podcast on both Spotify and apple and on
+161:07 both Spotify and apple you can leave us
+161:09 up to a five-star review please also
+161:11 check out the sponsors at the beginning
+161:13 and throughout today's episode that's
+161:15 the best way to support this podcast if
+161:17 you have any questions for me or
+161:18 comments about the podcast or topics or
+161:20 guests that you'd like me to feature on
+161:22 the hubman Lab podcast please put those
+161:24 in the comment section on YouTube I do
+161:26 read all the comments on many episodes
+161:28 of The hubman Lab podcast we discuss
+161:30 supplements while supplements aren't
+161:32 necessary for everybody many people
+161:34 derive tremendous benefit from them for
+161:35 things like improving sleep for hormone
+161:37 support and for Focus to learn more
+161:39 about the supplements discussed on the
+161:40 hubman loud podcast go to live momentus
+161:43 spelled o us that's Liv mous.com
+161:46 huberman if you're not already following
+161:48 me on social media I'm hubman lab on all
+161:50 social media platforms so that's
+161:52 Instagram X LinkedIn Facebook and
+161:55 threads and on all those platforms I
+161:57 discuss science and science related
+161:58 tools some of which overlaps with the
+162:00 content of the hubman Lab podcast but
+162:02 much of which is distinct from the
+162:04 content covered on the huberman Lab
+162:05 podcast so again it's hubman lab on all
+162:07 social media platforms if you haven't
+162:09 already subscribed to our neural network
+162:11 newsletter our neural network newsletter
+162:13 is a zeroc cost newsletter that provides
+162:15 podcast summaries as well as protocols
+162:17 in the form of brief 1 to three page PD
+162:19 f s that cover everything from
+162:21 neuroplasticity and learning to sleep to
+162:23 deliberate cold exposure and deliberate
+162:25 heat exposure we have a foundational
+162:27 Fitness protocol and much more all of
+162:29 which again is completely zero cost you
+162:31 simply go to huberman lab.com go to the
+162:33 menu tab scroll down to newsletter and
+162:35 by supplying your email you can
+162:37 subscribe I want to point out that we do
+162:39 not share your email with anybody thank
+162:41 you once again for joining me for
+162:42 today's discussion all about sleep with
+162:44 Dr Matthew Walker and last but certainly
+162:47 not least thank you for your interest in
+162:49 sign that's

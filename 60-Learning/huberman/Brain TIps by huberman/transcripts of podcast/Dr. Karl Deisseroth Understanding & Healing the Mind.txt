@@ -1,0 +1,3545 @@
+00:00 welcome to the hubermann lab podcast
+00:02 where we discuss science and
+00:04 science-based tools for everyday life
+00:09 i'm andrew huberman and i'm a professor
+00:11 of neurobiology and ophthalmology at
+00:13 stanford school of medicine
+00:15 today i have the pleasure of introducing
+00:17 the first guest of the huberman lab
+00:18 podcast my guest is dr carl deisseroth
+00:22 dr carl deisseroth is a medical doctor
+00:24 he's a psychiatrist and a research
+00:26 scientist at stanford school of medicine
+00:29 in his clinical practice
+00:30 he sees patients dealing with a range of
+00:32 nervous system disorders including
+00:34 obsessive compulsive disorder autism
+00:37 attention deficit disorders
+00:39 schizophrenia mania
+00:41 anxiety disorders and eating disorders
+00:44 his laboratory develops and explores
+00:47 tools with which to understand how the
+00:49 nervous system works in the healthy
+00:51 situation as well as in disorders of the
+00:53 mind dr dyseros laboratory has pioneered
+00:56 the development and use of what are
+00:58 called channelopsins proteins that come
+01:00 from algae which can now be introduced
+01:03 to the nervous systems of animals and
+01:05 humans in order to precisely control the
+01:08 activity of neurons in the brain and
+01:09 body with the use of light
+01:11 this is a absolutely transformative
+01:14 technology
+01:15 because whereas certain drug treatments
+01:17 can often relieve certain symptoms of
+01:19 disorders they often carry various side
+01:21 effects and in some individuals often
+01:23 many individuals these drug treatments
+01:25 simply do not work the channel options
+01:28 and their related technologies stand to
+01:30 transform the way that we treat
+01:31 psychiatric illness and various
+01:34 disorders of movement and perception
+01:36 in fact just recently the channel
+01:38 options were applied in a human patient
+01:41 to allow an adult fully blind human
+01:43 being to see light for the very first
+01:45 time we also discussed dr daiseroth's
+01:48 newly released book which is entitled
+01:50 projections a story of human emotions
+01:53 this is an absolutely remarkable book
+01:56 that uses stories about his interactions
+01:58 with his patients to teach you how the
+02:01 brain works in the healthy and diseased
+02:02 state and also reveals the motivation
+02:06 for and discovery of these channelopsins
+02:08 and other technologies by carl's
+02:10 laboratory that are being used now to
+02:12 treat various disorders of the nervous
+02:14 system and that in the future are
+02:16 certain to transform the fields of
+02:18 psychiatry mental health and health in
+02:20 general i found our conversation to be
+02:22 an absolutely fascinating one about how
+02:25 the brain functions in the healthy state
+02:27 and why and how it breaks down in
+02:30 disorders of the mind we also discuss
+02:32 the current status and future of
+02:34 psychedelic treatments for psychiatric
+02:36 illness as well as for understanding how
+02:38 the brain works more generally we also
+02:40 discuss issues of consciousness and we
+02:43 even delve into how somebody like carl
+02:45 who's managing a full-time clinical
+02:47 practice and a 40-plus person laboratory
+02:50 and a family of five children and is
+02:52 happily married how he organizes his
+02:54 internal landscape his own thinking in
+02:57 order to manage that immense workload
+02:59 and to progress forward for the sake of
+03:01 medicine and his pursuits in science i
+03:04 found this to be an incredible
+03:06 conversation i learned so much i also
+03:08 learned through the course of reading
+03:10 carl's book projections that not only is
+03:12 he an accomplished psychiatrist and
+03:15 obviously an accomplished research
+03:16 scientist and a family man but he's also
+03:19 a phenomenal writer projections is
+03:21 absolutely masterfully written it's just
+03:23 beautiful and it's accessible to anybody
+03:25 even if you don't have a science
+03:26 background
+03:27 so i hope that you'll enjoy my
+03:29 conversation with carl deisseroth as
+03:31 much as i did and thank you for tuning
+03:33 in before we begin i want to point out
+03:35 that this podcast is separate from my
+03:37 teaching and research roles at stanford
+03:39 in my desire and effort to bring zero
+03:41 cost to consumer information about
+03:42 science and science related tools to the
+03:44 general public i'd like to acknowledge
+03:46 the sponsors of today's podcast our
+03:48 first sponsor is roka roka makes
+03:50 eyeglasses and sunglasses that in my
+03:52 opinion are the very highest quality out
+03:54 there the company was founded by two
+03:57 all-american swimmers from stanford and
+03:59 everything about the eyeglasses and
+04:00 sunglasses was developed with
+04:02 performance in mind
+04:04 one of the things i really love about
+04:05 roca sunglasses is that unlike other
+04:08 sunglasses that make it hard to see when
+04:10 there's a lot of cloud cover or when the
+04:12 shadows change or environmental
+04:13 conditions change with roca sunglasses
+04:16 they clearly understand the science of
+04:18 the visual system because when i put
+04:20 them on for the first time i noticed
+04:21 that as i moved into shadows or the
+04:23 cloud cover changed or the day got
+04:25 brighter or dimmer
+04:27 everything was still crystal clear and
+04:28 that's also because the lenses are
+04:30 tremendously high optical clarity and
+04:33 the glasses are really lightweight you
+04:35 don't even notice that they're on
+04:36 the other thing is that the eyeglasses i
+04:38 wear readers at night they're incredibly
+04:40 lightweight and for both the sunglasses
+04:42 and eyeglasses the aesthetic is terrific
+04:44 unlike a lot of performance eyewear
+04:47 which frankly can look kind of
+04:48 cyborg-like and kind of ridiculous the
+04:50 aesthetic of the glasses is such that
+04:51 you could really wear them anywheres
+04:53 indoors or outdoors if you'd like to try
+04:56 roka eyeglasses you can go to roca
+04:58 that's
+04:59 roka.com and enter the code huberman to
+05:01 save 20 on your first order that's roca
+05:05 roka.com and enter the code huberman at
+05:08 checkout today's podcast is also brought
+05:10 to us by inside tracker
+05:12 inside tracker is a personalized
+05:13 nutrition platform that analyzes data
+05:15 from your blood and dna to help you
+05:17 better understand your body and reach
+05:19 your health goals i am a big believer in
+05:21 getting regular blood work done and now
+05:23 with the advent of good genetic dna
+05:26 tests i'm also a believer in analyzing
+05:28 your dna the simple reason for this is
+05:30 that many of the factors that impact our
+05:32 immediate and long-term health can only
+05:34 be measured and evaluated with a quality
+05:37 blood test and now the dna tests further
+05:39 inform our immediate and long-term
+05:41 health one of the problems with a lot of
+05:43 dna tests and blood tests out there
+05:45 however is that you get the information
+05:47 back and you don't know what to do with
+05:48 that information with inside tracker you
+05:50 get the numbers back of different
+05:52 metabolic factors hormones etc but it
+05:54 also provides simple directives as to
+05:56 how perhaps you might want to change
+05:58 your nutritional intake or your exercise
+06:00 regimen or other lifestyle factors to
+06:03 bring those numbers into alignment with
+06:05 where you'd like them to be
+06:06 inside tracker also makes this really
+06:08 easy they have a dashboard that makes
+06:10 organizing that all very simple and they
+06:12 can even have someone come to your house
+06:14 to take the blood and dna test if you'd
+06:16 like to try inside tracker you can visit
+06:18 insidetracker.com
+06:20 huberman to get 25 off any of inside
+06:22 tracker's plans just use the code
+06:24 huberman at checkout today's episode is
+06:26 also brought to us by athletic greens
+06:29 athletic greens is an all-in-one vitamin
+06:30 mineral probiotic drink
+06:32 i started taking athletic greens way
+06:34 back in 2012 and i've taken it ever
+06:36 since so i'm delighted that they're
+06:37 sponsoring the podcast the reason i
+06:39 started taking athletic greens and that
+06:41 i continue to take athletic greens is
+06:43 that it covers all my vitamin and
+06:45 mineral bases and it covers my probiotic
+06:47 needs there's now a wealth of data
+06:49 showing that probiotics support a
+06:51 healthy gut microbiome and that a
+06:53 healthy gut microbiome supports the gut
+06:55 brain access for healthy mood it also
+06:57 supports metabolism immune function
+06:60 endocrine that means hormone function
+07:02 and a host of other important biological
+07:04 functions i drink it once or twice a day
+07:07 i mix it with water and a little bit of
+07:08 lemon juice or some lime juice and it's
+07:10 absolutely delicious if you'd like to
+07:12 try athletic greens you can go to
+07:13 athleticgreens.com
+07:15 hubermann and if you do that you can
+07:17 claim a special offer where there will
+07:19 give you a year's supply of vitamin d3
+07:22 in addition they'll give you five free
+07:23 travel packs vitamin d3 as we all know
+07:26 is very important for a huge range of
+07:28 biological functions and health again
+07:30 that's athletic greens.com huberman for
+07:33 your athletic greens the five free
+07:34 travel packs and the year's supply of
+07:36 vitamin d3 and now my conversation with
+07:39 dr carl deisseroth
+07:42 well thanks for being here thanks for
+07:43 having me it's been a long time coming
+07:46 for me uh because uh you may not know
+07:49 this but one of the reasons i started
+07:51 this podcast was actually so i could
+07:53 have this conversation
+07:54 it's it's but one there are other
+07:56 reasons
+07:57 but one of the goals is to be able to
+08:01 hold conversations with colleagues of
+08:03 mine
+08:04 that are doing incredible work in the
+08:06 realm of science and then here we also
+08:07 have this
+08:08 really special opportunity because
+08:10 you're also a clinician you see patients
+08:12 and have for a long time
+08:14 so for people that might not be so
+08:16 familiar with the fields of neuroscience
+08:17 etc
+08:19 what is the difference between neurology
+08:21 and psychiatry
+08:23 well
+08:24 you know i'm married to a neurologist
+08:26 and i am a psychiatrist and we make fun
+08:27 of each other all the time so
+08:29 this is a lot of neuroscientists and a
+08:32 lot of brain clinicians actually think
+08:34 these two should be the same field at at
+08:37 some point in the future they were in
+08:39 the past they started together
+08:41 psychiatry though uh focuses on
+08:44 disorders where we can't
+08:46 see something that's physically wrong
+08:48 where we don't have a measurable there's
+08:49 no blood test
+08:51 that makes the diagnosis there's no
+08:53 brain scan that tells us this is
+08:54 schizophrenia this is depression for an
+08:56 individual patient
+08:58 and so psychiatry is is much more
+09:01 mysterious and
+09:03 the only tools we have are words
+09:06 neurologists are
+09:07 fantastic physicians they see
+09:10 the stroke on brain scans they see the
+09:13 seizure
+09:14 and the pre-seizure activity with an eeg
+09:18 and they can measure
+09:19 and treat
+09:21 based on those measurables
+09:22 in psychiatry we have a harder job i
+09:24 think we
+09:26 use words
+09:27 we have rating scales for symptoms we
+09:29 can measure depression and autism with
+09:31 rating scales but those are words still
+09:34 and ultimately that's what psychiatry is
+09:36 built around it's it's an odd situation
+09:39 because we've got
+09:40 the most complex
+09:43 beautiful mysterious
+09:45 incredibly engineered uh object in the
+09:48 universe and yet all we have are words
+09:50 to to find our way in
+09:52 so do you find that if a patient
+09:55 is
+09:56 very verbal or hyperverbal that you have
+09:58 an easier time diagnosing them as
+10:00 opposed to somebody who's
+10:02 more quiet and reserved or it's i can
+10:05 imagine the opposite might be true as
+10:06 well well it because we only have words
+10:08 you put your finger on a key point
+10:11 if they don't speak that much in
+10:12 principle it's harder
+10:14 the lack of speech can be a symptom we
+10:16 can see that in depression we can see
+10:17 that in the negative symptoms of
+10:19 schizophrenia we can see that in autism
+10:21 sometimes by itself that is a symptom of
+10:24 a reduced speech but ultimately you do
+10:26 need something you need uh some some
+10:28 words to help guide you and that in fact
+10:30 there's challenges that i can tell you
+10:33 about where patients with depression
+10:35 who are so depressed they can't speak
+10:38 that makes it a bit of a challenge to
+10:40 distinguish depression from some of the
+10:42 other reasons they might not be speaking
+10:44 and this is a sort of the art and the
+10:46 science of psychiatry
+10:48 um do you find that
+10:49 there are
+10:50 patients that have
+10:52 well let's call them comorbidities or
+10:54 conditions where
+10:55 they would land in both psychiatry and
+10:57 neurology meaning uh there's damage to a
+10:60 particular area of the brain and
+11:01 therefore they're depressed and
+11:04 how do you tease that out as a
+11:05 psychiatrist yeah this happens all the
+11:07 time parkinson's disease is a great
+11:09 example
+11:11 it's a it's a it can be
+11:13 debilitating in so many ways people have
+11:16 trouble moving they have trouble walking
+11:18 and trouble swallowing
+11:20 and they can have
+11:23 truly severe depression
+11:25 and this is you might say oh well
+11:27 they've got a life-threatening illness
+11:30 but there are plenty of neurological
+11:32 disorders where depression is not a
+11:34 strong
+11:35 strongly comorbid
+11:36 symptom
+11:38 like als lou gehrig's disease for
+11:39 example depression is not a strong
+11:42 strongly co-morbid in that disease but
+11:44 in parkinson's it is extremely common
+11:47 and as you know in parkinson's disease
+11:49 we have loss of the dopamine neurons in
+11:51 the
+11:52 in the midbrain and this is a very uh
+11:56 you know specific population of cells
+11:58 that's dying and probably that leads to
+12:00 both the movement disorder and the
+12:03 depression there are many examples of
+12:05 that where these two fields come
+12:06 together and
+12:08 you really need to work as a team i've
+12:09 had patients in my clinic
+12:11 that i i treat the depression associated
+12:14 with their parkinson's and a neurologist
+12:15 treats the movement associated with the
+12:17 parkinson's and we work together
+12:20 do you think will you will ever have a
+12:21 blood test for depression or
+12:23 schizophrenia or autism and would that
+12:26 be a good or a bad thing
+12:29 i think ultimately there will be
+12:31 quantitative tests uh
+12:33 already efforts are being made to look
+12:35 at certain rhythms in the brain using
+12:37 external eegs to look at brain waves
+12:40 effectively look at the ratios of
+12:42 certain frequencies to other frequencies
+12:45 and there's some progress being made on
+12:46 that front uh it's not as good as it
+12:49 could be it doesn't really give you the
+12:51 confidence for the individual patient
+12:52 that you would you would like
+12:54 but ultimately what's going on in the
+12:56 brain in psychiatric disease is physical
+12:60 and it's due to the circuits and the
+13:02 connections and the projections in the
+13:03 brain that are
+13:05 not working as they would in a typical
+13:07 situation
+13:08 and
+13:09 i i do think we'll have those
+13:11 measurables at some point now is that
+13:13 good or bad uh you know i i think that
+13:15 will be good one of the challenges we
+13:17 have with
+13:19 psychiatry is it is an art as well as a
+13:21 science to elicit these uh symptoms uh
+13:25 in a precise way it does take some time
+13:28 and it would be great if we could just
+13:30 do a quick measurement
+13:32 could it be abused or or misused
+13:35 certainly but that's i think true for
+13:37 all of medicine
+13:38 i want to know and i'm sure there are
+13:40 several but what do you see as the
+13:42 biggest challenge facing psychiatry and
+13:44 the treatment of mental illness
+13:47 today
+13:49 i think we have uh
+13:51 we're making progress on what the
+13:53 biggest challenge is which i think
+13:54 there's still such a strong stigma for
+13:56 psychiatric disease that
+13:58 uh patients often don't come to us
+14:01 and
+14:04 they feel that they should be able to
+14:06 handle this on their own
+14:09 and that that can slow treatment it can
+14:11 lead to you know worsening symptoms
+14:14 we know for example patients who have
+14:16 untreated anxiety issues if you go
+14:19 for a year or more with a serious
+14:21 untreated anxiety issue that can convert
+14:24 to depression you can add another
+14:27 problem on top of the anxiety and so it
+14:29 would be
+14:31 you know why do people not come for
+14:32 treatment they they feel like this is
+14:34 something they should be able to master
+14:36 on their own uh which which can be true
+14:38 but uh usually uh some help is is is a
+14:42 good thing
+14:43 that raises it a question related to
+14:45 something i heard you say many years ago
+14:48 at a lecture which was that
+14:50 um this was a scientific lecture and you
+14:51 said you know
+14:52 we don't know how other people feel most
+14:55 of the time we don't even really know
+14:56 how we feel i mean we could elaborate on
+14:59 that a little bit and the
+15:01 the um dearth of
+15:03 of ways that we
+15:05 we have to talk about feelings i mean
+15:08 there's so many words i don't know how
+15:10 many but i'm guessing they're more than
+15:11 a dozen words to describe the state that
+15:14 i call sadness but as far as i
+15:16 understand we don't have any way of
+15:17 comparing that in a real objective sense
+15:20 so how as a psychiatrist when your job
+15:22 is to use words to diagnose
+15:25 words of the patient to diagnose do you
+15:28 maneuver around that and what is this
+15:30 landscape that we call feelings or
+15:31 emotions
+15:33 this is uh really interesting uh people
+15:37 here we have a there's a tension between
+15:39 the words that we've built up in the
+15:40 clinic that mean something to the to the
+15:43 physicians and then there's the
+15:45 colloquial use of words that may not be
+15:47 the same and so that's the first level
+15:49 we have to sort out when someone says
+15:51 you know i'm i'm depressed uh what
+15:54 exactly do they mean by that
+15:56 uh that may be different from from what
+15:58 we're talking about in terms of
+15:59 depression so part of psychiatry is to
+16:01 get
+16:01 beyond that word and to get into how
+16:04 they're actually feeling get get rid of
+16:06 the the jargon and get to real world
+16:09 examples of of how they're feeling so
+16:12 you know
+16:13 how do you
+16:14 what how much do you look forward into
+16:16 the future how much
+16:18 uh hope do you have how much planning
+16:20 are you doing for the future so these
+16:22 here now you're getting into actual
+16:24 things you can talk about that are
+16:25 unambiguous if someone says yeah i can't
+16:28 even i can't even think about tomorrow i
+16:31 i'm not
+16:32 i don't see how i'm going to get to
+16:33 tomorrow that that's a nice precise
+16:36 thing that you know it's it's sad it's
+16:38 tragic but but it's also that means
+16:40 something
+16:41 and we know what that means that's the
+16:42 hopelessness symptom of depression
+16:45 and and that is what i try to do when i
+16:47 do a psychiatric interview i try to get
+16:49 past the jargon and get to what's
+16:50 actually happening in the patient's life
+16:52 and in their mind but as you say
+16:54 ultimately you know this shows up across
+16:58 i i
+16:59 address this issue every day in my life
+17:01 whether it's in the lab where we're
+17:03 looking at
+17:04 animals
+17:05 whether fish or mice or rats and
+17:07 studying their behavior or when i'm in
+17:10 a conversation with just a friend or a
+17:12 colleague
+17:14 or when i'm talking to a patient i never
+17:16 really know what's going on inside the
+17:18 mind of the other person
+17:21 i get i get some feedback i get words
+17:24 i get behaviors i get actions but i
+17:26 never really know
+17:27 and as you said at the very beginning of
+17:29 the question you know often we don't
+17:30 even have the words and the insight to
+17:32 even understand what's going on in our
+17:34 own mind i think a lot of psychiatrists
+17:36 are pretty introspective that's part of
+17:38 the reason they end up in that specialty
+17:40 and so
+17:42 maybe we
+17:43 spend a little more time than the
+17:44 average person thinking about what's
+17:46 going on within but it doesn't mean we
+17:47 have answers
+17:49 so in
+17:51 this uh area of trying to figure out
+17:53 what's going on under the hood through
+17:55 words it sounds like certain words
+17:58 uh would relate to this uh this idea of
+18:01 anticipation and hope um is it fair to
+18:04 say that that somehow relates to the
+18:05 dopamine system in the sense that
+18:08 dopamine is involved in motivated
+18:09 behaviors i mean is that an if i say for
+18:12 instance and i i won't ask you to run a
+18:15 session with me here
+18:17 for free um we'll do that off camera
+18:19 okay right um
+18:21 if i were to say you know i i just can't
+18:24 imagine
+18:25 the
+18:26 tomorrow i just i i just can't do it so
+18:29 that's
+18:30 that's not action based that's purely
+18:32 based on my my internal narrative um but
+18:35 i could imagine things like you know i i
+18:38 have a terrible time sleeping i'm not
+18:40 hungry i'm not eating so statements
+18:42 about physical actions i'm guessing also
+18:44 have
+18:45 um validity absolutely and there are now
+18:48 ways to
+18:49 measure
+18:50 the accuracy of those statements like
+18:52 for instance if i gave you permission
+18:54 you could know if i slept last night or
+18:56 whether or not i was just saying i had a
+18:57 poor night's sleep yes that's right so
+19:00 in moving forward through 2021 and into
+19:03 the next 10 and 100 years of psychiatry
+19:06 do you think that
+19:07 the body reporting some of the actions
+19:11 of a human
+19:12 are going to become useful and and m
+19:15 mesh with the words in a way that's
+19:17 going to make your job easier i do think
+19:19 that's true and these the two things
+19:21 you've mentioned eating and sleeping
+19:22 those are additional
+19:25 criteria that we use to diagnose
+19:26 depression these are the vegetative
+19:28 signs we call them of depression poor
+19:29 sleep and poor eating and if you have a
+19:31 baseline for somebody that's the real
+19:33 challenge though what's different in
+19:35 that person some people with depressed
+19:37 they sleep more some people who are
+19:39 depressed they sleep less
+19:40 some people who are depressed they're
+19:42 more physically agitated and they move
+19:44 around more some people who are
+19:45 depressed they move less even while
+19:47 they're awake
+19:48 and so you need here's the challenge is
+19:50 you can't just look at how they are now
+19:53 you have to get a baseline
+19:56 and then see how it's changed and that
+19:58 can be a challenge that raises
+20:00 you know ethical issues
+20:02 how do you how do you collect that
+20:04 baseline information from someone
+20:05 healthy i don't i don't think that's
+20:07 something we have solved
+20:08 of course you know with phones and
+20:10 accelerometers and phones you could in
+20:12 principle collect a lot of baseline
+20:14 information from people
+20:16 but that would have to be uh treated
+20:18 very uh carefully for privacy reasons
+20:21 and in terms of measuring one's own
+20:23 behavior you know i i've heard of work
+20:26 that's going on
+20:28 sam golden up at the university of
+20:29 washington um who works on aggression
+20:31 and animal models was telling me that
+20:33 there's some effort that he's making and
+20:35 perhaps you're involved in this work as
+20:36 well i don't know
+20:37 of um devices that would allow people
+20:41 to detect for instance when they're
+20:43 veering towards a depressive episode for
+20:45 themselves that they may choose or not
+20:47 choose to report that to their clinician
+20:49 maybe they don't even have a clinician
+20:50 maybe this person that you referred to
+20:52 at the beginning uh this person who
+20:54 doesn't feel comfortable coming to talk
+20:55 to you
+20:56 they um maybe something is measuring
+20:59 changes in the inflection of their voice
+21:01 or the the speed at which they get up
+21:03 from a chair do you think that those
+21:04 kind of metrics will eventually inform
+21:06 somebody hey you know you're in trouble
+21:08 this is getting to this question of the
+21:10 back to the statement that i heard you
+21:12 make and wrong in my mind now i think
+21:13 for more than a decade which is
+21:15 oftentimes we don't even know how we
+21:17 feel yeah you know that that i do like
+21:19 because that gives the patient the
+21:21 agency to to detect what's going on and
+21:23 even separate from modern technology
+21:25 this has been part of the the art of
+21:27 psychiatry is to help patients realize
+21:29 that sometimes other people
+21:31 observing them
+21:32 can give them the earliest warning signs
+21:34 of depression we see this very often in
+21:36 in family they'll notice when the
+21:39 patient is changing
+21:40 before the patient does
+21:42 and then there are things the patient
+21:43 may notice but not correctly ascribed to
+21:46 the onset of depression and a classic
+21:48 example of that is what we call early
+21:50 morning awakening and this is something
+21:52 that can happen very early as people
+21:54 start to slide into depression they
+21:55 start to wake up earlier and earlier you
+21:57 know just inexplicably they're awake
+21:60 this is like 2 a.m 3 a.m
+22:02 it could start yeah it could start at 5
+22:04 00 a.m could go to four
+22:05 and unable to fall back asleep and they
+22:07 will fall back asleep exactly uh so
+22:09 that's and that they may not
+22:11 know what to do with that it could just
+22:13 be from their perspective it's just
+22:14 something that's happening
+22:16 but if you put enough of that
+22:17 information together that that could be
+22:19 a useful warning sign for the patient
+22:21 and it could help them seek treatment
+22:22 and i think that is a something that
+22:23 could be really valuable interesting
+22:26 so
+22:27 in
+22:28 this framework of you know needing words
+22:31 to self-report or machines to detect how
+22:33 we feel or and maybe inform a
+22:36 psychiatrist uh how a patient feels i
+22:39 want to
+22:40 touch on
+22:41 some of the technologies that you've
+22:42 been involved in building
+22:44 but as a way to march into that
+22:48 are there any
+22:50 very good treatments for psychiatric
+22:52 disease meaning are there currently any
+22:54 pills potions forms of communication
+22:57 that reliably work every time
+23:00 or work in most patients and could you
+23:02 give a couple examples of great
+23:03 successes of psychiatry if they exist
+23:05 yes yeah we are fortunate in this coming
+23:08 back to my uh you know the the
+23:11 joking between my wife and myself in
+23:13 terms of neurology and psychiatry
+23:15 we actually in psychiatry despite the
+23:18 depths of our
+23:20 the mystery we struggle with
+23:22 many of our treatments are actually you
+23:23 know we're we may be doing better than
+23:25 some other specialties in terms of
+23:27 actually causing you know therapeutic
+23:28 benefit for patients we do help patients
+23:32 you know the patients who suffer from
+23:35 by the way both medications and talk
+23:36 therapy have been shown to be extremely
+23:38 effective in many cases uh for example
+23:40 people with panic disorder
+23:43 cognitive behavioral therapy just
+23:44 working with words helping people
+23:46 identify the early signs of when they're
+23:48 starting to move toward a panic attack
+23:49 what are the cognitions that are
+23:51 happening
+23:52 you can train people to derail that and
+23:54 you can very potently treat panic
+23:56 disorder that way how long does
+23:58 something like that take for on average
+24:00 for a motivated insightful patient you
+24:02 can have a very uh you know cookbooki
+24:06 series of sessions you know six to
+24:08 twelve sessions or even less for someone
+24:10 who's very uh insightful and motivated
+24:12 and it can have a very powerful effect
+24:14 that quickly
+24:16 and that's just with words
+24:18 there are many psychiatric medications
+24:19 that are very effective for
+24:22 the conditions that they're treating
+24:24 antipsychotic medications they have side
+24:26 effects but boy do they work they really
+24:29 can clear up particularly the positive
+24:31 symptoms of of schizophrenia for example
+24:34 the auditory hallucinations the paranoia
+24:37 people's lives can be turned around by
+24:38 these um we should clarify positive
+24:40 symptoms you mean not positive in the in
+24:43 the qualitative sense you mean positive
+24:44 meaning that the appearance of something
+24:46 abnormal exactly yeah thank you for that
+24:48 clarification when we say positive
+24:50 symptoms we do mean the addition of
+24:52 something that wasn't there before like
+24:53 a hallucination or a paranoia and that
+24:56 stands in contrast to the negative
+24:57 symptoms where something is taken away
+24:59 and these are patients who are
+25:02 who are withdrawn they have what we call
+25:04 thought blocking they can't even
+25:06 progress forward in a sequence of
+25:08 thoughts
+25:09 uh both of those can be part of
+25:10 schizophrenia the
+25:12 the
+25:13 hallucinations and the paranoia are more
+25:15 effectively treated right now but they
+25:16 are effectively treated
+25:18 and then you know this is a frustrating
+25:21 and yet heartening aspect of psychiatry
+25:24 there are treatments like electro
+25:25 controls electroconvulsive therapy which
+25:27 is where you know it's extremely
+25:30 effective for depression we have
+25:32 patients who
+25:33 nothing else works for them
+25:35 or they can't tolerate medications and
+25:39 you can administer under very safe
+25:41 controlled condition where the patient's
+25:43 body is not moving they're put into a
+25:45 very safe
+25:46 situation where the body doesn't move or
+25:48 seize it's just an internal
+25:51 process that's triggered in the brain
+25:53 this is an extraordinarily effective
+25:54 treatment for treatment resistant
+25:56 depression at the same time i find it as
+25:59 as heartening as it is to see patients
+26:01 respond to this with with uh who have
+26:04 severe depression i'm also frustrated by
+26:06 it why why can't we do something more
+26:08 precise than this for these very severe
+26:11 cases and people have sought for decades
+26:13 to understand
+26:15 how is it that a seizure is leading to
+26:18 the relief of depression and we don't
+26:19 know the answer yet we would love to do
+26:21 that people are working hard on that but
+26:23 that is a treatment that does work too
+26:25 uh all in all these cases though in
+26:27 psychiatry the the frustrating thing is
+26:30 that we don't have
+26:32 the level of understanding that a
+26:34 cardiologist has and thinking about the
+26:35 heart you know the heart is we now know
+26:38 it's a pump it's pumping blood and so
+26:40 you can look at everything about
+26:42 how it's working or not working in terms
+26:44 of that
+26:45 frame it's clearly a pump
+26:47 we don't really have that level of
+26:50 what what is the circuit really there
+26:52 for in psychiatry um and that's that's
+26:55 what is missing that's what we need to
+26:58 find so we can design truly effective
+27:00 and specific treatments so
+27:03 what do you what are the pieces that are
+27:05 going to be required to
+27:07 cure autism
+27:09 cure parkinson's
+27:10 cure schizophrenia i would imagine
+27:13 there are several elements in bins here
+27:16 understanding that the natural biology
+27:19 understanding what the activity patterns
+27:21 are how to modify those maybe um you
+27:23 could just tell us what you think what
+27:25 is the the bento box of the perfect
+27:28 cure yeah
+27:30 i think the first thing we need is
+27:31 understanding we need we need is almost
+27:34 every psychiatric treatment has been
+27:36 serendipitously identified just noting
+27:38 by chance that something that was
+27:40 done
+27:41 for some person also had a side effect
+27:44 like lithium like lithium is a good
+27:46 example is it true that it was the the
+27:48 urine of guinea pigs given lithium that
+27:50 was given to manic patients that made
+27:52 them not manic is that true i don't have
+27:54 first-hand knowledge of that but uh i
+27:56 would i would defer that but it's it's
+27:58 true for essentially every treatment you
+27:59 know that the antidepressants originally
+28:02 you know arose as anti-tuberculosis
+28:04 drugs for example do not know that yeah
+28:06 and so this is a it's a classic example
+28:08 for uh
+28:10 uh and this is across all of psychiatry
+28:12 um and of course there's the seizures as
+28:14 well that was noticed that patients who
+28:16 had epilepsy they or had a seizure there
+28:18 and also had depression that they became
+28:20 much uh at least for a while they were
+28:22 improved after the seizure that's
+28:24 amazing i don't want to take you off
+28:25 course of the question that uh answering
+28:26 the question i asked but um i've heard
+28:28 before that if autistic children get a
+28:31 fever that their symptoms improve is
+28:33 that true i've i've done a fair bit of
+28:36 work with autism
+28:38 in my clinical practice i work with
+28:39 adult autism and i have heard uh
+28:42 statements like that and descriptions
+28:43 like that from from patients and their
+28:45 families um
+28:46 it's uh it's that is very hard to study
+28:50 quantitatively because often with the
+28:51 children you have this
+28:54 not as quantitative as you'd like
+28:56 collection of symptom information uh
+28:58 from from uh from home but i have heard
+29:01 that enough that i think there there may
+29:02 well be something to that
+29:04 and you know what is
+29:07 anytime you have a fever what's going on
+29:09 well we know all the cells in the brain
+29:12 and i know this as an
+29:12 electrophysiologist if you just change
+29:14 the temperature by a few degrees
+29:16 everything changes about how neurons
+29:17 work and that's even just a single
+29:19 neuron it's even more
+29:21 likely to be complex and different with
+29:22 a circuit of neurons that are all
+29:24 affecting each other just elevate the
+29:26 temperature a little bit everything's
+29:27 different and so it's it's plausible for
+29:30 sure that things like that could happen
+29:32 and do happen
+29:33 now
+29:34 but and yet
+29:35 when you think about autism to take your
+29:37 example
+29:39 yes we see changes but
+29:42 what is the
+29:44 element in the brain that's analogous to
+29:45 the pumping heart when we think about
+29:47 the symptoms of depression
+29:50 that's maybe you know we think about
+29:52 motivation and dopamine neurons when we
+29:54 think about autism it's a little more
+29:56 challenging
+29:58 you have there's a
+29:60 deficit in
+30:01 social
+30:03 interaction and in communication
+30:06 and so where is that where is this
+30:08 where is that situated what is the key
+30:11 principle
+30:12 uh governing the social interaction um
+30:16 this is where we need the basic science
+30:18 to bring us a step forward so we can say
+30:20 okay this is the process that's going on
+30:22 this is what's needed for the incredibly
+30:24 complex task of social interaction where
+30:27 you've got incredibly rich data streams
+30:29 of sound and meaning eye contact body
+30:32 movement and that's just for one person
+30:34 what if there's a group of people this
+30:36 is overwhelming for people with with
+30:38 autism
+30:39 what's the
+30:41 what's the unifying theme there it's a
+30:42 lot of information and and that
+30:45 maybe is unmatched in any
+30:47 realm of biology the amount of
+30:49 information coming in through a social
+30:50 interaction particularly with words and
+30:52 language
+30:54 and so then that turns our attention as
+30:56 neuroscientists we think okay
+30:59 let's think about the parts of the brain
+31:00 that are
+31:01 involved in
+31:02 dealing with merging complex data
+31:06 streams that are very high in bit rate
+31:08 that need to be fused together into a
+31:10 unitary concept
+31:13 and that starts to guide us and maybe we
+31:15 can and we know other animals are social
+31:17 in their own way and we can study those
+31:19 animals and so that there's that's how i
+31:20 think about it there's hope for the
+31:22 future thinking about the symptoms as an
+31:24 engineer might
+31:26 and
+31:26 trying to identify the circuits that are
+31:28 likely working
+31:30 to make this typical behavior happen and
+31:32 that will help us understand how it
+31:34 becomes atypical so that seems like the
+31:36 first
+31:37 to me the first bin of this what i call
+31:39 the bento box uh for lack of a of a
+31:42 better analogy that we need to know the
+31:44 circuits we need to know the cells
+31:47 in the various brain regions and
+31:48 portions of the body and
+31:50 and how they connect to one another and
+31:53 what the patterns of activity are under
+31:55 a normal quote-unquote healthy
+31:57 interaction
+31:59 if we understand that
+32:01 then it seems that
+32:03 the next step which of course could be
+32:05 carried out in parallel right that work
+32:07 can be done alongside work where
+32:10 various
+32:11 elements within those circuits are
+32:12 tweaked just right like the tuning of a
+32:15 piano in the subtle way or maybe even
+32:17 like the replacement of a whole set of
+32:18 keys if the piano is lacking keys so to
+32:20 speak
+32:22 you've been very involved in trying to
+32:23 generate those tools so um
+32:26 tell us about channel options
+32:30 why you
+32:31 created them and
+32:33 where they're at now in the laboratory
+32:36 and perhaps also in the clinic well this
+32:39 is a first of all i give nature uh
+32:42 the credit for for creating channel
+32:43 rhodopsins these are beautiful uh little
+32:46 proteins that are made by algae
+32:48 single-celled green algae
+32:50 and it's a great story in basic science
+32:53 that
+32:54 our understanding of animal behavior
+32:57 sensation cognition and action in our
+32:59 brains
+33:01 all the way
+33:02 back to a botanist in
+33:04 the 1850s and 1860s in russia is where
+33:07 the story begins so this was a a
+33:10 botanist named andre feminism who uh
+33:13 worked at st petersburg and
+33:16 he had noticed in the river uh near his
+33:19 laboratory that there were
+33:21 algae that he could look at
+33:24 in a dish and a saucer he could put them
+33:26 there and we had light shining from the
+33:28 side
+33:29 the green
+33:31 tinge in the saucer of water
+33:35 would
+33:36 move
+33:37 to a particular distance from the light
+33:39 that he was shining from the side which
+33:40 was an amazing thing
+33:42 if he made the light brighter
+33:44 uh the green tinge would back off a
+33:47 little bit to a more optimal location so
+33:49 just the right light level
+33:50 so this was plant behavior
+33:53 it was light-driven plant behavior and
+33:55 he delved into this a little bit he
+33:56 identified that with microscopy he could
+33:59 see that there were little single-celled
+34:01 algae with flagella
+34:02 that were swimming uh to the right light
+34:05 level so behaving plants and this has
+34:07 been the secret that's that's helped us
+34:09 unlock uh
+34:10 so many principles of animal behavior
+34:13 so uh turns out uh you know these
+34:17 algae achieve this amazing
+34:19 results
+34:20 with
+34:21 a single
+34:23 gene that encodes a single protein
+34:26 what's a protein it's just a little
+34:27 biomolecule that does a job in a cell
+34:30 and these are proteins that sit in the
+34:33 surface of cells in their surface
+34:35 membrane
+34:36 and when a photon a light particle hits
+34:38 them
+34:39 they open a little pore a little hole in
+34:42 the membrane and charged particles ions
+34:44 like sodium
+34:45 rush across the
+34:47 pore now why do they do that they do
+34:50 that to guide their flagella that signal
+34:53 coming in those ions coming in through
+34:54 the pore in response to light
+34:57 guide their flagellar motor that
+34:59 guides them to a particular spot
+35:01 in the saucer okay
+35:04 now that's plant behavior but it turns
+35:06 out
+35:07 as you know uh this movement of ions
+35:09 across the membrane this happens to also
+35:11 be neural code in our brains for on or
+35:14 off
+35:15 sodium ions rushing into cells
+35:18 turns them on makes them fire away fire
+35:20 action potentials communicate to the
+35:22 next cell down the the chain
+35:24 and this is an amazing opportunity
+35:27 because we can borrow these proteins
+35:31 in fact we can take the gene that
+35:33 directs the creation of the protein and
+35:35 we can use genetic tricks modern genetic
+35:37 tricks to put that gene
+35:39 into neurons
+35:40 in the brains of mammals
+35:43 and then use light to turn those cells
+35:46 the specific cells that we put this gene
+35:48 into turn them on there are other
+35:52 opsins we call them that you can use to
+35:54 turn cells off
+35:55 it's all
+35:56 fast real time you can play in patterns
+35:59 of activity in real time into cells or
+36:02 kinds of cells just as a conductor
+36:04 elicits the music from the orchestra the
+36:06 strings and the woodwinds and
+36:08 and and you can see what matters what
+36:10 matters for sensation what matters for
+36:12 cognition what matters for action and we
+36:13 call this optogenetics
+36:15 beautiful and i must say it was quite a
+36:18 an honor and a privilege to watch
+36:20 optogenetics move from
+36:23 idea to discovery
+36:25 to the laboratory i think we were
+36:27 postdocs at the same time
+36:29 which is living proof that uh people
+36:31 move at different rates because
+36:34 that's a it's a joke at my expense by
+36:36 the way um
+36:38 but it's we end up in the same spot
+36:40 more or less
+36:42 physically if not um professionally but
+36:45 nonetheless um it's been a marvelous
+36:47 story thus far and i'd like to um maybe
+36:50 you could give us i'd like to just touch
+36:51 on a couple examples of where the
+36:55 technology resides in laboratories now
+36:57 so maybe the range of animals that it's
+36:58 being used in and some of the phenomenon
+37:01 that uh channel up chalmeradopsins and
+37:04 um and their related genes and proteins
+37:06 are
+37:08 starting to elicit what you've seen
+37:10 um and then i'd like to talk about their
+37:13 applicability to the clinic which is i
+37:15 think the the bigger mission if you will
+37:18 yeah so this is uh you know this this uh
+37:21 whole thing uh you know it's been about
+37:24 now going on uh 17 years that we've been
+37:26 putting channel rhodopsins into neurons
+37:28 it started just like andre feminism's
+37:30 work in a dish
+37:32 uh by 2000 that was in 2004 in 2007 we
+37:36 were putting these into behaving mice
+37:38 and we were able to to with a flick of a
+37:41 switch cause them to move one direction
+37:43 or another
+37:45 by 2009 so basically you're controlling
+37:47 the mouse's behavior yeah exactly in
+37:49 real time so we could make a mouse that
+37:51 was just sitting there doing nothing to
+37:52 then turn left very consistently in fact
+37:55 go around in a circle and as soon as we
+37:56 turn off the light it would stop that
+37:58 was an eye-opening moment
+38:01 uh it took really a few years to make
+38:03 optogenetics work uh there was a lot of
+38:07 putting all the there are a lot of
+38:08 problems that had to be solved these
+38:10 these channel rhodopsins actually don't
+38:12 move many
+38:13 ions they have a small current small
+38:16 conductance as we say and so we had to
+38:18 figure out ways to pack a lot of them
+38:20 into cells without damaging cells
+38:23 and still make them targetable so we
+38:25 don't want to just be in all the cells
+38:27 because then
+38:28 it becomes just like an electrode you're
+38:30 just stimulating all the cells that are
+38:31 nearby we had to keep that specificity
+38:34 make them
+38:35 targetable to just one kind of cell or
+38:37 another while still packing in large
+38:39 numbers of them into those cells and we
+38:41 had to get in the light and safe in
+38:43 specific ways and so it took probably
+38:45 about four or five years to really
+38:47 create optogenetics between 2004 and
+38:49 2009
+38:50 by the end of that time though we had
+38:53 uh all the basic light delivery gene
+38:56 delivery principles worked out
+38:58 and people started to apply the
+39:01 technology to uh to fish to rats to mice
+39:05 uh to
+39:06 non-human primates
+39:08 uh like monkeys
+39:10 and just a couple
+39:13 months ago uh my colleague botan roska
+39:16 in switzerland uh succeeded in putting
+39:19 uh channelrhodopsins into the eyes of
+39:21 human beings and making a blind person
+39:23 see and so that's pretty uh cool
+39:26 uh this was a patient a patient with
+39:29 retinal degeneration and he was provided
+39:32 a channel rhodopsin into the eye of this
+39:34 patient and was able to confer some
+39:36 light sensitivity onto this patient that
+39:38 wasn't there before an amazing paper and
+39:40 discovery i realized it was one patient
+39:42 but it's such an important milestone and
+39:44 well it's a as you say it's a very
+39:46 important milestone and and the the
+39:49 history of that is is very deep uh
+39:51 almost 10 years earlier botan raska and
+39:53 i had published a paper in science in
+39:56 human
+39:56 retina but explanted taken from cadavers
+39:59 from someone who had died the living
+40:01 retina taking out
+40:04 opsins put into this
+40:06 retinal tissue and showing that that it
+40:08 worked recording from the cells showing
+40:10 that in these human neurons retinal
+40:12 neurons that you could get
+40:13 light responses but then from that
+40:16 moment
+40:16 you know almost 10 years of you know how
+40:18 clinical development goes and this is a
+40:21 gene therapy so you've got a all the
+40:23 regulations and concerns and all that it
+40:25 took almost 10 years to get to to this
+40:27 point now where a living human being has
+40:30 a new functionality that wasn't there
+40:32 before
+40:33 now that's incredibly inspiring you know
+40:35 uh and uh it's it's a it's a beautiful
+40:38 thing i would say though that
+40:41 the
+40:42 the broader significance of optogenetics
+40:44 is really still understanding because
+40:45 once you understand
+40:47 how the circuitry works and which cells
+40:49 actually matter then any kind of
+40:51 treatment becomes more grounded
+40:54 and logical and specific and principled
+40:57 and whether it's medication or talk
+40:59 therapy or brain stimulation treatment
+41:01 with electrical or magnetic means
+41:03 if you actually know what matters
+41:05 that is incredibly powerful and i think
+41:08 no no uh you know
+41:11 not intended to disparage this the
+41:13 beautiful you know retinal work and and
+41:15 conferring you know vision on on someone
+41:17 who couldn't see of course that's
+41:18 wonderful
+41:19 but
+41:21 and that's direct what you might call
+41:22 direct optogenetics in patients indirect
+41:25 is everything that comes from
+41:26 understanding you know okay we know
+41:28 these cells matter now for this symptom
+41:30 well
+41:31 how can we target those those cells and
+41:33 help them work better in patients by any
+41:35 means and i think that's the broader
+41:37 significance of optogenetics clinically
+41:39 you and i know botoned well and um you
+41:42 and bhutan share
+41:44 this incredible uh big vision that i
+41:47 think only a clinician can really
+41:49 understand you know being in close
+41:51 contact with and uh the suffering of
+41:54 patients as a ultimate motivator of
+41:56 developing technologies which makes me
+41:59 have to ask
+42:00 did you decide to become a scientist
+42:03 to cure fine cures for mental disease
+42:07 uh
+42:08 uh no i didn't uh it's a it's a really
+42:10 important question to actually look back
+42:12 and and see the steps that
+42:14 brought you to a particular place and
+42:17 that was not uh what brought me uh
+42:20 initially to science and and it's okay
+42:22 to i think to embrace
+42:23 the twists and turns that life uh
+42:26 brings to you but i was always
+42:28 interested in the brain and so that was
+42:31 something that for me started from a
+42:33 very early age i was you know we talked
+42:36 about being introspective i i noticed
+42:38 very early on i had a deep love of
+42:41 poetry and and stories
+42:43 and i i was a voracious reader
+42:47 and i was
+42:49 amazed by how words
+42:51 could could make me feel in particular
+42:53 ways just even even separate from their
+42:56 you know of course dictionary meanings
+42:58 the the rhythm and how they work
+43:00 together
+43:01 even separate from meaning
+43:03 and i was stunned by poets that could
+43:06 use words in new ways that
+43:08 were even divorced from their meaning at
+43:10 all and yet could still trigger specific
+43:12 emotions and i was that's this was
+43:14 always fascinating to me
+43:16 so uh
+43:17 you know i i wanted to understand that
+43:20 and so i was interested in and i became
+43:22 interested in the brain and i thought
+43:24 well i'm gonna have to study the human
+43:26 brain
+43:27 because only human beings can
+43:30 describe what's going on inside enough
+43:34 so in in college i began to steer myself
+43:36 toward
+43:37 medicine
+43:38 and with the idea of becoming a
+43:40 neurosurgeon
+43:42 and so i i i came here uh to
+43:46 medical school
+43:47 and did an md phd program
+43:49 uh planning neurosurgery all the way
+43:52 through the first
+43:54 rotation i did at the end of medical
+43:55 school as you know you do rotations you
+43:58 go through different specialties and
+43:59 some of these are required rotations
+44:01 that everybody has to do some are
+44:02 elected where you can you can pick what
+44:04 you want to do
+44:06 i elected to do neurosurgery first even
+44:08 before regular surgery i was that sure i
+44:10 wanted to do it and i loved it i had a
+44:12 fantastic time there was an amazing
+44:14 patient who had a
+44:16 thalamic
+44:17 damage and there was a neglect syndrome
+44:19 where the patient you know was not able
+44:21 to be aware of something that was
+44:24 you know right in front of him even
+44:25 though their vision was perfect even
+44:26 though their vision was perfectly fine
+44:27 exactly um and so i was and and i loved
+44:30 the operating room i loved uh the
+44:33 the rhythm of suturing and the precision
+44:36 of it and and i love being able to help
+44:38 patients immediately
+44:40 but then a required uh rotation was in
+44:43 psychiatry
+44:45 which i was not looking forward to at
+44:47 all
+44:48 and that uh completely reset my whole
+44:51 life that that experience in psychiatry
+44:54 and and it was it was that at that
+44:56 moment that i saw this is
+44:58 first of all the greatest need the the
+45:01 depth of suffering and the
+45:03 the depth of the mystery together
+45:06 and also it was i almost feel a little
+45:08 guilty about this it's so interesting
+45:10 too you know yes yes there's yes we can
+45:13 help
+45:14 yes there's need but
+45:16 as a scientist
+45:17 this is uh amazing that someone's
+45:19 reality can be different from my own you
+45:22 know with with everything
+45:24 physically as far as we can tell the
+45:25 same uh with the measures we have
+45:29 and yet we've got a different reality
+45:30 that is an amazing thing and if we
+45:32 couldn't understand that and help these
+45:34 people that would be uh just uh
+45:38 you know more than anybody could ask for
+45:39 and so that's that's how i ended up uh
+45:42 taking this path just a
+45:44 a a required rotation in psychiatry it
+45:46 all started with poetry and it started
+45:49 with poetry yeah
+45:50 out of um respect for poetry are are
+45:52 there any favorites that you spend time
+45:54 with uh
+45:56 on a regular basis
+45:57 i mean the the ones who who got me
+46:01 down this path uh early on i remember in
+46:03 in childhood in high school
+46:05 uh uh borges had an immense influence on
+46:08 me um
+46:10 i studied spanish all the way through
+46:12 and and and uh reading his work he was a
+46:15 a great writer he wrote both in english
+46:17 and in spanish and and being able to
+46:19 appreciate his poetry both in english
+46:21 and in spanish was was a pretty amazing
+46:22 thing not many
+46:24 uh poets can can do that you're
+46:26 bilingual i i'm not i wouldn't say now i
+46:29 i became at one point i was effectively
+46:31 fluent in spanish and i have i'm pretty
+46:33 good with medical spanish still because
+46:35 uh you know we use uh spanish all the
+46:37 time in the in the clinic here
+46:39 uh i wouldn't claim full fluency but
+46:42 it's something i can i definitely use
+46:43 all the time um and it's been very
+46:45 helpful in the clinic yeah borja is this
+46:46 wonderful as the son of an argentine i
+46:49 grew up hearing about it and i learned
+46:50 that borja's favorite city was geneva so
+46:54 i spent time in geneva only for that
+46:56 reason it also turns out to be an
+46:57 interesting city yes um
+47:00 so you developed methods
+47:03 to control neurons with these algae
+47:06 proteins
+47:08 using light
+47:10 in 2015 there was this
+47:13 what i thought was a very nice article
+47:14 published in the new yorker
+47:16 describing your work and the current
+47:18 state of um
+47:19 your work in in the laboratory in the
+47:21 clinic and an interaction with a patient
+47:24 this was as i recall a woman who was
+47:26 severely depressed
+47:28 and you reported in that article some of
+47:31 the discussion with this patient and
+47:33 then in real time
+47:35 increase the activation of the so-called
+47:37 vagus nerve this 10th cranial nerve that
+47:39 extends out of the skull and innervates
+47:41 many of the viscera and body
+47:46 what is the potential for channel
+47:47 rhodopsins
+47:49 or related
+47:50 types of algae engineering to be used to
+47:54 manipulate the vagus
+47:56 because i believe in that instance it
+47:57 wasn't channel ops and stimulation was
+47:59 electrical stimulation right or to
+48:01 manipulate for instance a very small
+48:03 localized region of the brain let me
+48:05 frame it a little bit differently
+48:07 in light of what we were talking about a
+48:08 couple minutes ago
+48:11 my understanding is that if somebody has
+48:13 severe depression and they take
+48:15 any number of the available
+48:17 pharmaceutical agents that are out there
+48:20 ssri serotonin
+48:22 agents increased dopamine increase
+48:23 whatever
+48:24 that sometimes they experience relief
+48:26 but they're often serious side effects
+48:28 sometimes they don't experience relief
+48:30 but
+48:31 as i understand it channel options and
+48:33 their related technologies in principle
+48:36 would allow you
+48:38 to turn on or off the specific regions
+48:41 of the brain
+48:42 that lead to the depressive symptoms or
+48:43 maybe you turn up a happiness circuit or
+48:46 an or a
+48:47 a positive anticipation circuit
+48:50 where are we at now in terms of bringing
+48:52 this technology to the nervous system
+48:55 and let's start with the body and then
+48:57 move into the skull
+48:59 yeah
+48:60 so starting with the body is a good
+49:01 example because it it uh highlights the
+49:04 opportunity and and how far we have to
+49:06 go so let's take this example of vagus
+49:09 nerve stimulation so the vagus nerve
+49:11 it's the 10th cranial nerve it comes
+49:13 from the brain it goes down it
+49:14 innervates the heart innervates the gut
+49:16 and by innervate i mean it sends little
+49:18 connections down to help
+49:20 guide what happens in these these organs
+49:22 in the in the abdomen and chest
+49:26 it also collects information back and
+49:28 and there's information coming back from
+49:30 all those organs that go also go through
+49:32 this vagus nerve the 10th cranial nerve
+49:34 back to the brain
+49:35 and so this is somewhat of a of a of a
+49:38 super highway to the brain then it was
+49:40 the idea and maybe the idea is maybe we
+49:42 could put a little cuff a little
+49:44 electrical
+49:45 uh
+49:46 device around the vagus nerve itself and
+49:49 maybe have just like a pacemaker battery
+49:51 have a little power source here under
+49:52 the clavicle everything under the skin
+49:55 and have a little
+49:56 cuff and and drive signals and maybe
+49:58 they'll get back to the brain so a way
+49:60 of getting into the brain without
+50:02 putting something physical into the
+50:03 brain and why the vagus i mean it's
+50:05 there but and it's accessible that's the
+50:07 reason that's the reason that's the
+50:09 reason yes really yeah you're not
+50:10 kidding i'm not kidding so stimulating
+50:12 the vegas to treat depression simply
+50:14 because it's accessible it started as
+50:16 actually as an epilepsy uh
+50:19 treatment and it can help with epilepsy
+50:21 but
+50:22 yes it's simple because i love medicine
+50:24 as a scientist i get this is where i get
+50:26 to chuckle and just say i'm in the field
+50:27 of medicine from that perspective
+50:30 from from the perspective of a scientist
+50:32 and outsider the field of medicine as a
+50:34 field that goes in and tickles pathways
+50:38 because they're there
+50:40 it's um i don't know what to say it's um
+50:43 a little shocking yeah um
+50:46 and
+50:48 we all at least in my laboratory i
+50:50 always say you never do an experiment
+50:52 because you can you you do an experiment
+50:54 to test a specific hypothesis yeah yeah
+50:57 i mean we there are there are stories
+50:59 people tell so that the salt the the
+51:01 vagus nerve
+51:02 lands on a particular spot on the brain
+51:04 called the solitary tract nucleus which
+51:06 is just one synapse away from the
+51:08 serotonin and the dopamine and the
+51:10 norepinephrine so there's a link to
+51:12 chemical systems in the brain that make
+51:14 it a rational choice yes it's not it's
+51:15 not irrational but i can tell you that
+51:17 even if that
+51:18 were not true the same thing would have
+51:20 been tried yeah
+51:21 you know you guys would have done it
+51:23 because it's accessible yeah
+51:24 okay and and but and and why well it's
+51:28 not again not to disparage uh what
+51:30 what's been
+51:31 happening in this branch of medicine
+51:34 there's immense suffering treatments
+51:36 many treatments don't work and and
+51:39 we try things and and this is how so
+51:41 many advances in medicine happen you
+51:43 think about a kidney dialysis which has
+51:45 kept many people alive
+51:47 that that was just started by someone
+51:48 saying hey let's let's try this maybe
+51:50 there's something building up in the
+51:51 blood maybe we can dialyze something and
+51:53 help them yeah it worked and and it was
+51:55 just sort of a test pilot mentality
+51:57 we can we can access the blood
+51:60 let's run it across a dialysis membrane
+52:02 put it back in the body oh my god that
+52:03 actually works and sometimes you do need
+52:05 that that test pilot mentality of course
+52:07 to do it in a in a rigorous safe control
+52:10 way which is what we do and so
+52:12 um anyway that's how we we ended up uh
+52:14 with but but still with the vagus nerve
+52:16 stimulation okay so what is it does it
+52:18 work
+52:20 it has its fda approved for depression
+52:23 this vagus nerve stimulation but on the
+52:25 population level if you average across
+52:27 all people the effect sizes are pretty
+52:29 small
+52:31 some patients it has an amazing effect
+52:32 in uh
+52:34 but some patients it doesn't work at all
+52:35 and average across everybody the effect
+52:37 size is pretty small how do you think
+52:39 it's working when it does work is it
+52:40 triggering the activation of neurons
+52:42 that release more serotonin or dopamine
+52:44 it could be uh but i would say we don't
+52:46 have evidence for for that um and so i i
+52:49 just don't know
+52:50 but uh what is clear is that it's dose
+52:53 limited uh in how high and strongly we
+52:56 can stimulate and why it's because it's
+52:58 an electrode and it's stimulating
+52:60 everything nearby
+53:01 and when you turn on the vagus nerve
+53:03 stimulator the voice patient's voice
+53:05 becomes strangulated and hoarse they can
+53:07 have trouble swallowing they can have
+53:10 trouble speaking for sure
+53:11 even some trouble breathing because
+53:13 everything in the neck every
+53:15 electrically responsive cell and
+53:17 projection in the neck is being affected
+53:19 by this electrode and so you can go up
+53:21 just so far with the intensity and then
+53:24 you have to stop
+53:26 so you know to your initial question
+53:28 could a more precise stimulation method
+53:31 uh like optogenetics help in this
+53:32 setting in principle it could because
+53:35 that would if you would target the light
+53:37 sensitivity to just the right kind of
+53:39 cell
+53:41 let's say cell x that goes from point a
+53:43 to point b that you know causes symptom
+53:46 relief of a particular kind then you're
+53:48 in business you can have that be the
+53:49 only cell that's light sensitive you're
+53:52 not going to affect any of the other
+53:53 cells the larynx and the pharynx and the
+53:56 projections passing through so that's
+53:58 the hope that's the opportunity the
+53:59 problem
+54:00 is that we don't yet have that level of
+54:02 specific knowledge we don't know
+54:04 okay it's the cell starting at point a
+54:06 going to point b that really is this
+54:09 particular system we want to fix this
+54:10 key on the piano yeah and then i see two
+54:13 other uh steps that are required one is
+54:15 to get the channelopsin gene into the
+54:17 cell in the case of boton rosco and
+54:19 colleagues rescuing vision in this
+54:21 patient
+54:22 um
+54:23 they did that by an injection of a virus
+54:25 that doesn't damage the neurons the
+54:28 virus itself is fairly innocuous um but
+54:30 carries a cargo and it's a one-time
+54:32 injection the cells express and then
+54:34 they used light to stimulate so
+54:37 um let's say uh i'm depressed um which i
+54:40 don't think i am although now sitting in
+54:42 front of a psychiatrist you probably can
+54:44 see signs that maybe i am or maybe i'm
+54:45 not but
+54:47 let's say we put channel opsin into my a
+54:50 specific branch of the vegas that we
+54:52 understand
+54:54 is responsible for mood
+54:56 um how are we going to get it in there
+54:58 and then how are we going to deliver the
+54:60 light because we're not talking about
+55:01 sunlight or standing in front of a light
+55:03 bulb necessarily but what are what are
+55:05 the mechanisms for the body yeah so we
+55:08 had to solve exactly these questions
+55:09 you're saying how do you get the light
+55:11 in how do you get the gene in
+55:12 in a in a potent and robust and safe way
+55:17 and
+55:17 it's that's now solved and that's not a
+55:20 challenge so there are very safe
+55:22 well-tolerated
+55:25 gene delivery
+55:27 mechanisms that are called
+55:28 adeno-associated viruses aavs
+55:31 and these are
+55:32 things that are associated with the
+55:35 common cold they themselves don't cause
+55:37 uh any symptoms
+55:39 they've been engineered and there's been
+55:41 a broad community of viral engineering
+55:43 that's been going on for decades making
+55:45 these uh safer well tolerated and so on
+55:48 we can put the channelrhodopsin gene
+55:50 into these viral vectors
+55:53 uh that deliver the the gene and we can
+55:56 have little bits of additional dna that
+55:58 govern expression only in one kind of
+55:60 cell but not another these are called
+56:01 promoters and enhancers all genetic
+56:04 tricks built up by a very broad
+56:06 community of great scientists over the
+56:08 decades
+56:09 we can put these different bits of dna
+56:11 package them into this aav this little
+56:13 virus and that
+56:15 can be then injected
+56:17 into
+56:18 a particular part of the body and
+56:21 sticking with this vagus nerve example
+56:23 we know that there are particular clumps
+56:25 of neurons there's one called the nodos
+56:27 ganglion that has a clump of cells
+56:30 related to the vagus nerve and you could
+56:33 for example target a little injection
+56:35 into that ganglion would that be an
+56:36 outpatient procedure yeah yeah so you
+56:38 come in in the morning get your
+56:40 injection maybe walk out a few hours
+56:41 later yeah that's right
+56:43 and so that's the gene um
+56:45 then the light delivery this is also
+56:47 something that that we've worked out
+56:49 we've worked on making very very light
+56:51 sensitive opsins
+56:52 one challenge and and
+56:54 botan uh uh would be the the first to
+56:57 state this in fact in solving this
+56:59 problem for the patient he had to build
+57:02 uh goggles that uh created much much
+57:05 brighter light than normal ambient light
+57:08 uh delivery because as i mentioned
+57:10 earlier you have to pack a lot of these
+57:13 channel rhodopsins in they don't have
+57:14 much current
+57:16 you have to really make sure that you've
+57:17 got it tense enough light
+57:19 to activate enough of them to cause a
+57:21 stimulation and it has to be the right
+57:22 wavelength
+57:24 going back to your example of the algae
+57:25 moving toward or away yeah uh the light
+57:28 it has to be tuned just right so could
+57:30 you i could i'm imagining in my mind as
+57:33 a non-engineer i know you're
+57:35 also a bioengineer the
+57:38 i'm imagining a little tiny
+57:40 um blue light emitting
+57:42 um
+57:43 thing object that's
+57:46 a little bigger than a clump of cells or
+57:47 maybe about the size of a clump of cells
+57:49 and for those that don't know you know
+57:52 your credit card is about 200 um microns
+57:56 thick on the side and micron is a
+57:58 thousandth of a millimeter and so we're
+57:59 talking about a little tiny stamp
+58:03 um that's
+58:04 basically uh half a millimeter in size
+58:08 um
+58:09 all around
+58:10 each edge half a millimeter in size i
+58:12 could imagine that being put under my
+58:14 skin and then i would what i'd hit an
+58:17 app on my phone and i'd say i'd say dr
+58:19 dice roth i'm not feeling great today
+58:22 can i increase the stimulation and you
+58:24 say go for it and then i ramp it up is
+58:26 that how it would go i mean that's
+58:27 effectively what we already do with the
+58:28 vagus nerve stimulation the the doctor
+58:30 in this case and i i have this in some
+58:32 of my patients in the clinic i do vagus
+58:34 nerve stimulation i talk to them i say
+58:35 how i go through the symptoms i use the
+58:38 psychiatric interview to elicit their
+58:40 internal states and then i have a radio
+58:42 frequency controller that i can dial in
+58:46 right there in real time right there
+58:47 you're holding the remote control
+58:48 essentially to their brain although it's
+58:50 remote remote control through a couple
+58:52 steps yeah yeah yeah
+58:53 and i can i can turn up i can turn up
+58:55 the frequency i can turn up the
+58:57 intensity uh all with the radio
+58:60 frequency and uh uh control and then
+59:02 it's it's reprogrammed or redosed
+59:06 and then the patient can can then leave
+59:07 at this altered dose so this is
+59:09 happening now this is happening right
+59:11 now electrically you do this routinely i
+59:12 do it routinely in my clinic
+59:13 electrically and you're getting the
+59:16 verbal content which as you described
+59:19 earlier is the indication of how well
+59:21 something is working in real time yes so
+59:23 this what maybe you could just describe
+59:25 a little bit of the interaction with
+59:26 that particular patient or or another
+59:28 patient what's a typical arc of um
+59:31 narrative
+59:32 as you go from no stimulation to
+59:35 increased stimulation in most in most
+59:37 patients uh the actual therapeutic
+59:39 effects the benefits actually take uh
+59:42 many days two weeks um and so what i'm
+59:44 mostly focusing on
+59:46 in the office in real time is making
+59:48 sure i'm in a safe low side effect
+59:50 regime and so first i talked to the
+59:52 patient you know how who has been on a
+59:54 particular dose of the stimulation for
+59:57 weeks or or longer
+59:59 and i i talked about symptoms how were
+60:01 things over the past uh month how is
+60:03 your hope how is your energy level uh
+60:05 sleep uh you know how what is your mood
+60:07 um
+60:08 and and then we talk with the patient we
+60:10 decide oh this is this is not yet where
+60:11 we'd like to be and so then
+60:13 i can turn up the intensity of the
+60:15 stimulation real time in the office i
+60:17 don't in most patients i don't expect an
+60:19 immediate
+60:20 mood change what i do is i increase the
+60:23 the dose until
+60:25 a next level up while asking the patient
+60:27 for side effects can you still breathe
+60:29 okay can you still swallow okay and i
+60:31 can hear their voice as well and i can
+60:33 guess and they're looking at their faces
+60:34 and i'm looking at their face and so i
+60:35 can get a sense is there a uh am i in a
+60:38 still on a safe side effect uh regime
+60:40 and i and and and then you know i i i
+60:43 stop at a particular point that looks
+60:45 safe and then patient goes home
+60:48 comes back a month later and i get the
+60:50 report on how things were over that
+60:51 month
+60:53 uh i asked uh if you're looking at their
+60:55 face because in your book
+60:57 you describe the incredible complexity
+60:60 of social interactions
+61:02 and
+61:03 at one point
+61:04 you described the
+61:06 incredible
+61:07 amount of information
+61:09 that the eyes
+61:11 inform about the brain and and the
+61:13 context of somebody's inner experience
+61:15 whether depressed or happy or otherwise
+61:17 i want to make sure that we
+61:19 get back to how to maneuver them
+61:22 and manipulate the nervous system for
+61:23 sake of mental health but
+61:27 what are you looking for
+61:29 so as a vision scientist i think you
+61:31 know pupils dilating as a sign of
+61:32 arousal but that could be a positive
+61:34 arousal positive valence like excitement
+61:37 or it could be terror you're gonna get
+61:39 the same dilation of the pupils
+61:41 um
+61:42 and and i'm always reminding people
+61:44 these two little goodies are two pieces
+61:45 of brain basically they're just outside
+61:47 the cranial vault so they're not unlike
+61:49 the vegas in that sense but they're more
+61:50 of a report than a control knob although
+61:53 i like to think they could be used as
+61:55 control knobs too um
+61:57 so
+61:58 without putting you on the spot again to
+61:60 diagnose me not something i would never
+62:02 ask you to do
+62:03 with the cameras rolling but
+62:06 what are you looking for that the
+62:07 patient might not be aware of in other
+62:09 words can you see depression in
+62:11 somebody's eyes
+62:12 and
+62:14 if you know a patient or if you don't
+62:15 can you see it in their
+62:17 body posture when they walk in realizing
+62:21 of course that a trained psychiatrist
+62:22 like yourself
+62:24 develops an intuitive sense that's
+62:26 aggregating lots of different features
+62:28 of a patient
+62:29 but what about the eyes what's what's
+62:30 going on there yeah
+62:32 the eyes are incredibly rich in
+62:34 information and
+62:35 uh as you as you allude to though it's
+62:38 not as if any one
+62:40 measurable conveys all the information
+62:42 you need it's what we you know what an
+62:44 engineer would say joint statistics it's
+62:46 it's it's
+62:47 many things all at once whether they're
+62:49 in synchrony or out of synchrony that
+62:52 that actually uh turns out to matter
+62:55 and
+62:56 uh you know the eye contact question we
+62:58 all know eye contact is incredibly
+62:60 important you don't feel you've
+63:01 connected with with somebody unless you
+63:03 unless there's eye contact but eye
+63:05 contact can go awry too it can be
+63:08 it can be too intense
+63:10 or it can be
+63:11 mistimed or if there's
+63:15 someone with autism it can be barely
+63:16 there at all and and
+63:18 this is one of the most striking
+63:20 symptoms of autism is the
+63:22 avoidance of of eye contact
+63:25 as if it's um
+63:28 if it almost as if it's a harmful uh a
+63:31 quantity and so
+63:33 there's an immense amount of information
+63:35 you can't you get from the eyes but it's
+63:37 it's the pairing of
+63:39 what's going on in the eyes with
+63:41 everything else going on the body
+63:42 language the what's the verbal content
+63:45 of what's what's coming out
+63:47 all that together is is is is the art of
+63:50 of psychiatry and and social interaction
+63:53 but you know sometimes you don't have
+63:54 the eye contact this is an amazing thing
+63:56 and i do talk about this in the book as
+63:58 well in in many cases you know in
+63:60 psychiatry sometimes it's over the phone
+64:02 that you have to
+64:03 make key decisions and
+64:05 as a and i recall you know vividly being
+64:09 as a resident uh very often you have to
+64:11 take these phone calls from uh
+64:15 people who are not in the hospital
+64:17 people you can't see you can't see their
+64:19 eye you can't see their body anything
+64:21 about them
+64:22 just the sound of their voice and you
+64:23 can ask them questions and you have to
+64:25 make in some cases life or death
+64:28 decisions you know is this person truly
+64:31 suicidal something like that as it comes
+64:33 up all the time
+64:35 and so i developed over the course of
+64:37 training
+64:39 and i think all all psychiatrists do
+64:42 this is you develop a way to
+64:44 whatever data stream you have whether
+64:45 it's the eyes or whether it's just the
+64:47 sound of a voice coming over the phone
+64:49 you learn to hone in on that data stream
+64:51 you have and
+64:53 focus on it and identify
+64:55 changes and
+64:57 it's quite amazing uh i i found that you
+64:60 can actually
+65:01 if you know a patient
+65:03 you can detect very precise changes in
+65:05 mood just from the sound of the voice
+65:07 and and you can have a
+65:10 a a realization that oh this patient's
+65:12 depression has improved
+65:14 you know by by about half just by the
+65:17 tone of their of their voice and
+65:19 same with eyes you can with enough
+65:21 practice you can get in enough
+65:23 information from a single data stream to
+65:25 give you some information
+65:26 but when you do have the whole picture
+65:28 that of course is best
+65:30 so um so many theories out there about
+65:33 um
+65:34 excessive blinking and lying lack of
+65:36 blinking and sociopathy um i like to
+65:39 remind people that uh
+65:41 people have varying degrees of
+65:42 lubrication of the eyes which also
+65:44 influence the frequency of blinking and
+65:46 presumably have nothing to do with uh
+65:48 whether or not what they're saying is
+65:50 true or not uh but in incredible
+65:52 nonetheless that it's that the eyes are
+65:54 a portal to
+65:55 overall arousal state i'm fascinated by
+65:57 the effects of light on circadian
+65:59 biology and just overall
+66:00 desire to be awake or asleep etc um so
+66:04 the eyes are on the outside of the
+66:06 cranial vault the vegas is outside
+66:08 uh
+66:09 the cranial vault obviously um what
+66:12 about the goodies in here um
+66:16 parkinson's we know the at least one of
+66:18 the major sites of degeneration and
+66:20 failure that lead to those symptoms um
+66:24 i can aim off any number of other things
+66:26 in your book you talk about the
+66:27 beautiful work done with optogenetics of
+66:29 active versus passive coping that there
+66:31 are areas of the brain like the vanilla
+66:32 that make
+66:33 when active make animals and presumably
+66:35 people
+66:36 passive and un willing or uninterested
+66:40 in fighting back against pressures of
+66:42 life whereas another region
+66:44 with the raphe you stimulate that and
+66:46 and they actively cope they they get
+66:48 their grit going and they and they are
+66:50 able to lean into life
+66:52 so
+66:53 how do how does one get to those
+66:55 structures in a focused way
+66:58 and um
+66:59 what what is the next two to five to ten
+67:02 years look like yeah
+67:03 well this is the this is the promise on
+67:05 that and it is on that time scale uh
+67:08 that i think things may start to play
+67:10 out
+67:12 you know that the specificity of
+67:13 optogenetics uh is really only useful
+67:16 if you have some idea of how to use that
+67:19 specificity um and
+67:22 it's actually it's a frustrating aspect
+67:24 of psychiatry that in many cases
+67:26 the most effective treatments we have
+67:29 have the least specificity
+67:31 electroconvulsive therapy being a great
+67:33 example where you're causing a brain
+67:34 wide which looks barbaric but as you
+67:36 mentioned is effective i mean it is it
+67:39 it these days it's it's much more
+67:40 clinically you know it doesn't look like
+67:42 one fluid the last scene and one floor
+67:44 over the cookies now it's a very
+67:46 clinically uh safe and stable procedure
+67:48 but i i where i i i would say yeah it is
+67:52 it is it's got this almost medieval lack
+67:54 of of specificity even if the procedure
+67:57 is well controlled and clinically safe
+67:59 and stable and
+68:00 it has a
+68:02 it's not very specific you're causing a
+68:03 brain wide seizure how could you be less
+68:05 specific than that and we don't know
+68:07 that the the source of the relief we
+68:09 don't presumably it's a dump of
+68:10 neuromodulators like dopamine and
+68:12 serotonin but we don't there certainly
+68:14 is a dump of neuromodulators we don't
+68:15 know that that's the the cause for the
+68:17 relief uh and likewise with medications
+68:20 this is also an interesting thing
+68:23 so for some of the most effective
+68:25 antidepressants some of the most
+68:27 effective antipsychotics are the ones
+68:29 that are have the most side effects and
+68:31 many examples of this for example the
+68:33 most effective antipsychotic is
+68:35 something called clozapine which has
+68:38 it's unquestionably has the most side
+68:39 effects it has terrible terrible size
+68:41 it's a d4 antagonist it has
+68:43 basically every receptor does it really
+68:45 yeah it acts it's interesting yeah it
+68:47 has
+68:48 prominent serotonin prominent muscarinic
+68:51 uh certainly acts on dopamine receptors
+68:53 but uh it
+68:55 causes uh you know blood uh blood cell
+68:57 uh counts how do people feel so if if um
+69:01 if i were schizophrenic and uh i was
+69:03 getting auditory hallucinations etc and
+69:05 i took clozapine um
+69:08 what could i expect to feel
+69:11 well uh so you would notice uh side
+69:13 effects and you would notice resolution
+69:15 of symptoms both and so the voices would
+69:17 go away if in in a good situation
+69:20 the voices would go away that's right
+69:21 but i would feel not good in my body you
+69:24 would have uh you might have dizziness
+69:26 you might have a
+69:28 drooling you might have uh any number of
+69:33 uh physical
+69:35 sensations that that would be due to
+69:37 these off-target effects the the
+69:38 medication acting on these other
+69:40 receptors and i'm certainly not
+69:41 suggesting this but what if somebody
+69:42 without schizophrenia to close the pain
+69:45 uh you have the same side effects
+69:46 presumably yeah and so it would not be
+69:48 something that that i would recommend um
+69:51 do psychiatrists take the drugs that
+69:53 they prescribe i just finished up for
+69:55 the third time uh oliver sachs's um
+69:58 autobiography which is marvelous and and
+70:00 i highly recommend to people um he
+70:02 certainly took a lot of drugs um
+70:05 not as part of his professional role
+70:07 um but
+70:09 just out of curiosity what is the
+70:11 interest or kind of role of of drugs in
+70:14 the field of psychiatry because for i
+70:16 would imagine for a group of very
+70:17 curious introspective people who are
+70:19 making recommendations about what to
+70:21 take there could actually be some
+70:23 benefit for understanding what the
+70:25 experience of those drugs was like for
+70:27 their patients i think that's that's
+70:28 true and i i will say that probably many
+70:31 or most psychiatrists have uh
+70:34 you know sampled a number of these for
+70:35 exactly the reason that you're saying is
+70:37 is to understand better and to help
+70:39 treat their patients better and i've
+70:41 i've spoken to people who have
+70:43 you know really been uh
+70:46 i found this very helpful to know okay
+70:47 this this sleep disruption caused by
+70:49 this medication or the libido disruption
+70:52 caused by this other medication wow that
+70:54 is that is a big effect and and it
+70:56 really helps with empathy for the for
+70:58 the patients to understand i'm not i'm
+71:00 not suggesting that physicians or
+71:03 anybody um uh
+71:04 experiment with drugs but i but i am
+71:06 relieved to hear that because i think
+71:08 that when you're talking about
+71:10 accessing somebody's mind and their
+71:11 basic physiology as you mentioned relate
+71:14 to appetite libido and sleep you really
+71:16 you're really um one is acting as a
+71:18 mechanic of of their the person's whole
+71:20 experience they walk out of the office
+71:22 and they have a life experience um that
+71:24 extends beyond the script yeah
+71:27 and so and yeah and so that so with at
+71:29 the same time though you can't let that
+71:31 completely guide your clinical decisions
+71:33 because as i mentioned some of these
+71:35 medications that have the most side
+71:36 effects they are also the most effective
+71:38 and clozapine is a great example that
+71:40 will work in patients where nothing else
+71:42 works
+71:42 and believe me we don't take the step of
+71:45 clozapine uh prescription lightly
+71:47 because of all these these side effects
+71:48 you have to come in for a weekly blood
+71:50 cell
+71:51 or every few weeks of blood cell check
+71:52 to make sure that the blood counts are
+71:54 not off
+71:55 uh for example but there are patients
+71:57 where no other medication works for
+71:59 schizophrenia and clozapine works
+72:00 amazingly well and and and so we do it
+72:03 even though there are the side effects
+72:05 and so then this comes back to your your
+72:07 question what if we had better and
+72:08 better specificity well
+72:11 only if we know exactly what we're doing
+72:12 is the point and so because as we become
+72:14 more refined uh we better be right about
+72:17 where we're refining to
+72:19 and you imagine a day where it will be a
+72:21 single
+72:22 maybe even outpatient neurosurgery would
+72:24 go in through the skull or the back of
+72:26 the year deliver a small viral injection
+72:28 of one of these adenoviruses a little
+72:30 sticker of light emitting diode is that
+72:33 um it deep in the brain is that how you
+72:35 envision this
+72:37 that certainly could happen what i what
+72:38 i actually
+72:40 prefer as a vision is is still
+72:43 medications uh because
+72:45 those are
+72:47 you know minimally invasive
+72:49 if we knew what we were doing we could
+72:50 make them more specific
+72:52 uh have fewer side effects
+72:54 but optogenetics that'll arm us with
+72:57 true causal understanding and so we'll
+72:58 know uh
+72:60 and we're already moving rapidly toward
+73:02 this point we'll know okay this symptom
+73:05 the loss of pleasure in life that we
+73:07 call anhedonia or the loss of of
+73:10 motivation or
+73:11 or energy to overcome challenges active
+73:14 coping
+73:15 these
+73:16 are largely subserved largely controlled
+73:19 by this circuit or that circuit or the
+73:22 cell that inhabits this other circuit
+73:24 and we will know that because of the
+73:26 work done with channel ops exactly yeah
+73:28 i agree in ways that we never could have
+73:30 the confidence otherwise and so we'll
+73:33 know that this is the circuit that that
+73:35 underlies the symptom or its resolution
+73:39 and then
+73:41 we'll get to understand these cells very
+73:42 deeply okay these cells that are causal
+73:45 that do matter
+73:46 who are they what do they what's their
+73:48 wiring what are the proteins that they
+73:50 make what are the little
+73:53 things that are on the surface of the
+73:54 cell that could be receptors for
+73:56 specific medications or combinations of
+73:59 receptors that would give us the
+74:01 specificity we need
+74:03 and then armed with that
+74:05 causal and precise and rigorous
+74:07 knowledge then
+74:08 you can imagine medication development
+74:10 becoming totally different no longer
+74:12 serendipitous
+74:13 but truly grounded in causality i see so
+74:16 using
+74:17 channel options as a way to probe the
+74:19 circuitry and figure out the sites that
+74:21 are
+74:21 disrupted
+74:23 what patterns of activity are required
+74:25 and then by understanding the
+74:27 constituents of those cells like what
+74:29 they express and what they make then
+74:30 developing drugs that could target those
+74:32 cells
+74:33 not necessarily putting light inducing
+74:35 diodes into the brain or
+74:37 walking around with wire packs attached
+74:38 to our skull or something
+74:41 that's fantastic and and you
+74:44 i realize no one has a crystal ball
+74:46 but um what do you think the arc of um
+74:50 of that is meaning are we going to see
+74:52 that in a year in two years three years
+74:55 let me reframe that if
+74:57 how soon will a pill-based treatment for
+75:01 a psychiatric disease be available that
+75:04 targets a specific set of cells
+75:06 that we know are important
+75:09 because of the work done with channel
+75:11 options
+75:12 i think uh that is in some ways it's
+75:15 already
+75:15 uh
+75:16 happening at the level of individual
+75:18 patients uh and here at stanford yeah
+75:21 yep uh and and and more broadly in terms
+75:24 of uh new new drugs new multi-center you
+75:28 know clinical trials that will play out
+75:30 over the next few years um
+75:33 and
+75:34 these could be drugs that are already
+75:36 safe and approved for other purposes
+75:39 but we might say okay now we know
+75:42 that this medication
+75:44 based on what we know from causal
+75:47 optogenetics this could be
+75:49 useful for this other purpose this
+75:51 psychiatric symptom
+75:53 and so the path uh
+75:55 to to helping patients is could be
+75:57 relatively swift
+75:59 that's very exciting
+76:01 what are your thoughts about
+76:03 brain machine interface and
+76:05 neural link always comes up although i
+76:07 do want to point out it um a tremendous
+76:09 respect for the folks at neural link
+76:11 including someone who came up through my
+76:12 lab is now there is a neurosurgeon but
+76:14 um the brain machine interface is
+76:16 something that's been happening for a
+76:18 long time now some of the some of the
+76:20 best work uh among the best work being
+76:22 done here at stanford and elsewhere too
+76:24 of course
+76:25 how is the what you just described
+76:27 compatible with or different than brain
+76:29 machine interface meaning devices
+76:31 little probes are going to stimulate
+76:32 different patterns of activity in
+76:34 ensembles of neurons and what are your
+76:36 general thoughts about
+76:38 brain machine interface as going forward
+76:40 yeah
+76:41 i mean this is uh first of all it's a
+76:44 it's an amazing
+76:45 scientific discovery approach as you
+76:47 mentioned we and others here at stanford
+76:49 are using uh electrodes collecting
+76:52 information from tens of thousands of
+76:53 neurons in humans i should add
+76:56 and even yes there is there's
+76:59 it is quite even separate from the
+77:00 neural link work as you point out many
+77:02 people have been doing this
+77:04 in humans as well as in non-human
+77:06 primates
+77:08 and this is pretty uh powerful it's
+77:10 important this will let us
+77:12 understand what's going on in the brain
+77:14 in
+77:15 and psychiatric disease and neurological
+77:18 disease it will give us ideas for for
+77:19 treatment
+77:21 um
+77:22 it is of course it's still uh invasive
+77:25 you still are talking about putting a
+77:26 device uh
+77:28 into the brain and that has to be
+77:32 uh
+77:34 treated as a
+77:35 as a situation that has some risks and
+77:37 and a step that has to be taken
+77:39 carefully
+77:40 i see that as something that
+77:43 will be part of psychiatry uh
+77:46 in in the long run
+77:48 already with deep brain stimulation
+77:50 approaches we can help us people with
+77:53 psychiatric disorders
+77:54 and that's putting just a single
+77:56 electrode not even a complex you know
+77:59 closed-loop system where you're both
+78:01 playing in and getting information back
+78:03 even just a single stimulation electrode
+78:05 in the brain can help people with
+78:07 ocd for example quite powerfully
+78:11 and that would become much more powerful
+78:13 when we get to a true brain machine
+78:14 interface collecting information back
+78:17 stimulating only when you need to if we
+78:19 could identify
+78:21 a pathological activity pattern a
+78:23 particular almost like the the drone or
+78:26 the early stage of a seizure maybe there
+78:27 are events that happen leading up to
+78:30 on some time scale
+78:32 uh a psychiatric uh symptom we could
+78:35 intervene in a closed-loop way detect
+78:38 what's happening what's starting to go
+78:40 wrong feed that back to the brain
+78:42 stimulation electrode have it be you
+78:44 know in that way more efficient and more
+78:46 principled
+78:47 this is is
+78:49 i think it's great it's it's a something
+78:51 that of course will be grounded again
+78:53 and causal understanding we'll need to
+78:55 know what is that pathological pattern
+78:57 that we're detecting and we need to know
+78:58 that it matters and so again that's
+78:60 where optogenetics is helping us helping
+79:02 us know okay this
+79:03 this pattern of activity in these cells
+79:05 in these circuits this does mean
+79:08 that there's a particular kind of of
+79:10 symptom that's happening
+79:12 but armed with that knowledge absolutely
+79:14 even the even the simple closed loop
+79:16 device detect and stimulate is going to
+79:18 be part of psychiatry in the future and
+79:19 then and then of course as you get to
+79:21 more cells
+79:22 more connections
+79:24 the ability that we have to help people
+79:26 will become more powerful
+79:28 one of the questions i get asked a lot
+79:30 is about um adhd and attention deficit
+79:33 of
+79:34 various kinds i have the uh hunch
+79:37 that uh one reason i get asked so often
+79:39 is that people are feeling
+79:41 really
+79:42 distracted and
+79:43 challenged in um funneling their
+79:45 attention and their behavior but uh
+79:49 and there are a number of reasons for
+79:50 that of course
+79:51 but what is true adhd and
+79:55 what does it look like what can be done
+79:57 for it and
+79:59 what if any role for
+80:01 channel options or these downstream
+80:02 technologies that you're developing
+80:05 what do they what do they offer for
+80:07 people that suffer from adhd or have a
+80:09 family member that suffers from adhd
+80:11 yeah
+80:12 this is a
+80:14 it's a pretty interesting branch of
+80:16 psychiatry there's no question that
+80:18 people have been helped by the the
+80:19 treatments uh there's you know active
+80:22 you know debate over you know
+80:24 what fraction of people who have these
+80:26 symptoms uh
+80:28 can or should be be uh treated this is
+80:30 typically adderall or stimulants of some
+80:32 kind for example the stimulants that's
+80:34 right um so adhd it's as its name
+80:37 suggests it has
+80:38 symptoms of
+80:39 it can have either a hyperactive
+80:41 state or an inattentive state
+80:44 and uh those can be
+80:47 completely separate from each other you
+80:48 could have a patient who who uh
+80:50 effectively uh
+80:52 is not hyperactive at all but can't uh
+80:54 remain focused on the the what's going
+80:56 on around them so their body can be
+80:58 still but their their mind is darting
+81:00 around that's right or they can be very
+81:02 hyperactive with their body yeah
+81:04 probably rarely is somebody hyperactive
+81:06 with their body but their mind is still
+81:07 although i have to say and this is a
+81:09 benevolent shout out to bhoton roska
+81:11 botan has an incredibly
+81:13 sharp and focused mind yeah and his hand
+81:16 movements are extremely exact also so i
+81:18 do sometimes wonder whether or not our
+81:21 body movements and our head movements
+81:22 are whether or not they're coordinated
+81:24 or not is a is a readout of of how
+81:26 directed our attention is i notice i
+81:29 have to think complex abstract thoughts
+81:31 i notice i have to be very still so my
+81:33 body has to be almost completely
+81:35 unmoving for me to think very abstractly
+81:39 and and deeply other people are
+81:40 different some people when they're
+81:41 running they get their best thoughts i
+81:43 can't even imagine that my brain does
+81:45 not work that way at all i have to be
+81:46 totally emotionless
+81:48 which is kind of interesting how do you
+81:49 go about that i i i sit uh much like
+81:52 this you know i i try to have time
+81:55 in each day where i am i'm literally uh
+81:58 sitting uh
+81:60 almost in this in this position um but
+82:02 but without distraction and thinking and
+82:04 and so it's kind of a it's almost
+82:06 meditative in some ways except it's it's
+82:08 not
+82:09 a true meditation but i i am thinking
+82:11 while not moving and you're struggling
+82:13 you're trying to structure your thoughts
+82:15 yeah in that time yeah interesting yeah
+82:17 so but everybody as you say is is is
+82:20 very different and so with with adhd you
+82:22 have the key thing is we want to make
+82:24 sure that this is present across
+82:26 different domains of life school and
+82:30 home to show that it really is a
+82:31 pervasive pattern and not something
+82:33 specific to you know the teacher or the
+82:36 the home situation or something and then
+82:38 you can help patients it's interesting
+82:40 that that adhd is one of those disorders
+82:42 where people are trying to work on
+82:44 quantitative eeg based diagnoses and so
+82:47 there's some progress toward
+82:49 making a diagnosis with looking at
+82:52 particular externally detectable
+82:54 brainwave rhythms so skull cap with some
+82:56 electrodes that don't penetrate the
+82:58 skull that's right and this can be done
+82:60 in an hour or two hour session that's
+83:02 right has to be done in a clinic right
+83:04 yeah in the clinic right you have to
+83:05 have the right recording apparatus and
+83:07 so on but
+83:09 but but uh that's in principle uh as you
+83:12 increasing confidence comes in exactly
+83:14 which measurement
+83:16 uh one could even imagine moving toward
+83:19 you know home tests but we're not there
+83:21 yet
+83:22 amazing i think um one of the reasons i
+83:24 get asked about it so much is a lot of
+83:26 people wonder if they have adhd
+83:28 do you think that some of the lifestyle
+83:30 factors that
+83:32 inhabit us all these days
+83:34 could induce a subclinical or a clinical
+83:37 like
+83:38 um adhd meaning if
+83:40 i look at people's phone use including
+83:42 my own and i don't think of it like
+83:44 addiction it looks to me and feels to be
+83:46 more like ocd and i'll come clean here
+83:48 by saying when i was younger when i was
+83:49 a kid i had a grunting tic i used to
+83:52 hide it i actually used to hide in the
+83:53 closet because my dad would make me stop
+83:56 and i used to yeah i couldn't feel any
+83:58 relief of my mind until like
+84:00 we do this and actually now if i get
+84:02 very tired if i've been pushing long
+84:04 hours it'll come back
+84:05 i was not treated for it
+84:07 um
+84:08 but i will confess that i've had the
+84:10 experience of i always liked sports
+84:13 where i involve a lot of impact
+84:14 fortunately not football because i went
+84:16 to a high school where the football team
+84:18 was terrible maybe that would have
+84:19 avoided more impact but things like
+84:21 skateboarding boxing
+84:23 they bring relief i feel clarity after a
+84:26 head hit which i avoid
+84:28 but but i used to say that's the only
+84:30 time i feel truly clear for a lot and
+84:32 then eventually it dissipated by about
+84:34 age 16 17 just disappeared
+84:36 um so i have great uh empathy for those
+84:39 that feel like there's something
+84:41 contained in them that won't allow them
+84:42 to focus on what they want to focus on
+84:44 and these days with the phone and and
+84:47 all these uh email etc i i wonder
+84:51 and i empathize a bit when i hear people
+84:53 saying like
+84:54 i think i might have adhd or add
+84:57 do you think it's possible that our
+84:59 behaviors and our interaction with the
+85:01 sensory world which is really what
+85:03 phones and email really are could induce
+85:06 add or reactivate it
+85:09 you know i this is a great question i i
+85:11 think about a lot there's you know and
+85:13 you mentioned this this uh tick like
+85:15 behavior in yourself it's very common
+85:18 that people who have ticks have this
+85:20 building up of something that can only
+85:21 be relieved by executing the tick which
+85:23 can be a motor movement or or
+85:26 vocalization or even a thought
+85:28 and
+85:30 and
+85:30 people do i think these days do have
+85:32 this if they haven't checked their phone
+85:34 in a while they do have a build up and
+85:35 build up a build up until they can they
+85:37 can check it and relieve it
+85:38 um and and and there's some similarities
+85:41 you know there is a little reward that
+85:42 comes with the with the the checking um
+85:46 but the key question in all of
+85:48 psychiatry what we do is we we don't
+85:50 diagnose something unless
+85:52 it's disrupting what we call social or
+85:55 occupational functioning like you could
+85:57 have
+85:58 any number of symptoms but literally
+85:60 every
+86:01 every psychiatric diagnosis requires
+86:03 that it has to be disrupting
+86:06 someone's social or occupational
+86:07 functioning and these days you know
+86:09 checking your phone is pretty adaptive
+86:11 that pretty much helps your social and
+86:13 occupational functioning and so we can't
+86:16 we can't make and we can't make it a
+86:18 psychiatric diagnosis it's interesting
+86:20 at least in the world
+86:21 of today yeah opting out of
+86:23 communication now makes it uh makes you
+86:26 in some ways less adapted though i would
+86:29 point to you as an example of somebody
+86:30 who
+86:31 is quite good at managing his uh
+86:34 interactions at least from from the
+86:35 outsider perspective i do want to ask
+86:38 you a little bit about you and
+86:40 um
+86:41 first of all
+86:42 um and i realize this is only a partial
+86:44 list but
+86:46 your clinician you see patients
+86:48 you run a big laboratory how many people
+86:50 are in your laboratory now
+86:52 that's a huge laboratory um from
+86:54 experience i can say that's that's an
+86:55 enormous laboratory um
+86:58 you have a family of five children and
+87:01 you're happily married to a wonderful
+87:03 colleague of ours as well who just does
+87:05 incredible work
+87:07 um
+87:10 how how do you organize at a kind of
+87:12 conceptual level the day and the week
+87:16 um and i should say what stress
+87:19 mitigation practices if any do you
+87:21 incorporate i've received emails from
+87:23 you at three in the morning uh i
+87:25 sometimes send emails at three in the
+87:26 morning but that's when i wake up maybe
+87:28 i'm depressed but i go back to sleep
+87:30 so maybe you just describe um the arc
+87:33 of of the blocks of the day not hour by
+87:35 hour necessarily the details of what are
+87:37 in those blocks but how do you
+87:39 conceptualize the day how do you
+87:41 conceptualize the week
+87:44 and
+87:45 how do you feel about how that's um
+87:47 lined up with your your larger goals of
+87:50 of you know making sure these five uh
+87:52 young people you know flourish which i
+87:54 hear they are um
+87:56 but how do you go about this what for
+87:59 most people would just be an
+87:60 overwhelming set of of items well it's
+88:03 uh
+88:05 of course uh it's sometimes it's just to
+88:07 take it day by day and and uh and so i i
+88:10 don't claim do you bring the horizon
+88:12 into the unit of the day i i i do i do
+88:15 it's the unit is the day that's right
+88:17 and um
+88:19 what i
+88:20 i try to have in each day as i mentioned
+88:22 earlier some at least an hour of time
+88:25 where i can think uh and and that can be
+88:28 it can be when kids are napping it can
+88:30 be um
+88:31 you know
+88:32 actually because like while driving i
+88:34 can do that too uh because i'm sitting
+88:36 still
+88:38 but
+88:39 uh
+88:40 that that's the one thing i try to
+88:42 preserve when i was writing the book i
+88:44 adapted that time to be my my writing
+88:47 time but it wasn't enough uh it's you
+88:49 know
+88:50 so i had to add in a new block of time
+88:52 which was sort of
+88:54 midnight to 2 a.m writing time um
+88:57 and
+88:58 and so that
+88:60 carving out these even small protected
+89:02 times are very important uh there's of
+89:05 course you know obligations will
+89:07 will expand to fill the time available
+89:10 and you have to be disciplined in my at
+89:11 least i found i had to be disciplined in
+89:14 in truly protecting those
+89:16 uh times where one can think so that
+89:18 means no phone that means no phone no
+89:21 checking of the phone um
+89:23 uh i would you know when i was writing
+89:25 the book i would i would have uh
+89:28 uh there's a focus mode on the the the
+89:32 macbook but which
+89:34 kind of
+89:35 removes the border and you just have
+89:37 your your your document and it's it's
+89:39 very pure and you don't have uh
+89:42 temptation of distraction i'm a big
+89:44 believer in
+89:45 because the vision and the eyes play
+89:48 such a prominent role in directing our
+89:49 cognition something you talk about in
+89:51 the book um really beautifully and with
+89:53 a lot of depth and rigor
+89:55 uh
+89:56 using visual
+89:58 tools to harness one's complete mental
+90:01 attention when you do this practice of
+90:03 sitting and just thinking sitting still
+90:05 and thinking you said your eyes are open
+90:08 um are you hearing your own
+90:11 verbal voice although in your head
+90:13 so you're actually in conversation with
+90:15 yourself yes and and hearing literally i
+90:17 mean not quite literally i don't
+90:19 actually hear a phonation but i i i'm
+90:21 hearing words
+90:22 uh and so it's i'm i discovered this
+90:25 about myself other people uh i think you
+90:27 know may operate uh
+90:29 differently but i'm extremely verbal in
+90:32 how i think that's how all my reasoning
+90:33 is done it's with sentences and
+90:36 construction of
+90:37 of uh you know
+90:39 almost equations with words complete
+90:41 sentences complete sentences or
+90:43 completish anyway uh mostly complete and
+90:46 then and when writing the book
+90:48 everything about the writing i would
+90:50 always every sentence
+90:52 was always played out in my mind
+90:54 listening for for rhythm and timing and
+90:57 and and i would obsess over
+90:60 exact placement of words to get the
+91:02 right rhythm of the spoken sentence in
+91:04 my in my mind could i i don't mean to
+91:06 interrupt your flow but when you do that
+91:08 and having experienced this process a
+91:10 bit although differently
+91:12 do you experience any kind of welling up
+91:14 of anxiety when you're hitting the the
+91:16 friction points
+91:18 um and if so do you have tools or uh
+91:21 ways that you quell that anxiety in real
+91:23 time because what we're really talking
+91:25 about here is um your mind but what
+91:28 we're really talking about is this
+91:29 process of of converting
+91:31 the activity of neurons into something
+91:34 physically concrete in the world and
+91:36 these intermediate steps are so
+91:38 mysterious to everybody we hear you know
+91:40 just write the book just do it whatever
+91:42 that means in fact the statements like
+91:44 that to me are kind of empty and
+91:45 meaningless um
+91:47 but
+91:48 when you hear your voice and you're
+91:50 trying to find the correct word and you
+91:52 keep hitting
+91:53 th it doesn't sound quite right what is
+91:56 the experience in your body yeah i when
+91:59 it's not right it's definitely uh it's
+92:02 it's aversive uh it doesn't feel
+92:04 good um
+92:06 but it's not um but i but there's also a
+92:08 hope because i know i can solve it too
+92:10 and and so there's there's this uh
+92:14 it's almost like you're you're almost
+92:16 there you know you've there's a path
+92:17 that you know is there you
+92:19 you don't quite see it
+92:21 but
+92:22 it's there and and i keep that in mind
+92:24 and so there's there's a there's a
+92:26 there's this uh propulsive force forward
+92:29 uh because i know that the solution is
+92:31 there and
+92:32 and that said i you know there were
+92:35 there were single words that would occup
+92:38 you know i would spend days on you know
+92:40 because i was just not happy until i got
+92:42 it right and there were some things that
+92:44 i never quite got perfect and so i left
+92:46 out of the book entirely because it was
+92:48 so close
+92:49 but not not quite there and so i at the
+92:51 end i was like no i can't put that in
+92:54 everything you just said is entirely
+92:55 consistent with my experience of you
+92:58 and the way you go about uh everything i
+93:01 have to ask are your kids writers do
+93:03 they like books and words and poetry i i
+93:05 know one of your children is going on to
+93:07 a career in medicine and science yeah
+93:10 they're each different which is amazing
+93:12 yet they all i think do have some
+93:14 appreciation or a lot of appreciation
+93:15 for for reading um but
+93:18 some are very musical two of the five
+93:20 are extremely musical very very talented
+93:22 with guitar and singing and and vocal
+93:26 you know impressions uh it's just
+93:27 astonishing uh and and some of them are
+93:30 are great with drawing and and artistry
+93:33 and and some are very physical and
+93:35 vigorous and and are never uh happy
+93:37 except when you know leaping about and
+93:39 so
+93:40 it's it's just amazing how different
+93:42 they are honestly but i think there is a
+93:44 shared appreciation for for language do
+93:46 you think the uh
+93:48 that one can train their mind in using
+93:51 these practices i i i really like your
+93:54 description of the um sitting staying
+93:56 physically still and and learning to
+93:58 grapple with those
+93:60 those challenges it's something that
+94:01 especially in laboratory science we
+94:03 aren't really trained to do um like many
+94:06 professions we're taught to come in and
+94:07 just get into motion and and i found
+94:10 that very relaxing as someone who
+94:11 probably has an underlying uh tick or
+94:13 something like that it felt great to be
+94:15 in motion one of the hardest things
+94:16 about becoming a university professor
+94:18 and running a lab was that i no longer
+94:20 working with my hands and it felt like i
+94:22 was i
+94:24 it felt like some big important part of
+94:26 my life had been amputated
+94:28 but what sorts of practices do you
+94:30 incorporate there and do you think um
+94:33 people can learn to get better at
+94:35 focusing through a dedicated practice of
+94:38 the sort that you describe
+94:40 i think
+94:41 you know i also you know i i remember
+94:44 the rhythms of
+94:45 of physical work in the laboratory very
+94:47 well i i uh
+94:49 my work uh
+94:51 you know these days as as as the
+94:53 laboratory leader my job has returned
+94:55 mostly to words now again and and so
+94:58 it's it's kind of coming full circle it
+94:59 was uh
+95:01 um
+95:03 so it's a different mode i think you
+95:05 just have to embrace that that different
+95:07 stages of life come with different modes
+95:09 but you can definitely train yourself
+95:10 for each mode i was not um
+95:13 you know i i i i loved you know
+95:16 the as i mentioned the the the rhythm of
+95:19 sewing and and and suturing and surgery
+95:22 um
+95:24 and i worked really hard on that and
+95:26 became you know good at it and now i
+95:29 never do it um but it's what's the next
+95:31 challenge you know there's all the
+95:32 various experimental techniques the
+95:34 dissections of the brain you know i
+95:36 can't tell you how many
+95:38 thousands of brain dissections i've done
+95:39 in my life and now i don't do them at
+95:41 all and then you developed a method so
+95:42 that we don't have to dissect brains as
+95:44 you mentioned maybe tell us for a moment
+95:46 about clarity and for the for um people
+95:49 who
+95:49 will probably never set foot into a
+95:51 laboratory um what an incredible yet
+95:54 another incredible discover discovery
+95:56 and development clarity
+95:58 is uh and why it helps us understand how
+96:01 the brain is structured yeah so this is
+96:03 this is a different technology also
+96:05 developed in in my lab here and it's a
+96:08 part of a broader
+96:09 approach that we call hydrogel tissue
+96:12 chemistry and what this is is it's
+96:13 building
+96:14 a gel like a clear jello like
+96:17 substance with from within all the cells
+96:20 of a tissue uh or even an animal all at
+96:24 once so you're building a effectively
+96:26 building a gel inside all the cells at
+96:28 once
+96:29 now that's a odd thing to do
+96:31 why do we do it well we do it
+96:33 to transform
+96:35 the tissue into a more tractable
+96:38 accessible object and the reason that
+96:41 works is we having built this gel this
+96:44 new
+96:44 infrastructure inside the tissue
+96:47 we can then use chemical tricks and we
+96:49 can link the molecules we care about
+96:51 like proteins or
+96:54 rnas which are the things as you know
+96:56 right before they become proteins
+96:58 we can link them
+96:59 physically
+97:01 anchor them to this
+97:03 gel which is a scaffold basically it's
+97:05 an interlocking network of polymers we
+97:08 can link all these interesting molecules
+97:10 in place lock them in where they were
+97:12 initially in the tissue in the cell in
+97:15 all the cells
+97:16 and then we can remove very vigorously
+97:18 everything we don't care about that's
+97:20 blocking our
+97:21 light that's blocking our molecules
+97:23 coming in to exchange information with
+97:26 the tissue we can get rid of everything
+97:28 else like the lipids the fats we can
+97:30 effectively use detergents
+97:32 to to get them all out and then we can
+97:34 see in all the things that were
+97:36 absorbing our scattering light are gone
+97:38 you can have a brain that's completely
+97:40 transparent and yet all the interesting
+97:42 molecules are still locked into place
+97:43 there at the cellular and subcellular
+97:45 level and so this is hydrogel tissue
+97:47 chemistry the first form we described
+97:49 was called clarity uh we use that quite
+97:52 a bit still but there are many variants
+97:54 now that we and others have developed on
+97:56 this basic concept of building this gel
+97:58 within the tissue and anchoring
+97:59 molecules into places literally glass
+98:01 clear brains i've done this i've taken a
+98:03 brain cleared with this method and
+98:06 looked at somebody through it and
+98:07 although you don't want to get it too
+98:08 close to your eye i don't want to touch
+98:09 it to your own eye but um and you can
+98:11 see direct all the way through it
+98:15 um that's incredible for the it raises
+98:19 an important question which is again
+98:20 about the human brain
+98:22 and as somebody who essentially started
+98:24 out in neuroanatomy and then got into
+98:25 other things
+98:28 i always am um bothered by the fact that
+98:31 we actually know very little about the
+98:34 microstructure of the human brain
+98:36 compared to the brains of other
+98:37 organisms
+98:39 and in thinking about understanding the
+98:41 circuitry and the the piano so to speak
+98:43 that and how to manipulate it in order
+98:45 to
+98:46 relieve suffering
+98:49 one wonders are the structures
+98:52 in these animal brains
+98:55 and how they behave in active coping
+98:57 passive coping add etc those models how
+99:00 well they translate
+99:02 to the human condition
+99:04 do you think it's fair to say that there
+99:05 are entire regions of the human brain
+99:08 that aren't just bigger but that exist
+99:10 only in the brains of humans especially
+99:13 given that we have this speech although
+99:15 i do wonder sometimes if you know
+99:17 animals are reporting to each other
+99:18 there maybe they have little psychiatric
+99:20 sessions with one another
+99:22 you know i i'm always careful to not uh
+99:25 assume we do things better we certainly
+99:27 understand
+99:29 what we're doing better than we
+99:30 understand what animals are doing and
+99:31 they certainly do things better than we
+99:33 do
+99:34 that said we do have
+99:36 amazing wonderful brains and many
+99:37 structures that are very highly
+99:39 developed in our brains that are
+99:41 are not nearly so developed in mice and
+99:43 uh and fish for example
+99:45 now um
+99:47 that said when i look at the big picture
+99:49 you know what
+99:51 what is the mammalian brain really doing
+99:55 there are things that you would never
+99:56 have thought we could study in in
+99:59 animals in laboratory mammals like mice
+100:02 uh
+100:04 that it turns out you can actually uh
+100:06 and and so i would never draw the line
+100:08 and say here's something you can't study
+100:10 in mice or here's something that has no
+100:12 parallel in mice i would be very careful
+100:14 before making any
+100:16 any statement like that a good example
+100:18 of that is we've been able to study just
+100:19 in the past year come to an
+100:20 understanding of dissociation
+100:22 and both we had a paper that came out in
+100:25 late 2020 both mouse and human work
+100:29 in which we got to
+100:30 the sort of the circuit basis for
+100:33 dissociation what now what is
+100:34 dissociation a lot of people
+100:37 might not have experienced it but it's
+100:39 actually very common more than 70
+100:42 percent of people who've been through
+100:43 trauma
+100:44 experience dissociation it shows up in
+100:46 borderline personality it shows up in
+100:48 ptsd
+100:50 what it is is a separation of
+100:52 the sense of self from the body and so
+100:55 you can have someone who's it's not as
+100:57 if you're numb you're not anesthetized
+100:58 you can still
+100:59 you know that something's happening to
+101:01 the body
+101:02 but you just don't care because you
+101:04 don't ascribe it to yourself
+101:06 which is very interesting right that is
+101:08 how interesting is that
+101:10 report narrative yeah almost in your
+101:12 book you touch on this um and i i will
+101:14 say is the most um precise and
+101:18 meaningful and eloquent description of
+101:20 what might be consciousness this this
+101:22 narrative toward the self or of the self
+101:25 and where it might reside so in
+101:27 dissociative conditions um
+101:29 people are are feeling as kind of an
+101:32 absence of emerge between mind and body
+101:34 is that one way to describe it and as i
+101:36 recall this paper involved um an
+101:38 exploration of ketamine ketamine was a
+101:40 big part of it yeah that's right and so
+101:41 ketamine is is another one of those
+101:43 cases where people can experience
+101:44 dissociation ketamine or pcp we call
+101:47 these the dissociative drugs they cause
+101:49 it just like these these other
+101:51 psychiatric uh conditions can cause it
+101:54 and so we but we were able to manifest
+101:57 this in in mice administering these
+102:00 dissociative agents in mice we could
+102:02 make them still able to detect stimulus
+102:04 but not care that it was happening
+102:07 all the while we were
+102:09 recording in
+102:11 the activity of individual cells in the
+102:12 brain to see what was going on what what
+102:14 was happening along with
+102:16 this dissociation
+102:18 and then use optogenetics to see that it
+102:20 mattered to actually provide that
+102:22 pattern of activity and see oh that
+102:24 actually causes the dissociation so we
+102:27 could do all that in mice
+102:28 yeah which which was you know
+102:31 just uh
+102:32 who would have thought that that you
+102:33 could study something like this in mice
+102:35 and we were able to go back and forth
+102:36 with uh human uh work because here at in
+102:40 our stanford comprehensive epilepsy
+102:42 center there are a lot of what we call
+102:43 stereo eeg recording patients who come
+102:46 in and in the course of normal clinical
+102:48 care
+102:48 they have electrodes recording in their
+102:51 brain to identify where the seizure is
+102:53 so they can be candidates for removing
+102:57 a little patch of the brain that's
+102:58 causing the seizure this is done for
+102:59 patients who medications are not helping
+103:01 their seizure disorder
+103:04 and there was a a patient who had a
+103:06 dissociative
+103:08 state before every seizure so this was a
+103:10 human being who was really dissociating
+103:11 who could tell us literally as it was
+103:13 happening and we could see
+103:15 this pattern the same pattern that was
+103:17 happening in the mice in the same patch
+103:19 of the brain
+103:21 we could see that happening in the human
+103:22 being at exactly the right time in the
+103:24 same patch of the brain that's
+103:26 homologous across these immense
+103:28 evolutionary distances
+103:30 and we knew that it mattered too both in
+103:31 mouse and human because in the human we
+103:33 could cause it to happen
+103:34 and i just want to underscore the power
+103:36 of not just
+103:38 that i want to underscore the power of
+103:40 of optogenetics and the ability to not
+103:43 just remove a particular experience or
+103:46 behavior by lesioning or destroying but
+103:48 then to go back and and actually
+103:50 activate the same structure or group of
+103:52 structures and see the emergence so it's
+103:55 essentially these days you hear a lot
+103:57 about gain of function research in the
+103:58 context of viral manipulation but gain a
+103:60 function is something that we do in the
+104:01 laboratory and and you do in patients to
+104:05 both take away something and put it back
+104:07 and which gives you causality that's
+104:09 right yeah and so and exactly and so
+104:11 with optogenics we were able to provide
+104:14 uh in animals without being on any any
+104:17 ketamine or any any drug and we could
+104:18 cause the dissociative state by playing
+104:20 in a precise pattern of activity and
+104:22 that who would have thought you could do
+104:23 that but there was a combined mouse and
+104:25 human paper like likewise we've been
+104:27 able to play in
+104:29 uh
+104:30 you know visual sensations into the
+104:33 brains of mice uh
+104:35 and
+104:36 by observing which cells in the visual
+104:39 part of the brain visual cortex are
+104:41 naturally
+104:42 responsive to for example vertical bars
+104:44 instead of horizontal bars in the visual
+104:47 world
+104:48 we could see which cells were normally
+104:49 reporting on vertical bars and then we
+104:51 could use optogenetics to come and play
+104:54 in
+104:55 activity just to those cells so these
+104:57 animals are not viewing anything not
+104:58 doing anything at all and we could
+105:00 activate just the vertical bar cells and
+105:03 not only did the animal act as if it was
+105:05 seeing a vertical bar behaviorally it
+105:06 was trained to do a particular thing if
+105:08 it saw a vertical bar and it did that
+105:10 just as if it was seeing something
+105:12 visually but everything in the brain
+105:14 that we were recording to the internal
+105:15 representation of this
+105:18 external world was naturalistic too it
+105:20 looked like the the the brain was seeing
+105:22 something visual so that was another
+105:24 that's gain of function too you know
+105:26 playing in providing
+105:28 a complex sensation or percept that
+105:30 wasn't there before and we can do that
+105:32 and uh you know across species so i i we
+105:35 haven't
+105:36 you know and of course mice are social
+105:38 and and they do they do amazing acts of
+105:41 information processing and so i'm i
+105:43 don't uh
+105:44 i try not to disparage our cousins too
+105:46 much they certainly have helped the
+105:48 field of neuroscience and medicine i
+105:49 should mention and i know that people
+105:51 have various sensitivities about animal
+105:52 research but the work that's been
+105:55 carried out in mice has been absolutely
+105:57 um vital and instructional for the for
+106:01 treatment of human disease that's right
+106:04 since we talked about uh dissociation
+106:07 and dissociative uh states rather and
+106:10 ketamine i'd love your thoughts on uh
+106:13 psychedelic
+106:14 medicine you know i uh sort of half joke
+106:18 having grown up in this area in northern
+106:19 california when it was much more
+106:20 counterculture than it is now
+106:22 uh that many of the things that we're
+106:25 hearing about now
+106:26 uh
+106:28 at least from my read of the of the
+106:30 history books happened before there was
+106:32 a movement
+106:34 aimed at taking the very same compounds
+106:36 essentially putting them into patients
+106:38 or
+106:39 people were obviously using them
+106:40 recreationally but putting them into
+106:42 patients and seeing tremendous positive
+106:44 effects but also um
+106:47 tremendous examples of um induced
+106:49 psychiatric illness in other words many
+106:51 people lost their minds as a consequence
+106:53 of overuse of psychedelics i'll probably
+106:55 lose a few
+106:57 people out there
+106:59 but i do want to talk about
+107:02 what is the state of these compounds and
+107:04 i realize it's a huge category of
+107:06 compounds but lsd and psilocybin as i
+107:08 understand trigger activation of
+107:10 particular serotonin receptor mechanisms
+107:12 may or may not lead to more widespread
+107:15 activation of the brain more that one
+107:17 wouldn't see otherwise but when you look
+107:19 at the clinical and experimental
+107:20 literature
+107:22 what is your sort of top contour sense
+107:24 of how effective these tools are going
+107:26 to be for treating depression and then
+107:28 if we have the time we could talk about
+107:30 trauma and mdma and some of that work
+107:32 well your your right to highlight both
+107:35 opportunity and and the peril that is
+107:38 there
+107:40 and of course we want to help patients
+107:42 and of course we want to to
+107:44 explore anything that might be helpful
+107:47 and but we want to do it in a safe and
+107:49 rigorous way but i i do think we should
+107:52 explore these these avenues these are um
+107:55 agents that alter reality and alter the
+107:58 experience of reality i should say
+108:00 in in relatively precise ways they they
+108:03 do have problems they can be addictive
+108:05 they can cause lasting change that is
+108:07 not desirable
+108:09 um
+108:10 but we have to see these as
+108:12 opportunities we have to uh first of all
+108:14 study in the laboratory and i'm doing
+108:16 this uh here uh you know we have
+108:19 big uh we have safes with many
+108:22 interesting psychedelics that are all
+108:23 very carefully regulated we get
+108:25 inspections from the dea and so on
+108:27 anyone's hoping to find these labs they
+108:29 exist in outer space so you need uh you
+108:31 need to be on board one of the one of
+108:33 the spacex um missions in order to
+108:34 access them so don't try and come find
+108:36 them no that's exactly true yes um
+108:38 and and uh
+108:40 and and we're doing exactly this we're
+108:42 saying this is an incredible opportunity
+108:44 if we could understand how you know the
+108:47 perception of reality is altered we
+108:49 could be create new kinds of
+108:51 intervention that don't have
+108:53 the uh risks and and and the problems of
+108:57 causing lasting change or addiction now
+109:01 that said uh even
+109:04 as these medications exist now
+109:06 as you know there's uh an impulse to to
+109:09 use them in very small doses and to use
+109:11 them as adjunctive uh treatments for for
+109:13 the therapy of various kinds and i i'm
+109:16 also supportive of that if done you know
+109:18 carefully and rigorously
+109:20 of course there's risk but there's risk
+109:22 with
+109:22 many other kinds of treatment and i'm
+109:24 not sure that the risks for these
+109:27 medications
+109:29 uh vastly outweigh the risks that we
+109:31 normally tolerate in other branches of
+109:32 medicine why would they work
+109:34 i mean the um
+109:36 you know
+109:38 let's say uh
+109:39 that indeed their main effect is to
+109:41 create more
+109:43 uh more connectivity at least in the in
+109:46 the moment uh between brain areas so the
+109:49 way i think about a very um i think
+109:51 about the two extremes of of my
+109:53 experience anyways a high degree of
+109:55 stress and focus for whatever reason is
+109:57 going to make create changes in my
+109:59 visual field and cr changes in the way
+110:01 that i perceive time so that i'm going
+110:02 to micro slice time i might in a very
+110:05 contracted view of whatever my
+110:06 experience is whereas on the opposite
+110:08 extreme
+110:09 in a in a dream or in sleep space and
+110:12 time are very fluid and i'm essentially
+110:15 relaxed although it might be a very
+110:16 interesting dream it might not be uh
+110:19 psychedelic seemed to be a a trajectory
+110:22 i'm not off too far off from the dream
+110:24 state
+110:25 where space and time are essentially not
+110:28 as rigid
+110:30 and there is this element of synesthesia
+110:32 blending of the senses um you know
+110:35 feeling colors and um
+110:37 hearing uh light and things of that sort
+110:40 it you hear these reports anyway
+110:43 um why would having that dreamlike
+110:45 experience
+110:48 somehow relieve depression long term
+110:51 do we have any idea why that might be
+110:55 i uh we have some ideas no no deep
+110:58 understanding uh one way i i think about
+111:01 the psychedelics is they
+111:03 um
+111:05 increase our willingness to
+111:07 increase the willingness of our brain to
+111:09 accept uh unlikely uh
+111:12 ways of constructing the world unlikely
+111:14 hypotheses as it were as to what's going
+111:16 on the brain in particular cortex i
+111:18 think is a hypothesis generation and
+111:21 testing machine it's coming up with
+111:22 models about everything it's got
+111:25 a lot of bits of data coming in and it's
+111:28 making models and updating the models
+111:29 and changing them theories hypotheses
+111:32 for what's going on
+111:34 and some of those never reach our
+111:35 conscious mind and this is something i
+111:37 talk about in projections in the in the
+111:38 book uh quite a bit is
+111:41 many of these are filtered out before
+111:42 they get to our conscious mind and
+111:45 that's good we we think how distracted
+111:47 we'd be if we were constantly having to
+111:49 evaluate all these you know hypotheses
+111:51 about you know what kinds of shapes or
+111:52 objects or processes were out there
+111:55 and so a lot of this is handled uh uh
+111:57 before it gets to consciousness what the
+111:59 psychedelics seem to do is they
+112:02 change the
+112:04 threshold for us to become aware of
+112:06 these incomplete hypotheses or wrong
+112:09 hypotheses or
+112:10 or concepts that might be noise
+112:13 but are just wrong and so are never
+112:15 allowed to get into our conscious mind
+112:18 now
+112:19 you know that that's pretty interesting
+112:21 and it goes wrong in psychiatric
+112:23 disorders i think uh in in schizophrenia
+112:26 sometimes the paranoid uh delusions that
+112:29 people have are examples of
+112:31 these
+112:32 poor models that escape into the
+112:34 conscious mind and become
+112:36 accepted as reality and they never
+112:38 should have gotten out there
+112:40 now how could something like this in the
+112:42 right way
+112:43 help with something like depression
+112:45 patients with depression often are
+112:49 are stuck they can't
+112:54 look into the future world of
+112:57 possibilities as effectively there's
+112:60 everything seems
+113:02 uh
+113:03 hopeless and what does that really mean
+113:05 they they discount the value of their
+113:07 own action they discount the value of
+113:10 the world at giving rise to a future
+113:12 that matters
+113:13 everything seems to run out like a river
+113:15 just running out into a desert and
+113:17 drying up
+113:18 and
+113:20 what these agents may do that increase
+113:23 the the flow through circuitry if you
+113:25 will the percolation of activity through
+113:27 circuitry may end up doing for
+113:29 depression is increasing the
+113:31 the escape of some some tendrils of of
+113:34 process of
+113:36 forward progression through through the
+113:37 world
+113:38 um that's a concept it's how i think
+113:41 about it
+113:42 there are ways we can make that rigorous
+113:43 we we can indeed identify in the brain
+113:46 by recording we can see cells that
+113:48 represent
+113:49 steps along a path and
+113:52 look into the future and we can
+113:55 rigorously define these cells and we can
+113:57 see if these are altered on psychedelics
+113:59 and so that's one of the reasons that
+114:01 we're
+114:02 uh working with these agents in the
+114:03 laboratory to say are is this really the
+114:06 case are these opening up
+114:08 new paths or
+114:10 representations of paths into the future
+114:13 um mdma
+114:15 ecstasy is a unique compound in that it
+114:18 leads to
+114:19 big increases in
+114:21 brain levels of dopamine and serotonin
+114:24 simultaneously and i realize that the
+114:26 neuromodulators like dopamine serotonin
+114:28 often work in concert not alone the way
+114:30 they're commonly described in the
+114:33 you know the more general popular
+114:35 discussions however
+114:37 uh it is a unique compound and it's
+114:39 different than the serotonergic
+114:40 compounds like lsd and psilocybin
+114:43 and there are
+114:45 now data um
+114:47 still emerging that it might be and and
+114:50 in some cases
+114:52 can be useful for the treatment of
+114:53 trauma ptsd and similar things
+114:56 why
+114:58 why would that work
+114:59 and do you and a larger question perhaps
+115:02 the more important question is
+115:04 psychedelics mdma lsd all those
+115:07 compounds there to in my mind there are
+115:09 two components there's the experience
+115:11 you have while you're on them and then
+115:13 there's the effect they have after
+115:16 people are generating variations of
+115:18 these compounds that are
+115:19 non-hallucinatory
+115:21 variations but
+115:23 how crucial do you think it is to have
+115:26 let's stay with mdma the experience of
+115:30 huge levels of dopamine huge levels of
+115:33 serotonin atypical levels of dopamine
+115:35 serotonin released having this highly
+115:37 abnormal experience in order to be
+115:39 normal again yeah
+115:41 i think the brain learns from those
+115:42 experiences that's that's the way i see
+115:44 it and and so for example people on who
+115:47 have taken mdma
+115:48 they will as you say they'll have
+115:50 they'll be the acute phase of being you
+115:52 know on the the drug and experiencing
+115:56 this extreme connectedness with other
+115:58 people for example
+115:60 and then the drug
+116:02 uh wears off
+116:03 and
+116:04 but the brain learned from that
+116:06 experience and so what what people will
+116:08 report is yeah i'm not i'm not in that
+116:10 state but i saw what was possible you
+116:12 know i saw yeah you can
+116:16 there need to be barriers or at least
+116:18 not as many barriers as as i thought i
+116:20 can connect with more people in a a in a
+116:23 way that that is helpful and so i think
+116:24 it's the learning
+116:26 that happens in that state that actually
+116:28 uh matters and this as you described
+116:31 that that sounds a lot like what i
+116:32 understand to be the hallmark feature of
+116:34 really good psychoanalysis that the
+116:35 relationship between patient and
+116:37 therapist
+116:39 hopefully evolves to the point where um
+116:42 uh these kinds of tests can be run
+116:44 within the context of that relationship
+116:46 and then exported to other relations is
+116:48 that exactly right yeah and and that
+116:50 probably i'm assuming is still the goal
+116:52 of really good psychiatry also it's a
+116:54 part of uh intimacy really it should be
+116:58 when we have
+116:59 time i think all good psychiatrists try
+117:02 to achieve that that level of connection
+117:04 and learning uh try to help patients
+117:08 create a new
+117:09 a new model that is stable that has
+117:12 learned and that can
+117:14 help instruct future behavior
+117:16 one of the things that i took from
+117:18 reading your book
+117:20 in addition to
+117:21 learning so much science and the future
+117:23 of psychiatry and brain science was
+117:25 um
+117:27 you know amidst these very many main
+117:29 kids very tragic cases and and sadness
+117:31 and a lot of the the uh the weight that
+117:34 that puts on the clinician on you also
+117:37 that there's a that there's a
+117:39 central cord of optimism that where
+117:42 we're headed is uh not just um
+117:45 possible but very likely and and better
+117:48 yeah and um
+117:50 you know
+117:52 are you an optimist
+117:53 i am and this this is by the way this
+117:55 was a really interesting experience in
+117:57 writing projections because
+117:59 i had a a dual goal i wanted it to be
+118:02 for everybody literally everybody in the
+118:04 world who wants to
+118:06 to to to read it
+118:08 and yet at the same time i wanted to
+118:12 uh stay absolutely rigorously
+118:15 close to the the science what was
+118:17 actually known um
+118:19 when i was speaking about science when i
+118:21 was speaking about the the neurobiology
+118:23 of the of the brain or or psychiatry i
+118:25 wanted to
+118:27 to not
+118:28 have any of my scientific colleagues
+118:30 think oh he's he's going too far he's
+118:32 saying too much and so i had these these
+118:34 two goals which i kept in my mind the
+118:36 entire time and a lot of this trying to
+118:38 find exactly the right word we talked
+118:40 about was
+118:41 on this path of staying excruciatingly
+118:44 rigorous in the science and yet
+118:46 letting people see the hope the the
+118:49 where things were have everybody see
+118:51 that we've come a long way we have a
+118:52 long way to go
+118:54 but but the trajectory and the the path
+118:57 is is beautiful and so that that that
+118:60 was the the goal i i think uh
+119:03 you know
+119:05 of course that sounds almost impossible
+119:06 to to
+119:08 jointly satisfy those two
+119:10 those two goals but i kept that in my
+119:12 mind the whole way through and yes i am
+119:14 optimistic and i hope that came through
+119:15 in the book but it certainly did and at
+119:17 least from this colleague um
+119:20 uh you
+119:21 you did achieve both and um it's a
+119:24 wonderful it's it's a masterful book
+119:26 really and one that as a scientist and
+119:29 um who is a bri
+119:31 fellow brain explorer uh hits all the
+119:33 marks of of rigor and is incredibly
+119:36 interesting and there's a ton of
+119:37 storytelling i don't want to give away
+119:38 too much about it but people should
+119:40 definitely check out the book um
+119:43 are you active on social media if people
+119:45 want to follow you and connect with what
+119:47 you're doing now and going forward yeah
+119:49 i have a twitter uh that's where i i
+119:51 mainly do uh
+119:53 exchange you know tell people about
+119:55 things that are happening we'll provide
+119:57 a link to it but that's carl deisseroth
+119:58 as i recall with a k that's right yeah
+120:00 that's right and um so you're on twitter
+120:02 and um people uh will hear this
+120:04 definitely uh check out the book um
+120:08 there are other people in our community
+120:09 that of course are going to uh
+120:12 be reaching out on your behalf but it's
+120:14 it's incredible that you juggle this
+120:16 enormous number of things um
+120:19 perhaps even more
+120:21 important however is that it's all in
+120:23 service to this larger thing of
+120:25 relieving suffering so thank you so much
+120:27 for your time today for the book and the
+120:29 work that went into the book i can't
+120:31 even imagine for the laboratory work and
+120:33 the development channel options clarity
+120:34 and all the related technologies and for
+120:36 the clinical work you're doing and and
+120:38 for sharing with us well thank you for
+120:40 for all you're doing and reaching out i
+120:42 i i i'm very impressed by it it's
+120:44 important and and uh it's it's so
+120:46 valuable and thank you for taking the
+120:47 time and for all your gracious words
+120:49 about the book thank you
+120:51 i hope you enjoyed today's discussion
+120:53 with dr deisseroth as much as i did be
+120:55 sure to check out his new book
+120:56 projections a story of human emotions
+120:59 it's available on amazon audible and all
+121:01 the other standard places where books
+121:03 are found
+121:04 if you'd like to support this podcast
+121:05 please subscribe to us on youtube as
+121:08 well you can subscribe to us on apple or
+121:10 spotify at apple you also have the
+121:12 opportunity to leave us a five star
+121:14 review and to give us feedback
+121:16 please put any questions you have in the
+121:18 comments section below the youtube video
+121:20 if you'd like us to address certain
+121:22 things in future episodes or if you have
+121:24 questions about this particular episode
+121:26 in addition please check out our
+121:28 sponsors that's a terrific way to
+121:29 support us we also have a patreon it's
+121:32 patreon.com
+121:34 andrew huberman there you can support us
+121:36 at any level that you like
+121:38 last but not least if you're interested
+121:40 in understanding more about how the
+121:41 brain works and how it functions and how
+121:43 it breaks down in various conditions
+121:45 check out the first episode of the
+121:47 huberman lab podcast the title of that
+121:49 episode is how your nervous system works
+121:51 and changes if you're watching this
+121:53 right now on youtube you can simply
+121:55 click on the title card for that episode
+121:57 and last but not least thank you for
+121:59 your interest in science
+122:05 you

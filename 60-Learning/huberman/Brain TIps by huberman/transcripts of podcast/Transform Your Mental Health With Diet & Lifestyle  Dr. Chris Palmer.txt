@@ -1,0 +1,4461 @@
+00:00 welcome to the huberman Lab podcast
+00:02 where we discuss science and
+00:04 science-based tools for everyday
+00:08 life I'm Andrew huberman and I'm a
+00:11 professor of neurobiology and
+00:12 Opthalmology at Stanford School of
+00:14 Medicine my guest today is Dr Chris
+00:17 Palmer Dr Chris Palmer is a psychiatrist
+00:19 and researcher at Harvard University he
+00:22 focuses on how metabolic health and
+00:24 mitochondrial Health in particular can
+00:26 be leveraged to treat and in some cases
+00:28 cure psychiatric disorders including
+00:30 schizophrenia autism depression bipolar
+00:33 and ADHD today we discuss how metabolic
+00:36 Health something we hear a lot about
+00:38 nowadays is really about mitochondrial
+00:40 health and the specific lifestyle and
+00:42 other factors that you can use to
+00:44 improve mitochondrial number and
+00:45 function we talk about things like
+00:48 exercise sleep sunlight which you've
+00:49 heard about before but we talk about
+00:51 those from a different perspective and
+00:53 we discuss some things that have never
+00:54 been discussed before on this podcast at
+00:57 least in light of mitochondrial health
+00:59 things such as creatine methylene blue
+01:01 nicotine and we talk about the key role
+01:03 of specific B vitamins and iron in brain
+01:06 function we also have a very direct
+01:08 discussion about vaccines and whether or
+01:10 not inflammation caused by vaccines can
+01:12 potentially damage mitochondria which
+01:14 then leads to mental health challenges
+01:16 and of course in that context we discuss
+01:18 the vaccine autism debate we also
+01:21 discuss public health and what is needed
+01:22 to truly change the way people exercise
+01:24 and eat and the rapidly changing
+01:26 landscape of the National Institutes of
+01:28 Health and the CDC as you'll soon hear
+01:30 Dr Palmer gives us a master class on
+01:33 mitochondrial function and how to
+01:34 improve this vital aspect of our health
+01:36 if you've heard about metabolic Health
+01:38 you've heard about the Obesity crisis
+01:40 that's important but looking at all of
+01:42 that and approaching it through the lens
+01:44 of mitochondrial Health you'll soon
+01:45 learn is absolutely the way to go it's a
+01:48 New Perspective that will change the way
+01:50 that you think about mental and physical
+01:51 health and that no doubt will impact
+01:53 your health practices in very positive
+01:55 ways before we begin I'd like to
+01:57 emphasize that this podcast is separate
+01:59 from my teaching and research roles at
+02:01 Stanford it is however part of my desire
+02:03 and effort to bring zero cost to
+02:04 Consumer information about science and
+02:06 science related tools to the general
+02:08 public in keeping with that theme this
+02:10 episode does include sponsors and now
+02:13 for my discussion with Dr Chris Palmer
+02:16 Dr Chris Palmer welcome back thank you
+02:19 so much for having me back I credit you
+02:21 with leading
+02:23 the Call to Arms the public awareness
+02:27 and the implementation of what some
+02:29 people call medic olic Psychiatry but
+02:32 what we could easily just call the
+02:35 relationship between mental and physical
+02:37 health and the use of nutrition
+02:41 supplementation and where appropriate
+02:43 prescription drugs for the treatment of
+02:45 mental health but what do you call this
+02:47 field that you've basically founded and
+02:50 that you're pioneering there are others
+02:52 right but uh that you're pioneering and
+02:55 how should the general public think
+02:56 about the relationship between
+02:58 mitochondria and their Mental Health for
+03:00 for those that are not aware educate us
+03:04 I could talk for hours on this um so
+03:06 first of all thank you for um I I think
+03:10 you're actually giving me way too much
+03:11 credit though um I don't know about that
+03:14 I uh I'm I'm talking a lot about it and
+03:16 I think I will accept that maybe I'm
+03:20 able to talk about it in a way that
+03:21 helps people understand it that other
+03:24 scientists haven't been able to
+03:28 but you know one of the more important
+03:30 reasons I want to say this is because
+03:32 unbeknownst to a lot of people this
+03:34 field has actually been around for about
+03:37 a century and a
+03:38 half researchers in the 1800s around the
+03:41 turn of the
+03:42 century well up into the
+03:45 1960s were hyperfocused on the role of
+03:48 metabolism in severe mental illness
+03:51 schizophrenia bipolar disorder they were
+03:53 actually measuring levels of lactate and
+03:56 glucose and um and other kind of metabol
+04:00 biomarkers in people with schizophrenia
+04:02 and bipolar disorder documenting
+04:05 differences really kind of H honi in on
+04:09 the these metabolic disruptions is
+04:12 potentially the cause of mental
+04:14 illness and then our field lost its way
+04:18 we we became focused on
+04:21 neurotransmitters and assumed that they
+04:23 were the primary cause of mental
+04:26 illness while other fields were focused
+04:28 on psychological and social social
+04:30 factors you know we got cognitive
+04:33 behavioral therapy we still had
+04:34 psychodynamic
+04:36 Psychotherapy um but people were doing
+04:38 research on adverse childhood
+04:40 experiences that was really taking off
+04:43 documenting that that's related and
+04:46 so you know the field kind of splintered
+04:49 into these biological psychological
+04:51 social
+04:52 camps um and people really hyperfocused
+04:55 in all of these
+04:58 ways to me this field of integrating
+05:03 metabolism with mental health with
+05:06 physical
+05:07 health is about
+05:09 unifying that whole
+05:12 story it's about unifying and building
+05:15 on what these researchers a hundred
+05:18 years ago were
+05:19 pursuing it's about integrating the
+05:22 biological psychological and social
+05:24 camps it's about putting it all together
+05:27 and stop being so reductive C istic and
+05:31 simplistic to suggest that it's all
+05:33 biological or it's all psychological or
+05:36 it's all social and that if one if it's
+05:38 one it can't be the other it can be all
+05:40 of them um and it's different
+05:42 combinations for different
+05:44 people so in many
+05:47 ways I'm just standing on the shoulders
+05:50 of giants who have done groundbreaking
+05:54 work to create the science that allows
+05:56 us to put this all together um
+06:01 with that said I do firmly believe that
+06:04 we are on the cusp
+06:06 of a revolutionary change in the
+06:11 Paradigm of the mental health field of
+06:14 how we think about mental
+06:16 illness you
+06:18 know there are Myriad biological
+06:22 things the psychological and social
+06:24 things are all obvious and true yes
+06:26 stress trauma loneliness adverse
+06:28 childhood experiences all of those
+06:30 things come
+06:32 together our field is long known that
+06:34 all of those things play a role in
+06:35 mental illness which exactly which
+06:38 mental illnesses it's essentially all of
+06:40 them every one of the labels in
+06:44 dsm5 can be impacted by biological
+06:47 psychological and social factors so
+06:50 trauma in
+06:51 childhood increases risk for
+06:53 posttraumatic stress disorder duh
+06:56 everybody knows that trauma in childhood
+06:59 also increases risk for
+07:01 neurodevelopmental disorders if it
+07:03 occurs early enough it increases risk
+07:07 for substance use disorders personality
+07:09 disorders psychotic disorders mood
+07:11 disorders anxiety disorders dementia
+07:14 later in life and everything else every
+07:19 label what else do adverse childhood
+07:22 experiences increase risk for all of the
+07:24 metabolic disorders obesity type 2
+07:27 diabetes cardiovascular disease
+07:30 autoimmune disorders premature
+07:33 mortality you know we have statistics
+07:35 that just sticking with that theme
+07:38 adverse childhood experiences if you
+07:40 have six or more adverse childhood
+07:43 experiences compared to somebody who has
+07:46 no adverse childhood experiences now
+07:48 that's a rare group granted but for the
+07:52 people who have six or more on average
+07:54 they live 20
+07:56 years shorter they lose 20 years of life
+08:01 because of those adverse childhood
+08:04 experiences and so is that a mental
+08:07 health issue I would say it's a physical
+08:09 health issue it's both it's both a
+08:12 mental health issue and a physical
+08:14 health issue and so how can we
+08:15 understand that how can we understand
+08:17 that trauma in childhood increases risk
+08:21 for heart disease and obesity and
+08:24 diabetes and dementia and PTSD and ADHD
+08:29 and sub use disorders and the only way
+08:32 to connect
+08:33 it is through
+08:35 metabolism and ultimately through
+08:38 mitochondria unfortunately people like
+08:40 simple answers and they're like so diet
+08:42 will fix everything I'm like no I never
+08:44 said diet will fix everything but it can
+08:46 help it can help and it can be
+08:50 lifechanging and life saving I I don't
+08:53 want to I don't want to minimize or step
+08:56 back from my work with dietary
+08:59 intervention
+09:00 there is no doubt in my mind it can
+09:03 dramatically change people's
+09:06 lives but it's not just diet it's lots
+09:10 of other things and um and so it's
+09:13 putting it together and trying to make
+09:15 sense of the science for what does
+09:17 cardiovascular disease have to do with
+09:20 depression or
+09:22 PTSD on the surface a lot of people
+09:25 scratch their heads and they really
+09:26 don't know they they assume that well
+09:28 one's a brain disorder and one a heart
+09:30 disorder and it's like no we need to
+09:33 integrate that because all of the risk
+09:35 factors this this essentially the same
+09:39 bioc psychosocial risk factors that
+09:41 increase risk for heart disease also
+09:44 increase risk for brain disease and we
+09:47 just we need to start putting it
+09:49 together we need to be more
+09:50 sophisticated we have computers we have
+09:52 ai it's 2025 we can do better yes well
+09:56 first of all uh I and I'm sure the
+09:58 listeners really appreciate your human
+10:00 regarding who's responsible for the uh
+10:03 big surge in uh the interest in this
+10:05 field um so thanks for crediting your
+10:08 predecessors and um the others in the
+10:10 field uh at the same time I credit you
+10:13 um with really popularizing a lot of
+10:16 these terms being willing to go public
+10:18 facing and and share about metabolic
+10:20 Psychiatry for lack of a better uh way
+10:22 to put it U metabolic Psychiatry and and
+10:26 and really championing these ideas and
+10:29 uh being open into being part of a
+10:31 medical and Science and public discourse
+10:34 community so I'd be remiss if I didn't
+10:36 say that so hopefully you'll take that
+10:38 in and if you won't then I I very much
+10:40 appreciate it it's true thank you very
+10:42 much it's true and and I'm not alone in
+10:44 in that
+10:45 sentiment I'd like to take a quick break
+10:47 and acknowledge our sponsor our place
+10:50 our place makes my favorite pots pans
+10:52 and other cookware surprisingly toxic
+10:54 compounds such as pases or forever
+10:56 chemicals are still found in 80% of
+10:59 non-stick pans as well as utensils
+11:01 appliances and countless other Kitchen
+11:03 products as I've discussed on this
+11:05 podcast these pases or forever chemicals
+11:08 like Teflon have been linked to major
+11:10 health issues such as hormone disruption
+11:12 gut microbiome disruption fertility
+11:14 issues and many other health concerns so
+11:16 it's really important to avoid them this
+11:18 is why I'm a huge fan of ourplace
+11:21 ourplace products are made with the
+11:22 highest quality materials and are all
+11:24 past and toxin-free I particularly love
+11:27 their titanium always pan Pro it's the
+11:30 first non-stick pan made with zero
+11:31 chemicals and zero coating instead it's
+11:34 pure titanium this means it has no
+11:36 harmful forever chemical and that it
+11:38 doesn't degrade or lose its non-stick
+11:40 effect over time it's also beautiful to
+11:43 look at I cook eggs in my titanium
+11:45 always pan Pro almost every morning the
+11:48 design allows for the eggs to cook
+11:49 perfectly and without sticking to the
+11:51 pan I also cook burgers and steaks in it
+11:53 and it puts a really nice sear on the
+11:55 meat but again nothing sticks to it so
+11:57 it's really easy to clean and even
+11:58 dishwasher safe I love it and I use it
+12:01 constantly our place now has a full line
+12:03 of Titanium Pro cookware that uses this
+12:05 firstof its- kind titanium non-stick
+12:07 technology so if you're looking for
+12:09 non-toxic long-lasting pots and pans go
+12:12 to fromourplace
+12:13 docomo and use the code huberman for 10%
+12:16 off your order with a 100 day risk-free
+12:19 trial free shipping and free returns you
+12:21 can experience this fantastic cookware
+12:23 with zero risk again that's fromourplace
+12:26 tocom huberman to get 10% off today's
+12:29 episode is also brought To Us by element
+12:32 element is an electrolyte drink that has
+12:34 everything you need but nothing you
+12:35 don't that means the electrolytes sodium
+12:38 magnesium and potassium all in the
+12:39 correct ratios but no sugar proper
+12:42 hydration is critical for optimal brain
+12:43 and body function even a slight degree
+12:46 of dehydration can diminish cognitive
+12:48 and physical performance it's also
+12:50 important that you get adequate
+12:51 electrolytes the electrolytes sodium
+12:53 magnesium and potassium are vital for
+12:55 the functioning of all the cells in your
+12:56 body especially your neurons or your
+12:58 nerve cells drinking element dissolved
+12:60 in water makes it extremely easy to
+13:01 ensure that you're getting adequate
+13:03 hydration and adequate electrolytes to
+13:05 make sure that I'm getting proper
+13:06 amounts of hydration and electrolytes I
+13:09 dissolve one packet of element in about
+13:10 16 to 32 ounces of water when I wake up
+13:13 in the morning and I drink that
+13:14 basically first thing in the morning I
+13:16 also drink element dissolved in water
+13:17 during any kind of physical exercise
+13:19 that I'm doing especially on hot days
+13:21 when I'm sweating a lot and therefore
+13:22 losing a lot of water and electrolytes
+13:25 they have a bunch of different great
+13:26 tasting flavors of element they have
+13:28 watermelon citrus Etc frankly I love
+13:30 them all if you'd like to try element
+13:32 you can go to drink element.com huberman
+13:35 to claim a free element sample pack with
+13:37 the purchase of any element drink mix
+13:39 again that's drink element.com huberman
+13:42 to claim a free sample
+13:44 pack if I think about a mental health
+13:48 condition like depression let's take
+13:50 depression um uh to start off I can just
+13:55 broadly create two you know Columns of
+13:59 of things or approaches that one might
+14:02 take uh one is this U mental model of
+14:05 sort of a molecule deficiency like I'm
+14:08 not saying this but there are many who
+14:09 at one point thought uh depression is
+14:12 related to a deficiency in serotonin or
+14:15 depression is related to a deficiency in
+14:17 dopamine either levels
+14:20 regulation enzymatic control whatever
+14:22 the the the level of
+14:25 control just this idea that these
+14:27 molecules are somehow lacking if you put
+14:29 them back you can relieve some symptoms
+14:31 of
+14:33 depression the other column that comes
+14:35 to mind for
+14:37 me having looked at the data on
+14:40 cognitive behavioral therapy on the data
+14:43 on uh psychedelics in the clinical
+14:46 setting for the treatment of depression
+14:47 ssris and other um so-called
+14:50 anti-depressants is this notion of
+14:52 neuroplasticity the idea that neural
+14:53 circuits can change and that neural
+14:55 circuits control our sense of well-being
+14:57 our perception of self perception of
+14:59 others feelings of agency Etc and it's
+15:02 now very clear that if you change levels
+15:04 of neuromodulators like dopamine like
+15:07 serotonin you don't necessarily cure
+15:11 depression but you open a window for
+15:14 plasticity and then perhaps the therapy
+15:17 that you're doing can modify brain
+15:18 circuits more robustly so I think in
+15:20 terms of molecule deficiency maybe it's
+15:23 a vitamin deficiency a neuromodulator
+15:25 deficiency and then I also think about
+15:27 plasticity that these treatments are
+15:29 just allowing for more brain change more
+15:32 rapidly what other columns would you add
+15:34 to that picture um and perhaps first do
+15:38 you think that picture is um woefully
+15:41 inadequate or just partially inadequate
+15:44 because I think this is the way most
+15:45 people think about the treatment of
+15:46 mental health they think oh there's
+15:47 something missing you take a drug and
+15:49 you get that thing back and then like
+15:52 ADHD you don't have enough dopamine or
+15:54 what you put it in and then all of a
+15:55 sudden attentional circuits work better
+15:57 this kind of thing versus plastic
+15:60 which is the modification of those
+16:01 circuits and the two things are not
+16:04 mutually exclusive but I I think until
+16:06 now they really hasn't been a a clear
+16:09 understanding that there are other
+16:10 columns for um for mechanistic change in
+16:14 in mental health I would
+16:16 say the concept of metabolism metabolic
+16:21 regulation mitochondrial function
+16:24 mitochondrial
+16:25 Health
+16:27 actually is an umbrella concept for
+16:31 everything you've just said it's an
+16:33 umbrella concept for well how do we
+16:36 create neurotransmitters where do these
+16:38 neurotransmitters come from what
+16:40 regulates their production release from
+16:45 cells and then even to go further what
+16:48 impact do those neurotransmitters have
+16:50 on other cells they are largely
+16:54 regulating brain
+16:57 metabolism and the way we usually think
+16:59 about it is they are regulating brain
+17:02 activity but if you ask the question
+17:04 well what is brain activity brain
+17:06 activity is either is fueled by
+17:10 metabolism that a a neuron cannot be
+17:14 active unless it has the capacity to
+17:18 increase its
+17:19 ATP kind of production and then when you
+17:24 suppress a neuron when you when you
+17:27 inhibit its function the TP production
+17:30 goes down so whether you want to think
+17:32 of metabolism as just a consequence of
+17:34 neural activity I actually think about
+17:36 it as an integral part of neural
+17:39 activity it's kind of like your car
+17:41 can't go without the
+17:44 engine a cell can't go without
+17:47 mitochondria um a cell can't do what
+17:49 it's supposed to do without mitochondria
+17:51 the other concept that you mentioned
+17:53 neuroplasticity neuroplasticity is all
+17:56 about energy and met metabolic resources
+18:00 to create new
+18:03 connections new neural connections
+18:06 between axons
+18:08 dendrites Somas other other aspects of
+18:12 neurons and cells and other types of
+18:15 cells asites
+18:18 oligodendrocytes um but in order to get
+18:21 neuroplasticity neuroplasticity implies
+18:24 growth and modulation and even pruning
+18:28 but it involves
+18:29 change and in order for an living
+18:32 organism to change that
+18:35 requires this foundational concept of
+18:39 metabolism now on the surface to a lot
+18:42 of people that sounds too abstract and
+18:44 it sounds like well that's ridiculous
+18:45 then if you're you're saying that
+18:46 metabolism is everything in biology and
+18:48 I kind of am of course it is you you
+18:51 can't talk about biology without talking
+18:53 about
+18:54 metabolism but when you talk about
+18:56 metabolic
+18:57 Health it becomes much more concrete
+19:01 pragmatic and
+19:04 real with real tools that you talk about
+19:07 all of the
+19:08 time on this
+19:11 podcast
+19:13 exercise promotes metabolic
+19:16 Health exercise promotes
+19:21 neuroplasticity they are inseparable you
+19:24 can't improve your metabolic Health
+19:26 without also at least opening up the
+19:30 opportunity for
+19:32 neuroplasticity improving your diet does
+19:35 the same thing sleep or lack thereof can
+19:39 impact this substance use can impact
+19:43 this and so you know in a way it it
+19:47 basically says let's connect all of the
+19:50 dots let's not hyperfocus on serotonin
+19:53 and a serotonin imbalance or deficiency
+19:56 as the singular cause of depression
+19:58 because
+19:59 for those of you who don't know that is
+20:02 ridiculously
+20:04 reductionistic and it is absolutely not
+20:08 true we know that we know that with
+20:10 certainty
+20:11 now you know the the whole serotonin
+20:14 hypothesis of
+20:17 depression came about not because
+20:21 researchers identified serotonin
+20:24 deficits in the brain that
+20:26 entire concept came from the observation
+20:31 that
+20:32 medications that modulate serotonin
+20:36 activity or inhibit its
+20:38 reuptake into
+20:41 neurons those medications ssris other
+20:45 types of anti-depressants those
+20:47 medications can reduce the symptoms of
+20:50 depression in some people that was just
+20:56 purely serendipitous finding
+21:00 it was
+21:01 Serendipity the first anti-depressant
+21:04 was actually a tuberculosis
+21:06 treatment they were giving it to
+21:09 patients on a tuberculosis Ward and an
+21:12 astute infectious disease doctor noticed
+21:16 some of these patients are really
+21:19 depressed but when I give them this
+21:21 tuberculosis
+21:23 treatment they perk up like within a few
+21:26 weeks they start looking a lot less
+21:28 depressed
+21:29 and I don't think it's a coincidence I
+21:31 think it's the medication I'm giving
+21:33 them do you recall what the drug was
+21:35 aoide it's the first MAO inhibitor and
+21:39 um I could be saying the name wrong but
+21:42 uh it's first MAO inhibitor and uh that
+21:47 became the first
+21:49 anti-depressant which makes sense uh MAO
+21:52 inhibitors inhib of the enzymes that
+21:54 break down or let's just speak about
+21:57 these enzymes broadly either I think
+21:58 most anti-depressant drugs or treatments
+22:00 for ADHD typical prescription treatments
+22:04 uh either reduce the breakdown of
+22:07 neuromodulators like serotonin dopamine
+22:09 acetylcholine depending on which one
+22:11 we're talking about or they um they
+22:14 reduce the reuptake so that there's just
+22:17 more neurom modulator around for longer
+22:19 yes tell us about mitochondria in the
+22:22 framework of mental health so most
+22:25 people know mitochondria as the
+22:27 PowerHouse of the cell if if if they
+22:29 know that it at all so these tiny little
+22:33 organel and the PowerHouse of the cell
+22:36 reference means that mitochondria take
+22:39 the breakdown products of the food that
+22:41 we're eating they are the primary thing
+22:44 using the oxygen that we're breathing in
+22:48 they are creating the carbon dioxide
+22:49 that we're breathing out and that they
+22:52 are turning food into ATP which is the
+22:55 energy currency of the cell so they're
+22:58 taking food and oxygen and lots of other
+23:01 things but let's just simplify food and
+23:03 oxygen converting it into ATP and that
+23:07 is what the PowerHouse of the cell kind
+23:10 of refers to there is no doubt they do
+23:13 that there is no doubt that when that
+23:16 process stops humans have about six
+23:19 minutes or so and then we're
+23:22 dead that process is critical to life
+23:27 there is no other process in the body
+23:29 that you can
+23:30 disrupt that will kill the organism
+23:34 faster it is Central to living organisms
+23:38 this production of ATP so I don't at all
+23:41 mean to take away or minimize that
+23:45 function but research over the last 25
+23:47 years has completely upended that
+23:51 simplistic notion of what mitochondria
+23:52 are doing they are actually doing so
+23:54 much more some people have created the
+23:57 reference that MIT are like the workers
+23:60 inside a
+24:01 cell that in order for a cell to work
+24:04 you need a Workforce because there's so
+24:07 much that needs to be done signals need
+24:09 to be sent thing like all this work all
+24:13 of these different things need to be
+24:16 functioning and mitochondria are
+24:18 absolutely providing the energy for
+24:20 those things to happen but they're also
+24:23 orchestrating a lot of it so for example
+24:26 they play a direct role in in converting
+24:29 food into some of the substrates for the
+24:32 production of
+24:34 neurotransmitters um but they also go
+24:37 further they store like some
+24:40 neurotransmitters like Gaba within
+24:42 themselves and that plays a role in
+24:45 gaba's release from a neuron they
+24:49 actually go to the cell membrane and
+24:53 move along the
+24:55 membrane dispensing vesicles of neuro
+24:59 transmitters and when you take the
+25:01 mitochondria away from the
+25:06 synapse but provide that synapse with
+25:09 ATP vesicles don't get released
+25:13 neurotransmitters aren't getting
+25:14 released the mitochondria are doing more
+25:17 we don't exactly know what but they're
+25:19 doing more than just providing the
+25:22 energy they they play a role in turning
+25:27 inflammation and immune cell both on and
+25:30 off they help start the process but they
+25:35 also help coordinate the cessation of
+25:39 that
+25:40 process
+25:41 they play an instrumental role in both
+25:45 the first and the last step in the
+25:47 synthesis of
+25:49 cortisol and they play a role in the
+25:52 first step in the synthesis of all of
+25:54 the steroid hormones which include
+25:56 estrogen testosterone progesterone
+25:59 so that if you have
+26:01 disregulation of cortisol or if you have
+26:04 disregulation of testosterone or
+26:06 estrogen or
+26:08 progesterone you
+26:10 must understand the role of mitochondria
+26:13 in that disregulation because they are
+26:16 critical in the production and release
+26:19 of these
+26:21 hormones they are the primary regulator
+26:25 of
+26:26 epigenetics so epigenetics are the
+26:29 expression of genes from the cell
+26:30 nucleus and researchers have long known
+26:33 that that's related to levels of
+26:35 reactive oxygen species it's related to
+26:38 levels of calcium it's related to other
+26:41 cell
+26:42 signals those cell signals are mostly
+26:45 originating within mitochondria during
+26:47 the development of any cell
+26:50 mitochondria they are like a universe
+26:52 unto themselves and there's so much we
+26:54 don't know about them but what what
+26:57 researchers have found is that mondria
+26:59 actually line up literally line up in an
+27:03 organized fashion around the cell
+27:05 nucleus and take on different
+27:08 confirmations and that is somehow
+27:11 sending
+27:12 signals to the
+27:15 Gen to result in the expression or the
+27:18 suppression of different
+27:20 genes from the nucleus and that when
+27:23 researchers take these mitochondria and
+27:25 like mess them up or something the cell
+27:28 does develop normally you know they've
+27:31 been implicated in all of the phases of
+27:33 the human stress response to
+27:36 psychological stress so that includes
+27:40 cortisol release noradrenaline release
+27:43 it includes inflammation and it includes
+27:47 epigenetic changes so those are kind of
+27:50 the four buckets of the human stress
+27:52 response
+27:54 cortisol
+27:56 adrenaline inflammation and epigenetic
+27:59 changes and researchers actually
+28:03 manipulated mitochondrial genes two
+28:06 genes in the cell nucleus that control
+28:09 for mitochondrial proteins and two genes
+28:11 in mitochondria themselves and by
+28:13 manipulating these four different genes
+28:16 one at a time in
+28:18 mice they could impact all of the four
+28:22 aspects of the stress response and so
+28:27 what that means is that mitochondria are
+28:29 somehow involved in regulating the human
+28:33 stress
+28:34 response and so the way that I think
+28:37 about it is
+28:39 that and the way that many researchers
+28:41 actually think about it
+28:43 now is that
+28:46 mitochondria you know there are hundreds
+28:49 sometimes thousands of them in our cells
+28:52 in each of our cells most neurons have
+28:55 thousands of
+28:57 mitochondria the mitochondria are
+28:59 actually moving around they use the
+29:01 cytoskeleton to move around the cell
+29:04 they fuse with each other
+29:07 they it's called mitochondrial Dynamics
+29:10 they like change shape they do all sorts
+29:12 of things and again that impacts all of
+29:15 these signaling
+29:17 processes but that's just within one
+29:19 little cell so you can think of one cell
+29:21 is like almost a village of
+29:25 mitochondria that they're all just doing
+29:28 different things things and working
+29:29 together to help that cell function but
+29:32 in fact when you think about hormones
+29:35 like
+29:36 cortisol you can think about it as a way
+29:39 for mitochondria in one cell to produce
+29:41 cortisol that they can get sent to
+29:43 mitochondria in another cell to to make
+29:45 that other cell do something to either
+29:49 increase its activity or decrease its
+29:52 activity some people actually think
+29:54 about human cells as just a network of
+29:58 mitoch
+29:59 all kind of the mitochondria throughout
+30:02 the body and brain are just doing all
+30:06 sorts of things and at the end of the
+30:09 day we come back to just common sense at
+30:12 the end of the day it's about helping
+30:14 the organism adapt and
+30:16 survive ultimately
+30:20 organisms rule number one they need to
+30:23 survive rule number two they need to
+30:26 reproduce and rule number three they
+30:28 need to
+30:29 adapt and mitochondria are playing a
+30:33 foundational role in all of those basic
+30:37 aspects of organismal
+30:40 survival and again to some people that
+30:43 well that's so high level that's like
+30:45 well you're saying it's everything I'm
+30:46 like yeah it kind of is and mental
+30:49 health falls under it how could we think
+30:51 about mental health without thinking
+30:53 about the big picture like let's start
+30:55 with the big picture and then let's put
+30:59 Health into it and let's put the lack of
+31:02 adaptation or the lack of survival or
+31:05 the um these other things I'd like to
+31:10 take a quick break and thank our sponsor
+31:12 ag1 ag1 is an all-in-one vitamin mineral
+31:15 probiotic drink with adaptogens I've
+31:17 been taking ag1 daily since 2012 so I'm
+31:20 delighted that they're sponsoring this
+31:22 podcast the reason I started taking ag1
+31:24 and the reason I still take ag1 is
+31:26 because it is the highest quality and
+31:28 most post complete foundational
+31:29 nutritional supplement what that means
+31:31 is that ag1 ensures that you're getting
+31:33 all the necessary vitamins minerals and
+31:35 other micronutrients to form a strong
+31:37 foundation for your daily Health ag1
+31:40 also has probiotics and prebiotics that
+31:42 support a healthy gut microbiome your
+31:44 gut microbiome consists of trillions of
+31:46 microorganisms that line your digestive
+31:48 tract and impact things such as your
+31:50 immune system status your metabolic
+31:52 Health your hormone health and much more
+31:54 so I've consistently found that when I
+31:56 take ag1 daily my digestion is improved
+31:59 my immune system is more robust and my
+32:01 mood and mental focus are at their best
+32:03 in fact if I could take Just One
+32:04 supplement that supplement would be ag1
+32:07 if you'd like to try ag1 you can go to
+32:09 drink a1.com huberman to claim a special
+32:13 offer they'll give you five free travel
+32:15 packs plus a year supply of vitamin D3
+32:17 K2 with your order of ag1 again go to
+32:20 drink a1.com huberman to claim this
+32:23 special offer today's episode is also
+32:26 brought To Us by eight sleep eight sleep
+32:28 Mak smart mattress covers with cooling
+32:30 Heating and sleep tracking capacity now
+32:32 I've spoken before on this podcast about
+32:34 the critical need for us to get adequate
+32:35 amounts of quality sleep each and every
+32:37 night now one of the best ways to ensure
+32:39 a great night's sleep is to ensure that
+32:41 the temperature of your sleeping
+32:42 environment is correct and that's
+32:44 because in order to fall and stay deeply
+32:46 asleep your body temperature actually
+32:48 has to drop about 1 to 3° and in order
+32:50 to wake up feeling refreshed and
+32:52 energized your body temperature actually
+32:54 has to increase by about 1 to 3° eight
+32:57 sleep automatically regul regulates the
+32:58 temperature of your bed throughout the
+32:60 night according to your unique needs now
+33:02 I find that extremely useful because I
+33:04 like to make the bed really cool at the
+33:05 beginning of the night even colder in
+33:08 the middle of the night and warm as I
+33:10 wake up that's what gives me the most
+33:11 slow wave sleep and rapid eye movement
+33:13 sleep and I know that because eight
+33:15 sleep has a great sleep tracker that
+33:16 tells me how well I've slept and the
+33:18 types of sleep that I'm getting
+33:19 throughout the night I've been sleeping
+33:21 on an eights Sleep mattress cover for 4
+33:23 years now and it has completely
+33:24 transformed and improved the quality of
+33:26 my sleep their latest model the Pod 4
+33:29 ultra also has snoring detection that
+33:31 will automatically lift your head a few
+33:32 degrees in order to improve your air
+33:34 flow and stop you from snoring if you
+33:36 decide to try eight sleep you have 30
+33:38 days to try it at home and you can
+33:40 return it if you don't like it no
+33:41 questions asked but I'm sure that you'll
+33:43 love it go to 8sleep.com huberman to
+33:46 save up to $350 off your pod 4 ultra
+33:49 eight sleep ships to many countries
+33:50 worldwide including Mexico and the UAE
+33:53 again that's 8sleep.com
+33:55 huberman to save up to $350 off your pod
+33:58 4 ultra what are some of the things that
+34:01 we know can improve mitochondrial health
+34:05 either number function or otherwise and
+34:09 maybe we can talk about the basics first
+34:10 and get a little bit granular if you
+34:12 could about you know what are the
+34:14 prescriptions for keeping your
+34:15 mitochondrial healthy or improving your
+34:17 mitochondrial number and improving their
+34:18 function and then uh we can transition
+34:21 from there to the more let's just say um
+34:25 uh the more advanced ways of doing doing
+34:28 that um is there a role for
+34:30 supplementation is there a role for
+34:32 drugs is there uh you know these days
+34:34 well I hear about urethan a I um because
+34:37 I'm a little bit of an adventure these
+34:38 days I um and I'm turning 50 later this
+34:40 year I decide to experiment with a
+34:42 peptide that is uh sr31 which is
+34:45 specifically to improve mitochondrial
+34:47 function I'm doing this with the full
+34:49 understanding it may do nothing or it
+34:50 may kill me I don't know but we'll find
+34:52 out but um someone had to do it and and
+34:55 I'm a one variable at a time kind of guy
+34:59 um so it was important for me to stay
+35:02 with my current regimen and only change
+35:04 that do blood work etc because a lot of
+35:06 people some people out there are more um
+35:08 in the mode of trying to do a bunch of
+35:10 things and and I don't think that's as
+35:12 helpful to me it's also just not not
+35:14 it's not in keeping with my S scientist
+35:16 one scientist that is great that's right
+35:18 I'm monogamous with respect to variables
+35:21 right so what can we do at a basic level
+35:24 to keep and improve our mitochondrial
+35:26 number and function and if we have to
+35:29 hit on some of the usual suspects fine
+35:31 but if you could tell us how how we can
+35:34 do this so I'm really going to start
+35:36 with the basics and they're going to
+35:38 sound cliche and they're going to sound
+35:40 too basic to most people and I just want
+35:43 to set the stage for even for severe
+35:46 mental illness we can talk about
+35:48 strategies that will work and these
+35:50 strategies that I'm going to describe
+35:52 are not really appropriate like when
+35:54 when somebody becomes severely ill these
+35:57 strategies May may not be sufficient but
+35:59 the basics are what we call the field of
+36:02 Lifestyle medicine so there are six
+36:05 pillars of Lifestyle medicine they
+36:08 include diet
+36:10 nutrition exercise or
+36:13 movement
+36:15 sleep managing substance use ideally
+36:19 reducing it or minimizing it or
+36:21 eliminating
+36:22 it stress reduction
+36:26 practices mindfulness meditation yoga
+36:29 and the last one is
+36:32 relationships I throw in the word
+36:36 purpose into relationships because I
+36:38 think even if you don't have a lot of
+36:40 friends or family you can still have a
+36:43 very full thriving life if you have a
+36:46 purpose so those are the six pillars
+36:49 unfortunately this is where the cliches
+36:52 and the worthless advice begin
+36:55 especially in the diet nutrition camp
+36:58 because people will say eat more plants
+36:60 eat some broccoli have some good
+37:02 blueberries blueberries have
+37:04 antioxidants have some
+37:06 blueberries on whatever else you're
+37:08 eating and everything will be fine if
+37:12 you just add a couple of servings of
+37:13 blueberries a week you'll improve your
+37:16 health brain food and that it is such
+37:19 worthless advice it is not at all that
+37:23 simple and so so I think diet
+37:27 nutrition gets complicated fast the
+37:30 other things are actually pretty
+37:32 straightforward should you move your
+37:34 body yes should you stress your
+37:39 body
+37:41 intermittently allowing for full
+37:44 recovery yes that's what most people
+37:47 call exercise and what are you doing
+37:49 when you exercise you're actually if we
+37:52 look at like the muscles for example
+37:55 muscle tissue what exactly does exercise
+37:58 do whether it's isometric exercise to
+38:02 increase the size of the muscle or
+38:04 whether it's endurance capacity which
+38:06 actually does not change the size of the
+38:08 muscle at all um but allows for somebody
+38:12 to run longer faster harder so marathon
+38:17 runners for example can be quite thin
+38:20 you can look at a marathon runner and
+38:21 think you're not even an
+38:22 athlete they don't look all that
+38:24 different yet they can run
+38:28 sometimes 100
+38:29 miles and what makes their muscles
+38:32 different than my muscles cuz I can't
+38:34 run 100 miles me either what makes their
+38:37 muscles different than mine even if the
+38:39 size isn't different there is one and
+38:41 only one thing that makes their muscles
+38:43 different and it's called mitochondria
+38:45 the number the number of mitochondria
+38:47 and and almost certainly the health of
+38:49 mitochondria you can actually take a
+38:50 biopsy of their muscle and you will see
+38:53 a much higher density of mitochondria in
+38:55 their muscle tissue than you will in
+38:57 mine if you actually then did a a a more
+39:01 thorough assessment of ATP
+39:04 capacity they their muscles or their
+39:06 mitochondria would be much healthier
+39:08 than mine they their mitochondria would
+39:10 have greater capacity for ATP production
+39:14 than my mitochondria
+39:15 would um so that's exercise there are
+39:18 lots of things you can do with exercise
+39:21 for people who don't exercise at all yes
+39:23 get out and just walk just do something
+39:25 maybe get some sunlight in morning while
+39:27 you're while you're at it um that sounds
+39:29 like a good
+39:30 idea
+39:32 uh the substance use um it's obvious
+39:36 it's the thing you've been talking about
+39:37 it I've been talking about substances
+39:39 deplete mitochondria I've been very
+39:41 interested in this um I'm a big lover of
+39:45 certain genres of music and um whenever
+39:50 topic of music comes up the name Rick
+39:51 Rubin comes up because he's been on this
+39:53 podcast twice the the famous Rick Rubin
+39:55 amazing producer and I'm blessed to have
+39:57 as a close friend and I often ask Rick
+39:60 I'm like why are so many of these folks
+40:02 in the in music dead there seems to be a
+40:06 history of people who did um stimulants
+40:11 it took a lot of stimulants cocaine and
+40:12 amphetamine in particular um musicians
+40:15 that did that in the 70s and 80s and 90s
+40:20 seemed to drop dead of heart attacks
+40:22 later when they were not currently using
+40:25 as far as we know those stimulants is it
+40:28 is it the case that stimulants like
+40:31 cocaine and amphetamine deplete cells of
+40:34 mitochondria do we do we know that to be
+40:36 true we do know and it's slightly more
+40:39 complex story so it's all about the
+40:44 dose um so stimulants are used to treat
+40:48 ADHD and we know that people we've known
+40:53 for decades people who have ADHD who
+40:56 have symptoms of ADHD have glucose hypom
+40:59 metabolism in their
+41:01 brains so their brains are not producing
+41:04 enough ATP from glucose what is one way
+41:08 to increase that dopamine dopamine will
+41:12 increase that so you can give people
+41:14 stimulants
+41:16 to improve their brain metabolism
+41:20 enough so that they now no longer have
+41:23 symptoms or at least have a reduction in
+41:26 their symptoms that story is
+41:28 unequivocally true we have lots of
+41:32 animal data human neuroimaging data
+41:35 clinical research studies documenting
+41:38 that
+41:40 appropriate doses of stimulants so
+41:43 that's usually loish doses can improve
+41:46 brain metabolism and what that means is
+41:49 that it's they're actually stimulating
+41:51 mitochondria to produce more
+41:54 ATP however metabolism is all about
+41:58 balance you can underdo it and you can
+42:01 overdo it and when you overdo it what
+42:05 happens is that if you hypers stimulate
+42:08 mitochondria with high doses of
+42:11 stimulants the mitochondria are
+42:13 essentially running on all
+42:15 cylinders and electrons start leaking
+42:18 out of the electron transport chain and
+42:21 what happens is that that creates
+42:24 reactive oxygen species which then
+42:27 damage the mitochondria themselves and
+42:29 damage other aspects of the cell and it
+42:32 can lead to Chronic mitochondrial
+42:36 disfunction chronic metabolic
+42:39 dysfunction it's challenging with
+42:42 stimulants because people are looking
+42:43 for a yes or no answer so Dr Palmer do
+42:46 you think stimulant are good or bad I
+42:49 don't have an answer to that it depends
+42:52 on the person it depends on the dose of
+42:53 stimulants it depends on the type of
+42:56 stimulant it depends on what impact it's
+42:59 having on that person um but we need to
+43:03 open our minds to the possibility that
+43:05 yes maybe some people do benefit from
+43:07 stimulants and maybe at the same time
+43:10 other people are harmed in catastrophic
+43:13 Ways by
+43:15 stimulants um and it it can all be
+43:19 linked through mitochondrial mechanisms
+43:21 it can certainly be linked through
+43:22 dopamine but again we have to ask well
+43:24 what is that dopamine
+43:26 doing to to the target cells that when
+43:29 dopamine gets
+43:31 released and connects with the dopamine
+43:35 receptor what happens to that Target
+43:38 cell it changes the metabolism of that
+43:41 Target cell it increases the activity of
+43:43 that Target cell so stimulants are one
+43:46 back to this bigger kind of Lifestyle
+43:49 medicine picture stimulants are
+43:51 definitely one hyos stimulants very
+43:53 harmful to human health what are some
+43:56 others alcohol
+43:58 we've known since the 1960s in the 1960s
+44:01 researchers were trying to figure out
+44:03 how the hell does alcohol cause
+44:07 therosis we knew that we've known that
+44:10 we've known that for a long time
+44:13 alcoholics develop liver failure they
+44:16 develop therosis of the liver and they
+44:18 can die from it how exactly does that
+44:22 happen in the 1960s researchers figured
+44:25 out it's mitochondial tox toxicity
+44:28 interesting in the liver cells that is
+44:30 what's making the liver cells
+44:32 die that alcohol gets converted into
+44:36 this molecule called acid alahh which is
+44:39 very toxic to lots of cell parts but in
+44:42 particular to
+44:44 mitochondria mitochondria are processing
+44:47 this Alcohol and Other enzymes and kind
+44:51 of other things are trying to detoxify
+44:54 the alcohol but at the end of the day
+44:57 mitochondrial toxicity seems to be a
+44:60 clear route so when you know when I was
+45:02 doing research on mitochondria for the
+45:04 book it I there was an over there were
+45:08 over
+45:09 10,000 published research
+45:12 articles of alcohol and mitochondria and
+45:15 I was initially shocked by that and I
+45:18 wondered like what's that about like how
+45:22 that's that's how I know this 1960s
+45:24 story and everything else is because
+45:25 researchers been looking at how how is
+45:29 it that alcohol can be so
+45:31 toxic and the two organs that are most
+45:34 effective are the liver because that's
+45:37 the primary organ trying to detoxify it
+45:40 and then the brain and why the brain
+45:42 because the brain is highly sensitive to
+45:45 metabolic
+45:46 disruption other substances of abuse
+45:51 tobacco the carcinogens in tobacco so
+45:55 not nicotine per se do we know if
+45:57 nicotine is depleting mitochondria
+45:59 nicotine is a stimulant for mitochondria
+46:02 so again similar story low doses can be
+46:06 great high doses May in fact be toxic oh
+46:10 good you've got to get you gotta you got
+46:12 to find the right balance not a big
+46:13 nicotine guy but lately I've started uh
+46:17 chewing half of a piece of nicotine gum
+46:20 a few times a week um so 2 milligrams to
+46:24 four milligrams which is very low dose
+46:27 um couple couple of I would say maybe
+46:30 three four days a week I'll do that and
+46:32 um I'm doing it specifically for brain
+46:35 health reasons and I have no
+46:36 relationship to any nicotine pouch or
+46:38 gum or anything like that so I want to
+46:39 be really like company um so I'm doing a
+46:42 little experiment and uh you know it's
+46:44 it's interesting stimulant because it
+46:46 relaxes you a little bit too but I
+46:48 wouldn't want kids to start doing this
+46:50 or people in their 20s or 30s like I
+46:51 said I'm approaching the fifth floor I'm
+46:53 going to be 50 in September and um I
+46:56 want to do everything I can to hold on
+46:57 the neurons I've got so I think
+46:58 low-level stimulation of perhaps the
+47:01 mitochondria and other um certainly the
+47:04 stoline system with nicotine it's a good
+47:07 idea but what I see is a lot of people
+47:08 who are taking these pouches that range
+47:10 from anywhere from 3 milligrams On The
+47:11 Low End uh Dose side all the way up to
+47:14 eight milligrams and it is very habit
+47:18 forming people start with one pouch or
+47:20 two pouches a day and pretty soon
+47:21 they're doing a canister every day or
+47:22 two so even the cost starts to be a big
+47:27 deal but it's it's pretty incredible was
+47:29 on the Berkeley campus and I went to a
+47:30 little convenience store near the
+47:31 Berkeley campus recently this kid came
+47:33 in and we started chatting a podcast fan
+47:35 we were chatting and he was there to buy
+47:38 uh nicotine pouches I said how many of
+47:40 those do you go through a week he's like
+47:42 seven or eight I was like really was
+47:45 engineering student but in my years in
+47:49 college it was always just you know some
+47:51 coffee or something yeah some coffee we
+47:53 didn't really have stick with coffee for
+47:56 the young for Young Folks yeah
+47:58 for the young little a little bit of
+47:59 coffee it's about it's about dose and
+48:02 it's about look so most
+48:06 things that enhance
+48:10 metabolism
+48:11 quickly can be
+48:14 addictive and I think that's the
+48:16 challenge for a lot of
+48:18 people is that you get that energy right
+48:24 away at some point you acclimate to that
+48:28 substance
+48:30 somewhat and then you want more you want
+48:33 that
+48:34 same
+48:36 increase that you got
+48:38 before
+48:40 um so it's just important to kind of be
+48:43 mindful that you can
+48:46 overstimulate metabolism mitochondrial
+48:49 function and then you start depleting
+48:51 mitochondria and and and then yeah and
+48:53 then you actually the mitochondria begin
+48:56 producing more more reactive oxygen
+48:58 species which ends up being
+49:00 detrimental so it's like driving your
+49:03 car again if you think about
+49:04 mitochondria like an engine it's like an
+49:07 engine of the of your car when you're
+49:10 driving your car on the
+49:12 highway you don't want to go too slow
+49:15 and you don't want to go too
+49:17 fast acceleration is costly and
+49:19 acceleration is costly right I mean that
+49:22 transmission systems you know create
+49:24 this incredible efficiency of being able
+49:26 to travel at speed
+49:28 uh with more efficiency you know but
+49:29 accelerating is is is is a different
+49:31 thing altogether I mean that's the way
+49:33 that I think about it and so somebody
+49:35 who's addicted to drugs and alcohol for
+49:37 example they're on a roller coaster ride
+49:40 of hyper stimulating their metabolic
+49:43 rate and then trying to suppress that
+49:46 hypers stimulation with sedatives so
+49:48 that they can sleep or calm down and
+49:51 then they're just but they're destroying
+49:55 their metabolic health and does that
+49:58 really play out like and is that you
+49:60 know some will say well Chris that's
+50:02 just one of myriad things that they're
+50:04 doing to their cells sure but does it
+50:07 play out in diseases that we think of as
+50:10 metabolic
+50:11 diseases
+50:13 absolutely type two diabetes yes
+50:16 cardiovascular disease 100% like
+50:19 premature mortality yeah um like it
+50:24 there's it's kind of like the elephant
+50:26 in the room that we have just failed to
+50:29 look at because we've been so splintered
+50:33 with no it's biological no it's
+50:35 psychological no it's social it's like
+50:36 it's all of them let's look at the
+50:38 elephant that comprises all of them one
+50:40 of the beautiful things about science is
+50:43 that you isolate variables you can get
+50:45 very reductionist we know that there are
+50:46 these things called mitochondria that
+50:48 they move around I mean these
+50:50 discoveries are are truly incredible
+50:52 that have been made in the last 100
+50:53 years or so but there's been this um
+50:57 kind of obsession I I think in in the
+50:59 the public discussion around Health that
+51:03 you know around things that are
+51:04 obviously related to the thing that
+51:07 you're trying to cure so serotonin and
+51:11 brain health it's like oh okay makes
+51:13 sense you know the listening to proac
+51:14 what came out you increase serotonin
+51:15 some people are feeling better maybe
+51:17 it's through neuroplasticity maybe it's
+51:18 through effects of Serotonin and but it
+51:21 makes sense serotonin brain right you
+51:23 know it um but if we zoom out from that
+51:27 and we accept because it's true that
+51:30 essentially all cells are dependent on
+51:32 mitochondria for their function why
+51:35 wouldn't we go to this fundamental layer
+51:37 uh first in order to try and improve
+51:39 mental and physical health
+51:41 simultaneously right it's a very
+51:43 different way of approaching medicine in
+51:44 general normally we go okay well the
+51:46 issue is right here that's where the
+51:47 tumor is that's where the circuit
+51:49 deficit is this is where the the lesion
+51:52 is or the growth and we're going to go
+51:54 there right but um to avoid that the
+51:57 pathologic state in the first place uh
+51:60 these six pillars are wonderful by the
+52:01 way a diet exercise sleep substance
+52:04 overuse or
+52:06 abuse stress mitigation and relationship
+52:09 SLP purpose um so we're going to keep
+52:12 returning to this theme of of
+52:14 mitochondria's foundational um
+52:17 throughout today's discussion because I
+52:18 think people need to to frame their
+52:20 health in that context I I really do
+52:23 also um years ago my postto adviser the
+52:27 late Ben Baris he died unfortunately
+52:28 pancreatic cancer but just seeing
+52:30 incredible scientist um MD and uh
+52:33 scientist who really popularized the the
+52:36 study of glea prior to that they were
+52:38 seeing this kind of like backw science
+52:39 no one everyone thought it was just glue
+52:41 for the brain he used to uh stop us in
+52:43 the hallways late at night and he used
+52:45 to we called it getting bend because
+52:46 you'd want to leave and he would like he
+52:48 was a night owl it was awful and you get
+52:50 stuck there but I'll never forget he
+52:51 stopped me he called me Andy and he said
+52:53 he did this numerous times but he said
+52:55 Andy why no one calls me that by the way
+52:58 anymore um he said Andy why is it that
+53:02 as we get older we have less energy and
+53:05 I'm like I don't know Ben he's like
+53:07 someone needs to he's like why don't you
+53:08 work on that why are you working on
+53:09 these retinal cells like you you should
+53:12 work on that and he said why is it that
+53:13 we that our brain is less plastic like
+53:16 well I don't know I think it's the Gia
+53:17 right and there is some evidence that it
+53:19 has something to do with the Gia um
+53:21 among other things but there's a
+53:23 fundamentally interesting question you
+53:25 look at kids and they're just full of
+53:26 energy
+53:27 and we there's the NAD hypothesis and
+53:30 there's these other but it always seems
+53:31 to Circle back to mitochondria yes over
+53:34 and over so I think the answer is very
+53:36 clear it's it's we have a ton of
+53:38 mitochondria early in life and over time
+53:41 it gets depleted is it that simple I
+53:44 mean there are other things too there
+53:46 are other things but I I actually do
+53:48 think that's a it's not just the the
+53:51 number and density of mitochondria but
+53:53 it's the health of mitochondria because
+53:56 unfortunately
+53:58 you know our cells have a process for
+54:00 getting rid of defective
+54:03 mitochondria um it's part of autophagy
+54:06 there's a sub kind of category called
+54:09 mitophagy in which defective
+54:11 mitochondria should be shuttled to lomes
+54:16 or shuttled out of cells recent paper
+54:19 actually found that microa in the brain
+54:23 again send out these nanot tunnels to
+54:25 asites
+54:27 and collect defective mitochondria from
+54:30 the neuron amazing and then take care of
+54:32 the disposal process for that neuron we
+54:34 are so cool and that when you inhibit
+54:36 that it appears to increase and
+54:38 accelerate neurod degeneration and when
+54:40 you enhance that it appears to improve
+54:44 um or reduce neurod degeneration but I
+54:47 think it is I think children have more
+54:50 energy because they have healthier
+54:53 metabolism healthier mitochondrial
+54:56 function
+54:57 and when we look at
+54:59 like again like is there evidence for
+55:02 that there's overwhelming evidence for
+55:04 that there are thousands of
+55:07 peer-reviewed published articles in
+55:11 leading journals nature
+55:13 cell all sorts of journals over the last
+55:16 several decades just to again try to
+55:20 bring this back to just common sense so
+55:23 we have these things called diseases of
+55:25 Aging what are are the diseases of Aging
+55:28 the diseases of Aging are
+55:31 obesity type 2 diabetes cardiovascular
+55:35 disease cancer neurodegenerative
+55:39 disorders those are universally thought
+55:42 of as diseases of
+55:45 Aging interestingly what often gets left
+55:48 off of that
+55:50 category are the mental
+55:54 disorders especially today a lot of
+55:56 people think mental disorders as
+55:58 primarily a youth problem but in fact
+56:01 mental
+56:03 disorders depression
+56:06 anxiety
+56:07 psychosis are actually diseases of
+56:12 Aging so the Center for Disease Control
+56:15 has put out kind of
+56:20 charts of any age
+56:23 group we what is the probability if you
+56:27 are you know a youth in America today
+56:30 that you will be prescribed an
+56:33 anti-depressant an SSRI
+56:35 anti-depressant if you're between 20 and
+56:38 40 what's the probability among the
+56:41 remaining people who are still 20 to 40
+56:44 among all the people that
+56:46 age as people get
+56:49 older the risk for
+56:52 anti-depressant prescription goes up the
+56:56 highest Cate category of people
+56:57 prescribed anti-depressants are 65 and
+56:60 older really well I guess uh some sound
+57:05 that make sense although I would have
+57:06 thought it would be the younger
+57:07 population most people do and that's why
+57:09 I'm saying this because it's shocking to
+57:11 most people it was actually surprising
+57:13 to me but I'm I was thinking wait if my
+57:16 theory is correct then mental disorder
+57:18 should be a disease of aging and in fact
+57:21 they are antis psychotic
+57:23 prescriptions what age group is the most
+57:26 like to be prescribed an
+57:28 Antico over AG 80 really oh it goes
+57:32 through the roof because
+57:35 dementia is associated with 40 to 50% of
+57:39 the people with dementia will have
+57:40 psychotic symptoms hallucinations and
+57:43 delusions um they'll have agitation the
+57:47 benzo
+57:48 diazines the prescription rate goes up
+57:51 now with them with benzos there there is
+57:55 a dip start at age 65 and that is really
+57:59 because Physicians are explicitly told
+58:01 do not prescribe benzos to people over
+58:03 65 so the rate starts going down but
+58:06 with anti-depressants it's almost linear
+58:09 the older you are the more likely you
+58:11 are to be receiving a prescription for
+58:13 an anti-depressant anticho discs there
+58:17 are some waves and shifts women for
+58:19 example around the time of menopause get
+58:22 a peak so you get a peak around the age
+58:25 of 20 which is new onset
+58:27 schizophrenia and then it kind of comes
+58:29 down a little and then women round time
+58:32 menopause higher Peak and then it kind
+58:36 of comes down a little and then lateen
+58:39 life goes through the roof goes through
+58:41 the roof again because of what we call
+58:44 dementia so the diseases of
+58:47 Aging
+58:49 anyway are all of the metabolic
+58:52 disorders and oh by the way the mental
+58:55 disorders
+58:57 and in my mind we need to tie that
+58:59 together that is not a serotonin problem
+59:03 right we need to tie that science
+59:06 together and the only way to tie that
+59:08 science together is to look at the
+59:10 bigger picture that we call metabolism
+59:13 and ultimately you have to look at
+59:15 mitochondria and mitochondrial biology
+59:17 to understand it I'd like to take a
+59:20 quick break and acknowledge one of our
+59:21 sponsors function last year I became a
+59:24 function member after searching for the
+59:26 most comprehensive approach to lab
+59:28 testing function provides over 100
+59:30 Advanced lab tests that give you a key
+59:32 snapshot of your entire bodily Health
+59:35 this snapshot offers you with insights
+59:37 on your heart health Hormone Health
+59:38 immune functioning nutrient levels and
+59:41 much more they've also recently added
+59:43 tests for toxins such as BPA exposure
+59:45 from harmful Plastics and tests for P
+59:47 fases or forever chemicals function not
+59:50 only provides testing of over a 100
+59:51 biomarkers key to your physical and
+59:53 mental health but it also analyzes these
+59:56 results and provides insights from Top
+59:58 Doctors who are expert in the relevant
+59:60 areas for example in one of my first
+60:02 tests with function I learned that I had
+60:04 elevated levels of mercury in my blood
+60:06 function not only helped me detect that
+60:08 but offered insights into how best to
+60:10 reduce my mercury levels which included
+60:11 limiting my tuna consumption I've been
+60:14 eating a lot of tuna while also making
+60:15 an effort to eat more leafy greens and
+60:17 supplementing with Knack and
+60:18 acetylcysteine both of which can support
+60:20 glutathione production and
+60:22 detoxification and I should say by
+60:24 taking a second function test that
+60:25 approach works comprehensive blood
+60:27 testing is vitally important there's so
+60:29 many things related to your mental and
+60:31 physical health that can only be
+60:33 detected in a blood test the problem is
+60:35 blood testing has always been very
+60:36 expensive and complicated in contrast
+60:38 I've been super impressed by function
+60:40 Simplicity and at the level of cost it
+60:43 is very affordable as a consequence I
+60:45 decided to join their scientific
+60:46 Advisory Board and I'm thrilled that
+60:48 they're sponsoring the podcast if you'd
+60:50 like to try function you can go to
+60:52 function health.com huberman function
+60:54 currently has a weight list of over
+60:56 50,000 people but they're offering Early
+60:59 Access to huberman podcast listeners
+61:01 again that's function health.com
+61:04 huberman to get early access to function
+61:07 let's talk about diet and nutrition for
+61:09 a moment um in recent years you've
+61:12 talked a lot about the clinical use of
+61:14 the ketogenic diet for various mental
+61:17 health disorders and cited some
+61:19 spectacular results um and this has had
+61:23 a huge impact on everybody's thinking
+61:25 about what ketogenic diets originally
+61:27 were for it was developed as a medical
+61:29 treatment for epilepsy is my
+61:31 understanding only later did it become
+61:34 uh popular as a potential Avenue for
+61:35 losing body fat Etc but what are some of
+61:39 the ways that people can use diet and
+61:42 nutrition to improve metabolic Health
+61:45 generally but let's be more specific
+61:48 mitochondrial Health number turnover all
+61:51 the good stuff that happens in
+61:53 mitochondria um how can nutrition be
+61:55 used um to improve that and why would it
+61:58 be that the ketogenic diet would improve
+61:60 mitochondrial function or is it that the
+62:02 ketogenic diet bypasses the need for
+62:04 standard cellular metabolism by um
+62:07 pulling on some other cellular metab
+62:09 metabolism um uh mechanisms I'm I'm just
+62:13 trying to draw the link here between uh
+62:15 ketogenic diet and mitochondria
+62:18 because we've you've well established
+62:21 that mitochondria are Central to this
+62:22 whole picture of mental and physical
+62:24 health I'll throw in a plug before
+62:26 before I go deep into the um ketogenic
+62:30 diet story but you you also threw a
+62:33 question in there about other dietary
+62:35 interventions or how can diet impact
+62:37 there is no question diet plays a
+62:40 profound profound and Central role to
+62:44 human metabolism and all of the
+62:46 consequences of human
+62:49 metabolism and you very eloquently laid
+62:52 out the case for early life a woman
+62:56 who's breastfeeding her
+62:58 infant that breast milk has a profound
+63:02 impact on whether that baby's brain
+63:05 develops normally or not that has dire
+63:09 consequences
+63:11 potentially for the outcome in the
+63:13 health of that
+63:16 child and it's all about nutrition we've
+63:19 known that for decades that if women are
+63:21 malnourished during pregnancy it impacts
+63:25 that infant the the the
+63:28 fetus's lifespan really it increases
+63:31 risk for mental disorders and metabolic
+63:33 disorders increases risk if if your
+63:35 mother is starving while she's pregnant
+63:38 or has to fast or has to go without
+63:42 nutrients it increases that child's risk
+63:45 for metabolic disorders obesity diabetes
+63:49 cardiovascular disease um we've known
+63:51 that and that is um you know there are
+63:54 lots of theories about obesity around
+63:56 that it
+63:58 also surprisingly increases risk for
+64:01 schizophrenia and bipolar disorder and
+64:03 antisocial personality disorder and all
+64:05 sorts of other mental disorders in terms
+64:09 of other dietary patterns I I just want
+64:12 to and we can do a deep dive into any of
+64:14 these you want and then I'll go on to
+64:16 ketogenic diets but Ultra processed
+64:18 foods really bad for your physical
+64:20 health and your mental health we have
+64:23 just growing body of evidence for that
+64:25 is that because of The increased calorie
+64:27 consumption there's this really nice
+64:28 paper that was published a few years ago
+64:30 showing that people who um eat above a
+64:34 certain threshold of processed foods
+64:36 tend to consume on average about 500
+64:38 calories more than they require per day
+64:41 which might not seem like much um but
+64:43 over time that compounds and they gain a
+64:46 lot of adapost tissue and and then the
+64:48 adapost tissue is secreting a lot of
+64:50 things into the bloodstream that make
+64:52 the whole situation even worse both
+64:54 brain and bodily um
+64:56 but aside from the caloric load I mean
+64:59 is there any evidence that these food
+65:01 dyes and other things that are included
+65:03 in these foods are are detrimental to
+65:05 mitochondrial Health this is a somewhat
+65:07 controversial thing these days because
+65:09 some of these dies were banned recently
+65:11 which I saw as a good thing but then
+65:14 some of the die hards in the scientific
+65:15 Community like oh those dosages are
+65:18 represent like 6,000 fold what you'd
+65:21 have to what most people eat you know
+65:22 the dosages used in mice but but the FDA
+65:25 still pulled the dies and the FDA is a
+65:27 pretty conservative body um so I don't
+65:32 know it I not every chemical is bad of
+65:36 course um but are these additives really
+65:40 that bad so to try to answer your
+65:42 question are the chemicals and additives
+65:45 harmful the real answer is we don't
+65:48 actually have adequate scientific
+65:50 evidence one way or another and why
+65:53 don't we have adequate scientific
+65:55 evidence because we're not
+65:57 spending money to research it so right
+66:01 now the the
+66:04 rules to this day are that um you know
+66:09 there's this concept called grass
+66:11 General regarded as safe that food
+66:15 companies can develop new
+66:19 molecules that will preserve a food make
+66:22 a food hyper palatable make it tastier
+66:27 make it more shelf stable whatever
+66:29 whatever they want to claim it does that
+66:31 they can develop
+66:34 molecules they can put these molecules
+66:36 into our
+66:38 food and they can get away with just
+66:40 saying well this is just general
+66:42 regarded as safe without any adequate
+66:46 safety testing whatsoever and the FDA
+66:49 allows that now the new new
+66:53 Administration RFK Jr just ly said he's
+66:56 going to try to change that rule and I
+66:59 welcome that change I think that will be
+67:01 a phenomenal
+67:04 change but the re so the reality is that
+67:07 testing hasn't been done on all of these
+67:09 molecules there are tens of thousands of
+67:11 molecules and like new chemicals new
+67:14 additives things that sometimes aren't
+67:16 even on the label that are added to food
+67:21 and we really don't know for
+67:23 sure for each and every one of them
+67:26 whether this one is safe or not safe
+67:28 what we do know overall and this
+67:31 unfortunately comes down to
+67:33 epidemiological studies where they just
+67:36 look at hundreds of thousands if not
+67:38 millions of
+67:40 people and they assess like how much
+67:44 Ultra processed
+67:45 food is this person eating and is that
+67:49 Associated if we look at large
+67:52 populations of people and we stratify
+67:55 them by the these these people are
+67:57 eating Mo mostly Ultra processed foods
+68:00 and these people are hardly eating any
+68:03 are there differences in their health
+68:06 outcomes and the answer to that is
+68:09 unequivocal and it is perfectly clear
+68:13 the more Ultra processed foods you eat
+68:15 the worse your physical and mental
+68:18 health both its cardiovascular disease
+68:22 its obesity its diabetes its mortality
+68:26 it's cancer it's also a broad range of
+68:29 mental
+68:31 disorders and so we know that we we've
+68:35 got more granular data that's hyper
+68:38 focuses on the mental health story you
+68:41 know one study over 300,000 people the
+68:44 more Ultra processed foods you eat a
+68:47 direct linear relationship it was
+68:49 shocking how linear it was the more
+68:52 Ultra processed foods you eat the worse
+68:55 your mental health
+68:56 and it was so striking it was not a
+68:59 subtle difference it wasn't like you
+69:00 know oh it was a 3% difference between
+69:04 the lowest it was a threefold difference
+69:08 wow the people who consumed Ultra
+69:13 processed foods every day multiple times
+69:16 day 58% of them had poor mental health
+69:21 compared to only
+69:23 18% of the people who rarely or never
+69:27 consumed Ultra processed foods wow so
+69:30 this would be even just like somebody
+69:32 has like a bag of chips and some um you
+69:35 know just pour in water type pre-made
+69:37 soup or something like that uh those are
+69:40 ultr processed um this would be somebody
+69:43 orders a sandwich at the deli for lunch
+69:45 which can be done in a relatively
+69:47 healthy way depending on what's in that
+69:49 sandwich um and then does soda and bag
+69:53 of chips on the side like I mean you're
+69:55 that's a lot of in my opinion highly
+69:58 processed food but people I think
+69:59 sometimes people don't think of it that
+70:02 way yes one of I was um surprised and
+70:05 somewhat delighted to learn that one of
+70:06 the ways that um the you know the public
+70:11 health uh folks uh got kids to smoke
+70:15 fewer cigarettes because when I was
+70:16 growing up like smoking was cool like
+70:19 you smoke cigarette it was cool people
+70:20 thought it was cool definitely is
+70:22 reinforcing because of the nicotine the
+70:23 dopamine increases um and it was
+70:26 considered cool um you had your like
+70:28 maror man image from the preceding
+70:30 decades but then it was really the the
+70:32 uh the 9s kind of um it was the actors
+70:36 and models and stuff that made it cool
+70:38 like people smoked and it was supposed
+70:39 to be cool and one of the ways that
+70:42 um we ended up with people smoking far
+70:45 less was not just to ban it on campuses
+70:48 because that just makes teens want to do
+70:49 it more right in college you want to do
+70:51 it more um was to have these commercials
+70:54 of these um
+70:56 it was all to be direct it was just like
+70:59 these um rich white guys in a room that
+71:05 was portraying like the boardroom of a
+71:07 tobacco company and they were like
+71:08 cackling and talking about like haahha
+71:10 they think we're going to they don't
+71:11 think it causes cancer and this kind of
+71:13 thing basically pitting youth against
+71:15 adults so that the youth felt like their
+71:18 money was being taken by the by The
+71:20 Establishment so is there a world where
+71:23 you know kids are going to be like like
+71:26 you know forgive me but you know like f
+71:28 that I'm not eating Doritos you know
+71:30 like I'm not going to be manipulated by
+71:32 highly processed foods or I'm going to
+71:33 hold on to my mental health by making
+71:36 healthy choices in terms of food It's
+71:37 Tricky but it has a lot of the same
+71:39 parallels to cigarette use or alcohol
+71:41 use but I feel like the only way to
+71:43 really get Americans to change their
+71:45 behavior besides scaring them
+71:47 fundamentally but even if you do that is
+71:49 to incentivize it and one of the best
+71:51 incentives historically for public
+71:53 health change has been to pit the make
+71:56 the public feel like they're pitted
+71:57 against the people that are trying to
+71:58 take their money unfairly and make them
+72:01 unhealthy at the same time you got to
+72:02 activate that kind of rebellious Spirit
+72:05 uh-uh not going to do it just telling
+72:07 people is bad for you doesn't work right
+72:09 we know that how do we incentivize
+72:12 people yeah I'm not going to give a
+72:14 cliche answer because this is the
+72:16 trillion dollar question that
+72:19 everybody's asking
+72:22 and and it it really you know the the
+72:25 health of our
+72:27 country really kind of depends on it
+72:30 with billions of
+72:32 dollars that this
+72:34 industry has in Revenue
+72:39 annually they can spend a lot of that
+72:41 money on really impactful marketing
+72:44 campaigns getting people to believe that
+72:47 it's not it's not as unhealthy as Chris
+72:51 Palmer and Andrew huberman are saying
+72:54 it's fine
+72:56 everybody deserves a
+72:57 treat within the last couple of weeks
+73:01 the American Heart
+73:04 Association was actively lobbying
+73:08 against a Texas bill that was trying to
+73:12 restrict spending food stamp money on
+73:16 junk food I saw that clip it's so
+73:19 disturbing to see someone from the
+73:21 American Heart
+73:22 Association actively lobbying to keep
+73:25 tax dollars directed towards including
+73:28 sugary soda not even diet soda but
+73:30 sugary soda in uh lunches and and food
+73:35 for people who are uh low income and he
+73:38 went on record as
+73:41 saying this junk food this Ultra
+73:44 processed food is not the root cause of
+73:47 obesity or diabetes or any of these
+73:49 health
+73:50 conditions which is an absolute abject
+73:53 lie
+73:55 and when you have supposedly respected
+74:01 organizations being bought by
+74:06 industry
+74:07 promoting
+74:12 misinformation I it's really hard you
+74:15 know everybody's all upset that like oh
+74:17 people don't trust the science they're
+74:19 not respecting the respected
+74:21 organizations well the respected
+74:23 organizations need to step up and start
+74:25 behaving in a respectable
+74:27 manner they need to stop the American
+74:29 Heart Association should not be taking a
+74:32 dime from any
+74:35 industry that plays a role in heart
+74:39 disease like they it would be like it
+74:43 would be like the American Heart
+74:44 Association taking money from tobacco
+74:47 companies and then coming out and say
+74:50 smoking doesn't really cause heart
+74:52 disease
+74:53 people everybody calm down there there
+74:56 there's still a lot that we don't know
+74:58 we need more research we need more
+75:00 research smoking doesn't cause heart
+75:03 disease people this is just scare
+75:06 mongering this is just paranoid
+75:08 conspiracy
+75:10 theories that is exactly what's
+75:12 happening now they're taking money from
+75:15 food
+75:16 companies that have no vested interest
+75:19 in the human in the health of the
+75:21 population that they are
+75:24 feeding they know perfectly well that
+75:26 these foods are highly
+75:30 palatable um and what does that mean it
+75:32 means
+75:33 addictive and again if I was selling
+75:36 food I would want people to be addicted
+75:38 to the food I was selling why because
+75:40 you sell
+75:41 more higher
+75:43 margins if you sell food that people
+75:46 aren't addicted to they'll just move on
+75:48 to the other food that is addictive and
+75:51 and then you'll be out of business so
+75:52 it's not an easy problem to solve I
+75:54 don't mean to imply it's easy because if
+75:57 if one or two companies steps up and
+75:60 does the right thing they'll just go out
+76:02 of business well I feel like the the
+76:04 smoking parallel is is critical and
+76:06 maybe the trans fat um the history of of
+76:10 entire cities Banning the use of trans
+76:12 fats for instance or the use of a
+76:14 styrofoam containers right it's very
+76:16 different very different issue it
+76:18 doesn't directly get to human health of
+76:20 the styrofoams not good but it's about
+76:22 it's about waste and and um environment
+76:25 but I feel like there has to be a top-
+76:28 down ban and Americans also don't like
+76:30 bans right we don't we don't like things
+76:33 we like choice but we don't like the
+76:35 consequences of those of choice and then
+76:38 we want people to fix the consequences
+76:41 of those
+76:42 choices um with treatments that don't
+76:45 have side effects and then this is like
+76:47 kind of the cycle that that I've
+76:49 observed in my lifetime over and over
+76:50 again you know I think it's the
+76:53 Rebellion piece it's when people realize
+76:56 they're being manipulated once people
+76:58 realize they're being
+76:59 manipulated I feel like that's when
+77:01 they're willing to
+77:03 intervene uh and stop otherwise
+77:06 reinforcing activity reinforced
+77:10 addictive
+77:12 activity save money and like take a
+77:14 different direction like that's that's
+77:16 inherent to the American Spirit as much
+77:18 as we love freedom we also we have this
+77:21 like no you're not going to you're not
+77:23 going to do this to me kind of Spirit we
+77:25 see it everywhere this is my belief but
+77:27 then again I was kind of a rebellious
+77:29 team but but if it's in service to
+77:31 health I'm I'm hopeful I mean my my
+77:35 understanding by no means am I an expert
+77:37 but my understanding of what really
+77:40 drove the reduction and tobacco use was
+77:44 the
+77:45 taxes and the ban on Advertising the ban
+77:50 on television advertisements interesting
+77:52 that that when you get rid of the
+77:54 advertisements you're no longer tempting
+77:56 people with it um you're no longer able
+77:58 to spread
+78:00 misinformation um and when you make the
+78:04 product so expensive people just even if
+78:07 they want to try it even if they're
+78:09 already addicted to try already addicted
+78:12 to it now they are highly motivated to
+78:15 get off of it why because it's costing
+78:16 them an arm and a leg Yeah money hurts
+78:18 and and they and they realize that I I
+78:20 just don't want this we could do similar
+78:24 things with ultra processed foods if
+78:27 Rebellion
+78:28 education whatever I I don't care what
+78:31 works but all of the above we're we're
+78:35 we're really fighting an uphill battle
+78:37 so Ultra process food that's just one
+78:39 story vitamin nutrient deficiencies do
+78:42 you want to go to ketogenic diet you
+78:43 asked me about that and I got
+78:45 sidetracked yeah we went into a public
+78:46 health discourse we're weaving back and
+78:48 forth that's what we do here I think
+78:49 it's I look it's very timely right I
+78:52 don't care if you're the staunchest
+78:54 Democrat or the staunchest Republican or
+78:55 somewhere in between like these issues
+78:57 affect everybody and um anyone who just
+79:01 wants to view Maha as a republican thing
+79:05 it's fine that I'm I'm not affiliated
+79:06 with Maha I I am in favor of improved
+79:09 Public Health from whatever angles that
+79:11 can meaningfully be done um so tell us
+79:15 about ketogenic diet and
+79:18 then I'd like to ask about things that
+79:20 we can do to improve mitochondrial
+79:22 function in these other bins but does
+79:25 ketogenic diet improve mitochondrial
+79:27 function and if so H how does that work
+79:29 The quick summary story for people who
+79:32 don't know ketogenic so ketogenic diet
+79:34 is a 100-year-old evidence-based
+79:36 treatment for epilepsy it can stop
+79:38 seizures even when medications fail to
+79:40 we have um over a dozen controlled
+79:44 Trials of ketogenic diets in children in
+79:48 particular with treatment resistant
+79:50 epilepsy we have two Cochran reviews
+79:53 that came out positive so Cochran
+79:56 reviews are the gold standard in the
+79:58 medical field for
+79:60 metaanalyses um very rigorous and they
+80:03 analyzed the data that exists and came
+80:05 to the conclusion that ketogenic diet if
+80:09 somebody has treatment resistant
+80:11 epilepsy compared to treatment as usual
+80:14 which is try another anti-epileptic
+80:15 medication the ketogenic diet is six
+80:17 times more likely to result in seizure
+80:19 Freedom wow than just trying yet another
+80:23 epilepsy pill
+80:25 so the ketogenic diet is a powerful
+80:27 anti-convulsant treatment we use
+80:29 anti-convulsant treatments in Psychiatry
+80:32 every day in tens of millions of people
+80:35 lots of these medications are used so um
+80:39 so at this point we now have over 50
+80:44 published pilot trials case series case
+80:48 reports other lines of evidence of the
+80:50 ketogenic diet for psychiatric disorders
+80:55 um schizophrenia bipolar disorder
+80:58 depression anxiety anorexia or neosa
+81:02 surprisingly um these 50 reports
+81:06 represent over 1,900 people and on
+81:10 balance the ketogenic diet appears to be
+81:15 an effective treatment sometimes an
+81:19 extraordinarily effective treatment like
+81:21 in able to induce remission of
+81:25 schizophrenia or bipolar um in people
+81:28 who otherwise had treatment resistant
+81:30 disorders and they're going off
+81:31 medication simultaneously some of them
+81:33 are um so there are you know I have
+81:38 heard probably from thousands of people
+81:41 around the world since my work has
+81:44 become more
+81:45 public and actually our first podcast
+81:49 together hands down the most cited
+81:53 reason people know who I am
+81:55 as they
+81:56 should well I know about you but it's
+81:58 huberman hu that huberman Lab podcast
+82:01 I'm just I'm just a a a uh a runway for
+82:04 people to uh incredible messages to take
+82:07 off thank you again for the opportunity
+82:09 to disseminate this word and because at
+82:12 the end of the day I'm hearing from
+82:14 thousands of people who simply listened
+82:16 to that podcast made changes started a
+82:20 ketogenic diet for their schizophrenia
+82:22 or other treatment resistant mental
+82:25 disorder reach out to
+82:27 me you saved my life I can't tell you
+82:31 how many times I've gotten handwritten
+82:34 notes emails messages from
+82:37 people who use those words you saved my
+82:40 life I never met this person all I did
+82:44 was share this knowledge and then they
+82:48 saved their own
+82:49 lives with
+82:51 knowledge coming back to your question
+82:53 now in a roundabout way does ketogenic
+82:56 diet impact mitochondrial Health we we
+83:01 have strong evidence that it does and um
+83:05 so it appears so the ketogenic diet is
+83:08 mimicking the fasting
+83:10 State and I just want to say that again
+83:16 the ketogenic diet mimics the fasting
+83:19 State what does that mean it means the
+83:21 ketogenic diet is mimicking no food
+83:26 consumption so is the ketogenic diet the
+83:29 healthiest diet that everybody should
+83:31 follow no that's not the way I think
+83:33 about it the ketogenic diet is an
+83:36 intervention it is Shifting metabolism
+83:39 it is Shifting countless kind of systems
+83:43 signaling Pathways other things gene
+83:46 expression in the human body and brain
+83:50 and that results in effect facts
+83:55 and the good news is these effects
+83:56 appear to be lifechanging and
+83:58 life-saving sometime so they're highly
+84:01 beneficial
+84:03 effects um again dose and the way you do
+84:07 it matter because fasting the the
+84:10 extreme version of fasting is starvation
+84:13 and that results in death so that is not
+84:15 at all a good thing so let's make sure
+84:18 that if you're going to do a ketogenic
+84:20 diet or a fasting regimen that you're
+84:22 not depriving yourself of essential
+84:25 nutrition that um you're getting enough
+84:28 calories you're getting enough nutrients
+84:29 that you're doing it in a a medically
+84:31 sound way so that you're optimizing your
+84:34 health and not hurting your health
+84:37 um but we
+84:39 have you know it's it's hard to measure
+84:43 this in
+84:45 humans in v in vitro because we can't
+84:50 like do an intervention to a human and
+84:52 then dissect their brain and like biopsy
+84:54 it and look at the mitochondria under
+84:55 the microscope so we mostly have animal
+84:59 data that supports this but animal data
+85:02 strongly supports that ketogenic
+85:06 interventions
+85:08 improve mitophagy so getting rid of
+85:11 these old and defective mitochondria so
+85:13 you're kind of cleaning
+85:15 house you're getting rid of the
+85:18 bad and then you're replacing them with
+85:21 new fresh ones mitochondrial biogenesis
+85:25 so that at the end of the day the cell
+85:26 will have more healthy
+85:28 mitochondria now some researchers have
+85:31 really hyperfocused on the ketogenic
+85:33 diet might be working through the gut
+85:35 microbiome this gut brain connection and
+85:38 we have some evidence that that is true
+85:41 so researchers actually took
+85:46 feces from human children with
+85:50 epilepsy before starting a ketogenic
+85:52 diet and then
+85:54 afterward while they were stable on a
+85:57 ketogenic diet and then they transferred
+85:60 these FAL samples to mice who were
+86:04 predisposed to epilepsy or predisposed
+86:07 to seizures when they took the feces
+86:10 from the children while the children
+86:12 still had were
+86:13 seizing the mice were more likely to
+86:17 seize when they took the
+86:20 feces from the children doing the
+86:23 ketogenic diet and transferred it to the
+86:25 mice the mice were less likely to have
+86:28 seizures interesting even though the
+86:30 mice were not on ketogenic diets so
+86:33 there's something in the
+86:36 feces of children with epilepsy doing
+86:40 ketogenic diets that result that has an
+86:44 anti-seizure effect what could that
+86:45 something be it could be the gut
+86:48 microbiome but it could be molecules
+86:53 neurotransmitters neuropep other things
+86:55 that those microbes are producing or it
+86:59 could be neuropeptides and other factors
+87:03 that the gut cells are producing so we
+87:06 really don't know for sure what exactly
+87:09 is it so on the surface there's
+87:11 something in the feces there's a gut
+87:13 microbiome a gut brain connection thing
+87:17 what does that have to do with
+87:19 mitochondria so another research group
+87:22 did that same model
+87:25 got mice to have an anti-seizure effect
+87:28 from a ketogenic
+87:30 diet and then dissected their brains
+87:33 looking for what changed in the
+87:36 brain how exactly is a ketogenic diet
+87:41 having an anti-seizure effect in the
+87:43 brain because it
+87:45 that's the pathology the pathological
+87:48 finding seizure is occurring in the
+87:51 brain and when they analyze
+87:55 genetic changes up regulation down
+87:58 regulation it all centered on
+88:02 mitochondria that the changes in the gut
+88:06 were resulting in mitochondrial changes
+88:09 in the brain which means brain energy
+88:12 metabolism in the brain and um so again
+88:18 it's an umbrella Theory doesn't replace
+88:21 what we know it's not gut microbiome or
+88:24 s serotonin it's not gut microbiome or
+88:27 mitochondria it's both both of them are
+88:30 true and it's all
+88:33 interconnected um so I I do think we've
+88:36 got more than enough data that ketogenic
+88:41 therapies impact brain metabolism which
+88:44 then impacts
+88:46 neurotransmitters a really what I hope
+88:50 will become one of many really important
+88:54 Stu studies
+88:56 um published by Ian Campbell and
+88:60 colleagues in the UK that uh they just
+89:03 did a pilot trial 20 patients with
+89:05 bipolar disorder put on ketogenic diets
+89:08 and they found in wide- ranging
+89:11 improvements in metabolic Health
+89:13 biomarkers like weight blood pressure
+89:15 other things but they also found a
+89:18 reduction in
+89:20 brain um glutamate activity which is
+89:23 often associ iated with bipolar disorder
+89:25 and Hyper excitability and seizures um
+89:29 and so that helps us understand again
+89:31 it's not it's not metabolic or glutamate
+89:34 a neurotransmitter it's both it it it
+89:37 it's putting it together yeah the
+89:39 Campbell study is really interesting we
+89:41 we'll link to that in the show note
+89:42 captions and incidentally we will also
+89:45 link to this um American Heart
+89:47 Association appalling uh quote unquote
+89:51 testimony sorry AJ I'm not I'm not sorry
+89:54 I'm not uh not sorry um but then again
+89:58 I'm not a physician so I don't have to
+89:60 worry about that well maybe I
+90:02 do anyway I'm not a
+90:05 cardiologist is there any uh rationale
+90:08 for people who don't have epilepsy or
+90:10 don't suffer from bipolar schizophrenia
+90:14 um but like myself would like to keep
+90:17 our mitochondrial function as as strong
+90:20 as possible and for doing a brief
+90:23 ketogenic intervention yes the answer is
+90:27 yes can intermittent and I'm so I'm
+90:30 going to lump ketogenic with other
+90:33 fasting mimicking diets and fasting
+90:35 itself so can intermittent fasting or
+90:38 can cycles of fasting have health
+90:42 improving qualities or health improving
+90:46 effects
+90:47 absolutely
+90:49 so interestingly before I talk about
+90:53 even some of the science on this and
+90:55 there it's not super robust why because
+90:58 again we don't fund diet
+91:01 studies there's no money to be made from
+91:04 dietary interventions really there's no
+91:06 patent on it nobody cares about dietary
+91:09 interventions but there are a lot of
+91:11 studies on exercise interventions but
+91:13 even those are they're not huge
+91:17 randomized controlled trials with 10,000
+91:20 participants they're not you know like
+91:23 even the federal government will fund
+91:25 large scale medication
+91:29 trials Statin studies and others but
+91:33 they often don't I mean there have been
+91:35 a few the Women's Health Initiative
+91:37 funded a massive dietary intervention
+91:40 study and unfortunately that was a huge
+91:42 disappointment to the field because it
+91:44 was
+91:45 negative they randomized women to just
+91:49 keep doing the diet you're eating or go
+91:51 on a lowfat
+91:52 diet and the lowfat diet didn't do
+91:55 anything for their heart health or
+91:59 other objective kind of outcome
+92:03 measures and put another way just to
+92:06 just to really close this for people it
+92:09 means a lowfat diet is no better than
+92:11 the standard American diet a lowfat diet
+92:15 is equivalent you get equivalent health
+92:18 effects from a lowfat
+92:20 diet to a standard American diet that's
+92:23 really bad
+92:25 so lowfat diets need to go away and
+92:29 people who promote lowfat diets need to
+92:31 stop promoting they need to get come up
+92:33 to speed with the science and just like
+92:36 move on like at least acknowledge there
+92:38 are healthy fats even though fat has
+92:40 more calories don't worry about those
+92:43 calories worry about the health effects
+92:46 the long-term health effects yeah you
+92:48 got to get those monounsaturated fats
+92:49 and you got to eat your Omega-3s and you
+92:51 have to you know and I'm a Believer in
+92:53 eating some butter here and there you
+92:55 were asking me about intermittent
+92:57 ketogenic or inter intermittent fasting
+93:00 so I'll just say that we have a long
+93:03 history in
+93:05 multiple cultures on Earth for thousands
+93:09 of
+93:10 years fasting has been part of healing
+93:15 rituals
+93:16 um India China
+93:20 Christian like fasting has been a part
+93:23 of
+93:24 rituals and you know most people just
+93:27 assume it's religious folklore or just
+93:30 silliness or whatever but I actually
+93:32 think Millennia of humans we're not all
+93:36 stupid idiots and that some people along
+93:39 the way actually noticed this seems to
+93:41 do something useful and that's probably
+93:44 why it found its way in every culture
+93:47 and persisted for thousands of years
+93:49 because there was actually something
+93:50 meaningful
+93:52 happening so what we have now in terms
+93:56 of more controlled trials I'm going to
+93:59 site wter Longo who um he doesn't call
+94:04 his diet a ketogenic diet although it is
+94:06 a ketogenic diet he calls his diet a
+94:09 fasting mimicking diet and it's
+94:11 primarily a plant-based 600 calorie a
+94:15 day diet some people are going to hear
+94:17 that and just gas it's it is proprietary
+94:21 to him I have no relationship with him
+94:24 I'm not promoting his product but he has
+94:26 a proprietary product called prolon you
+94:29 can get the benefits by just not eating
+94:31 anything or by eating 600 calories a day
+94:34 I mean you can you don't need to buy
+94:36 that proprietary product but because he
+94:39 is selling this
+94:41 product I believe he's using most or all
+94:44 of the funds that from the most are all
+94:48 of the proceeds from the sale of that to
+94:51 fund research on it they've done a
+94:54 series of studies that uh 5day
+94:57 Cycles several times a year seem to be
+95:01 fine and
+95:03 improve a wide range of Health
+95:06 biomarkers interesting and there's
+95:08 reason to believe that it may help
+95:10 improve metabolic Health and Longevity
+95:14 so he's primarily a longevity aging
+95:16 researcher he is promoting that could
+95:20 ketogenic diets also produce Sim
+95:24 effects I believe they can again it gets
+95:28 really controversial fast because
+95:31 ketogenic diets can sometimes include
+95:33 red meat and then we got the American
+95:35 Heart Association telling us that red
+95:37 meat's bad for you and don't eat that
+95:38 red meat nonsense and uh well that we so
+95:42 then we get these splintering groups and
+95:45 we've got the vegan groups saying that's
+95:46 awful for you
+95:49 and unfortunately it just leaves people
+95:52 confused about like what what are we
+95:54 supposed to do do we eat red meat do we
+95:56 not eat red meat do we like in
+95:58 moderation healthy
+95:60 sources I feel like but in moderation
+96:02 from healthy sources not the processed
+96:04 stuff but you know I I get it people
+96:06 have animal reasons or environmental
+96:07 reasons they don't do it um you know the
+96:10 debate goes on and on I've observed some
+96:12 people who are vegan who seem very
+96:13 healthy very robust um aesthetically
+96:16 they they present well if I'm just going
+96:18 to be direct about it and then I've seen
+96:20 some people who go vegan and and it's
+96:22 the exact opposite and then I've seen um
+96:25 I think the strict carnivore thing seems
+96:27 to work for very few people but the ones
+96:29 who love it really love it but even the
+96:31 folks like Paul saladino who were the
+96:33 so-called you know carnivore diet are
+96:34 now then it became animal- based and it
+96:36 now includes fruits and cucumbers and
+96:38 tomatoes and um some Dairy and you know
+96:41 and so hone you know and honey and um
+96:43 and I like Paul I get along well with
+96:45 Paul I also get along with Lane Norton
+96:46 and the they don't get along um but you
+96:50 know I I think it's it's to each their
+96:51 own within the context of um the correct
+96:55 number of calories for a given person
+96:57 and their activity levels but this idea
+96:59 of doing a per of periodically doing a
+97:02 perhaps a fast along the lines of the
+97:04 longo um uh prolong thing or um or or
+97:10 total fast or water fast I guess it's
+97:12 called or um perhaps intermittent
+97:16 fasting on a on a more um reasonable
+97:18 schedule are there any data on that like
+97:21 eating only between the hours of say
+97:23 11:00 a.m. and 7:00 p.m. which is I
+97:25 which is what I happen to do reflexively
+97:26 unless I wake up very hungry which is
+97:28 really rare I don't know why maybe it's
+97:30 function of getting older but is there
+97:32 any evidence that intermittent fasting
+97:34 that doesn't involve entire day and
+97:36 night fasts but more of the you know Tim
+97:38 restricted feeding to eight hours or 6
+97:41 hours that it can be beneficial for
+97:42 mitochondrial function if it's done for
+97:45 short bouts of two to four weeks my
+97:48 understanding of the literature is that
+97:50 it's a mixed bag when it comes to time
+97:53 restrict eating and intermittent
+97:56 fasting um because more often than not
+98:00 they don't control what people are
+98:02 eating when they're eating oh well
+98:05 that's no good so they just those
+98:07 studies mostly are designed to just say
+98:10 Don't eat only eat between 11:00 a.m.
+98:12 and 7 p.m. and eat whatever you want but
+98:16 it doesn't M like and as though it
+98:18 doesn't matter what they're eating and
+98:19 some people are binging on Ultra
+98:21 processed foods and others are eating
+98:24 like an adult and uh and then you've got
+98:27 everything in between as though that
+98:30 doesn't play a role and and so you get
+98:33 these studies to say it doesn't do
+98:35 anything useful you get other studies
+98:37 that say maybe it does something useful
+98:39 um so I think I mean at the end of the
+98:43 day I will say this you know I'm you
+98:47 know I've been talking a while with a a
+98:50 really seasoned established um EXP ERT
+98:54 in the nutritional space in the
+98:56 conservative nutritional space he's held
+98:58 several government positions he's helped
+99:00 presidents and um others with campaigns
+99:05 and he has made a very strong case to me
+99:09 that you know less than
+99:12 5% of the research budget from the NIH
+99:16 is spent on nutritional
+99:18 research the NIH
+99:21 has an office
+99:24 called the office of nutritional
+99:26 research focused
+99:28 on or
+99:30 organizing collaborations among
+99:32 different NIH institutes and
+99:36 centers and their annual
+99:39 budget for a major government
+99:42 organization their annual budget is
+99:46 1.3 million with an M dollars my
+99:50 goodness that's that's which is a joke
+99:52 it is a laugh joke can't do much with
+99:55 that and without trying to make this
+99:57 political there have been people who
+99:59 have tried to increase the funding for
+100:03 nutrition
+100:05 research recently was proposed to
+100:08 increase that funding to $13
+100:11 million and it was cut that idea was
+100:17 killed by the
+100:19 lobbyists of the food companies I'm
+100:22 going to get really vocal about this
+100:23 lobbying through the American Heart
+100:24 Association thing because I was just
+100:27 shocked right for all the obvious
+100:28 reasons American Heart Association you
+100:30 assume that they are all about healthy
+100:32 hearts and we know metabolism is and um
+100:35 healthy weight and activity and all that
+100:36 is healthy for hearts and it it was so
+100:38 clear that they were on the take from
+100:40 these food companies and that's why they
+100:41 send even just the timing and the
+100:43 delivery again I'll post to the link
+100:45 because it's just like jaw-dropping like
+100:47 I can't believe this it's like it's like
+100:50 the old commercials of the people from
+100:51 the cigarette industry saying yeah the
+100:53 cigarettes don't cause cancer and you
+100:55 they know it does and and we're just
+100:57 this is happening now in real time and
+100:59 um this conversation will certainly
+101:01 assist in and drawing attention to this
+101:02 I'll probably do a social media post on
+101:04 it as well but there's this this thing
+101:07 that happens in medicine and public
+101:08 health where the thing that's so
+101:11 obviously the problem is like it's not
+101:12 even staring Us in the face it's like
+101:14 slapping Us in the face and we take 20
+101:17 to 30 years relying largely on um
+101:21 messaging through Hollywood kind What
+101:24 actors are doing what athletes are doing
+101:26 then people are like oh yeah maybe this
+101:27 is a thing and then think the battleship
+101:29 just SL like eventually just pivots but
+101:33 there's been Decades of horrible
+101:36 Misfortune and loss in mental health and
+101:38 physical health people thinking that
+101:39 there's something wrong with them or you
+101:41 know um etc etc I mean it's it's it's
+101:46 asinine it's crazy and so I'm excited
+101:49 about Maha even though I don't have any
+101:50 affiliation to it because it it's it's
+101:53 the first time time in my
+101:54 lifetime that anyone said like hey let's
+101:57 actually just talk about and think about
+101:58 how to really get healthy what do we
+101:59 know right now and so I'm I'm not a
+102:02 political person but I think it's really
+102:04 important um that we get focused on
+102:07 what's literally slapping us right in
+102:09 the face with like this is absurd for
+102:12 forgive me for editorializing here but
+102:14 we keep coming back to this we know what
+102:16 what we need to do we know what we need
+102:18 to do but yeah we have not had the
+102:21 political will to do it I think the hope
+102:23 is that
+102:25 one hopefully of many good things that
+102:27 could come out of
+102:30 Maha is separating industry
+102:35 interests
+102:36 from the Health and Welfare of the
+102:40 American
+102:41 population I think if we can do that and
+102:45 we can begin doing unbiased
+102:47 research to really determine what is it
+102:51 about Ultra processed foods that results
+102:54 in
+102:55 harm we know they result in harm is it
+102:57 just that they're so delicious that
+102:59 people consume extra calories and it's
+103:02 still just as simple as calories or is
+103:05 it that there's something in those
+103:07 chemicals that makes the foods addictive
+103:11 or is it that there's something in those
+103:13 chemicals that actually impairs
+103:15 mitochondrial function I think we have
+103:18 evidence to support all three of those
+103:21 hypotheses do people consume extra
+103:24 calories yes you cited one of now many
+103:27 studies documenting that are they
+103:29 addictive yes unequivocally they are um
+103:34 I mean the most common eating disorder
+103:36 diagnosed today in the United States is
+103:38 called binge eating
+103:39 disorder what what are the criteria for
+103:42 binge eating
+103:44 disorder it's basically addiction to
+103:46 Ultra Foods is is really if you look at
+103:49 the criteria and if you look at the
+103:51 behaviors when people engage in binges
+103:54 they're not binging on steak and
+103:58 broccoli ever like never never are they
+104:02 binging on steak and broccoli they're
+104:05 binging almost exclusively on Ultra
+104:09 processed
+104:10 foods and then they go through these
+104:12 Cycles where they binge on them and then
+104:14 they beat themselves up and they feel
+104:16 disgusting and they're they're ashamed
+104:18 and they're
+104:19 humiliated
+104:21 and and then they try their they White
+104:24 Knuckle it to avoid those foods and then
+104:26 something bad happens in their life they
+104:28 get stressed somebody cuts them off in
+104:31 traffic they've had a hard day at work
+104:33 their boss came down on them whatever
+104:36 and and then they go home and they're
+104:37 like you know screw it I hate my life I
+104:40 hate myself I don't Health doesn't even
+104:43 matter for
+104:44 me addic cycle and I may as well just
+104:48 enjoy myself and just like an alcoholic
+104:52 would just like a cocaine addict would
+104:55 um it's not that people are using every
+104:58 single day you know they go through
+105:00 cycles and
+105:03 um it's really tragic Harvard Medical
+105:07 School just literally two days ago came
+105:09 out with an article is sugar
+105:12 addictive and their conclusion no no
+105:16 because sugar's found in fruit so it
+105:17 can't be addictive I'm like really is
+105:20 that and they they actually they went
+105:22 out of their way to say well you know
+105:24 like it's not like addictive like
+105:25 alcohol and nicotine because people
+105:28 sometimes have trouble stopping those
+105:30 completely and I'm thinking and what do
+105:33 you think is different about
+105:35 sugar unbelievable do you really don't
+105:39 understand that some people can't stop
+105:43 consuming Ultra processed high sugar
+105:47 foods you really don't understand that
+105:49 like are you
+105:51 living in an ivory Tower
+105:55 yes and I'm not but no I'm I'm certainly
+105:57 not not any longer and it's also I think
+105:59 important that the highly processed
+106:00 foods and the palatability and the
+106:02 accessibility and the low cost right
+106:04 we're not talking about
+106:06 eliminating pie and pastries I think
+106:10 sometimes people think oh like I'll
+106:11 never have a muffin again I'll never
+106:13 have a chocolate croissant that's not
+106:15 really what we're talking about we're
+106:17 not talking about a homemade cake we're
+106:19 not talking about cupcakes we're talking
+106:20 about things that are easily purchased
+106:23 at low cost unpackaged eaten in transit
+106:27 what we're doing I I realize is painting
+106:29 this picture of a little bit of the past
+106:32 the recent past but what you do so
+106:33 beautifully is you you're really
+106:35 orienting us where we are now and that
+106:38 the fact that we need more science but
+106:39 we we know an awful lot and there's so
+106:41 much that we can do and these six
+106:43 pillars of you know diet exercise sleep
+106:46 avoiding excessive substance abuse or
+106:48 use or abuse excuse me stress mitigation
+106:50 relationships and purpose um which
+106:53 Center back on mitochondrial Health
+106:55 could we talk about some of the um other
+106:58 things that we can do for mitochondrial
+107:00 health things we can take these days
+107:02 we're hearing a lot about
+107:04 creatine what are the data on Creatine
+107:06 and mitochondrial function or brain
+107:08 function I'm not familiar with these
+107:09 data I should be so creatine
+107:13 is a molecule that is foundational to
+107:19 energy transformation in cells so creat
+107:24 goes into the
+107:27 mitochondria and um there it gets
+107:31 combined with ATP to become
+107:36 phosphocreatine and and then it leaves
+107:38 the
+107:39 mitochondrian and goes to places in the
+107:42 cell where energy is needed like a
+107:46 synapse or a ribosome that's trying to
+107:49 make some new proteins or something else
+107:51 it goes to places in the cell where
+107:53 energy is needed and it can be it can
+107:57 combine with ADP to be converted back
+107:60 into ATP so it's basically a phosphate
+108:03 shuttle creatine is a phosphate shuttle
+108:06 that is
+108:08 foundational to energy
+108:11 metabolism it is foundational to
+108:15 mitochondrial
+108:16 function our bodies can produce
+108:20 creatine on their on its own as long we
+108:23 have the essential vitamins and
+108:25 nutrients that make it up and and there
+108:29 are several of those or we can consume
+108:33 Creatine creatine is found only in
+108:37 animal based products animal sourced
+108:41 Foods um it is not found in plant
+108:44 sourced Foods so um what we know is that
+108:51 from because creatine is found in large
+108:54 quantities in the brain so we can
+108:56 actually measure it using mass speec
+109:00 kind of scans and we know
+109:05 that there's a range some people have
+109:07 low levels of creatine and some people
+109:09 have higher levels of
+109:13 creatine people who consume less animal
+109:16 sourced foods like vegans and
+109:17 vegetarians on average tend to have
+109:19 lower levels of creatine in their brain
+109:23 and muscles and other
+109:24 tissues
+109:26 um people with neuros psychiatric
+109:31 disorders schizophrenia Alzheimer's
+109:34 disease depression have been found to
+109:37 have lower levels of
+109:39 creatine than people who do not have
+109:43 those
+109:44 disorders so we have reason to believe
+109:48 that creatine from studies like that
+109:51 that there is an associ ation meaning a
+109:55 correlation between low levels of
+109:58 creatine and brain disorders that we
+110:01 call neurological or psychiatric
+110:04 disorders so the next question logical
+110:08 question from a scientist should be well
+110:11 if we supplement with creatine can that
+110:15 improve symptoms of Neuropsychiatric
+110:18 disorders and we do have evidence to
+110:20 support that
+110:23 not huge randomized controlled trials in
+110:26 tens of thousands of people because
+110:28 again that would require Government
+110:29 funding because creatine is off patent
+110:32 nobody's going to make a lot of money
+110:35 from doing a creatine study because
+110:38 anybody can sell creatine anybody can
+110:40 make it and and Market it it's it's off
+110:43 patent so um but we do have randomized
+110:47 controlled trial data with creatine
+110:50 showing that it can improve symptoms of
+110:52 made major depression it can augment
+110:56 anti-depressants it can improve symptoms
+110:58 of bipolar disorder it can improve
+111:00 symptoms of neurodegenerative disorders
+111:03 like cognition in Alzheimer's disease or
+111:05 mild cognitive impairment but again the
+111:09 studies are on the smaller side they're
+111:12 not super robust
+111:14 quality but unless the government steps
+111:17 up unless the NIH steps up and funds a
+111:20 large well done well controlled
+111:24 randomized controlled trial of creatine
+111:26 versus placebo for any of these
+111:29 conditions the Skeptics and the hardcore
+111:32 scientists are always going to say well
+111:33 we don't have good quality data well
+111:35 we're never going to have good quality
+111:36 data because there's no product that's
+111:39 where we're at as a field do you
+111:41 recommend it to your patients not right
+111:43 away uh you know there's more research
+111:47 coming out um and there's more reason to
+111:50 believe that maybe I should be right
+111:53 recommending it to patients um more
+111:56 often than I currently
+111:57 do uh it certainly lines up with a
+112:02 metabolic kind of
+112:04 mitochondrial improve metabolic Health
+112:07 improve brain health
+112:08 simultaneously It lines up perfectly
+112:11 with that and I just want to remind
+112:14 people before you focus on what to take
+112:18 focus on what you should be doing with
+112:20 your lifestyle what is your diet
+112:22 nutrition
+112:23 are you getting adequate sleep are you
+112:25 getting some bright light in the morning
+112:28 are you do you have relationships and
+112:31 purpose in life um uh are you overusing
+112:35 harmful
+112:37 substances because I want to be the
+112:39 first to say if you're not doing those
+112:41 things creatine doesn't stand a chance
+112:44 in hell of helping your health it just
+112:47 does not stand a chance to improve your
+112:50 health there is no supp that you can
+112:53 take that will undo the damage that a a
+112:58 harmful lifestyle will have on you and
+113:00 your health and um and the reality is
+113:04 the statistics are abysmal I mean
+113:07 onethird of American adults are not
+113:09 getting adequate sleep 60% of the foods
+113:12 that Americans are consuming are ultr
+113:14 processed foods you know the real money
+113:17 is not in the question what should I
+113:19 take the real money is in what should I
+113:22 do how can I change my life and my
+113:24 lifestyle to improve my
+113:27 health and um so I just yeah I just want
+113:30 to drill that home for people for better
+113:32 or
+113:34 worse I first learned about methylene
+113:36 Blue from owning fish tanks you clean
+113:39 fish tanks with them or it's a thing you
+113:42 use um now there's a lot of interest in
+113:46 methylene blue ever since a video of
+113:49 Robert Kennedy putting methylene blue in
+113:50 his water on a plane kind of went viral
+113:54 methylene blue has been around a very
+113:56 long time what are your thoughts on it
+113:58 what does it do is it going to help my a
+114:00 condrea is it for everybody I don't take
+114:03 it I don't take it either and I've not
+114:07 used it in any patients so far but I'm
+114:10 very interested in possibly starting to
+114:14 use it um in controlled ways and
+114:17 patients who clearly need something more
+114:20 we're doing all of the right things
+114:21 we're doing the lifestyle thing we doing
+114:23 ketogenic interventions or other things
+114:25 and they still are not well um there's
+114:28 still room for
+114:30 improvement uh so methylene blue as you
+114:33 said has been around for a long time
+114:35 it's relatively cheap um as a as a fish
+114:40 tank cleaner methylene blue
+114:44 fascinatingly is primarily exclusively a
+114:50 mitochondrial agent so it is an
+114:54 electron acceptor and
+114:57 donor so that is what methylene blue
+114:60 does it can accept electrons and it can
+115:03 donate electrons so it's an electron
+115:05 shuttle if you will and how does that
+115:09 relate to mitochondria mitochondria as
+115:11 they are producing ATP electrons are
+115:14 flowing down the electron transport
+115:17 chain and that is what results in the
+115:20 production of ATP if it gets shuttled
+115:24 through the uncoupling protein it
+115:26 results in heat
+115:28 production um and when
+115:31 electrons flow out of that system when
+115:34 they leak out of that system it creates
+115:37 reactive oxygen species which again are
+115:39 very harmful to both mitochondria and
+115:42 cells so if you have dysfunctional
+115:46 mitochondria that don't seem to be able
+115:49 to
+115:51 contain the elect R appropriately
+115:54 electrons are leaking out so these would
+115:56 be mitochondria that are producing more
+115:59 reactive oxygen species than they
+116:02 should does that ever happen in
+116:05 biology 100% we've got Decades of
+116:08 evidence that aging neurod
+116:11 degeneration even obesity type 2
+116:14 diabetes and a wide range of neuros
+116:17 psychiatric disorders are associated
+116:20 with that process the in increased
+116:23 levels of reactive oxygen species often
+116:27 referred to as oxidative stress so we
+116:30 got Decades of evidence strongly
+116:32 supporting that um Can methylene blue
+116:36 play a role in that absolutely because
+116:38 methylene blue can come in and take some
+116:40 of these Wayward
+116:43 electrons
+116:45 and prevent them from creating reactive
+116:48 oxygen species which might help calm
+116:52 things down one of the challenges with
+116:56 methylene blue as we discussed before
+116:59 you can have too little and too much
+117:01 same with methylene blue you can have
+117:04 too little and too much you don't want
+117:06 to accept too many electrons these
+117:09 electrons need to be flowing to the
+117:12 places they should be
+117:13 flowing as opposed to oxidative stress
+117:17 the polar opposite of that is called
+117:19 reductive
+117:21 stress and that too has been found in
+117:24 people with schizophrenia and bipolar
+117:26 disorder and some other disorders so
+117:28 it's really about
+117:31 disregulated kind of balance between
+117:34 oxidative and reductive stress and
+117:36 methylene
+117:37 blue if you take it in overdose could
+117:41 become a reductive
+117:43 stressor um so you don't want too much
+117:47 but uh so we do have pilot trials again
+117:53 small not super well done pilot trials
+117:57 and a wide range of neuros psychiatric
+118:01 disorders depression bipolar disorder
+118:04 schizophrenia Alzheimer's disease
+118:08 others many of them suggesting a benefit
+118:13 do you know what the doses range I don't
+118:17 I I don't the top of my head yeah
+118:19 because I because methylene blue as I
+118:20 understand has some Mao activity the um
+118:23 can adjust some of the enzymes that in
+118:25 turn adjust levels of
+118:27 Serotonin um which is why I haven't
+118:31 taken it I've just been cautious about I
+118:34 don't really want to boost my serotonin
+118:35 there's this recent study out of a Lab
+118:37 at Stanford showing that the rewarding
+118:39 properties of various things as we know
+118:41 increase dopamine in anticipation of a
+118:44 reward but also important it seems these
+118:47 are Mouse studies but serotonin drops as
+118:51 dopamine goes up and that drop in
+118:53 serotonin is at least as important as
+118:57 the increase in dopamine for the
+118:58 reinforcing properties of certain
+119:00 behaviors and substances and um I I'm
+119:04 very reluctant to tamper with anything
+119:07 that would raise serotonin because in
+119:09 these studies um or these experiments I
+119:12 or in these experiments I should
+119:15 say increasing
+119:17 serotonin uh offset some of the
+119:20 rewarding aspects of
+119:23 otherwise rewarding things so I want
+119:25 things that are rewarding to feel
+119:27 rewarding and so this this difference
+119:29 between dopamine and serotonin seems
+119:30 pretty vital I mean that's not to say
+119:32 I'm like terrified of anything that
+119:34 increases serotonin but to do it
+119:37 pharmacologically just seems a little
+119:39 little sketchy given I don't have a
+119:40 clinical need that I'm at least not that
+119:42 aware of no well and that's actually one
+119:43 of the warnings with um methylene blue
+119:47 is that if you if taken in to have a
+119:49 dose you can actually get serotonin
+119:51 syndrome could you explain what ser
+119:52 serotonin syndrome is so serotonin
+119:54 syndrome is just like really excessive
+119:58 Deluge of serotonin in the
+120:01 system more often than not it's
+120:03 completely
+120:05 unrecognized really it it gets mistaken
+120:09 for psychiatric
+120:11 symptoms so
+120:13 people can have anxiety they can have
+120:16 panic in extreme cases you can get
+120:19 nausea you can get fevers you can get
+120:23 um I mean in extreme cases it can be
+120:25 fatal so it's a serious thing but more
+120:28 often than not it gets dismissed because
+120:30 serotonin syndrome is most commonly
+120:33 experienced by people taking
+120:36 ssris and by definition they are
+120:39 psychiatric patients or they have a
+120:40 mental health condition and so when they
+120:43 come in and say I'm feeling nauseous I
+120:45 feel anxious I feel jittery I feel I
+120:48 don't feel
+120:49 right they get written off more often
+120:52 than not or giv more medication perhaps
+120:54 yeah let's increase your dose let's
+120:56 increase your dose or whatever so it's
+120:59 actually really tragic I mean one woman
+121:02 actually reached out to me
+121:04 who after learning about my work reading
+121:08 my book she talked to her psychiatrist
+121:10 tapered off all her meds and it became
+121:13 clear that she probably had serotonin
+121:15 syndrome for a long time wow to both her
+121:17 and her psychiatrist so the meds were
+121:19 causing the problem and the meds were
+121:21 causing the problem problem and nobody
+121:24 really recognized it goodness gra again
+121:27 so it's uh so anyway methylene blue can
+121:31 cause serotonin syndrome so I think if
+121:34 people are going to if people want to
+121:36 consider using it I would number one
+121:38 make sure you get a very reputable
+121:40 source of it make sure you're consuming
+121:43 it in a way that makes sense I mean it
+121:45 can stain your teeth blue and all sorts
+121:47 of stuff so your urine blue your tongue
+121:50 blue but um people will do IV infusions
+121:54 of methylene
+121:56 blue so yeah no that's I've seen people
+121:60 kind of hooked up to IVs with a meth a
+122:03 bag of methylene blue do they turn blue
+122:06 and they I hope not Smurf Smurf but it
+122:10 is a medically approved
+122:14 treatment um and I think it can be done
+122:17 in safe ways again it's off patent
+122:21 nobody's going to stand make any money
+122:23 off of doing large welld designed Trials
+122:27 of methylene blue
+122:30 um but I'm really interested in it as uh
+122:34 this as it has these properties in
+122:37 addition to just being this electron
+122:40 acceptor and donor um there's some
+122:42 evidence that it may
+122:44 improve mitochondial biogenesis that it
+122:48 has
+122:49 anti-inflammatory effects and and that
+122:51 it can do other things that that may be
+122:53 beneficial interesting very interesting
+122:56 in fact before moving on to some more
+122:59 clinical questions we've been going deep
+123:02 into the science and some Public Health
+123:04 uh thoughts and Reflections and um
+123:08 ideas there's a supplement called uthan
+123:11 a that people seem really excited about
+123:14 for improving mitochondrial function um
+123:17 I'm not super familiar with the
+123:19 literature um but co-enzyme q12
+123:22 uthan a we're starting to hear more
+123:25 about these these sorts of things sold
+123:26 over the counter do you have any
+123:28 thoughts on those there's a company
+123:30 timeline that puts out this product and
+123:35 to their credit they have actually done
+123:38 some
+123:39 pretty well-designed robust randomized
+123:43 controlled Trials of urethan a they've
+123:46 primarily focused on muscle health and
+123:50 aging and so
+123:52 actually have reasonably good data
+123:55 published in reasonably good
+123:58 journals um documenting that EUR aithan
+124:01 a when given to elderly people people
+124:04 you know people over 55
+124:08 65 um that it can improve muscle mass
+124:12 and
+124:14 performance within I think like eight
+124:17 weeks um uh and and that that has
+124:23 overarching metabolic
+124:26 benefits that have you know in terms of
+124:29 biomarkers that have been associated
+124:33 with um slowing of the aging
+124:37 process so um so urethan a I think is
+124:42 definitely a supplement if among all of
+124:45 the supplements that should be
+124:46 considered if people are looking for
+124:49 something to take I'm going to repeat my
+124:52 myself before you take urethan a I've
+124:54 said this to the chief scientific
+124:56 officer of the company um when I was
+124:58 talking with him about this and I said
+125:01 but you know that diet and exercise are
+125:03 much more he said yeah yeah yeah of
+125:05 course like harder to sell people have
+125:08 to do the diet and exercise and
+125:10 everything else but then this could give
+125:12 them an advantage um and I don't deny
+125:16 that at all I think it it may very well
+125:18 give people an advantage um and again
+125:22 the way that I think about it it's not
+125:24 that diet and exercise are going to cure
+125:26 everybody because they won't cure
+125:27 everybody some people are really ill and
+125:31 the way that I think about that is that
+125:33 their mitochondria their metabolic
+125:36 processes are really disrupted they are
+125:41 severely
+125:43 disregulated and
+125:45 that quote unquote healthy diet and good
+125:48 exercise and good sleep and good
+125:50 relationships are phenomenal prevention
+125:55 strategy for some people they can be a
+125:57 phenomenal treatment strategy but I
+126:00 think on average that applies to people
+126:03 with mild to moderate mental health or
+126:05 metabolic health conditions that
+126:10 once once people get into the severe
+126:13 category severe heart failure
+126:17 severe you know mental health condition
+126:19 like schizophrenia bipolar disorder
+126:21 crippling depression
+126:23 um my sense is just a clean diet and
+126:26 good sleep and good exercise is not
+126:29 going to be sufficient and then we do
+126:32 need to start thinking about can we use
+126:35 this supplement or this methylene blue
+126:38 infusion or even neuros stimulation
+126:41 which is can stimulate mitochondria and
+126:44 stimulate neuroplasticity things like
+126:46 transcranial magnetic stimulation yes
+126:49 which is done non-invasively right it is
+126:51 noninvasive and so can we use those
+126:53 types of
+126:55 strategies to try to improve someone's
+126:59 mental health and we've got plenty of
+127:02 evidence that you know especially with
+127:05 TMS that uh it can be very helpful for
+127:09 some people but again is not a Panacea
+127:12 none of these things are a Panacea and
+127:15 although I just said that none of these
+127:16 things are a
+127:18 Panacea so if you're you know people one
+127:21 of the biggest criticis I get is Dr
+127:24 Palmer you have not given me the recipe
+127:26 to cure my crippling ex
+127:30 disorder um and it's like well I I'm
+127:33 trying to teach you the strategies and
+127:36 the science so that you can put together
+127:39 your own treatment
+127:41 plan I am not here to sell any one thing
+127:44 as this is the Panacea to cure all
+127:46 mental illness the ketogenic diet can be
+127:50 lifechanging life-saving it can be
+127:53 nothing short of miraculous for some
+127:56 people but it is not a
+127:58 Panacea I've seen people do ketogenic
+128:00 diets and not get cured not get
+128:05 remission and so I'm always looking for
+128:08 what else what else can we do how else
+128:11 can we use this
+128:13 model to further
+128:17 enhance mitochondrial function metabolic
+128:20 health
+128:22 and the reason I think the reason I'm
+128:24 getting traction is because when you
+128:26 come back to it the we just keep coming
+128:29 back to these like pillars of common
+128:32 sense like for the most part yeah like
+128:35 Diet might actually make a difference to
+128:37 your brain health I don't think it's
+128:39 just Americans I think our species needs
+128:42 to run up against the guard rails at the
+128:44 edge of the cliff six times and sadly
+128:48 see a good number of people go over to
+128:52 their demise before we go wait a
+128:55 second we need to think about how fast
+128:57 we're taking these turns we need to pull
+128:60 back I mean there's something weird
+129:01 about our species that we love to
+129:02 develop technology and then uh and then
+129:06 find the destructive aspects of those
+129:08 technology then pull back and a lot of
+129:10 our you know it's like two steps forward
+129:11 one step back type Evolution it seems
+129:14 inherent to Homo sapiens I'm forgive me
+129:16 for getting so macroscopic here but when
+129:19 you look through I I there's a wonderful
+129:21 book The Prince of men medicine or
+129:22 history of medicine Galen and like it
+129:24 starts there and all the way forward and
+129:27 you read like The what is it the Emperor
+129:28 of all maladies about cancer and you
+129:30 just realize like we're we're stumbling
+129:32 forward and making
+129:34 miraculous progress and at the same time
+129:37 we
+129:38 are
+129:40 seemingly deliberately overlooking a lot
+129:42 of the stuff that's just obvious it's
+129:44 like the the old advice as we exit this
+129:47 conversation about supplements the the
+129:49 the old advice that if you just eat a
+129:51 balanced diet you're good doesn't work
+129:54 anymore I noticed that because quote
+129:56 unquote balanced diet first of all no
+129:57 one can agree on that uh and people get
+130:01 caught up in the vegetarian versus
+130:03 carnivore debates which are really like
+130:04 or vegan versus car which are really at
+130:06 the extremes so we we've lost our our
+130:09 bearings we're kind of like like True
+130:11 North is so clear what true north is
+130:15 it's mostly nonprocessed minimally
+130:18 processed foods getting adequate quality
+130:19 protein you could do that vegetarian you
+130:21 could do that with some animal- based
+130:22 products if you if you choose it's doing
+130:25 that for 90% or 80% of one's nutrition
+130:27 it's exercise we know what forms like
+130:29 all the information's there as you're
+130:31 pointing out but somehow we're just
+130:33 going to have to keep putting it back in
+130:35 our faces um or see enough unfortunate
+130:39 stuff that we we away a second like that
+130:42 this is it's time for a course
+130:43 correction but hey that's what we're
+130:44 trying to do here right absolutely and
+130:46 we have um we have uh colleagues to do
+130:50 it as well and I'll just throw in as
+130:52 long as we're editorializing a lot today
+130:54 I think in The Last 5 Years the
+130:56 discourse around Public Health from the
+130:58 mental health side from the Cardiology
+131:00 side from the cancer side from the long
+131:03 has really transformed in no small part
+131:05 thanks to social media and podcasts so
+131:08 um things are evolving thank you Dr
+131:10 Huber oh well and thank you and thank
+131:13 you vitamin deficiencies and mental
+131:17 health it almost sounds like we're
+131:19 headed deeper into supplements we might
+131:22 touch on that but a few years ago I went
+131:24 to a mcnight meeting and somebody
+131:26 presented some proteomics data where
+131:28 they were sequencing uh spinal fluid
+131:30 from depressed patients and finding that
+131:33 certain depressed patients had
+131:35 deficiencies in certain vitamins that
+131:36 could easily be replaced through
+131:38 supplementation and lo and behold their
+131:40 depressions were in these particular
+131:42 patients were being cured literally
+131:44 reversed going into remission by virtue
+131:47 of taking the appropriate vitamins but
+131:49 the issue was they had to use final tap
+131:52 so it was not in order to know what
+131:55 these patients needed but it was really
+131:56 striking I thought goodness we're
+131:58 talking about B vitamins and depression
+132:00 so um could you tell us about B12 and
+132:03 other B vitamins and uh methylation and
+132:06 folate there's a little cluster of of
+132:08 topics here that I think is super
+132:09 interesting and that people really
+132:10 should know about Visa depression and
+132:13 other CNS challenges before I get into
+132:15 the complex part of the story let me
+132:19 just start with Basics so and this
+132:21 relates to nutrition that a lot of these
+132:26 basic vitamins and
+132:29 minerals um like vitamin B12 folate and
+132:34 iron let I'll just stop there B12 folate
+132:37 and iron these are all essential to
+132:39 mitochondrial function they play a role
+132:42 in numerous enzymes and other cellular
+132:45 reactions outside of mitochondria but
+132:47 they are all Central to mitochondrial
+132:50 function and so if you
+132:52 are deficient in these vitamins your
+132:54 mitochondria will not function properly
+132:56 so it's at least it doesn't prove the
+132:58 mitochondrial theory of Neuropsychiatric
+133:00 disorders but it's consistent with the
+133:03 mitochondrial Theory um and uh and the
+133:08 reality is a lot of Americans
+133:11 are you know a lot of different
+133:14 populations within America and then
+133:17 certainly in other countries can be
+133:19 highly deficient in some of these
+133:22 so
+133:23 um Iron uh you know there's a study in
+133:27 jamama just last year 40% of females
+133:33 aged 12 to 21 in the United States are
+133:36 iron deficient wow it really depends on
+133:39 the definition of iron deficient but
+133:41 their overarching conclusion based on
+133:45 what they thought was a reasonable
+133:47 definition that the journal jamama went
+133:50 ahead and published was 40% of young of
+133:55 girls and young women 12 so this is
+133:59 menstration obviously it's menstruation
+134:02 they are losing blood they are losing
+134:04 blood and they are not consuming enough
+134:06 iron or there's something wrong with the
+134:09 way they're processing iron so let me
+134:11 just stick with that what does that have
+134:13 to do with Neuropsychiatric disorders
+134:16 well boys and girls prepuberty have the
+134:20 same rates of mental illness if anything
+134:23 boys are maybe a little more because
+134:25 they're more likely to have autism and
+134:27 they're more likely to be diagnosed with
+134:29 ADHD
+134:31 so but for for the most part we'll say
+134:34 like depression and anxiety exact same
+134:36 rates puberty hits and girls just
+134:40 Skyrocket the rates of mental illness
+134:43 Skyrocket in girls now are there
+134:46 psychological and social causes of that
+134:49 yes we can talk about your be becoming
+134:52 an
+134:53 attractive sexual mate and maybe people
+134:56 are you know being mean to you or people
+134:59 are you know um making you uncomfortable
+135:03 or you are becoming a victim of sexual
+135:06 trauma do those things happen of course
+135:09 those things are happening could that
+135:12 contribute to depression and anxiety of
+135:14 course that could contribute to
+135:15 depression and anxiety again it's not
+135:18 either or so yes let's stay with the
+135:21 psych ological and social
+135:23 causes but let's also go into the
+135:26 biological causes if these girls and
+135:30 women are now iron deficient that
+135:32 affects their brain function it affects
+135:34 their whole body Health most people
+135:36 don't think of that is a metabolic
+135:38 problem but I
+135:40 do these girls and women can be
+135:44 thin they can be
+135:46 absolutely beautiful and thin and iron
+135:50 deficient
+135:52 and that means they've got a metabolic
+135:54 mitochondrial problem that could be
+135:56 affecting their brain and that could be
+135:58 playing a role in their depression
+136:00 anxiety their you know eating disorder
+136:03 or whatever else they've got vitamin B12
+136:07 fully we know that low levels of those
+136:10 vitamins are associated with all sorts
+136:12 of Neuropsychiatric disorders B12
+136:14 deficiency for example um is very common
+136:18 among vegetarians and vegans in India
+136:21 for example where most people are
+136:24 vegetarian or vegan 50% % of their
+136:29 population is B12 deficient whoa what
+136:33 are some food sources of B12 is it is
+136:35 animal Source R red red meat basic
+136:37 animal Source Foods again eggs red meat
+136:41 other types of meat yep be it it you
+136:43 need animal Source foods for the most
+136:45 part or if you're going to be a vegan or
+136:48 vegetarian please take appropriate
+136:50 supplement
+136:52 you can get this in a vitamin but please
+136:54 make sure you're doing it correctly and
+136:57 maybe get your levels measured every now
+136:59 and then at least once a year your
+137:01 annual physical make sure that your
+137:03 doctor knows I'm vegan please do a full
+137:07 assessment of vitamin and nutrient
+137:10 levels for me um because I am at a high
+137:13 risk so B12 is impacted by other
+137:17 medications B12
+137:19 absorption and interestingly oral
+137:22 contraceptives can reduce absorption of
+137:25 or impair absorption of vitamin B12
+137:28 interesting met foran can impair
+137:31 absorption of vitamin B12 so just
+137:35 picture a woman who's
+137:39 overweight
+137:41 who's following a vegetarian or vegan
+137:44 diet who's also on Metformin for her
+137:47 diabetes who's also on birth control
+137:50 just because she's at very high risk of
+137:54 being B12 deficient and what does B12
+137:57 deficiency do in terms of
+137:59 Neuropsychiatric disorders
+138:03 everything it has been associated with
+138:06 higher rates of depression anxiety
+138:08 psychosis bipolar symptoms but people
+138:12 can be hallucinating and delusional from
+138:16 B12
+138:17 deficiency and the challenge with B12
+138:20 deficiency is that the neurological
+138:22 damage can become permanent so if this
+138:24 is not recognized and identified early
+138:27 enough people can be permanently injured
+138:31 so that's the simple story some people
+138:33 just aren't consuming enough or they're
+138:34 taking metformin or they're taking oral
+138:37 contraceptives or whatever they're
+138:39 menstruating and they haven't really
+138:41 figured out an appropriate diet to to
+138:43 compensate for the loss of blood um so
+138:47 all of those things can
+138:49 interfere in with vitamin absorption or
+138:53 whatever and can result in neuros
+138:55 psychiatric
+138:57 symptoms unfortunately the story gets a
+138:59 lot more complicated so we've long known
+139:02 that there's an autoimmune form of
+139:04 vitamin B12 deficiency called pernicious
+139:06 anemia in which antibodies to something
+139:10 called intrinsic
+139:11 factor um prevent vitamin B12 from being
+139:15 absorbed in the digestive truck so you
+139:17 could be eating all the meat in the
+139:19 world you're you can't absorb it and you
+139:22 can become B12 deficient that autoimmune
+139:25 disorder increases with age so you could
+139:28 have been living living a happy healthy
+139:31 life and then at age 65 you develop
+139:35 pernicious anemia you can no longer
+139:37 absorb B12 and this is actually one of
+139:40 the treatable forms of dementia that we
+139:43 know of the Cardinal symptoms are look
+139:45 like
+139:46 dementia um and the only way to help
+139:50 these people is if some astute
+139:53 Healthcare clinician measures a B12
+139:56 level identifies and recognizes the
+139:59 problem and then does further testing
+140:01 for pernicious anemia this autoimmune
+140:04 form of B12 deficiency and then you
+140:06 correct it and the treatment is vitamin
+140:09 B12 injections taking a pill won't work
+140:12 because you can't absorb it so you've
+140:13 just got to inject people with vitamin
+140:16 B12 and it can restore everything for
+140:19 most people will a B12 or supplement
+140:21 work like a methyl a B12 capsule as long
+140:25 as they don't have this autoimmune form
+140:27 yes okay it'll be fine um and again if
+140:30 you're eating lots of meat you may not
+140:32 need any supplement at all so over the
+140:35 last year um there have been a couple of
+140:40 Publications that have just come out
+140:43 that have now recognized a brand new
+140:45 form of autoimmune B12
+140:49 deficiency and it targets a protein
+140:52 called
+140:54 cd320 which
+140:57 transports vitamin B12 across the bloodb
+140:60 brain barrier the researchers
+141:03 essentially identified this and PE in
+141:08 people who are having pretty severe
+141:10 neuros psychiatric symptom so symptoms
+141:13 of either neurological disorders or
+141:15 other kinds of disorders but mostly
+141:18 focusing on neurology because theur it's
+141:19 neurologists who have been doing all
+141:21 this work when they first identified
+141:24 this antibody they they took blood from
+141:27 these people's veins just like you would
+141:29 if you were going into a doctor for
+141:31 blood draw the B12 levels are
+141:34 normal everything's normal in the
+141:37 periphery because the person may be
+141:39 consuming enough B12 and it may be
+141:41 getting absorbed fine so they're not
+141:44 anemic they show no signs of B12
+141:47 deficiency but when the researchers
+141:49 tested their cerebr gr spinal
+141:53 fluid they had almost no B12 in their
+141:57 central nervous system so that requires
+141:59 a spinal tap right this is not in order
+142:02 to diagnose it it required a spinal tap
+142:06 and
+142:07 um they ended up treating some of these
+142:11 people with
+142:14 immunosuppressive agents to reduce this
+142:17 autoimmune condition and high does
+142:20 vitamin B12
+142:21 and some of the people had reversal of
+142:24 symptoms meaning their neuros
+142:26 psychiatric symptoms went
+142:28 away the research is still in
+142:30 preliminary stages but the researchers
+142:32 have looked at how common is this
+142:34 because at first glance it sounds like
+142:36 well that's just a really rare condition
+142:39 that can't be relevant to human health
+142:42 they
+142:43 sampled just a general healthy control
+142:47 and about 6% of those people have this
+142:50 antibody wow it's really high they then
+142:53 sampled people with neuros psychiatric
+142:58 lupus so these are people who have an
+142:60 autoimmune disorder already lupus and
+143:02 they have neuros psychiatric symptoms
+143:04 20% of them had this antibody and then
+143:09 they just
+143:12 recently this is unpublished data but
+143:16 they have looked at people who have a
+143:18 demyelinating condition of unknown
+143:21 iology and about 50% of them had this
+143:25 anti 5% so this is like an MS like
+143:28 condition had this antibody and what's
+143:31 the solution B12 the reason this is of
+143:34 interest to me and we're hoping to do
+143:37 some research on this in patients with
+143:38 psychiatric disorders is because there
+143:41 is a treatment immune supressive kind of
+143:44 treatments to either reduce this
+143:48 autoimmune condition and or
+143:51 high does vitamin B12 injections so you
+143:55 want to
+143:55 flood their system with vitamin B12 so
+143:59 that some of it can get across the
+144:01 bloodb brain barrier and again oral B12
+144:03 won't work in this case right oral B12
+144:07 may very well work in that case um but I
+144:10 would
+144:11 actually I mean in these situations what
+144:14 we know is that these people's brains
+144:17 are being damaged from severe B12
+144:20 deficiency so I would probably just go
+144:22 for the definitive massive
+144:24 injection and try to try to rescue those
+144:27 brain cells this is very interesting I
+144:30 think um people should get their B12
+144:32 levels measured um a standard blood test
+144:35 right um it is unfortunately for this
+144:37 new autoimmune Central B12 deficiency
+144:41 they're they're working on a commercial
+144:42 test but you can't get this blood test
+144:44 right now okay um so uh perhaps to come
+144:48 stay tuned but I the point of it is this
+144:54 that I think for the majority of people
+144:57 60 to 80% of people who are suffering
+144:59 from neuros Psychiatric
+145:01 disorders I actually think using
+145:03 interventions that are easily available
+145:06 today will help them heal and recover I
+145:09 really believe that I I stand nothing I
+145:12 don't get any money from lifestyle
+145:15 interventions I don't get a commission
+145:17 for everybody who does a ketogenic diet
+145:19 in theory you'd have few to treat in
+145:22 theory you lose money because you have
+145:24 lose money by by getting people better
+145:27 and then they move on and don't need me
+145:29 anymore um I honestly believe that but I
+145:33 also believe there will be
+145:36 20% maybe up to
+145:38 40% who have severe disorders for whom
+145:42 those strategies just won't work and so
+145:45 I'm really interested in well what else
+145:47 could it be and this is just one of many
+145:51 examples of what else it could be they
+145:53 could have an autoimmune form of central
+145:58 B12
+145:59 deficiency and why does that matter
+146:02 because we can test for
+146:04 that and if if they have that we can
+146:07 treat it there's a clear unequivocal
+146:10 treatment and you know at the end of the
+146:13 day I think one of the biggest themes of
+146:16 my
+146:17 work is that right now in the mental
+146:20 health
+146:21 field we assign these diagnostic labels
+146:25 to
+146:25 people and for many of them they become
+146:28 life
+146:29 sentences you have
+146:32 schizophrenia that's a lifetime sentence
+146:35 it's probably never going to get better
+146:37 you certainly always have to take
+146:38 medicines for the rest of your life you
+146:41 have bipolar
+146:44 disorder it's for life you have chronic
+146:47 depression sorry we just don't know how
+146:49 to treat it depression should go away
+146:51 but it's not going away for you we don't
+146:52 know what to do sorry so
+146:56 sorry I know that you know on the
+146:58 surface it may sound like well those are
+146:60 just rare people Chris they're not rare
+147:03 people hundreds of millions of people on
+147:07 our planet are given these life
+147:11 sentences and we assume that we now know
+147:14 the cause the cause is you have
+147:17 schizophrenia that's the cause
+147:21 and in fact schizophrenia is
+147:23 only a label of
+147:26 symptoms schizophrenia means a person
+147:29 who has chronic psychotic symptoms of
+147:31 unknown
+147:33 ideology of unknown
+147:36 ideology because if we know the ideology
+147:39 you don't call them schizophrenic
+147:41 anymore you say they have vitamin B12
+147:43 deficiency and
+147:44 psychosis or you say they have an
+147:47 autoimmune disorder like lupus and
+147:49 psychosis
+147:51 and why is why is that so important
+147:54 because there's a treatment for these
+147:55 other things other than just antis
+147:57 psychotic
+147:59 medicin and what I really hope and
+148:03 implore our field will
+148:05 do is we will come into the 21st century
+148:09 and begin to recognize that there is a
+148:12 cause of schizophrenia there is a cause
+148:15 of bipolar symptoms there is a cause for
+148:18 chronic depression and that we will will
+148:21 begin to look for those causes and we
+148:24 will begin to treat those causes as
+148:27 opposed to just putting people on
+148:29 anticho or anti-depressants or mood
+148:32 stabilizers and telling them well we're
+148:34 really sorry we know these medicines
+148:36 don't cure your illness we know these
+148:39 are not disease modifying treatments
+148:41 we're really sorry we can't do better
+148:44 you're just going to have to suffer for
+148:46 life like we can do better and I applaud
+148:49 your efforts to bring about that change
+148:51 I mean I think people realizing that
+148:55 often not always but often mitochondrial
+148:57 dysfunction is at the heart of of these
+148:59 things um is
+149:02 critical um speaking of which I have to
+149:06 ask and feel free to pass on this
+149:08 question if if you like but um I become
+149:10 very interested in vaccine biology and
+149:13 the debate about vaccines about the
+149:15 adant that are used to deliver the
+149:18 vaccines there a um obviously there's a
+149:20 very contentious topic I just want to
+149:22 know without being I'm not trying to be
+149:24 Pro provocative here um is there any
+149:27 evidence that vaccines or the
+149:29 adant um for vaccines or anything about
+149:32 vaccines and their delivery can disrupt
+149:35 mitochondrial function you know so often
+149:37 we think that it's like the vaccine
+149:40 having a specific effect on what the
+149:42 vaccine was designed to Target that
+149:45 could potentially cause side effects or
+149:46 something like that that's what many of
+149:47 the theories hold but given um the key
+149:52 role of mitochondria in all aspects of
+149:55 brain functioning and given that some
+149:57 people
+149:58 are convinced I'm not saying I believe
+150:01 this but are convinced that vaccines are
+150:03 tied to these mental health challenges
+150:05 or to autism let's be direct about this
+150:07 is there is there any evidence that
+150:09 vaccines can of any kind can disrupt
+150:11 mitochondrial function or support
+150:13 mitochondrial function for that matter
+150:15 it is a
+150:17 contentious maybe it's a different
+150:19 episode no no no definitely I'm I'm
+150:21 definitely going to answer it but I'm
+150:22 going to give a long-winded answer if
+150:23 that's okay because I because I want I
+150:25 want to give credible information that's
+150:28 the only information we're interested in
+150:29 and I don't want to come down on one
+150:31 side that vaccines are 100% safe there's
+150:34 no question about it or yes vaccines
+150:37 cause autism and that's why we've got
+150:39 Sky recing Ras of autism because I don't
+150:41 think either of those extreme positions
+150:42 is true so I want to First back up and
+150:47 just ask a slightly different question
+150:50 is there any evidence that high levels
+150:52 of inflammation impair mitochondrial
+150:55 function the answer to that is
+150:57 unequivocally yes high levels of
+151:00 inflammation inflammatory cyto kindes
+151:03 like tnf Alpha inner Lucan six and
+151:07 others impair mitochondrial function we
+151:09 know that it is clear and
+151:12 unequivocal um and there are
+151:14 physiological reasons for it the the
+151:17 organism has to adapt so when you have
+151:19 the flu
+151:21 do you have Neuropsychiatric symptoms
+151:25 yes you do you're going to feel
+151:27 exhausted you're going to be less
+151:32 risk-taking you are not going to want to
+151:34 reproduce more than likely you're going
+151:36 to completely lose your libido
+151:39 completely lose it like zero
+151:43 interest and what are you going to want
+151:45 to do you're going to want to hide in
+151:46 bed and pull the covers over you and
+151:49 just retreat from the world for
+151:53 safety those are all effects on your
+151:56 mood your motivation rewarding behaviors
+151:60 all sorts of things the inflammation the
+152:03 infection is doing that to you and we
+152:05 know that it's inflammation because this
+152:07 happens with cancer it happens with
+152:09 treatments that cause inflammation if we
+152:12 give treatments that cause high levels
+152:14 of
+152:14 inflamation people experience these
+152:17 symptoms
+152:18 acutely if we give interfer on for
+152:21 example which can be a treatment for
+152:23 some
+152:24 disorders people will acutely develop
+152:27 all of these symptoms so we know that
+152:29 interferon
+152:32 itself will produce all of these
+152:35 Neuropsychiatric
+152:37 symptoms we also know from basic cell
+152:40 biology interferon interferes with
+152:43 mitochondrial function we know that it
+152:44 is
+152:46 unequivocal we now let's go to autism is
+152:49 there any evidence that
+152:52 inflammation can lead to
+152:54 autism we
+152:56 have Decades of evidence for
+152:60 this we know
+153:02 that over the course of the last
+153:06 century as there
+153:09 were kind of outbreaks of bacterial or
+153:12 viral infections in the
+153:15 population we saw higher rates of neuros
+153:18 psychiatric neurodevelopment mental
+153:20 disorders in The
+153:23 Offspring of the pregnant
+153:26 women so we've long known that and that
+153:29 evidence is pretty well established for
+153:32 instance uh forgive me but the one that
+153:33 I'm aware of is that flu in pregnant
+153:37 mothers at the first to second trimester
+153:40 transition is correlated with
+153:43 statistically higher incidents of
+153:45 schizophrenia in The Offspring do I have
+153:47 that right that's correct okay but then
+153:49 there there was a rubella outbreak that
+153:53 resulted in much higher rates of
+153:55 autism in The
+153:57 Offspring um that I think that was in
+153:59 the
+154:00 1960s um and now we have really Decades
+154:06 of animal
+154:07 models so they take
+154:09 mice and they inject them with
+154:14 lipopolysaccharide which causes an
+154:16 inflammatory reaction and when they do
+154:19 this to pregnant
+154:21 mice the the the mice that are born to
+154:26 those women those those female
+154:29 mice are at much higher risk for showing
+154:34 signs or symptoms of what looks like a
+154:36 neurodevelopmental disorder um it's it's
+154:41 different diagnosing or whatever a
+154:43 neurodevelopmental condition in a
+154:45 mouse is it 100% no it's just we
+154:49 increase the risk so if you inject a
+154:54 pregnant Mouse with
+154:58 lipopolysaccharide can she can that
+154:60 Mouse still have a normal appearing
+155:02 Mouse yes but can't but the
+155:06 probability that The
+155:08 Offspring will have a
+155:11 neurodevelopmental symptoms of a
+155:13 neurodevelopmental condition increase
+155:15 that is where so much of the autism
+155:17 research has been focused is trying to
+155:20 understand this trying to understand
+155:23 what is happening with inflammation how
+155:26 does that impact
+155:28 neurodevelopment we know
+155:30 that so now back to the question that
+155:33 you posed is there any possibility that
+155:37 vaccines could contribute to that
+155:41 process do vaccines increase
+155:45 inflamation I think the answer to that
+155:47 is
+155:48 yes is is there variation in the
+155:51 inflammatory response between different
+155:54 people I think the answer to that is
+155:58 yes can some people have a hyper
+156:04 exaggerated inflammatory response in
+156:07 response to a
+156:09 vaccine I think the answer to that is
+156:12 yes in that condition so in that
+156:17 rare less common condition where
+156:20 somebody is having a hyper exaggerated
+156:22 inflammatory response to a
+156:26 vaccination could that impact
+156:30 neurodevelopment the science right now
+156:33 says
+156:35 yes we have no reason to think it
+156:38 wouldn't there's one
+156:41 case of a young child who already had an
+156:47 existing mitochondrial disorder
+156:50 it was already known she got
+156:54 vaccines and I think within days or
+156:56 weeks of getting the vaccinations she
+156:59 developed profound
+157:01 neurodevelopmental
+157:05 symptoms that case won a
+157:09 lawsuit that went to court it was tried
+157:12 in court and she won and the Court ruled
+157:17 that the vaccine did in fact contribute
+157:20 to this girl's neurodevelopmental
+157:24 condition now they assumed it was
+157:26 because she had a pre-existing
+157:27 mitochondrial
+157:29 disorder um and I would support that it
+157:32 lines up perfectly with what I've been
+157:35 talking about all along um that people
+157:38 who have vulnerabilities with
+157:40 mitochondria or
+157:42 metabolism you can only absorb so many
+157:45 hits and when you get that final hit
+157:48 that tips kind of the
+157:51 balance um to impact neurod development
+157:54 you can get
+157:55 that when now coming back to the bigger
+157:60 question so should people get vaccinated
+158:02 or
+158:03 not we do have reasonably good
+158:07 evidence that unvaccinated people are
+158:12 more likely to develop autism than
+158:16 vaccinated people is that right the
+158:18 problem with that study is that it's an
+158:21 it's a
+158:23 retrospective cohort epidemiological
+158:27 study and the biggest critique that I
+158:31 have of that type of research is that
+158:33 the researchers decide what they control
+158:35 for and what they don't control
+158:38 for but the existing research right now
+158:41 as published and as
+158:44 designed suggests
+158:48 that if you don't get a vaccine you're
+158:50 more likely to develop autism than if
+158:52 you do get a vaccine and how would I
+158:55 understand that I just talked about
+158:57 infections themselves can cause
+158:60 neurodevelopmental
+159:01 disorders so if a child gets
+159:05 measles they're not only at risk of
+159:07 dying of measles they're also at risk of
+159:10 impacting their mitochondrial function
+159:12 and developing a neurodevelopmental
+159:14 disorder as a result of getting a severe
+159:16 infection assuming there's choice
+159:18 there's a risk benefit in analysis do
+159:20 you do you want the the uh the potential
+159:24 inflammation from the vaccine or lack of
+159:26 infl you run the gamble it's hard to
+159:28 predict who's going to have a big
+159:30 inflammatory response and who's not
+159:32 although I'm thinking in the back of my
+159:34 mind about these lifestyle factors even
+159:36 though it's a young child or a or um an
+159:38 adolescent in some cases but but young
+159:40 children typically there are things that
+159:42 you can do to bolster the the uh the
+159:46 health of that kid going into a vaccine
+159:49 if you're choosing to vaccinate your
+159:50 kids right like proper sleep proper
+159:52 nutrition proper proper everything you
+159:54 wouldn't want them even slightly sleep
+159:56 deprived because that would uh increase
+159:58 the risk of inflammation right I mean
+159:60 these things compound as I understand it
+160:03 um
+160:04 so you know I think what most all
+160:07 parents really want is a sense of
+160:09 control over what are inevitably a
+160:12 mixture of controllable and
+160:13 uncontrollable factors and this is what
+160:15 I hear when I really listen to this
+160:18 debate about vaccines I hear my science
+160:21 colleagues inevitably saying okay the
+160:24 Wake field data or BS Etc like no no no
+160:27 there's no possibility and then I hear
+160:29 parents who are having kids whose kids
+160:32 are due for vaccines and they're like I
+160:35 don't know what to do they're they're
+160:37 terrified and these are smart people and
+160:40 they don't know what to believe anymore
+160:41 that's the challenge I mean the science
+160:43 that I just laid out is true it's
+160:47 clear um and again we've got Decades of
+160:50 research to support most of what I've
+160:53 just said all of what I've just said I
+160:56 think
+160:59 um if you understand the
+161:05 biology when a child begins to show
+161:08 symptoms of a neurodevelopmental
+161:11 disorder instead of assigning a label
+161:15 this is
+161:16 autism it's a life sentence
+161:20 good
+161:23 luck we should be
+161:25 intervening and what could we do to
+161:28 intervene what you just said in terms of
+161:31 prevention strategies absolutely let's
+161:34 make sure that even before you're going
+161:36 to the doctor even before you're
+161:38 exposing yourself to any of these
+161:41 vaccines that you're healthy why because
+161:44 we want you to be healthy why wouldn't
+161:45 you want to be healthy so let's just be
+161:48 healthy but I would actually go much
+161:51 further and say as soon as a child
+161:54 begins to show signs or symptoms
+161:57 especially when it's an Abrupt
+161:59 change when they were developing in a
+162:02 neurotypical way and then all of a
+162:05 sudden they got an infection or they got
+162:07 a vaccine or something happened and now
+162:10 they are falling off the
+162:13 trajectory and that's what we hear from
+162:15 these parents who are saying No this is
+162:17 real this is that's why they believe
+162:20 vaccines cause it do I think it was just
+162:23 the vaccine on its own I suspect a lot
+162:27 of them have had other hits they
+162:29 probably had other vulnerabilities going
+162:31 into that
+162:33 vaccination and that the
+162:35 vaccination if we even entertain the
+162:38 possibility that That vaccine did
+162:41 contribute to their
+162:42 autism I'm doubtful that it was the sole
+162:45 only cause I'm doubtful it was the sole
+162:48 cause but
+162:50 regardless once the kid starts showing
+162:52 signs or
+162:54 symptoms we should be doing a full
+162:56 workup we should be looking for vitamin
+162:59 and nutrient deficiencies we should be
+163:00 looking for this Central B12 deficiency
+163:03 did the vaccine somehow cause an
+163:05 autoimmune reaction to cd320 so that now
+163:09 this kid has Central B12 deficiency and
+163:12 that is why this kid is falling off the
+163:15 chart
+163:16 um should we entertain a ketogen diet
+163:20 for this child I would say yes we should
+163:24 that should be on the table of options
+163:27 um we might want to put this child on a
+163:30 ketogenic diet does that ever happen it
+163:32 happens all the time in kids with
+163:33 epilepsy so why not do it for
+163:36 neurodevelopmental conditions but again
+163:39 it's not just keto diet is going to save
+163:41 the day and we don't have to think about
+163:43 Central B12 deficiency or any of these
+163:45 other things like let's put it all
+163:47 together and especially with AI now now
+163:50 we can do this this is a solvable puzzle
+163:53 it is a complex puzzle no doubt but it
+163:56 is a solvable puzzle and we should start
+163:59 to solve it but right now the state of
+164:02 the field is that we assign a label
+164:05 autism and we tell the parents to just
+164:08 prepare for a
+164:10 disabled child just prepare yourself to
+164:14 take care of a disabled child for life
+164:17 we're really sorry we don't have
+164:19 anything more to offer we can do some
+164:22 ABA training we can do some basic you
+164:24 know we'll try to teach them some social
+164:27 skills the the the real outcome data on
+164:30 that is pretty
+164:33 bad if if your brain's not working right
+164:36 it's hard to teach people how to have
+164:40 how to do the skills that the brain is
+164:42 designed to do and that's the challenge
+164:45 is that um it's all well and good to
+164:48 recognize a problem but now we need to
+164:50 come up with effective treatments and we
+164:52 know that a lot of the you know people
+164:55 talk about early intervention with
+164:57 autism as though early intervention is
+164:59 going to save the
+165:02 day I don't mean to bash the people
+165:04 doing that
+165:06 work let's do anything we
+165:09 can it might help a little but when you
+165:13 look at the outcome data it's not
+165:14 helping much and when you look at the
+165:17 statistics of the prevalence of autism
+165:19 it's going through the roof so those
+165:21 strategies are just not working they're
+165:23 not working for prevention they're not
+165:25 working to improve long-term outcomes
+165:27 they're not I mean we have a lot of work
+165:29 to do so I appreciate the thoroughness
+165:32 of your answer I can um promise you that
+165:36 uh anything we put out about that will
+165:38 include the full context we're not we're
+165:40 not people will take the sound bite and
+165:42 well if they do I'm going to get I'm
+165:44 going to um get rabid um by posting the
+165:47 Preamble because it's very important
+165:49 people hear the full context it's um and
+165:52 I I really appreciate you uh embracing
+165:54 that topic with the the depth and rigor
+165:56 and uh sensitivity also that that you do
+166:01 uh
+166:01 because I don't think we can um duck
+166:04 this vaccine question anymore um I never
+166:09 thought in my lifetime that vaccines
+166:11 would be a thing it's like when I was a
+166:12 kid everyone got the polio vaccine the
+166:15 measles vaccine and he kind of went
+166:16 about our way I do understand the number
+166:18 of vaccines that kids are getting now
+166:20 like the vaccine schedule has expanded
+166:23 um uh yeah I've been um kind of thrown
+166:27 into the middle of this as different
+166:29 guests have come on this podcast who've
+166:30 said they do get the flu vaccine others
+166:32 who say they don't and you know gosh if
+166:35 ever there was a separator besides
+166:37 Democrat versus Republican it's this
+166:39 vaccine thing um it's really like the
+166:42 separator uh is it's it's so closely
+166:45 tied to um believes in science doesn't
+166:47 believe in science like that's those are
+166:49 the stereotypes right or um suspicious
+166:52 of science NIH and CDC or believes in
+166:55 science NIH and the CDC wholeheartedly
+166:58 like the The Divide is very Stark and
+167:01 this needs to stop like the Divide needs
+167:03 to stop we we need to start filling in
+167:05 with answers um and I think there's soon
+167:08 to be a exploration uh a scientific
+167:11 exploration of the relationship between
+167:13 vaccines and autism I read this
+167:14 someplace on X which
+167:16 means but I think that's the idea and I
+167:18 think some people kind of upset that
+167:20 this that resources were going to be
+167:22 devoted to this because they felt like
+167:23 it was it was a done deal and then
+167:25 others are very excited because they
+167:26 feel like Hey listen if if you don't
+167:29 think there's a a link then there here's
+167:31 an opportunity to to establish that with
+167:33 with real rigor and I think everyone's
+167:35 just really interested in the the stud
+167:37 being done properly I look I think more
+167:40 data is always great I don't disagree i'
+167:43 and I've I've actually talked to some
+167:44 former nmh directors about this and some
+167:47 other leading people in this field and
+167:52 there's no doubt that this topic has
+167:54 been brought up multiple times at the
+167:57 NIH so there's this inter agency um
+168:01 Coordinating
+168:02 Committee um on
+168:04 autism uh within among all of the NIH
+168:09 kind of centers and institutes that's
+168:12 existed for decades they have looked
+168:16 into this issue um I've talked to some
+168:19 autism Advocates who've said like I was
+168:21 hoping that vaccines
+168:24 might be the cause like I was really
+168:27 hoping to see that vaccines are the
+168:29 cause because that would then give us a
+168:31 cause and it would lead us to
+168:35 interventions um to make vaccine safer
+168:38 or whatever um and she said but it's
+168:41 just not there it's just not there and
+168:43 this former NIMH director that I spoke
+168:46 with it's just not there Chris it's not
+168:48 there
+168:50 um we looked we looked high and low um
+168:54 again I'm not sure that everybody looked
+168:59 with the same degree of scrutiny again
+169:02 the study that I saw looked at people
+169:05 who are unvaccinated by choice so these
+169:08 are rebellious people who are defying
+169:12 state
+169:14 laws who are risking not getting their
+169:18 children into school because they're not
+169:20 getting
+169:22 vaccinations that's the cohort of
+169:24 unvaccinated people um and then they're
+169:28 comparing them to the cohort of
+169:30 vaccinated people and they only
+169:32 controlled for like a like two or three
+169:37 variables they did not control for
+169:40 obesity they didn't control for diabetes
+169:43 and we know that obesity and diabetes
+169:45 play a role in risk for
+169:47 autism and we know know that people who
+169:51 have existing health conditions might
+169:54 actually be more likely to be worried
+169:57 about vaccines and then not get vaccines
+170:01 perfectly happy healthy thriving people
+170:03 usually just go along with status quo
+170:06 they usually don't refuse vaccines so
+170:09 people who are refusing vaccines
+170:11 probably had some pre-existing health
+170:13 condition they didn't control for that
+170:16 did that pre-existing health condition
+170:18 increase risk for or
+170:20 Autism probably well if there's an
+170:23 inflammation link then yes like like
+170:26 probably I mean you look at any
+170:28 pre-existing health condition and does
+170:29 it increase risk for other health
+170:31 conditions usually the answer is yes so
+170:34 we know that like women with obesity
+170:36 much more likely twice as likely to have
+170:39 an autistic child is that right yeah
+170:42 meta analysis over three million people
+170:45 women with obesity have doubled the risk
+170:47 of having an autistic child
+170:50 have rates of obesity been skyrocketing
+170:52 in our population the answer is yes are
+170:55 pregnant women also in that camp of
+170:57 obese women yes well that accounts for a
+171:00 doubling of
+171:02 autism same deal with um diabetes women
+171:08 who have
+171:09 diabetes twice as likely to have
+171:12 autistic children is women who don't
+171:14 have
+171:14 diabetes when you put the two together
+171:17 obese and diabetic
+171:19 quadruple the rate of autism in The
+171:23 Offspring what about dad you know there
+171:25 are these theories about the
+171:27 statistically significant increases in
+171:29 rates of autism for offspring of um men
+171:33 who are 50 or older my read of the data
+171:37 uh is that it's still a very small
+171:39 increase it's not like the kind of
+171:41 increases you're describing here for
+171:43 diabetes it is so men with obesity twice
+171:47 as likely to have an autistic child as
+171:50 men who are not obese yeah which is
+171:52 which is um something like 25 times
+171:55 greater than the increase due to age of
+171:59 the male so this is so important because
+172:01 people hear oh you know uh older sperm
+172:04 equals higher probability of autism but
+172:06 yes still a very low probability of
+172:08 autism compared to Dad is obese but in
+172:11 his 20s or 30s yes and so you know a lot
+172:16 of people are hyperfocused on vaccines
+172:17 cause autism
+172:19 and they come back to rates of autism
+172:21 are skyrocketing there has to be a
+172:24 reason well I agree rates of autism are
+172:26 skyrocketing I agree there does have to
+172:28 be a
+172:29 reason maybe we're missing the elephant
+172:31 in the room rates of metabolic poor
+172:35 health are skyrocketing in our
+172:37 population rates of obesity and diabetes
+172:40 are skyrocketing but rates of poor
+172:42 metabolic health so metabolic syndrome
+172:45 has five
+172:46 biomarkers you know abdominal obesity
+172:49 blood pressure
+172:52 um uh glucose high levels of glucose and
+172:56 then high triglycerides and low HDL
+172:59 cholesterol those are the five
+173:01 biomarkers of metabolic
+173:04 syndrome only 7% of
+173:08 Americans are healthy in all five
+173:11 biomarkers yikes only
+173:17 7% po or metabolic Health influences
+173:22 neurodevelopment and
+173:24 Offspring we know that so we've we see
+173:27 skyrocketing rates of autism it's not
+173:30 just autism we see skyrocketing rates of
+173:32 ADHD as well
+173:34 simultaneously and everybody's
+173:36 scratching their heads trying to figure
+173:37 out where's all this autism coming from
+173:39 where's all this ADHD coming from well
+173:42 look around people as the metabolic
+173:45 health of the United States population
+173:48 declin
+173:50 we are going to see more
+173:52 neurodevelopmental disorders such it's a
+173:55 critical message but also reassuring in
+173:59 the sense that we can do something about
+174:02 it we can because what you're talking
+174:04 about is metabolic dysfunction
+174:07 mitochondrial dysfunction of the parents
+174:10 right um so you know trying to control
+174:15 the uh the behavior of still unborn um
+174:17 or yet to be see children is pretty
+174:20 tough to do and um and yet anyone
+174:23 thinking of conceiving um should really
+174:27 pay close attention to their metabolic
+174:29 health is clearly the message I think
+174:31 obesity becomes a little bit of a
+174:34 um of a of a critical Factor yet a
+174:38 distractor that wasn't meant to rhyme uh
+174:40 for when we hear metabolic health I
+174:42 think a number of people hearing this
+174:44 will say well I'm not overweight so my
+174:46 mitochondria are probably healthy but
+174:49 what you listed off included high high
+174:52 triglycerides um you said blood pressure
+174:55 which you know there are some thin
+174:56 people or you know non apparently obese
+175:00 people it's I say apparently obese
+175:03 because a lot of people are carrying
+175:04 higher body fat percentage than they
+175:05 realize even though they're they're not
+175:07 you know taking up a lot of space um so
+175:09 I think you know uh it's not always and
+175:13 low HDL so sometimes um you know we're
+175:17 shocked to see like oh this person is
+175:19 like apparently healthy but has you know
+175:21 low HDL and is got their apob is through
+175:24 the roof and they're they're not well
+175:26 but just because they're not obese
+175:29 doesn't mean they're metabolically
+175:30 healthy correct that is absolutely
+175:32 correct and I go back to some of our
+175:35 prior conversation
+175:37 so a 14-year-old girl
+175:40 who is severely iron
+175:44 deficient is metabolically
+175:46 unhealthy why because our mitochondria
+175:49 can't function properly without iron she
+175:52 can be
+175:54 thin she can otherwise look like a
+175:58 healthy
+175:59 attractive
+176:01 girl but she can be metabolically
+176:04 unhealthy because she doesn't have all
+176:07 of the essential vitamins and nutrients
+176:09 that she needs to have properly
+176:12 functioning mitochondria and
+176:14 metabolism and why would that matter it
+176:17 matters because she might develop an
+176:20 anxiety disorder or she might develop
+176:23 depression or she might develop symptoms
+176:26 of an eating
+176:27 disorder and then we're all scratching
+176:29 our heads giving those labels oh you've
+176:31 got depression you've got anxiety you
+176:33 need Prozac and maybe she really needs
+176:37 iron right I mean what I realized and
+176:40 and this was really where I wanted to
+176:42 bring us to um is a question for you I
+176:47 have an idea but a let also posed the
+176:49 question as an idea and feel free to bat
+176:51 it down I'm beginning to think that in
+176:54 order to get out of this health rut that
+176:56 we're in that clearly relates to
+176:58 mitochondrial
+176:60 dysfunction and at the same time there
+177:02 are tools the lifestyle tools that you
+177:04 described there are yes there are
+177:06 supplements and maybe methylene blue
+177:08 will be advantageous and methyl B12
+177:11 perhaps but certainly the lifestyle
+177:13 factors most people again when they hear
+177:16 metabolic Health they just think okay
+177:18 metabolism obesity thinness or fatness
+177:21 and and they it sort of becomes a a
+177:23 gravitational pull towards that do you
+177:25 think it's possible to create a metric I
+177:28 don't want to say BMI as an example
+177:30 because that's controversial for some
+177:31 people but is it possible to create a
+177:34 metric of allaround metabolic Health um
+177:38 that would be incentivized so that
+177:40 people can live better lives their
+177:42 offspring can be healthier as well and
+177:44 we can unburden the Health Care system
+177:46 and and potentially avoid Millions and
+177:48 millions of people having these
+177:50 so-called incurable mental health
+177:52 disorders in air
+177:54 quotes you know what you're describing
+177:56 is kind of in my
+177:58 mind um a really important next step and
+178:04 the great news is that there are several
+178:06 research groups that I know of that are
+178:09 working on exactly that one is a
+178:11 commercial company I'm not going to name
+178:14 any names but one is a commercial
+178:15 company that has a
+178:18 a a product of a series of biomarkers
+178:21 blood biomarkers that they
+178:23 believe represent ultimately
+178:25 mitochondrial dysfunction all of the
+178:28 different cellular Pathways that can
+178:30 result in mitochondrial dysfunction and
+178:32 or can reflect mitochondrial
+178:34 dysfunction and um and they believe that
+178:37 their
+178:38 test might be able to predict the
+178:41 development of
+178:42 autism that every child at age one
+178:45 should get this blood biomarker and it
+178:47 will tell us who's at high risk of
+178:49 developing a neurodevelopmental
+178:51 disorder the test itself doesn't tell us
+178:54 what's wrong it just tells us
+178:56 something's wrong and then the
+178:58 clinicians need to go to work and try to
+178:60 figure out what is going on what is
+179:02 causing this metabolic mitochondrial
+179:06 disregulation so that we could
+179:07 potentially intervene I've talked with
+179:10 one of the leading mitochondrial
+179:11 researchers really in the world he's got
+179:14 a set of 20
+179:16 biomarkers that he believes represent
+179:19 mitochondrial dysfunction broadly and
+179:21 then there's another research group um
+179:24 that is is actually narrowed it down to
+179:27 just five different biomarkers in men
+179:30 and five slightly different there's some
+179:33 overlap but slight differences in women
+179:36 and those five biomarkers alone were
+179:40 able to distinguish people with chronic
+179:42 severe suicidal depression from healthy
+179:45 controls with over 90% sensitivity in
+179:48 specificity wow so I think that is one
+179:52 of the directions we need to go is we
+179:54 need to establish tests with all of
+179:58 these groups I want to just state state
+179:60 clearly and plainly because one of the
+180:01 common questions I get is what's the
+180:03 blood test I can get for my
+180:04 mitochondrial Health there isn't one um
+180:07 that's the answer there is not one there
+180:10 are lots of different biomarkers that
+180:14 can suggest disregulation of metabolism
+180:17 and mitochondrial function
+180:19 um and again these three research groups
+180:20 are all working on it you know in order
+180:23 to get those five biomarkers for men and
+180:25 women they I think they measured 400
+180:27 different
+180:28 biomarkers um so we need to make sure
+180:30 that that gets replicated that it's you
+180:32 know prospectively it can identify
+180:35 people
+180:37 um I'm I'm less concerned about kind of
+180:41 the incentivizing and let's give
+180:43 insurance discounts and other things I
+180:45 actually think the majority of human
+180:47 beings that I know authentically want to
+180:50 be
+180:51 healthy and they authentically they
+180:54 really want to have healthy
+180:56 children they will do anything to have
+180:58 healthy
+180:60 children so I don't think we need
+181:02 necessarily need to come up with some
+181:05 incentives right now I I think if we
+181:08 develop evidence-based
+181:11 tools that prospective parents can
+181:14 use to assess their own metabolic MIT
+181:18 andrial health and more and maybe maybe
+181:21 more
+181:23 importantly assess their prospective
+181:27 Children's
+181:29 Health and then we pair that with
+181:32 evidence-based strategies to help them
+181:34 improve their metabolic
+181:37 health so that it will improve the
+181:39 outcomes for those children I mean
+181:42 that's the Holy
+181:43 Grail what I just said probably
+181:46 represents Decades of research
+181:49 the sooner we get started the better and
+181:52 some of it's already underway as I've
+181:53 mentioned so it's not like we start from
+181:55 Ground Zero people have been on this
+181:57 Trail for a while um so but it is going
+182:01 to require a concerted effort it's going
+182:05 to require massive NIH
+182:08 funding to support that type of
+182:12 research we have a new Administration
+182:14 that is talking about massive disruption
+182:18 and the way things are
+182:20 done they're talking about massive
+182:22 changes at the
+182:23 NIH I am really hoping and praying that
+182:26 we're going to see that type of research
+182:29 as opposed to the current model of
+182:31 research which focuses on well here's
+182:33 your
+182:35 diagnosis schizophrenia or hypertension
+182:39 and what what new pills can we develop
+182:42 to treat this condition or how can we
+182:45 understand this condition it like I I
+182:48 think we have enough
+182:50 evidence to be able to really start with
+182:53 more effective to be able to really
+182:55 aggressively pursue more effective
+182:57 treatment and prevention
+182:59 strategies
+183:01 fantastic what role do you see yourself
+183:04 in going forward I mean clearly public
+183:07 education about these issues related to
+183:09 metabolic and mitochondrial Health um is
+183:13 a wonderful home for you in addition to
+183:15 all your clinical work and and
+183:17 everything else you're doing this uh
+183:18 you're clearly very passionate about it
+183:20 um if I may ask you do you have plans to
+183:23 get involved in helping the new NIH new
+183:28 uh Health and Human Services folks you
+183:30 know Steer in the right direction I am
+183:32 more than happy to serve as a consultant
+183:34 if asked and I have I have had some
+183:38 conversations with a wide range of
+183:40 people um so I'm more than happy to do
+183:45 my part I think for the iMed imediate
+183:48 future honestly I am I'm focused on some
+183:53 of these lines of research through mlan
+183:56 hospital and Harvard Medical School I'm
+183:58 really aggressively working on setting
+184:01 up a Health
+184:03 Care System practice to start where we
+184:08 will treat people with these severe
+184:11 chronic mental health conditions that I
+184:15 started a weight list about a year ago
+184:18 and I have over 5,300 people on my
+184:20 waiting list wow I can't treat 5,300
+184:24 people but I have the privilege of a lot
+184:28 of brilliant clinicians are reaching out
+184:31 wanting to work with me what I'm hoping
+184:34 to do is to put into practice into real
+184:38 world practice everything that we've
+184:40 talked about and more with real human
+184:43 beings to demonstrate this really does
+184:47 work it really does work and I've been
+184:49 doing this work as a solo
+184:52 clinician for 30 years now um and I
+184:56 welcome the opportunity to begin to
+184:59 develop protocols and processes and use
+185:02 artificial
+185:03 intelligence to really try to create
+185:06 algorithms if we can do that
+185:10 um then
+185:12 yeah we hold the potential to help
+185:16 Millions if not billions of
+185:20 people and
+185:24 uh and I you know the theory is
+185:28 great and I'm really a big fan of the
+185:30 theory I it continues to line up new
+185:34 evidence since I've published the book
+185:36 new evidence has come out just
+185:38 completely supporting it and if anything
+185:41 bolstering it putting it into actual
+185:44 clinical
+185:45 practice is really where the rubber
+185:47 Meats rolled Road and um and as we've
+185:50 just talked about there are so many
+185:51 things we can do for people who are
+185:55 suffering today
+185:56 and uh I'm I'm probably it's not even
+186:01 probably I'm most excited about that I'm
+186:03 most excited about training other
+186:06 clinicians and demonstrating for the
+186:09 world that this really works that people
+186:11 can get better from severe treatment
+186:14 resistant mental
+186:15 illnesses fantastic well
+186:19 I and everyone else are super grateful
+186:22 for
+186:23 your real enthusiasm and like clear
+186:27 Devotion to that last statement and um
+186:30 you know I'll finish today's discussion
+186:33 with where we started which is to say
+186:35 thank you for being such a Pioneer for
+186:37 this clearly New Direction for mental
+186:39 health and for Bridging the Gap between
+186:41 mental health and physical health and
+186:44 clarifying for all of us today what you
+186:45 mean what people mean when they say
+186:48 metabolic Health we really have to think
+186:49 about mitochondria what they do the many
+186:51 many roles they play in cells and are
+186:54 everywhere in the body and the paths to
+186:57 improving mitochondrial Health lifestyle
+186:59 supplement in some cases drug- based you
+187:02 know um and the preventative care that
+187:06 we can take especially for people that
+187:08 are thinking of conceiving children to
+187:09 get their metabolic Health right but
+187:11 also of children regardless of age and
+187:15 also for your public health work I mean
+187:16 you really put yourself out there you
+187:18 were willing to embrace this uh vaccine
+187:21 question and did it with with an Inc
+187:23 with Incredible um care to to all sides
+187:26 um and at the same time staying really
+187:29 close to the data in hand and offering
+187:31 new questions so that just is uh
+187:33 emblematic of of everything you do Chris
+187:36 and um it's such a pleasure and an honor
+187:38 to have you back again and uh if people
+187:43 um want to reach you uh we will provide
+187:45 portals for that I know there's a lot of
+187:47 Outreach towards you I really also
+187:48 appreciate seeing you on social media on
+187:50 X and on Instagram it is really
+187:52 important that people hear from you and
+187:54 then what's lovely also is that uh as
+187:56 new studies come out that agree or
+187:59 disagree with with some of the things
+188:01 that have been said today you're always
+188:02 one to uh to put those out there and and
+188:05 and address considerations and get
+188:07 people excited but appropriately excited
+188:09 or cautious but appropriately cautious
+188:11 so thanks for everything you're doing
+188:13 far too much to list again right now um
+188:16 hope to have you back again because the
+188:18 progress is is happening so rapidly um
+188:21 in the meantime thanks for this
+188:22 incredible voyage and uh education for
+188:25 me and everyone listening you're doing
+188:26 God's work thank you thank you Andrew
+188:29 and thank you for doing everything
+188:31 you're doing you're also doing God's
+188:34 work and uh and I know that uh yeah what
+188:39 you do is not always easy and trying to
+188:42 give actual practical protocols so to
+188:46 speak
+188:48 uh is really important and you're
+188:50 probably doing more for the mental
+188:52 health
+188:55 field I don't know I'm struggling to
+188:57 think of who's doing more for the mental
+188:59 health field and the mental health of
+189:01 millions of people around the world than
+189:04 you right now I'm I'm hardpressed to
+189:06 think of someone it's a collective
+189:08 effort folks like you and and the people
+189:10 that come on here you know so I consider
+189:12 you a colleague and a and a and a um
+189:14 comrade for lack of a better word we had
+189:16 a Russian on here recently so comrade um
+189:19 in that uh effort yeah thanks I you know
+189:22 think I know how much you care and I
+189:24 care too so thanks for those words thank
+189:26 you thank you for joining me for today's
+189:28 discussion with Dr Chris Palmer to learn
+189:30 more about Dr Palmer's work including
+189:32 his research and his clinical practice
+189:34 and his absolutely spectacular book
+189:36 Brain energy please see the show note
+189:38 captions if you're learning from and or
+189:40 enjoying this podcast please subscribe
+189:42 to our YouTube channel that's a terrific
+189:44 zeroc costway to support us in addition
+189:46 please follow the podcast by clicking
+189:48 the follow button on both Spotify and
+189:50 apple and on both Spotify and apple you
+189:52 can leave us up to a fstar review and
+189:55 you can now leave us comments at both
+189:56 Spotify and apple please also check out
+189:58 the sponsors mentioned at the beginning
+189:60 and throughout today's episode that's
+190:02 the best way to support this podcast if
+190:04 you have questions for me or comments
+190:06 about the podcast or guests or topics
+190:08 that you'd like me to consider for the
+190:09 hubman Lab podcast please put those in
+190:11 the comment section on YouTube I do read
+190:13 all the comments for those of you that
+190:15 haven't heard I have a new book coming
+190:16 out it's my very first first book it's
+190:18 entitled protocols an operating manual
+190:21 for the human body this is a book that
+190:22 I've been working on for more than 5
+190:24 years and that's based on more than 30
+190:26 years of research and experience and it
+190:28 covers protocols for everything from
+190:30 sleep to exercise to Stress Control
+190:34 protocols related to focus and
+190:35 motivation and of course I provide the
+190:38 scientific substantiation for the
+190:40 protocols that are included the book is
+190:42 now available by pre-sale at protocols
+190:44 book.com there you can find links to
+190:47 various ERS you can pick the one that
+190:49 you like best again the book is called
+190:51 protocols an operating manual for the
+190:53 human body and if you're not already
+190:55 following me on social media I am
+190:56 huberman lab on all social media
+190:58 platforms so that's Instagram X threads
+191:01 Facebook and Linkedin and on all those
+191:04 platforms I discuss science and science
+191:05 related tools some of which overlaps
+191:07 with the content of the hubman Lab
+191:09 podcast but much of which is distinct
+191:10 from the information on the huberman Lab
+191:12 podcast again it's huberman lab on all
+191:15 social media platforms and if you
+191:16 haven't already subscribed subribe to
+191:18 our neural network newsletter the neural
+191:20 network newsletter is a zero cost
+191:21 monthly newsletter that includes podcast
+191:23 summaries as well as what we call
+191:25 protocols in the form of one to three
+191:27 page PDFs that cover everything from how
+191:29 to optimize your sleep how to optimize
+191:31 dopamine deliberate cold exposure we
+191:33 have a foundational Fitness protocol
+191:35 that covers cardiovascular training and
+191:36 resistance training all of that is
+191:38 available completely zero cost you
+191:40 simply go to huberman lab.com go to the
+191:42 menu tab in the top right corner scroll
+191:44 down to newsletter and enter your email
+191:46 and I should emphasize that that we do
+191:48 not share your email with anybody thank
+191:50 you for joining me for today's
+191:51 discussion with Dr Chris Palmer and last
+191:54 but certainly not least thank you for
+191:56 your interest in science

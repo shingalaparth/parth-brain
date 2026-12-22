@@ -2,7 +2,7 @@
 id: c7f1a5e0-1f25-4735-9602-d482325124d7
 title: "MLabs plan to lower cost per WhatsApp chat"
 type: strategy
-summary: "₹3 to ₹5 per chat is not realistic for business owners; target ₹25 then ₹15 to ₹20 with four short face-plus-live-demo reels; 4 draft scripts and shooting list, not approved."
+summary: "Version 2 (2026-12-22): no evidence for ₹3 per quality lead; stop losing leads on calls, 5 new done-for-you ads, targets ₹25 per chat and ₹200 per booked audit; not approved."
 area: mlabs-growth
 up: "[[MLabs Growth strategy|MLabs Growth strategy]]"
 status: active
@@ -15,6 +15,30 @@ Up: [[MLabs Growth strategy|MLabs Growth strategy]]
 # MLabs plan to lower cost per WhatsApp chat
 
 Parth (2026-12-22) wants ₹3 to ₹5 per chat and asked what to change in creatives, visuals, shooting and dialogue. Numbers: [[2026-12-22-mlabs-creative-performance-18-to-22-december]], measured lifetime in Meta 2026-12-22 about 17:00 IST. Older review and lead quality **reported** from Mehul's `06-MLabs/marketing/2026-10-31-week1-creative-review-and-ct03-remakes.md` and `2026-11-02-meta-account-analysis.md`.
+
+## Version 2, after the research (2026-12-22, my proposal, not approved)
+Evidence: [[2026-12-22-can-mlabs-get-quality-leads-at-3-research]]. Older version: [[99-Archive/30-Ventures/mlabs-growth/strategy/mlabs-plan-to-lower-cost-per-whatsapp-chat-2026-12-22|2026-12-22]].
+
+**Target (my estimates):** chat ₹37 to ₹25 · positive lead ₹128 to ₹75 · booked audit ₹369 to ₹200. ₹3 per quality lead has no evidence on any route.
+
+**1. Stop losing leads we already paid for.** Message first, call only at a time they choose. First WhatsApp reply asks three taps: your business (D2C brand / shop / services / not yet) · team size · what to fix this month. Call back the 23 unreached and the 3 closed ones who wanted WhatsApp automation, SEO or help for a real estate business. Fill role and fit for every lead.
+**2. New ads.** Say "we build it for you", not "I will show you how" (5 leads asked for a course). Name the owner first. Show one real automation working. 18 to 25 seconds, WhatsApp on screen by second 6.
+
+| Ad | First line | What we show |
+|---|---|---|
+| 1 Late reply | "Raat ko customer ka message aaya. Aapka reply subah gaya. Tab tak usne kahin aur se le liya." | Phone at night, then the tool replying (demo data) |
+| 2 Owner's phone | "Sir, discount dena hai? Sir, ye order ka kya karein?" | Phone buzzing, then the team asking the Brain |
+| 3 Winner in Hinglish | "Mujhe thirty minutes do. Aapke business ka ek kaam automate karke dikhaunga." | Same face shot as R4-4, then the real screen |
+| 4 Done for you | "Ye course nahi hai. Hum aapke liye bana kar dete hain." | Laptop over the shoulder, one task done live |
+| 5 Image ad | "Message raat ko aaya. Reply subah gaya." | Two chat bubbles with times, no drawing |
+
+Every ad ends: "Apne brand ka naam WhatsApp par bhejo." Only show automations we really deliver.
+**3. Ad settings (Mehul's OK needed).** Test ages 35 to 54 for R4-4. Try the goal "leads through messaging" if the account shows it, and mark good chats as Lead.
+**4. Live session for old leads.** One free 40-minute Zoom for the people already in the tracker (about 145 open). No new ad money.
+**5. Free reach.** Mehul posts the same demos on LinkedIn; one comment-a-word reel a week with something only owners need.
+**6. Price.** A small first step with a fixed rupee price; 5 leads stopped at price. Mehul decides the amount.
+
+**Rhythm:** about 5 new ads a week, ₹400 each before judging; about 1 in 20 wins, so expect 3 to 5 weeks for the next winner.
 
 ## What the numbers say (measured)
 | Creative | ₹ per 1,000 views | Watched 3 s | Link clicks | Click to chat | Chats per 1,000 views | ₹ per chat |
@@ -40,7 +64,7 @@ Cost per chat = price of 1,000 views divided by chats per 1,000 views. At ₹519
 4. The only call to action is the last 2 seconds, and it says mlabsgrowth.com, not WhatsApp. About 3% of plays reach it.
 5. V09 (22 s, Hinglish) shows the WhatsApp "START" screen from about second 16.
 
-## Four draft scripts (not approved), 20 seconds each
+## Version 1: four draft scripts (not approved), 20 seconds each
 **A. Winner in Hinglish.** "Mujhe thirty minutes do. Aapka business kaise automate hoga, live dikhaunga. / Ye dekho. Maine bola: kal ke ads ke ideas do. / Ise mera brand pata hai. Offer, customer, rules, sab. / Aapke business par bhi dikhaunga. WhatsApp par START bhejo. Free hai."
 **B. ChatGPT pain.** "ChatGPT ko roz apna business samjhate ho? / Main bhi yahi karta tha. Har naye chat mein wahi kahani. / Ab ek Business Brain hai. Ek baar bataya, ab har AI ko pata hai. / Dekhna hai? WhatsApp par BRAIN bhejo."
 **C. Owner's phone.** "Sir, discount dena hai? Sir, ye order ka kya karein? / Din bhar team mujhse hi poochti thi. / Ab wo pehle Business Brain se poochti hai. / Aapka phone bhi aise hi bajta hai? WhatsApp par START bhejo."
