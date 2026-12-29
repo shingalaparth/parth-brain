@@ -46,6 +46,7 @@ Married 5 Locker changed from 391 spend and 0 orders (17 Dec snapshot, [[2026-12
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-23-diorin-ads-report-23-dec-2026-last-30-days-meta-and-shopify|Diorin ads report 23 Dec 2026 - last 30 days, Meta and Shopify]]
 - [[locker-and-sone-jaisa-iteration-plan-10-creatives|Locker and Sone Jaisa iteration plan 10 creatives]]
 - [[mangalsutra-statics-4-plans-with-15-pinterest-designs|Mangalsutra statics 4 plans with 15 Pinterest designs]]
 <!-- /links.py -->

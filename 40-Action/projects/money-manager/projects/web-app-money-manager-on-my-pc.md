@@ -60,6 +60,12 @@ After the final move (2026-11-30): the app started, the home page and its styles
 ## Tasks
 Tasks with `project` = this note show on the business page and in the Tasks table.
 
+## Read-only check of the live database (2026-12-28)
+- Folder `E:\Tools\Money-manager` (cloned and set up that day). Its `.env` points to the **live** cloud database (Neon Postgres, Singapore). Secrets are not copied here.
+- Read-only look (SELECT inside a read-only transaction; no connection or edit by an AI before that): 4 accounts. Parth Shingala's account is a **member**, not the admin, and holds 891 live entries (727 expense, 144 income, 20 transfer, 20 May 2024 to 28 Dec 2026), the same counts as the export of that day. Last change 17:18 IST; two devices logged in (Windows Chrome, Android Chrome).
+- Only counts and times were read for the other accounts, no entries.
+- Risk: that `.env` password has full write access. Direct edits would bypass the app's sync numbers, so phones may not see them. Safer: change categories in the app, or use a read-only database login for AI work.
+
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
 - [[money-manager|Money Manager app]]

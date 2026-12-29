@@ -5,7 +5,7 @@ type: hot
 summary: What is live at MLabs right now — ads, clients, Parth's open work — read before making any MLabs video.
 status: active
 created: 2026-11-03
-updated: 2026-12-22
+updated: "2026-12-28"
 visibility: private
 ---
 Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
@@ -21,8 +21,12 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 **Style:** light worlds only, bees in every reel, one no-music MP4 per edit. Parth adds the music in CapCut. Rules: `mlabs-motion-edit` skill.
 
 ## Meta ads (measured 2026-12-22 15:43 IST)
+- **23 Dec (read 24 Dec 10:07 IST):** Rs 247 spent of 600, 5 chats, Rs 49 each; 17-23 Dec Rs 3,242, 80 chats, Rs 41. R4-4 still wins. -> [[2026-12-24-mlabs-ads-report-23-dec|report]]
 - **18 to 22 Dec:** ₹2,747.71 spent, **71 WhatsApp chats, ₹38.70 per chat**, ₹600 a day. Account `4439803522998384`. No ROAS is tracked.
 - **Best creative: R4-4 Automate in 30 minutes** (63 chats, ₹36.85). Second: V09 (84 chats lifetime, ₹39.47). R4-1, R4-2, R4-3 have too little spend to judge → [[2026-12-22-mlabs-creative-performance-18-to-22-december|full numbers]].
+- **Low cost lead ads, round 1 (2026-12-23):** 15 ad ideas in 15 styles from 42 watched competitor ads, target ₹3 per lead, all drafts ([[five-ads-plan-with-scripts-and-references|ads 1 to 5]], [[ten-more-ad-ideas-with-message-flow-and-psychology|ideas 6 to 15 with psychology and the video check list]]); next Parth makes the videos and sends them for a check; plus [[ten-static-ad-ideas-with-message-layout-and-psychology|10 static image-ad ideas]] (draft, waiting for his pick; 8 of the 11 competitors run image ads, we run none) → [[low-cost-lead-ads-round-1|project]].
+- **January content plan (2026-12-25, draft):** 30 shorts + 4 long videos, 1 to 30 January, from 133 ReStructure AI videos ([[30-day-instagram-and-youtube-plan-january-2027|plan]], [[2026-12-25-restructure-ai-topics-and-views-analysis|analysis]]). Open: it overlaps Mehul's 17-week calendar that starts 28 December; one must be chosen.
+- **Instagram @mlabsgrowth (measured 2026-12-28):** 931 followers, typical reel 2,449 plays, real-office reels do best, cartoons weakest; only 1 of 22 captions says link in bio. Goal of the account = bio link taps and booked calls; **a lead = a call booked on the website** (Parth 2026-12-28). Waiting: Insights screenshots of 5 reels → [[2026-12-28-instagram-analysis-of-mlabsgrowth-28-december|analysis]].
 - **Next creatives (draft, waiting for Parth):** [[mlabs-plan-to-lower-cost-per-whatsapp-chat|plan version 2 with 5 new ads]]; targets ₹25 per chat, ₹200 per booked audit.
 - **Lead quality since 18 Dec (lead tracker, 2026-12-22):** 63 logged, 23 positive (₹128 each), 7 audits booked and 1 proposal (₹369 each), 23 never picked up the call. Research on ₹3 per lead: [[2026-12-22-can-mlabs-get-quality-leads-at-3-research|no evidence it exists for good leads]].
 - Before: first day 18-19 Dec ₹54.55 per chat ([[2026-12-19-mlabs-ads-first-day-check-r4-reels|check]]); first run 27 Oct to 4 Nov ₹48.43.
@@ -48,6 +52,7 @@ Older version: [[99-Archive/30-Ventures/mlabs-growth/MLabs Growth hot-2026-12-19
 - **Focus (2026-12-15):** sell the Business Brain; scripts must not look like AI ads ([[2026-12-15-mlabs-content-focus-is-selling-the-business-brain|decision]]). Draft script: [[business-brain-ad-script-ask-chatgpt-who-your-customer-is|ask ChatGPT who your customer is]].
 - **R3 reel (2026-12-15):** one prompt to a normal AI and to the Business Brain, side by side; script approved 2026-12-15, v1 built (56.7 s); v2 built (50.2 s, music, bees); **v3 FINAL made with colour grade B and numbers spoken in English (50.9 s; [[2026-12-15-r3-v3-final-made-grade-b-number-lines-re-voiced|v3 note]]), waiting for his ear on the two number lines** ([[r3-business-brain-two-ai-test-reel|project]], [[r3-script-same-prompt-normal-ai-vs-business-brain|script]], [[2026-12-15-r3-v1-reel-made-files-checks-and-open-points|what was made and checked]]). Rule from it: no real business data in public scripts or on screen ([[2026-12-15-no-real-business-data-in-public-videos-or-scripts-blur-numbe|decision]]). 2026-12-17: only the final is kept, renamed `MLabs R3 - Same prompt, normal AI vs Business Brain.mp4` ([[2026-12-17-r3-keep-only-the-final-reel-remove-the-other-versions-and-gr|decision]]).
 - **R4, four reels (2026-12-17):** only reel 4's voice was good, so reels 1-3 were re-voiced from one take each and all four got a crisper, room-like sound (the four files in `Content Mlabs\R4`, renamed by topic); launched as Meta ads on 2026-12-18 ([[r4-four-business-brain-hook-reels|project]], [[2026-12-17-r4-v2-four-reels-remade|what was made]], [[2026-12-17-r4-only-reel-4-voice-was-good-redo-reels-1-to-3-like-it-with|his words]]).
+- **R5 reel, ChatGPT-competitor version (2026-12-24):** Parth gave the opening lines; face A; calm face changes; new ChatGPT-window, competitor and chat-pile opening. 43.5 s, new MehulBhai voice, music added (licence not seen); file in `Content Mlabs\R5 - MLabs brain intro`. **Waiting for Parth to watch it** ([[r5-team-intro-reel|project]], [[r5-script-three-people-two-parths-team-intro|script]], [[2026-12-24-r5-new-opening-script-and-calm-face-changes|decision]]). Second version with the 2027 hook H2 made the same day ([[2026-12-24-r5-variation-uses-hook-h2-the-2027-competitor-line|decision]]).
 - **Competitors to study (2026-12-22):** 11 good picks, 26 scrapped for good, 13 not marked ([[2026-12-22-mlabs-competitors-keep-11-good-and-scrap-26|decision]], [[mlabs-competitor-review-good-and-scrap-list|list]]). Purpose: a new MLabs ad creative.
 - **ChatGPT overview (2026-12-15):** paste [[mlabs-business-overview-for-chatgpt|the plain business overview]], no names, no writing instructions ([[2026-12-15-mlabs-chatgpt-overview-is-plain-business-facts-with-no-names|decision]]).
 

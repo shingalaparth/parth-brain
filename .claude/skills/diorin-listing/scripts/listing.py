@@ -21,6 +21,7 @@ Order: unzip, storelist, dupcheck, build, upload, vars, (create drafts), outputs
 Needs Python 3, ffmpeg and curl. No other packages.
 """
 import csv, hashlib, json, math, os, re, shutil, subprocess, sys, urllib.request, zipfile
+from concurrent.futures import ThreadPoolExecutor
 
 CDN = "https://cdn.shopify.com/s/files/1/0856/3792/3173/files/"
 STAGE_HOST = "https://shopify-staged-uploads.storage.googleapis.com/"
@@ -366,8 +367,8 @@ def upload(response_file, work):
     names = [t["resourceUrl"].rsplit("/", 1)[1] for t in data["stagedTargets"]]
     if sorted(names) != sorted(paths):
         stop("staged upload names do not match the batch photos")
-    urls = {}
-    for name, t in zip(names, data["stagedTargets"]):
+    def send(pair):
+        name, t = pair
         if t["url"] != STAGE_HOST:
             stop(f"unexpected upload address {t['url']}")
         cmd = ["curl", "-sS", "-o", os.devnull, "-w", "%{http_code}"]
@@ -375,9 +376,14 @@ def upload(response_file, work):
             cmd += ["--form-string", f"{p['name']}={p['value']}"]
         cmd += ["-F", f"file=@{paths[name].replace(os.sep, '/')};type=image/jpeg", t["url"]]
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
-        if r.stdout.strip() != "201":
-            stop(f"upload failed for {name}: {r.stdout} {r.stderr}")
-        urls[name] = t["resourceUrl"]
+        return name, t["resourceUrl"], r.stdout.strip(), r.stderr
+
+    urls = {}
+    with ThreadPoolExecutor(4) as pool:  # four uploads at a time
+        for name, url, code, err in pool.map(send, zip(names, data["stagedTargets"])):
+            if code != "201":
+                stop(f"upload failed for {name}: {code} {err}")
+            urls[name] = url
     save(os.path.join(work, "staged.json"), urls)
     print("uploaded", len(urls))
 

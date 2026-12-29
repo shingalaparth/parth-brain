@@ -68,3 +68,9 @@ Comment-a-word reels can bring volume ([Air](https://www.creatorbuzz.com/case-st
 
 ## Not seen
 Reddit pages (blocked), audited cases, Indian tests of age or area on lead quality, the spoken words in competitor videos, our WhatsApp inbox itself.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[low-cost-lead-ads-round-1|Low cost lead ads round 1]]
+- [[ten-more-ad-ideas-with-message-flow-and-psychology|Ten more ad ideas with message, flow and psychology]]
+<!-- /links.py -->

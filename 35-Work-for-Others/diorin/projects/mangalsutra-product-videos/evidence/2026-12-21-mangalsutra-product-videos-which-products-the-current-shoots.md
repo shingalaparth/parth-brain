@@ -2,12 +2,12 @@
 id: c5403e5e-a0fd-4f43-97c2-11b0118cd5dc
 title: "Mangalsutra product videos - which products the current shoots cover"
 type: evidence
-summary: "2026-12-21: 46 live products described (pendant, bead layout) and matched to clips; 7 ready, 7 thin, 5 near, 27 need a shoot"
+summary: "2026-12-21 clip check of 46 live products; corrected 2026-12-23 (Narayani was wrong) and replaced by the 23 December plan with new clips"
 area: diorin
 up: "[[Mangalsutra product videos evidence|Mangalsutra product videos evidence]]"
 status: active
 created: "2026-12-21"
-updated: "2026-12-21"
+updated: "2026-12-23"
 visibility: private
 ---
 Up: [[Mangalsutra product videos evidence|Mangalsutra product videos evidence]]
@@ -17,6 +17,9 @@ Up: [[Mangalsutra product videos evidence|Mangalsutra product videos evidence]]
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
 **Status 2026-12-21:** done and sent to Parth. HTML: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\Diorin-Mangalsutra-Pending-Videos.html` (old copy beside it, `...-before-21-Dec-cleanup.html`).
+
+> **Correction 2026-12-23 (measured):** **Narayani was wrongly marked READY.** The clips 6th 2026, 2027, 2059, 2061, 2062, 2078 and T5 3190, 3245, 3246, 3248 show **Mahagauri** (its name is readable on a phone screen in T5 3245; Mahagauri already has a video). Narayani has no clip. Also: 6th 2077 is Bhagavati, not Gajalakshmi. With the new clips the counts changed: 32 make now, 4 to confirm, 3 weak, 7 to shoot. Current list: [[mangalsutra-product-videos-plan-23-december]].
+> Older version: [[99-Archive/35-Work-for-Others/diorin/projects/mangalsutra-product-videos/evidence/2026-12-21-mangalsutra-product-videos-which-products-the-current-shoots-2026-12-23|2026-12-23]]
 
 ## Method (seen, not guessed)
 - Status read from Shopify (Diorin store, 2026-12-21): of the 75 products in the old HTML, 29 are DRAFT and 46 are ACTIVE. The 7 newest (118-124) are active but not on the website, so their photos came from Shopify admin.
@@ -69,7 +72,7 @@ Make now: 7; with slow motion or a top-up, 7 more (14). Shoot again: 27, plus 5 
 | 63 | Valli | many (~10/side) | Triple flower | CARD ONLY | T6 3115, 3117, 3122, 3124, 3126, 3127 | about 34 s |
 | 64 | Maheshwari | few (~1/side) | Three squares with bead fringe | NEEDS SHOOT | - | - |
 | 65 | Bhagirathi | few (~2/side) | Wave drop with stones | THIN | T6 3061 | 2.9 s |
-| 66 | Narayani | few (~2/side) | Infinity bow with drop stone | READY | 6th 2026, 2027, 2059, 2061, 2062, 2078 | about 25 s |
+| 66 | Narayani | few (~2/side) | Infinity bow with drop stone | NEEDS SHOOT (corrected 2026-12-23) | - (those clips are Mahagauri) | - |
 | 68 | Shankari | many (~11/side) | Pave triangle V | NEEDS SHOOT | - | - |
 | 69 | Nitya | many (~10/side) | Infinity with two black stones | NEEDS SHOOT | - | - |
 | 70 | Sindhu | few (~2/side) | Pear drop V | NEAR | 6th 2024, 2025, 2049, 2050, 2051 | about 20 s |
@@ -97,7 +100,16 @@ Parth asked to check every clip against every mangalsutra, any shot type allowed
 - Unsure list (last section of the HTML): near matches for 13 products and 76 clips where the pendant could not be read.
 - Not seen: clips judged "none" were judged from 2 frames each, so a design shown only briefly could be missed.
 
+## Second search for the 10 products without a video (2026-12-23, night)
+Parth thought the 10 "ready" ones of 21 December plus the new shoot cover everything. Checked: no new files in `E:\tmp\New folder` (same 192 clips, 7 photos); group clips 4042, 4043, 4053, 4054, 4072 to 4075 hold none of them; all 76 "unsure" older clips opened at full quality; all 26 Track 6 clips read second by second; 20 "other design" clips looked at again.
+- **Gomati found:** Track 6 IMG_3087, worn on the neck, same pendant and many beads; the hand covers it at first, so it is clear for only about half a second at the end. Too short for a video. My earlier "no clip in any folder" was wrong for Gomati.
+- **Shivakami:** 6th 2201 to 2208 also show it hanging from the hand, very small and not sharp.
+- **Still nothing:** Gajalakshmi, Sharada, Narayani, Sindhu, Kirti, Dhriti.
+- Of the 10 "ready" ones, 6 are made (Shivani, Annapurna, Yamuna, Sharvani, Jagadamba, Vishalakshi); Shivakami, Vrinda, Kamala have weak clips; Narayani was a wrong match. The new shoot holds 31 different products.
+- Madhavi also has a short neck clip (Track 6 IMG_3060), not used in its video.
+
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[mangalsutra-product-videos|Mangalsutra product videos]]
 - [[2026-12-21-mangalsutra-product-videos-all-29-drafts-out-near-matches-co|Mangalsutra product videos: all 29 drafts out, near matches count as reshoot]]
 <!-- /links.py -->

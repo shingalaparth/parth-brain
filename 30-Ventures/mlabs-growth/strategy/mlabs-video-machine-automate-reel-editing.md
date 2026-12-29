@@ -59,5 +59,6 @@ Reading (interpretation): picture building is close to repeatable; **voice and t
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-28-the-musk-method-one-bottleneck-a-week-nicolas-ibarra|The Musk Method: one bottleneck a week (Nicolas Ibarra)]]
 - [[2026-12-17-what-i-can-automate-from-my-past-work|What I can automate from my past work]]
 <!-- /links.py -->

@@ -5,12 +5,33 @@ type: hot
 summary: "What is live at Diorin — video batches, offers, registry, Meta relaunch facts, lessons; read before any Diorin video."
 status: active
 created: 2026-10-13
-updated: 2026-12-22
+updated: "2026-12-24"
 visibility: private
 ---
 Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
+
+## Ring listing R-01 to R-06 (2026-12-24, plan ready, nothing created)
+Waiting for Parth: price, stock, gold or silver, specs. -> [[ring-listing-plan-r-01-to-r-06]]
+
+## Ads, 24 Dec until 18:50
+Best day of the last 7 so far: Meta ROAS 3.16, store 3.07, 28 live orders (all payment pending). New Sales Campaign stopped at 15:00: its product set is empty. M4 cap Rs 42.7k left, about 5 days. -> [[2026-12-24-diorin-ads-today-24-dec-until-18-50|report]]
+
+## Ads, 23 Dec (read 24 Dec)
+Store ROAS 1.06 (Meta 1.21), under breakeven about 2.0; 15 orders, 2 cancelled; M4 cap Rs 47k left, about 5 days. -> [[2026-12-24-diorin-ads-report-23-dec-day-and-week|report]]
+
+## Ads report (2026-12-23, read only)
+Meta, 23 Nov-22 Dec: Rs 94,496 spent, Meta ROAS 1.17 (store sales / spend 1.27), breakeven about 2.0 (reported). Married 5 Locker is the only clear winner (ROAS 2.4); Sone Jaisa strong in the last 7 days. M4 cap has about 7 days left. -> [[2026-12-23-diorin-ads-report-23-dec-2026-last-30-days-meta-and-shopify|Ads report 23 Dec]]
+
+## Customer review videos (2026-12-24: 3 videos done, 18 stories in the old simple layout wait for Parth's look, not posted)
+3 videos in `Review video of diorin\FINAL\`, 18 stories in `Story photos\`. Next: his review, then he posts. -> [[customer-review-videos]]
+
+## Influencer batch 3: Poornima and Suhani (2026-12-23, edited, waiting for Parth's review)
+Not posted. The song on Suhani is a commercial one (ads can be muted): a no-music copy exists. -> [[2026-12-23-influencer-batch-3-plan-poornima-and-suhani]]
+
+## Store: influencer + Mallobika images on products (2026-12-23, live on 373 of 375)
+Last two gallery images; the 2 box products are held (one photo only). Theme change so they are the very last: paused by Parth 2026-12-23, nothing changed on the site. -> [[2026-12-23-influencer-and-brand-face-images-added-to-373-products]]
 
 ## 6 new married videos (2026-12-22: version 3 is FINAL: his exact script words, new clips in 1, 2, 5, 6, AI marks zoomed out (all six re-rendered and checked 2026-12-22 20:10); open: trim video 3, "2 din" line in video 6)
 3 Locker + 3 Sone Jaisa in `FINAL\Married iteration variations\` (Avatar 1,2 job folder); not posted, not in Meta. -> [[2026-12-22-married-iteration-1-to-6-videos-locker-and-sone-jaisa]]
@@ -18,8 +39,8 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 ## Static ads: Locker and Sone Jaisa (2026-12-22: all 4 approved and in the `FINAL` folder with new names (Mangalsutra 1 to 4); before running: check whose design the hearts photo is)
 Not posted, not in Meta. -> [[2026-12-22-mangalsutra-statics-round-2-buy-1-get-1-free]]
 
-## Mangalsutra product videos (2026-12-21, coverage checked, no video made)
-46 live products vs all 399 raw clips (full check): 10 ready, 5 thin, 31 need a shoot; HTML in `Ai edits\Web-videos\`. -> [[2026-12-21-mangalsutra-product-videos-which-products-the-current-shoots]]
+## Mangalsutra product videos (PAUSED by Parth 2026-12-24: 14 approved but off the website since 2026-12-25, 32 products to shoot)
+**Continue from [[mangalsutra-product-videos|the project page]]** (status, his rules, files, next step). 19 of the 33 videos put live today are not good enough and are shot again (taken off the website 24 December on his word), plus 13 without a video. Next: Parth sends the 32-product shoot PDF, then gives the new clips: [[2026-12-24-make-the-last-13-mangalsutra-videos-after-the-new-shoot|task]]. Keep `E:\tmp\New folder`.
 
 ## Static ads: earrings and hard bracelets (2026-12-19, six made, waiting for review)
 Outfit girl 3 earrings + salary girl 3 cuffs. -> [[2026-12-19-earring-and-bracelet-statics-round-1-six-images-made]]
@@ -40,11 +61,10 @@ Five influencer mangalsutra videos watched; per-video edit plan saved, nothing e
 ## Video editing workflow (2026-12-14)
 Use the updated `diorin-video-editing` skill for every Diorin video: `new_job.sh` intake, one 10 s sample, then all; sound changes without re-render.
 
-## Product listing 118-124 (2026-12-14; Active since 2026-12-15 12:14 IST, not on diorin.com)
-- 7 new mangalsutras on diorin.com (₹699, stock 25) were created as drafts; someone set them **Active** on 2026-12-15 (Meta and Copilot channels only, not the website); CSV, SKU photo folders and image-to-SKU map are in `D:\Downloads\6764931865604946361\Listing\`. Zip 3 was already live as 024. Next SKU after this: 125. How to repeat: skill `diorin-listing`. → [[2026-12-14-mangalsutra-listing-batch-118-124-7-drafts-csv-image-to-sku|record]]
-
-## Sanskruti copy of SKU 107-124 (2026-12-15, files ready, not created yet)
-- Sanskruti by Diorin lacks all 18 (11 from 28 Nov, 7 from 14 Dec). CSVs, image map and a message for the other AI are in `D:\Downloads\6764931865604946361\Listing\Sanskruti\`; drafts, goddess names, ₹699 / MRP ₹1,099, stock 25. Skill: `references/sanskruti.md`. → [[2026-12-15-sanskruti-by-diorin-copy-sku-107-124-goddess-names-drafts-69|decision]]
+## Mangalsutra listings (read 2026-12-28 12:54)
+- **diorin.com:** 118-124 are on the website now (public store data). 107-115 and 117 too, except 110; 116 not shown. Was: Active but not on the website (2026-12-15). Zip 3 was already live as 024. → [[2026-12-14-mangalsutra-listing-batch-118-124-7-drafts-csv-image-to-sku|record]]
+- **Sanskruti:** all 18 (107-124) were created on 2026-12-15 13:21 IST by the other AI: 17 Active, 116 Draft, ₹699 / ₹1,099, stock 75 (older pieces also 75), 4 photos, in the Mangalsutra collection, **not published to the website** yet. Text and photo order not compared. Was: files ready, not created (2026-12-15). → [[2026-12-15-sanskruti-by-diorin-copy-sku-107-124-goddess-names-drafts-69|decision]]
+- **Next batch (2026-12-28):** 9 drafts made on Diorin (126-128, R-01 to R-06), not published. Open: the `ashvini` draft (079) holds design 125 with the wrong description. → [[listing-plan-for-10-new-products-125-128-and-r-01-to-r-06]]
 
 ## Meta upload (2026-12-12, not uploaded yet)
 - 13 videos (Avatar 3 ×3, Avatar 4 ×3, Avatar 5 ×4, Diorin 2 making, Married 4-5) staged in the local **Diorin Meta Uploader** (`D:\Diorin Meta Uploader`, localhost:8768, `Meta-Uploads\`) for Diorin `25809647898640333` only. Meta's upload tool is still being rolled out, so nothing is in Meta yet. → [[2026-12-12-diorin-meta-uploader-local-page|record]]
@@ -107,3 +127,8 @@ ew\brand words check.mp3`). The first 4 videos of 11 Dec moved to `_old versions
 - Every video gets its own Mixkit track (38 downloaded, 37 used).
 - **Voiceover (2026-12-03, cost ~5 h):** ElevenLabs reads "18K" and even "eighteen" as Hindi "aathara" and the brand as "Daai-orin". Spell them "ay-teen karat" and "Dee-orin" in the spoken text (captions keep 18K / DIORIN). Make one short test clip of every brand word and number, let Parth pick by ear, then the full takes; send him the brand/number parts before any render. Whisper cannot judge pronunciation and can translate Hindi: use ElevenLabs word times.
 - **Avatar videos:** avatar face at 0 s in every video; no smile on a problem line; no brand box under the offer; no phone screen showing "2 Lakh+" or a sale timer; run `plan_report.py` (no overlapping clip reuse) and look at every changed shot BEFORE rendering. Render with `build_all.sh` then `render_fast.sh` (2 workers, ~4.5 min per video). → [[35-Work-for-Others/diorin/projects/avatar-1-2-married-and-burned/execution/2026-12-03-avatar-creatives-6-diorin-videos-married-x3-burned-once-x3|record]]
+
+## Product shoot music 2026-12-24
+33 new copies in `Web-videos\3 Final\Product shoot - Zeraki music`; local Zeraki source soundtracks applied; originals kept, not uploaded. [[2026-12-24-product-shoot-videos-music-replaced-from-supplied-zeraki-vid]].
+
+2026-12-24: music changed again for 056 Dhanalakshmi, 111 Madhavi and 123 Shashvati, in the current `Web-videos\3 Final` folder; previous copies backed up. [[2026-12-24-change-music-for-dhanalakshmi-madhavi-and-shashvati-product]].

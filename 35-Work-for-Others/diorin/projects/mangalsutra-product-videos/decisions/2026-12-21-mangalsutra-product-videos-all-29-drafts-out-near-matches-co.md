@@ -27,3 +27,9 @@ Result: [[2026-12-21-mangalsutra-product-videos-which-products-the-current-shoot
 
 ## Check later
 Parth's review of the HTML and of the 7 ready videos.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[mangalsutra-product-videos-plan-23-december|Mangalsutra product videos plan 23 December]]
+- [[2026-12-23-mangalsutra-product-videos-a-different-love-and-wedding-inst|Mangalsutra product videos: a different love and wedding instrumental in each, max 10 seconds]]
+<!-- /links.py -->

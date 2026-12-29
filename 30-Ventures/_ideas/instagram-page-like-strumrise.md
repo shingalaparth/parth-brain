@@ -14,7 +14,7 @@ next_test: "Study @strumrise reels (after Parth's yes) and write what 'this type
 up: "[[30-Ventures/_ideas/Ideas|Business ideas]]"
 status: active
 created: "2026-12-21"
-updated: "2026-12-21"
+updated: "2026-12-27"
 visibility: private
 ---
 Up: [[30-Ventures/_ideas/Ideas|Business ideas]]
@@ -39,3 +39,4 @@ Parth asked to be reminded on **Sunday 2026-12-27** if he forgets: a task [[2026
 | Date | What happened | Result |
 |---|---|---|
 | 2026-12-21 | Parth shared the @strumrise reels link and said it is his idea; saved here | Reminder set for Sunday 2026-12-27 |
+| 2026-12-27 | Sunday reminder run | reminded (in the session message; phone push not sent, Remote Control inactive) |

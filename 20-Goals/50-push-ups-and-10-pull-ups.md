@@ -100,3 +100,8 @@ My hand hurt in a chest exercise on [[2026-11-30]]. Stop on pain and get it chec
 
 ## Still needed
 Body weight, height, age, waist, and whether I eat eggs or chicken.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[10-things-i-want-in-2027|10 things I want in 2027]]
+<!-- /links.py -->

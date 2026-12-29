@@ -30,3 +30,8 @@ Plan: [[2026-12-18-influencer-videos-16-dec-what-to-edit-in-each|Influencer vide
 
 ## Check later
 His review of the first sample.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-23-influencer-batch-3-plan-poornima-and-suhani|Influencer batch 3 plan Poornima and Suhani]]
+<!-- /links.py -->

@@ -45,6 +45,8 @@ Spend and results of any competitor; ads that are paused or ended; competitor re
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-28-pardewale-competitor-ads-analysis-and-next-campaign-creative|Pardewale competitor ads analysis and next campaign creatives 2026-12-28]]
+- [[2026-12-28-pardewale-competitor-ads-saved-2026-12-28|Pardewale competitor ads saved 2026-12-28]]
 - [[pardewale-final-report|Pardewale final report]]
 - [[pardewale-research-summary-and-key-points|Pardewale research summary and key points]]
 - [[2026-12-18-pardewale-top-10-competitors-video-creatives-seen-2026-12-18|Pardewale top 10 competitors: video creatives seen 2026-12-18]]

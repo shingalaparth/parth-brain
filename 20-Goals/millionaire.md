@@ -43,5 +43,6 @@ Progress is tracked in [[20-Goals/money-scoreboard|the money scoreboard]].
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[10-things-i-want-in-2027|10 things I want in 2027]]
 - [[profile|Profile — Parth Shingala]]
 <!-- /links.py -->

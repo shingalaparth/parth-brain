@@ -57,3 +57,7 @@ Each one happened, was found in the team's records, or would break something. La
 | 29 | New SKUs are not added to the team stock sheet by this skill | tell Parth to have them added |
 | 31 | `switch-shop` revokes the Diorin sign-in. Parth must reconnect the Shopify connector in Settings and pick the store; until then Claude has no Diorin access (happened 2026-12-15) | do not switch unless Parth wants it; for Sanskruti prefer CSV + message for the AI that already has access (`references/sanskruti.md`) |
 | 30 | Anyone can switch a draft to Active. On 2026-12-15 all 7 drafts were set Active at 12:14 IST by someone else (measured). Active alone sends a product to the Meta and Copilot channels (automatic), but not to the Online Store | read the status again before every report; tell Parth at once if it changed |
+
+**2026-12-28, corrected by Parth:** a "listing update" means the newest products too. Before answering, look in `D:\Downloads\diorin\` and the listing and ring projects for a waiting batch, not only the last one created.
+
+- **2026-12-28:** before creating, compare the new photos with the target store's OWN drafts, not only SKU and name search: a draft can reuse an old SKU and old text (`ashvini`, Mangalsutra_079, held new design 125's photos with a heart-and-bow description). Also read a matching draft's text against its photos.

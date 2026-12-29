@@ -46,5 +46,6 @@ Imagine what this AI Brain could do for your entire business.
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[r4-script-4-short-ad-version-thirty-seconds|R4 script 4 short ad version, thirty seconds]]
 - [[2026-12-17-r4-v1-four-reels-made-files-checks-and-open-points|R4 v1: four reels made, files, checks and open points]]
 <!-- /links.py -->

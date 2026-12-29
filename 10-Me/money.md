@@ -6,7 +6,7 @@ summary: "Parth's personal money: income, spending, who owes him, patterns, numb
 area: me
 status: active
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-28
 visibility: private
 ---
 Up: [[10-Me/Me|Me]]
@@ -15,6 +15,28 @@ Up: [[10-Me/Me|Me]]
 
 > **Private. Never share, send or publish anything from this note or its sources.** Rule: [[40-Action/decisions/2026-11-24-money-data-stays-private|Money data stays private]].
 > The raw files, the full report (`Money report 2026-11-24.html`) and the Ashish workbook are in `D:\App data\Money\`, outside the brain on purpose.
+
+## Review 2026-12-28 (app only; newer than the November numbers below)
+Measured from the live app, 1 Jun to 28 Dec 2026. The bank statement was not checked again.
+- **Earned ₹1,76,570** (about ₹25,200 a month): Diorin ₹82,600, Mehul bhai / Trivara ₹90,000, editing and small work ₹3,970. 98% comes from two sources.
+- **Spent ₹87,072** (about ₹12,400 a month): Food 23%, Shopping 18%, Home 12%, Bike 11%, Health 10%, Entertainment 8%, Bills 8%, the rest 10%. ₹27,653 of it was yearly or one-time (gym, recharges, home, documents, convocation, ticket); the regular part is about ₹8,500 a month.
+- **Kept about ₹78,400 (44%)** after spending and lending. December so far is the lowest spending month since July: ₹5,658, with no shopping.
+- **Friends' food** (Trit + Soljari) is 61% of all food money. Weekend share 45%. Payments under ₹200: about 18 a month.
+- **Lending:** ₹35,340 given, ₹26,020 back since June; ₹18,930 open.
+- **Have:** ₹69,726 in SBI, wallet and cash; ₹14,578 in the MLabs AU account. **Owe:** ₹26,000 to Bhautik fuva (no repayment found in the app).
+- **Cover:** ₹69,726 is about 5.6 months of spending; after paying fuva, 3.5 months.
+- **Unknown:** about ₹9,150 of the ₹21,000 put into Groww in 2024; whose money the MLabs account is.
+Older version: [[99-Archive/10-Me/money-2026-12-28|before 2026-12-28]].
+
+## Final verdict 2026-12-28 (from the cleaned app data; ideas are the AI's, not decided)
+- **Main finding (measured):** since June, 10 payments of ₹2,000 or more are 40% of all spending (₹34,952); 123 payments under ₹200 are only 13%. Without the big ones, a month costs about ₹7,400.
+- **Income (measured):** fell from ₹32,000-34,300 (Jun, Jul) to a steady ₹22,000. Spending is 4.5 times the level before June.
+- **Family about ₹20,500, friends' food ₹12,195** in the same 7 months.
+- **Interpretation:** the spending is healthy; the limit is income. At ₹22,000 income and today's average spending about ₹9,600 a month is left; an extra ₹10,000 of income does more than any cut.
+- **Year view (app):** 2024 (from 20 May) earned ₹1,000, spent ₹8,069 · 2025 earned ₹28,840, spent ₹42,425 · 2026 (to 28 Dec) earned ₹1,86,632, spent ₹1,00,856. For 2023 only month-end bank balances exist (₹490 to ₹20,916); the statement PDFs are not on the PC.
+- **Each year in one line (checked: every year's flows add up to the year-end balance):** 2023, student, SBI opened 21 Apr with ₹4,000, balance ₹490 to ₹20,916, spending not known · 2024 (app from 20 May) ₹1,009 a month, ₹21,000 into Groww and ₹11,847 back, year-end ₹2,435 · 2025 ₹3,535 a month, editing income, food 49%, year-end ₹890 · 2026 ₹2,757 a month until May, ₹12,439 since June, on 28 Dec ₹84,305 with the MLabs account.
+- **To complete 2023 and early 2024:** the SBI statement PDF from April 2023 (searched all drives on 2026-12-28, not found).
+- **Proposed split of ₹22,000 (not decided):** save ₹8,000 · yearly costs ₹2,000 · monthly life ₹10,000 · lending at most ₹2,000.
 
 ## Where the numbers come from
 - **SBI account** (the only bank account): full history 21 Apr 2023 – 24 Nov 2026. Every statement matches SBI's own summary — measured.
@@ -113,5 +135,6 @@ Proposed by the AI on 2026-11-24. A rule here becomes real only when Parth makes
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[money-categories|Money categories]]
 - [[profile|Profile — Parth Shingala]]
 <!-- /links.py -->

@@ -58,6 +58,7 @@ Caption check: Shivani's "choose your design" (13.2-14.8 s) sits over the white 
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-23-influencer-batch-3-plan-poornima-and-suhani|Influencer batch 3 plan Poornima and Suhani]]
 - [[2026-12-18-influencer-captions-option-1-bold-white-dark-outline-gold-ke|Influencer captions: Option 1 (bold white, dark outline, gold key word)]]
 - [[2026-12-18-influencer-video-edit-rules-first-4-s-clean-same-design-b-ro|Influencer video edit rules: first 4 s clean, same-design b-roll, simple captions, audio untouched]]
 <!-- /links.py -->

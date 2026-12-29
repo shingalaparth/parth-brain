@@ -16,10 +16,10 @@ Up: [[35-Work-for-Others/samaj-seva/Samaj Seva|Samaj Seva]]
 - **[[35-Work-for-Others/samaj-seva/friends/rumit-dihora/projects/rumit-dihora-portfolio-website/rumit-dihora-portfolio-website|Rumit Dihora portfolio website]]** for friend [[15-People/rumit-dihora|Rumit]]: live at https://rumit-portfolio.vercel.app (2026-12-13). Rumit's two review rounds (including the redesigned About) are published.
 
 ## My open work
-- Rumit portfolio: send Rumit the change list to confirm.
+- Rumit portfolio: paused 2026-12-23, nothing to do until Rumit replies.
 
 ## Waiting on others
-- Rumit: their OK on the changes, their videos and any real client feedback.
+- Rumit: videos from other clients, real client messages, original files of Utsav's top reels.
 
 ## Unknown (do not invent)
 - Other free jobs done before 2026-12-04 are not recorded yet.

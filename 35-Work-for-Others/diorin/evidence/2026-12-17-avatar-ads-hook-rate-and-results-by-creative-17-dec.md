@@ -92,6 +92,7 @@ Earlier snapshot: [[2026-12-09-avatar-ads-meta-results|9 Dec results]].
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-23-diorin-ads-report-23-dec-2026-last-30-days-meta-and-shopify|Diorin ads report 23 Dec 2026 - last 30 days, Meta and Shopify]]
 - [[2026-12-21-diorin-meta-results-last-week-14-20-dec-and-new-campaigns|Diorin Meta results last week 14-20 Dec and new campaigns]]
 - [[locker-and-sone-jaisa-iteration-plan-10-creatives|Locker and Sone Jaisa iteration plan 10 creatives]]
 - [[static-ad-prompt-mangalsutra-burned-once|Static ad prompt - mangalsutra - burned once]]

@@ -25,3 +25,9 @@ Up: [[MLabs Growth decisions|MLabs Growth decisions]]
 - **Open doubt:** 13 were not marked (GAS Marketing Automation, Imperium Global Media, Strataigize, JV Vibe, Kelso Digital, FrenchFry.ai, Lead Pro 24/7, AI Marketing for Business Owners, Auden AI, Emriel, Grexa.AI, ClearVue, Aletto AI). They sit in their own section on the page until he decides.
 
 Final page: `30-Ventures/mlabs-growth/evidence/2026-12-21-mlabs-similar-advertisers-report.html`. Full audit of the 50: [[2026-12-21-30-more-ai-automation-and-marketing-advertisers-and-the-10-c]]; old page kept in `99-Archive/30-Ventures/mlabs-growth/evidence/`.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-23-what-42-competitor-ads-show|What 42 competitor ads show]]
+- [[2026-12-23-what-the-image-ads-of-the-11-competitors-show|What the image ads of the 11 competitors show]]
+<!-- /links.py -->

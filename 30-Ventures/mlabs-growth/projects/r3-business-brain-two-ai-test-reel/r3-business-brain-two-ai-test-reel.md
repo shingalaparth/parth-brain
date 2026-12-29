@@ -43,6 +43,7 @@ views:
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[30-day-instagram-and-youtube-plan-january-2027|30 day Instagram and YouTube plan January 2027]]
 - [[mlabs-video-machine-automate-reel-editing|MLabs video machine - automate reel editing]]
 - [[r3-script-same-prompt-normal-ai-vs-business-brain|R3 script - same prompt, normal AI vs Business Brain]]
 <!-- /links.py -->

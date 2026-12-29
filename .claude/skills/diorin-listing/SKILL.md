@@ -113,3 +113,7 @@ mutation($collection:CollectionUpdateInput){ collectionUpdate(collection:$collec
 **Parth's answers on 2026-12-14** (ask again each batch): ₹699, MRP ₹1,099, stock 25, drafts, specs "To confirm".
 
 Older version (2026-12-14): `99-Archive/skills/diorin-listing-2026-12-15/`.
+
+Loose photo folders, or rings and mangalsutras together: `scripts/mixed.py build <items.json> <work>` (example `D:\Downloads\diorin\listing-items.json`), then `listing.py upload`, `mixed.py vars`, one productSet call, add to the Mangalsutra and Ring (`gid://shopify/Collection/475542061413`) collections.
+After the drafts exist: `mixed.py finish <products.json> <live.json>` puts the photo links in the CSV and writes the Sanskruti CSV and message.
+For the team (other platforms): `listing.py platform-images <work>`, look at the crops, then `mixed.py team <products.json> <live.json>`.

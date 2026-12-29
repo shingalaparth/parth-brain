@@ -22,6 +22,7 @@ Facts about Parth only. Business facts belong in `30-Ventures/` (my ventures) or
 | [[10-Me/patterns/Patterns\|Patterns]] | My stories, rackets, filters and identity patterns (Landmark), one note each, counted from the journal; plus my [[10-Me/patterns/identity-map\|identity map]] |
 | [[10-Me/money\|Money]] | Income, spending, who owes me, patterns, the monthly money check (private, never shared) |
 | [[10-Me/health-and-gym\|Health and gym]] | Gym log analysis, push-ups, weekly sets, research and next steps (private) |
+| [[10-Me/money-categories\|Money categories]] | How messy the Money Manager categories are and 6 structure ideas (private) |
 | [[10-Me/journal/Journal\|Journal]] | One entry per day, by year and month (`journal/YYYY/YYYY-MM/YYYY-MM-DD.md`) |
 
 **Life areas** (health, personal money, relationships, habits, career) get a note each once Parth gives the information. Set so far: [[10-Me/money|Money]] (2026-11-24), [[10-Me/health-and-gym|Health and gym]] (2026-12-14).

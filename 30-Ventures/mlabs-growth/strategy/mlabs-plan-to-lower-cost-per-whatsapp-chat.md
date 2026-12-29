@@ -77,3 +77,8 @@ Keep R4-4 and V09 running. About ₹400 per new ad before judging (roughly 10 ch
 
 ## Learning used
 - 2026-12-22: [[lesson-2-concepts-iterations|Lesson 2 - Concepts and iterations]], parts P2, P7, P10 (Iterate only a proven concept: change what is emphasised, not how the ad works; Iteration by offer (incentive, bonus, risk reversal, framing); Winner loop: launch a few ads, make about five like the winners, then add more). Iterate only the proven R4-4 idea, change the offer in script D, make several versions of the winner Log: [[MLabs Growth learning used|MLabs Growth learning used]]
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[low-cost-lead-ads-round-1|Low cost lead ads round 1]]
+<!-- /links.py -->

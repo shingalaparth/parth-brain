@@ -65,3 +65,9 @@ Still open
 ```
 
 Older version (script-writer brief, dropped): [[99-Archive/30-Ventures/mlabs-growth/strategy/mlabs-brief-for-script-writing-in-chatgpt-dropped-2026-12-15|2026-12-15]]
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[r5-script-three-people-two-parths-team-intro|R5 script - ChatGPT and your competitor]]
+- [[whatsapp-message-what-mlabs-does-and-automates|WhatsApp message what MLabs does and automates]]
+<!-- /links.py -->

@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: 2026-11-27
-updated: 2026-12-19
+updated: 2026-12-23
 visibility: private
 ---
 Up: [[60-Learning/courses/sam-piliero/creative-overhaul/Creative Overhaul|Creative Overhaul]]
@@ -86,3 +86,5 @@ Rows are added by `learning.py use`. An empty table means not used yet.
 | 2026-12-09 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P2 | [[35-Work-for-Others/diorin/projects/avatar-1-2-married-and-burned/evidence/2026-12-09-avatar-ads-meta-results\|Avatar ads Meta results]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 | 2026-12-15 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P1, P4 | [[30-Ventures/mlabs-growth/scripts/business-brain-ad-script-ask-chatgpt-who-your-customer-is\|Business Brain ad script - ask ChatGPT who your customer is]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 | 2026-12-19 | [[30-Ventures/mlabs-growth/clients/pardewale/Pardewale\|Pardewale]] | P1 | [[30-Ventures/mlabs-growth/clients/pardewale/projects/pardewale-round-2-videos/execution/2026-12-19-pardewale-round-2-final-videos-2026-12-19\|Pardewale round 2 final videos 2026-12-19]] | [[30-Ventures/mlabs-growth/clients/pardewale/Pardewale learning used\|log]] |
+| 2026-12-23 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P2, P5 | [[30-Ventures/mlabs-growth/projects/low-cost-lead-ads-round-1/strategy/five-ads-plan-with-scripts-and-references\|Five ads plan with scripts and references]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-12-23 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P3 | [[30-Ventures/mlabs-growth/projects/low-cost-lead-ads-round-1/strategy/ten-more-ad-ideas-with-message-flow-and-psychology\|Ten more ad ideas with message, flow and psychology]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |

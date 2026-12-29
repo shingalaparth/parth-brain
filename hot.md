@@ -5,7 +5,7 @@ type: hot
 summary: What is live right now across all businesses, what is overdue, and what is still unknown.
 status: active
 created: 2026-10-13
-updated: 2026-12-21
+updated: "2026-12-26"
 visibility: private
 ---
 # Hot — what is live now
@@ -17,6 +17,9 @@ visibility: private
 **My job now (owner-confirmed 2026-11-27):** creatives in all three live businesses: Diorin, MLabs Growth and HiveBundles. That means ad videos, static creatives, scripts, reels, and social pages (Instagram, Facebook, YouTube).
 
 **Malware cleanup (2026-12-21, owner-confirmed):** hidden injected code was removed from 14 GitHub repos and 12 local repos, history included; none found in the brain. Still open: change keys, second PC, GitHub Support for old pull requests, Mehul's repos. Record: [[2026-12-21-malware-cleanup-2026-12-21-what-was-done-what-is-clean-what|decision]] · how-to: [[50-How-To/code-injection-malware-in-repos-check-and-clean|check and clean]] · task: [[2026-12-21-after-the-malware-cleanup-change-keys-check-second-pc-github|open items]].
+
+## 2027 goals
+- **[[10-things-i-want-in-2027|10 things I want in 2027]]** (2026-12-26): list saved with the 2026 review; the goals are on page 4 of my Canva "Desktop wallpaper" file, waiting for my check.
 
 ## My ventures
 - **[[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]** (co-founder): 25 motion-graphics videos delivered (Hindi + English Meta ads V09–V15, older edits 1–11). My side: Insta reels, YouTube videos, the Facebook account, and research on the agency's social presence.
@@ -32,7 +35,7 @@ visibility: private
 
 ## Samaj Seva (free work for friends and family)
 - [[35-Work-for-Others/samaj-seva/Samaj Seva|Samaj Seva]]: free work for friends, their families and others.
-- **[[35-Work-for-Others/samaj-seva/friends/rumit-dihora/projects/rumit-dihora-portfolio-website/rumit-dihora-portfolio-website|Rumit Dihora portfolio website]]** ([[15-People/rumit-dihora|Rumit]], friend): live at https://rumit-portfolio.vercel.app (2026-12-13). Rumit's review changes published (`d4873be`); a 2-second name opening screen and a compact dark About panel published (`e888aea`). Waiting on their OK and their videos. Code: `E:\It-Project\rumit-portfolio`, private repo `shingalaparth/rumit-portfolio`.
+- **[[35-Work-for-Others/samaj-seva/friends/rumit-dihora/projects/rumit-dihora-portfolio-website/rumit-dihora-portfolio-website|Rumit Dihora portfolio website]]** ([[15-People/rumit-dihora|Rumit]], friend): live at https://rumit-portfolio.vercel.app (2026-12-13). Rumit's review changes published (`d4873be`); a 2-second name opening screen and a compact dark About panel published (`e888aea`). Waiting on their OK and their videos. Code: `E:\It-Project\rumit-portfolio`, private repo `shingalaparth/rumit-portfolio`. **2026-12-23:** Utsav Kamboj section live; **paused**, waiting for Rumit's videos and info.
 
 ## Personal videos
 - **[[2026-12-15-saffron-valley-video-for-satyam-jasani|Saffron Valley video]]** for [[15-People/satyam-jasani|Satyam]] (2026-12-15): first 9:16 cut with music only built (57.5 s); not yet seen by Satyam; 4 road names still missing (none shown); the client wants it fast.
@@ -59,3 +62,6 @@ visibility: private
 - **Goals:** the millionaire number and date, Parth's weekly hours.
 - **Money:** equity split in MLabs/HiveBundles; net worth (MLabs AU account, Groww, cash).
 - **MLabs/HiveBundles:** results since mid-October.
+
+## Diorin product shoot audio 2026-12-24
+33 copies with supplied local Zeraki soundtracks ready; originals preserved, not uploaded. [[2026-12-24-product-shoot-videos-music-replaced-from-supplied-zeraki-vid]].

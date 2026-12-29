@@ -34,8 +34,10 @@ Rule is also in `CLAUDE.md` (Hard rules), the `mlabs-motion-edit` skill and [[mi
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[five-ads-plan-with-scripts-and-references|Five ads plan with scripts and references]]
 - [[mlabs-plan-to-lower-cost-per-whatsapp-chat|MLabs plan to lower cost per WhatsApp chat]]
 - [[2026-12-15-r3-reel-plan-two-ais-same-prompt-hook-on-camera-script-appro|R3 reel plan: two AIs, same prompt, hook on camera, script approved before video]]
 - [[2026-12-15-r3-v1-reel-made-files-checks-and-open-points|R3 v1 reel made: files, checks and open points]]
 - [[2026-12-15-r3-v2-reel-made-files-checks-and-open-points|R3 v2 reel made: files, checks and open points]]
+- [[ten-more-ad-ideas-with-message-flow-and-psychology|Ten more ad ideas with message, flow and psychology]]
 <!-- /links.py -->

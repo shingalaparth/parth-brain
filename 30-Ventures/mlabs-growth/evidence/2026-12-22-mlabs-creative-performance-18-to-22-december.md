@@ -60,5 +60,9 @@ Chat quality, calls booked and sales. Without them ROAS cannot be worked out. Re
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[five-ads-plan-with-scripts-and-references|Five ads plan with scripts and references]]
 - [[mlabs-plan-to-lower-cost-per-whatsapp-chat|MLabs plan to lower cost per WhatsApp chat]]
+- [[2026-12-25-restructure-ai-topics-and-views-analysis|ReStructure AI topics and views analysis]]
+- [[ten-more-ad-ideas-with-message-flow-and-psychology|Ten more ad ideas with message, flow and psychology]]
+- [[ten-static-ad-ideas-with-message-layout-and-psychology|Ten static ad ideas with message, layout and psychology]]
 <!-- /links.py -->

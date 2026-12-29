@@ -11,7 +11,7 @@ match: "listing, sanskruti-by-diorin-copy"
 up: "[[Diorin projects|Diorin projects]]"
 status: active
 created: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-28"
 visibility: private
 ---
 Up: [[Diorin projects|Diorin projects]]
@@ -21,8 +21,10 @@ Up: [[Diorin projects|Diorin projects]]
 **Done when:** Every new mangalsutra is listed on the stores and platforms Parth chose. *(written by the AI from the notes on 2026-12-15; change it if it is wrong)*
 
 ## Where it stands
-- **Batch 118-124 (2026-12-14):** created on diorin.com as drafts; someone set them Active on 2026-12-15.
-- **Sanskruti copy of 107-124:** files ready on 2026-12-15, not created yet.
+*Read 2026-12-28.*
+- **diorin.com:** 118-124 are on the website.
+- **Sanskruti:** 107-124 created on 2026-12-15 (17 Active, 116 Draft), not published to the website yet.
+- **Next batch:** waiting for Parth's photo folder, price and stock (asked 2026-12-24).
 - **How to do it:** skill `diorin-listing`.
 
 ## Everything in this project

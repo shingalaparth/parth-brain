@@ -26,4 +26,4 @@ Newest product 2026-10-31; last mangalsutra SKU 078; nothing from SKU 107-124 (t
 - Mangalsutra_110: photos 2-4 are PNGs the team changed after listing (measured 2026-12-15); copy as they are on Diorin.
 
 ## Message for the other AI
-Template: `D:\Downloads\6764931865604946361\Listing\Sanskruti\Sanskruti_message_for_AI.txt` (made 2026-12-15). It has: store identity check, existing-SKU check, field-by-field creation rules, collection, read-back table, and "no publishing, no guessing, no blind retry".
+Written by `scripts/mixed.py finish` as `<out>\Sanskruti\Sanskruti_message_for_AI.txt`, next to `Sanskruti_New_Listing.csv`: store identity check, existing-SKU check, field-by-field rules, collections, read-back table, no publishing, no guessing, no blind retry.

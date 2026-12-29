@@ -6,7 +6,7 @@ summary: "What is live at Pardewale right now."
 up: "[[Pardewale|Pardewale]]"
 status: active
 created: "2026-12-15"
-updated: "2026-12-19"
+updated: "2026-12-24"
 visibility: private
 ---
 Up: [[Pardewale|Pardewale]]
@@ -14,6 +14,7 @@ Up: [[Pardewale|Pardewale]]
 # Pardewale hot
 
 ## Live now
+- **23 Dec ads (read 24 Dec, Meta):** Rs 3,896 spent, 3 orders Rs 11,442, ROAS 2.94; store last checked 23 Dec 18:32. -> [[2026-12-23-pardewale-first-english-ads-results-read-2026-12-23|results]]
 - **2026-12-18: Pardewale work starts (owner-confirmed by Parth).** This chat is the Pardewale chat; it starts from the [[pardewale-final-report|final report]]. Avatars on file: 4 (A1 Careful Measurer, A2 Smart Refresher, A3 Sleep and Light Protector, A4 Project Buyer), all "our reading" until customer words or tests confirm them; first two lanes to test: L1 (A1 × fit you can trust) and L2 (A2 × price of the whole window).
 - **2026-12-16, 3:00 to 3:30 PM IST:** Review Meeting 1 with Pardewale.in, [Google Meet](https://meet.google.com/iqh-tpgg-kkm) (reported: invite pasted by me on 2026-12-16; outcome not recorded yet).
 - **2026-12-15 (read this first):** [[pardewale-final-report|final report]] ([HTML](strategy/2026-12-15-pardewale-final-report.html)) ([PDF for the client](strategy/Pardewale-Competitor-Research-and-Marketing-Plan-2026-12-15.pdf), [competitors file](evidence/2026-12-15-pardewale-competitors.html); not yet sent): 12 competitors that matter, customer problems, avatars, lanes, first creatives, plan, verdict. Built from saved evidence only.
@@ -52,3 +53,6 @@ Goal, budget, margin, COD, returns, ratings and review counts, Instagram numbers
 - 2026-12-21: **Pardewale folder tidied (Parth: "make batch 1... proper organized way"):** top level is now only `Batch 1\` (finished ads: `Hindi\` and `English\`, each with `Video creatives` 5, `Static creatives 1x1` 10, `Static creatives 9x16` 10), `Data\` (client material; `Working static creatives` moved in here) and `Archive\`. Moved to Archive: `Manufacturer statics` (ChatGPT originals, references), `English voice demo` (voice tests), `Pardewale ads 2026-12-18` (first rejected round). "Final creatives PW" in older notes = `Batch 1` now. Nothing deleted.
 - 2026-12-21: **Batch 1 now also holds the editing/workflow files (Parth: "those things also in batch 1"):** `Batch 1\Working files\` = `Video project 1 (A2-V1 A2-V2 A3-V1 A3-V2)` and `Video project 2 (A2-V3)` (each: 1 Footage, 2 References, 3 Voice, 4 Final, `_build` with the scripts that render the Hindi and English videos), `Static sources` (all ChatGPT originals: round 1, round 3, English, 9x16, manufacturer originals and references), `Voices\English voice tests`, `AI b-roll first tries`. Scripts re-tested from there (`make_en.py --check` OK; engine finds the client folder by itself). `Data\Rawa data` is now named `Data\Raw data`. Only rejected old finished versions stay in `Archive\`.
 - 2026-12-21: **Parth deleted `Pardewale\Archive\` for good** (150 old files, 343 MB: first ads round, videos with the AI tag, videos before the face fix, old statics, old A3 English voice videos). Confirmed by him after I listed what it held. Pardewale now = `Batch 1`, `Data`. Older notes that mention Archive paths point to files that no longer exist.
+- 2026-12-28: **Competitor ads saved locally:** 20 longest-running videos + 17 statics from Hillarys, The Yellow Dwelling, Haus & Kinder, Darpan, Thoppia in `Pardewale\Data\Competitor ads\` with a PDF summary ([[2026-12-28-pardewale-competitor-ads-saved-2026-12-28|note]]). Thoppia has only one distinct live curtain static.
+- 2026-12-28: **Next campaign picks (waiting for Parth's OK):** 5 videos + 5 statics built on size and custom fit, from 78 competitor videos + 79 statics read against our campaign (9 orders, 1.36x, checkout is where we lose people). PDF and references in `Pardewale\Data\Next campaign 2026-12-28\` ([[2026-12-28-pardewale-competitor-ads-analysis-and-next-campaign-creative|analysis]]). Shopify still on the Diorin store, so orders are Meta's count.
+- 2026-12-29: **Shoot request ready:** 5 reference videos + message for Hardik (real clips, no voice) in `Pardewale\Data\Send to Pardewale 2026-12-29\` ([[2026-12-29-pardewale-shoot-request-5-reference-videos-and-message-for-h|note]]). Waiting for Parth to send it.

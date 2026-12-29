@@ -10,7 +10,7 @@ completion: "The site is live at a public address with Rumit's real videos, and 
 up: "[[Rumit Dihora — Samaj Seva projects|Rumit Dihora — Samaj Seva projects]]"
 status: active
 created: "2026-11-30"
-updated: "2026-12-13"
+updated: "2026-12-23"
 visibility: private
 ---
 Up: [[Rumit Dihora — Samaj Seva projects|Rumit Dihora — Samaj Seva projects]]
@@ -51,6 +51,10 @@ Up: [[Rumit Dihora — Samaj Seva projects|Rumit Dihora — Samaj Seva projects]
 - Second review round done and live (commit `bc49c28`, 2026-12-13): new opening line, About redesigned around video editing (`assets/css/about.css`, `assets/js/about.js`), new "How do I get started?" answer. Waiting on Rumit's OK.
 - About design is now style B, the compact dark panel with chrome corner (commit `e888aea`, live, 2026-12-13); it replaced the timeline version.
 - Third review round (2026-12-14): pushed (commit `0c6855b`); Vercel reported success for the later commit `39e3e79`. See the decision note.
+- Work page led by Utsav Kamboj (2026-12-23): live, commit `b8a8021`. See [[2026-12-23-rumit-portfolio-work-page-leads-with-utsav-kamboj]].
+- **Paused 2026-12-23 (owner-confirmed):** Parth is happy with everything; waiting until Rumit sends more info. The site is live and complete up to commit `e9f212e`.
+- **Needed from Rumit:** videos from other clients with categories (ads, real estate, events, motion graphics), real client messages for the testimonials, original MP4 files of Utsav's top 10 reels.
+- **Next when it starts again:** fill the empty video cards (main page slider, "All my edits"), then the main page plan: phone with a live reel (idea 12), folder that opens for the three steps (idea 5), hide the testimonials until there are real ones. Optional: a "See it on Instagram" button. No move to Next.js for now.
 - Colour trial from Rumit's message (2026-12-14, reported): beige page, brick-red bold text, black for the rest, colour reference https://www.thecontentsociety.in/. Built **locally only** in `assets/css/theme.css`, not pushed, waiting on the choice between brick red and the reference orange.
 - Choice (2026-12-14, owner-confirmed): buttons stay black, cream and white; brick red only on hover and press. Done locally, not pushed.
 - Still waiting: Rumit's videos (the cards are placeholders), real client feedback, and their OK on the change list.
