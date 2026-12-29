@@ -46,6 +46,7 @@ Total ₹5,17,531 spend, 659 purchases, ₹16,35,685 value. Ads 1 and 2 were cre
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-29-pardewale-best-ads-of-the-whole-account-and-the-top-5-static|Pardewale best ads of the whole account and the top 5 statics: what can and cannot be read (2026-12-29)]]
 - [[2026-12-23-pardewale-first-english-ads-results-read-2026-12-23|Pardewale first English ads results read 2026-12-23]]
 - [[2026-12-19-pardewale-statics-are-modelled-on-the-four-ads-that-sold|Pardewale statics are modelled on the four ads that sold]]
 - [[2026-12-18-pardewale-make-video-creatives-for-a2-and-a3-because-video-h|Pardewale: make video creatives for A2 and A3, because video has not run yet]]

@@ -31,6 +31,13 @@ Long-running curtain ads (60+ days, top of the page) are mostly about **size and
 ## The 10 to make (details and references in the PDF)
 V1 Measure. Choose. Order. Delivered. · V2 Made exactly for your window · V3 Made in our Surat workshop · V4 8 s offer (from 499 INR) · V5 Real customer voice (needs a real customer) · S1 Confused by measurements? · S2 WhatsApp chat order · S3 Benefits on a room photo · S4 Price and offer · S5 Real customer quote (needs real reviews). Not decided by Parth yet: see the PDF questions. Part of [[2026-12-28-pardewale-competitor-ads-saved-2026-12-28]] and [[2026-12-15-pardewale-competitor-list]].
 
+## Real orders from Shopify (measured, read 2026-12-29, Pardewale store; before this the connector was on Diorin)
+- **10 paid orders, 23 Dec to 29 Dec 00:41 IST, 27,975 INR** (PW4137 to PW4146). All paid by UPI, no cash on delivery, shipping 0. None on 25 and 26 Dec (matches Meta's zero days). Also PW4135 (19 Dec) and PW4136 (20 Dec) before the campaign.
+- **Meta vs Shopify:** Meta spend 22 to 29 Dec **20,173 INR**; Meta counts 9 orders, 23,123 INR. Meta's order values match Shopify to the rupee for 8 orders. Differences: Meta counted one 1,648 INR order twice (tiny workshop static shows 2 orders, Shopify has 1), and Meta had not yet counted PW4145 (4,580 INR, 28 Dec evening) and PW4146 (1,920 INR, 29 Dec 00:41). Real return on 20,173 INR spend: about 1.4x if all 10 orders came from the ads (the source of each order could not be read: no visit data on the orders), and the second half of the week is thinner than 23 and 24 Dec.
+- **Per-ad order counts from Meta stay as reported except the tiny workshop static: 1 real order, not 2.**
+- **Abandoned checkouts (measured):** 36 checkout records 22 to 28 Dec (some are the same person coming back), none completed. **CORRECTION 2026-12-29:** some of these people did pay (orders come through an outside checkout, so Shopify never marks the cart as completed). Matched with orders and repeats removed: 27 unpaid carts, 74,751 INR ([[pardewale-middle-of-funnel-creative-research-and-plan|mid-funnel research]]). Big ones left: 22 Pink Blossom sheers 14,661 and 15,212 INR (26 Dec), 10,744 INR (27 Dec), a roller blind 6,000 INR (28 Dec), 5,052 INR. Why they left is not known (hypotheses to check with Hardik: bulk or custom size price, delivery time, no cash on delivery).
+- Shopify connector is now on **Pardewale**; Diorin is disconnected until it is reconnected as Diorin.
+
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
 - [[2026-12-29-pardewale-shoot-request-5-reference-videos-and-message-for-h|Pardewale shoot request: 5 reference videos and message for Hardik 2026-12-29]]

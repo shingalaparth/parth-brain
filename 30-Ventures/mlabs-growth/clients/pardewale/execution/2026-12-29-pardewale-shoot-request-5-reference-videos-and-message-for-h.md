@@ -30,7 +30,15 @@ Folder `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewa
 The videos keep their on-screen text and logos (cannot be removed); the message tells Hardik to copy only the way of shooting.
 No saved competitor video shows the maker or a workshop, so shot list B is our own idea (hypothesis: a gap nobody fills), not copied from a reference.
 
+## Update 2026-12-29: Parth liked video 5 ("Hands on curtain details"), asked for more of that type
+Added 5 more silent videos (audio removed) of the same type, slow hands-and-fabric close-ups, from the saved ads (each seen frame by frame): 6 The Yellow Dwelling 35 s (hand on floral curtain, 139 d), 7 The Yellow Dwelling 32 s (print and embroidery close-ups, 139 d), 8 Thoppia 29 s (sheer curtain and light, 73 d), 9 Haus & Kinder 20 s (hand sliding a heavy curtain, 74 d), 10 House of Ekam 50 s (curtains, window, sunlight, 12 d). The message now has 10 references and a new section E (10 hands-and-fabric shots, 4-6 s each) marked as the most important. Parth's taste is a hypothesis from one comment: he likes calm, close, hand-and-fabric b-roll.
+
 ## Open
 - Hardik has not answered yet (not sent by Claude; Parth sends it himself).
 - Customer permission for homes and real reviews still open (Pardewale tasks).
 - Today's orders: Meta showed 1 order on 2026-12-28 (₹1,548 value, spend ₹2,755 for the day) and 0 so far on 2026-12-29 at 09:24 IST; Shopify is still the Diorin store, so these are Meta's counts only (reported).
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-29-pardewale-best-selling-products-from-shopify-orders-and-page|Pardewale best-selling products from Shopify orders and page visits (read 2026-12-29)]]
+<!-- /links.py -->

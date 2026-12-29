@@ -6,7 +6,7 @@ summary: "What is live at Pardewale right now."
 up: "[[Pardewale|Pardewale]]"
 status: active
 created: "2026-12-15"
-updated: "2026-12-24"
+updated: "2026-12-29"
 visibility: private
 ---
 Up: [[Pardewale|Pardewale]]
@@ -56,3 +56,7 @@ Goal, budget, margin, COD, returns, ratings and review counts, Instagram numbers
 - 2026-12-28: **Competitor ads saved locally:** 20 longest-running videos + 17 statics from Hillarys, The Yellow Dwelling, Haus & Kinder, Darpan, Thoppia in `Pardewale\Data\Competitor ads\` with a PDF summary ([[2026-12-28-pardewale-competitor-ads-saved-2026-12-28|note]]). Thoppia has only one distinct live curtain static.
 - 2026-12-28: **Next campaign picks (waiting for Parth's OK):** 5 videos + 5 statics built on size and custom fit, from 78 competitor videos + 79 statics read against our campaign (9 orders, 1.36x, checkout is where we lose people). PDF and references in `Pardewale\Data\Next campaign 2026-12-28\` ([[2026-12-28-pardewale-competitor-ads-analysis-and-next-campaign-creative|analysis]]). Shopify still on the Diorin store, so orders are Meta's count.
 - 2026-12-29: **Shoot request ready:** 5 reference videos + message for Hardik (real clips, no voice) in `Pardewale\Data\Send to Pardewale 2026-12-29\` ([[2026-12-29-pardewale-shoot-request-5-reference-videos-and-message-for-h|note]]). Waiting for Parth to send it.
+- 2026-12-29: **Shopify is now connected to Pardewale.** Best sellers (last 364 d, Shopify): Pink Blossom Branch Sheer 105 orders and most visits, Pink Small Flower Sheer 101, Dusty Floral Bikaneri 69 (highest value, top last 90 d). Old Tree Emboss leaders are DRAFT. Message to Hardik with the 5 curtains to shoot is ready ([[2026-12-29-pardewale-best-selling-products-from-shopify-orders-and-page|note]]).
+- 2026-12-29: **Best ads of the whole account (research, waiting for Parth's choice):** best = catalog carousels RC_All_Products (393 purchases, ROAS 3.33) and RC_Website Visitors 30D (ROAS 3.58). No single static ad has readable results; the 2021 to Nov 2023 ads (about 55% of spend) are not readable through the API ([[2026-12-29-pardewale-best-ads-of-the-whole-account-and-the-top-5-static|note]]).
+- 2026-12-29: **Shopify read (measured):** 10 real orders, 27,975 INR, 23 to 29 Dec vs Meta 9 orders / 23,123 INR on 20,173 INR spend (about 1.4x). Meta counted one order twice and missed the last two. 36 abandoned checkouts, incl. big carts (about 15,000 INR). Shopify connector is on Pardewale now, Diorin disconnected. See [[2026-12-28-pardewale-competitor-ads-analysis-and-next-campaign-creative|analysis]].
+- 2026-12-29: **Mid-funnel plan ready, waiting for Parth's OK:** 8 creatives, make 1, 3 and 4 first ([[pardewale-middle-of-funnel-creative-research-and-plan|note]] · [report](strategy/2026-12-29-pardewale-middle-of-funnel-creatives.html)). Fix first: live ad shows a print as embroidery; do not use the old reviews that look copied. Late orders and "Fraud" comments are old, the process has improved (Parth, 2026-12-29).
