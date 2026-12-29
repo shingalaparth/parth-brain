@@ -37,3 +37,8 @@ Up: [[Diorin evidence|Diorin — Evidence]]
 **Possible, not proven:** Mehul turned off Pack 01, 10, 11 at 23:20 on 23 Dec and more money went to Locker; the live theme was saved at 01:08 on 24 Dec (what changed is not visible); 25 Dec is Christmas; plain day-to-day luck, because the numbers are small. Shopify gives no ad source for the orders.
 
 **Not known:** what made 24 Dec morning so strong.
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-29-diorin-ads-and-orders-25-to-29-dec|Diorin ads and orders 25 to 29 Dec]]
+<!-- /links.py -->

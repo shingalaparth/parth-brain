@@ -5,7 +5,7 @@ type: index
 summary: Every AI skill Claude and Codex use in this brain — what it does, which business it is for, where it came from, and how to add or update one.
 status: active
 created: 2026-11-03
-updated: 2026-12-28
+updated: 2026-12-29
 visibility: private
 ---
 Up: [[50-How-To/How-To|How-To]]
@@ -33,7 +33,7 @@ Up: [[50-How-To/How-To|How-To]]
 | `mlabs-client-research` | mlabs-growth | Parth (own) | Parth's own | Full research for a new client or brand (temporary draft, 2026-12-16) - say back and wait for yes, read the website, find competitors, count their live Meta ads, keep only the valuable ones, customer problems and avatars, lanes and first creatives, plan and verdict, then a client-safe report and PDF. | 2026-12-28 |
 | `mlabs-motion-edit` | mlabs-growth | Parth (own) | Parth's own | Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and Meta-ad creatives in the approved "yellow 3D" style. | 2026-12-22 |
 | `mlabs-revenue` | mlabs-growth | Mehul's brain | changed by Parth | Review mlabs leads, product revenue, brand-service pipeline and customer feedback; write a dated weekly decision note. | 2026-12-15 |
-| `pardewale-ad-creatives` | mlabs-growth | Parth (own) | Parth's own | Make or change ad creatives for Pardewale (pardewale.in, curtains, a client of MLabs Growth) - finished 9:16 video ads with AI voice, music, captions, real install footage, live website shots and Google Flow AI b-roll, and static image ads in ChatGPT. | 2026-12-23 |
+| `pardewale-ad-creatives` | mlabs-growth | Parth (own) | Parth's own | Make or change ad creatives for Pardewale (pardewale.in, curtains, a client of MLabs Growth) - finished 9:16 video ads with AI voice, music, captions, real install footage, live website shots and Google Flow AI b-roll, and static image ads in ChatGPT. | 2026-12-29 |
 | `pc-cleanup` | all | Parth (own) | Parth's own | Free up space on Parth's Windows PC (the C drive) and tune it safely - scan what is using space, clear caches that regenerate, run admin steps (Windows temp, Update cache, DISM, pagefile), with a keep-list and a dry run before anything is deleted. | 2026-12-17 |
 | `prompt-upgrade` | all | Mehul's brain | same as Mehul | Turn Parth's rough request into a clear brief with the Prompting Master Brain, show the brief, then do the work. | 2026-12-17 |
 | `static-ad-creatives` | mlabs-growth | Parth (own) | Parth's own | Make or change static image ads (Meta statics, posters, product creatives) for any of Parth's businesses or clients - check which real products and prices to show (best sellers from the store), find design references on Pinterest, let Parth pick, generate in ChatGPT, add the real logo, price and brand name, and check everything before sending. | 2026-12-22 |

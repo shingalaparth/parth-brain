@@ -2,7 +2,7 @@
 id: c1f391b1-0473-4765-83c2-b73765703c20
 title: "Pardewale middle of funnel creative research and plan"
 type: strategy
-summary: "8 mid-funnel creatives (5 statics, 3 videos) from store reviews, ad comments, carts and competitor ads read 2026-12-29; 2 things to fix first"
+summary: "12 mid-funnel creatives (7 statics, 5 videos) from store reviews, ad comments, carts and competitor ads read 2026-12-29; 2 things to fix first"
 area: pardewale
 up: "[[Pardewale strategy|Pardewale strategy]]"
 status: active
@@ -18,11 +18,20 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 
 **The report (open in a browser):** [middle of funnel creatives](2026-12-29-pardewale-middle-of-funnel-creatives.html). Internal: has private sales numbers, do not send to Hardik as it is. Asked by Parth 2026-12-29 ("want to make middle of the funnel ... use skill of mehul brain ... give me all things with html file"). Method: Mehul's `ads-retargeting`, `meta-research`, `creative-lanes-roadmap`, `m4-method` and creator cards (read only).
 
-## The 8 creatives (proposal, waiting for Parth's OK)
-1 Price for the whole door (static, ready) · 2 How dark do you want it (static, needs photos) · 3 Two numbers to measure (static, ready, Hardik confirms the measuring rule) · 4 A real buyer says it (static, ready) · 5 Curved, arched, wall to wall (static, Hardik confirms the jobs and permission) · 6 Print or embroidery (video, needs shoot) · 7 Eyelet, pinch pleat or loop (video, needs shoot) · 8 You ordered, now what (video, needs shoot).
+## The 12 creatives (proposal, waiting for Parth's OK)
+**Statics:** 1 Price for the whole door (ready) · 2 How dark do you want it (needs photos) · 3 Two numbers to measure (ready, Hardik confirms the rule) · 4 A real buyer says it (ready) · 5 Curved, arched, wall to wall (Hardik confirms the jobs and permission).
+**2 statics that already worked, made again** (Parth 2026-12-29: "just little bit change in them and add in our plan and i want better version of that also ... do not add prompt"): 11 Choose the perfect curtains · 12 Bestselling curtains. Each has A (small change) and B (better version) as a sketch in the report. A: live best sellers, today's price (629 to 789 INR per curtain, 4 x 5 ft), and no "expert measurement" or "perfect fit" promise. B for 11: 3 choices (height, light, top). B for 12: "Which bestseller is yours?" with the pair price for a 7 ft door (1,568 / 1,980 / 1,528 INR). The old ones were the first cards of carousels RC_All_Products (393 orders) and RC_Bestseller (8 orders), so the product cards also sold. Originals: `Data\Working static creatives\`. Not made as final images yet.
+
+**Videos** (changed 2026-12-29, owner-confirmed: no customer-review and no "see who makes it" video, no footage for them; use AI clips as before): 6 One door, full price · 7 Which size do I order · 8 Sheer or blackout · 9 Which top fits your rod · 10 Three ways to buy curtains. Scripts, 17 clips and prompts: [[pardewale-mid-funnel-video-scripts-and-ai-clip-prompts|scripts and prompts]]. "3 tests before you buy" was dropped too, because an AI test would be fake proof. Make 6 and 10 first (5 new clips), then 7, 9, 8. Print or embroidery waits for the real shoot.
+
+**CORRECTION 2026-12-29:** I wrote that the product page has no measuring guide and no picture of the hanging styles. Wrong: the last product picture (5 to 9 pictures) is a width guide with the three tops, and cotton and polyester products also have an opacity guide. What is missing is a height guide, and the guide is easy to miss. Coverage per 4 ft curtain: eyelet 25 to 30 inches, back loop 36 to 40, 3 pinch pleat 20 to 21, so "2 curtains for one door" is true for eyelet and a door up to 5 ft wide.
+
+## Competitor and own videos (seen 2026-12-29)
+11 frames each of 12 competitor videos plus their transcripts. Most copies: The Yellow Dwelling, buyers telling how easy it was (111 d x4, 80 d x4, 75 d x3). References: Haus & Kinder 5 s offer 74 d, Thoppia order on phone 62 d x2, Hillarys day and night 110 d, Hillarys customer 221 d, Yellow Dwelling founder 98 d. None of the frames shows what the curtain costs. Own videos, 22 to 28 Dec (Meta): budget 5,224 INR, 159 carts, 40 checkouts, 1 order; direct manufacturer 1,313 INR, 35 carts, 2 orders, 7,320 INR; new look 755 INR, 1 order. Small samples.
+Code FIRSTORDER (5%, min 500 INR, once per customer) was active in Shopify on 2026-12-29 but not tested at the payment page. Shopify connector was back on Diorin later that day. Older report versions are in `99-Archive/` (first to fourth version).
 
 ## Update 2026-12-29 (owner-confirmed)
-Parth: "about fraud and delay order is old things now process improve so don't worry". Late dispatch and the "Fraud" comments are no longer things to fix first; creative 8 is off hold. The findings below stay as the older evidence. Do not raise them again as open problems unless new orders or comments show it. Older version of the report: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-first-version.html`.
+Parth: "about fraud and delay order is old things now process improve so don't worry". Late dispatch and the "Fraud" comments are no longer things to fix first; the workshop video (now creative 10) is off hold. The findings below stay as the older evidence. Do not raise them again as open problems unless new orders or comments show it. Older version of the report: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-first-version.html`.
 
 ## Main findings (measured 2026-12-29 unless said)
 - **Reviews:** 151 with text on 300 of about 320 products. 61 verified, 51 of them from 2026: average 3.8 (25 x 5, 11 x 4, 3 x 3, 2 x 2, 10 x 1). 10 say it did not match the photo (3 expected embroidery), 5 late, 4 too thin or not dark, 3 no answer. Praise: stitching, fabric, fit, the phone call before stitching.

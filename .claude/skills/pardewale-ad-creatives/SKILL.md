@@ -70,6 +70,9 @@ Snapshot 2026-12-19 (Shopify, 12 months; units in the evidence note "Pardewale b
 - A before and after needs a real one: same window, same phone, same minute. None exists yet, so cut the line and say so.
 - Prices only from pardewale.in as read that day, marked "per curtain". Never ad spend, sales, ROAS or customer names.
 - "Blackout" only for a product whose page says so. Zebra blinds were not on the website on 2026-12-19: confirm before pushing people there.
+- Width (store's own guide picture, read 2026-12-29, Hardik to confirm): one 4 ft curtain covers 25 to 30 inches with eyelets, 36 to 40 back loop, 20 to 21 with 3 pinch pleat. So "2 curtains for a door" needs the small words "eyelet, door up to 5 ft wide".
+- Before writing that the page lacks something, look at every product picture.
+- No customer-review or maker video until real footage exists (Parth 2026-12-29). AI clips never act as a test, a customer or a result.
 - Open questions for Hardik (custom-width price, zebra stock, permission for customer homes) are in the Pardewale tasks. Name the ones that touch a creative when you deliver it.
 
 ## Avatars and voices

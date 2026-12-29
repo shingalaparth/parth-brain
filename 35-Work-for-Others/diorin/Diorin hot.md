@@ -15,6 +15,9 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 ## Ring listing R-01 to R-06 (2026-12-24, plan ready, nothing created)
 Waiting for Parth: price, stock, gold or silver, specs. -> [[ring-listing-plan-r-01-to-r-06]]
 
+## Ads, 25 to 29 Dec (read 29 Dec 11:53)
+**M4 cap has only Rs 5,374 left: the main campaign stops tonight or early 30 Dec unless Mehul raises it.** 25-28 Dec: 50 live orders, store ROAS 1.46 (Meta 1.61), under breakeven about 2.0. Best: Married 4 Sone Jaisa 4.15; Locker 1.40 with over half the spend. -> [[2026-12-29-diorin-ads-and-orders-25-to-29-dec|report]]
+
 ## Ads, 24 Dec until 18:50
 Best day of the last 7 so far: Meta ROAS 3.16, store 3.07, 28 live orders (all payment pending). New Sales Campaign stopped at 15:00: its product set is empty. M4 cap Rs 42.7k left, about 5 days. -> [[2026-12-24-diorin-ads-today-24-dec-until-18-50|report]]
 
