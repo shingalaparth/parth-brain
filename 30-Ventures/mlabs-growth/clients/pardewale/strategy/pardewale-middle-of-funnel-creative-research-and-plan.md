@@ -28,10 +28,18 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 
 ## Competitor and own videos (seen 2026-12-29)
 11 frames each of 12 competitor videos plus their transcripts. Most copies: The Yellow Dwelling, buyers telling how easy it was (111 d x4, 80 d x4, 75 d x3). References: Haus & Kinder 5 s offer 74 d, Thoppia order on phone 62 d x2, Hillarys day and night 110 d, Hillarys customer 221 d, Yellow Dwelling founder 98 d. None of the frames shows what the curtain costs. Own videos, 22 to 28 Dec (Meta): budget 5,224 INR, 159 carts, 40 checkouts, 1 order; direct manufacturer 1,313 INR, 35 carts, 2 orders, 7,320 INR; new look 755 INR, 1 order. Small samples.
-Code FIRSTORDER (5%, min 500 INR, once per customer) was active in Shopify on 2026-12-29 but not tested at the payment page. Shopify connector was back on Diorin later that day. Older report versions are in `99-Archive/` (first to fourth version).
+Code FIRSTORDER (5%, min 500 INR, once per customer) was active in Shopify on 2026-12-29 but not tested at the payment page. Shopify connector was back on Diorin later that day. Older report versions are in `99-Archive/` (first to fifth version).
 
 ## Update 2026-12-29 (owner-confirmed)
 Parth: "about fraud and delay order is old things now process improve so don't worry". Late dispatch and the "Fraud" comments are no longer things to fix first; the workshop video (now creative 10) is off hold. The findings below stay as the older evidence. Do not raise them again as open problems unless new orders or comments show it. Older version of the report: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-first-version.html`.
+
+## Is it really middle of funnel? (checked 2026-12-29, Parth asked)
+Checked against Mehul's `meta-research` angle map (middle = reviews, before and after, comparison, demo or how-to; bottom = offer, first-order deal, catalog, last objection) and Nikhil's and Blue Sense's cards. The stage given to each creative is **interpretation**.
+- **Clearly middle (7):** 2 How dark, 3 Two numbers, 4 Real buyer, video 7 Size, video 8 Sheer or blackout, video 9 Which top, video 10 Three ways.
+- **Closer to bottom (2):** 1 and video 6 (full price of one door; best for people with a cart).
+- **Closer to top (1):** 5 Windows nobody else stocks (calls a new person with an odd window).
+- **Mixed (2):** 11A and 12A are general shop ads (top); 11B is middle; 12B is between middle and bottom.
+So the title "12 mid-funnel creatives" was too broad. Added to the report on 2026-12-29 on his word: a "Which ones fit MOF" table and a funnel label on every creative. All 12 can run to a MOF audience; best 2, 3, 4, 7, 8, 9, 10, 11B; good, better for left carts 1, 6, 12B; better for new people 5, 11A, 12A.
 
 ## Main findings (measured 2026-12-29 unless said)
 - **Reviews:** 151 with text on 300 of about 320 products. 61 verified, 51 of them from 2026: average 3.8 (25 x 5, 11 x 4, 3 x 3, 2 x 2, 10 x 1). 10 say it did not match the photo (3 expected embroidery), 5 late, 4 too thin or not dark, 3 no answer. Praise: stitching, fabric, fit, the phone call before stitching.
@@ -49,6 +57,7 @@ Audience sizes (Meta shows 20 for all website groups), new against returning spl
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[diorin-mid-funnel-13-creatives-plan|Diorin mid funnel 13 creatives plan]]
 - [[2026-12-29-pardewale-best-ads-of-the-whole-account-and-the-top-5-static|Pardewale best ads of the whole account and the top 5 statics: what can and cannot be read (2026-12-29)]]
 - [[2026-12-28-pardewale-competitor-ads-analysis-and-next-campaign-creative|Pardewale competitor ads analysis and next campaign creatives 2026-12-28]]
 <!-- /links.py -->

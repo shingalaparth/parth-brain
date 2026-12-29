@@ -47,6 +47,8 @@ Not in this plan: `D:\Downloads\diorin\Mangalsutra\` holds photos named 125 to 1
 ## 2026-12-28: drafts made
 R-01 to R-06 are drafts on Diorin (₹699, MRP ₹2,199, stock 25), in the Ring collection, not published. → [[listing-plan-for-10-new-products-125-128-and-r-01-to-r-06]]
 
+**2026-12-29:** R-01 to R-06 published on diorin.com, stock 1.
+
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
 - [[2026-12-28-new-listing-125-128-and-r-01-to-r-06-price-mrp-and-stock-25|New listing 125-128 and R-01 to R-06: price, MRP and stock 25]]

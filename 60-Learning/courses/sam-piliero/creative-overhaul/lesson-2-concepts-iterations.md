@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: 2026-11-27
-updated: 2026-12-24
+updated: 2026-12-29
 visibility: private
 ---
 Up: [[60-Learning/courses/sam-piliero/creative-overhaul/Creative Overhaul|Creative Overhaul]]
@@ -108,8 +108,10 @@ Rows are added by `learning.py use`. An empty table means not used yet.
 | 2026-12-17 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P8 | [[35-Work-for-Others/diorin/projects/avatar-1-2-married-and-burned/scripts/static-ad-prompt-mangalsutra-married-woman\|Static ad prompt - mangalsutra - married woman]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 | 2026-12-22 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P2, P7, P10 | [[30-Ventures/mlabs-growth/strategy/mlabs-plan-to-lower-cost-per-whatsapp-chat\|MLabs plan to lower cost per WhatsApp chat]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 | 2026-12-24 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P2 | [[30-Ventures/mlabs-growth/projects/r4-four-business-brain-hook-reels/scripts/r4-script-4-short-ad-version-thirty-seconds\|R4 script 4 short ad version, thirty seconds]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-12-29 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P6 | [[35-Work-for-Others/diorin/projects/diorin-mid-funnel-creatives/strategy/diorin-mid-funnel-13-creatives-plan\|Diorin mid funnel 13 creatives plan]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
 - [[locker-and-sone-jaisa-iteration-plan-10-creatives|Locker and Sone Jaisa iteration plan 10 creatives]]
+- [[static-ads-fraser-cottrell|Static ads masterclass - Fraser Cottrell]]
 <!-- /links.py -->

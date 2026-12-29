@@ -479,5 +479,6 @@ Chosen for: a clear problem · easy to shoot with one or two people · no banned
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
 - [[2026-12-09-avatar-ads-meta-results|Avatar ads Meta results]]
+- [[diorin-mid-funnel-what-it-is-and-which-creatives-fit|Diorin mid funnel what it is and which creatives fit]]
 - [[status-girl-and-outfit-change-creative-plan|Status girl and outfit change creative plan]]
 <!-- /links.py -->

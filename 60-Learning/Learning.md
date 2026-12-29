@@ -15,6 +15,7 @@ Up: [[MAP|Map]]
 - [[60-Learning/mentors/mehul/Mentor Mehul|Mentor: Mehul Kalathiya]]
 - [[60-Learning/courses/Courses|Courses]]: one folder per provider and course. Now: [[60-Learning/courses/landmark/Landmark|Landmark]] → [[60-Learning/courses/landmark/forum/The Landmark Forum|the Forum]] (Oct 2026) and its [[60-Learning/courses/landmark/forum/distinctions|distinctions]]
 - [[2026-12-22-huberman-knowledge-base|Huberman knowledge base]]: ask anything from 31 Huberman Lab episodes
+- [[Videos|Videos]]: one folder per video, with the detail note and transcript
 - Topics and applied lessons: add with [[90-System/templates/learning|the learning template]] (source → interpretation → application → observed result).
 
 ## How learning gets used

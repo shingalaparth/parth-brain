@@ -112,6 +112,8 @@ mutation($collection:CollectionUpdateInput){ collectionUpdate(collection:$collec
 
 **Parth's answers on 2026-12-14** (ask again each batch): ₹699, MRP ₹1,099, stock 25, drafts, specs "To confirm".
 
+**Compare-at (MRP) rule, Parth 2026-12-29:** for jewellery other than mangalsutra the compare-at price sits just above the selling price so the product shows **25-30% off** (₹699 → ₹999). Never propose an MRP that shows 50-80% off. Mangalsutra: he said leave them. Decision: `35-Work-for-Others/diorin/decisions/2026-12-29-lower-compare-at-price-on-jewellery-except-mangalsutra-and-t.md`.
+
 Older version (2026-12-14): `99-Archive/skills/diorin-listing-2026-12-15/`.
 
 Loose photo folders, or rings and mangalsutras together: `scripts/mixed.py build <items.json> <work>` (example `D:\Downloads\diorin\listing-items.json`), then `listing.py upload`, `mixed.py vars`, one productSet call, add to the Mangalsutra and Ring (`gid://shopify/Collection/475542061413`) collections.

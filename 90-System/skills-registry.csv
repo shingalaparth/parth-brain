@@ -4,7 +4,7 @@ d2c-ads-launch,all,mehul,skipped,2026-11-03,bd0a9f16bee885a4,,Skipped 2026-10-13
 d2c-ads-plan,all,mehul,same,2026-12-17,1b134ceed7f0d3a2,71f4329efe50907c,Skipped 2026-10-13: Mehul's own or changes ad accounts
 daily-ads-check,all,mehul,skipped,2026-11-03,c14315503f155cb2,,Skipped 2026-11-03: Mehul's AI runs the daily ads checks; Parth reads the results. Copy later with skills.py copy if needed
 decision-rules,all,mehul,skipped,2026-11-03,ac1163e34d343dd6,,Skipped 2026-10-13: Mehul's own or changes ad accounts
-diorin-listing,diorin,own,own,2026-12-28,,ba776236d86a351f,"From Parth Bhanderi's diorin-listing (read-only, reported) + first full run 2026-12-14"
+diorin-listing,diorin,own,own,2026-12-29,,a2d70b3d2b01eb61,"From Parth Bhanderi's diorin-listing (read-only, reported) + first full run 2026-12-14"
 diorin-m4-ads-check,all,mehul,same,2026-12-17,31339451d4d22a81,d3a19ebb50911205,
 diorin-quality-bar,diorin,mehul,same,2026-12-17,833679002f4b06b4,a3e59ed0a9120b9b,save paths changed 40-Action -> the business's own tasks/projects/decisions (2026-12-14)
 diorin-video-editing,diorin,mehul,modified,2026-12-24,77ade59a99054eff,dfcd035df4b569fc,Rewritten by Parth 2026-10-13 (PREMIUM + FAST methods); no longer follows Mehul's copy

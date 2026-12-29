@@ -10,7 +10,7 @@ application: "Not applied yet."
 result: ""
 status: active
 created: "2026-12-02"
-updated: 2026-12-23
+updated: 2026-12-29
 visibility: private
 ---
 Up: [[60-Learning/lessons/Lessons|Lessons]]
@@ -177,5 +177,11 @@ Rows are added by `learning.py use`.
 | 2026-12-23 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P2 | [[30-Ventures/mlabs-growth/projects/low-cost-lead-ads-round-1/strategy/ten-more-ad-ideas-with-message-flow-and-psychology\|Ten more ad ideas with message, flow and psychology]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 | 2026-12-23 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P2 | [[30-Ventures/mlabs-growth/projects/low-cost-lead-ads-round-1/strategy/ten-static-ad-ideas-with-message-layout-and-psychology\|Ten static ad ideas with message, layout and psychology]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
 | 2026-12-23 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P5, P6 | [[30-Ventures/mlabs-growth/projects/r5-team-intro-reel/scripts/r5-script-three-people-two-parths-team-intro\|R5 script - three people, two Parths (team intro)]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |
+| 2026-12-29 | [[35-Work-for-Others/diorin/Diorin\|Diorin]] | P2 | [[35-Work-for-Others/diorin/projects/diorin-mid-funnel-creatives/strategy/diorin-mid-funnel-13-creatives-plan\|Diorin mid funnel 13 creatives plan]] | [[35-Work-for-Others/diorin/Diorin learning used\|log]] |
 
 ## Result (fill in later)
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[static-ads-fraser-cottrell|Static ads masterclass - Fraser Cottrell]]
+<!-- /links.py -->

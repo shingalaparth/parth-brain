@@ -74,5 +74,6 @@ views:
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[diorin-mid-funnel-what-it-is-and-which-creatives-fit|Diorin mid funnel what it is and which creatives fit]]
 - [[review-videos-and-stories-with-mangalsutra-behind-plan|Review videos and stories with mangalsutra behind: plan]]
 <!-- /links.py -->

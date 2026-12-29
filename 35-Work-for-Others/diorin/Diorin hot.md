@@ -5,12 +5,15 @@ type: hot
 summary: "What is live at Diorin — video batches, offers, registry, Meta relaunch facts, lessons; read before any Diorin video."
 status: active
 created: 2026-10-13
-updated: "2026-12-24"
+updated: "2026-12-29"
 visibility: private
 ---
 Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
+
+## MOF creatives (2026-12-29, plan ready, nothing made)
+5 statics + 8 videos in an HTML report; first 6, 7, 1, 4. Waiting for Parth's OK. **Fix on diorin.com first:** fake-looking sold counter (223 in 7 days, real 41 in a month), three return rules, "Waterproof" title, no sizes. -> [[diorin-mid-funnel-13-creatives-plan]]
 
 ## Ring listing R-01 to R-06 (2026-12-24, plan ready, nothing created)
 Waiting for Parth: price, stock, gold or silver, specs. -> [[ring-listing-plan-r-01-to-r-06]]
@@ -67,7 +70,8 @@ Use the updated `diorin-video-editing` skill for every Diorin video: `new_job.sh
 ## Mangalsutra listings (read 2026-12-28 12:54)
 - **diorin.com:** 118-124 are on the website now (public store data). 107-115 and 117 too, except 110; 116 not shown. Was: Active but not on the website (2026-12-15). Zip 3 was already live as 024. → [[2026-12-14-mangalsutra-listing-batch-118-124-7-drafts-csv-image-to-sku|record]]
 - **Sanskruti:** all 18 (107-124) were created on 2026-12-15 13:21 IST by the other AI: 17 Active, 116 Draft, ₹699 / ₹1,099, stock 75 (older pieces also 75), 4 photos, in the Mangalsutra collection, **not published to the website** yet. Text and photo order not compared. Was: files ready, not created (2026-12-15). → [[2026-12-15-sanskruti-by-diorin-copy-sku-107-124-goddess-names-drafts-69|decision]]
-- **Next batch (2026-12-28):** 9 drafts made on Diorin (126-128, R-01 to R-06), not published. Open: the `ashvini` draft (079) holds design 125 with the wrong description. → [[listing-plan-for-10-new-products-125-128-and-r-01-to-r-06]]
+- **New products (2026-12-29):** 126-128 and R-01 to R-06 are live on diorin.com (rings stock 1). `ashvini` (079, design 125) is still a draft with wrong description. → [[listing-plan-for-10-new-products-125-128-and-r-01-to-r-06]]
+- **Discount shown (2026-12-29):** jewellery now shows 25-30% off (251 products, compare-at lowered, selling price same); mangalsutra and the 6 new rings unchanged. → [[2026-12-29-lower-compare-at-price-on-jewellery-except-mangalsutra-and-t|decision]]
 
 ## Meta upload (2026-12-12, not uploaded yet)
 - 13 videos (Avatar 3 ×3, Avatar 4 ×3, Avatar 5 ×4, Diorin 2 making, Married 4-5) staged in the local **Diorin Meta Uploader** (`D:\Diorin Meta Uploader`, localhost:8768, `Meta-Uploads\`) for Diorin `25809647898640333` only. Meta's upload tool is still being rolled out, so nothing is in Meta yet. → [[2026-12-12-diorin-meta-uploader-local-page|record]]

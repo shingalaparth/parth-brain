@@ -42,3 +42,8 @@ Meta still counts cancelled orders. 2 of the 50 are prepaid, the rest are paymen
 **M4 cap:** Rs 1,34,626 of Rs 1,40,000 used, Rs 5,374 left. At today's Rs 400 to 630 an hour it ends tonight or early 30 Dec (estimate).
 
 **Changes (activity log):** 27 Dec 00:43 Mehul put the M4 budget at Rs 15,865 and at 00:48 back to Rs 8,250. 29 Dec 10:58 Mehul turned off New Traffic Campaign (Rs 994 in 25-28 Dec, no order).
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[diorin-mid-funnel-what-it-is-and-which-creatives-fit|Diorin mid funnel what it is and which creatives fit]]
+<!-- /links.py -->

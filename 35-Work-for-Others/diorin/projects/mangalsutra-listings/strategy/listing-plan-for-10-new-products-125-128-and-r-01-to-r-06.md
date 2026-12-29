@@ -43,6 +43,10 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 
 Team file for other platforms (2026-12-28): `D:\Downloads\diorin\Listing\Team\Diorin_Team_Listing_10.csv` (10 rows with photo links) and `Diorin_Team_Pack.zip` (square, Myntra 3:4 and Eternz photos). Design 125 is listed there as Mangalsutra_125 with a note: the website draft uses Mangalsutra_079 (SKU not decided yet). Myntra copies are 173-456 KB, under the 500 KB the template asks.
 
+**2026-12-29 (read in Shopify):** all 9 are now ACTIVE, not draft (changed after creation, not by Claude), but published on no sales channel, so not visible to buyers. `ashvini` (079) is still a draft.
+
+**2026-12-29: 9 published on diorin.com** (all 9 product pages open, can be bought). Website channel only. Rings show stock 1. → [[2026-12-29-publish-the-9-new-mangalsutras-and-rings-on-diorin-com]]
+
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
 - [[2026-12-28-new-listing-125-128-and-r-01-to-r-06-price-mrp-and-stock-25|New listing 125-128 and R-01 to R-06: price, MRP and stock 25]]
