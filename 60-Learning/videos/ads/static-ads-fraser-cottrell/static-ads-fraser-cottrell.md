@@ -167,3 +167,8 @@ Rows are added by `learning.py use`.
 
 | Date | Business | Parts | Used in | Log |
 |---|---|---|---|---|
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[creative-flow-brief-for-team-confirmation|Creative flow brief for team confirmation]]
+<!-- /links.py -->

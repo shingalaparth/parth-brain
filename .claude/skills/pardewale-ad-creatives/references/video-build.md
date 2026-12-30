@@ -72,6 +72,10 @@ A new round needs tracks that differ from each other. If four are not enough, as
 - Caption height: about y=1300 to 1420 on footage, y=290 on website cards and the zebra layout.
 - A dull room then the same room with new curtains reads like a result: never label it before/after.
 
+## Scenes from batch 2 (2026-12-29)
+Copy `scripts/scenes_mof.py` as `_build/mof.py`, with `specs_mof.py` as the example and `qstill.py` for quick test frames.
+`Measure` (tape and zooms on the green-wall photo; a tape with numbers must be to scale) · `Split` (local market | Pardewale; fair pictures only; the price stands next to exactly what it buys) · `Rows` (three lining prices) · `Flip` (website size or lining changing) · `Guide` (the store's width guide). Store photos have a thin white edge: `pic()` crops it.
+
 ## Checks
 ```bash
 python .claude/skills/diorin-video-editing/scripts/kit/check_video.py "<PW>\<round>\4 Final\<file>.mp4"

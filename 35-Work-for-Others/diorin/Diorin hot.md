@@ -12,6 +12,9 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
 
+## Ads and store (2026-12-29 evening)
+- M4 spend cap: about 3,000 rupees left of 140,000, it will stop soon. 22-28 Dec: store ROAS 1.53, Meta 1.67. [[2026-12-29-2026-12-29-diorin-ads-and-store-performance-22-29-dec]]
+
 ## MOF creatives (2026-12-29, plan ready, nothing made)
 5 statics + 8 videos in an HTML report; first 6, 7, 1, 4. Waiting for Parth's OK. **Fix on diorin.com first:** fake-looking sold counter (223 in 7 days, real 41 in a month), three return rules, "Waterproof" title, no sizes. -> [[diorin-mid-funnel-13-creatives-plan]]
 

@@ -38,6 +38,14 @@ Start pictures: "small Indian curtain stitching workshop, no text, no signboard,
 | Hands slip or fingers bend late in the clip | use the good seconds |
 | A product print morphed mid-clip | show the real product photo for the product itself |
 
+## People and homes in clips (Parth 2026-12-29, owner-confirmed)
+- **AI clips are welcome where a person helps viewers connect.** Measuring, prices, the product and the website stay real: own photos with motion, page captures.
+- **Nobody seems to talk or stares at the camera** ("very annoying and awkward", batch 1). Prefer hands, back view, eyes on the work. In the prompt: "lips closed the whole time, nobody speaks, eyes stay on ..., never looks at the camera".
+- **Homes and shops look premium** ("Indian house look very bad"). Words that worked: "elegant, calm, modern Indian apartment, smooth warm white walls, light oak floor, ivory linen sofa, walnut and brass details, one tall plant, clean and uncluttered, no wires, no switchboard, no stains"; shop: "beautiful, well-lit curtain and furnishing shop, long hanging fabrics on wooden rails sorted by colour, oak counter, warm spotlights". Replaces the "small everyday details, uneven paint" wording above.
+- **One woman in the whole set:** make her first picture, then attach it to every other start picture ("exactly the same face, hair, earrings and kurta").
+- **Check faces at 2.5 frames a second,** zoomed, and write the safe seconds in the README. Seen: a mic appearing on the kurta, a pink pane, lips opening late in the clip. A plain-sentence prompt with "stays in the same place" fixed a clip that a long JSON prompt let wander.
+- **Flow, December 2026:** turn the agent switch off; Frames mode; ctrl-click the clips and Download = one zip (Chrome holds back several single downloads).
+
 ## Check and file
 Make a frame strip of each clip (`ffmpeg -vf "fps=1,scale=270:-1,tile=8x1"`), note the usable seconds, name files `b<nn>_<what>.mp4`, copy to `PW\Data\AI B-roll\` with the README updated.
 

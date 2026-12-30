@@ -219,3 +219,8 @@ Scene: Small busy Indian tailor shop, no signboard, no text. An Indian woman in 
 ```json
 {"use": "animate the start frame as real phone footage", "scene": "a woman gives cloth to a tailor at his counter", "action_timeline": {"0-4s": "the tailor writes in his notebook", "4-8s": "the woman waits and looks at her wrist watch"}, "camera": "handheld phone held steady, vertical 9:16, very slow push in of about 5 percent, no cuts, no angle change", "physics": "indoor air is still, no wind, fabric hangs with real weight; clean still air, nothing floats", "keep_identical": "same person, face, clothes, room, curtain colour and print as the start frame", "avoid": "no morphing, no extra fingers, no extra people, no new objects, no text, no music, no speech, no slow motion"}
 ```
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[pardewale-mid-funnel-new-lines-hooks-bodies-and-ctas|Pardewale mid funnel new lines, hooks, bodies and CTAs]]
+<!-- /links.py -->

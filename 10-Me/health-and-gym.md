@@ -6,7 +6,7 @@ summary: "Gym log analysis 5 Oct - 14 Dec 2026 (39 gym days): before and after s
 area: me
 status: active
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-30
 visibility: private
 ---
 Up: [[10-Me/Me|Me]]
@@ -15,6 +15,7 @@ Up: [[10-Me/Me|Me]]
 
 ## The data
 - Source: my gym app export, `D:\Downloads\gym data.csv` (667 rows, read in full). Figures below were counted from it on 2026-12-14 (measured, as far as my logging is right).
+- Newer export (2026-12-30, measured): `C:\Users\parth\Downloads\Mobile Devices\export1222023050990206104.csv`, 786 rows, 45 workouts, 5 Oct - 29 Dec. Imported into GymMane on my phone on 2026-12-30 with kg assumed (one empty row has nothing to import). The analysis below still uses the older export.
 - The file has no weight unit; kg is assumed. Times look like UTC and were shifted to India time (interpretation).
 - I asked for proof, not guesses: facts from the file, published research, and suggestions are kept apart below.
 
@@ -108,3 +109,17 @@ My goal and current plan (2026-12-14): [[50-push-ups-and-10-pull-ups|50 push-ups
 
 ## Not known yet (do not invent)
 Age, body weight, height, sleep hours, food and protein, weight unit, whether dumbbell and bar numbers are per side or total, the bar weight, why Biceps Curl shows 5 kg on some days and 18-25 kg on others, and whether 5 Oct was my first gym day or only the first logged one.
+
+## Gym app: Lyfta or GymMane (checked 2026-12-30)
+I use Lyfta Premium. **Reported by me:** Lyfta does not have proper workout entry (exact problem not yet said). Read on 2026-12-30: [Lyfta Play Store page](https://play.google.com/store/apps/details?id=com.lyfta&hl=en_US), [Lyfta Premium page](https://www.lyfta.app/subscription), [GymMane README](https://github.com/InlitX/GymMane).
+
+| | Lyfta | GymMane 2.10.0 |
+|---|---|---|
+| Sets | warm-up, drop, failure, supersets, RPE/RIR | warm-up, drop, failure, rest-pause, cluster, supersets, RPE/RIR |
+| Exercises | 5,000+ with video | 500+ with animations, plus own |
+| Price | free, Premium for deeper charts and recaps | free, no ads |
+| Account and data | account; Play page says data is collected | no account, no internet permission, data on the phone |
+| Devices | Android, iOS, web, Apple Watch, Wear OS | Android; Wear OS beta |
+
+- **Import gap (measured in the app's import code):** drop, failure and negative labels (80 sets) and superset links did not carry over to GymMane.
+- **Not seen:** the logging screens of both apps side by side; Premium price.

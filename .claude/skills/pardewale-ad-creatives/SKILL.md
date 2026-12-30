@@ -64,6 +64,11 @@ Snapshot 2026-12-19 (Shopify, 12 months; units in the evidence note "Pardewale b
 - When he asks for the final result, deliver finished files, not only a sample. A new look or a new voice he has not heard: send a 10-second sample first.
 - Fast. Say the plan once, then finish without stopping; ask only what only he can decide.
 
+## Before a set is made (Parth 2026-12-29, owner-confirmed: "make sure this mistake is not done again")
+1. **His words beside my script.** A two-column list: his point -> my line. A point changed, softened, added or left out needs his yes before the voice is recorded.
+2. **Product list for the whole set.** Video -> curtain(s). No single curtain in every video or static; use the current best sellers with their own page captures and prices. Best sellers, photos and pages: `Batch 2\\Working files\\Video project (7 8 13 14)\\_build\\best.py`.
+3. **New layout = one full-size sample to him first.** Pictures fill the screen: no flat colour block at the top or bottom of a split (`Full` in `scripts/scenes_mof.py`, not `Split`).
+
 ## Claims (an ad that lies costs the client)
 - AI shots show a feeling or a situation. They are never proof of performance, never a customer's home, never a "before and after". No on-screen AI tag (Parth 2026-12-19: "every body know that its ai visuals so remove it"; engine `AI_TAG = False`).
 - Workshop, stitching, packing and delivery may be AI when Parth asks (he did, 2026-12-19: "we need to generate with AI so do it"): put no Pardewale name or logo inside the scene, say once that people may take them as the real workshop, and swap in real clips when Hardik sends them.
@@ -82,6 +87,8 @@ Snapshot 2026-12-19 (Shopify, 12 months; units in the evidence note "Pardewale b
 | A3 Sleep and Light Protector | sun wakes her; wants to control light and privacy | Gauri `eBGZ6ogyEfEpTLS0qE9E` |
 
 Parth picked both voices; which avatar gets which was Claude's mapping, accepted with the videos. Never Mehul's voice. A1 Careful Measurer and A4 Project Buyer have no voice yet: give numbered samples, more female than male.
+
+**HTML plan or research page:** use the fixed format in `50-How-To/creative-plan-page-format.md` (Parth 2026-12-30).
 
 ## Before sending
 Open the frame sheets and really look: no generator logo, no text cut off, captions not on faces or website titles, no repeated caption on the end card. Run the checks in the video reference. Say what nobody has checked (sound is never heard by Claude). Send the files in chat.

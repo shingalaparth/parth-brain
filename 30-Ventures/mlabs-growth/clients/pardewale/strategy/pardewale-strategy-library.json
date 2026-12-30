@@ -1,0 +1,927 @@
+{
+ "id": "pardewale",
+ "name": "Pardewale",
+ "updated": "2026-12-29",
+ "about": "Curtains, pardewale.in. Client: Hardik.",
+ "inputs": {
+  "cur": "₹",
+  "aov": 2400,
+  "goal": 3,
+  "be": null,
+  "bud": 2700,
+  "ads": 2,
+  "weak": "checkout",
+  "weak2": "cart",
+  "type": "shop",
+  "cat": 1,
+  "story": 0,
+  "price": 0,
+  "proven": 1,
+  "warm": 0,
+  "pv": 2519,
+  "atc": 422,
+  "ic": 119,
+  "pur": 9,
+  "want": null,
+  "cpo": 2174,
+  "spd": 18867,
+  "imp": 62373,
+  "clk": 2724,
+  "guide": {
+   "name": "home and furniture shops",
+   "click": {
+    "v": [
+     2.37,
+     3.07,
+     4.1
+    ],
+    "t": 25,
+    "e": [
+     2
+    ]
+   },
+   "page": {
+    "v": [
+     6.1,
+     10.0,
+     13.0
+    ],
+    "t": 20,
+    "e": []
+   },
+   "cart": {
+    "v": [
+     38.0,
+     52.0,
+     61.0
+    ],
+    "t": 20,
+    "e": [
+     0,
+     1,
+     2
+    ]
+   },
+   "checkout": {
+    "v": [
+     45.0,
+     64.0,
+     75.0
+    ],
+    "t": 20,
+    "e": [
+     2
+    ]
+   },
+   "src": "Link CTR: <a href=\"https://madgicx.com/research/meta-ads-benchmarks/ctr-by-industry\" target=\"_blank\" rel=\"noopener\">Madgicx</a>, home goods, September 2026, many countries. Other steps: <a href=\"https://www.littledata.io/benchmarks/home\" target=\"_blank\" rel=\"noopener\">Littledata</a>, 85 home and furniture shops on Shopify, 21 September to 19 December 2026. Most are not Indian and they count all visits, not only ads. Meta's own comparison is not open for this ad account yet. “About” means my estimate: cart to checkout is worked out from two of their numbers, and top 10% for cart and checkout is from all shops."
+  }
+ },
+ "words": {
+  "who": "18–65, all genders, India without the 8 north-east states. Age as a hint",
+  "pl": "All places",
+  "pack": "a price for a whole room"
+ },
+ "past": {
+  "checkout": 16.8
+ },
+ "limit": "No ad change before the review on 30 December. Every live change needs your yes.",
+ "notes": {
+  "fix-the-shop-first": {
+   "pts": [
+    29,
+    20,
+    9
+   ],
+   "data": "Checkout started to order: 7.6% on 23–28 Dec, 18% in the last months of the old run. In one test the checkout page was blank at 7 seconds and loaded by 17.",
+   "own": [
+    [
+     "Setup",
+     "Start here. Test checkout on 3 phones, then ask the checkout provider about the slow load."
+    ],
+    [
+     "Watch out",
+     "The store is on the Basic plan with few orders, so no split test. Fix clear faults only."
+    ]
+   ]
+  },
+  "checkout-rescue": {
+   "pts": [
+    29,
+    18,
+    9
+   ],
+   "data": "23–28 Dec: 119 checkouts started, 9 orders. 646 of 694 reminder runs in 30 days had no email address, so almost nobody got one.",
+   "own": [
+    [
+     "Setup",
+     "Get the list of unpaid checkouts from the checkout provider. Hardik or the team calls big baskets first. One on 26 Dec had 22 curtains, about ₹15,000."
+    ],
+    [
+     "Watch out",
+     "Steps AI also sent reminders to people who had paid. Stop that first."
+    ]
+   ]
+  },
+  "catalogue-bridge": {
+   "pts": [
+    21,
+    23,
+    7
+   ],
+   "data": "Old run: the wide catalogue ad made 393 orders at ROAS 3.33 (Meta). First six days then: ₹670 per store order. M4 now: ₹2,174.",
+   "own": [
+    [
+     "Setup",
+     "Strangers: India without the 8 north-east states, curtains and sheers only, live price on each card, about ₹1,000 a day. Warm part later."
+    ],
+    [
+     "Watch out",
+     "The plan is parked by you. Do not copy the old ad text: it promises 20% off, the store gives 15%. The old product set still has rugs and blinds."
+    ]
+   ],
+   "day": 1000
+  },
+  "story-and-page-speak-one-line": {
+   "pts": [
+    20,
+    16,
+    7
+   ],
+   "data": "Some ads say from ₹499. The first prices on their page start at ₹629. The old run sent every ad to the home page.",
+   "own": [
+    [
+     "Setup",
+     "First part costs nothing: put low-price curtains at the top of Best Selling, so ad and page match."
+    ],
+    [
+     "Watch out",
+     "A real page split test needs more orders a day. Do only the matching now."
+    ]
+   ]
+  },
+  "buyer-scorecard": {
+   "pts": [
+    13,
+    16,
+    10
+   ],
+   "data": "“Tiny workshop” took ₹5,346 for 1 store order. Meta’s spend did not pick the best ad.",
+   "own": [
+    [
+     "Setup",
+     "Judge the 12 ads on orders and cost per order on 30 Dec. Use store orders, not Meta alone."
+    ]
+   ]
+  },
+  "restart-from-old-winners": {
+   "pts": [
+    15,
+    22,
+    7
+   ],
+   "data": "One catalogue ad made 393 of the 659 orders of the old run (Meta).",
+   "own": [
+    [
+     "Setup",
+     "Bring it back as a new ad with new text and past buyers out."
+    ],
+    [
+     "Watch out",
+     "Same idea as Catalogue bridge. Do one of the two, not both."
+    ]
+   ],
+   "day": 1000
+  },
+  "three-phases-catalogue-single-tests-scale": {
+   "pts": [
+    17,
+    20,
+    5
+   ],
+   "data": "Phase 1 already worked in the old run. Phase 2, single ad tests, was never done.",
+   "own": [
+    [
+     "Setup",
+     "Phase 1 now. Phase 2 only when orders reach about 3 a day."
+    ],
+    [
+     "Watch out",
+     "At ₹2,700 a day there is no money for both phases together."
+    ]
+   ],
+   "day": 1000
+  },
+  "fashion-split-70-story-30-catalogue": {
+   "pts": [
+    17,
+    19,
+    6
+   ],
+   "data": "Catalogue is proven here. Story videos are not.",
+   "own": [
+    [
+     "Setup",
+     "Turn it around for now: more catalogue, less story."
+    ]
+   ],
+   "day": 1000
+  },
+  "bigger-basket-for-cart-people": {
+   "pts": [
+    17,
+    8,
+    9
+   ],
+   "data": "Store orders averaged ₹4,482 over 29 days, pulled up by a few big ones. The ad plan uses ₹2,400.",
+   "own": [
+    [
+     "Setup",
+     "Idea: a price for a whole room, 2 or 4 curtains."
+    ],
+    [
+     "Watch out",
+     "Margin is not known. Ask Hardik before any pack price."
+    ]
+   ]
+  },
+  "one-cold-campaign-cart-only-whatsapp": {
+   "pts": [
+    22,
+    8,
+    6
+   ],
+   "data": "422 add to carts in six days, but only about 5,600 visits in 1–28 Dec.",
+   "own": [
+    [
+     "Setup",
+     "WhatsApp part first. The cart ad set can wait."
+    ],
+    [
+     "Watch out",
+     "Needs your yes: you said no retargeting on 25 Dec and reopened it on 29 Dec."
+    ]
+   ]
+  },
+  "engaged-and-cart-apart-90-8-2": {
+   "pts": [
+    20,
+    8,
+    5
+   ],
+   "data": "The old visitor ad set made 226 orders at 3.58, but its list was only a suggestion. So it does not prove that warm ads work.",
+   "own": [
+    [
+     "Setup",
+     "One warm set, not two. Split it when visits pass 8,000–10,000 a month."
+    ],
+    [
+     "Watch out",
+     "Needs your yes: you said no retargeting on 25 Dec and reopened it on 29 Dec. 10% of ₹2,700 is only ₹270 a day."
+    ]
+   ]
+  },
+  "collection-funnel-with-separate-warm-sets": {
+   "pts": [
+    19,
+    11,
+    5
+   ],
+   "data": "Curtains, sheers and blackout are clear product groups with their own pages.",
+   "own": [
+    [
+     "Setup",
+     "Later: people who saw sheers get sheers."
+    ],
+    [
+     "Watch out",
+     "Needs your yes: you said no retargeting on 25 Dec and reopened it on 29 Dec."
+    ]
+   ]
+  },
+  "story-then-price": {
+   "pts": [
+    17,
+    6,
+    5
+   ],
+   "data": "No story ad and no price ad is proven yet. Best hint: the “direct manufacturer” video, ₹1,128 spent, 2 orders, ₹7,320 (to 28 Dec).",
+   "own": [
+    [
+     "Setup",
+     "First find the story ad. Then this becomes possible."
+    ],
+    [
+     "Watch out",
+     "Needs your yes: you said no retargeting on 25 Dec and reopened it on 29 Dec."
+    ]
+   ]
+  },
+  "cut-one-add-one": {
+   "pts": [
+    10,
+    14,
+    9
+   ],
+   "data": "“Tiny workshop” was paused on 26 Dec after ₹5,333. The other 11 ads stood at store ROAS 2.04 that day.",
+   "own": [
+    [
+     "Setup",
+     "Next cut only on the review day, 30 Dec."
+    ]
+   ]
+  },
+  "one-post-all-the-proof": {
+   "pts": [
+    9,
+    4,
+    9
+   ],
+   "data": "Not measured here.",
+   "own": [
+    [
+     "Setup",
+     "Answer questions about size, delivery and fitting under the ad."
+    ]
+   ]
+  },
+  "gap-map": {
+   "pts": [
+    9,
+    6,
+    8
+   ],
+   "data": "Never tried: customer homes, how to measure, one message per type of buyer.",
+   "own": [
+    [
+     "Setup",
+     "Use it to brief the next pack of 4 ads."
+    ]
+   ]
+  },
+  "clean-pool-clean-money": {
+   "pts": [
+    5,
+    14,
+    9
+   ],
+   "data": "No traffic campaign runs today. In 2024, click and view goals spent ₹17,173 for 0 orders.",
+   "own": [
+    [
+     "Setup",
+     "Nothing to clean now. Keep it that way."
+    ]
+   ]
+  },
+  "matching-path-ad-reasons-page-offer": {
+   "pts": [
+    14,
+    7,
+    5
+   ],
+   "data": "A page on how to measure a window was never tried.",
+   "own": [
+    [
+     "Setup",
+     "Idea: one page that answers size, light and fitting before the product."
+    ]
+   ]
+  },
+  "free-test-on-instagram-first": {
+   "pts": [
+    8,
+    4,
+    9
+   ],
+   "data": "Not tried. Link clicks are already fine (4.4%).",
+   "own": []
+  },
+  "m3-three-lanes-70-20-10": {
+   "pts": [
+    14,
+    8,
+    3
+   ],
+   "data": "Past-buyer ads: ₹759 spent, no order (29 Dec).",
+   "own": [
+    [
+     "Watch out",
+     "Needs your yes: you said no retargeting on 25 Dec and reopened it on 29 Dec."
+    ]
+   ]
+  },
+  "five-jobs-not-fifty-ads": {
+   "pts": [
+    12,
+    5,
+    6
+   ],
+   "data": "12 ads, 9 orders in six days. No clear opener or closer yet.",
+   "own": []
+  },
+  "five-jobs-with-ads-you-already-own": {
+   "pts": [
+    12,
+    6,
+    6
+   ],
+   "data": "The catalogue ad could be the closer. No proven opener.",
+   "own": []
+  },
+  "price-ladder": {
+   "pts": [
+    12,
+    5,
+    4
+   ],
+   "data": "The “budget” video: ₹5,506 spent, 1 order.",
+   "own": [
+    [
+     "Watch out",
+     "The ₹499 claim must match the page first."
+    ]
+   ]
+  },
+  "offer-style-one-price-one-ad-one-campaign": {
+   "pts": [
+    12,
+    5,
+    4
+   ],
+   "data": "The “budget” video: ₹5,506 spent, 1 order.",
+   "own": [
+    [
+     "Watch out",
+     "The ₹499 claim must match the page first."
+    ]
+   ]
+  },
+  "one-buyer-one-funnel": {
+   "pts": [
+    13,
+    5,
+    4
+   ],
+   "data": "No proven story for one buyer type yet.",
+   "own": []
+  },
+  "m4-one-cold-campaign-weekly-packs": {
+   "pts": [
+    8,
+    8,
+    7
+   ],
+   "data": "Running now. 23–28 Dec, whole account: ₹19,567, 9 store orders, ROAS 1.33. It brings checkouts for ₹164, less than the old catalogue in its last month (₹196).",
+   "own": [
+    [
+     "Setup",
+     "Stays as home. First review 30 Dec."
+    ],
+    [
+     "Watch out",
+     "The ads are not the main loss. Orders are lost after checkout starts."
+    ]
+   ]
+  },
+  "price-in-second-one": {
+   "pts": [
+    10,
+    4,
+    6
+   ],
+   "data": "No proven story to add a price to.",
+   "own": []
+  },
+  "still-frame-closers": {
+   "pts": [
+    10,
+    3,
+    6
+   ],
+   "data": "7 picture ads made ROAS 0.5 on 23–25 Dec. Only 3 orders, so a hint.",
+   "own": []
+  },
+  "winner-factory-beside-your-main-campaign": {
+   "pts": [
+    10,
+    6,
+    4
+   ],
+   "data": "4 test ads at ₹800 a day would take more than the whole budget.",
+   "own": []
+  },
+  "one-winner-many-buyers": {
+   "pts": [
+    9,
+    5,
+    7
+   ],
+   "data": "No proven ad to copy yet.",
+   "own": []
+  },
+  "one-ad-set-push-one-ad-at-a-time": {
+   "pts": [
+    9,
+    6,
+    7
+   ],
+   "data": "“Direct manufacturer” got only ₹1,128. A push could show if it is real.",
+   "own": [
+    [
+     "Setup",
+     "After 30 Dec: push this one video."
+    ]
+   ]
+  },
+  "placement-split": {
+   "pts": [
+    8,
+    9,
+    7
+   ],
+   "data": "23–28 Dec: Facebook Reels took ₹2,762 (14%) with 0 orders. Instagram Reels took 34% at 1.60.",
+   "own": [
+    [
+     "Watch out",
+     "Six days and 9 orders are too few. Read again after 14 full days."
+    ]
+   ]
+  },
+  "offer-season-engine": {
+   "pts": [
+    9,
+    5,
+    4
+   ],
+   "data": "No festival numbers on record.",
+   "own": []
+  },
+  "creator-trust-path": {
+   "pts": [
+    9,
+    3,
+    4
+   ],
+   "data": "No creator ad was ever tried.",
+   "own": []
+  },
+  "one-video-one-campaign": {
+   "pts": [
+    9,
+    7,
+    3
+   ],
+   "data": "5 videos made ROAS 4.3 on 23–25 Dec, on 3 orders (Meta).",
+   "own": [
+    [
+     "Watch out",
+     "4 videos at ₹1,000 a day is over the budget."
+    ]
+   ]
+  },
+  "find-small-scale-with-a-cost-goal": {
+   "pts": [
+    8,
+    4,
+    3
+   ],
+   "data": "Not tested here.",
+   "own": []
+  },
+  "one-idea-three-first-seconds": {
+   "pts": [
+    7,
+    6,
+    6
+   ],
+   "data": "The first seconds are not the leak: link CTR 4.4% on 23–28 Dec.",
+   "own": []
+  },
+  "hook-lab": {
+   "pts": [
+    7,
+    5,
+    2
+   ],
+   "data": "The first seconds are not the leak: link CTR 4.4% on 23–28 Dec.",
+   "own": []
+  },
+  "same-ad-new-name-in-the-headline": {
+   "pts": [
+    8,
+    5,
+    6
+   ],
+   "data": "No proven ad to copy yet.",
+   "own": []
+  },
+  "story-series-episodes-2-3-4": {
+   "pts": [
+    7,
+    5,
+    4
+   ],
+   "data": "No proven story to continue.",
+   "own": []
+  },
+  "second-product-for-the-first-buyer": {
+   "pts": [
+    8,
+    3,
+    6
+   ],
+   "data": "Past-buyer ads: ₹759 spent, no order (29 Dec).",
+   "own": [
+    [
+     "Setup",
+     "Use WhatsApp, not ads."
+    ]
+   ]
+  },
+  "age-bid-trim": {
+   "pts": [
+    5,
+    8,
+    7
+   ],
+   "data": "Old run: women 18–24 made 1.12 and women 65+ made 1.35. All women: 3.08. Men: 3.82.",
+   "own": []
+  },
+  "pictures-find-the-message": {
+   "pts": [
+    8,
+    4,
+    5
+   ],
+   "data": "7 picture ads made ROAS 0.5 on 23–25 Dec. Only 3 orders, so a hint.",
+   "own": []
+  },
+  "concept-ad-sets-all-stages-inside": {
+   "pts": [
+    8,
+    5,
+    4
+   ],
+   "data": "Three packs run now. “Value, size, direct” leads with 4 store orders.",
+   "own": []
+  },
+  "cost-goal-on-a-proven-offer": {
+   "pts": [
+    5,
+    4,
+    4
+   ],
+   "data": "Not tested here.",
+   "own": []
+  },
+  "test-in-ad-sets-scale-in-one-campaign": {
+   "pts": [
+    8,
+    5,
+    3
+   ],
+   "data": "Not tested here.",
+   "own": []
+  },
+  "stack-small-winners": {
+   "pts": [
+    8,
+    4,
+    4
+   ],
+   "data": "Not tested here.",
+   "own": []
+  },
+  "the-stairway": {
+   "pts": [
+    8,
+    6,
+    4
+   ],
+   "data": "High clicks do not mean orders here: 4.4% link CTR, ROAS 1.33.",
+   "own": []
+  },
+  "lane-map-with-a-profit-check": {
+   "pts": [
+    8,
+    4,
+    4
+   ],
+   "data": "Margin is not known, so the profit half cannot run.",
+   "own": []
+  },
+  "influencer-mix-many-audiences": {
+   "pts": [
+    6,
+    2,
+    3
+   ],
+   "data": "No influencer ad was ever tried.",
+   "own": []
+  },
+  "angle-test-then-creators": {
+   "pts": [
+    8,
+    3,
+    3
+   ],
+   "data": "No creator ad was ever tried.",
+   "own": []
+  },
+  "story-page-before-the-product-page": {
+   "pts": [
+    9,
+    3,
+    4
+   ],
+   "data": "Visitors already add to cart well: 16.8%.",
+   "own": []
+  },
+  "evergreen-promo-small-catalogue": {
+   "pts": [
+    8,
+    7,
+    1
+   ],
+   "data": "Not tested here. Too big for ₹2,700 a day.",
+   "own": []
+  },
+  "organic-series-into-creator-ads": {
+   "pts": [
+    5,
+    2,
+    4
+   ],
+   "data": "Not tested here.",
+   "own": []
+  },
+  "weekly-winner-migration": {
+   "pts": [
+    7,
+    3,
+    1
+   ],
+   "data": "Not tested here.",
+   "own": []
+  },
+  "angle-test-with-pictures": {
+   "pts": [
+    7,
+    3,
+    3
+   ],
+   "data": "7 picture ads made ROAS 0.5 on 23–25 Dec. Only 3 orders, so a hint.",
+   "own": []
+  },
+  "simple-launch-feed-every-week": {
+   "pts": [
+    6,
+    7,
+    5
+   ],
+   "data": "The old run was simple and left alone. It worked, then the same ads got tired.",
+   "own": []
+  },
+  "warm-first-start": {
+   "pts": [
+    2,
+    1,
+    3
+   ],
+   "data": "In 2024, click and view goals spent ₹17,173 for 0 orders.",
+   "own": []
+  },
+  "big-budget-cost-control": {
+   "pts": [
+    2,
+    2,
+    0
+   ],
+   "data": "Not this size.",
+   "own": []
+  },
+  "three-buckets-with-bid-caps": {
+   "pts": [
+    2,
+    1,
+    0
+   ],
+   "data": "Not this size.",
+   "own": []
+  },
+  "copy-proven-viral-shapes": {
+   "pts": [
+    4,
+    2,
+    5
+   ],
+   "data": "Not tested here.",
+   "own": []
+  },
+  "leads-first-chat-and-calls": {
+   "pts": [
+    5,
+    2,
+    2
+   ],
+   "data": "Different business type. Custom curtains need a talk, so a small chat version could fit later.",
+   "own": []
+  },
+  "funnel-stacking-for-small-markets": {
+   "pts": [
+    3,
+    1,
+    1
+   ],
+   "data": "Different business type.",
+   "own": []
+  },
+  "trust-first-then-the-call": {
+   "pts": [
+    2,
+    1,
+    1
+   ],
+   "data": "Different business type.",
+   "own": []
+  },
+  "be-everywhere-14-ads": {
+   "pts": [
+    2,
+    1,
+    1
+   ],
+   "data": "In 2024, click and view goals spent ₹17,173 for 0 orders.",
+   "own": []
+  }
+ },
+ "tests": [
+  {
+   "s": "catalogue-bridge",
+   "name": "Old run, wide catalogue, 28 Apr–5 Oct",
+   "days": 158,
+   "spend": 284148,
+   "orders": 393,
+   "sales": 946213,
+   "note": "Meta count"
+  },
+  {
+   "s": "catalogue-bridge",
+   "name": "Old run, catalogue to visitors (list was a hint)",
+   "days": 158,
+   "spend": 164081,
+   "orders": 226,
+   "sales": 587410,
+   "note": "Meta count"
+  },
+  {
+   "s": "m4-one-cold-campaign-weekly-packs",
+   "name": "M4, 23–28 Dec",
+   "days": 6,
+   "spend": 19567,
+   "orders": 9,
+   "sales": 26055,
+   "note": "Store orders, whole account spend"
+  },
+  {
+   "s": "second-product-for-the-first-buyer",
+   "name": "Past-buyer ads, to 29 Dec",
+   "days": 3,
+   "spend": 759,
+   "orders": 0,
+   "sales": 0,
+   "note": "Ends 2 Jan"
+  },
+  {
+   "s": "warm-first-start",
+   "name": "Click and view goals, 2024",
+   "days": 30,
+   "spend": 17173,
+   "orders": 0,
+   "sales": 0,
+   "note": "Aug–Sep 2024. Days are a guess"
+  }
+ ],
+ "sections": [
+  {
+   "title": "The short answer",
+   "html": "<div class=\"two\"><div class=\"key\"><h4>The ads are not the main loss</h4><p>People click (4.4%), and 16.8% of visitors add to cart. Both are good. But only 9 of 119 started checkouts became orders: 7.6%. The old run closed 18%.</p></div><div class=\"key\"><h4>So the order is different from other brands</h4><p>First [[Fix the shop first]] and [[Checkout rescue]], both without ad money. Then [[Catalogue bridge]], because catalogue ads are the only thing that sold at size in the results we can read.</p></div></div>\n<p><b>What one better step is worth.</b> Today an order costs ₹2,174. If checkout closes 16.8% again, like the whole old run, it would cost about ₹977, and ROAS would be about 2.6. This is a sum, not a forecast.</p>"
+  },
+  {
+   "title": "Every step, against the old run",
+   "html": "<div class=\"tw\"><table><thead><tr><th>Step</th><th class=\"n\">Now, 23–28 Dec</th><th class=\"n\">Old run</th><th class=\"n\">Median</th><th class=\"n\">Top 20%</th><th class=\"n\">Top 10%</th><th>View</th></tr></thead><tbody>\n<tr><td>Link CTR</td><td class=\"n\">4.4%</td><td class=\"n\">8.0%</td><td class=\"n\">2.4%</td><td class=\"n\">3.1% (top 25%)</td><td class=\"n\">about 4.1%</td><td>Good</td></tr><tr><td>Click to page view</td><td class=\"n\">92.5%</td><td class=\"n\"></td><td class=\"n\">no data</td><td class=\"n\"></td><td class=\"n\"></td><td>Good</td></tr>\n<tr><td>Page view to add to cart</td><td class=\"n\">16.8%</td><td class=\"n\"></td><td class=\"n\">6.1%</td><td class=\"n\">10%</td><td class=\"n\">13%</td><td>Good</td></tr><tr><td>Cart to checkout</td><td class=\"n\">28.2%</td><td class=\"n\"></td><td class=\"n\">about 38%</td><td class=\"n\">about 52%</td><td class=\"n\">about 61%</td><td><span class=\"wait\">Low</span></td></tr>\n<tr><td>Checkout to order</td><td class=\"n\">7.6%</td><td class=\"n\">18.0%</td><td class=\"n\">45%</td><td class=\"n\">64%</td><td class=\"n\">about 75%</td><td><b>Main leak</b></td></tr></tbody></table></div><p class=\"small\">Now: M4 campaign in Meta, read 29 December. 2,724 link clicks, 2,519 page views, 422 add to carts, 119 checkouts, and 9 store orders. Old run: July to 3 October 2026. Median and top shops: Madgicx for link CTR, Littledata for the other steps, 85 home and furniture shops, most not Indian. Six days is a small sample.</p>"
+  },
+  {
+   "title": "What I would try first",
+   "html": "<p>No ad change before the review on 30 December. Steps 3 to 5 need your yes.</p><ol class=\"step\">\n<li><b>Today · Hardik</b><div>Ad money ends about the night of 30 December. On 29 December at 10:50, the account limit had ₹5,278 left and the wallet ₹6,229. About ₹20,000 more is needed in each.</div></li>\n<li><b>Step 1 · no ad money</b><div>[[Fix the shop first]] and [[Checkout rescue]]. Test checkout on phones, get the unpaid list, call big baskets, stop reminders to people who paid.</div></li>\n<li><b>Step 2 · no ad money</b><div>[[Story and page speak one line]]. “From ₹499” must be true on the first screen of the page.</div></li>\n<li><b>Step 3 · from 30 December, about ₹1,000 a day</b><div>[[Catalogue bridge]], strangers part only. Stop line: ₹2,400 with 0 orders. This is the plan you parked, so you decide.</div></li>\n<li><b>Step 4 · next pack</b><div>2 new versions of the “direct manufacturer” video, 1 customer home, 1 how to measure. Use [[Buyer scorecard]] to judge them.</div></li>\n<li><b>Step 5 · later</b><div>One warm set, when visits pass 8,000–10,000 a month: [[One cold campaign + cart-only + WhatsApp]].</div></li></ol>"
+  },
+  {
+   "title": "Do not do these",
+   "html": "<ul><li><b>More budget on the same ads.</b> The old run went from ₹1,800 to ₹5,289 a day. Store orders stayed at 6 to 8 a day.</li><li><b>Click, view or engagement goals.</b> 2024: ₹17,173 for 0 orders.</li><li><b>Women-only ads.</b> Men made 3.82 in the old run, women 3.08.</li><li><b>Rug ads.</b> ₹9,714 for 2 orders.</li><li><b>Judging one zero day.</b> 17 of 29 days had no order. That is normal here.</li><li><b>Changing the rules because of one good or bad day.</b> In the old run one day said nothing about the next.</li></ul>"
+  },
+  {
+   "title": "What I do not know",
+   "html": "<ul><li>Margin, shipping cost and returns. So break-even is unknown. The goal, ROAS 3, is used in its place.</li><li>The real order value. The plan says ₹2,400, but store orders averaged ₹4,482 over 29 days, pulled up by a few big ones. Settle it with Hardik before the first stop decision.</li><li>Why checkout closes so badly: the page, or people who are less ready to buy.</li></ul><p class=\"small\">Sources: Meta through Pipeboard, read 28 and 29 December. Store orders from the notes of 27–29 December. Meta counts one order twice.</p>"
+  }
+ ],
+ "funnel": "Funnel: M4 campaign, 23–28 December, Meta count with store orders. Cost per order: whole account money ÷ store orders. ROAS here uses your ₹2,400 order value. These 9 orders were bigger (₹2,895), so the real ROAS was 1.33."
+}

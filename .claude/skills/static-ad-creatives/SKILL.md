@@ -72,3 +72,5 @@ Open every image and look.
 - Name: `<BRAND>-<avatar>-<next number>-<what it shows>.jpg`, for example `PW-A2-5-tiny-workshop.jpg`. No price, "final" or version words.
 - The folder he looks at holds only current files. Move the replaced one to the client's `Archive\` the same moment; never delete.
 - Brain: a decision for what he picked, a short execution note with the ChatGPT chat links, the log line, `links.py fix`, `brain.py check`. When he corrects something, fix this skill too.
+
+**HTML plan or research page:** use the fixed format in `50-How-To/creative-plan-page-format.md` (Parth 2026-12-30).

@@ -18,6 +18,18 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 
 **The report (open in a browser):** [middle of funnel creatives](2026-12-29-pardewale-middle-of-funnel-creatives.html). Internal: has private sales numbers, do not send to Hardik as it is. Asked by Parth 2026-12-29 ("want to make middle of the funnel ... use skill of mehul brain ... give me all things with html file"). Method: Mehul's `ads-retargeting`, `meta-research`, `creative-lanes-roadmap`, `m4-method` and creator cards (read only).
 
+**2026-12-30, new layout:** the page now follows the "Pardewale creative guide" format ([[creative-plan-page-format|format]] · [[2026-12-30-creative-plan-pages-follow-the-creative-guide-layout|decision]]): board of 11 ads by stage (2 TOF, 8 MOF, 1 BOF), one brief per ad with the finished picture or real video frames, everything else in closed rows. Compared with the old page: all text, links and pictures are there except old tab names, a "copy my choices" box and one double picture. Waiting for Parth's review. Older page: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-before-guide-layout.html`.
+
+**2026-12-29, statics final:** approved by Parth, gallery in tab "New statics" now shows 1:1 and 9:16 ([[2026-12-29-pardewale-statics-approved-sizes-1x1-and-9x16-new-outfit-in|decision]]). Older page: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-before-1x1-and-9x16.html`.
+
+**2026-12-29, static plan added** (tab "Static plan"): 5 statics, two options each with a rough drawing and a Pinterest reference (12 pins, pictures seen only, no results known), after Parth's picks ([[2026-12-29-pardewale-statics-drop-1-keep-2-mix-3-and-4-new-idea-for-5-1|decision]]). Waiting for A or B. Older page: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-before-static-plan.html`.
+
+**2026-12-29, clearer layout** (Parth: "look wise it not easy ... look clear and structure"): six tabs (Overview, 7 statics, 5 videos, Funnel check, Research, Next steps), one overview table in place of four lists, small tabs inside each creative. All text kept. Older page: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-long-layout.html`.
+
+**2026-12-29, new lines added to the page:** 5 lines per static; 5 hooks, 2 bodies and 3 CTAs per video ([[pardewale-mid-funnel-new-lines-hooks-bodies-and-ctas|all lines]]). Older page: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-before-new-lines.html`.
+
+**2026-12-29, funnel check added to the page:** Mehul's scores now sit in the page itself, one summary section and a box under each creative ([[2026-12-29-pardewale-funnel-fit-scores|scores]]). Our text and scripts are unchanged. Older page: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-before-funnel-check.html`.
+
 ## The 12 creatives (proposal, waiting for Parth's OK)
 **Statics:** 1 Price for the whole door (ready) · 2 How dark do you want it (needs photos) · 3 Two numbers to measure (ready, Hardik confirms the rule) · 4 A real buyer says it (ready) · 5 Curved, arched, wall to wall (Hardik confirms the jobs and permission).
 **2 statics that already worked, made again** (Parth 2026-12-29: "just little bit change in them and add in our plan and i want better version of that also ... do not add prompt"): 11 Choose the perfect curtains · 12 Bestselling curtains. Each has A (small change) and B (better version) as a sketch in the report. A: live best sellers, today's price (629 to 789 INR per curtain, 4 x 5 ft), and no "expert measurement" or "perfect fit" promise. B for 11: 3 choices (height, light, top). B for 12: "Which bestseller is yours?" with the pair price for a 7 ft door (1,568 / 1,980 / 1,528 INR). The old ones were the first cards of carousels RC_All_Products (393 orders) and RC_Bestseller (8 orders), so the product cards also sold. Originals: `Data\Working static creatives\`. Not made as final images yet.
@@ -32,6 +44,10 @@ Code FIRSTORDER (5%, min 500 INR, once per customer) was active in Shopify on 20
 
 ## Update 2026-12-29 (owner-confirmed)
 Parth: "about fraud and delay order is old things now process improve so don't worry". Late dispatch and the "Fraud" comments are no longer things to fix first; the workshop video (now creative 10) is off hold. The findings below stay as the older evidence. Do not raise them again as open problems unless new orders or comments show it. Older version of the report: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-first-version.html`.
+
+**2026-12-29, new video plan:** 6 and 9 dropped, 10 on hold, 7 and 8 changed, new 13 and 14 ([[2026-12-29-pardewale-videos-drop-6-and-9-keep-7-and-8-with-changes-add|decision]] · [[pardewale-mid-funnel-final-scripts-7-8-13-and-14|scripts]]). Page tab "4 videos". Older page: `99-Archive/30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives-before-new-video-plan.html`.
+
+**2026-12-29, videos made:** 7, 8, 13 and 14 ([[2026-12-29-pardewale-videos-7-8-13-and-14-are-final-to-make-ai-clips-wh|decision]] · [[2026-12-29-pardewale-mid-funnel-videos-7-8-13-and-14-made-2026-12-29|videos]]). Older pages: `99-Archive/.../2026-12-29-pardewale-middle-of-funnel-creatives-before-no-ai-clips.html` and `...-before-ai-clips-back.html`.
 
 ## Is it really middle of funnel? (checked 2026-12-29, Parth asked)
 Checked against Mehul's `meta-research` angle map (middle = reviews, before and after, comparison, demo or how-to; bottom = offer, first-order deal, catalog, last objection) and Nikhil's and Blue Sense's cards. The stage given to each creative is **interpretation**.
@@ -60,4 +76,6 @@ Audience sizes (Meta shows 20 for all website groups), new against returning spl
 - [[diorin-mid-funnel-13-creatives-plan|Diorin mid funnel 13 creatives plan]]
 - [[2026-12-29-pardewale-best-ads-of-the-whole-account-and-the-top-5-static|Pardewale best ads of the whole account and the top 5 statics: what can and cannot be read (2026-12-29)]]
 - [[2026-12-28-pardewale-competitor-ads-analysis-and-next-campaign-creative|Pardewale competitor ads analysis and next campaign creatives 2026-12-28]]
+- [[2026-12-29-pardewale-mid-funnel-statics-made-2026-12-29-6-new-and-the-o|Pardewale mid funnel statics made 2026-12-29, 6 new and the old one]]
+- [[2026-12-30-pardewale-mid-funnel-work-record-28-to-30-december|Pardewale mid funnel work record 28 to 30 December]]
 <!-- /links.py -->
