@@ -18,6 +18,8 @@ Up: [[ai-skills|AI skills — what each one does]]
 
 **Look at these before building:** the guide https://claude.ai/artifact/DBQL61cSXzs5zaxBatUkWh (private to the account) and our page in the same format, whose styles can be copied: `30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-29-pardewale-middle-of-funnel-creatives.html` (last block of its CSS, "layout of the Pardewale creative guide"). Use the brand's own colours and fonts.
 
+In a full job this page is step 10 of the `creative-funnel-flow` skill, and it grows from step 5 on (ideas first, then lines, plan and finished ads).
+
 ## The page, top to bottom
 1. **Board.** Brand colour. Title "<Brand>: N ads for 3 funnel stages", one or two lines on what is ready and what waits. Three columns: TOF, MOF, BOF. One card per ad: image or video, title, status (or owner and date). A dashed card where a stage is short of ads. A tap opens the brief.
 2. **Sticky menu, in page order:** Funnel check, Research, TOF, MOF, BOF, Kept for later, How to make, Questions, Budget and rules.
@@ -37,6 +39,7 @@ Up: [[ai-skills|AI skills — what each one does]]
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-30-creative-funnel-flow-built-for-all-brands|Creative funnel flow built for all brands]]
 - [[2026-12-30-pardewale-mid-funnel-work-record-28-to-30-december|Pardewale mid funnel work record 28 to 30 December]]
 - [[pardewale-middle-of-funnel-creative-research-and-plan|Pardewale middle of funnel creative research and plan]]
 <!-- /links.py -->

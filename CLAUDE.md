@@ -6,7 +6,7 @@ This vault holds Parth's personal life, goals (millionaire goal), learning, busi
 
 ## Read before any task
 1. This file → `90-System/how-to-add-data.md` (where every kind of data goes) → `90-System/operating-rules.md` (full rules) → `90-System/mistakes.md` (what went wrong before; includes the research rule) → root `HOT.md` (what is live) → the folder note of the area you work in (named after the folder, e.g. `30-Ventures/mlabs-growth/MLabs Growth.md`). Humans start at `HOME.md`; folder map: `MAP.md`; Parth's routine (daily → yearly) and the phrases he uses: `HOW TO USE.md`.
-2. Work on Diorin videos? Also read `35-Work-for-Others/diorin/Diorin hot.md` and the live registry `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv`. MLabs videos? Read `30-Ventures/mlabs-growth/MLabs Growth hot.md`. Journal ("journal: today I …")? Read `10-Me/journal/Journal.md` and follow its rules.
+2. Work on Diorin videos? Also read `35-Work-for-Others/diorin/Diorin hot.md` and the live registry `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv`. MLabs videos? Read `30-Ventures/mlabs-growth/MLabs Growth hot.md`. Journal ("journal: today I …")? Read `10-Me/journal/Journal.md` and follow its rules. A set of new ads for any brand (statics or videos for TOF, MOF or BOF, "start creative flow")? Use the `creative-funnel-flow` skill: 11 steps, Parth chooses at each stop.
 
 ## Don't repeat the same mistake (Parth 2026-12-15, owner-confirmed)
 When Parth corrects something, the job is not only that one thing. In the same turn:

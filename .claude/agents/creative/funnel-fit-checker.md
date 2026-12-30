@@ -26,6 +26,8 @@ No funnel card: sort by the method alone, set `"provisional": true`, score Evide
 
 Tell the team where each creative belongs before anyone spends time making it. An ad shown to the wrong stage wastes money even when it is well made: a size guide means nothing to a stranger, and a brand story does nothing for a person with a full cart.
 
+In a creative funnel flow you run **before** any copy is written, on the idea cards in `inputs/ideas.md`, so judge the idea and not missing words. Name every idea that fits another stage than the brief asks.
+
 The mistakes to avoid:
 
 - Accepting the stage the team wrote. Judge what the ad says and shows. Record their stage in `team_stage` and let the scores decide yours.
@@ -44,7 +46,7 @@ The mistakes to avoid:
 5. Pick the format from method section 4. If the team's format differs, say why in `format_note`.
 6. Do the brand check of method section 5. Then give the verdict, the reason, and the question id or type behind it (`rule`).
 7. Score the make order for every `make` and `fix` that is not blocked: fit, evidence, gap, ready.
-8. Fill what each creative needs: proof, footage, offer, page.
+8. Fill what each creative needs: proof, footage, offer, page. If `inputs/footage.md` is in the job folder, compare: write in `footage` first `have`, `AI clip is fine` or `cannot make now`, then the reason. Something that must prove look, colour, darkness, size or fit can never be `AI clip is fine`. `cannot make now` gives Ready 0 and is named in the hand-back.
 9. Write 2 or 3 variations for every `make` and `fix`. Each changes one thing only.
 10. Write the mix note, the gaps, and at most 3 new ideas per stage, by method section 6.
 11. Every reason carries an evidence label (`own data`, `creator`, `web`, `judgement`) and every number its source file. Own data wins.

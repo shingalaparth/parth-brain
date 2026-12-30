@@ -11,7 +11,7 @@ result: ""
 up: "[[Videos|Videos]]"
 status: active
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-30
 visibility: private
 ---
 Up: [[Videos|Videos]] · Full speech: [[static-ads-fraser-cottrell-transcript|transcript]]
@@ -167,8 +167,4 @@ Rows are added by `learning.py use`.
 
 | Date | Business | Parts | Used in | Log |
 |---|---|---|---|---|
-
-## Linked from
-<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
-- [[creative-flow-brief-for-team-confirmation|Creative flow brief for team confirmation]]
-<!-- /links.py -->
+| 2026-12-30 | [[30-Ventures/mlabs-growth/MLabs Growth\|MLabs Growth]] | P2, P3, P5 | [[30-Ventures/mlabs-growth/strategy/creative-flow-brief-for-team-confirmation\|Creative flow brief for team confirmation]] | [[30-Ventures/mlabs-growth/MLabs Growth learning used\|log]] |

@@ -7,14 +7,14 @@ area: mlabs-growth
 up: "[[MLabs Growth strategy|MLabs Growth strategy]]"
 status: active
 created: "2026-12-30"
-updated: "2026-12-30"
+updated: 2026-12-30
 visibility: private
 ---
 Up: [[MLabs Growth strategy|MLabs Growth strategy]]
 
 # Creative flow brief for team confirmation
 
-**State 2026-12-30: prepared, not sent.** Parth sends it to Mehul and Parth Bhanderi. Nothing is built until they confirm. Based on [[2026-12-30-pardewale-mid-funnel-work-record-28-to-30-december]].
+**State 2026-12-30: not sent. The flow was built the same day** on Parth's "ok now update" ([[2026-12-30-creative-funnel-flow-built-for-all-brands]]); the page says so and asks the partners to confirm or change. Diorin is on pause, so the first real job waits for a brand. The short WhatsApp text below was written before the build. Based on [[2026-12-30-pardewale-mid-funnel-work-record-28-to-30-december]].
 
 **Detailed page with a real example (2026-12-30):** [creative flow brief](2026-12-30-creative-flow-brief-for-team.html). One Pardewale ad is followed through the 11 steps; at the end each partner answers and copies the reply. No sales numbers inside; it shows Pardewale ads and competitor pictures, so it is for the team only.
 
@@ -108,3 +108,6 @@ Both:
 Reply "OK" or write the number and your change.
 ```
 
+## Learning used
+- 2026-12-30: [[2026-12-02-meta-ads-creative-strategy-2026-blue-sense-digital|Meta ads creative strategy 2026 - Blue Sense Digital]], parts P5 (Hook check: visual, copy and audio; grade on clarity, relevance, novelty, specificity, credibility; his 9 hook types). His five hook checks became the first five checks of the hook scorecard for product ads Log: [[MLabs Growth learning used|MLabs Growth learning used]]
+- 2026-12-30: [[static-ads-fraser-cottrell|Static ads masterclass - Fraser Cottrell]], parts P2, P3, P5 (Scroll test: about them, strange, or looks like a friend's post (03:10); Top message, middle product, bottom action with a benefit (04:25); The 15 formats (21:45)). The 15 formats, the scroll test and the top-middle-bottom layout are now in the statics skill (references/formats.md) Log: [[MLabs Growth learning used|MLabs Growth learning used]]

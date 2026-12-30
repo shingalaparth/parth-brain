@@ -79,6 +79,9 @@ Dashboard: [[HOME|Home]] · What is live: [[HOT]] · Folder map: [[MAP]] · Wher
 | See my patterns | "what racket ran most this month?" · "which excuse do I give most?" · "how is my integrity this week?" · "show my pattern report" |
 | Add a course | "add a course: Landmark Advanced Course, I enrolled" |
 | Read back my days | "what did I do last week?" · "how was my mood this month?" |
+| Start an ad set | "Start creative flow. Brand: Pardewale. BOF. 6 statics and 6 videos. Footage: …" The AI says back, researches, and stops for my choice at ideas, lines, plan, finished ads and the page |
+| Go on with an ad set | "continue the Pardewale BOF flow" |
+| Answer at a stop | "keep 2, 5. drop 1. mix 3 and 4" · "2 A, 5 B" · "all ok" · "only tell me, do nothing" |
 | Make sure all is fine | "check my brain" |
 
 The AI follows [[90-System/how-to-add-data|How to add data]]. It puts things in the right place and never commits or pushes to GitHub.

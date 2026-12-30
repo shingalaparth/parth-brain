@@ -12,6 +12,9 @@ Up: [[35-Work-for-Others/diorin/Diorin|Diorin]]
 
 # Diorin — hot (read before making any video)
 
+## PAUSED (Parth 2026-12-30)
+**"diorin work on pause for now".** Start no Diorin work until he says so. -> [[2026-12-30-diorin-work-on-pause-for-now]]
+
 ## Ads and store (2026-12-29 evening)
 - M4 spend cap: about 3,000 rupees left of 140,000, it will stop soon. 22-28 Dec: store ROAS 1.53, Meta 1.67. [[2026-12-29-2026-12-29-diorin-ads-and-store-performance-22-29-dec]]
 

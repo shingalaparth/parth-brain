@@ -10,8 +10,11 @@ Made from the first run, Pardewale (MLabs Growth client, 2026-12-15). **Temporar
 Example output to copy the shape of:
 `30-Ventures/mlabs-growth/clients/pardewale/strategy/2026-12-15-pardewale-final-report.html` (plus its PDF) and `.../evidence/2026-12-15-pardewale-competitors.html`.
 
+## Inside the creative funnel flow (Parth 2026-12-30)
+When `creative-funnel-flow` runs a set of ads, its step 1 is the say-back and its start card has the questions. Use from here only: finding competitors (3), counting their ads (4) and saving ads as files. Write one row per saved ad to the job's `inputs/competitor-ads.md`: brand, link, start date, days running, copies, format, first line, what is seen, what is said.
+
 ## 0. Say back first, then wait for "yes"
-Write, in plain short English: what I understand he wants · what I will open and look at · what I will not do · what I may not see · questions (which platforms, how deep, may I use your Chrome, time limit). **Start only after yes.** This is the Research rule in `CLAUDE.md`.
+Write, in plain short English: what I understand he wants · what I will open and look at · what I will not do · what I may not see · questions (which platforms, how deep, may I use your Chrome, time limit, **what footage do we have, and which problems in my notes are already solved**). **Start only after yes.** This is the Research rule in `CLAUDE.md`.
 
 ## 1. Set up
 - Client folder: `python 90-System/tools/add.py new business "<Client>" --relationship client --of mlabs-growth`.
@@ -78,6 +81,12 @@ Reviews on the client's and competitors' stores, review sites, forums. Reddit wa
 - The first client files still said "for Parth" and "evidence folder".
 - The big list took long; agree on size and time in the say-back.
 - Meta insights only reach back 37 months (error 3018). "All ads ever" needs the ad list (`get_ads`, follow paging) not the results; say the data window every time. Creatives in the client's design folders are not proof they ran as ads: match by image hash or ad name first.
+
+### How many ads, and why one looks strong (Parth 2026-12-30)
+- For creatives: **20 videos and 20 statics for each of the top 3 competitors**, fewer for the others. He said 4 + 4 per brand was "not enough".
+- For every ad shown to him: days running, number of copies, first line, and one line on why it looks strong. From outside nobody can see spend or sales, so never write "winning"; write "running 111 days, 5 copies".
+- Name competitors whose service we cannot match (home visit, showroom) and take only their idea.
+- Shoot references for a client are silent b-roll clips, with one short message in plain words.
 
 ### Saving competitor ads as files (Parth 2026-12-28)
 Library page view `...&view_all_page_id=<ID>&media_type=video` (or `all`; `media_type=image` returned nothing). Scroll until the count stops growing, read each card (`Library ID`, `Started running on`, `<video src>` or the largest `<img>`), keep one per creative (same file name = same creative), oldest first, curtains or blinds in the ad text only. Download with plain `urllib` from the links (they work without login; `video.src` is the 360p file, images are 600 px). Copy long links exactly (a typo gives HTTP 403: fetch that one link again). Browser downloads and posts to localhost are blocked, so the links go through the shell. A page can have fewer distinct creatives than asked (say so, do not pad). Output: `Pardewale\Data\Competitor ads\<brand>\Videos|Statics` + `manifest.json`, summary as PDF (HTML printed with Edge headless).

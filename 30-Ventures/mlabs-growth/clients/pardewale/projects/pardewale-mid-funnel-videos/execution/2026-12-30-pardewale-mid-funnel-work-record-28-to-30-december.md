@@ -78,7 +78,7 @@ Result: [[pardewale-middle-of-funnel-creative-research-and-plan|plan and page]] 
 
 Full wording: [[mistakes]].
 
-## 3. The final flow, proposed (waits for Parth's yes)
+## 3. The final flow (built 2026-12-30: [[2026-12-30-creative-funnel-flow-built-for-all-brands]])
 | # | Step | Who | Uses | Stop for Parth |
 |---|---|---|---|---|
 | 0 | Start card: brand, stage, competitors, products, footage we have, what is already solved, budget | Manager | Client notes, mistakes list | **Yes: say back, wait** |
@@ -423,4 +423,5 @@ Agents only in Mehul's brain today: `competitor-ad-researcher`, `creative-strate
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
 - [[creative-flow-brief-for-team-confirmation|Creative flow brief for team confirmation]]
+- [[creative-flow-update-for-mehuls-brain|Creative flow update for Mehul's brain]]
 <!-- /links.py -->

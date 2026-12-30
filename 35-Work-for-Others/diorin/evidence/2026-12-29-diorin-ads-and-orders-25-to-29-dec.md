@@ -45,5 +45,6 @@ Meta still counts cancelled orders. 2 of the 50 are prepaid, the rest are paymen
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[diorin-funnel-card|Diorin funnel card]]
 - [[diorin-mid-funnel-what-it-is-and-which-creatives-fit|Diorin mid funnel what it is and which creatives fit]]
 <!-- /links.py -->

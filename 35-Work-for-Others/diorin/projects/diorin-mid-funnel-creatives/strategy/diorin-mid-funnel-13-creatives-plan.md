@@ -49,5 +49,7 @@ Working files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[diorin-funnel-card|Diorin funnel card]]
 - [[diorin-mid-funnel-creatives|Diorin mid funnel creatives]]
+- [[2026-12-30-diorin-work-on-pause-for-now|Diorin work on pause for now]]
 <!-- /links.py -->

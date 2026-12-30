@@ -9,6 +9,9 @@ The way of working Parth approved on 2026-12-19 (Pardewale). Brand facts (colour
 
 The order matters. The costliest mistake so far was making good-looking ads with products and prices that were not real: curtains the store does not sell, and Rs 329 on a curtain that costs Rs 559. So products and prices come first, design second.
 
+## Inside the creative funnel flow (Parth 2026-12-30)
+A set made through `creative-funnel-flow`: the products come from its start card and the design brief from `image-graphic-designer.md`, so do not stop again for a product pick or a sheet of references. The board of two options in section 2 is the flow's step 7. Prices are still read that day.
+
 ## 1. Products and prices, before any design
 
 1. Get the live store data. With Shopify: run `store_info` first and check it is the right store; only read. Never switch the connector to another store without asking.
@@ -19,7 +22,9 @@ The order matters. The costliest mistake so far was making good-looking ads with
 
 No store access: take prices from the public website that day and say so. Never copy a price from an older ad.
 
-## 2. References from Pinterest
+## 2. Format first, then references from Pinterest
+
+**Choose the format before the picture (Parth 2026-12-30):** [references/formats.md](references/formats.md), 15 image-ad formats from Fraser Cottrell. In one set use different formats, not one layout with other words. Then look for a reference in that format.
 
 See [references/pinterest.md](references/pinterest.md). Give 5 to 6 numbered references on one sheet (`scripts/sheet.py`), one line each on how it becomes this brand's ad, and your pick. Make nothing until he chooses. A go-ahead such as "start creative making" means start here, not at ChatGPT (Parth 2026-12-19, Diorin necklaces): only his words "skip references" skip this step. He picks one or two; "make it similar" means same idea and layout with our own scene, product and words.
 
@@ -37,7 +42,8 @@ When the product itself must be exact and the layout is flat (a row of products 
 - **Real-looking woman, wording that worked (2026-12-22):** "normal married woman of 33, not a model, slightly full face, visible pores, faint under-eye shadows, a small mole, shot by her sister on a phone near a window, no beauty filter", with two real photos attached. Always count beads and stones against the product photo; attach a close-up of the product if they differ.
 - **What looked like AI to him (2026-12-22):** a face straight to the camera, wide toothy smile, shiny cheeks, plain blank wall. What fixed it: body turned a little, small closed-lip smile, side window light, matte skin, a real lived-in room behind, "documentary photo, 50 mm lens". For a dull "before" side use low colour, not full black and white. Ask him which product is the "market" one before drawing it.
 - **The headline must say what the picture shows**; give him 4 to 5 lines to pick.
-- **1:1 first, 9:16 only after he approves the 1:1.**
+- **1:1 first, 9:16 only after he approves the 1:1. A static is finished only when both exist** (Parth 2026-12-29: the first Pardewale set came only in 4:5). Read the client's size rule before making.
+- **The plan names the person, clothes, room and light** of every option, so he can change them before the picture is made.
 - **Lettering is designed like the chosen reference**, inside the picture, not a generic band; the product stays large and obvious in every layout.
 - Leave "an empty strip at the top" out of the wording if possible; if ChatGPT leaves a flat white band, ask it in the same chat to continue the photo into it.
 
@@ -60,6 +66,8 @@ Open every image and look.
 - [ ] Every price matches that product and size, read today.
 - [ ] A custom-size line is not next to a price that only fits a ready size.
 - [ ] Spelling, numbers on tapes and labels.
+- [ ] Both 1:1 and 9:16 are there, each with its own layout.
+- [ ] The ad text above the picture is written, from the finished picture.
 - [ ] The 9:16 is a full picture down to the bottom edge, no empty colour block.
 - [ ] No text on a face, nothing clipped (painting over old text can cut a headline's tails).
 - [ ] The real logo, brand colours, no invented claim. Say once that AI scenes are not the real factory or a customer's home.

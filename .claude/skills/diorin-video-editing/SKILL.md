@@ -37,6 +37,12 @@ Goal (Parth 2026-12-14): he gives a video, it comes out fast, with few changes. 
 
 "Do not change anything else" = keep the picture stream and every timing; back up the current file first.
 
+### A set of new ads (Parth 2026-12-30)
+New ads for one funnel stage run through `creative-funnel-flow`; this skill then does the video part. Before the sample, show him three things (rules: `.claude/skills/creative-funnel-flow/references/making-rules.md`):
+1. **The source of every shot:** our clip, photo, website, motion, AI clip or to film.
+2. **The product list for the whole set:** video -> piece(s). Not one mangalsutra in every video.
+3. **AI clips:** lips closed, eyes on the hands, premium home, one person through the set, never as proof, and the jewellery is never drawn by AI.
+
 ## 3. Folder structure (made by `new_job.sh`)
 ```
 Ai edits\<Job>\

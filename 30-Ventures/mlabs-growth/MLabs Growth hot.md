@@ -12,6 +12,9 @@ Up: [[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]
 
 # MLabs Growth — hot
 
+## Creative flow for all brands (2026-12-30, built, not yet run on a real job)
+One start message, 11 steps, Parth chooses at each stop: skill `creative-funnel-flow`. Waiting: answers of Mehul and Parth Bhanderi on the [team page](strategy/2026-12-30-creative-flow-brief-for-team.html), and the first brand. -> [[2026-12-30-creative-funnel-flow-built-for-all-brands]]
+
 ## My videos (artifact-verified 2026-11-03)
 **25 finished videos** are in `FINAL - MLabs Videos\` → [[30-Ventures/mlabs-growth/execution/motion-edits|list]]:
 - 7 Hindi Meta ads (V09–V15)

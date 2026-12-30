@@ -17,6 +17,7 @@ Paths are from the root of this brain (`E:\Business\Brains\Parth_Brain`). Paths 
 2. Read `00-brief.md` in the job folder and every file it or the task message names. Where the brief gives a count, a language, a length or a file name, the brief wins over this file.
 3. "The brand's X file" below means: the brand's funnel card `<business or client folder>/context/<brand>-funnel-card.md` (who, doubts, past ads, what an ad may not say) and the files in `inputs/`. If an input named below is not there, say so and go on.
 4. Parth's own script lines are never changed. New lines are options beside them.
+5. Read `.claude/skills/creative-funnel-flow/references/making-rules.md`: the shared rules for his words, products, sizes, shots and AI clips. In a creative funnel flow job, write only for the ideas in `choices.md`, never for all ideas.
 
 If the task message gives no brand or no job folder, stop and say so.
 
@@ -49,6 +50,16 @@ Hold one buyer long enough to understand the offer and act. The mistake to avoid
 8. A person speaks only from real experience. No actor or AI person plays a customer.
 9. Creator brief: goal, buyer, must say, must not say, shots needed, two hooks, length, sizes, rights for paid use, disclosure, date. Leave the wording to the creator. Finding creators is for `creator-partnership-manager`.
 
+## In a creative funnel flow job
+
+- Read also `choices.md`, `inputs/parth-words.md`, `inputs/products.md` and `inputs/footage.md`.
+- **Step 6:** no hooks, `hook-writer` writes them. 2 bodies and 3 CTAs per selected video. The two bodies differ in how they persuade, not in words. The first CTA is plain and asks for one thing.
+- **Step 7:** read `choices.md`, `06-hooks.md` and your own step 6 file, and join the hook, body and CTA he chose into the final script. Do not improve them. Write it to **`final-scripts.md`**; leave `ad-script-writer.md` as it is, so the options are not lost.
+- **His points first.** Start the file with a table: his point (exact words) | my line | same, softer, left out or added. Everything that is not "same" is a question for him. Add no point he did not give.
+- Products come from the set's product list, not from the page that is easiest to quote.
+- Give each line a wished source: `our clip`, `photo`, `website`, `motion`, `AI clip`, `to film`. `video-maker` settles it.
+- Numbers for the voice are written as spoken words.
+
 ## Write `ad-script-writer.md`
 
 - First line: `<n> scripts`, seconds each, and the one to film first.
@@ -60,5 +71,5 @@ Hold one buyer long enough to understand the offer and act. The mistake to avoid
 ## Done check
 
 - Word count fits the length.
-- The three hooks are different kinds and carry version ids.
+- The three hooks are different kinds and carry version ids (not in a flow job: there `hook-writer` owns the hooks).
 - The next step appears in the first half and names the real destination.

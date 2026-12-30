@@ -11,7 +11,14 @@ description: Check which funnel stage ad creatives belong to (TOF, MOF, BOF) and
 
 # Funnel fit
 
-Runs the `funnel-fit-checker` agent on a set of ad ideas, scripts or a creative plan, then builds one HTML report. The rules live in `00-Shared/funnel-fit-method.md`; the brand's facts in `<brand>-funnel-card.md` beside its brand file. Do not sort creatives by hand in chat: the agent and the fixed rules are what keep the answer the same from run to run.
+Runs the `funnel-fit-checker` agent on a set of ad ideas, scripts or a creative plan, then builds one HTML report. The rules live in `references/funnel-fit-method.md`; the brand's facts in `<brand>-funnel-card.md` beside its brand file. Do not sort creatives by hand in chat: the agent and the fixed rules are what keep the answer the same from run to run.
+
+## When, and what comes first (Parth 2026-12-30)
+
+- **Before any copy is written.** Judge idea cards, so no hooks or lines are written for ideas that drop out. In a full job this is step 5 of `creative-funnel-flow`.
+- **Explain the stage first** when Parth has not seen it for this job: `.claude/skills/creative-funnel-flow/references/stage-guide.md`, with one real example per type.
+- **Compare with our footage.** Put `footage.md` in `inputs/`; ideas that cannot be made now are named and not offered as ready.
+- Never call a whole set "MOF" or "BOF" without this check: on 2026-12-29 all 12 Pardewale ideas were called MOF and 5 of the 14 versions were not.
 
 ## Steps
 

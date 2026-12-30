@@ -7,6 +7,9 @@ description: Make or change ad creatives for Pardewale (pardewale.in, curtains, 
 
 Parth approved the round 2 videos on 2026-12-19 ("Well done. All things are good"). This skill is that way of working.
 
+## Part of the creative funnel flow (Parth 2026-12-30)
+A set of new ads for one stage runs through `creative-funnel-flow` (11 steps, his choice at each stop); this skill gives it Pardewale's facts, voices, products and build steps. One fix or one single ad: work from here directly. The shared rules (his words, product list, AI clips, sizes, new layout) now live in `.claude/skills/creative-funnel-flow/references/making-rules.md` for every brand; a stricter Pardewale rule below wins.
+
 ## Read first
 1. `30-Ventures/mlabs-growth/clients/pardewale/Pardewale hot.md`, then `Pardewale.md`.
 2. The latest round's project folder in `clients/pardewale/projects/` (round 2: `pardewale-round-2-videos`: scripts, plan, decisions) and the Pardewale decisions. A newer decision beats this file.

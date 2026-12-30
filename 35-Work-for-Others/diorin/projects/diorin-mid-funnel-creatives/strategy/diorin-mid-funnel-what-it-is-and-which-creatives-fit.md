@@ -89,6 +89,7 @@ Related: [[2026-12-17-avatar-ads-hook-rate-and-results-by-creative-17-dec]] · [
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[diorin-funnel-card|Diorin funnel card]]
 - [[diorin-mid-funnel-13-creatives-plan|Diorin mid funnel 13 creatives plan]]
 - [[diorin-mid-funnel-creatives|Diorin mid funnel creatives]]
 <!-- /links.py -->

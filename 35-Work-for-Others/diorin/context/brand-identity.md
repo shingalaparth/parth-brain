@@ -43,6 +43,7 @@ The look every Diorin video/static must follow. Read from the logo files and dio
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[diorin-funnel-card|Diorin funnel card]]
 - [[2026-12-17-diorin-static-mangalsutra-ads-use-the-brand-rose-background|Diorin static mangalsutra ads use the brand rose background with white and the reference before-after layout]]
 - [[static-ad-prompt-mangalsutra-burned-once|Static ad prompt - mangalsutra - burned once]]
 - [[static-ad-prompt-mangalsutra-married-woman|Static ad prompt - mangalsutra - married woman]]
