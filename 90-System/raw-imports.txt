@@ -4,3 +4,5 @@
 35-Work-for-Others/diorin/evidence/sources/
 # Huberman knowledge base, whole folder copied 2026-12-22. It has its own format and its own checker (tools/check_note.py).
 60-Learning/huberman/
+# Mamta Murjani knowledge base (kb_new.py)
+60-Learning/mamta-murjani/
