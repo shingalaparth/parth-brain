@@ -86,7 +86,7 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 - Women ₹35,388, 56 buys, ROAS 1.09. Men ₹13,647, 17 buys, ROAS 1.06 (ad sets are set to Women; why men still got spend was not checked).
 - Women by age (spend / buys / ROAS): 18-24 ₹3,812/5/0.86; 25-34 ₹15,074/27/1.15; 35-44 ₹11,447/20/1.34; 45-54 ₹3,880/3/0.44.
 - Placement: Instagram Reels ₹22,483/37/1.18; Facebook Reels ₹9,291/7/0.48; WhatsApp status ₹7,299/9/0.87; Instagram feed ₹5,909/13/1.69; Facebook feed ₹1,148/3/2.44.
-- Full workbook (not asked for; Parth wants answers in chat): `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar ads report\`.
+- Full workbook (not asked for; Parth wants answers in chat): `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Ad reports\`.
 
 Earlier snapshot: [[2026-12-09-avatar-ads-meta-results|9 Dec results]].
 

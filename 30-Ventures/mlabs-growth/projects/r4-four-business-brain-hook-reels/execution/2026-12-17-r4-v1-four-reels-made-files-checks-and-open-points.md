@@ -18,7 +18,7 @@ Scripts: [[r4-script-1-2027-one-ai-business-brain|1]] · [[r4-script-2-money-los
 
 Newer version: [[2026-12-17-r4-v2-four-reels-remade|v2]] (Parth rejected the lips, voice feel and two openings).
 
-## Files (`D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R4\`)
+## Files (`D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R4\`)
 | Reel | File | Length |
 |---|---|---|
 | 1 | `MLabs R4-1 - In 2027 one Business Brain (AI voice, music).mp4` | 41.1 s |

@@ -21,7 +21,7 @@ Part of [[2026-12-28-pardewale-competitor-ads-analysis-and-next-campaign-creativ
 
 ## What was made (owner-confirmed request; files seen by Claude frame by frame)
 Parth's correction 2026-12-29: the first 5 videos had voice-overs; he wants **only b-roll clips with no voice**, so Pardewale knows how to shoot. First try archived in the folder `old first try (had voice, do not send)`.
-Folder `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Data\Send to Pardewale 2026-12-29\`: 5 competitor videos picked from the 44 saved videos where the transcript found no speech, **audio removed completely** (picture only), plus `MESSAGE to send.txt` (what each reference shows, shot list A measuring, B Surat workshop, C fitting and finished look, D real customer; how to shoot; send originals).
+Folder `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Data\Send to Pardewale 2026-12-29\`: 5 competitor videos picked from the 44 saved videos where the transcript found no speech, **audio removed completely** (picture only), plus `MESSAGE to send.txt` (what each reference shows, shot list A measuring, B Surat workshop, C fitting and finished look, D real customer; how to shoot; send originals).
 1. The Yellow Dwelling, 32 s, 139 d running: visit, measure, swatches, hang.
 2. Hillarys India, 23 s, 67 d: tape on the window frame, fitting, customer touching curtain (text labels in the picture).
 3. The Yellow Dwelling, 21 s, 139 d: hand on sheer fabric, light at the window.

@@ -2,7 +2,7 @@
 import json, os, shutil, sys, math
 
 SP = os.path.dirname(os.path.abspath(__file__))
-SHARED = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\_mlabs_shared\assets"
+SHARED = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\8 Shared\_mlabs_shared\assets"
 SITE = r"E:\Business\1 Mehul_labs\Labs"
 HOOK_END = {1: 3.45, 2: 3.60, 3: 3.45, 4: 3.78}
 END_HOLD = {1: 1.5, 2: 1.5, 3: 1.5, 4: 2.2}

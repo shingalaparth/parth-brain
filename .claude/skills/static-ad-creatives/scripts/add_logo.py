@@ -5,7 +5,7 @@ Use --color 255,248,236 --ring on dark pictures."""
 import argparse
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-FONT = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\_mlabs_shared\assets\fonts\Montserrat-Bold.ttf"
+FONT = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\8 Shared\_mlabs_shared\assets\fonts\Montserrat-Bold.ttf"
 
 ap = argparse.ArgumentParser()
 ap.add_argument("src")

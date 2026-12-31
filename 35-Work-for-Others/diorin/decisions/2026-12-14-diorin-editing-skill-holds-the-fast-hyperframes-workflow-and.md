@@ -23,7 +23,7 @@ Up: [[Diorin decisions|Diorin decisions]]
 - Include the MLabs video workflow: HyperFrames, folder structure and tools, so editing and rendering take less time and need fewer changes. Identify and verify it first.
 
 ## Why
-Skill: `.claude/skills/diorin-video-editing/` (main file, `product-ads.md` for the old rules, `scripts/kit/` new tools, snapshots of the avatar kit). Workflow source: the `mlabs-motion-edit` skill and the avatar kit in `Avatar 1,2 diorin creatives\_diorin_shared`.
+Skill: `.claude/skills/diorin-video-editing/` (main file, `product-ads.md` for the old rules, `scripts/kit/` new tools, snapshots of the avatar kit). Workflow source: the `mlabs-motion-edit` skill and the avatar kit in `1 Diorin\Avatar 1-2\_diorin_shared`.
 
 ## Check later
 The next Diorin video: time taken and number of change rounds.

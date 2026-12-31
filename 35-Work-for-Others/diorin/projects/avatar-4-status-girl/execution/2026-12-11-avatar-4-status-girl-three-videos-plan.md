@@ -15,7 +15,7 @@ Up: [[Avatar 4 status girl execution|Avatar 4 status girl execution]]
 # Avatar 4 status girl - three videos plan
 
 **Status (2026-12-11, evening): the three videos are built and rendered for Parth to check; nothing posted.** Parth first asked for a plan, then said "do it your way" with the concept: the status girl showing off her jewellery, the feeling of being noticed. Choices below marked "Claude chose" are not Parth's decisions yet.
-Raw clips: `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar 4 status girl\Raw\` (all 1080x1920, 30 fps, SDR). Concept source: [[status-girl-and-outfit-change-creative-plan]] (concept S1/S4 "Kahan se"). Kit to reuse: Avatar 1,2 `_diorin_shared` (HyperFrames) and the Avatar 3 `_tools` (voice fit, lip check, prep); rules in the `diorin-video-editing` skill.
+Raw clips: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 4 status girl\Raw\` (all 1080x1920, 30 fps, SDR). Concept source: [[status-girl-and-outfit-change-creative-plan]] (concept S1/S4 "Kahan se"). Kit to reuse: Avatar 1,2 `_diorin_shared` (HyperFrames) and the Avatar 3 `_tools` (voice fit, lip check, prep); rules in the `diorin-video-editing` skill.
 
 ## What the three clips are (measured, 2026-12-11)
 | Parth's video | File | Length | What is on it | Audio |
@@ -25,7 +25,7 @@ Raw clips: `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar 4 status gi
 | 3 Selfie | `look at this.mp4` | 20.2 s | Brown top, selfie camera, shows bangles at 4 s, talks straight to camera | **her own voice**, clear Hinglish, about -26 dB with room noise |
 
 ## What was built (measured, 2026-12-11)
-Finals in `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar 4 status girl\FINAL\` (each also in `NO MUSIC\`; -14 LUFS; no dark flash frames; frame sheets checked; **audio not heard by me**):
+Finals in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 4 status girl\FINAL\` (each also in `NO MUSIC\`; -14 LUFS; no dark flash frames; frame sheets checked; **audio not heard by me**):
 | Video | File | Length | What it is |
 |---|---|---|---|
 | 1 | `Avatar 4 - Photo Group Mein Bheji.mp4` | 25.4 s | She sends a photo, leaves; 6 group-chat banners (Girls Gang, made-up first names) arrive with 4 friend voices and dings; she returns, smiles, thinks in her own voice "Pata tha, sab poochhenge ... thank you Dee-orin, build your box offer"; offer card, end card. |

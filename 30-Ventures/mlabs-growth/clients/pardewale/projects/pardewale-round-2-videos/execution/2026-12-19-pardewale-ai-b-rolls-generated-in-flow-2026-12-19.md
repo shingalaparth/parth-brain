@@ -16,7 +16,7 @@ Up: [[Pardewale round 2 videos execution|Pardewale round 2 videos execution]]
 
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
-Flow project "Dec 19 - 12:50" on my account. Start pictures: Nano Banana (0 credits). Videos: Veo 3.1 Lite, 9:16, 720p, 8 s, from start frames. Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Pardewale videos new\1 Footage\AI b-roll\`. Prompts: [[pardewale-ai-b-roll-prompts-flow-round-2]]. Scripts: [[pardewale-video-scripts-round-2-a2-and-a3-from-parth-2026-12]]. Edit plan: [[pardewale-round-2-video-edit-plan-with-ai-b-roll-and-real-fo]].
+Flow project "Dec 19 - 12:50" on my account. Start pictures: Nano Banana (0 credits). Videos: Veo 3.1 Lite, 9:16, 720p, 8 s, from start frames. Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Pardewale videos new\1 Footage\AI b-roll\`. Prompts: [[pardewale-ai-b-roll-prompts-flow-round-2]]. Scripts: [[pardewale-video-scripts-round-2-a2-and-a3-from-parth-2026-12]]. Edit plan: [[pardewale-round-2-video-edit-plan-with-ai-b-roll-and-real-fo]].
 
 ## Status (measured 2026-12-19, frames checked for saved clips only)
 | Shot | What | State | Usable part / fault |

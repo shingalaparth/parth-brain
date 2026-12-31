@@ -16,7 +16,7 @@ Up: [[Pardewale mid funnel videos execution|Pardewale mid funnel videos executio
 
 **State: made, waiting for Parth's yes. Not in any ad.** Decision: [[2026-12-29-pardewale-videos-7-8-13-and-14-are-final-to-make-ai-clips-wh|final to make]]. Scripts: [[pardewale-mid-funnel-final-scripts-7-8-13-and-14|scripts]].
 
-Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Batch 2\English\Video creatives\` (9:16, 1080 x 1920). Project: `Batch 2\Working files\Video project (7 8 13 14)\` (`_build\mof.py` = the new scenes, `specs_mof.py` = the four edits).
+Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Batch 2\English\Video creatives\` (9:16, 1080 x 1920). Project: `Batch 2\Working files\Video project (7 8 13 14)\` (`_build\mof.py` = the new scenes, `specs_mof.py` = the four edits).
 
 | File | Length | Voice | Music (Mixkit) |
 |---|---|---|---|

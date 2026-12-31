@@ -14,7 +14,7 @@ Up: [[Low cost lead ads round 1 scripts|Low cost lead ads round 1 scripts]]
 
 # Three checks before hiring AI, our version of the Install Agent video
 
-Status: **draft, not approved** (2026-12-24). Parth asked to recreate this ad: https://www.facebook.com/ads/library/?id=2270901596811020 . Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\References\Install Agent - 4 things before hiring AI (2026-12-24)`. It is a longer form of idea 10 in [[ten-more-ad-ideas-with-message-flow-and-psychology]].
+Status: **draft, not approved** (2026-12-24). Parth asked to recreate this ad: https://www.facebook.com/ads/library/?id=2270901596811020 . Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\8 Shared\References\Install Agent - 4 things before hiring AI (2026-12-24)`. It is a longer form of idea 10 in [[ten-more-ad-ideas-with-message-flow-and-psychology]].
 
 ## The reference (watched 2026-12-24, 80 s)
 Man to camera, red blinds, dark tee, hand gestures. Punch zoom on the first frame, 2 to 3 word white captions. Big words slam in ("AUTOMATE", "USING AI") and turn into full red cards with a white icon. Cards for each point ("Who's actually doing the work?", "Managing", "Customer data"), app logos popping up, stock clips of coders, two orange flashes. Order: names the buyer, three checks (who does the work, where your data goes, has the builder run a business), then "book a call, ask us these". Music not checked. Results not visible in the Ad Library.

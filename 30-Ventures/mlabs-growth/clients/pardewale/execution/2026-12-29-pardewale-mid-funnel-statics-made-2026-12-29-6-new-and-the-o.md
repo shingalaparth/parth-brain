@@ -16,7 +16,7 @@ Up: [[Pardewale execution|Pardewale execution]]
 
 **State: approved by Parth ("all ok", 2026-12-29), in 1:1 and 9:16** ([[2026-12-29-pardewale-statics-approved-sizes-1x1-and-9x16-new-outfit-in|decision]]). Not in any ad. Picks: [[2026-12-29-pardewale-statics-drop-1-keep-2-mix-3-and-4-new-idea-for-5-1|decision]]. Page with all pictures: [[pardewale-middle-of-funnel-creative-research-and-plan|plan]], tab "New statics".
 
-Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Batch 2\English\`: `Static creatives 1x1\` (`...-1x1.jpg`, 1080 x 1080), `Static creatives 9x16\` (`...-9x16.jpg`, 1080 x 1920) and, extra, `Static creatives 4x5\` (`...-4x5.jpg`, 1080 x 1350); static 2 with the old outfit is in `Working files\Replaced\`; ChatGPT originals, review screenshot, `finish.py` (4:5) and `finish_sizes.py` (1:1, 9:16) in `Batch 2\Working files\`.
+Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Batch 2\English\`: `Static creatives 1x1\` (`...-1x1.jpg`, 1080 x 1080), `Static creatives 9x16\` (`...-9x16.jpg`, 1080 x 1920) and, extra, `Static creatives 4x5\` (`...-4x5.jpg`, 1080 x 1350); static 2 with the old outfit is in `Working files\Replaced\`; ChatGPT originals, review screenshot, `finish.py` (4:5) and `finish_sizes.py` (1:1, 9:16) in `Batch 2\Working files\`.
 
 | File | What | Price on it (store, 2026-12-29) | ChatGPT chat |
 |---|---|---|---|

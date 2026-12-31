@@ -70,5 +70,6 @@ Rows are added by `learning.py use`.
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[10-things-i-want-in-2027|10 things I want in 2027]]
 - [[add-a-knowledge-base-playlist-or-course|Add a knowledge base (playlist or course)]]
 <!-- /links.py -->

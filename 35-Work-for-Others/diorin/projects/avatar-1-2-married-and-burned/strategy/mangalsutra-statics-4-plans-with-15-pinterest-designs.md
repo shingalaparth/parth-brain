@@ -16,7 +16,7 @@ Up: [[Avatar 1-2 Married and Burned Once strategy|Avatar 1-2 Married and Burned 
 
 **Status 2026-12-22: Parth chose, four ads made: [[2026-12-22-mangalsutra-statics-designs-parth-picked]], [[2026-12-22-mangalsutra-statics-round-1-four-ads-in-two-sizes]]. The table below is the plan before his choice.** Part of [[locker-and-sone-jaisa-iteration-plan-10-creatives]] (replaces its one-line static ideas). Base: the 4-static plan Parth pasted in chat 2026-12-22.
 
-File: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Diorin static\Diorin mangalsutra statics\Mangalsutra statics plan - Locker and Sone Jaisa.html`
+File: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Static ads\Diorin mangalsutra statics\Mangalsutra statics plan - Locker and Sone Jaisa.html`
 
 ## The 4 statics
 | Static | From | Headline | Product | Claude's pick |

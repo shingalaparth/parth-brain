@@ -14,7 +14,7 @@ Up: [[Avatar 3 Mansi execution|Avatar 3 Mansi execution]]
 
 # Avatar 3 Mansi six videos
 
-**Status (2026-12-11):** Parth chose the three "ElevenLabs voice" files as final and removed all other versions → [[2026-12-11-avatar-3-outfit-girl-mansi-voice-and-final-videos|decision]]. Not posted. (2026-12-10: six files rendered, waiting for Parth's review.) Folder: `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar 3 diorin creatives\FINAL\`.
+**Status (2026-12-11):** Parth chose the three "ElevenLabs voice" files as final and removed all other versions → [[2026-12-11-avatar-3-outfit-girl-mansi-voice-and-final-videos|decision]]. Not posted. (2026-12-10: six files rendered, waiting for Parth's review.) Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 3\FINAL\`.
 
 ## What Parth asked (owner-confirmed, 2026-12-09/10)
 - Three scripts, one per dress: wedding = red kurti, layering = blue dress, college = black top. Look at every clip, find the best voice, add B-roll, captions, skin like face test **version B**, basic colour correction, jewellery looking good.
@@ -47,7 +47,7 @@ Up: [[Avatar 3 Mansi execution|Avatar 3 Mansi execution]]
 
 ## Where things are
 - Tools: `...\Avatar 3 diorin creatives\_tools\`: `a3_specs.py` (cuts, captions, crops), `a3_voice.py`, `a3_prep.py`, `a3_build.py`, `a3_render.sh <id>`, `a3_mux.sh`, `a3_lipcheck.py`. Change a cut or caption in the spec, then run prep, build, render (about 3 min per video).
-- Footage index (85 clips): `...\Ai edits\_Project Analysis\footage\avatar-3-mansi-shoot\INDEX.md`. The **grey snake-print outfit** (9 clips plus 2 bracelet-stacking clips) has no script yet.
+- Footage index (85 clips): `...\Ai edits\8 Shared\_Project Analysis\footage\avatar-3-mansi-shoot\INDEX.md`. The **grey snake-print outfit** (9 clips plus 2 bracelet-stacking clips) has no script yet.
 - Check sheets: `FINAL\_qa\`.
 
 ## Open

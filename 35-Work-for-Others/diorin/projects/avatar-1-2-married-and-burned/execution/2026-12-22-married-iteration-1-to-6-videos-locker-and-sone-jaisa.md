@@ -17,7 +17,7 @@ Up: [[Avatar 1-2 Married and Burned Once execution|Avatar 1-2 Married and Burned
 
 Made from [[locker-and-sone-jaisa-6-variation-scripts|Parth's six scripts]] and [[locker-and-sone-jaisa-iteration-plan-10-creatives|plan 2]], after the decision [[2026-12-22-married-iteration-videos-plan-2-approved-all-6-made-without|make all six, no sample first]] (owner-confirmed).
 
-**Files (2026-12-22):** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Avatar 1,2 diorin creatives\FINAL\Married iteration variations\`
+**Files (2026-12-22):** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 1-2\FINAL\Married iteration variations\`
 
 | Video | Script | Length | Music |
 |---|---|---|---|

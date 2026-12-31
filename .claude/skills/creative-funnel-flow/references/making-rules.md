@@ -24,10 +24,11 @@ Buyer, her doubt or problem, why this product answers it, the offer. One idea in
 
 ## AI clips
 - They show an idea or a feeling. Never proof, never a customer, never before and after, never how well a product works.
-- Lips closed the whole time, nobody looks at the camera, eyes on what the hands do.
+- Lips closed the whole time, nobody looks at the camera, eyes on what the hands do. In the prompt do not write speaking or lip words; set the same closed-mouth still as first and last frame (2026-12-30).
 - A premium, tidy, lived-in home or shop. One person through the set.
 - The product's print or design changes in the clip: use the store photo.
 - No maker's mark (Veo, Gemini star) in the final.
+- Never add a "Made with AI" label or any AI tag of ours on a creative (Parth 2026-12-30: everybody knows it is AI).
 
 ## Pictures
 - The picture fills the whole screen. No flat colour block at the top or bottom.

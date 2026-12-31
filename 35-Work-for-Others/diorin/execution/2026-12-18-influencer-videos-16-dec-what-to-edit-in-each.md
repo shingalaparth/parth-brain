@@ -17,7 +17,7 @@ Up: [[Diorin execution|Diorin — Execution]]
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
 **Ask (Parth 2026-12-18, owner-confirmed):** the influencer videos have no b-roll and no product close-ups; watch each, say what to edit so they look good and people watch.
-**Source:** `D:\Downloads\drive-download-20261216T051444Z-1-001` (5 files, all mangalsutras). Watched at 1 frame per second plus speech check (measured); b-roll matched from the saved clip indexes in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\_Project Analysis\footage\` (6th-shoot, track-6), not re-watched. The folder was renamed to `1 Mehul_labs`; the skills were updated.
+**Source:** `D:\Downloads\drive-download-20261216T051444Z-1-001` (5 files, all mangalsutras). Watched at 1 frame per second plus speech check (measured); b-roll matched from the saved clip indexes in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\8 Shared\_Project Analysis\footage\` (6th-shoot, track-6), not re-watched. The folder was renamed to `1 Mehul_labs`; the skills were updated.
 
 Older version: [[99-Archive/35-Work-for-Others/diorin/execution/2026-12-18-influencer-videos-16-dec-what-to-edit-in-each-2026-12-18|first plan, 18 Dec]] (it had voice changes, trims, end card and music questions; Parth removed them).
 
@@ -41,10 +41,10 @@ Older version: [[99-Archive/35-Work-for-Others/diorin/execution/2026-12-18-influ
 Method: ffmpeg + ASS captions, audio copied, 1080p; new folder `Influencer\2 - 16 Dec videos\`, originals untouched. Checks: first 4 s have no added layer, audio identical, no text on face or pendant, design pairs shown to Parth, 2 fps sheets. Open questions: captions in the first 4 s, Look A or B, close-but-not-identical designs, full length kept.
 
 ## Caption options (2026-12-18, waiting for Parth's pick)
-Parth: the first look was too faint; make it clearly visible, font up to me, then he picks before any edit. Three options in Montserrat (`_mlabs_shared\assets\fonts`), fixed place about 64% down, 2-4 words per chunk, key word highlighted: **1** bold white with dark outline and soft shadow, key word gold; **2** SemiBold white on a soft dark band, key word gold; **3** bold white with the key word in bold italic Georgia, larger. Stills sent in chat. Start only after he picks.
+Parth: the first look was too faint; make it clearly visible, font up to me, then he picks before any edit. Three options in Montserrat (`8 Shared\_mlabs_shared\assets\fonts`), fixed place about 64% down, 2-4 words per chunk, key word highlighted: **1** bold white with dark outline and soft shadow, key word gold; **2** SemiBold white on a soft dark band, key word gold; **3** bold white with the key word in bold italic Georgia, larger. Stills sent in chat. Start only after he picks.
 
 ## Done (2026-12-18): five finals made, Caption Option 1 chosen by Parth
-Folder `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Influencer\2 - 16 Dec videos\` (`<Name> - b-roll edit.mp4`; script `_work\inf_build.py`, copy in the skill folder `scripts\influencer`). Measured: audio stream byte-identical to the originals (md5), same length, nothing added in the first 4 s, 1080x1920 at 30 fps (three HDR originals converted to standard colour, Shivani 4K 60 fps to 1080p 30). Each caption is placed from a Hindi speech check (word times), not heard: skim them.
+Folder `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Influencer\2 - 16 Dec videos\` (`<Name> - b-roll edit.mp4`; script `_work\inf_build.py`, copy in the skill folder `scripts\influencer`). Measured: audio stream byte-identical to the originals (md5), same length, nothing added in the first 4 s, 1080x1920 at 30 fps (three HDR originals converted to standard colour, Shivani 4K 60 fps to 1080p 30). Each caption is placed from a Hindi speech check (word times), not heard: skim them.
 - Priya Chadda: locker clip cropped to the locker only (14.9-17.4 s); crossed-twig pendant b-roll, same design (24.4-27.4 s).
 - Shivani: ring pendant b-roll, same design (7.3-9.8 s).
 - Priya Rani: no same-design clip, so her own close-ups of the crescent pendant as cutaways (23-25.5 s, 26.2-28.3 s).

@@ -34,14 +34,12 @@ Up: [[Decisions|Decisions]]
 ## Second check, same day (Parth: "all flow is connected right check it")
 Traced all 11 steps file by file. The steps and agents were there, but the hand-overs were not all connected: agents copied from Mehul's team still looked for that team's file names. Fixed: hook writer, copywriter, strategist, designer, video planner and reviewer now read the flow's own files; the final script has its own file (`final-scripts.md`) so the options are not overwritten; skills used inside the flow no longer stop a second time; statics follow his rule "1:1 first, 9:16 after his ok"; a brand without a video skill uses the Pardewale recipe. `CLAUDE.md` now points to the skill. `scripts/check_paths.py` checks the whole chain: 18 hand-overs, 0 gaps, 24 files, 0 missing paths. Still not run on a real job.
 
+## Also in Mehul's brain (Parth 2026-12-30: "bro i have access update mehul brain")
+Pushed to his `main` as commit `8d59b08d`: the flow skill, the statics skill, the page format, and one added section in his 10 agents. Nothing of his was changed or removed; W12 stays as it was, and money and launch stay behind his gates. Status there: draft, waiting for Mehul's look. Undo: `git revert 8d59b08d`. -> [[creative-flow-update-for-mehuls-brain]]
+
 ## Open
 - Answers of Mehul and Parth Bhanderi: [[creative-flow-brief-for-team-confirmation]].
 - Which brand runs it first: [[2026-12-30-diorin-work-on-pause-for-now|Diorin is on pause]].
 - Pardewale has no brand profile for the final checker; its first verdicts are provisional.
 
 How to use it: `HOW TO USE.md`, "Start an ad set". Record of the work it came from: [[2026-12-30-pardewale-mid-funnel-work-record-28-to-30-december]]. Page format: [[creative-plan-page-format]].
-
-## Linked from
-<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
-- [[creative-flow-update-for-mehuls-brain|Creative flow update for Mehul's brain]]
-<!-- /links.py -->

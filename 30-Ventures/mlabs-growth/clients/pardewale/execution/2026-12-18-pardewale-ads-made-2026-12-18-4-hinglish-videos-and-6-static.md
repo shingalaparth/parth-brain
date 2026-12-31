@@ -16,7 +16,7 @@ Up: [[Pardewale execution|Pardewale execution]]
 
 **Made 2026-12-18 on Parth's "make all things", from his picks in [[2026-12-18-pardewale-raw-data-final-plan|the raw-data plan]] and the scripts in [[pardewale-video-scripts-and-static-ad-copy-for-team-approval|the scripts note]].** Draft for the team to check. Nothing is published or sent.
 
-**Folder (outside the brain, big media):** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Pardewale ads 2026-12-18\` with `videos\`, `statics\`, `voice\`, `_build\` (the python and ffmpeg scripts), `README.txt`, two preview sheets. Sources: the `Raw data` folder next to it.
+**Folder (outside the brain, big media):** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Pardewale ads 2026-12-18\` with `videos\`, `statics\`, `voice\`, `_build\` (the python and ffmpeg scripts), `README.txt`, two preview sheets. Sources: the `Raw data` folder next to it.
 
 ## What was made
 | File | Length | Source | Notes |

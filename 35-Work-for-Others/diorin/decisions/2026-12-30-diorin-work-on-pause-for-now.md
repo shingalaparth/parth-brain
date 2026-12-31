@@ -22,6 +22,7 @@ Up: [[Diorin decisions|Diorin decisions]]
 
 - No Diorin creative work, trial runs, listings or store changes are started until he says so. Questions about Diorin are still answered.
 - He gave no reason and no end date.
+- **2026-12-30 13:56: the MOF set continues** on his word -> [[2026-12-30-diorin-mof-set-continues-pause-lifted-for-it]]. The rest stays paused.
 - **Left as it is:** the [[diorin-funnel-card]] written the same morning (first version, not checked by him or Mehul), and the middle-of-funnel plan [[diorin-mid-funnel-13-creatives-plan]] (waiting for his OK since 29 December).
 - The new creative flow will run first on another brand: [[2026-12-30-creative-funnel-flow-built-for-all-brands]].
 

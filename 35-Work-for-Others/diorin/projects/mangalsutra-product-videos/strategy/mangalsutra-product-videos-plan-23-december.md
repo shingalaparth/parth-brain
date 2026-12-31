@@ -18,7 +18,7 @@ Up: [[Mangalsutra product videos strategy|Mangalsutra product videos strategy]]
 **Status 2026-12-23, evening:** all 36 videos made and checked: [[2026-12-23-36-mangalsutra-product-videos-made-23-december]]. Nothing uploaded, nothing changed on Shopify. Next: he watches, then says "upload".
 Older version: [[99-Archive/35-Work-for-Others/diorin/projects/mangalsutra-product-videos/strategy/mangalsutra-product-videos-plan-23-december-v1-2026-12-23|2026-12-23 v1]]
 
-**Files (outside the brain), all in** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\`: `1 Plan\Diorin-Mangalsutra-Video-Plan.pdf` (20 pages), `1 Plan\product-map.csv` (SKU, product number, link, clips with seconds, file name; used for the upload), `3 Final\` (the videos), `Music\`, `_work\clip-check\` (shot list `cuts2.py`, close-up framing `cu.py`, renderer `mk2.py`), `_work\old plans\`. Raw clips: `E:\tmp\New folder` (do not delete).
+**Files (outside the brain), all in** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Website product videos\`: `1 Plan\Diorin-Mangalsutra-Video-Plan.pdf` (20 pages), `1 Plan\product-map.csv` (SKU, product number, link, clips with seconds, file name; used for the upload), `3 Final\` (the videos), `Music\`, `_work\clip-check\` (shot list `cuts2.py`, close-up framing `cu.py`, renderer `mk2.py`), `_work\old plans\`. Raw clips: `E:\tmp\New folder` (do not delete).
 
 ## Result (measured 2026-12-23: Shopify read, all 46 links opened on diorin.com, none has a video)
 60 live mangalsutras: 14 have a video, 46 do not.

@@ -4,7 +4,7 @@ import json,sys,subprocess,io
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw
-AV=Path("D:/Exported video from capcut/1 Mehul_labs/Ai edits/Avatar 1,2 diorin creatives")
+AV=Path("D:/Exported video from capcut/1 Mehul_labs/Ai edits/1 Diorin/Avatar 1-2")
 S=Path("D:/hf-tmp")
 def grab(a):
     f,t=a

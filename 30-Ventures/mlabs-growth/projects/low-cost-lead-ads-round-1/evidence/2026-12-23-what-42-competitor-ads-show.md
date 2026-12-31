@@ -14,7 +14,7 @@ Up: [[Low cost lead ads round 1 evidence|Low cost lead ads round 1 evidence]]
 
 # What 42 competitor ads show
 
-**How (measured, 2026-12-23):** Meta Ad Library, active video ads, page sorted by most views; 3 or 4 different videos per advertiser from the top of the list, 42 in total, downloaded and watched as frames; spoken words by machine transcript (first words checked against captions where shown; BuildOur AI translated from Hindi). No spend or results are visible, so "most shown" is not "works". Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\MLabs competitor ads 2026-12-23`.
+**How (measured, 2026-12-23):** Meta Ad Library, active video ads, page sorted by most views; 3 or 4 different videos per advertiser from the top of the list, 42 in total, downloaded and watched as frames; spoken words by machine transcript (first words checked against captions where shown; BuildOur AI translated from Hindi). No spend or results are visible, so "most shown" is not "works". Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Competitor ads\MLabs competitor ads 2026-12-23`.
 
 | Advertiser | Styles seen | First line or label | Asks for |
 |---|---|---|---|

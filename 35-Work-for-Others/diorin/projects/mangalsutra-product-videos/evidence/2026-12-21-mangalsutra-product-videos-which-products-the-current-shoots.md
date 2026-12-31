@@ -16,7 +16,7 @@ Up: [[Mangalsutra product videos evidence|Mangalsutra product videos evidence]]
 
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
-**Status 2026-12-21:** done and sent to Parth. HTML: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\Diorin-Mangalsutra-Pending-Videos.html` (old copy beside it, `...-before-21-Dec-cleanup.html`).
+**Status 2026-12-21:** done and sent to Parth. HTML: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Website product videos\Diorin-Mangalsutra-Pending-Videos.html` (old copy beside it, `...-before-21-Dec-cleanup.html`).
 
 > **Correction 2026-12-23 (measured):** **Narayani was wrongly marked READY.** The clips 6th 2026, 2027, 2059, 2061, 2062, 2078 and T5 3190, 3245, 3246, 3248 show **Mahagauri** (its name is readable on a phone screen in T5 3245; Mahagauri already has a video). Narayani has no clip. Also: 6th 2077 is Bhagavati, not Gajalakshmi. With the new clips the counts changed: 32 make now, 4 to confirm, 3 weak, 7 to shoot. Current list: [[mangalsutra-product-videos-plan-23-december]].
 > Older version: [[99-Archive/35-Work-for-Others/diorin/projects/mangalsutra-product-videos/evidence/2026-12-21-mangalsutra-product-videos-which-products-the-current-shoots-2026-12-23|2026-12-23]]
@@ -24,7 +24,7 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 ## Method (seen, not guessed)
 - Status read from Shopify (Diorin store, 2026-12-21): of the 75 products in the old HTML, 29 are DRAFT and 46 are ACTIVE. The 7 newest (118-124) are active but not on the website, so their photos came from Shopify admin.
 - Each of the 46: product photo looked at; pendant, chain and bead layout written down. **Many beads** = dense strand, about 8-12 each side (25 products). **Few beads** = 1-3 single spaced beads (21). Counts are by eye.
-- Clips: the earlier footage index (`Ai edits\_Project Analysis\footage\`) for the 6th shoot, track 5 and track 6 gave candidates; R1 (13) and Prachi (12) were not indexed, so I looked at one frame from each. Each candidate was then put next to the product photo in a frame pair and judged by eye. Shoots 1 and 2 hold only the first designs (unboxing cards), already used for the 24 products with videos; not used.
+- Clips: the earlier footage index (`Ai edits\8 Shared\_Project Analysis\footage\`) for the 6th shoot, track 5 and track 6 gave candidates; R1 (13) and Prachi (12) were not indexed, so I looked at one frame from each. Each candidate was then put next to the product photo in a frame pair and judged by eye. Shoots 1 and 2 hold only the first designs (unboxing cards), already used for the 24 products with videos; not used.
 - **Rule used:** a match = same pendant and same bead layout (many vs few, similar count). Same pendant with a different bead layout = NEAR, counted as reshoot. READY = 8 s or more of matching footage across clips; THIN = under 8 s.
 - Not seen: whether the 4K 100 fps clips have real 100 fps (needed for slow motion). I did not edit or render anything.
 
@@ -92,7 +92,7 @@ Parth's point: for each product the raw footage should be searched for clips wor
 
 ## Full check of every raw clip (2026-12-21, later; replaces the counts above)
 Parth asked to check every clip against every mangalsutra, any shot type allowed as long as pendant and beads are the same, 8 s is enough, near matches and unreadable clips listed last, AI folder "3 ai" skipped. Scope: the 46 products in the HTML.
-- Method: 2 frames from each of 399 clips (6th 190, T5 89, T6 26, S1 47, S2 19, T4 3, R1 13, PRA 12) on contact sheets; 5 helper agents judged every clip against the 46 product photos (zooming when unsure); I merged the results and re-checked the disputed ones side by side. Files: `Ai edits\Web-videos\_work\` (brief, product sheets, clip sheets, `results\`).
+- Method: 2 frames from each of 399 clips (6th 190, T5 89, T6 26, S1 47, S2 19, T4 3, R1 13, PRA 12) on contact sheets; 5 helper agents judged every clip against the 46 product photos (zooming when unsure); I merged the results and re-checked the disputed ones side by side. Files: `Ai edits\1 Diorin\Website product videos\_work\` (brief, product sheets, clip sheets, `results\`).
 - Judgement calls (mine): a clip showing several designs (dish, four necklaces on an arm, several cards) is a shared shot and does not count to the 8 s; low-confidence clips go to unsure; worn round-disc clips cannot tell Gajalakshmi from Bhagavati, so both stay without a sure match; Rudrani's clips show a single big stone, not the stone cluster: unsure.
 - **READY (10):** Shivani (20.5 s), Shivakami (14.2 s), Vrinda (10.9 s), Annapurna (20.0 s), Kamala (19.0 s), Yamuna (28.2 s), Sharvani (8.7 s), Jagadamba (10.4 s), Vishalakshi (11.9 s), Narayani (47.7 s)
 - **THIN (5):** Savitri (7.3 s), Vaishnavi (2.9 s), Valli (0 s), Bhagirathi (2.9 s), Chandraghanta (7.4 s)

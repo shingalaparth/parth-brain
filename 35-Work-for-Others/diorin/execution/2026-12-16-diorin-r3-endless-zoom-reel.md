@@ -14,7 +14,7 @@ Up: [[Diorin execution|Diorin — Execution]]
 
 # Diorin R3 endless zoom reel
 
-**Ask (Parth 2026-12-16, owner-confirmed):** recreate https://www.instagram.com/p/DgSfvnHhfm_/ "same to same", focus on jewellery, size my choice, must look as good as the reference. Source folder: `D:\Exported video from capcut\Mehul_labs\Ai edits\Content diorin\R3`.
+**Ask (Parth 2026-12-16, owner-confirmed):** recreate https://www.instagram.com/p/DgSfvnHhfm_/ "same to same", focus on jewellery, size my choice, must look as good as the reference. Source folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Content reels\R3`.
 
 ## Reference (measured, all 511 frames, 2026-12-16)
 1080x900, 30 fps, 17 s, sound -14 LUFS. Each photo shrinks into a spot inside the next one and it loops. The zoom jumps 8 times a second (held 3-4 frames), eases in and out, 1 s per photo, one deep zoom takes 2 s. No border, shadow, text or other effect.

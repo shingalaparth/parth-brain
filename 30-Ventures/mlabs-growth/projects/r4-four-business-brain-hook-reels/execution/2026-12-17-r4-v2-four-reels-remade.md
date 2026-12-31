@@ -16,7 +16,7 @@ Up: [[R4 four Business Brain hook reels execution|R4 four Business Brain hook re
 
 Why: [[2026-12-17-r4-v2-filmed-mouth-at-normal-speed-voice-follows-it-with-10|his feedback on v1]]. Earlier: [[2026-12-17-r4-v1-four-reels-made-files-checks-and-open-points|v1]] (files kept in the same folder).
 
-## Files (`D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R4\`)
+## Files (`D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R4\`)
 | Reel | File | Length |
 |---|---|---|
 | 1 | `MLabs R4-1 v2 - In 2027 one Business Brain.mp4` | 43.4 s |
@@ -54,7 +54,7 @@ Reels 1-3: one take for the whole script (1b, 2b, 3d, chosen from four each); op
 Not checked: nobody has listened at full speed. Reel 1's opening still measures higher-pitched (about 155 Hz) than its rest (139 Hz); every take did that. Reels 1-3 lips are word-matched, less exact than reel 4.
 
 ## Final file names (same day, Parth: "give name proper")
-In `D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R4\`:
+In `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R4\`:
 - `MLabs R4-1 - In 2027 you need one Business Brain.mp4` (was R4-1 v4)
 - `MLabs R4-2 - How much money is your brand losing.mp4` (was R4-2 v4)
 - `MLabs R4-3 - Three problems with using AI.mp4` (was R4-3 v3)

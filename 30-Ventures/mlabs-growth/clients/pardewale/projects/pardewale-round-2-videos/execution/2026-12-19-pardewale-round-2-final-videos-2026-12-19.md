@@ -16,7 +16,7 @@ Up: [[Pardewale round 2 videos execution|Pardewale round 2 videos execution]]
 
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
-Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Pardewale videos new\4 Final\`. Build scripts: `..\_build\` (`python make.py a21 a22 a31 a32`). Scripts: [[pardewale-video-scripts-round-2-a2-and-a3-from-parth-2026-12]]. Clips: [[2026-12-19-pardewale-ai-b-rolls-generated-in-flow-2026-12-19]] (a copy is in `Pardewale\Data\AI B-roll\`). Plan: [[pardewale-round-2-video-edit-plan-with-ai-b-roll-and-real-fo]]. Choices: [[2026-12-19-pardewale-videos-use-gauri-and-anushri-voices-with-a-differe]].
+Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Pardewale videos new\4 Final\`. Build scripts: `..\_build\` (`python make.py a21 a22 a31 a32`). Scripts: [[pardewale-video-scripts-round-2-a2-and-a3-from-parth-2026-12]]. Clips: [[2026-12-19-pardewale-ai-b-rolls-generated-in-flow-2026-12-19]] (a copy is in `Pardewale\Data\AI B-roll\`). Plan: [[pardewale-round-2-video-edit-plan-with-ai-b-roll-and-real-fo]]. Choices: [[2026-12-19-pardewale-videos-use-gauri-and-anushri-voices-with-a-differe]].
 
 | File | Avatar | Length | Voice | Music (Mixkit free licence) |
 |---|---|---|---|---|

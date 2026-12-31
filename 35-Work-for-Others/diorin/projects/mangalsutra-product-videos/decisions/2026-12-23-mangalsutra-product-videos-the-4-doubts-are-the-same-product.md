@@ -23,7 +23,7 @@ Up: [[Mangalsutra product videos decisions|Mangalsutra product videos decisions]
 2. Use more and different clips in each video when we have them; pick the best, clearly visible ones, from different angles.
 3. Every video has one close-up where the pendant shows properly, without losing clip quality.
 4. A slight movement in the shots and a smooth change between clips.
-5. All work and files for this project stay in `Ai edits\Web-videos`.
+5. All work and files for this project stay in `Ai edits\1 Diorin\Website product videos`.
 
 ## Why
 Customers should see the real product clearly before buying.

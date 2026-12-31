@@ -40,5 +40,6 @@ V1 Measure. Choose. Order. Delivered. · V2 Made exactly for your window · V3 M
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-30-pardewale-ads-23-to-30-dec-read-30-dec|Pardewale ads 23 to 30 Dec read 30 Dec]]
 - [[2026-12-29-pardewale-shoot-request-5-reference-videos-and-message-for-h|Pardewale shoot request: 5 reference videos and message for Hardik 2026-12-29]]
 <!-- /links.py -->

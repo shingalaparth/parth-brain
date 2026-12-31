@@ -40,6 +40,8 @@ Steps 5 and 7 need pictures: put them on the page (the same page grows from step
 - A list of changes from him: say back what each one becomes, then do all of them.
 - A remark about quality means "better", not "never". Do not turn it into a ban.
 
+- If he says the ideas are bad or all the same, do not rewrite them. Go outside the category: show real ads of brands whose creatives look very different, and wait for his direction (Parth 2026-12-30, Diorin).
+
 ## Skills used inside the flow do not stop again
 - `mlabs-client-research`: step 1 is the say-back. Use only its parts on finding, counting and saving competitor ads.
 - `static-ad-creatives`: products come from the start card, and its board of two options with references **is** step 7. No extra product or reference stop.

@@ -17,7 +17,7 @@ Up: [[Diorin execution|Diorin — Execution]]
 **Ask (Parth 2026-12-11, owner-confirmed):** the voice in Influencer video 1 is very low; replace it with the best-matching AI voice, with a very good lip sync and the same dialogue, change nothing else, give a final output.
 
 ## Result
-- Source: `D:\Exported video from capcut\Mehul_labs\Ai edits\Influencer\1\Sakshi.mp4` (1080x1920, 48.05 s, burned-in Hinglish captions). Original voice: -29 LUFS (measured), median pitch about 205 Hz (measured).
+- Source: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Influencer\1\FINAL\Sakshi.mp4` (1080x1920, 48.05 s, burned-in Hinglish captions). Original voice: -29 LUFS (measured), median pitch about 205 Hz (measured).
 - Final: `...\Influencer\1\Sakshi - AI voice.mp4`. Picture stream is byte-identical to the original (md5 equal, measured); audio is one new track at -16 LUFS, true peak -1.5 dB (measured).
 - Voice: ElevenLabs **Diljit - Real, Interactive Creator** (`My0mR3c46zfLzarhcdr6`), model eleven_v4. Chosen over Tara (`aNnO65TW7CZj1Y6Xu59X`) and Anushri (`H6LOTdJi15VyDWOPCXGZ`) because its median pitch (about 241 Hz) was closest to hers (Tara 237, Anushri 269; measured) and its description is a casual, real creator. Chosen by analysis, not by listening. **Parth has not listened yet.**
 - Dialogue: follows the burned-in captions (her real words), which differ a little from the pasted script ("of this video", "just send him this reel", "Imagine, you are sending him a cute reel", "Kya different feeling hai", no "bhi" after budget-friendly). The rest follows the script.
@@ -30,7 +30,7 @@ Up: [[Diorin execution|Diorin — Execution]]
 
 ## Background music (Parth 2026-12-11: "add same bg music, same beat")
 - **Finding (measured):** Sakshi.mp4 has no background music. Under her voice the steady floor is 22 to 30 dB below the average in every band, pauses are -45 to -55 dB, quietest frames -64 dB, stereo is almost mono (side 12 dB under mid), no steady beat. Likely the music is added later in Instagram, or was never there.
-- **Option made, not confirmed:** `Sakshi - AI voice + music (india-florinone).mp4`: Diorin ads music `_Project Analysis\shared-assets\Mangalsutra-TOFU-music\india-florinone.mp3`, started at 17.08 s of the track so its real beats (136 bpm) land on most cuts (score 6.9 of 17, only slightly above chance; interpretation), 20.5 dB under the voice (measured), ducked, -16 LUFS. Parth did not choose this track; waiting for his pick.
+- **Option made, not confirmed:** `Sakshi - AI voice + music (india-florinone).mp4`: Diorin ads music `8 Shared\_Project Analysis\shared-assets\Mangalsutra-TOFU-music\india-florinone.mp3`, started at 17.08 s of the track so its real beats (136 bpm) land on most cuts (score 6.9 of 17, only slightly above chance; interpretation), 20.5 dB under the voice (measured), ducked, -16 LUFS. Parth did not choose this track; waiting for his pick.
 
 ## Music chosen by Parth (2026-12-11, owner-confirmed): `the_mountain-beat-513151.mp3`
 - Parth said Sakshi.mp4's own audio should carry the music; it has none (see above), so he supplied `D:\Downloads\the_mountain-beat-513151.mp3` (88 s, 107.7 bpm, copy in `_project-ai-voice`).
@@ -38,7 +38,7 @@ Up: [[Diorin execution|Diorin — Execution]]
 - The india-florinone option is superseded.
 
 ## Project files
-`D:\Exported video from capcut\Mehul_labs\Ai edits\Influencer\1\_project-ai-voice\` : generated voice lines, placement list, build script, README. The files stay outside the brain (large media).
+`D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Influencer\1\_project-ai-voice\` : generated voice lines, placement list, build script, README. The files stay outside the brain (large media).
 
 ## Open
 - Parth must listen: voice choice, and the spots where a word may sit about 0.2 to 0.3 s off (10 to 16 s and 43 to 47 s are the least sure).

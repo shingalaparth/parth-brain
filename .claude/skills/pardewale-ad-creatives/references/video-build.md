@@ -30,7 +30,7 @@ python make.py a21 a22 a31 a32                            # render + mix into 4 
 - Spending: speech needs no confirmation; never repeat a call to "retry".
 
 ## Music
-The licensed tracks on this PC (Mixkit free licence): `...\Ai edits\Avatar 4 status girl\music\`. Never the commercial songs in `D:\EDITING raw\bg music`.
+The licensed tracks on this PC (Mixkit free licence): `...\Ai edits\1 Diorin\Avatar 4 status girl\music\`. Never the commercial songs in `D:\EDITING raw\bg music`.
 
 | Track | Feel | Used for |
 |---|---|---|

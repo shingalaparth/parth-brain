@@ -29,7 +29,7 @@ Up: [[Mangalsutra product videos execution|Mangalsutra product videos execution]
 - **All 33 live, 24 December 2026 (artifact-verified):** the other 32 went up on Parth's word ("ok now upload ... 32 video"), original files from `Finals done`, with music, video first. Checked on all 33 public pages: right product, video first, sound inside, all old photos kept in the same order; the other 27 live mangalsutras unchanged. 47 of 60 live mangalsutras now have a video; the 13 without one are the shoot list. Tools and the check picture: `_work\upload\` (`send.py`, `verify.py`, `sent.json`, `live-check-33.jpg`, photo order from before).
 - **Afternoon, 24 December:** Parth approved 14 and sent 19 back for a new shoot -> [[2026-12-24-mangalsutra-videos-14-approved-19-to-shoot-and-make-again]].
 
-**Files:** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\3 Final\` (one mp4 per product, name = SKU + product, plus `All 36 videos.jpg`). Music: `Web-videos\Music\` (66 tracks downloaded, `music-list.csv` says which is where). Upload map: `1 Plan\product-map.csv`.
+**Files:** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Website product videos\3 Final\` (one mp4 per product, name = SKU + product, plus `All 36 videos.jpg`). Music: `1 Diorin\Website product videos\Music\` (66 tracks downloaded, `music-list.csv` says which is where). Upload map: `1 Plan\product-map.csv`.
 
 **Measured on all 36:** 1080x1920, 30 fps, 7.7 to 9.9 s, one sound track each, about -16 LUFS, no flashes, no repeated or dark frames. Frames of every video looked at: right product, pendant inside the website's middle square. **Music not checked by ear**; no singing found by the voice check.
 

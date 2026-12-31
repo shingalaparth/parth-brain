@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 AV = HERE.parent
-PA = AV.parent / "_Project Analysis" / "footage"
+PA = next(d for d in AV.parents if (d / "8 Shared").is_dir()) / "8 Shared" / "_Project Analysis" / "footage"
 SETS = {"t5": PA / "track-5-avatars", "t6": PA / "track-6", "6th": PA / "6th-shoot"}
 ORDER = ["married-1", "married-2", "married-3", "burned-1", "burned-2", "burned-3", "married-5", "married-6"] + [f"married-i{n}" for n in range(6, 12)]
 

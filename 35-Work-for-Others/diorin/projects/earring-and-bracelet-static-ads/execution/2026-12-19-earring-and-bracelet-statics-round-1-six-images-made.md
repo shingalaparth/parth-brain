@@ -18,7 +18,7 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 
 **Status 2026-12-19:** made and sent after Parth's "Yes, make all six", waiting for his review. Not posted, not in Meta. Picks and layouts: [[earring-and-bracelet-statics-products-and-layouts|plan]].
 
-Files (1080x1350): `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Diorin static\Diorin earring and bracelet statics\`; untouched ChatGPT files, layout references and logo script in `_raw from ChatGPT\`.
+Files (1080x1350): `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Static ads\Diorin earring and bracelet statics\`; untouched ChatGPT files, layout references and logo script in `_raw from ChatGPT\`.
 
 | File | Price on image | ChatGPT chat |
 |---|---|---|

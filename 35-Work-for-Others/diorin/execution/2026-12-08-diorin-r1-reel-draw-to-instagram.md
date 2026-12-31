@@ -17,7 +17,7 @@ Up: [[Diorin execution|Diorin — Execution]]
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
 ## Ask (owner-confirmed, Parth 2026-12-08)
-Edit `D:\Exported video from capcut\Mehul_labs\Ai edits\Content diorin\R 1` (reference + 2 raw WhatsApp clips) like the reference; colour correct the dark clips; the phone screen looked bad, so rebuild it like the reference and fit it properly.
+Edit `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Content reels\R 1` (reference + 2 raw WhatsApp clips) like the reference; colour correct the dark clips; the phone screen looked bad, so rebuild it like the reference and fit it properly.
 
 ## Result (measured on the final file)
 - `R 1\FINAL\Diorin R1 - Draw To Instagram.mp4`: 11.4 s, 1080x1920, 30 fps, -14.0 LUFS, peak -2.1 dBFS. Not posted.

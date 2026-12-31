@@ -14,7 +14,7 @@ Up: [[Diorin context|Diorin — Context]]
 
 # Diorin funnel card
 
-**Diorin work is on pause since 2026-12-30; this card was written just before and is not in use.** **First version, 2026-12-30, written by Claude from notes already in the brain. Waits for Parth's and Mehul's check.** Nothing new was read in Meta or the store today. Used by `funnel-fit-checker` and `creative-funnel-flow`. Internal: has private numbers. Scope: diorin.com, mangalsutra first. Not Sanskruti.
+**Diorin work is on pause since 2026-12-30, except the MOF set, which Parth continued the same day ([[2026-12-30-diorin-mof-set-continues-pause-lifted-for-it]]). For that set this card is in use.** **First version, 2026-12-30, written by Claude from notes already in the brain. Waits for Parth's and Mehul's check.** Nothing new was read in Meta or the store today. Used by `funnel-fit-checker` and `creative-funnel-flow`. Internal: has private numbers. Scope: diorin.com, mangalsutra first. Not Sanskruti.
 
 ## Who is in each stage
 
@@ -71,6 +71,8 @@ An idea that needs one of these is `blocked` until the "unless" is met. Sources:
 | A customer review as a mangalsutra review | It is about a mangalsutra |
 | AI-drawn jewellery, an AI comparison or before and after | Real footage of real pieces |
 | A return promise | The site's two return rules are made one |
+
+**Offer, newer (Parth 2026-12-30, owner-confirmed):** "our offer is buy one, get two free" for these creatives -> [[2026-12-30-diorin-mof-creatives-use-buy-1-get-2-free-brand-rose-and-par]]. The website showed any 2 for ₹699 that day, so the offer has to be live before they run. Do not swap it for ₹999 or ₹699 wording without asking him.
 
 ## Format notes
 

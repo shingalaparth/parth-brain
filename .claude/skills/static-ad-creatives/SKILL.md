@@ -48,6 +48,8 @@ When the product itself must be exact and the layout is flat (a row of products 
 - Leave "an empty strip at the top" out of the wording if possible; if ChatGPT leaves a flat white band, ask it in the same chat to continue the photo into it.
 
 - Brand colours for brand parts; no buttons, no "Shop now".
+- Never add a "Made with AI" label or any AI tag (Parth 2026-12-30).
+- No decorative flowers, petals or sprigs as props (Parth 2026-12-30: they show the image is AI made).
 - The photo fills the whole frame. A white header above a picture reads as blank.
 - Price written into the headline ("Curtains starting from / Rs 499 (very large) / next line"), or in the bottom band. A round price sticker did not sit well.
 - Real logo added with code (`scripts/add_logo.py`), with the brand name written under it: the text inside a small logo cannot be read on a phone.
@@ -75,7 +77,7 @@ Open every image and look.
 ## 6. Files and records
 
 - **Diorin, once approved:** move the ads into a `FINAL` folder and name them after the line on the ad, like his final videos: `Mangalsutra 1 - Gold Wala Locker Mein - 1x1.jpg` (Parth 2026-12-22). Only finished ads in `FINAL`; plans go to `Archive\plans`, references to `_raw from ChatGPT`.
-- **Diorin (Parth moved them 2026-12-19):** every static round goes in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Diorin static\<Diorin ... statics>\`, never loose in `Ai edits`.
+- **Diorin (Parth moved them 2026-12-19):** every static round goes in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Static ads\<Diorin ... statics>\`, never loose in `Ai edits`. A picture waiting for his yes also goes to `Ai edits\0 TO CHECK` (Parth 2026-12-30).
 
 - Name: `<BRAND>-<avatar>-<next number>-<what it shows>.jpg`, for example `PW-A2-5-tiny-workshop.jpg`. No price, "final" or version words.
 - The folder he looks at holds only current files. Move the replaced one to the client's `Archive\` the same moment; never delete.

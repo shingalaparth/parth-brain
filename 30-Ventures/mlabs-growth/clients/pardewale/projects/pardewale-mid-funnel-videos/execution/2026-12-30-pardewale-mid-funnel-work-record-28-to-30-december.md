@@ -284,7 +284,7 @@ Agents only in Mehul's brain today: `competitor-ad-researcher`, `creative-strate
 > update and give me final all creatives
 
 **39. 29 Dec, 19:50**
-> D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Batch 2\English
+> D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Batch 2\English
 > Cehck name and thigns is ready ?
 
 

@@ -15,7 +15,7 @@ Made 2026-12-03 for the six Diorin avatar creatives (Married Women 1-3, Burned O
 | `PLAN.md` | generated clip plan + reuse check (`python _diorin_shared\plan_report.py`) |
 | `_diorin_shared\` | this kit |
 
-Clip analysis (do not re-watch the footage): `_Project Analysis\footage\track-5-avatars\INDEX.md` and `...\6th-shoot\INDEX.md`.
+Clip analysis (do not re-watch the footage): `8 Shared\_Project Analysis\footage\track-5-avatars\INDEX.md` and `...\6th-shoot\INDEX.md`.
 
 ## Commands (run from `_diorin_shared`, plain `python`)
 ```
@@ -67,7 +67,7 @@ python plan_report.py                                                           
 ## Changes in the skill copy (2026-12-14)
 - Clips of this job: `"job:<file name>"` (index written by `scripts/kit/intake.py`); seconds where someone talks are avoided (`"speech_ok": true` on a shot overrides).
 - No sound effects unless the spec has `"sfx": true`.
-- Music is read from `_Project Analysis\shared-assets\Mangalsutra-TOFU-music` (the old `Mangalsutra TOFU\_music` folder is gone).
+- Music is read from `8 Shared\_Project Analysis\shared-assets\Mangalsutra-TOFU-music` (the old `Mangalsutra TOFU\_music` folder is gone).
 
 ## Added 2026-12-22 (Married Iteration 1-6)
 - Clips made in Google Flow go in `source-ai-clips\` with a `probe.json` (list of `file, path, duration_s, display_w, display_h, hdr`) and are used as `"ai:<file name without .mp4>"`.

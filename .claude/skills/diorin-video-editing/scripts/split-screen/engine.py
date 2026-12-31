@@ -7,10 +7,10 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
 from scipy.signal import butter,sosfilt,fftconvolve
 warnings.filterwarnings("ignore")
-HERE=os.path.dirname(os.path.abspath(__file__)); P=os.path.dirname(os.path.dirname(HERE)); RAW=P+"/raw/"; AE=os.path.dirname(P)
+HERE=os.path.dirname(os.path.abspath(__file__)); P=os.path.dirname(os.path.dirname(HERE)); RAW=P+"/raw/"; AE=os.path.dirname(os.path.dirname(P))
 M="mangalustra making/IMG_"; R="Rakhdi/IMG_"; Q="QC/IMG_"; N="navratri/IMG_"; VID="Rakhdi/VID20260729105755"
 FPS=30; W,H=1080,1920; SR=48000; OW,OH=1296,2304
-MUS=AE+"/_Project Analysis/shared-assets/Mangalsutra-TOFU-music/"; SFX="D:/EDITING raw/Sound Effects(premium)/Essential SFX/"
+MUS=AE+"/8 Shared/_Project Analysis/shared-assets/Mangalsutra-TOFU-music/"; SFX="D:/EDITING raw/Sound Effects(premium)/Essential SFX/"
 LOGO="D:/Editing Project/Diorin/Logo/"; GF="C:/Windows/Fonts/georgia"
 IV=(252,248,241); BL=(255,214,227); WINE=(142,79,104); INK=(43,32,36); CREAM=(251,246,241); GOLD=(214,170,96)
 def font(sz,it=False,bold=False): return ImageFont.truetype(GF+("z" if it and bold else "i" if it else "b" if bold else "")+".ttf",sz)

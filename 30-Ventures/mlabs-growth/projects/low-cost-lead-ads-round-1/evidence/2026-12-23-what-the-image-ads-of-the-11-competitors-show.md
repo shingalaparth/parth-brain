@@ -31,7 +31,7 @@ Up: [[Low cost lead ads round 1 evidence|Low cost lead ads round 1 evidence]]
 | Kekoa MacAuley | 0 | None | [page](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=image_and_meme&view_all_page_id=2092982571028241) |
 
 ## The ten references saved
-Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\MLabs competitor ads 2026-12-23\6 Static ads` (file name is advertiser_adID).
+Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Competitor ads\MLabs competitor ads 2026-12-23\6 Static ads` (file name is advertiser_adID).
 
 | For static | Advertiser | Ad | Running since | Kind |
 |---|---|---|---|---|

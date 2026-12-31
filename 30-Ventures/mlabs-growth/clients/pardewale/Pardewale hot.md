@@ -6,7 +6,7 @@ summary: "What is live at Pardewale right now."
 up: "[[Pardewale|Pardewale]]"
 status: active
 created: "2026-12-15"
-updated: "2026-12-29"
+updated: "2026-12-31"
 visibility: private
 ---
 Up: [[Pardewale|Pardewale]]
@@ -14,6 +14,8 @@ Up: [[Pardewale|Pardewale]]
 # Pardewale hot
 
 ## Live now
+- **Ads 21 to 30 Dec, Meta and store (read 31 Dec):** Rs 25,481 spent, 11 store orders from our ads Rs 34,245, ROAS 1.34 (Meta says 12 and 1.41, one order counted twice). Best A2-V3 (5.00) and past buyers (1 order, 9.57). Budget now Prospecting 1,600, catalog 800, past buyers 114. -> [[2026-12-31-pardewale-ads-21-to-30-dec-with-store-check|report]]
+- **Ads 23 to 30 Dec (Meta, read 30 Dec 13:55):** Rs 24,083 spent, 12 orders, ROAS 1.49. Best: A2-V3 direct manufacturer (5.49). Since 30 Dec: catalog campaign Rs 800 a day, Prospecting down to Rs 1,800, A2-V2 off. Store orders not checked (connector on Diorin). -> [[2026-12-30-pardewale-ads-23-to-30-dec-read-30-dec|report]]
 - **23 Dec ads (read 24 Dec, Meta):** Rs 3,896 spent, 3 orders Rs 11,442, ROAS 2.94; store last checked 23 Dec 18:32. -> [[2026-12-23-pardewale-first-english-ads-results-read-2026-12-23|results]]
 - **2026-12-18: Pardewale work starts (owner-confirmed by Parth).** This chat is the Pardewale chat; it starts from the [[pardewale-final-report|final report]]. Avatars on file: 4 (A1 Careful Measurer, A2 Smart Refresher, A3 Sleep and Light Protector, A4 Project Buyer), all "our reading" until customer words or tests confirm them; first two lanes to test: L1 (A1 × fit you can trust) and L2 (A2 × price of the whole window).
 - **2026-12-16, 3:00 to 3:30 PM IST:** Review Meeting 1 with Pardewale.in, [Google Meet](https://meet.google.com/iqh-tpgg-kkm) (reported: invite pasted by me on 2026-12-16; outcome not recorded yet).
@@ -24,7 +26,7 @@ Up: [[Pardewale|Pardewale]]
 
 - **2026-12-18: video creatives for A2 and A3** ([[2026-12-18-pardewale-make-video-creatives-for-a2-and-a3-because-video-h|decision]]). Evidence: [[2026-12-18-pardewale-top-10-competitors-video-creatives-seen-2026-12-18|what the top 10 brands run (25 videos watched)]]. Ideas: [[pardewale-video-ideas-for-a2-and-a3|12 ideas, 6 per avatar]]. Pick 3 static + 2 video per avatar: [options page, click to select](strategy/2026-12-18-pardewale-a2-a3-creative-options.html) (10 statics and 12 videos, with ad links). To ask Hardik: [[2026-12-18-ask-hardik-for-footage-for-the-a2-and-a3-videos|7 answers and the shoot sheet]] (not sent yet).
 
-- **2026-12-18: Hardik's raw data** (29 photos, 5 videos, a 55-page project PDF) is in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Data\Raw data` (moved by Parth into `Data`, with the posts and GMB creatives; seen 2026-12-19). Final plan with pictures and picks to select: [raw-data final plan](strategy/2026-12-18-pardewale-raw-data-final-plan.html). Waiting for Parth to choose 3 static + 2 video per avatar.
+- **2026-12-18: Hardik's raw data** (29 photos, 5 videos, a 55-page project PDF) is in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Data\Raw data` (moved by Parth into `Data`, with the posts and GMB creatives; seen 2026-12-19). Final plan with pictures and picks to select: [raw-data final plan](strategy/2026-12-18-pardewale-raw-data-final-plan.html). Waiting for Parth to choose 3 static + 2 video per avatar.
 
 - **2026-12-18: Parth picked** videos A2-V3, A2-V1, A3-V2, A3-V3 and statics A2-S2, S3, S4, A3-S2, S3, S4 from the raw-data plan. Scripts (hook, problem, solution, proof, cta) and static copy are drafted for team approval: [[pardewale-video-scripts-and-static-ad-copy-for-team-approval|scripts note]] · [shareable page](scripts/2026-12-18-pardewale-scripts-and-static-copy-for-approval.html). Voice: not Mehul's; Sindhura first choice, Nimbu alternative, 10 s tests after approval. Nothing built yet.
 

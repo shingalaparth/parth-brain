@@ -38,6 +38,7 @@ Pardewale's numbers for the M4 ad rules (Mehul's brain `00-Shared/m4-ad-rules.md
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[2026-12-31-pardewale-ads-21-to-30-dec-with-store-check|Pardewale ads 21 to 30 Dec with store check]]
 - [[pardewale-ads-playbook|Pardewale ads playbook]]
 - [[pardewale-funnel-card|Pardewale funnel card]]
 <!-- /links.py -->

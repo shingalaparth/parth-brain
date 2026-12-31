@@ -18,7 +18,7 @@ Claims: each line below is tied to a moment in the screen recording (seen 2026-1
 
 Project: [[r3-business-brain-two-ai-test-reel|R3 Business Brain two AI test reel]]. Plan: [[2026-12-15-r3-reel-plan-two-ais-same-prompt-hook-on-camera-script-appro|decision]].
 
-## Raw files (D:, `Content Mlabs\R3\`, copied from `E:\Downloads\Videos\Raw Videos\mlabs\video mlabs\`)
+## Raw files (D:, `2 MLabs\Content reels\R3\`, copied from `E:\Downloads\Videos\Raw Videos\mlabs\video mlabs\`)
 | File | What it is (seen) |
 |---|---|
 | `Screen Recording 2026-12-15 123132.mp4` | 272 s, 1908x1080, split screen. Left: a normal AI chat app. Right: Claude with the "My Brain" environment. Near-silent audio, no voice. |

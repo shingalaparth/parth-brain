@@ -24,12 +24,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 AV = HERE.parent
-AE = AV.parent
-if not (AE / "_Project Analysis").exists():          # a job made outside "Ai edits" still finds the shared index and music
-    AE = Path(r"D:\Exported video from capcut\Mehul_labs\Ai edits")
-PA = AE / "_Project Analysis" / "footage"
+# "Ai edits" is the folder that holds "8 Shared"; a job made elsewhere still finds the shared index and music
+AE = next((d for d in AV.parents if (d / "8 Shared").is_dir()),
+          Path(r"D:\Exported video from capcut\1 Mehul_labs\Ai edits"))
+PA = AE / "8 Shared" / "_Project Analysis" / "footage"
 SETS = {"t5": PA / "track-5-avatars", "t6": PA / "track-6", "6th": PA / "6th-shoot", "job": AV / "analysis", "ai": AV / "source-ai-clips"}   # "job:<clip>" = this job's own footage (intake.py)
-MUSICDIR = AE / "_Project Analysis" / "shared-assets" / "Mangalsutra-TOFU-music"      # moved (found missing 2026-12-14)
+MUSICDIR = AE / "8 Shared" / "_Project Analysis" / "shared-assets" / "Mangalsutra-TOFU-music"      # moved (found missing 2026-12-14)
 if not MUSICDIR.exists():
     MUSICDIR = AE / "Mangalsutra TOFU" / "_music"
 sys.path.insert(0, str(HERE))

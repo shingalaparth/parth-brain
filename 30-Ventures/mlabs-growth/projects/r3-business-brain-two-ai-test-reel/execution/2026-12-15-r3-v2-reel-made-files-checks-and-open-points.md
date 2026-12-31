@@ -17,7 +17,7 @@ Up: [[R3 Business Brain two AI test reel execution|R3 Business Brain two AI test
 Changes asked for in [[2026-12-15-r3-v2-changes-cut-start-captions-up-bees-music|the v2 decision]]. v1 stays as it was: [[2026-12-15-r3-v1-reel-made-files-checks-and-open-points|R3 v1]]. Same script and the same no-real-data rule ([[2026-12-15-no-real-business-data-in-public-videos-or-scripts-blur-numbe|rule]]).
 
 ## The file
-`D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3\out\MLabs R3 v2 - Same prompt, normal AI vs Business Brain (music).mp4`. 50.2 s (v1 was 56.7 s), 1080x1920, 30 fps, -14.1 LUFS, peak -1.4 dBFS (measured). Not yet watched by Parth.
+`D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R3\out\MLabs R3 v2 - Same prompt, normal AI vs Business Brain (music).mp4`. 50.2 s (v1 was 56.7 s), 1080x1920, 30 fps, -14.1 LUFS, peak -1.4 dBFS (measured). Not yet watched by Parth.
 
 ## What changed
 - **Start:** the first 0.5 s of the clip is cut, so he is mid-gesture on frame 0 and speaks at about 0.35 s. Slow push-in on the hook (to about 107%), on the brain clip and on every screen panel.

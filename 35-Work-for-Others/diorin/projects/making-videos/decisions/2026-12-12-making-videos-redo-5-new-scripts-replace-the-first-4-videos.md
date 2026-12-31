@@ -25,7 +25,7 @@ Up: [[Making videos decisions|Making videos decisions]]
 - Logo from `D:\Editing Project\Diorin\Logo` per brand: scripts that say "Sanskruti by Diorin" end on the Sanskruti outro, script 2 ("diorin.com") ends on the Diorin logo.
 
 ## How it was done (Claude's choices, open for Parth)
-- "Delete" was done as **move**: the 4 old finals are in `Making videos Diorin\_old versions\2026-12-11 first 4 videos\` (never delete).
+- "Delete" was done as **move**: the 4 old finals are in `1 Diorin\Making videos\_old versions\2026-12-11 first 4 videos\` (never delete).
 - Voice: Geet M for all 5 (Parth picked Geet for Avatar 4 on 2026-12-12); not yet heard by Parth.
 
 ## Open

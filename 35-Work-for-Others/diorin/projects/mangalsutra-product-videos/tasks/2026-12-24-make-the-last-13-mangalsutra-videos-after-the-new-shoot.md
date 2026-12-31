@@ -26,7 +26,7 @@ Up: [[Mangalsutra product videos tasks|Mangalsutra product videos tasks]]
 
 ## Products
 New shoot: Gajalakshmi, Sharada, Narayani, Sindhu, Kirti, Gomati, Dhriti. Shoot again: Shivakami, Vrinda, Kamala, Annapurna, Sharvani, Bhagavati, Savitri, Meenakshi, Rudrani, Rajeshwari, Gayatri, Yamuna, Shraddha, Bhuvaneshwari, Jaya, Siddhi, Sanjna, Vishalakshi, Sarayu, Godavari, Valli, Bhagirathi, Shankari, Chandraghanta, Shashvati.
-Shoot PDF: `Web-videos\1 Plan\Diorin-Shoot-List-32-Mangalsutras.pdf` (6 clips each, 192 in all).
+Shoot PDF: `1 Diorin\Website product videos\1 Plan\Diorin-Shoot-List-32-Mangalsutras.pdf` (6 clips each, 192 in all).
 
 ## Steps when the clips come
 1. Match every clip to its product; compare with look-alikes; ask Parth about any doubt.

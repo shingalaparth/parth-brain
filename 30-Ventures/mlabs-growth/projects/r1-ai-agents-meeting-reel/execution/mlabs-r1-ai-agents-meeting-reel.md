@@ -26,7 +26,7 @@ Raw clip `IMG_3426.MOV` (R1): Parth runs a meeting and asks four agents (SEO, So
 - Cuts: 81.6 s raw to about 75.6 s (dead air and waits removed).
 - Sound: man's room mic cleaned; agent voices band-limited, panned to the monitor and run through one synthetic room reverb (about 0.55 s) so they sit in the same room; soft pings and ticks; no music (Parth adds it).
 - Graphics: hook "Daily meeting with my 4 AI agents", question captions, an agent card per answer (stat tiles and word-by-word answer), end card with the free 30-minute call.
-- Files: `D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R1\edit\` (`SCRIPT.md`, `analysis\cut.py`, `analysis\build_audio.py`, `index.html`, `out\`).
+- Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R1\edit\` (`SCRIPT.md`, `analysis\cut.py`, `analysis\build_audio.py`, `index.html`, `out\`).
 
 ## Render (measured 2026-12-09)
 `out\MLabs R1 - AI Agents Meeting.mp4`: 75.6 s, 1080x1920, 30 fps, about 294 MB, -14.7 LUFS, no music. Glow and card timing checked on frames. Not listened to by Parth yet; lip-free (nobody mouths the agents), so only the voice-to-glow sync matters.

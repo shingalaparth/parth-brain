@@ -25,7 +25,7 @@ Remove the shot on the neck from `Mangalsutra_049 Vaishnavi.mp4` (Parth, chat, 2
 He gave no reason. Seen in the file: it was the palest and softest shot of that video (old clip T6 IMG_3067).
 
 ## Done (artifact-verified)
-New file, 7.4 s, 4 shots, same song, no flashes: `Web-videos\3 Final\Finals done\`. Old one: `_work\old videos live 24 dec\`. Tool: `vaish.py`.
+New file, 7.4 s, 4 shots, same song, no flashes: `1 Diorin\Website product videos\3 Final\Finals done\`. Old one: `_work\old videos live 24 dec\`. Tool: `vaish.py`.
 
 ## Check later
 - **Live on diorin.com since 24 December, afternoon** (checked on the page: 7.4 s, only video, all photos kept).

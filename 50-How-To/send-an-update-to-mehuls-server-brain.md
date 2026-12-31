@@ -14,14 +14,17 @@ Up: [[ai-skills|AI skills — what each one does]]
 
 # Send an update to Mehul's server brain
 
-**Owner-confirmed route (Parth 2026-12-29 and 2026-12-30).** The folder `E:\Business\Brains\mehul_brain` on this PC is only a copy. Mehul's real brain lives on his server and syncs to GitHub (`kalathiyamehul/mehul_brain`) every few minutes; this PC only pulls. A change written into the copy never reaches the server and blocks later pulls, so the rule "never write in mehul_brain" stays even when Parth says "update Mehul's brain".
+**Owner-confirmed (Parth 2026-12-30): "bro i have access update mehul brain".** His GitHub account `shingalaparth` can push to `kalathiyamehul/mehul_brain` (checked 2026-12-30: private, write yes, admin no). The server syncs with that repo every few minutes, so a push to `main` reaches Mehul's brain. Only when Parth asks for it in that request.
 
-## Steps
-1. **Look first** (read only): what Mehul's side already has, so the update names real files.
-2. **Write a change note** in the business folder: new files to copy, additions per existing file with the exact text, name mapping, what stays Mehul's choice. Example: [[creative-flow-update-for-mehuls-brain]].
-3. **Push my brain to GitHub** only when Parth says so in that request.
-4. **Give Parth a paste-ready prompt** for the chat that is connected to the server. It tells that AI to pull my repo, read the change note, show a plan and wait for a yes.
-5. After he says it is done and this PC has pulled: read Mehul's brain and check the change is there.
+## Direct way (default when he asks)
+1. `git fetch` in `E:\Business\Brains\mehul_brain`; it must be clean and equal to `origin/main`.
+2. Read his `CLAUDE.md`, "Writing into the brain": work on `main` only, no side branches, never delete, new notes get a header, an `Up:` line and an index line.
+3. **Additions only.** Never replace his files with ours. For an agent: one own section, so his workflows keep working. His folder names, "the owner" instead of Parth, his gates for money and launch.
+4. Mark what comes from Parth, with the date.
+5. Check: nothing private, headers valid, no removed lines, the flow check, his `05-Automation/vault-lint.py` (then put back the two files it writes in `00-Home/`; the server makes them itself).
+6. Add files by name, one clear commit, `git pull --rebase`, `git push origin main`, and compare local with remote.
+7. Tell Parth what was added, so he can tell Mehul.
 
-First used for the Pardewale notes on 2026-12-29 (they arrived in `03-Clients/hardik-pardawala/from-parth-shingala/`).
+## Other way: through the server chat
+When Mehul's side should decide what to take: write a change note, push my own brain when Parth says so, and give him a paste-ready prompt. Used for the Pardewale notes on 2026-12-29.
 

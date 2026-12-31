@@ -28,7 +28,7 @@ Up: [[Avatar 4 status girl decisions|Avatar 4 status girl decisions]]
 Parth's review of the 2026-12-12 cut. Earlier choice: [[2026-12-12-avatar-4-cafe-gets-ai-voices-and-group-chat-gets-whatsapp-st|AI voices and WhatsApp popups]]. Plan: [[2026-12-11-avatar-4-status-girl-three-videos-plan|Avatar 4 plan]].
 
 ## Check later
-Open: which voice (1 her own cleaned, 2 Neha, 3 Nikita, 4 Geet) and which caption style (A word pop, B moving box, C one big word). Options in `Avatar 4 status girl\FINAL\Options (pick)`.
+Open: which voice (1 her own cleaned, 2 Neha, 3 Nikita, 4 Geet) and which caption style (A word pop, B moving box, C one big word). Options in `1 Diorin\Avatar 4 status girl\FINAL\Options (pick)`.
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->

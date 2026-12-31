@@ -35,3 +35,9 @@ Where my patterns come from ([[60-Learning/courses/landmark/forum/distinctions|d
 
 ## My winning formula
 Not identified yet. Question to answer: *what moment or sentence am I still living to prove?*
+
+## Linked from
+<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[10-things-i-want-in-2027|10 things I want in 2027]]
+- [[seminar-4-what-is-behind-my-good-qualities-and-limits|Seminar 4 - What is behind my good qualities and limits]]
+<!-- /links.py -->

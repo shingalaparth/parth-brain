@@ -17,7 +17,7 @@ Up: [[Avatar 1-2 Married and Burned Once execution|Avatar 1-2 Married and Burned
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
 ## What was asked (owner-confirmed, Parth 2026-12-02 and 2026-12-03)
-- Six Diorin "avatar creatives" from `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar diorin creatives\Script.txt`: Married Women Avatar 1-3 (face = `track 5\IMG_3218`), Burned Once Avatar 1-3 (face = `track 5\IMG_3249`). Footage: track 5 (avatars) + hands/mangalsutra from the 6th shoot (no faces). HyperFrames, MLabs method, clips judged by frames, minimal clip reuse.
+- Six Diorin "avatar creatives" from `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 1-2\Script.txt`: Married Women Avatar 1-3 (face = `track 5\IMG_3218`), Burned Once Avatar 1-3 (face = `track 5\IMG_3249`). Footage: track 5 (avatars) + hands/mangalsutra from the 6th shoot (no faces). HyperFrames, MLabs method, clips judged by frames, minimal clip reuse.
 - Cut every moment where the avatar on screen is speaking; each clip must fit its script line (e.g. `IMG_3210` worn chain on "shine chali jaati hai").
 - Review round (Burned 1-3): no smile on a problem line, no blurry clips, design and finishing get different clips, no "2 Lakh" phone screen at 7-9 s, no brand box under the BUY 1 GET 1 FREE line, replace named clips; **show the avatar at the start of every video**; use the Diorin editing skill.
 - Voice round: "18K" must sound English, "4.5+" as "four point five plus customer rating", brand said right; check every part before making videos.
@@ -44,7 +44,7 @@ Folder: `Avatar diorin creatives\FINAL\` (1080x1920, 30 fps, H.264 + AAC). Clip 
 - Burned 2: avatar opening (3278 with a phone cutaway); "design" = tray of five designs (track 6 `IMG_3122`), "finishing" = bow macro (6th 1977); box-to-tray (t6 3117) on "order ka wait"; 3255 on "rehne do"; bow-knot palm (6th 2026); offer on two cards (6th 2116).
 - Burned 3: opening at the locker (3252); tray of designs on "beautiful photos"; unboxing (3285) on "delivery ke baad", cut before she smiles, then a finish macro (6th 2096); pink DIORIN box (t6 3101) on "collection"; 3241 on "do lakh customers khush"; heart pendant (6th 2043) at the end. The phone clip 3247 (first 5 s show "Festival sale ends in 24 hours" and "2 Lakh+") is no longer used there.
 - Married 2: opens on the avatar's face (3222) instead of hands.
-- Track 6 (26 clips) analysed: `_Project Analysis\footage\track-6\` (no avatar in it; necks of other models, palms, trays, pink boxes). Kit support added (`t6:` clips in `build_video.py`, `plan_report.py`).
+- Track 6 (26 clips) analysed: `8 Shared\_Project Analysis\footage\track-6\` (no avatar in it; necks of other models, palms, trays, pink boxes). Kit support added (`t6:` clips in `build_video.py`, `plan_report.py`).
 
 ## Square-safe round (owner-confirmed ask, Parth 2026-12-03 evening)
 - Ask: keep the 9:16 videos, but put every caption, the offer and the end-card text inside the middle 1:1 square, so one file works in Reels (9:16), Feed (4:5) and square (1:1) placements. Landscape left out (a 9:16 crop to landscape keeps only a thin strip).

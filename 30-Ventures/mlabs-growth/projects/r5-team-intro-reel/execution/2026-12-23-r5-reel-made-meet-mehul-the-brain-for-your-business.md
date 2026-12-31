@@ -17,7 +17,7 @@ Up: [[R5 team intro reel execution|R5 team intro reel execution]]
 Built on 2026-12-23 after Parth's change of brief ([[2026-12-23-r5-reel-is-stand-alone-on-mlabs-with-mehul-only-no-team-intr|decision]]). Script: [[r5-script-three-people-two-parths-team-intro|R5 script as voiced]]. Project: [[r5-team-intro-reel|R5 team intro reel]]. **Not yet reviewed by Parth.**
 
 ## The file (measured)
-`D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R5 - MLabs brain intro\MLabs R5 - Meet Mehul, the brain for your business.mp4`
+`D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R5 - MLabs brain intro\MLabs R5 - Meet Mehul, the brain for your business.mp4`
 1080x1920, 30 fps, 44.2 s, voice and sound effects, no music (Parth adds music himself). 46 MB, about 8.4 Mbps, sound at -14.8 LUFS. A higher-quality master (132 MB) is in `out\`.
 
 ## How it was made
@@ -113,7 +113,7 @@ The measurement is rough: pose and expression change it. Next: after his pick, m
 ## Learning used
 
 ## Version 3 (2026-12-24): ChatGPT and your competitor
-- File (measured): `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R5 - MLabs brain intro\MLabs R5 - ChatGPT and your competitor.mp4`, 1080x1920, 30 fps, 43.5 s, voice, sound effects and music ([[2026-12-24-r5-reel-uses-the-timeless-instrumental-as-background-music|decision]]); `... (no music).mp4` beside it. Version 2 is in that folder's `Archive\`.
+- File (measured): `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R5 - MLabs brain intro\MLabs R5 - ChatGPT and your competitor.mp4`, 1080x1920, 30 fps, 43.5 s, voice, sound effects and music ([[2026-12-24-r5-reel-uses-the-timeless-instrumental-as-background-music|decision]]); `... (no music).mp4` beside it. Version 2 is in that folder's `Archive\`.
 - Script: [[r5-script-three-people-two-parths-team-intro|R5 script]] · decision: [[2026-12-24-r5-new-opening-script-and-calm-face-changes|new opening and calm face]] · face: [[2026-12-24-r5-face-is-option-a|option A]].
 - New opening: chat window titled ChatGPT, black "Competitor" silhouette with website bees working for it, "New chat" cards and a spinning clock, black-and-white office with a GENERIC stamp, colour back on "Isiliye".
 - Face: nine expressions remade from option A in ChatGPT; one expression per story beat.
@@ -121,7 +121,7 @@ The measurement is rough: pose and expression change it. Next: after his pick, m
 - Lessons: check that the big head does not cover words inside pictures; give a peek-in element opacity 0 before its entrance; after a fix in one scene, render only that part and join it (frame-exact).
 
 ## Variation H2 (2026-12-24): 2027 your competitor
-- File (measured): `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R5 - MLabs brain intro\MLabs R5 - 2027 your competitor.mp4` (with music) and `... (no music).mp4`, 1080x1920, 43.4 s. The ChatGPT version is kept.
+- File (measured): `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R5 - MLabs brain intro\MLabs R5 - 2027 your competitor.mp4` (with music) and `... (no music).mp4`, 1080x1920, 43.4 s. The ChatGPT version is kept.
 - Hook: [[r5-variation-2027-ai-fomo-hook|2027 hook options]] · [[2026-12-24-r5-variation-uses-hook-h2-the-2027-competitor-line|H2 decision]].
 - Opening: a 2027 calendar card with the 2026 page falling away, then the competitor silhouette labelled "Competitor 2027" with the website bees.
 - Voice: only the new line was generated (MehulBhai Voice, speed 1.10) and joined to the earlier take; the rest of the picture is the same as the ChatGPT version (frame compare).

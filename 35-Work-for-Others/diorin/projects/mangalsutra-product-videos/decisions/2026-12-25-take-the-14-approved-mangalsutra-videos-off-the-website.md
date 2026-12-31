@@ -23,7 +23,7 @@ His words: "remove in website", then "Yes, remove 14". Taken off the products: T
 
 Checked the same day: the 14 public pages have no video, their photos are the same and in the same order, and the 14 older videos from 21 December are still live.
 
-The files are not deleted: they are in Shopify Files and on the PC in `Web-videos\3 Final\Finals done\fianl approve\`.
+The files are not deleted: they are in Shopify Files and on the PC in `1 Diorin\Website product videos\3 Final\Finals done\fianl approve\`.
 
 ## Why
 He did not give a reason. Ask before putting them back.

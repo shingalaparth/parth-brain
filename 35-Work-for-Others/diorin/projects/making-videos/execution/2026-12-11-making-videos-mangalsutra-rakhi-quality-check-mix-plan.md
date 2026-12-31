@@ -22,7 +22,7 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 - Wording about rakhi clips was unclear; read as "mostly the newest (10 Dec) rakhi clips" (interpretation, asked back).
 
 ## Where everything is
-Folder: `D:\Exported video from capcut\Mehul_labs\Ai edits\Making videos Diorin\`. **Start with `PLAN.html`** (same as `PLAN.md`, with pictures), then `CLIP-LIST.md` (all 83 clips, never re-watch) and `references\REFERENCE-BREAKDOWN.md`.
+Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Making videos\`. **Start with `PLAN.html`** (same as `PLAN.md`, with pictures), then `CLIP-LIST.md` (all 83 clips, never re-watch) and `references\REFERENCE-BREAKDOWN.md`.
 The shot list is data: `scripts\shots.py`. After a change run `check_plan.py`, `build_docs.py`, `make_plan.py` (in `scripts\`, argument `..\analysis\previews`).
 
 ## References (measured 2026-12-11, all 5 downloaded with audio)
@@ -60,7 +60,7 @@ Parth's reaction to getting one video: "other 3 videos bro why you make only one
 
 ## Redo: 5 videos from Parth's 5 scripts (2026-12-12, waiting for review, not posted)
 **Ask (owner-confirmed, Parth 2026-12-12):** remove the first 4 videos; make one video per script he wrote; voice by AI; match each line to fitting clips first; captions and editing in the style of the 4 references, more creative is welcome; logo per brand from `D:\Editing Project\Diorin\Logo`. → [[2026-12-12-making-videos-redo-5-new-scripts-replace-the-first-4-videos|decision]]
-- Old 4 finals moved (not deleted) to `Making videos Diorin\_old versions\2026-12-11 first 4 videos\`.
+- Old 4 finals moved (not deleted) to `1 Diorin\Making videos\_old versions\2026-12-11 first 4 videos\`.
 - Scripts as voiced: `scripts\new\S1...S5 .txt` (spellings Dee-orin, Sanskruti, "terah sau ninyaanve"; script words kept, only spelling and commas changed). Voice Geet M (`MSW4lLtYz03g2rQLpawz`, eleven_v4), never sped up; word times in `voice\new\*.words.json`; `voice\new\brand words check.mp3` (19 s) = the brand words and numbers for Parth's ear.
 - Editor: `_build\new\engine.py` + `s1.py`...`s5.py` (`python sN.py report|stills|render|audio`). Every shot <= 3 s (the one 3-panel split excepted), no clip twice in a video, slight zoom on every shot, captions moved off jewellery and faces after frame sheets (`_build\new\stills\`). Reference styles used: typed hook (Loca Bonita), small serif captions with italic accent word (Artevita), single big words (Mokshali), header line (Kimirica), 3-panel split per line, 2,00,000+ counter, offer cards, Build-Your-Box slots, Devanagari titles (हुनर, हमारी संस्कृति), one satisfying craft montage per video (snip, chain pull, loop) on music beats with real clip sounds.
 - Endings: scripts 1, 3, 4, 5 end on `Sanskurti by diorin outro.mp4` (its last 0.5 s fades to black, so the editor holds the white logo frame); script 2 ends on the Diorin logo card with "Visit now · diorin.com".
@@ -95,7 +95,7 @@ Measured on the finals: loudness -14.1 / -14.0 / -14.2 / -14.3 / -14.5 LUFS, pea
 ## Notes for the edit
 - Reference 4 has a voice over almost all of it, so it can't go under our voice; video 4 gets a soft track of ours. Reusing copied music in a paid ad can get muted (hypothesis, told to Parth).
 - New iPhone clips carry a second (spatial) audio track that breaks ffmpeg: use `-map 0:a:0`.
-- Music folder moved to `Ai edits\_Project Analysis\shared-assets\Mangalsutra-TOFU-music`; `MUSICDIR` in the render kit still has the old path.
+- Music folder moved to `Ai edits\8 Shared\_Project Analysis\shared-assets\Mangalsutra-TOFU-music`; `MUSICDIR` in the render kit still has the old path.
 - The video registry was not found on D: or E: (looked 2026-12-11). Not recreated.
 
 ## Learning used

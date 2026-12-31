@@ -61,6 +61,7 @@ Up: [[90-System/System|System]]
 | How my day went (journal, written at night) | `journal today` (or Obsidian **Daily notes** button) | `10-Me/journal/YYYY/YYYY-MM/` (month and year notes made for you) | `2026-11-03.md` |
 | A course or program I take (Landmark Forum, Advanced Course, …) | `course --provider <p> --state planned/enrolled/attending/completed` | `60-Learning/courses/<provider>/<course>/` (provider folder made on first use) | `<Course Title>.md` |
 | Notes from a course (ideas, handouts) | — new note in the course folder, then `add.py fill` | `60-Learning/courses/<provider>/<course>/` | `short-title.md` |
+| The transcript of a course session or seminar (Parth 2026-12-31) | — copy it by script, words unchanged (`type: source`), plus a short note; like [[Landmark Commitment Seminar\|Seminar 6]] | the course folder | `seminar-6-transcript.md` + `seminar-6-<topic>.md` |
 | A pattern that runs me (story, racket, filter, looking good, excuse, identity, winning formula) | `pattern --as <kind>` | `10-Me/patterns/<kind folder>/` (one readable page per kind + counts: `patterns.py report` → `Rackets.md`, … and `Pattern report.md`) | `<kind>-short-title.md` |
 | A loan / money I owe | — add a row | `20-Goals/money-scoreboard.md` → What I owe | — |
 | Money someone owes me | — add a row | `20-Goals/money-scoreboard.md` → Owed to me | — |
@@ -72,7 +73,7 @@ Up: [[90-System/System|System]]
 | What my mentor told me | `mentor-session --area <b> [--mentor mehul]` | `60-Learning/mentors/<mentor>/` | `2026-11-03-short-title.md` |
 | A method I will reuse in many businesses | `method` | `50-How-To/` | `short-title.md` |
 | A new AI skill | see [[50-How-To/ai-skills\|AI skills]] | `.claude/skills/<business>-<name>/` | — |
-| Big files (videos, images, PSDs) | — never inside the brain | outside (D:, E:); the note holds the path | — |
+| Big files (videos, images, PSDs) | — never inside the brain | outside (D:, E:); the note holds the path. Video and image jobs: [[ai-edits-folder-layout-on-d\|Ai edits layout]] | — |
 | Something finished or dropped | — move it whole, keep its `id` | `99-Archive/` + the same path | same name |
 | An old version of something Parth changed (script, plan, fact, offer, decision) - before changing it (Parth 2026-12-14) | — copy it, then add `Older version: [[99-Archive/…\|date]]` to the live note | `99-Archive/` + the same path | `<name>-2026-12-14.md` |
 

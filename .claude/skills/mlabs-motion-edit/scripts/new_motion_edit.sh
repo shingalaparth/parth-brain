@@ -9,8 +9,8 @@
 # After this: write the scenes (index.html text + scene3d.mjs props) from the printed speech chunks + analysis/words-check.json.
 set -euo pipefail
 SKILL="$(cd "$(dirname "$0")" && pwd)"
-EDITS="${MLABS_EDITS:-D:/Exported video from capcut/1 Mehul_labs/Ai edits}"
-ASSETS="D:/Exported video from capcut/1 Mehul_labs/Ai edits/_mlabs_shared/assets"   # vendor (three.js, gsap) + fonts live here, not in the vault (moved 2026-10-26 when the old edit projects were cleaned up)
+EDITS="${MLABS_EDITS:-D:/Exported video from capcut/1 Mehul_labs/Ai edits/2 MLabs}"
+ASSETS="D:/Exported video from capcut/1 Mehul_labs/Ai edits/8 Shared/_mlabs_shared/assets"   # vendor (three.js, gsap) + fonts live here, not in the vault (moved 2026-10-26 when the old edit projects were cleaned up)
 NAME="$1"; VO="${2:-}"; SCRIPT_TXT="${3:-}"
 P="$EDITS/$NAME"
 [ -e "$P/index.html" ] && { echo "already has an edit: $P"; exit 1; }

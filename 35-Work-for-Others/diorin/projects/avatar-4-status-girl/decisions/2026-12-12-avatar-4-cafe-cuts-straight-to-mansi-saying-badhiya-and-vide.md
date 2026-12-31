@@ -24,7 +24,7 @@ Up: [[Avatar 4 status girl decisions|Avatar 4 status girl decisions]]
 - Rename all the videos (names left to Claude).
 
 ## Why
-Names chosen: `Diorin - Show-off Girl - 1 Cafe (cinematic)`, `... 1 Cafe (natural)`, `... 2 Group Chat`, `... 3 Selfie`, in `Avatar 4 status girl\FINAL` (NO MUSIC copies in its folder). Whether this Mansi is the Avatar 3 Mansi is not recorded. Plan: [[2026-12-11-avatar-4-status-girl-three-videos-plan|Avatar 4 plan]].
+Names chosen: `Diorin - Show-off Girl - 1 Cafe (cinematic)`, `... 1 Cafe (natural)`, `... 2 Group Chat`, `... 3 Selfie`, in `1 Diorin\Avatar 4 status girl\FINAL` (NO MUSIC copies in its folder). Whether this Mansi is the Avatar 3 Mansi is not recorded. Plan: [[2026-12-11-avatar-4-status-girl-three-videos-plan|Avatar 4 plan]].
 
 ## Check later
 His review of this render.

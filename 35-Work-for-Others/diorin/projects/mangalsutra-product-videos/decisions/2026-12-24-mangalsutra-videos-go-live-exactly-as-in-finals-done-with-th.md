@@ -25,7 +25,7 @@ Upload the files in `3 Final\Finals done` exactly as they are, with their music;
 His words: "upload this video withou doing anythigns and remove mute video from stoer". He gave no reason; the 14 older live videos also have sound (measured).
 
 ## Check later
-- Open doubt, told to him before he chose: the music comes from [[2026-12-24-product-shoot-videos-music-replaced-from-supplied-zeraki-vid|Zeraki's videos]], many are songs owned by music companies, so a copyright complaint is possible. The free-licence music versions of the tracks are in `Web-videos\Music`.
+- Open doubt, told to him before he chose: the music comes from [[2026-12-24-product-shoot-videos-music-replaced-from-supplied-zeraki-vid|Zeraki's videos]], many are songs owned by music companies, so a copyright complaint is possible. The free-licence music versions of the tracks are in `1 Diorin\Website product videos\Music`.
 - After Savitri: his go-ahead for the other 32. Work note: [[2026-12-23-36-mangalsutra-product-videos-made-23-december]].
 
 ## Linked from

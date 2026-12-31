@@ -36,7 +36,7 @@ Song from the folder over the whole video, plus a copy without music; black bars
 Risk told to Parth: it is a commercial song, an ad with it can be muted or rejected.
 
 ## Done (2026-12-23, Parth said "start"): waiting for his review
-Folder `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Influencer\3\`: `Poornima.mp4`, `Suhani.mp4` (with song), `Suhani - no music.mp4` (her own sound). Originals untouched in `raw`. Not posted, not in Meta.
+Folder `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Influencer\3\`: `Poornima.mp4`, `Suhani.mp4` (with song), `Suhani - no music.mp4` (her own sound). Originals untouched in `raw`. Not posted, not in Meta.
 - Poornima (measured): voice track identical to the original (md5), nothing added before 6.7 s. Small changes from the plan: the neck close-up runs to 18.85 s, because the box covered her face at 18.5 s; packet shot zoomed so the caption clears the mangalsutra. The words at 18.4-20.8 s were unsure, so no caption there.
 - Suhani (measured): song from 3.06 s, its strong part lands on the necklace close-up at 7.07 s, fade-out at the end, -13.7 LUFS. DIORIN stays reversed in the first 5 s.
 - Pictures checked on sheets; sound not judged by ear.

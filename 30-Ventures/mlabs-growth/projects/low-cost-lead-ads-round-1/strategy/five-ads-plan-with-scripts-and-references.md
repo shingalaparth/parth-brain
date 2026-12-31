@@ -14,7 +14,7 @@ Up: [[Low cost lead ads round 1 strategy|Low cost lead ads round 1 strategy]]
 
 # Five ads plan with scripts and references
 
-Status: **draft, not approved** (2026-12-23). Parth's target (owner-confirmed): ₹3 per lead, good leads, from new ads. Built from [[2026-12-23-what-42-competitor-ads-show]] and our own numbers in [[2026-12-22-mlabs-creative-performance-18-to-22-december]]. Reference videos: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\MLabs competitor ads 2026-12-23`.
+Status: **draft, not approved** (2026-12-23). Parth's target (owner-confirmed): ₹3 per lead, good leads, from new ads. Built from [[2026-12-23-what-42-competitor-ads-show]] and our own numbers in [[2026-12-22-mlabs-creative-performance-18-to-22-december]]. Reference videos: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Competitor ads\MLabs competitor ads 2026-12-23`.
 
 ## Rules for all five (from what was seen)
 1. A small line stays on top the whole time: "Brand owners ke liye" (BuildOur AI, Chase Chappell and Nathan Bentley name the buyer from second 0).

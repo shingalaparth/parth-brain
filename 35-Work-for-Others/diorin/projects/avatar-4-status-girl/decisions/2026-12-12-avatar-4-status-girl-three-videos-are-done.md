@@ -20,7 +20,7 @@ Up: [[Avatar 4 status girl decisions|Avatar 4 status girl decisions]]
 
 ## Decision
 - The 3 Avatar 4 (status girl) videos are **done** (owner-confirmed, 2026-12-12).
-- He renamed the finals in `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar 4 status girl\FINAL` (verified on disk): `Avatar 4 - SF Cafe.mp4` (the cinematic colour version, latest voices), `Avatar 4 - SF Group Chat.mp4`, `Avatar 4 - SF  Selfie.mp4`. The natural colour cafe is no longer beside them.
+- He renamed the finals in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 4 status girl\FINAL` (verified on disk): `Avatar 4 - SF Cafe.mp4` (the cinematic colour version, latest voices), `Avatar 4 - SF Group Chat.mp4`, `Avatar 4 - SF  Selfie.mp4`. The natural colour cafe is no longer beside them.
 
 ## Why
 Lengths: cafe 39.0 s, group chat 25.4 s, selfie 20.2 s. Not posted as far as this brain knows. Open before posting: Mehul's brief (reported, 2026-12-09) parks the Status Girl pack and shows the offer without a price until confirmed. The `NO MUSIC` copies keep the old `Diorin - Show-off Girl - ...` names. Not logged in the video registry: `E:\Z temps\Diorin Creative\_edits\VIDEO-REGISTRY.csv` was not found. Plan: [[2026-12-11-avatar-4-status-girl-three-videos-plan|Avatar 4 plan]].

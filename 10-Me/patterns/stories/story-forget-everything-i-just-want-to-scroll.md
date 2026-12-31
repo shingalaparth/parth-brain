@@ -65,5 +65,6 @@ views:
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
+- [[seminar-6-create-commitments-that-inspire-me|Seminar 6 - Create commitments that inspire me]]
 - [[2026-W49-weekly-review|Week 49]]
 <!-- /links.py -->

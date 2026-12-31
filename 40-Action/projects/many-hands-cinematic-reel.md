@@ -25,7 +25,7 @@ Up: [[Projects|Projects]]
 - Personal work, not an MLabs or Diorin video.
 
 ## Source (measured)
-- `D:\Exported video from capcut\Mehul_labs\Ai edits\Parth shingala\1\video_20261211_105429.mp4`: 1920x1080, about 30 fps, 29.3 s. Standing shot 7.4-14.5 s, close-up arm and hand 19-27 s.
+- `D:\Exported video from capcut\1 Mehul_labs\Ai edits\3 Personal\Many Hands\1\video_20261211_105429.mp4`: 1920x1080, about 30 fps, 29.3 s. Standing shot 7.4-14.5 s, close-up arm and hand 19-27 s.
 - The phone changes its brightness during the clip, so every frame was evened out before the edit.
 
 ## Version 2: only the hand part, real room (owner-confirmed request 2026-12-11)
@@ -56,7 +56,7 @@ Up: [[Projects|Projects]]
 - Taken from the reference reel (first 19.3 s). No track name is given on the reel, so the rights are **unknown**. A no-music copy is kept so the audio can be added inside Instagram instead.
 
 ## Files
-Folder `D:\Exported video from capcut\Mehul_labs\Ai edits\Parth shingala\1\` (measured 2026-12-11: 1920x1080, 24 fps, 19.3 s, about 86 MB):
+Folder `D:\Exported video from capcut\1 Mehul_labs\Ai edits\3 Personal\Many Hands\1\` (measured 2026-12-11: 1920x1080, 24 fps, 19.3 s, about 86 MB):
 - `Parth - Many Hands Cinematic (1080p).mp4` (with music)
 - `Parth - Many Hands Cinematic (1080p) - NO MUSIC.mp4`
 - `work\`: scripts and cutouts, needed only for changes (about 1.5 GB).

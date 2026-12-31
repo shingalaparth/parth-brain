@@ -17,7 +17,7 @@ Up: [[Diorin execution|Diorin — Execution]]
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
 ## Ask (owner-confirmed, Parth 2026-12-08)
-Make R2 like https://www.instagram.com/reel/Df3CX6hNKwV/ (lab vs natural diamond compare), "same, with compare", in Diorin's gold / demi-fine gold theme, mentioning 18K. Raw: `D:\Exported video from capcut\Mehul_labs\Ai edits\Content diorin\R2\Raw` (10 iPhone HDR clips).
+Make R2 like https://www.instagram.com/reel/Df3CX6hNKwV/ (lab vs natural diamond compare), "same, with compare", in Diorin's gold / demi-fine gold theme, mentioning 18K. Raw: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Content reels\R2\Raw` (10 iPhone HDR clips).
 
 ## Result (measured on the final file)
 - `R2\FINAL\Diorin R2 - Gold Compare.mp4`: 26.28 s, 1080x1920, 30 fps, -14.1 LUFS. Not posted.

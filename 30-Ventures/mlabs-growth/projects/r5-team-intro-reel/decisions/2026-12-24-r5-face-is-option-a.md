@@ -22,7 +22,7 @@ Up: [[R5 team intro reel decisions|R5 team intro reel decisions]]
 > A is good and and want to chagne first hook line like first line i want to say somethings like if you are use chatgpt and say i use ai in my business thats not ai something like that inshort i want to chagne script little bit so give me update script
 > first i want to select script so give me script then continue
 
-- The face is **option A** (ChatGPT, "edit this photo, do not redraw"): `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R5 - MLabs brain intro\source\face_options\A_chatgpt_edit.png`.
+- The face is **option A** (ChatGPT, "edit this photo, do not redraw"): `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R5 - MLabs brain intro\source\face_options\A_chatgpt_edit.png`.
 - The first line changes to a ChatGPT hook, and the script changes a little.
 - He picks the script before anything is built.
 - Open doubt: A's skin looks a bit lighter and smoother than in the video frames.

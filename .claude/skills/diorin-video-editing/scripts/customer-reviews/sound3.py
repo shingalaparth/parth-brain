@@ -10,7 +10,7 @@ def fade(x,i,o):
     if a:e[:a]=np.linspace(0,1,a)
     if b:e[-b:]*=np.cos(np.linspace(0,np.pi/2,b))
     return x*e
-B='D:/Exported video from capcut/1 Mehul_labs/Ai edits/_Project Analysis/shared-assets/Mangalsutra-TOFU-music/'
+B='D:/Exported video from capcut/1 Mehul_labs/Ai edits/8 Shared/_Project Analysis/shared-assets/Mangalsutra-TOFU-music/'
 def grid(f,off,dur=25):
     y,s=librosa.load(f,sr=22050,offset=off,duration=dur);t,b=librosa.beat.beat_track(y=y,sr=s,units='time');i=np.arange(len(b));k=np.polyfit(i,b,1);return off+k[1],k[0]
 def out(x,n): 

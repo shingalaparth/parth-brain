@@ -16,7 +16,7 @@ Up: [[R4 four Business Brain hook reels scripts|R4 four Business Brain hook reel
 
 Status: script given by Parth (owner-confirmed, 2026-12-17). Suggested changes are **not approved**. Plan: [[r4-plan-four-reels-hook-clip-then-motion-graphics|R4 plan]].
 
-Style reference: https://www.instagram.com/p/DebjlQxq-b8/ (saved in `D:\Exported video from capcut\Mehul_labs\Ai edits\References\`).
+Style reference: https://www.instagram.com/p/DebjlQxq-b8/ (saved in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\8 Shared\References\`).
 Clip: `D:\contain creator\Build with Mehul\Content\A3\1.MOV`.
 
 ## What the clip says (machine transcript, interpretation)

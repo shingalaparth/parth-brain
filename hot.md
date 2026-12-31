@@ -5,7 +5,7 @@ type: hot
 summary: What is live right now across all businesses, what is overdue, and what is still unknown.
 status: active
 created: 2026-10-13
-updated: "2026-12-26"
+updated: "2026-12-31"
 visibility: private
 ---
 # Hot — what is live now
@@ -19,7 +19,7 @@ visibility: private
 **Malware cleanup (2026-12-21, owner-confirmed):** hidden injected code was removed from 14 GitHub repos and 12 local repos, history included; none found in the brain. Still open: change keys, second PC, GitHub Support for old pull requests, Mehul's repos. Record: [[2026-12-21-malware-cleanup-2026-12-21-what-was-done-what-is-clean-what|decision]] · how-to: [[50-How-To/code-injection-malware-in-repos-check-and-clean|check and clean]] · task: [[2026-12-21-after-the-malware-cleanup-change-keys-check-second-pc-github|open items]].
 
 ## 2027 goals
-- **[[10-things-i-want-in-2027|10 things I want in 2027]]** (2026-12-26): list saved with the 2026 review; the goals are on page 4 of my Canva "Desktop wallpaper" file, waiting for my check.
+- **[[10-things-i-want-in-2027|10 things I want in 2027]]** (2026-12-31): the vision board is final; money goal now 5 Cr; "30 Brain Sell = Uttarakhand". [[2026-12-31-2027-vision-board-is-final-money-goal-is-5-cr|Decision]]. A morning page with daily ticks (`20-Goals/vision-board-2027.html`) is made, waiting for my review.
 
 ## My ventures
 - **[[30-Ventures/mlabs-growth/MLabs Growth|MLabs Growth]]** (co-founder): 25 motion-graphics videos delivered (Hindi + English Meta ads V09–V15, older edits 1–11). My side: Insta reels, YouTube videos, the Facebook account, and research on the agency's social presence.

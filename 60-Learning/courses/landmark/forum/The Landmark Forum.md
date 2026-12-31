@@ -12,7 +12,7 @@ paid_by: "Loan from Bhautik Vekariya (fuva)"
 area: me
 status: active
 created: "2026-11-19"
-updated: 2026-11-19
+updated: 2026-12-31
 visibility: private
 ---
 Up: [[60-Learning/courses/landmark/Landmark|Landmark]]
@@ -25,7 +25,7 @@ Up: [[60-Learning/courses/landmark/Landmark|Landmark]]
 - **Provider:** [[60-Learning/courses/landmark/Landmark|Landmark]]
 - **Dates:** 23, 24 and 25 October 2026 (3 full days), plus one 4-hour session as the last part. I count these as the 4 rounds; finishing them means I graduated from the Forum. *(What exactly the "4 rounds" are: to confirm.)*
 - **Cost:** ₹26,000. I did not have the money, so I borrowed it from [[15-People/bhautik-vekariya|Bhautik fuva]]. The loan is in [[20-Goals/money-scoreboard|the money scoreboard]].
-- **Next:** the seminar series, about commitment and integrity and talking into the future.
+- **Next:** the seminar series, about commitment and integrity and talking into the future: [[Landmark Commitment Seminar|Landmark Commitment Seminar]].
   - **Sessions attended:** 2026-11-19, 8–10 pm, the "commitment seminar" ([[10-Me/journal/2026/2026-11/2026-11-19|19 Nov journal]]). Content not recorded yet.
 
 ## How I joined

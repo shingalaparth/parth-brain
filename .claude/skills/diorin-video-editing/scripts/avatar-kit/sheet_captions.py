@@ -1,7 +1,7 @@
 # Made for "Married Iteration N" (2026-12-22): change the project folder and name pattern for another set. Sheets go to D:/hf-tmp.
 import sys,glob,re,os
 from PIL import Image,ImageDraw
-n=sys.argv[1]; P=glob.glob(f"D:/Exported video from capcut/1 Mehul_labs/Ai edits/Avatar 1,2 diorin creatives/projects/Married Iteration {n} - *")[0]
+n=sys.argv[1]; P=glob.glob(f"D:/Exported video from capcut/1 Mehul_labs/Ai edits/1 Diorin/Avatar 1-2/projects/Married Iteration {n} - *")[0]
 D=max(glob.glob(P+"/.hyperframes/artifacts/snapshots/*/"),key=os.path.getmtime)
 fs=sorted(glob.glob(D+"frame-*.png")); T=lambda f:float(re.search(r"at-([\d.]+)s",f)[1])
 c=9;w,h=243,432;r=-(-len(fs)//c);I=Image.new("RGB",(c*(w+4),r*(h+16)),"white");d=ImageDraw.Draw(I)

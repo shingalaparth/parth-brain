@@ -18,7 +18,7 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 
 **Status 2026-12-22:** replaced the same day by [[2026-12-22-mangalsutra-statics-round-2-buy-1-get-1-free]] after his corrections. Not posted, not in Meta. Designs: [[2026-12-22-mangalsutra-statics-designs-parth-picked]].
 
-Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Diorin static\Diorin mangalsutra statics\`, each as `-1x1.jpg` (1080x1080) and `-9x16.jpg` (1080x1920); untouched ChatGPT files and `add_diorin_logo.py` in `_raw from ChatGPT\`.
+Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Static ads\Diorin mangalsutra statics\`, each as `-1x1.jpg` (1080x1080) and `-9x16.jpg` (1080x1920); untouched ChatGPT files and `add_diorin_logo.py` in `_raw from ChatGPT\`.
 
 | File | Headline | Mangalsutra | ChatGPT chat |
 |---|---|---|---|

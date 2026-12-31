@@ -41,4 +41,4 @@ views:
         direction: DESC
 ```
 
-Static ads on buying direct from the manufacturer, smart buyer (A2) first. Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Manufacturer statics\`.
+Static ads on buying direct from the manufacturer, smart buyer (A2) first. Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Manufacturer statics\`.

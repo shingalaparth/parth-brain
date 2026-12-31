@@ -1,6 +1,6 @@
 # Hand-over between agents
 
-**Job folder** (work files, outside the brain, kept so a job can go on another day): a new folder `_flow\YYYY-MM-DD-<stage>\` in the brand's work folder on D: (Pardewale: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\`). Write its path in the project's **Flow status**. Finished ads go to the brand's normal batch folder, not here.
+**Job folder** (work files, outside the brain, kept so a job can go on another day): a new folder `_flow\YYYY-MM-DD-<stage>\` in the brand's work folder on D: (Pardewale: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\`). Write its path in the project's **Flow status**. Finished ads go to the brand's normal batch folder, not here.
 
 **Call an agent:** `brand: <brand>. job folder: <path>. stage: <stage>. Read 00-brief.md first. Do only: <one line>.` Name the files it may read. Give a checker the work, never your opinion of it.
 

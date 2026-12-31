@@ -29,7 +29,7 @@ When and how I will know whether it was right.
 
 **Decided (owner-confirmed, Parth 2026-12-17: "remove that dont need it"):** the old R4 versions are not needed.
 
-**Kept in `D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R4\`:**
+**Kept in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R4\`:**
 - `MLabs R4-1 v3 - In 2027 one Business Brain.mp4`
 - `MLabs R4-2 v3 - How much money.mp4`
 - `MLabs R4-3 v2 - Three problems.mp4`

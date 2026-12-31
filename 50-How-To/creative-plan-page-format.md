@@ -40,6 +40,7 @@ In a full job this page is step 10 of the `creative-funnel-flow` skill, and it g
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
 - [[2026-12-30-creative-funnel-flow-built-for-all-brands|Creative funnel flow built for all brands]]
+- [[diorin-mid-funnel-13-creatives-plan|Diorin mid funnel 13 creatives plan]]
 - [[2026-12-30-pardewale-mid-funnel-work-record-28-to-30-december|Pardewale mid funnel work record 28 to 30 December]]
 - [[pardewale-middle-of-funnel-creative-research-and-plan|Pardewale middle of funnel creative research and plan]]
 <!-- /links.py -->

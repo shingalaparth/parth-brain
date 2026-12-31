@@ -17,7 +17,7 @@ Up: [[R4 four Business Brain hook reels strategy|R4 four Business Brain hook ree
 Status: **approved with changes** (Parth 2026-12-17), now being built. His choices replace the voice, on-screen and script-change points below: [[2026-12-17-r4-reels-speaker-only-in-the-opening-line-full-ai-voice-lip|decision]].
 
 Scripts: [[r4-script-1-2027-one-ai-business-brain|1]] · [[r4-script-2-money-lost-without-ai-automations|2]] · [[r4-script-3-one-central-business-brain-three-problems|3]] · [[r4-script-4-thirty-minutes-five-agents|4]].
-Output folder: `D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R4\`. References: `D:\Exported video from capcut\Mehul_labs\Ai edits\References\` (README there).
+Output folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R4\`. References: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\8 Shared\References\` (README there).
 
 ## What the files show (measured 2026-12-17)
 - Four clips, one spoken first line each: 11.2 s, 5.0 s, 9.9 s, 7.5 s. iPhone HDR, so colour must be converted.

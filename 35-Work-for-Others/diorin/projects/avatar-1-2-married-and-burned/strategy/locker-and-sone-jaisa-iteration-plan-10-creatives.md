@@ -58,7 +58,7 @@ Sone Jaisa (first line kept in all):
 - Test (Sam): new ad set for the new ads, originals keep running, read after 7 days, winner = 5%+ of campaign spend and ROAS 2.0+. Mehul decides what runs.
 
 ## Video plan for the 6 scripts (2026-12-22, waiting for Parth's yes)
-Storyboard with real frames: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Avatar 1,2 diorin creatives\Plan - 6 new married videos.html`. Scripts: [[locker-and-sone-jaisa-6-variation-scripts]]. Nothing made, nothing spent.
+Storyboard with real frames: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 1-2\Plan - 6 new married videos.html`. Scripts: [[locker-and-sone-jaisa-6-variation-scripts]]. Nothing made, nothing spent.
 - **Both winners watched (measured):** 36.3 s and 30.4 s; Locker opens on the locker code, dull piece at 3 s, her face at 4 s, black and white problem part, colour returns when she wears it.
 - **Kept:** Palak voice, captions, end card, clips under 3 s. **Changed:** dull look instead of full black and white; new clips in every video.
 - **Footage gaps (measured on the indexes and frames):** only one locker clip (IMG_3252; unused seconds 3.8-10 are planned), no gold wedding mangalsutra, no local market, no office, no close bare-neck shot, no shine-to-dull shot.
@@ -66,7 +66,7 @@ Storyboard with real frames: `D:\Exported video from capcut\1 Mehul_labs\Ai edit
 - **Next after his yes:** one 10 s sample of Locker 2, then all six.
 
 ## Plan 2 after Parth's review (2026-12-22, waiting for his yes)
-Storyboard: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Avatar 1,2 diorin creatives\Plan 2 - 6 new married videos.html` (plan 1 is in `Archive\` there).
+Storyboard: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 1-2\Plan 2 - 6 new married videos.html` (plan 1 is in `Archive\` there).
 - **Rule:** [[2026-12-22-one-person-per-avatar-in-avatar-videos]]. All neck shots zoomed; the woman in red with the parcel (IMG_2109) removed from Locker 1 and Sone Jaisa 3.
 - **Locker 3:** new first clip (AI close-up, bare neck in kitchen); IMG_3282 on the empty neck line; IMG_3261 as clip 4.
 - **Sone Jaisa 1:** clip 4 = IMG_3210 close-up, dull filter. **Sone Jaisa 2:** opens on 6th shoot close-ups (2025, 2030). **Sone Jaisa 3:** new first clip, then unboxing with IMG_3286 and 3287, hands only, pink box only. IMG_3285 left out: Burned avatar's face, and VALENTINO readable on her blouse in every crop tried.

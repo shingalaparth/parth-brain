@@ -16,7 +16,7 @@ Up: [[Pardewale English versions execution|Pardewale English versions execution]
 
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
-Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Batch 1\Working files\Voices\English voice tests\`. ElevenLabs flow CqS5RyKFaPDxQNZfK2k4 (all five takes).
+Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Batch 1\Working files\Voices\English voice tests\`. ElevenLabs flow CqS5RyKFaPDxQNZfK2k4 (all five takes).
 
 **Hindi voices in use:** A2 videos Anushri `H6LOTdJi15VyDWOPCXGZ`, A3 videos Gauri `eBGZ6ogyEfEpTLS0qE9E`. This demo is an A2 video.
 
@@ -33,7 +33,7 @@ Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewa
 Measured: each file transcribed back to the script words (small differences only in how the brand name is heard). Not heard by me. His first reaction: the first three voices sounded too foreign; he asked for the Hindi voice speaking English.
 
 ## Final English set, 2026-12-21
-Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Batch 1\English\` with `Video creatives` (5), `Static creatives` (10), `_voices` and `_ChatGPT originals`. Names end in `-EN`. The Hindi set is untouched.
+Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Batch 1\English\` with `Video creatives` (5), `Static creatives` (10), `_voices` and `_ChatGPT originals`. Names end in `-EN`. The Hindi set is untouched.
 
 **Voices (his choice, 2026-12-21):** A2 videos Anushri `H6LOTdJi15VyDWOPCXGZ` (his words: "it's good, more natural"; I used the v4 version). A3 videos Gauri `eBGZ6ogyEfEpTLS0qE9E`: the v4 English sounded foreign to him ("match with an Indian accent"), so A3 uses the older model eleven_multilingual_v2. Whether that now sounds Indian enough is not checked: I cannot hear it.
 

@@ -13,7 +13,7 @@ Up: [[MLabs Growth execution|MLabs Growth execution]]
 
 # MLabs motion edits — delivered
 
-Folder: `D:\Exported video from capcut\Mehul_labs\Ai edits\FINAL - MLabs Videos\`. Basis: **artifact-verified**, files listed on 2026-11-03. Whether each one was published or ran as an ad is **not verified**.
+Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\9 Archive\ALL FINAL VIDEOS\1 MLabs Growth\`. Basis: **artifact-verified**, files listed on 2026-11-03. Whether each one was published or ran as an ad is **not verified**.
 
 | # | Video | Hindi | English |
 |---|---|---|---|

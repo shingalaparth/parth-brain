@@ -16,7 +16,7 @@ Up: [[Pardewale manufacturer statics execution|Pardewale manufacturer statics ex
 
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
-Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Manufacturer statics\`. Choice: [[2026-12-19-pardewale-manufacturer-statics-follow-references-1-and-4]].
+Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Manufacturer statics\`. Choice: [[2026-12-19-pardewale-manufacturer-statics-follow-references-1-and-4]].
 
 | File | Like reference | Text | ChatGPT chat (make changes there) |
 |---|---|---|---|

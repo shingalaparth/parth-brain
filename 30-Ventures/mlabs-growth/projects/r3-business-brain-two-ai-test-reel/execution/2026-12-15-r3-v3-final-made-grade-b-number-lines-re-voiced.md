@@ -17,7 +17,7 @@ Up: [[R3 Business Brain two AI test reel execution|R3 Business Brain two AI test
 Decision: [[2026-12-15-r3-colour-grade-b-chosen-and-numbers-spoken-as-english-words|grade B and English numbers]]. Earlier: [[2026-12-15-r3-v2-reel-made-files-checks-and-open-points|v2]], [[2026-12-15-r3-v1-reel-made-files-checks-and-open-points|v1]]. Script: [[r3-script-same-prompt-normal-ai-vs-business-brain|R3 script]] (the line "Saat creative ideas" is now spoken "Seven creative ideas"; the call line is "thirty-minute"). Measured unless marked.
 
 ## The file
-`D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3\out\MLabs R3 v3 FINAL - Same prompt, normal AI vs Business Brain (grade B, music).mp4`. 50.9 s, 1080x1920, 30 fps, -14.1 LUFS, peak -1.4 dBFS. Start-grade samples: `R3\out\grade samples\` (N = untouched, A-D).
+`D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R3\out\MLabs R3 v3 FINAL - Same prompt, normal AI vs Business Brain (grade B, music).mp4`. 50.9 s, 1080x1920, 30 fps, -14.1 LUFS, peak -1.4 dBFS. Start-grade samples: `R3\out\grade samples\` (N = untouched, A-D).
 
 ## What changed from v2
 - **Grade:** v2 pushed a global warm tint and saturation on a clip whose white wall was already neutral (222/221/221) and well exposed, so the wall went orange and speckled. Grade B is a luminance-only curve, whites stay neutral, warm only in midtones and skin, chroma boosted only where colour exists and never on skin. Grades A-D were checked: wall noise 0.2-0.5 (original 0.34), no blotches.

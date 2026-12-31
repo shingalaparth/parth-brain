@@ -16,7 +16,7 @@ Up: [[Diorin execution|Diorin — Execution]]
 
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
-Where: Google Flow project "Dec 17 - 16:29" (https://flow.google.com/project/4d54e35a-ab1f-41e3-8874-d12f005e2f36). Product photos: `D:\Exported video from capcut\Mehul_labs\Ai edits\Diorin static ads 17 Dec\photos` (from Shopify, read only). Prompts follow [[static-ad-prompt-mangalsutra-box-any-3-for-999]] and Parth's references. Choice: [[2026-12-17-diorin-static-creatives-from-this-batch-are-mangalsutra-only]].
+Where: Google Flow project "Dec 17 - 16:29" (https://flow.google.com/project/4d54e35a-ab1f-41e3-8874-d12f005e2f36). Product photos: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Static ads ads 17 Dec\photos` (from Shopify, read only). Prompts follow [[static-ad-prompt-mangalsutra-box-any-3-for-999]] and Parth's references. Choice: [[2026-12-17-diorin-static-creatives-from-this-batch-are-mangalsutra-only]].
 
 ## Mangalsutra ads (checked on screen at grid size, 2026-12-17)
 1. Comparison "Not Just ONE MANGALSUTRA", any 3 for 999 (badge runs off the right edge).

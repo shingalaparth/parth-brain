@@ -7,7 +7,7 @@ description: Make MLabs Growth (mlabsgrowth.com) 9:16 motion-graphics reels and 
 
 Brand before ads and Motion Edit 1 were approved by Parth (2026-10-13/14): "I think this is the best", "I want the result exactly the same". He liked Edits 1 and 2 and **disliked Edit 3** (2026-10-15: "the third video is black, so black things are annoying and look messy; the first video is on a white BG, so it looks good"). Edits 4–10 (2026-10-15, Meta-ad batch, 4 of them for Surat) use the shared **kit** below: light worlds only, the website bees in every reel, three concepts that stay close to Edits 1–2.
 
-| Edit | Folder (`D:\Exported video from capcut\1 Mehul_labs\Ai edits\`) | Voice | Length |
+| Edit | Folder (`D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\`) | Voice | Length |
 |---|---|---|---|
 | Brand before ads | `Mlabsgrowth-motion-clarity\` | Kokoro `hf_beta` (Indian female), Claude's script | 34.6 s |
 | Motion Edit of MLabs 1 (D2C infrastructure) | `Motion Edit of MLabs 1\` | Parth's ElevenLabs VO ("MehulBhai" voice), Parth's Hinglish script | 34.6 s |
@@ -200,11 +200,11 @@ Instead of one prop per line, build ONE hero object that stays on screen and let
 ## Where things are
 | What | Path |
 |---|---|
-| Edit folders | `D:\Exported video from capcut\1 Mehul_labs\Ai edits\<Folder>\` |
-| three.js 0.181.2, GSAP 3.15, fonts | `...\Ai edits\_mlabs_shared\assets\vendor\`, `...\assets\fonts\` (also in Windows user fonts) |
-| Shared kit for fast batches (Edits 12-18 + English re-voices) | `...\Ai edits\_mlabs_shared\`: skeleton + assemble.py, kitx (black, flicker, glitch, kinetic hook, WhatsApp CTA), sfxlib2 (stereo mix, premium samples, low ducked music), hookpatch.py, mken.py (English re-voice through time-warp anchors), render_all.sh |
-| Delivered videos | `...\Ai edits\FINAL - MLabs Videos\` (Hindi, English, older). The old project folders (Edits 1-11, ad-1, ad-4, motion-clarity) were removed on 2026-10-26; their code examples stay in this skill's `scripts/props-*` |
-| Editing reference videos | `...\Ai edits\References\` (other creators' reels, one folder each, `README.md` says what to take). Study design and timing only; never put their footage in our videos. Save every new reference Parth gives there |
+| Edit folders | `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\<Folder>\`; a render waiting for Parth's yes also goes to `Ai edits\0 TO CHECK` |
+| three.js 0.181.2, GSAP 3.15, fonts | `...\Ai edits\8 Shared\_mlabs_shared\assets\vendor\`, `...\assets\fonts\` (also in Windows user fonts) |
+| Shared kit for fast batches (Edits 12-18 + English re-voices) | `...\Ai edits\8 Shared\_mlabs_shared\`: skeleton + assemble.py, kitx (black, flicker, glitch, kinetic hook, WhatsApp CTA), sfxlib2 (stereo mix, premium samples, low ducked music), hookpatch.py, mken.py (English re-voice through time-warp anchors), render_all.sh |
+| Delivered videos | `...\Ai edits\9 Archive\ALL FINAL VIDEOS\1 MLabs Growth\` (Hindi, English, older). The old project folders (Edits 1-11, ad-1, ad-4, motion-clarity) were removed on 2026-10-26; their code examples stay in this skill's `scripts/props-*` |
+| Editing reference videos | `...\Ai edits\8 Shared\References\` (other creators' reels, one folder each, `README.md` says what to take). Study design and timing only; never put their footage in our videos. Save every new reference Parth gives there |
 | Whisper model | `D:\AI-Storage\huggingface\hub\models--Systran--faster-whisper-small\` |
 | HyperFrames skills | `~/.claude/skills/hyperframes*`, `general-video`, `media-use` |
 | Brand facts | mlabsgrowth.com: yellow `rgb(250,204,21)`, Quicksand/Manrope, "Book my free audit call", free 30-min audit |

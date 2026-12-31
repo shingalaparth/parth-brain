@@ -10,7 +10,7 @@ from specs import SPECS
 
 SR = 48000
 VOICE = os.path.join(JOB, "3 Voice", "final")
-MUSIC = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\Avatar 4 status girl\music"
+MUSIC = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 4 status girl\music"
 
 
 def decode(path, args_before=(), af=None):

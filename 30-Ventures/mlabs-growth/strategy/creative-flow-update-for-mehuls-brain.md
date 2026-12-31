@@ -14,6 +14,8 @@ Up: [[MLabs Growth strategy|MLabs Growth strategy]]
 
 # Creative flow update for Mehul's brain
 
+**DONE 2026-12-30: added directly to Mehul's brain, commit `8d59b08d` on `main`** (28 files: 15 new, 13 with added lines, 0 lines removed). Parth has write access. It was done a little differently from the list below: each agent got one own section "In a creative funnel flow job" in place of changed lines, `mlabs-client-research` and `pardewale-ad-creatives` were not copied, and the owner's words file is called `owner-words.md` there. Mehul has not reviewed it yet. The text below is the plan as it was.
+
 **For the AI that works in Mehul's brain on the server.** Written 2026-12-30 in Parth Shingala's brain, after Parth said "i want to update in mehul brain also". It lists what was built here and what to add on Mehul's side. Nothing was written into Mehul's brain from this PC: the copy here is read only. Mehul's own rules win over this note. The agent texts below are from Parth's copies; paths that start with `E:/Business/Brains/mehul_brain/` there are plain paths on Mehul's side.
 
 Background: [[2026-12-30-creative-funnel-flow-built-for-all-brands|what was built and why]] · [team page with one real example](2026-12-30-creative-flow-brief-for-team.html) · [[2026-12-30-pardewale-mid-funnel-work-record-28-to-30-december|the Pardewale work it came from]].
@@ -399,8 +401,3 @@ Parth's flow leaves out W12's `ad-campaign-planner`, `policy-compliance-checker`
 - Do not change any ad account, store or live ad.
 - Do not copy Parth's money notes, journal or personal folders. Only the files named here.
 - Diorin work is on pause on Parth's side since 2026-12-30.
-
-## Linked from
-<!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->
-- [[send-an-update-to-mehuls-server-brain|Send an update to Mehul's server brain]]
-<!-- /links.py -->

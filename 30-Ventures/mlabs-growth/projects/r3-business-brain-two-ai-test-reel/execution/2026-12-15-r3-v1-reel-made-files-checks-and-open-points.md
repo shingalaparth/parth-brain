@@ -17,7 +17,7 @@ Up: [[R3 Business Brain two AI test reel execution|R3 Business Brain two AI test
 Script: [[r3-script-same-prompt-normal-ai-vs-business-brain|R3 script]] (approved by Parth 2026-12-15). Rule it follows: [[2026-12-15-no-real-business-data-in-public-videos-or-scripts-blur-numbe|no real data in public videos]]. Claims: measured unless marked.
 
 ## The file
-`D:\Exported video from capcut\Mehul_labs\Ai edits\Content Mlabs\R3\out\MLabs R3 v1 - Same prompt, normal AI vs Business Brain (no music).mp4`. 56.7 s, 1080x1920, 30 fps, -14.1 LUFS, peak -1.5 dBFS, no music (measured). Not yet watched by Parth.
+`D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R3\out\MLabs R3 v1 - Same prompt, normal AI vs Business Brain (no music).mp4`. 56.7 s, 1080x1920, 30 fps, -14.1 LUFS, peak -1.5 dBFS, no music (measured). Not yet watched by Parth.
 
 ## How it was made
 - **Hook (0-5.5 s):** the real clip as filmed (no grade, no retime), Mehul's ElevenLabs voice (take A of 2) cleaned at 60%, fitted to his real speech: two phrases, tempo 1.10 and 1.02, shifts within 0.04 s. The brain clip cuts in over "mera business brain" (1.25-2.45 s).

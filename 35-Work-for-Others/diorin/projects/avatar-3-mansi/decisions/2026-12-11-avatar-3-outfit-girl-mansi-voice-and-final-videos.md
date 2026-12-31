@@ -21,7 +21,7 @@ Up: [[Avatar 3 Mansi decisions|Avatar 3 Mansi decisions]]
 # Avatar 3 outfit girl Mansi voice and final videos
 
 ## Decision (owner-confirmed, Parth 2026-12-11)
-- **Avatar 3 = the "outfit girl" (Mansi, outfits shoot of 9 Dec).** Her final videos are the **three "ElevenLabs voice" files** in `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar 3 diorin creatives\FINAL\`: College, Layering, Wedding. Parth's words: "i think our Palak voice is best ... this all video is best so keep this 3 and remove all other".
+- **Avatar 3 = the "outfit girl" (Mansi, outfits shoot of 9 Dec).** Her final videos are the **three "ElevenLabs voice" files** in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 3\FINAL\`: College, Layering, Wedding. Parth's words: "i think our Palak voice is best ... this all video is best so keep this 3 and remove all other".
 - **Which voice is in them (measured, from the project files):** ElevenLabs **Geet M - Relatable UGC Influencer** (`MSW4lLtYz03g2rQLpawz`, `eleven_v4`), time-fitted to Mansi's lips. College and Layering are the 10 Dec cuts (flicker fix, B-roll, split screens); Wedding is the first cut.
 - **Palak M** (`PxwkR1hvdP8F80sNTjMh`) is the voice of **Avatar 1-2** (Married women and Burned Once). Parth called the kept voice "Palak"; the files are Geet M. **Open: ask Parth whether he wants the real Palak voice for Mansi or just keeps these files.** Until he says so, the decision is "these three files", not "Palak".
 - **Removed at his request (2026-12-11):** Mansi's own-voice versions, all Gargi versions, Tara versions and the test folders (15 videos). Older copies stay in `_old\`; picture renders and voice takes stay in `projects\` and `voice\`.

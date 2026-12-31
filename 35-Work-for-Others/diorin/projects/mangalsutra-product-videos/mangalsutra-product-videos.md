@@ -52,7 +52,7 @@ Older version: [[99-Archive/35-Work-for-Others/diorin/projects/mangalsutra-produ
 - Files go live exactly as in `Finals done`, with their music, video first; one product first, he checks, then the rest ([[2026-12-24-mangalsutra-videos-go-live-exactly-as-in-finals-done-with-th|decision]]).
 - Videos he called good are not touched again.
 
-**Where the files are:** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\`
+**Where the files are:** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Website product videos\`
 | Folder | Inside |
 |---|---|
 | `3 Final\Finals done\fianl approve\` | the 14 approved videos |
@@ -97,7 +97,7 @@ views:
 ## Audio update 2026-12-24
 33 product shoot copies with soundtracks from Parth's supplied Zeraki folder made; picture streams unchanged, originals retained. [[2026-12-24-product-shoot-videos-music-replaced-from-supplied-zeraki-vid]].
 
-2026-12-24: music changed again for 056 Dhanalakshmi, 111 Madhavi and 123 Shashvati, in the current `Web-videos\3 Final` folder; previous copies backed up. [[2026-12-24-change-music-for-dhanalakshmi-madhavi-and-shashvati-product]].
+2026-12-24: music changed again for 056 Dhanalakshmi, 111 Madhavi and 123 Shashvati, in the current `1 Diorin\Website product videos\3 Final` folder; previous copies backed up. [[2026-12-24-change-music-for-dhanalakshmi-madhavi-and-shashvati-product]].
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->

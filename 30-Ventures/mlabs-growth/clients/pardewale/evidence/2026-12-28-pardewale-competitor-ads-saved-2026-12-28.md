@@ -18,7 +18,7 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 
 **Seen and downloaded 2026-12-28** (Parth asked for "longest running ads, 4 videos and 4 statics from 5 brands", saved locally with a PDF summary). Meta Ad Library, India, active ads, page view per brand, read in the built-in browser; files fetched from the Library's own media links.
 
-**Where:** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Data\Competitor ads\<brand>\Videos | Statics` (+ `manifest.json` per brand) and the PDF `Competitor ads summary 2026-12-28.pdf` in the same folder (11 pages: method, table, each ad with frames/thumbnail, Library ID, start date, days running).
+**Where:** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Data\Competitor ads\<brand>\Videos | Statics` (+ `manifest.json` per brand) and the PDF `Competitor ads summary 2026-12-28.pdf` in the same folder (11 pages: method, table, each ad with frames/thumbnail, Library ID, start date, days running).
 
 | Brand | Videos | Statics | Oldest saved | Note |
 |---|---|---|---|---|

@@ -13,7 +13,7 @@ A set of new ads for one stage runs through `creative-funnel-flow` (11 steps, hi
 ## Read first
 1. `30-Ventures/mlabs-growth/clients/pardewale/Pardewale hot.md`, then `Pardewale.md`.
 2. The latest round's project folder in `clients/pardewale/projects/` (round 2: `pardewale-round-2-videos`: scripts, plan, decisions) and the Pardewale decisions. A newer decision beats this file.
-3. Client media lives on D:, never in the vault: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\` (below: `PW\`).
+3. Client media lives on D:, never in the vault: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\` (below: `PW\`). Anything waiting for Parth's yes also goes to `Ai edits\0 TO CHECK`.
 
 | Folder | What is in it |
 |---|---|

@@ -35,14 +35,14 @@ Raw clip `D:\Editing Project\Diorin\Shoots\Mansi shoot outfits avatar\2026-12-09
 - Frame-to-frame change inside the face stays at or below the original (3.7 original, 3.1 A, 3.0 B), so no flicker was added.
 
 ## Files
-- Test folder: `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar 3 diorin creatives\_face_test\`: `IMG_1995_simple_A_light.mp4`, `IMG_1995_simple_B_a_bit_more.mp4`, `IMG_1995_compare_original_A_B.mp4`, `IMG_1995_before_after_A_B.png`.
+- Test folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 3\_face_test\`: `IMG_1995_simple_A_light.mp4`, `IMG_1995_simple_B_a_bit_more.mp4`, `IMG_1995_compare_original_A_B.mp4`, `IMG_1995_before_after_A_B.png`.
 - Tool: `...\Avatar 3 diorin creatives\_tools\retouch_face.py` (system Python with OpenCV and MediaPipe; a small protobuf shim, nothing installed). Presets used: `clean2` = A, `clean` = B. About 2 minutes per 6.5 s clip.
 - Test clips are 1080x1920 SDR (already tone mapped), not the 4K original.
 
 ## Open
 - Parth's pick: done, B (2026-12-09).
 - A 4K version is needed only if a shot crops in tight; the tool would then run on the full 4K frame.
-- Clip index made 2026-12-10: `_Project Analysis\footage\avatar-3-mansi-shoot\INDEX.md`.
+- Clip index made 2026-12-10: `8 Shared\_Project Analysis\footage\avatar-3-mansi-shoot\INDEX.md`.
 - Related: [[2026-11-27-mangalsutra-video-ads-which-work]].
 
 ## Linked from

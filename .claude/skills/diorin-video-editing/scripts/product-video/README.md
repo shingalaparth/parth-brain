@@ -1,7 +1,7 @@
 # Product videos for the website: tools and steps (Diorin, 2026-12-24)
 
 These are copies of the working files. The live ones, with their data (`prods.json`, `sku.txt`, `music.json`, photos `p\`), are in
-`D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\_work\clip-check\` and `_work\upload\`. Run them there, not here.
+`D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Website product videos\_work\clip-check\` and `_work\upload\`. Run them there, not here.
 
 | File | What it does |
 |---|---|

@@ -38,7 +38,7 @@ All other lines stay word for word. Voice Geet M.
 13 with mangalsutra: 8 changed (Pooja, Jai, Banshi, Vedantika, Haripriya, Madhubanti, Bhavana, Minal) + 5 new (Shilpa, Shraddha, Reema, Blacktorque, Fahmeena). The other 10 of the 18 keep their own jewellery.
 
 ## Clips
-6th shoot, worn on neck, no face after the crop: 1958, 1965, 1966, 1975, 1983, 2003, 2009, 2047, 2049, 2051, 2054, 2057, 2062, 2086, 2090, 2093, 2096, 2099, 2102, 2105; palm clips 1976 to 2078 as second choice. Colour: plain HLG to bt709 (the same line as the product videos) looked bright and right. Check before making: the design is one we sell. Preview: `Review video of diorin\Plan\Preview - mangalsutra behind the review.jpg`.
+6th shoot, worn on neck, no face after the crop: 1958, 1965, 1966, 1975, 1983, 2003, 2009, 2047, 2049, 2051, 2054, 2057, 2062, 2086, 2090, 2093, 2096, 2099, 2102, 2105; palm clips 1976 to 2078 as second choice. Colour: plain HLG to bt709 (the same line as the product videos) looked bright and right. Check before making: the design is one we sell. Preview: `1 Diorin\Customer reviews\Plan\Preview - mangalsutra behind the review.jpg`.
 
 ## Music
 He asked on 23 December for love and Indian wedding feeling, different in each video (not done then). Free-licence songs.

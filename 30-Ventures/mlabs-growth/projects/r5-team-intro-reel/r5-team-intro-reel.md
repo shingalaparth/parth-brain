@@ -6,7 +6,7 @@ summary: "MLabs reel in the collage style of an Instagram reference: Mehul alone
 state: doing
 owner: Parth Shingala
 area: mlabs-growth
-completion: "One approved 1080x1920 MP4 in Content Mlabs\\R5 - MLabs brain intro, checked frame by frame and sent to Parth"
+completion: "One approved 1080x1920 MP4 in 2 MLabs\\Content reels\\R5 - MLabs brain intro, checked frame by frame and sent to Parth"
 match: "r5-team-intro"
 up: "[[MLabs Growth projects|MLabs Growth projects]]"
 status: active
@@ -18,7 +18,7 @@ Up: [[MLabs Growth projects|MLabs Growth projects]]
 
 # R5 team intro reel
 
-**Done when:** one approved 1080x1920 MP4 is in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R5 - MLabs brain intro\`, checked frame by frame and sent to Parth.
+**Done when:** one approved 1080x1920 MP4 is in `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R5 - MLabs brain intro\`, checked frame by frame and sent to Parth.
 
 **Now (2026-12-24):** version 3 built with Parth's ChatGPT-competitor opening, face A and calm face changes ([[2026-12-24-r5-new-opening-script-and-calm-face-changes|decision]]). Waiting for Parth to watch it.
 
@@ -40,8 +40,8 @@ Reference: https://www.instagram.com/p/DhNUfQFxLMq/
 ## Where things are
 | What | Where |
 |---|---|
-| Final video and build folder | `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Content Mlabs\R5 - MLabs brain intro\` (`out\`, `index.html`, `analysis\build.py`) |
-| Reference video and shot list | `D:\Exported video from capcut\1 Mehul_labs\Ai edits\References\R5 team intro - ig DhNUfQFxLMq\` (`ref.mp4`, `README.md`) |
+| Final video and build folder | `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Content reels\R5 - MLabs brain intro\` (`out\`, `index.html`, `analysis\build.py`) |
+| Reference video and shot list | `D:\Exported video from capcut\1 Mehul_labs\Ai edits\8 Shared\References\R5 team intro - ig DhNUfQFxLMq\` (`ref.mp4`, `README.md`) |
 | Pictures made in Flow (originals) | `...\R5 - MLabs brain intro\source\flow\` |
 | Mehul's face stills | from `D:\contain creator\Build with Mehul\Content\A3\3.MOV` and `4.MOV`, cut-outs in `...\source\heads\` |
 | Mehul's voice | ElevenLabs "MehulBhai Voice", two takes in `...\source\voice\` (take A used) |

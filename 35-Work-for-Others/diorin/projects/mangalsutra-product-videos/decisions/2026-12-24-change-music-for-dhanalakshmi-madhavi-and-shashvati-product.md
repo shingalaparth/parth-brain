@@ -30,13 +30,13 @@ When and how I will know whether it was right.
 ## Choice and completion 2026-12-24
 **Owner-confirmed:** Parth requested other music for 056 Dhanalakshmi, 111 Madhavi and 123 Shashvati.
 
-**Artifact-verified:** all three updated in the current `Web-videos\3 Final` folder (the files had moved out of the earlier Product shoot subfolder). Each uses a different previously unused local Zeraki source soundtrack, trimmed and normalized. Compressed picture hashes match the previous versions and audio decoding passed. Earlier versions backed up outside the vault. No listening review or approval of these new selections yet.
+**Artifact-verified:** all three updated in the current `1 Diorin\Website product videos\3 Final` folder (the files had moved out of the earlier Product shoot subfolder). Each uses a different previously unused local Zeraki source soundtrack, trimmed and normalized. Compressed picture hashes match the previous versions and audio decoding passed. Earlier versions backed up outside the vault. No listening review or approval of these new selections yet.
 
-- Mangalsutra_056 Dhanalakshmi.mp4: `D:\Editing Project\Diorin\Zeraki Ads Research\Zerakiofficial\videos\other\1663225385389366.mp4`; prior version: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\_work\source-audio-swap\archive\2026-12-24-112041\Mangalsutra_056 Dhanalakshmi.mp4`.
-- Mangalsutra_111 Madhavi.mp4: `D:\Editing Project\Diorin\Zeraki Ads Research\Zerakiofficial\videos\other\1678720290577853.mp4`; prior version: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\_work\source-audio-swap\archive\2026-12-24-112041\Mangalsutra_111 Madhavi.mp4`.
-- Mangalsutra_123 Shashvati.mp4: `D:\Editing Project\Diorin\Zeraki Ads Research\Zerakiofficial\videos\other\1679607407155740.mp4`; prior version: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\_work\source-audio-swap\archive\2026-12-24-112041\Mangalsutra_123 Shashvati.mp4`.
+- Mangalsutra_056 Dhanalakshmi.mp4: `D:\Editing Project\Diorin\Zeraki Ads Research\Zerakiofficial\videos\other\1663225385389366.mp4`; prior version: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Website product videos\_work\source-audio-swap\archive\2026-12-24-112041\Mangalsutra_056 Dhanalakshmi.mp4`.
+- Mangalsutra_111 Madhavi.mp4: `D:\Editing Project\Diorin\Zeraki Ads Research\Zerakiofficial\videos\other\1678720290577853.mp4`; prior version: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Website product videos\_work\source-audio-swap\archive\2026-12-24-112041\Mangalsutra_111 Madhavi.mp4`.
+- Mangalsutra_123 Shashvati.mp4: `D:\Editing Project\Diorin\Zeraki Ads Research\Zerakiofficial\videos\other\1679607407155740.mp4`; prior version: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Website product videos\_work\source-audio-swap\archive\2026-12-24-112041\Mangalsutra_123 Shashvati.mp4`.
 
-Mapping and checks: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Web-videos\_work\source-audio-swap\revision-2026-12-24-112041.json`. Work record: [[2026-12-24-product-shoot-videos-music-replaced-from-supplied-zeraki-vid]].
+Mapping and checks: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Website product videos\_work\source-audio-swap\revision-2026-12-24-112041.json`. Work record: [[2026-12-24-product-shoot-videos-music-replaced-from-supplied-zeraki-vid]].
 
 ## Linked from
 <!-- links.py: notes that link here, kept by `python 90-System/tools/links.py fix`; do not edit by hand -->

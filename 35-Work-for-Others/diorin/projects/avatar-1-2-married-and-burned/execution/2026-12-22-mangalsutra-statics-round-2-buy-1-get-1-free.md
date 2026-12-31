@@ -18,7 +18,7 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 
 **Status 2026-12-22:** made and sent, waiting for his review. Not posted, not in Meta. Replaces [[2026-12-22-mangalsutra-statics-round-1-four-ads-in-two-sizes]]. Decision: [[2026-12-22-mangalsutra-statics-round-2-buy-1-get-1-free-and-full-9x16]].
 
-Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Diorin static\Diorin mangalsutra statics\`, each `-1x1.jpg` and `-9x16.jpg`; raw files in `_raw from ChatGPT\`; round 1 in `Archive\round 1 - 2026-12-22\`.
+Files: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Static ads\Diorin mangalsutra statics\`, each `-1x1.jpg` and `-9x16.jpg`; raw files in `_raw from ChatGPT\`; round 1 in `Archive\round 1 - 2026-12-22\`.
 
 | File | Change | Mangalsutra | ChatGPT chat |
 |---|---|---|---|
@@ -56,7 +56,7 @@ Watch out: the dull piece must be a clearly different design (ChatGPT once drew 
 
 **Final (2026-12-22):** care line removed from DIO-MS-4; full 9:16 made for DIO-MS-3 and DIO-MS-4 (`-9x16.jpg`). Chats: https://chatgpt.com/c/6b2a44cc-5bdc-83ee-9d42-29be1be607e7 · https://chatgpt.com/c/6b2a44cf-6464-83ee-bd1a-def19ccea441. All 4 mangalsutra statics now exist in 1:1 and 9:16. Checked on the images: spelling, offer line, pendants against product photos. Not checked inside Instagram. Open: whose design `shopping.webp` is; Shraddha shows 7 beads a side (real about 11).
 
-**Final folder and names (Parth 2026-12-22: "make final and fix name"):** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Diorin static\Diorin mangalsutra statics\FINAL\`, each ad as `- 1x1.jpg` and `- 9x16.jpg`:
+**Final folder and names (Parth 2026-12-22: "make final and fix name"):** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Static ads\Diorin mangalsutra statics\FINAL\`, each ad as `- 1x1.jpg` and `- 9x16.jpg`:
 
 | New name | Old name |
 |---|---|

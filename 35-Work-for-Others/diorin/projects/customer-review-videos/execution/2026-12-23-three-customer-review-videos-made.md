@@ -16,7 +16,7 @@ Up: [[Customer review videos execution|Customer review videos execution]]
 
 For [[customer-review-videos|Customer review videos]]. Made 2026-12-23, not posted, waiting for Parth's review.
 
-Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\Review video of diorin\FINAL\`
+Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Customer reviews\FINAL\`
 
 **Stories, final set (2026-12-24)** ([[2026-12-24-review-videos-done-stories-stay-simple-like-the-old-ones|decision]]), 18 in `Story photos\`: 11 are the old files unchanged (Dinkee, Ishita, Ria, Gowthami, Karishma, Priyanshi, Aakriti, Sancheeta, Dr Zill, Avanti, Madhubanti), 7 have a mangalsutra behind in the same layout (Pooja, Jai, Banshi, Vedantika, Haripriya, Bhavana, Minal; `storyc.py`, only designs live on the site). The earlier 18 with mangalsutra behind all are in `_old versions\v5 ...\`. Not posted.
 

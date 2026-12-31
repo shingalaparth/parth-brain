@@ -47,8 +47,8 @@ Mehul's brain (`06-MLabs/`, read 2026-11-03) calls MLabs "Mehul-led", with Mehul
 - **Look:** a bee theme with yellow `#FACC15` and ink `#131313`. The video style rules are in the `mlabs-motion-edit` skill.
 
 ## Where its files live
-- **Delivered videos:** `D:\Exported video from capcut\Mehul_labs\Ai edits\FINAL - MLabs Videos\`
-- **Shared kit:** `...\Ai edits\_mlabs_shared\`
+- **Delivered videos:** `D:\Exported video from capcut\1 Mehul_labs\Ai edits\9 Archive\ALL FINAL VIDEOS\1 MLabs Growth\`
+- **Shared kit:** `...\Ai edits\8 Shared\_mlabs_shared\`
 - **Video skill:** `.claude/skills/mlabs-motion-edit/`
 - **Mehul's full MLabs records** (read-only): `E:\Business\Brains\mehul_brain\06-MLabs\`
 

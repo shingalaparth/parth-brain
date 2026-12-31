@@ -16,7 +16,7 @@ Up: [[Pardewale videos round 3 execution|Pardewale videos round 3 execution]]
 
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
-File: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale\Pardewale videos round 3\4 Final\PW-A2-V3-direct-manufacturer.mp4` (34 s, 1080x1920, -14 LUFS, measured). Script and plan: [[pardewale-round-3-plan-what-we-have-and-what-to-film]]. Choice: [[2026-12-19-pardewale-ai-clips-may-show-the-workshop-stitching-packing-a]].
+File: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale\Pardewale videos round 3\4 Final\PW-A2-V3-direct-manufacturer.mp4` (34 s, 1080x1920, -14 LUFS, measured). Script and plan: [[pardewale-round-3-plan-what-we-have-and-what-to-film]]. Choice: [[2026-12-19-pardewale-ai-clips-may-show-the-workshop-stitching-packing-a]].
 
 - Voice Anushri at 1.06x; music Mixkit pop track 03 (reused from round 2).
 - New AI clips (Veo 3.1 Lite, 60 credits): short curtain, fabric swatches, cutting, stitching, packing, delivery. Reused: price tag, measuring.

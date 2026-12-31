@@ -16,7 +16,7 @@ Up: [[Avatar 1-2 Married and Burned Once execution|Avatar 1-2 Married and Burned
 
 Claims: label each one owner-confirmed · measured · reported · interpretation · hypothesis.
 
-**Status (2026-12-10, measured):** both videos are rendered into `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar 1,2 diorin creatives\FINAL\` as `Married 5 - Locker Mein Shine Kho Deta Hai.mp4` (36.4 s) and `Married 6 - Sone Jaisa Do Mangalsutra.mp4` (30.6 s). Both 1080x1920, 30 fps, -14.0 LUFS. Frame sheets in `FINAL\_qa\`. Not yet watched or approved by Parth, not uploaded. Same kit and rules as [[2026-12-03-avatar-creatives-6-diorin-videos-married-x3-burned-once-x3|the six avatar videos]].
+**Status (2026-12-10, measured):** both videos are rendered into `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 1-2\FINAL\` as `Married 5 - Locker Mein Shine Kho Deta Hai.mp4` (36.4 s) and `Married 6 - Sone Jaisa Do Mangalsutra.mp4` (30.6 s). Both 1080x1920, 30 fps, -14.0 LUFS. Frame sheets in `FINAL\_qa\`. Not yet watched or approved by Parth, not uploaded. Same kit and rules as [[2026-12-03-avatar-creatives-6-diorin-videos-married-x3-burned-once-x3|the six avatar videos]].
 
 ## Version 2 after Parth's review (2026-12-10)
 **Files (measured):** `...\Avatar 1,2 diorin creatives\FINAL\Married 5-6 v2 (10 Dec)\`: `Married 5 v2 - Locker Black and White.mp4` (36.3 s), `Married 6 v2 - Sone Jaisa 1-2-3.mp4` (28.6 s), each also as `- NO MUSIC.mp4` (voice + sound effects) because Parth wants to add his own audio. -14 LUFS, every shot under 3 s. The first versions stay in `FINAL\`. Not posted; waiting for Parth.
@@ -42,7 +42,7 @@ Claims: label each one owner-confirmed · measured · reported · interpretation
 **Married 5 v3 (2026-12-10, replaced by v4):** `Married 5 v3 - Locker Soft Music.mp4` + `- NO MUSIC`, 36.3 s, same folder; v2 moved to `_old`. Parth's notes (owner-confirmed): she smiles a little at 11 s, change that clip; background music too loud; on the "comfortable" line show the person wearing the mangalsutra. Done: 11.6 s now IMG_3229 from 8.0 s (serious, black and white); "pehenne mein bhi" = IMG_3268 from 8.3 s, "comfortable" = IMG_3233 from 4.6 s (she wears it, smiling, speech-free); music from 9 dB under the voice to 20.5 dB under (measured). Married 6 v3 still has the louder music level (same setting as before, not changed because he named only video 5).
 
 ## What was asked (owner-confirmed, Parth 2026-12-09)
-- Two more videos from his scripts "Married women script 5" (locker, daily one loses shine) and "Script 6" (sone jaisa, ₹699 do). Folder: `D:\Exported video from capcut\Mehul_labs\Ai edits\Avatar 1,2 diorin creatives` (specs `married-5.json`, `married-6.json`).
+- Two more videos from his scripts "Married women script 5" (locker, daily one loses shine) and "Script 6" (sone jaisa, ₹699 do). Folder: `D:\Exported video from capcut\1 Mehul_labs\Ai edits\1 Diorin\Avatar 1-2` (specs `married-5.json`, `married-6.json`).
 - Use the locker clip and IMG_3210 even though they are already used; just do not repeat any clip too much. No smile and no talking by the avatar in any chosen window.
 - After the voice pick he said: it is all up to me to make them.
 

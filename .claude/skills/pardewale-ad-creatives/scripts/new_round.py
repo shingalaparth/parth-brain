@@ -4,7 +4,7 @@ usage: python new_round.py "Pardewale videos round 3" [--base <Pardewale client 
 import argparse, os, shutil, sys
 
 SKILL = os.path.dirname(os.path.abspath(__file__))
-BASE = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\AI-WorkSpace\Pardewale"
+BASE = r"D:\Exported video from capcut\1 Mehul_labs\Ai edits\2 MLabs\Clients\Pardewale"
 
 ap = argparse.ArgumentParser()
 ap.add_argument("name")
